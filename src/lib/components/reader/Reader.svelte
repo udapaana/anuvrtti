@@ -98,6 +98,16 @@
     opened stays open for the visit.
   */
   let revealed = $state<Set<string>>(new Set());
+  /*
+    Padaccheda — split each written word at its sandhi joins (देवोऽत्र →
+    देवः अत्र). One setting for every line, kept per device; its button sits
+    in each line's corner beside the eye, on the lines that have a join.
+  */
+  function togglePadaccheda() {
+    padaccheda = !padaccheda;
+    try { localStorage.setItem(textMode ? T_PADACCHEDA_KEY : PADACCHEDA_KEY, padaccheda ? '1' : '0'); } catch { /* session only */ }
+  }
+  const hasJoin = (row: any) => !!row.written?.some((g: any) => g.from.length > 1);
   function toggleReveal(id: string) {
     const next = new Set(revealed);
     if (next.has(id)) next.delete(id); else next.add(id);
@@ -2073,13 +2083,6 @@
     onchange={(id) => (mode = id as Mode)}
     ariaLabel="gloss mode"
   />
-  <!-- independent axis: split at sandhi joins, composes with either gloss mode -->
-  <button class="toggle" class:on={padaccheda} onclick={() => {
-    padaccheda = !padaccheda;
-    try { localStorage.setItem(textMode ? T_PADACCHEDA_KEY : PADACCHEDA_KEY, padaccheda ? '1' : '0'); } catch { /* session only */ }
-  }}>
-    padaccheda
-  </button>
   <!-- A jump inside the corpus you are already reading is not a search, so it
        stays here rather than folding into ⌘K. On the phone it travels with the
        spine into its sheet, where there is room for it. -->
@@ -2879,6 +2882,14 @@
             <div class="ex-head">
               <span class="ex-index">{row.indexLabel}</span>
               <span class="ex-teaches"><Sanskrit text={row.teaches} source="devanagari" /></span>
+              {#if hasJoin(row)}
+                <!-- a word, cut at its join: whole when off, in two when on -->
+                <button class="tr-ctl tr-cut" aria-pressed={padaccheda} onclick={togglePadaccheda}
+                  title={padaccheda ? 'padaccheda: join the words again' : 'padaccheda: split the words at their sandhi'}
+                  aria-label={padaccheda ? 'join the words (padaccheda off)' : 'split the words at their sandhi (padaccheda)'}>
+                  <svg width="18" height="12" viewBox="0 0 18 12" aria-hidden="true">{#if padaccheda}<rect x="1" y="4" width="6" height="4" rx="1" fill="none" stroke="currentColor" stroke-width="1.3"/><rect x="11" y="4" width="6" height="4" rx="1" fill="none" stroke="currentColor" stroke-width="1.3"/>{:else}<rect x="1" y="4" width="16" height="4" rx="1" fill="none" stroke="currentColor" stroke-width="1.3"/>{/if}<path d="M9 1v10" stroke="currentColor" stroke-width="1.1" stroke-dasharray="1.6 1.4"/></svg>
+                </button>
+              {/if}
               {#if row.translation && !row.translationWith && !(!textMode && mode === 'gloss')}
                 <button class="tr-ctl tr-eye" aria-pressed={revealed.has(row.id)} onclick={() => toggleReveal(row.id)}
                   title={revealed.has(row.id) ? 'hide the translation' : 'show the translation'}
@@ -3067,20 +3078,6 @@
   .quiet {
     color: var(--faint);
   }
-  .toggle {
-    font-family: var(--font-mono);
-    font-size: 12px;
-    background: transparent;
-    border: 1px solid var(--rule-2);
-    border-radius: var(--radius);
-    color: var(--muted);
-    padding: 4px 11px;
-    cursor: pointer;
-  }
-  .toggle.on {
-    border-color: var(--accent);
-    color: var(--accent);
-  }
   .jump {
     display: flex;
     align-items: center;
@@ -3265,10 +3262,22 @@
     color: var(--quiet);
   }
   /* the eye sits in the verse's top corner */
-  .tr-ctl.tr-eye {
-    margin: -10px -8px -10px auto;
+  .tr-ctl.tr-eye,
+  .tr-ctl.tr-cut {
+    margin: -10px -8px -10px 0;
   }
-  .ex-head:has(.tr-eye) {
+  /* the corner's first control pushes the pair to the right edge */
+  .ex-teaches + .tr-ctl {
+    margin-left: auto;
+  }
+  /* padaccheda changes every line, so its on state is plain to see */
+  .tr-ctl.tr-cut[aria-pressed='true'] {
+    color: var(--accent);
+  }
+  .tr-ctl.tr-cut + .tr-ctl.tr-eye {
+    margin-left: 4px;
+  }
+  .ex-head:has(.tr-ctl) {
     align-self: stretch;
   }
   /* interlinear: each word over its meaning, the meaning small and clipped so
@@ -4394,11 +4403,6 @@
     }
     .spinehead .jump input {
       width: 116px;
-    }
-    /* padaccheda goes to the far edge, so the shelf reads as two groups rather
-       than one run of controls */
-    .toggle {
-      margin-left: auto;
     }
 
     /*
