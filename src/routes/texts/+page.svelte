@@ -20,7 +20,8 @@
   type T = { id: string; title: string; title_en: string; work?: string; place?: string; sections: number; words: number; parts: number };
   let texts = $state<T[]>([]);
   let failed = $state(false);
-  let at = $state<Record<string, string>>({});
+  /** where each text was left off: what to say, and the link straight there */
+  let at = $state<Record<string, { label: string; dev?: string; href: string }>>({});
   /** sections read of each text (src/lib/progress.ts) */
   let readOf = $state<Record<string, number>>({});
 
@@ -34,13 +35,19 @@
       return;
     }
     // where each text was left off (the text page writes this)
-    const marks: Record<string, string> = {};
+    const marks: Record<string, { label: string; dev?: string; href: string }> = {};
     for (const t of texts) {
       try {
         const v = localStorage.getItem(`anuvrtti:text-progress:${t.id}`);
         if (!v) continue;
         const p = /^\d+$/.test(v) ? { s: Number(v) } : JSON.parse(v);
-        if (p.s || p.part) marks[t.id] = p.part && p.part !== 'all' ? `part ${p.part}` : `§ ${p.s + 1}`;
+        // nothing to say until the reader has moved past the opening
+        if (!(p.s > 0 || (p.part && !['0', '1', 'all'].includes(String(p.part))))) continue;
+        const sec = p.sec ? `§ ${p.sec}` : `§ ${p.s + 1}`;
+        const href = p.part && p.sec
+          ? `/reader/text/${t.id}?part=${encodeURIComponent(p.part)}&section=${encodeURIComponent(p.sec)}${p.w !== undefined ? `&word=${p.w}` : ''}`
+          : `/reader/text/${t.id}`;
+        marks[t.id] = { label: sec, dev: p.pl, href };
       } catch { /* none */ }
     }
     at = marks;
@@ -76,7 +83,7 @@
         <span class="label">{shelf.label}</span>
       </div>
       {#each shelf.items as t (t.id)}
-        <a class="entry" href={`/reader/text/${t.id}`}>
+        <a class="entry" href={at[t.id]?.href ?? `/reader/text/${t.id}`}>
           <span class="name">
             <span class="sa font-{$displayScript}"><Sanskrit text={t.title} source="devanagari" /></span>
             <span class="en">{t.title_en}</span>
@@ -84,7 +91,7 @@
           <span class="meta">
             {count(t.sections)} sections · {count(t.words)} words{t.parts > 1 ? ` · ${t.parts} parts` : ''}
             {#if readOf[t.id]}<span class="at"> · {count(Math.min(readOf[t.id], t.sections))} of {count(t.sections)} read</span>{/if}
-            {#if at[t.id]}<span class="at"> · left at {at[t.id]}</span>{/if}
+            {#if at[t.id]}<span class="at">left at {#if at[t.id].dev}<Sanskrit text={at[t.id].dev ?? ''} source="devanagari" />{' · '}{/if}{at[t.id].label}</span>{/if}
             {#if t.place}<span class="place">{t.place}</span>{/if}
           </span>
         </a>

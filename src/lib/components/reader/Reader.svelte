@@ -237,8 +237,18 @@
   }
   function saveProgress() {
     if (!text || !tMeta) return;
-    const s = Math.max(0, list.findIndex((r) => r.id === (hereId ?? focusedId)));
-    try { localStorage.setItem(progressKey(text.id), JSON.stringify({ part: tMeta.parts[partIdx]?.id, s })); } catch { /* session only */ }
+    const sec = hereId ?? focusedId;
+    const s = Math.max(0, list.findIndex((r) => r.id === sec));
+    /*
+      The part, the section (by index, and by id for the texts page to name),
+      the word last tapped in it, and the part's name — what the texts page
+      shows as "left at vallī 2 · § 2.9" and the reader reopens on.
+    */
+    const p = tMeta.parts[partIdx];
+    const w = sel && sel.id === sec ? sel.ti : undefined;
+    try {
+      localStorage.setItem(progressKey(text.id), JSON.stringify({ part: p?.id, s, sec, ...(w !== undefined ? { w } : {}), ...(tMeta.parts.length > 1 && p ? { pl: partLabel(p) } : {}) }));
+    } catch { /* session only */ }
   }
   // where the reader is, kept as they go
   /*
@@ -258,6 +268,7 @@
   });
   $effect(() => {
     hereId;
+    sel?.ti;
     if (textMode && tPart) untrack(saveProgress);
   });
   /*
@@ -300,7 +311,7 @@
     others = idx;
     // back to where the reader left off: a part and a section in it (an
     // older bare number is a section of the whole text)
-    let at = { part: m.parts[0].id as string, s: 0 };
+    let at: { part: string; s: number; sec?: string; w?: number } = { part: m.parts[0].id as string, s: 0 };
     try {
       const v = localStorage.getItem(progressKey(id));
       if (v) at = /^\d+$/.test(v) ? { part: m.parts[0].id, s: Number(v) } : { ...at, ...JSON.parse(v) };
@@ -315,6 +326,14 @@
     loaded = true;
     await openPart(Math.max(0, m.parts.findIndex((p: PartMeta) => p.id === at.part)), at.s);
     if (asked && askedSec) requestAnimationFrame(() => requestAnimationFrame(() => pickFromUrl(askedSec)));
+    // …or, opened bare, the word last tapped where the reader left off
+    else if (!asked && at.sec && at.w !== undefined) {
+      const { sec, w } = at;
+      requestAnimationFrame(() => requestAnimationFrame(() => {
+        const r = list.find((x) => x.id === sec);
+        if (r && wordTis(r).includes(w)) selectToken(sec, w);
+      }));
+    }
   }
   /* the downloads: the whole text (every part), this part, this section */
   async function wholeText(): Promise<ExportText> {
