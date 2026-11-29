@@ -2434,7 +2434,7 @@
           -->
           {#if narrow && (selWord || railDetent > 0)}
             <button class="wh-act wh-pull" disabled={railDetent >= RAIL_TOP} onclick={() => (railDetent = Math.min(RAIL_TOP, railDetent + 1))} title={railDetent === 0 ? 'open the panel' : 'open it fully'} aria-label={railDetent === 0 ? 'open the panel' : 'open the panel fully'}><svg width="14" height="9" viewBox="0 0 14 9" aria-hidden="true"><path d="M1 8 7 2l6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
-            {#if railDetent > 0}<button class="wh-act wh-pull" disabled={railDetent <= 0} onclick={() => (railDetent = Math.max(0, railDetent - 1))} title="lower the panel" aria-label="lower the panel"><svg width="14" height="9" viewBox="0 0 14 9" aria-hidden="true"><path d="M1 1l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>{/if}
+            <button class="wh-act wh-pull" disabled={railDetent <= 0} onclick={() => (railDetent = Math.max(0, railDetent - 1))} title="lower the panel" aria-label="lower the panel"><svg width="14" height="9" viewBox="0 0 14 9" aria-hidden="true"><path d="M1 1l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
           {/if}
         </span>
       </div>
