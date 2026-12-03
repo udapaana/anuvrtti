@@ -38,7 +38,8 @@ import {
 import { typingTermsOf } from '../src/lib/usage/complete';
 import { finalSound } from '../src/lib/usage/taxonomy';
 import { deaccent } from '../src/lib/usage/normalize';
-import { archiveFile } from './lib/tei';
+import { plainOf, sourceFile } from './lib/tei';
+import { pancKilotpatin, vetala1 } from './lib/samples';
 import { Engine, analyzeSentence, iastToDeva, slp, type Analysis, type Token } from './analyze-text';
 
 const ROOT = process.cwd();
@@ -185,41 +186,25 @@ function textNeeds(sents: Token[][]): Need[] {
 
 // ── the candidate texts ────────────────────────────────────────────────────
 // GRETIL's plain text, archived beside the TEI (data/texts.json `archive`)
-const read = (slug: string) => fs.readFileSync(archiveFile(slug)!, 'utf-8');
+// every source read from Ambuda's TEI (data/texts.json), never GRETIL's plain text
+const read = (slug: string) => plainOf(slug, { refs: true });
 const between = (t: string, a: string, b: string) => {
   const i = t.indexOf(a); const j = t.indexOf(b, i);
   if (i < 0 || j < 0) throw new Error(`text markers not found: ${a} … ${b}`);
   return t.slice(i, j + b.length);
 };
-const proseSplit = (s: string) => s.replace(/\/\/ *[a-z_]+[\d.]+ *\/\//g, '|').split(/\|+|\/\/|[?!]/).map((x) => x.trim()).filter(Boolean).map(iastToDeva);
+const proseSplit = (s: string) => s.replace(/\/\/ *[a-z_]+[\d.,]+ *\/\//gi, '|').split(/\|+|\/\/|[?!]/).map((x) => x.trim()).filter(Boolean).map(iastToDeva);
 
 type Text = { id: string; title: string; exclude?: RegExp; sentences: () => string[] };
 const TEXTS_ALL: Text[] = [
   {
     id: 'panc-kilotpatin', title: 'Pañcatantra 1.1, the monkey and the wedge (with frame verse 1.21)',
-    sentences: () => {
-      // the sample docs/AUTO-ANNOTATION-EVAL.md §5 ran, cut the same way as analyze-samples.ts
-      const t = read('sa_viSNuzarman-paJcatantra');
-      const verse = t.slice(t.indexOf('avyāpareṣu vyāpāraṃ'), t.indexOf('||panc_1.21||'));
-      const a = t.indexOf('kasmiṃścin nagarābhyāśe');
-      const tale = t.slice(a, t.indexOf('avyāpāreṣu iti |', a) + 'avyāpāreṣu iti'.length);
-      return [verse, tale].join(' | ').split(/\|+/).map((s) => s.trim()).filter(Boolean).map(iastToDeva);
-    }
+    // the sample docs/AUTO-ANNOTATION-EVAL.md §5 ran, cut the same way as analyze-samples.ts
+    sentences: () => pancKilotpatin().map(iastToDeva)
   },
   {
     id: 'vetala-1', title: 'Vetālapañcaviṃśatikā (Somadeva), tale 1',
-    sentences: () => {
-      const t = read('sa_somadeva-kathAsaritsAgaravetAlapaJcaviMzatikA');
-      const out: string[] = [];
-      let buf = '';
-      for (const line of t.split('\n')) {
-        if (!line.trim()) { buf = ''; continue; }
-        buf += ' ' + line;
-        if (/\[= Vet_1\]/.test(line)) out.push(iastToDeva(buf.replace(/\/\/.*$/, '').trim()));
-        if (/\/\/ SoKs/.test(line)) buf = '';
-      }
-      return out;
-    }
+    sentences: () => vetala1().map(iastToDeva)
   },
   {
     id: 'hitopadesa-1', title: 'Hitopadeśa 1, kathā 1: the old tiger and the gold bangle (with its verses 1.6–1.21)',
@@ -229,7 +214,7 @@ const TEXTS_ALL: Text[] = [
     id: 'mbh-150', title: 'Mahābhārata condensed, first 150 verses (Kumbhakonam text via SARIT)',
     sentences: () => {
       const sel = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/texts/mahabharata-condensed/selection.json'), 'utf-8')).entries as any[];
-      const xml = read('sa_mahAbhArata-kumbhakonam-sarit');
+      const xml = fs.readFileSync(sourceFile('sa_mahAbhArata-kumbhakonam-sarit'), 'utf-8');
       const byId = new Map<string, string>();
       for (const m of xml.matchAll(/<lg xml:id="([^"]+)"[^>]*>([\s\S]*?)<\/lg>/g)) byId.set(m[1], m[2]);
       const out: string[] = [];

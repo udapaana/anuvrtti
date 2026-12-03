@@ -15,36 +15,13 @@
  */
 import * as fs from 'fs';
 import * as path from 'path';
-import { archiveFile } from './lib/tei';
+import { pancKilotpatin, vetala1 } from './lib/samples';
 import { Engine, analyzeSentence, iastToDeva, type Token, type Analysis } from './analyze-text';
 
 const ROOT = process.cwd();
 const OUT = path.join(ROOT, 'static/data/analyses');
-// GRETIL's plain text, archived beside the TEI (data/texts.json `archive`): the
-// samples were cut from it, so they are cut from it still
-const read = (slug: string) => fs.readFileSync(archiveFile(slug)!, 'utf-8');
-
-/** GRETIL plaintext (IAST) → sentences of Devanagari saṃhitā. */
-function pancatantra(): string[] {
-  const t = read('sa_viSNuzarman-paJcatantra');
-  const verse = t.slice(t.indexOf('avyāpareṣu vyāpāraṃ'), t.indexOf('||panc_1.21||'));
-  const a = t.indexOf('kasmiṃścin nagarābhyāśe');
-  const tale = t.slice(a, t.indexOf("avyāpāreṣu iti |", a) + 'avyāpāreṣu iti'.length);
-  return [verse, tale].join(' | ').split(/\|+/).map((s) => s.trim()).filter(Boolean);
-}
-function vetala1(): string[] {
-  const t = read('sa_somadeva-kathAsaritsAgaravetAlapaJcaviMzatikA');
-  // each verse: two lines, the second ending "// SoKs_… [= Vet_1]"; a verse is a sentence
-  const out: string[] = [];
-  let buf = '';
-  for (const line of t.split('\n')) {
-    if (!line.trim()) { buf = ''; continue; }
-    buf += ' ' + line;
-    if (/\[= Vet_1\]/.test(line)) out.push(buf.replace(/\/\/.*$/, '').trim());
-    if (/\/\/ SoKs/.test(line)) buf = '';
-  }
-  return out;
-}
+// the samples, cut from Ambuda's TEI (scripts/lib/samples.ts)
+const pancatantra = pancKilotpatin;
 
 const fmt = (a: Analysis | null) => {
   if (!a) return '—';

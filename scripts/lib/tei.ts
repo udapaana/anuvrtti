@@ -20,7 +20,7 @@
 import * as fs from 'fs';
 import * as path from 'path';
 
-export type Block = { kind: 'verse' | 'prose' | 'head'; div: string[]; id?: string; ref?: string; lines: string[] };
+export type Block = { kind: 'verse' | 'prose' | 'head'; div: string[]; id?: string; ref?: string; corresp?: string; lines: string[] };
 
 const ROOT = process.cwd();
 type Manifest = { texts: { slug: string; file: string; format?: string; archive?: { file: string } }[] };
@@ -33,11 +33,11 @@ export function sourceFile(slug: string): string {
   if (!t) throw new Error(`no source "${slug}" in data/texts.json`);
   return path.join(ROOT, t.file);
 }
-/** GRETIL's plain text of a source, kept as an archive copy (absent for SARIT). */
-export function archiveFile(slug: string): string | null {
-  const t = readManifest().texts.find((x) => x.slug === slug);
-  return t?.archive ? path.join(ROOT, t.archive.file) : null;
-}
+/*
+  GRETIL's plain text of a source is kept beside it as an archive copy
+  (data/texts.json `archive`), because GRETIL is closing. Nothing reads it:
+  every text is read from Ambuda's TEI, through readTei or plainOf.
+*/
 
 const ENT: Record<string, string> = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'" };
 const decode = (s: string) => s.replace(/&(amp|lt|gt|quot|apos);/g, (_, e) => ENT[e]).replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n));
@@ -75,8 +75,11 @@ export function readTei(slug: string): Block[] {
   const verse = (lgTag: string, inner: string) => {
     const lines = [...inner.matchAll(/<l\b[^>]*>([\s\S]*?)<\/l>/g)].map((m) => clean(m[1])).filter(Boolean);
     const id = attr(lgTag, 'xml:id');
+    // where the edition says a verse also stands in another work (Vet_1: the
+    // Vetālapañcaviṃśatikā inside the Kathāsaritsāgara)
+    const corresp = attr(lgTag, 'corresp');
     const ref = takeRef(lines);
-    if (lines.length) blocks.push({ kind: 'verse', div: [...div], ...(id ? { id } : {}), ...(ref ? { ref } : {}), lines });
+    if (lines.length) blocks.push({ kind: 'verse', div: [...div], ...(id ? { id } : {}), ...(ref ? { ref } : {}), ...(corresp ? { corresp } : {}), lines });
   };
   const prose = (text: string) => {
     let t = clean(text);
@@ -137,4 +140,11 @@ const takeRefNow = (lines: string[]) => MARK.test(lines[lines.length - 1] ?? '')
 /** A block's citation: its id, else its marker, else its division and position. */
 export function cite(slug: string, b: Block, i: number): string {
   return b.id ?? b.ref ?? `${slug.replace(/^sa_/, '')} ${[...b.div, `#${i + 1}`].join('.')}`;
+}
+
+/** A source's text, in order, as one string: its blocks' lines, joined. For
+ *  cutting a passage out between two phrases. With `refs`, each block's
+ *  marker is written back after it (// Hitop_1.6 //), as a plain text has it. */
+export function plainOf(slug: string, opts: { refs?: boolean } = {}): string {
+  return readTei(slug).map((b) => b.lines.join(' ') + (opts.refs && b.ref ? ` // ${b.ref} //` : '')).join(' ');
 }
