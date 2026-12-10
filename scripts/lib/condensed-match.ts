@@ -233,11 +233,36 @@ export function matchCondensed(opts: MatchOptions) {
     } else continue;
     e.band = 'reviewed'; e.confidence = 1; e.review = r.reason; delete e.placed_by;
   }
+  /*
+    Verses the OCR lost. archive.org's OCR garbled some of the book's verses
+    past recognition, so no entry exists for a review to place. Ambuda's
+    volunteers have proofed the same book; matched the same way, its clean
+    text places them (scripts/condensed.ts --ocr). ambuda-added.json lists
+    those placements — only the confident ones that fall in order among the
+    verses already placed — keyed by their line in Ambuda's pinned text
+    (data/texts.json, *-condensed-ambuda). Each goes in at its place in the
+    edition's order: after the last entry whose verse precedes it.
+  */
+  const ADDED = path.join(OUT_DIR, 'ambuda-added.json');
+  if (fs.existsSync(ADDED)) {
+    const num = (id: string) => (id.match(/\d+/g) ?? []).map(Number);
+    const before = (a: number[], b: number[]) => { for (let i = 0; i < Math.min(a.length, b.length); i++) if (a[i] !== b[i]) return a[i] < b[i]; return a.length < b.length; };
+    const have = new Set(entries.map((e) => e[ID]).filter(Boolean));
+    for (const r of JSON.parse(fs.readFileSync(ADDED, 'utf-8'))) {
+      if (have.has(r[ID]) || !byId.has(r[ID])) continue;
+      const k = num(r[ID]);
+      let at = -1;
+      entries.forEach((e, i) => { if (e[ID] && group(e[ID]) === group(r[ID]) && before(num(e[ID]), k)) at = i; });
+      if (at < 0) continue;
+      entries.splice(at + 1, 0, { ocr_line: null, ambuda_line: r.ambuda_line, [ID]: r[ID], [GROUP]: group(r[ID]), band: 'ambuda', confidence: r.confidence, ocr: r.ambuda, edition: byId.get(r[ID])!.join(' / ') });
+      have.add(r[ID]);
+    }
+  }
   entries.forEach((e, i) => (e.seq = i + 1));
 
   const order = [...new Set(L.map((x) => group(x.id)))];
   const per: Record<string, Record<string, number>> = {};
-  for (const e of entries) if (e[GROUP]) { const p = (per[e[GROUP]] ??= { high: 0, medium: 0, low: 0, reviewed: 0 }); p[e.band]++; }
+  for (const e of entries) if (e[GROUP]) { const p = (per[e[GROUP]] ??= { high: 0, medium: 0, low: 0, reviewed: 0, ambuda: 0 }); p[e.band]++; }
   const count = (b: string) => entries.filter((e) => e.band === b).length;
   const summary = {
     ocr_verse_lines: O.length,
@@ -246,8 +271,8 @@ export function matchCondensed(opts: MatchOptions) {
     // matched includes verses a review found but not in this edition; placed does not
     placed: entries.filter((e) => e[ID]).length,
     elsewhere: entries.filter((e) => !e[ID] && (e.elsewhere || e.critical)).length,
-    high: count('high'), medium: count('medium'), low: count('low'), reviewed: count('reviewed'), unmatched: count('unmatched'),
-    [`by_${GROUP}`]: Object.fromEntries(order.filter((p) => per[p]).map((p) => [p, { verses: per[p].high + per[p].medium + per[p].low + per[p].reviewed, ...per[p] }])),
+    high: count('high'), medium: count('medium'), low: count('low'), reviewed: count('reviewed'), ambuda: count('ambuda'), unmatched: count('unmatched'),
+    [`by_${GROUP}`]: Object.fromEntries(order.filter((p) => per[p]).map((p) => [p, { verses: per[p].high + per[p].medium + per[p].low + per[p].reviewed + per[p].ambuda, ...per[p] }])),
   };
   fs.mkdirSync(OUT_DIR, { recursive: true });
   fs.writeFileSync(path.join(OUT_DIR, 'selection.json'), JSON.stringify({

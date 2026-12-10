@@ -35,7 +35,9 @@ import { matchCondensed } from './lib/condensed-match';
 
 const ROOT = process.cwd();
 const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/texts.json'), 'utf-8'));
-const OUT_DIR = path.join(ROOT, 'content/texts/mahabharata-condensed');
+const argOf = (k: string) => { const i = process.argv.indexOf(k); return i >= 0 ? process.argv[i + 1] : undefined; };
+// --ocr <file>: another copy of the book (Ambuda's proofed text); --out <dir>: write there
+const OUT_DIR = argOf('--out') ?? path.join(ROOT, 'content/texts/mahabharata-condensed');
 const JOIN = process.argv.includes('--join');
 const sampleN = Number(process.argv[process.argv.indexOf('--sample') + 1]) || 0;
 
@@ -46,7 +48,7 @@ function source(s: { file: string; sha256: string }): string {
   if (sha !== s.sha256) console.warn(`  ! ${s.file}: sha256 differs from the pin — results may not reproduce`);
   return buf.toString('utf-8');
 }
-const ocrText = source(manifest.ocr.find((o: { id: string }) => o.id === 'mahabharata-condensed'));
+const ocrText = argOf('--ocr') ? fs.readFileSync(argOf('--ocr')!, 'utf-8') : source(manifest.ocr.find((o: { id: string }) => o.id === 'mahabharata-condensed'));
 const xml = source(manifest.texts.find((t: { slug: string }) => t.slug === 'sa_mahAbhArata-kumbhakonam-sarit'));
 
 // ── the edition, as lines in order (SARIT's own TEI, read as before) ───────
