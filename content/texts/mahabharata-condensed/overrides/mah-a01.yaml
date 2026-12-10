@@ -75,10 +75,10 @@
   महर्षिरभिवाद्य:
     split:
       - { form: महर्षिः, lemma: महर्षि, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "the great seer" }
-      - { form: अभिवाद्य, lemma: अभिवद्, a: अव्यय ल्यप्, gloss: "having saluted" }
+      - { form: अभिवाद्य, lemma: अभिवद्, a: अव्यय ल्यप् णिच्, gloss: "having saluted" }
   मातरं:
     fix:
-      1: { gloss: "mother" }
+      1: { a: द्वितीया एकवचन स्त्रीलिङ्ग, gloss: "mother" }
   पूर्वजः:
     fix:
       1: { gloss: "the firstborn" }
@@ -101,6 +101,10 @@
   बाल:
     fix:
       1: { gloss: "still a child" }
+  यशस्विनः:
+    fix:
+      1: { a: षष्ठी एकवचन पुंलिङ्ग, gloss: "illustrious" }
+    note: "Genitive singular with मनुजेन्द्रस्य, the illustrious king; not a nominative plural."
   भीष्मेण:
     fix:
       1: { gloss: "by Bhīṣma" }
@@ -114,7 +118,7 @@
       1: { gloss: "Vidura" }
   कृतः:
     fix:
-      1: { gloss: "made, appointed" }
+      1: { lemma: कृ, a: प्रथमा एकवचन पुंलिङ्ग क्त, gloss: "made, appointed" }
 
 'adi-1-200-55':
   अवतीर्णा:
@@ -125,7 +129,7 @@
       1: { gloss: "then" }
   रङ्गं:
     fix:
-      1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "the arena" }
+      1: { a: द्वितीया एकवचन पुंलिङ्ग, gloss: "the arena" }
   द्रौपदी:
     fix:
       1: { gloss: "Draupadī" }
@@ -197,8 +201,9 @@
       - { form: अपि, lemma: अपि, a: अव्यय, gloss: "even" }
   हसतीव:
     split:
-      - { form: हसती, lemma: हस्, a: प्रथमा एकवचन स्त्रीलिङ्ग शतृ, gloss: "laughing" }
+      - { form: हसति, lemma: हस्, a: लट् प्रथमपुरुष एकवचन परस्मैपद, gloss: "laughs" }
       - { form: इव, lemma: इव, a: अव्यय, gloss: "as if" }
+    note: "हसति इव, the finite verb of कन्या: 'the maiden, even without a laugh, as if laughs'."
   कन्या:
     fix:
       1: { gloss: "the maiden" }
@@ -302,8 +307,9 @@
       - { form: अच्युत, lemma: अच्युत, a: सम्बोधन एकवचन पुंलिङ्ग, gloss: "O unfallen (Viṣṇu)" }
   देवदेवोसि:
     split:
-      - { form: देवदेव, lemma: देवदेव, a: सम्बोधन एकवचन पुंलिङ्ग, gloss: "god of gods" }
+      - { form: देवदेवः, lemma: देवदेव, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "the god of gods" }
       - { form: असि, lemma: अस्, a: लट् मध्यमपुरुष एकवचन परस्मैपद, gloss: "you are" }
+    note: "देवदेवः असि, a predicate nominative with असि (the print drops the avagraha of देवदेवोऽसि)."
   देवानामिति:
     split:
       - { form: देवानाम्, lemma: देव, a: षष्ठी बहुवचन पुंलिङ्ग, gloss: "of the gods" }
@@ -327,6 +333,10 @@
   मनसा:
     fix:
       1: { gloss: "in his mind" }
+  यतः:
+    fix:
+      1: { form: यतः, lemma: यम्, a: प्रथमा एकवचन पुंलिङ्ग क्त, gloss: "restrained, controlled" }
+    note: "मनसा यतः, 'controlled in mind', the participle of यम्; not the adverb यतः 'whence'."
   धारयामास:
     split:
       - { form: धारयामास, lemma: धृ, a: लिट् प्रथमपुरुष एकवचन परस्मैपद णिच्, gloss: "held, kept in mind" }
@@ -365,7 +375,7 @@
   प्रयतध्वमतन्द्रिताः:
     fix:
       1: { gloss: "strive" }
-      2: { gloss: "untiring" }
+      2: { a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "untiring" }
 
 'vana-3-314-31':
   मा:
@@ -442,7 +452,7 @@
       2: { gloss: "impregnable" }
   कल्पितं:
     fix:
-      1: { gloss: "arranged" }
+      1: { lemma: कॢप्, a: द्वितीया एकवचन पुंलिङ्ग क्त णिच्, gloss: "arranged" }
   प्रेक्ष्य:
     split:
       - { form: प्रेक्ष्य, lemma: प्रेक्ष्, a: अव्यय ल्यप्, gloss: "having looked at" }
@@ -509,7 +519,7 @@
     split:
       - { form: सुभद्राम्, lemma: सुभद्रा, a: द्वितीया एकवचन स्त्रीलिङ्ग, gloss: "Subhadrā" }
       - { form: आत्मज, lemma: आत्मज, member: true, gloss: "with her son" }
-      - { form: युताम्, lemma: युत, a: द्वितीया एकवचन स्त्रीलिङ्ग, gloss: "accompanied" }
+      - { form: युताम्, lemma: यु, a: द्वितीया एकवचन स्त्रीलिङ्ग क्त, gloss: "accompanied" }
       - { form: उत्तराम्, lemma: उत्तरा, a: द्वितीया एकवचन स्त्रीलिङ्ग, gloss: "Uttarā" }
   स्पृश्य:
     fix:
@@ -524,7 +534,7 @@
   वेश्मनस्तस्मादारुरोह:
     split:
       - { form: वेश्मनः, lemma: वेश्मन्, a: पञ्चमी एकवचन नपुंसकलिङ्ग, gloss: "from the house" }
-      - { form: तस्मात्, lemma: तद्, a: पञ्चमी एकवचन नपुंसकलिङ्ग, gloss: "from there" }
+      - { form: तस्मात्, lemma: तद्, a: पञ्चमी एकवचन नपुंसकलिङ्ग, gloss: "that (house)" }
       - { form: आरुरोह, lemma: आरुह्, a: लिट् प्रथमपुरुष एकवचन परस्मैपद, gloss: "mounted" }
   तदा:
     fix:
