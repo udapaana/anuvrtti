@@ -24,10 +24,9 @@
     fix:
       1: { gloss: "grateful" }
   सत्यवाक्यो:
-    fix:
-      1: { a: प्रथमा एकवचन पुंलिङ्ग, gloss: "true in speech" }
-      2: { gloss: "who" }
-    note: "सत्यवाक् agrees with the masculine कः, not the feminine vidyut gave."
+    split:
+      - { form: सत्यवाक्यः, lemma: सत्यवाक्य, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "truthful in speech" }
+    note: "One word, सत्यवाक्यः 'whose speech is true', closing the list of epithets; there is no relative यः here."
   दृढव्रतः:
     fix:
       1: { gloss: "firm in vow" }
@@ -70,8 +69,8 @@
       1: { gloss: "out of compassion" }
   निशाम्य:
     fix:
-      1: { form: निशम्य, lemma: निशम्, a: अव्यय ल्यप्, gloss: "having seen, having heard" }
-    note: "The absolutive of नि-शम् 'to perceive' is निशम्य; the print has निशाम्य."
+      1: { form: निशाम्य, lemma: निशम्, a: अव्यय ल्यप् णिच्, gloss: "having seen" }
+    note: "निशाम्य is right as printed: the ल्यप् of the causative निशामयति 'to perceive, see' (नि-शम्), common in the epic."
   रुदतीं:
     fix:
       1: { gloss: "weeping" }
@@ -116,6 +115,12 @@
       1: { gloss: "uttered" }
 
 '1.2.22':
+  चतुर्मुखो:
+    fix:
+      1: { gloss: "four-faced" }
+  महातेजा:
+    fix:
+      1: { gloss: "of great splendour" }
   आजगाम:
     fix:
       1: { gloss: "came" }
@@ -154,7 +159,7 @@
   ब्रह्मन्प्रवृत्तेयं:
     split:
       - { form: ब्रह्मन्, lemma: ब्रह्मन्, a: सम्बोधन एकवचन पुंलिङ्ग, gloss: "O sage" }
-      - { form: प्रवृत्ता, lemma: प्रवृत्त, a: प्रथमा एकवचन स्त्रीलिङ्ग क्त, gloss: "has issued forth" }
+      - { form: प्रवृत्ता, lemma: प्रवृत्, a: प्रथमा एकवचन स्त्रीलिङ्ग क्त, gloss: "has issued forth" }
       - { form: इयम्, lemma: इदम्, a: प्रथमा एकवचन स्त्रीलिङ्ग, gloss: "this" }
   सरस्वती:
     fix:
@@ -229,7 +234,7 @@
       1: { gloss: "indeed" }
   सुखम्:
     fix:
-      1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "happiness" }
+      1: { a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "happiness" }
   तदर्थं:
     split:
       - { form: तद्, lemma: तद्, member: true, gloss: "that" }
@@ -248,10 +253,10 @@
   सरय्वाश्चोत्तरे:
     fix:
       1: { gloss: "of the Sarayū" }
-      3: { lemma: उत्तर, a: सप्तमी एकवचन पुंलिङ्ग, gloss: "northern" }
+      3: { lemma: उत्तर, a: सप्तमी एकवचन नपुंसकलिङ्ग, gloss: "northern" }
   तीरे:
     fix:
-      1: { gloss: "on the bank" }
+      1: { a: सप्तमी एकवचन नपुंसकलिङ्ग, gloss: "on the bank" }
   यज्ञभूमिर्विधीयताम्:
     split:
       - { form: यज्ञभूमिः, lemma: यज्ञभूमि, a: प्रथमा एकवचन स्त्रीलिङ्ग, gloss: "the sacrificial ground" }
@@ -311,8 +316,8 @@
       2: { gloss: "self-possessed" }
   रोचयामास:
     fix:
-      1: { lemma: रुच्, gloss: "won over, pleased" }
-    note: "A causative of रुच् 'to please'; the lemma रोचि is 'light'."
+      1: { lemma: रुच्, a: लिट् प्रथमपुरुष एकवचन परस्मैपद णिच्, gloss: "chose (as his father)" }
+    note: "The causative of रुच्, 'made pleasing to himself', i.e. chose: Viṣṇu chose King Daśaratha as his father. The periphrastic आम् with आस is परस्मैपद."
   दशरथं:
     fix:
       1: { gloss: "Daśaratha" }
@@ -399,7 +404,8 @@
       1: { gloss: "O descendant of Raghu" }
   भद्रं:
     fix:
-      1: { gloss: "well-being" }
+      1: { a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "well-being" }
+    note: "भद्रं ते 'may it be well with you': the noun भद्रम् in the nominative, अस्तु understood."
   ते:
     fix:
       1: { lemma: युष्मद्, a: षष्ठी एकवचन, gloss: "for you" }
@@ -411,10 +417,10 @@
       1: { gloss: "in grief" }
   मनः:
     fix:
-      1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "mind" }
+      1: { lemma: मनस्, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "mind" }
   कृथाः:
     split:
-      - { form: कृथाः, lemma: कृ, a: लुङ् मध्यमपुरुष एकवचन परस्मैपद, gloss: "make" }
+      - { form: कृथाः, lemma: कृ, a: लुङ् मध्यमपुरुष एकवचन आत्मनेपद, gloss: "make" }
     note: "With मा, the aorist is a prohibition: 'do not make (your mind grieve)'."
 
 '1.20.1':
@@ -439,10 +445,12 @@
       1: { gloss: "Kauśika, Viśvāmitra" }
   वाक्यं:
     fix:
-      1: { gloss: "reply" }
+      1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "reply" }
   प्रत्युवच:
     fix:
-      1: { gloss: "replied" }
+      1: { form: प्रत्युवाच, lemma: प्रतिवच्, a: लिट् प्रथमपुरुष एकवचन परस्मैपद, gloss: "replied" }
+    note: "The print drops a vowel: the subject is कौशिकः, so the third-person प्रत्युवाच, which the metre also needs; उवच is first person."
+
   महीपतिम्:
     fix:
       1: { gloss: "the king" }
@@ -531,14 +539,14 @@
 '1.66.17':
   आरोपयित्वा:
     split:
-      - { form: आरोपयित्वा, lemma: आरुह्, a: अव्यय क्त्वा, gloss: "having strung" }
+      - { form: आरोपयित्वा, lemma: आरुह्, a: अव्यय क्त्वा णिच्, gloss: "having strung" }
     note: "The causative of आ-रुह् 'to mount': आरोपयित्वा, 'having caused to mount', i.e. strung (the bow)."
   मौर्वीं:
     fix:
       1: { gloss: "the bowstring" }
   पूरयामास:
     fix:
-      1: { a: लिट् प्रथमपुरुष एकवचन उभयपद णिच्, gloss: "drew to its full length" }
+      1: { a: लिट् प्रथमपुरुष एकवचन परस्मैपद णिच्, gloss: "drew to its full length" }
   तद्बभञ्ज:
     fix:
       1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "it" }
@@ -610,7 +618,7 @@
       - { form: आगच्छ, lemma: आगम्, a: लोट् मध्यमपुरुष एकवचन परस्मैपद, gloss: "come" }
   भद्रं:
     fix:
-      1: { gloss: "good fortune" }
+      1: { a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "good fortune" }
   ते:
     fix:
       1: { lemma: युष्मद्, a: षष्ठी एकवचन, gloss: "to you" }
@@ -636,6 +644,12 @@
       1: { gloss: "delay" }
 
 '1.73.1':
+  तौ:
+    fix:
+      1: { a: द्वितीया द्विवचन पुंलिङ्ग, gloss: "those two" }
+  आपृच्छ्य:
+    fix:
+      1: { gloss: "having taken leave of" }
   रात्र्यां:
     fix:
       1: { gloss: "night" }
@@ -673,10 +687,10 @@
       1: { gloss: "fire" }
   वसिष्ठप्रमुखा:
     fix:
-      1: { a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "headed by Vasiṣṭha" }
+      1: { form: वसिष्ठप्रमुखाः, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "headed by Vasiṣṭha" }
   विप्रा:
     fix:
-      1: { lemma: विप्र, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "brahmins" }
+      1: { form: विप्राः, lemma: विप्र, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "brahmins" }
   जपहोमपरायणाः:
     split:
       - { form: जप, lemma: जप, member: true, gloss: "muttering" }
@@ -684,7 +698,7 @@
       - { form: परायणाः, lemma: परायण, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "intent upon" }
   संगता:
     fix:
-      1: { a: प्रथमा बहुवचन पुंलिङ्ग क्त, gloss: "assembled" }
+      1: { form: संगताः, a: प्रथमा बहुवचन पुंलिङ्ग क्त, gloss: "assembled" }
   मुनयः:
     fix:
       1: { gloss: "sages" }

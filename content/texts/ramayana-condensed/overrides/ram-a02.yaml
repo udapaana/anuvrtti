@@ -4,19 +4,21 @@
 '1.74.3':
   तदिदं:
     split:
-      - { form: तत्, lemma: तद्, a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "that" }
-      - { form: इदम्, lemma: इदम्, a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "this" }
+      - { form: तत्, lemma: तद्, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "that" }
+      - { form: इदम्, lemma: इदम्, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "this" }
+    note: "The bow is the object of पूरयस्व, so it and all its adjectives are accusative (neuter, the same form as the nominative)."
+
   घोरसंकाशं:
     split:
       - { form: घोर, lemma: घोर, member: true, gloss: "terrible" }
-      - { form: संकाशम्, lemma: संकाश, a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "resembling, looking like" }
+      - { form: संकाशम्, lemma: संकाश, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "resembling, looking like" }
   जामदग्न्यं:
     fix:
-      1: { a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "of Jamadagni's son (Paraśurāma)" }
+      1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "of Jamadagni's son (Paraśurāma)" }
   महद्धनुः:
     fix:
-      1: { lemma: महत्, a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "great" }
-      2: { a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "bow" }
+      1: { lemma: महत्, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "great" }
+      2: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "bow" }
   पूरयस्व:
     fix:
       1: { a: लोट् मध्यमपुरुष एकवचन आत्मनेपद णिच्, gloss: "draw, fill (the bow)" }
@@ -108,11 +110,13 @@
     split:
       - { form: तेषाम्, lemma: तद्, a: षष्ठी बहुवचन पुंलिङ्ग, gloss: "their" }
       - { form: अञ्जलि, lemma: अञ्जलि, member: true, gloss: "joined palms" }
-      - { form: पद्मानि, lemma: पद्म, a: प्रथमा बहुवचन नपुंसकलिङ्ग, gloss: "lotuses" }
+      - { form: पद्मानि, lemma: पद्म, a: द्वितीया बहुवचन नपुंसकलिङ्ग, gloss: "lotuses" }
     note: "The print has ज्ञ where the word is अञ्जलि (ञ्ज): a slip of the edition. The compound अञ्जलि-पद्म is 'their cupped palms, like lotuses'."
   प्रगृहीतानि:
     fix:
-      1: { gloss: "held out, extended" }
+      1: { a: द्वितीया बहुवचन नपुंसकलिङ्ग क्त, gloss: "held out, extended" }
+    note: "With अञ्जलिपद्मानि, the object of प्रतिगृह्य: accusative."
+
   सर्वशः:
     fix:
       1: { gloss: "all together, every one" }
@@ -324,7 +328,7 @@
       1: { gloss: "somewhat, a little" }
   चित्प्रसार्याञ्जलिमब्रवीत्:
     fix:
-      1: { gloss: "(indefinite particle)" }
+      1: { lemma: चित्, a: अव्यय, gloss: "(indefinite particle: किं चित् 'a little')" }
       2: { a: अव्यय ल्यप् णिच्, gloss: "having spread out" }
       3: { gloss: "joined palms" }
       4: { gloss: "said" }
@@ -338,8 +342,10 @@
       1: { gloss: "out of reverence" }
   तदानतः:
     fix:
-      1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "to that (her)" }
+      1: { form: तदा, lemma: तदा, a: अव्यय, gloss: "then" }
       2: { gloss: "bowed low" }
+    note: "तदा आनतः 'then, bowing low': a pronoun तत् has nothing to refer to here."
+
 
 '2.18.16':
   एतत्तु:
@@ -401,7 +407,7 @@
       1: { gloss: "Death (Yama)" }
   सौमित्रे:
     fix:
-      1: { a: सम्बोधन एकवचन पुंलिङ्ग, gloss: "O Lakṣmaṇa" }
+      1: { lemma: सौमित्रि, a: सम्बोधन एकवचन पुंलिङ्ग, gloss: "O Lakṣmaṇa (son of Sumitrā)" }
   द्रष्टव्यो:
     fix:
       1: { gloss: "must be regarded" }
@@ -427,7 +433,7 @@
       3: { gloss: "by fate" }
   सौमित्रे:
     fix:
-      1: { a: सम्बोधन एकवचन पुंलिङ्ग, gloss: "O Lakṣmaṇa" }
+      1: { lemma: सौमित्रि, a: सम्बोधन एकवचन पुंलिङ्ग, gloss: "O Lakṣmaṇa (son of Sumitrā)" }
   योद्धुमुत्सहते:
     fix:
       2: { gloss: "dares" }
@@ -454,9 +460,10 @@
       2: { gloss: "attentive, intent" }
   पितुर्निर्देशपालने:
     split:
-      - { form: पितृ, lemma: पितृ, member: true, gloss: "father's" }
+      - { form: पितुः, lemma: पितृ, a: षष्ठी एकवचन पुंलिङ्ग, gloss: "of his father" }
       - { form: निर्देश, lemma: निर्देश, member: true, gloss: "command" }
       - { form: पालने, lemma: पालन, a: सप्तमी एकवचन नपुंसकलिङ्ग, gloss: "in keeping" }
+    note: "पितुः is a word of its own, the genitive (पितुर् before न), governing the compound निर्देशपालने 'in keeping the command'; a compound would have पितृ-."
   कौसल्या:
     fix:
       1: { gloss: "Kausalyā" }
@@ -538,6 +545,9 @@
       1: { gloss: "in the Veda" }
 
 '2.22.13':
+  मङ्गलम्:
+    fix:
+      1: { a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "blessing, welfare" }
   यन्मङ्गलं:
     split:
       - { form: यत्, lemma: यद्, a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "which" }
@@ -569,7 +579,7 @@
       1: { gloss: "devoted, loyal" }
   दीनां:
     fix:
-      1: { gloss: "wretched, afflicted" }
+      1: { lemma: दीन, gloss: "wretched, afflicted" }
   समां:
     fix:
       1: { form: समाम्, lemma: सम, a: द्वितीया एकवचन स्त्रीलिङ्ग, gloss: "equal" }

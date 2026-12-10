@@ -21,13 +21,14 @@
       1: { gloss: "told, reported" }
   वीरौ:
     fix:
-      1: { gloss: "the two heroes" }
+      1: { a: द्वितीया द्विवचन पुंलिङ्ग, gloss: "the two heroes" }
+    note: "वीरौ राघवौ is what Hanumān reported, the object of आचचक्षे: 'he told the monkey-king of the two heroes, the Rāghavas'."
   कपिराजाय:
     split:
       - { form: कपिराजाय, lemma: कपिराज, a: चतुर्थी एकवचन पुंलिङ्ग, gloss: "to the monkey-king" }
   राघवौ:
     fix:
-      1: { gloss: "the two Raghu-princes" }
+      1: { a: द्वितीया द्विवचन पुंलिङ्ग, gloss: "the two Raghu-princes" }
 
 '4.6.4':
   भार्यावियोगजं:
@@ -75,7 +76,7 @@
       - { form: अभवत्, lemma: भू, a: लङ् प्रथमपुरुष एकवचन परस्मैपद, gloss: "was" }
       - { form: बाष्प, lemma: बाष्प, member: true, gloss: "with tears" }
       - { form: संरुद्धः, lemma: संरुध्, a: प्रथमा एकवचन पुंलिङ्ग क्त, gloss: "choked" }
-    note: "A compound: 'was choked with tears', said of the moon."
+    note: "बाष्पसंरुद्धः is the compound, 'choked with tears', said of Rāma; he is compared to the moon veiled by mist (नीहारेणेव चन्द्रमाः)."
   नीहारेणेव:
     fix:
       1: { gloss: "by a mist" }
@@ -84,6 +85,9 @@
       1: { gloss: "the moon" }
 
 '4.6.18':
+  पश्य:
+    fix:
+      1: { gloss: "see" }
   लक्ष्मण:
     fix:
       1: { gloss: "Lakṣmaṇa" }
@@ -92,7 +96,12 @@
       1: { gloss: "by Vaidehī" }
   संत्यक्तं:
     fix:
-      1: { a: प्रथमा एकवचन नपुंसकलिङ्ग क्त, gloss: "dropped, left behind" }
+      1: { a: द्वितीया एकवचन नपुंसकलिङ्ग क्त, gloss: "dropped, left behind" }
+    note: "संत्यक्तम्, उत्तरीयम् इदम् and भूषणानि are all objects of पश्य: 'see this upper garment, dropped by Vaidehī…, and the ornaments'."
+  उत्तरीयमिदं:
+    fix:
+      1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "upper garment, shawl" }
+      2: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "this" }
   ह्रियमाणया:
     fix:
       1: { gloss: "being carried off" }
@@ -102,13 +111,13 @@
   शरीराद्भूषणानि:
     fix:
       1: { gloss: "from the body" }
-      2: { lemma: भूषण, a: प्रथमा बहुवचन नपुंसकलिङ्ग, gloss: "ornaments" }
+      2: { lemma: भूषण, a: द्वितीया बहुवचन नपुंसकलिङ्ग, gloss: "ornaments" }
 
 '4.14.7':
   एवमुक्तस्तु:
     fix:
       1: { gloss: "thus" }
-      2: { gloss: "addressed" }
+      2: { lemma: वच्, a: प्रथमा एकवचन पुंलिङ्ग क्त, gloss: "addressed" }
       3: { gloss: "then" }
   सुग्रीवेण:
     fix:
@@ -176,7 +185,7 @@
       1: { gloss: "Sugrīva" }
   हेमपिङ्गलः:
     split:
-      - { form: हेम, lemma: हेम, member: true, gloss: "golden" }
+      - { form: हेम, lemma: हेमन्, member: true, gloss: "golden" }
       - { form: पिङ्गलः, lemma: पिङ्गल, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "tawny" }
   ननर्द:
     fix:
@@ -192,6 +201,9 @@
       - { form: अम्बरम्, lemma: अम्बर, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "the sky" }
 
 '4.16.13':
+  ददर्श:
+    fix:
+      1: { gloss: "saw" }
   ततः:
     fix:
       1: { gloss: "then" }
@@ -201,7 +213,7 @@
       2: { gloss: "Sugrīva" }
   हेमपिङ्गलम्:
     split:
-      - { form: हेम, lemma: हेम, member: true, gloss: "golden" }
+      - { form: हेम, lemma: हेमन्, member: true, gloss: "golden" }
       - { form: पिङ्गलम्, lemma: पिङ्गल, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "tawny" }
   सुसंवीतमवष्टब्धं:
     split:
@@ -311,6 +323,9 @@
     fix:
       1: { gloss: "of various kinds" }
       2: { gloss: "men" }
+  गृह्णन्ति:
+    fix:
+      1: { gloss: "catch" }
   प्रतिच्छन्नाश्च:
     split:
       - { form: प्रतिच्छन्नाः, lemma: प्रतिच्छद्, a: प्रथमा बहुवचन पुंलिङ्ग क्त, gloss: "concealed" }
@@ -353,6 +368,9 @@
       - { form: बाष्प, lemma: बाष्प, member: true, gloss: "tears" }
       - { form: पूर्ण, lemma: पूर्ण, member: true, gloss: "filled" }
       - { form: मुखम्, lemma: मुख, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "face" }
+  पश्य:
+    fix:
+      1: { gloss: "see" }
   भूमौ:
     fix:
       1: { gloss: "on the ground" }
@@ -401,7 +419,8 @@
       1: { gloss: "of Rāma" }
   ते:
     fix:
-      1: { lemma: युष्मद्, a: षष्ठी एकवचन, gloss: "your" }
+      1: { lemma: युष्मद्, a: षष्ठी एकवचन, gloss: "by you" }
+    note: "The genitive of the agent with the gerundive कर्तव्यम्: 'Rāghava's task is to be done by you'."
   कार्यं:
     fix:
       1: { gloss: "duty" }
@@ -461,9 +480,11 @@
   प्राप्तकालं:
     split:
       - { form: प्राप्त, lemma: प्राप्, member: true, gloss: "arrived" }
-      - { form: कालम्, lemma: काल, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "time" }
+      - { form: कालम्, lemma: काल, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "whose time has come" }
+    note: "A बहुव्रीहि, 'timely', agreeing with यत्: 'what you think timely'."
   तदुच्यताम्:
     fix:
+      1: { a: प्रथमा एकवचन नपुंसकलिङ्ग }
       2: { gloss: "let it be told" }
   तत्सैन्यं:
     fix:
@@ -503,7 +524,7 @@
       1: { gloss: "of Rāma" }
   करिष्ये:
     fix:
-      1: { gloss: "I will render" }
+      1: { a: लृट् उत्तमपुरुष एकवचन आत्मनेपद, gloss: "I will render" }
   साह्यमुत्तमम्:
     fix:
       1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "help" }
@@ -652,7 +673,10 @@
       1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "glory" }
   मे:
     fix:
-      1: { gloss: "my" }
+      1: { a: षष्ठी एकवचन, gloss: "my" }
+  करिष्यसि:
+    fix:
+      1: { gloss: "will you do" }
   रामेण:
     fix:
       1: { gloss: "with Rāma" }
@@ -706,6 +730,9 @@
   विक्रान्तः:
     fix:
       1: { lemma: विक्रम्, a: प्रथमा एकवचन पुंलिङ्ग क्त, gloss: "valiant" }
+  सर्वं:
+    fix:
+      1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "all, everything" }
   शुश्राव:
     fix:
       1: { gloss: "heard" }
@@ -718,4 +745,5 @@
       2: { gloss: "of Trijaṭā" }
   तर्जनम्:
     fix:
-      1: { gloss: "threats" }
+      1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "threats" }
+    note: "तर्जनम् is what Hanumān heard, the object of शुश्राव."

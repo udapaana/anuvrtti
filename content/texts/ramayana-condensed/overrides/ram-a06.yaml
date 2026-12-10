@@ -12,7 +12,7 @@
     split:
       - { form: राम, lemma: राम, member: true, gloss: "Rāma's" }
       - { form: कीर्तन, lemma: कीर्तन, member: true, gloss: "praise" }
-      - { form: हर्षिता, lemma: हृष्, a: प्रथमा एकवचन स्त्रीलिङ्ग क्त, gloss: "delighted" }
+      - { form: हर्षिता, lemma: हर्षि, a: प्रथमा एकवचन स्त्रीलिङ्ग क्त णिच्, gloss: "delighted" }
     note: "A compound: 'delighted by the praise of Rāma', agreeing with सा."
   उवाच:
     fix:
@@ -62,7 +62,7 @@
     split:
       - { form: ततः, lemma: ततस्, a: अव्यय, gloss: "then" }
       - { form: त्वत्, lemma: युष्मद्, member: true, gloss: "your" }
-      - { form: नाशजम्, lemma: नाशज, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "born of the loss" }
+      - { form: नाशजम्, lemma: नाशज, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "born of the loss" }
     note: "Read as त्वत्-नाशज, 'born of your loss'. The reading is doubtful: the compound is kept as printed, and the sandhi त्वन्नाशजम् follows from त्वत् + नाशजम्."
   शोकं:
     fix:
@@ -125,13 +125,13 @@
   ततस्तद्धनुमान्वीरो:
     split:
       - { form: ततः, lemma: ततस्, a: अव्यय, gloss: "then" }
-      - { form: तत्, lemma: तत्, a: अव्यय, gloss: "so" }
+      - { form: तत्, lemma: तद्, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "that" }
       - { form: हनुमान्, lemma: हनुमत्, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Hanumān" }
       - { form: वीरः, lemma: वीर, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "the hero" }
   प्रमदावनम्:
     split:
       - { form: प्रमदा, lemma: प्रमदा, member: true, gloss: "pleasure" }
-      - { form: अवनम्, lemma: अवन, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "grove" }
+      - { form: वनम्, lemma: वन, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "grove" }
   मत्तद्विजसमाघुष्टं:
     split:
       - { form: मत्त, lemma: मत्त, member: true, gloss: "intoxicated" }
@@ -212,10 +212,10 @@
       1: { gloss: "the grove" }
   तावत्प्रमथितं:
     fix:
-      2: { a: द्वितीया एकवचन नपुंसकलिङ्ग क्त, gloss: "stirred up, ravaged" }
+      2: { a: प्रथमा एकवचन नपुंसकलिङ्ग क्त, gloss: "ravaged" }
   प्रकृष्टा:
     fix:
-      1: { gloss: "dragged away" }
+      1: { gloss: "the foremost" }
   राक्षसा:
     fix:
       1: { gloss: "the Rākṣasas" }
@@ -436,7 +436,7 @@
       1: { gloss: "you there" }
   भ्रातासि:
     fix:
-      2: { lemma: अस्, a: लट् मध्यमपुरुष एकवचन परस्मैपद, gloss: "are" }
+      2: { form: असि, lemma: अस्, a: लट् मध्यमपुरुष एकवचन परस्मैपद, gloss: "are" }
   मे:
     fix:
       1: { a: षष्ठी एकवचन, gloss: "my" }
@@ -475,10 +475,10 @@
       1: { a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "speaking pleasantly" }
   अप्रियस्य:
     fix:
-      1: { gloss: "unpleasant" }
+      1: { a: षष्ठी एकवचन नपुंसकलिङ्ग, gloss: "of what is unpleasant" }
   पथ्यस्य:
     fix:
-      1: { gloss: "wholesome" }
+      1: { a: षष्ठी एकवचन नपुंसकलिङ्ग, gloss: "(yet) wholesome" }
   श्रोता:
     fix:
       1: { gloss: "hearer" }
@@ -527,7 +527,7 @@
       1: { a: अव्यय, gloss: "properly" }
   निर्यात्यतां:
     split:
-      - { form: निर्यात्यताम्, lemma: निर्या, a: लोट् प्रथमपुरुष एकवचन कर्मणि णिच्, gloss: "let her be sent back" }
+      - { form: निर्यात्यताम्, lemma: निर्यत्, a: लोट् प्रथमपुरुष एकवचन कर्मणि णिच्, gloss: "let her be sent back" }
   सीता:
     fix:
       1: { gloss: "Sītā" }
@@ -554,8 +554,8 @@
     fix:
       1: { gloss: "indeed" }
   प्रत्यभाषत:
-    fix:
-      2: { lemma: प्रतिभाष्, gloss: "replied" }
+    split:
+      - { form: प्रत्यभाषत, lemma: प्रतिभाष्, a: लङ् प्रथमपुरुष एकवचन आत्मनेपद, gloss: "replied" }
   दुर्धर्षः:
     fix:
       1: { gloss: "unassailable, invincible" }
@@ -576,26 +576,26 @@
       1: { form: मया, lemma: अस्मद्, a: तृतीया एकवचन, gloss: "by me" }
   धनानि:
     fix:
-      1: { gloss: "wealth" }
+      1: { a: प्रथमा बहुवचन नपुंसकलिङ्ग, gloss: "wealth" }
   मित्राणि:
     split:
-      - { form: मित्राणि, lemma: मित्र, a: द्वितीया बहुवचन नपुंसकलिङ्ग, gloss: "friends" }
+      - { form: मित्राणि, lemma: मित्र, a: प्रथमा बहुवचन नपुंसकलिङ्ग, gloss: "friends" }
   भवद्गतं:
     split:
       - { form: भवत्, lemma: भवत्, member: true, gloss: "your" }
-      - { form: गतम्, lemma: गम्, a: द्वितीया एकवचन नपुंसकलिङ्ग क्त, gloss: "given over" }
+      - { form: गतम्, lemma: गम्, a: प्रथमा एकवचन नपुंसकलिङ्ग क्त, gloss: "given over" }
   मे:
     fix:
       1: { a: षष्ठी एकवचन, gloss: "my" }
   राज्यं:
     fix:
-      1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "kingdom" }
+      1: { a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "kingdom" }
   जीवितं:
     fix:
-      1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "life" }
+      1: { a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "life" }
   सुखानि:
     split:
-      - { form: सुखानि, lemma: सुख, a: द्वितीया बहुवचन नपुंसकलिङ्ग, gloss: "comforts" }
+      - { form: सुखानि, lemma: सुख, a: प्रथमा बहुवचन नपुंसकलिङ्ग, gloss: "comforts" }
 
 '6.13.7':
   ब्रुवाणं:
@@ -607,7 +607,7 @@
       - { form: तु, lemma: तु, a: अव्यय, gloss: "but" }
   परिष्वज्य:
     fix:
-      1: { a: अव्यय ल्यप्, gloss: "having embraced" }
+      1: { lemma: परिष्वञ्ज्, a: अव्यय ल्यप्, gloss: "having embraced" }
   विभीषणम्:
     fix:
       1: { a: द्वितीया एकवचन पुंलिङ्ग, gloss: "Vibhīṣaṇa" }
@@ -621,7 +621,7 @@
   समुद्राज्जलमानय:
     fix:
       1: { gloss: "from the ocean" }
-      2: { gloss: "water" }
+      2: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "water" }
       3: { gloss: "bring" }
 
 '6.15.8':
@@ -656,7 +656,7 @@
       1: { lemma: तॄ, a: प्रथमा एकवचन स्त्रीलिङ्ग क्त, gloss: "crossed" }
   नल:
     fix:
-      1: { lemma: नल, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Nala" }
+      1: { form: नल, lemma: नल, member: true, gloss: "Nala's" }
     note: "The book prints नल and सेतुना apart; read as the compound नलसेतु, 'Nala's bridge', with नल its first member."
   सेतुना:
     fix:

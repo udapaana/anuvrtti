@@ -13,7 +13,7 @@
       - { form: उपशोभिता, lemma: उपशुभ्, a: प्रथमा एकवचन स्त्रीलिङ्ग क्त, gloss: "adorned" }
   नातिदूरे:
     fix:
-      2: { a: सप्तमी एकवचन नपुंसकलिङ्ग, gloss: "not too far" }
+      2: { a: सप्तमी एकवचन नपुंसकलिङ्ग, gloss: "too far" }
     note: "A locative with स्थाने understood, 'at a place neither too far nor near'."
   न:
     fix:
@@ -220,8 +220,11 @@
   अवष्टब्धधनुं:
     split:
       - { form: अवष्टब्ध, lemma: अवष्टब्ध, member: true, gloss: "braced, drawn" }
-      - { form: धनुषम्, lemma: धनुष्, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "bow" }
-    note: "The print gives धनुं; the stem is धनुष् and, in a बहुव्रीहि agreeing with रामम्, its accusative is धनुषम्: 'Rāma, his bow braced'."
+      - { form: धनुम्, lemma: धनु, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "bow" }
+    note: "The epic's u-stem धनु 'bow' (beside धनुस्), closing a बहुव्रीहि that agrees with रामम्: 'Rāma, his bow braced'. The metre needs the four syllables अवष्टब्धधनुं, so it is not emended to धनुषम्."
+  रिपुघातिनम्:
+    fix:
+      1: { gloss: "slayer of foes" }
   रामं:
     fix:
       1: { gloss: "Rāma" }
@@ -283,7 +286,8 @@
     note: "The enclitic ते is the dative of युष्मद्, 'for you', not the pronoun तद्."
   युद्धं:
     fix:
-      1: { gloss: "battle" }
+      1: { a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "battle" }
+    note: "The subject of an unstated 'is', with क्षमम् its predicate: 'battle with him is not fitting for you'."
   क्षमम्:
     fix:
       1: { lemma: क्षम, a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "fitting, proper" }
@@ -304,15 +308,15 @@
       1: { gloss: "demon" }
   ते#2:
     fix:
-      1: { form: ते, lemma: युष्मद्, a: षष्ठी एकवचन, gloss: "your" }
-    note: "The enclitic ते is the genitive of युष्मद्, 'your', not the pronoun तद्."
+      1: { form: ते, lemma: युष्मद्, a: षष्ठी एकवचन, gloss: "by you" }
+    note: "The enclitic ते is the genitive of युष्मद्, not the pronoun तद्: the agent of the gerundive कार्या (षष्ठी with a कृत्य), 'no talk of Rāma is to be made by you'."
   रामकथा:
     split:
       - { form: राम, lemma: राम, member: true, gloss: "Rāma" }
       - { form: कथा, lemma: कथा, a: प्रथमा एकवचन स्त्रीलिङ्ग, gloss: "tale" }
   कार्या:
     fix:
-      1: { lemma: कृ, a: प्रथमा एकवचन स्त्रीलिङ्ग, gloss: "to be done, to be told" }
+      1: { form: कार्या, lemma: कृ, a: प्रथमा एकवचन स्त्रीलिङ्ग ण्यत्, gloss: "to be made, to be told" }
   द्रष्टुमिच्छसि:
     fix:
       2: { gloss: "you wish" }
@@ -376,10 +380,10 @@
   दीप्तमस्त्रब्रह्मविनिर्मितम्:
     split:
       - { form: दीप्तम्, lemma: दीप्त, a: द्वितीया एकवचन नपुंसकलिङ्ग क्त, gloss: "kindled, blazing" }
-      - { form: अस्त्र, lemma: अस्त्र, member: true, gloss: "missile" }
-      - { form: ब्रह्म, lemma: ब्रह्मन्, member: true, gloss: "sacred power" }
+      - { form: अस्त्रम्, lemma: अस्त्र, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "missile" }
+      - { form: ब्रह्म, lemma: ब्रह्मन्, member: true, gloss: "Brahmā" }
       - { form: विनिर्मितम्, lemma: विनिर्मा, a: द्वितीया एकवचन नपुंसकलिङ्ग क्त, gloss: "fashioned, made" }
-    note: "A brahma-weapon (ब्रह्मास्त्र) made by the sacred power: 'the blazing missile fashioned by Brahmā's power'."
+    note: "The print runs अस्त्र into the compound, but अस्त्र-ब्रह्म-विनिर्मित makes no sense: the line is दीप्तम् अस्त्रं ब्रह्मविनिर्मितम्, 'the blazing missile fashioned by Brahmā', अस्त्रम् the object of मुमोच."
 
 '3.43.1':
   आर्तस्वरं:
@@ -403,9 +407,12 @@
   सीता:
     fix:
       1: { gloss: "Sītā" }
+  गच्छ:
+    fix:
+      1: { gloss: "go" }
   जानीहि:
     fix:
-      1: { gloss: "go and see" }
+      1: { gloss: "find out (about)" }
   राघवम्:
     fix:
       1: { gloss: "Rāma" }
@@ -421,7 +428,7 @@
   क्षिप्रमन्तरमास्थितः:
     split:
       - { form: क्षिप्रम्, lemma: क्षिप्र, a: अव्यय, gloss: "quickly" }
-      - { form: अन्तरम्, lemma: अन्तर, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "the chance, the opening" }
+      - { form: अन्तरम्, lemma: अन्तर, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "the chance, the opening" }
       - { form: आस्थितः, lemma: आस्था, a: प्रथमा एकवचन पुंलिङ्ग क्त, gloss: "having seized" }
     note: "अन्तर here is 'opportunity' (the chance Rāma's absence gives), not 'interior' as MW's first sense has it."
   अभिचक्राम:
@@ -481,15 +488,16 @@
       1: { gloss: "O Jaṭāyu" }
   हरणं:
     fix:
-      1: { gloss: "the abduction, the carrying off" }
+      1: { a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "the abduction, the carrying off" }
+    note: "The subject of the gerundive आख्यातव्यम्, resumed by तत् सर्वम्: 'my abduction, all of it, is to be told'."
   लक्ष्मणाय:
     fix:
       1: { gloss: "to Lakṣmaṇa" }
   तत्सर्वमाख्यातव्यमशेषतः:
     split:
-      - { form: तत्, lemma: तद्, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "that" }
-      - { form: सर्वम्, lemma: सर्व, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "all" }
-      - { form: आख्यातव्यम्, lemma: आख्या, a: द्वितीया एकवचन नपुंसकलिङ्ग तव्य, gloss: "to be told" }
+      - { form: तत्, lemma: तद्, a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "that" }
+      - { form: सर्वम्, lemma: सर्व, a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "all" }
+      - { form: आख्यातव्यम्, lemma: आख्या, a: प्रथमा एकवचन नपुंसकलिङ्ग तव्य, gloss: "to be told" }
       - { form: अशेषतः, lemma: अशेषतस्, a: अव्यय, gloss: "in full, without omission" }
 
 '3.55.13':
@@ -545,10 +553,11 @@
       2: { gloss: "again" }
   अपि:
     fix:
-      1: { gloss: "even" }
+      1: { gloss: "(opens a question) is it that…?" }
   क्षेमं:
     fix:
-      1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "safety, welfare" }
+      1: { a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "safety, welfare" }
+    note: "अपि क्षेमं सीतायाः, 'is all well with Sītā?': क्षेमम् is the subject of an unstated 'is'."
   तु:
     fix:
       1: { gloss: "but" }
@@ -637,7 +646,7 @@
 '3.64.27':
   सौमित्रे:
     fix:
-      1: { lemma: सौमित्र, a: सम्बोधन एकवचन पुंलिङ्ग, gloss: "O Saumitri, Lakṣmaṇa" }
+      1: { lemma: सौमित्रि, a: सम्बोधन एकवचन पुंलिङ्ग, gloss: "O Saumitri, Lakṣmaṇa" }
   हर:
     fix:
       1: { lemma: हृ, a: लोट् मध्यमपुरुष एकवचन परस्मैपद, gloss: "bring" }
@@ -665,10 +674,11 @@
       - { form: कृते, lemma: कृते, a: अव्यय, gloss: "for the sake of" }
   निधनं:
     fix:
-      1: { gloss: "death" }
+      1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "death" }
   गतम्:
     fix:
-      1: { gloss: "gone to, come to" }
+      1: { lemma: गम्, a: द्वितीया एकवचन पुंलिङ्ग क्त, gloss: "gone to, come to" }
+    note: "गतम् agrees with गृध्रराजम्, and निधनम् is its goal: 'the vulture-king, who met his death for my sake'."
 
 '3.64.30':
   मया:
@@ -680,6 +690,9 @@
   समनुज्ञातो:
     fix:
       1: { gloss: "given leave, permitted" }
+  गच्छ:
+    fix:
+      1: { gloss: "go" }
   लोकाननुत्तमान्:
     fix:
       1: { gloss: "worlds" }
@@ -691,14 +704,14 @@
   महासत्त्व:
     split:
       - { form: महा, lemma: महा, member: true, gloss: "great" }
-      - { form: सत्त्व, lemma: सत्त्व, a: सम्बोधन एकवचन पुंलिङ्ग, gloss: "O being" }
+      - { form: सत्त्व, lemma: सत्त्व, a: सम्बोधन एकवचन पुंलिङ्ग, gloss: "(O one of great) spirit" }
   संस्कृतश्च:
     split:
       - { form: संस्कृतः, lemma: संस्कृ, a: प्रथमा एकवचन पुंलिङ्ग क्त, gloss: "honoured, duly prepared" }
       - { form: च, lemma: च, a: अव्यय, gloss: "and" }
   मया#2:
     fix:
-      1: { lemma: अस्मद्, a: तृतीया एकवचन, gloss: "by me, with my leave" }
+      1: { form: मया, lemma: अस्मद्, a: तृतीया एकवचन, gloss: "by me" }
     note: "Not the Asura Maya: the instrumental of अस्मद्, 'go by me'."
   व्रज:
     fix:

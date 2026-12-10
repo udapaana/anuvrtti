@@ -19,7 +19,7 @@
       1: { gloss: "with joined palms" }
   उपसंगृह्य:
     fix:
-      1: { gloss: "having approached" }
+      1: { gloss: "having clasped (his feet) in reverence" }
   राजानं:
     fix:
       1: { gloss: "the king" }
@@ -65,7 +65,8 @@
       1: { lemma: स्व, a: द्वितीया बहुवचन स्त्रीलिङ्ग, gloss: "his own" }
   प्रजा:
     fix:
-      1: { form: प्रजा, lemma: प्रजा, a: प्रथमा एकवचन स्त्रीलिङ्ग, gloss: "a child" }
+      1: { form: प्रजाः, lemma: प्रजा, a: द्वितीया बहुवचन स्त्रीलिङ्ग, gloss: "children" }
+    note: "प्रजा इव is प्रजाः इव (the visarga drops before इ): he spoke to those subjects as to his own children (स्वाः प्रजाः), accusative plural like ताः प्रजाः."
 
 '2.46.1':
   प्रभातायां:
@@ -114,7 +115,7 @@
   सुमन्त्रमिदमब्रवीत्:
     fix:
       1: { gloss: "Sumantra" }
-      2: { gloss: "as follows" }
+      2: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "this" }
       3: { gloss: "said" }
 
 '2.46.66':
@@ -143,7 +144,7 @@
   सलिलमत्यगात्:
     split:
       - { form: सलिलम्, lemma: सलिल, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "the water" }
-      - { form: अत्यगात्, lemma: अतिगम्, a: लुङ् प्रथमपुरुष एकवचन परस्मैपद, gloss: "passed over" }
+      - { form: अत्यगात्, lemma: अती, a: लुङ् प्रथमपुरुष एकवचन परस्मैपद, gloss: "passed over" }
 
 '2.48.34':
   रात्र्यां:
@@ -159,7 +160,7 @@
     fix:
       1: { gloss: "Bharadvāja" }
       2: { gloss: "said" }
-      3: { gloss: "as follows" }
+      3: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "this" }
   मधुमूलफलोपेतं:
     split:
       - { form: मधु, lemma: मधु, member: true, gloss: "honey" }
@@ -201,7 +202,7 @@
       1: { gloss: "as had been stated" }
   प्रत्यवेदयत्:
     fix:
-      1: { lemma: प्रतिवेद्, a: लङ् प्रथमपुरुष एकवचन परस्मैपद णिच्, gloss: "reported" }
+      1: { lemma: प्रतिविद्, a: लङ् प्रथमपुरुष एकवचन परस्मैपद णिच्, gloss: "reported" }
 
 '2.66.42':
   समास्थाय:
@@ -270,10 +271,14 @@
       1: { gloss: "the troops" }
   प्रतिष्ठन्तां:
     fix:
-      1: { lemma: प्रतिष्ठा, a: लोट् प्रथमपुरुष बहुवचन परस्मैपद, gloss: "let them set out" }
+      1: { lemma: प्रतिष्ठा, a: लोट् प्रथमपुरुष बहुवचन आत्मनेपद, gloss: "let them set out" }
+    note: "स्था after प्र takes the आत्मनेपद endings (समवप्रविभ्यः स्थः, 1.3.22): प्रतिष्ठते, प्रतिष्ठन्ताम्."
   विचिन्वन्तु:
     fix:
       1: { gloss: "let them search" }
+  काननम्:
+    fix:
+      1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "the forest" }
   यथा:
     fix:
       1: { gloss: "so that" }
@@ -292,11 +297,12 @@
 '2.91.4':
   विप्रियं:
     fix:
-      1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "an unpleasant deed" }
+      1: { a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "an unpleasant deed" }
+    note: "The subject of the passive कृतपूर्वं (भरतेन): 'has Bharata ever done you a wrong?'"
   कृतपूर्वं:
     split:
       - { form: कृत, lemma: कृत, member: true, gloss: "done" }
-      - { form: पूर्वम्, lemma: पूर्व, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "before" }
+      - { form: पूर्वम्, lemma: पूर्व, a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "before" }
   ते:
     fix:
       1: { lemma: युष्मद्, a: षष्ठी एकवचन, gloss: "to you" }
@@ -356,6 +362,7 @@
   दिवमार्य:
     fix:
       1: { gloss: "to heaven" }
+      2: { gloss: "O noble one" }
   गतो:
     fix:
       1: { gloss: "departed" }
@@ -367,6 +374,10 @@
       1: { gloss: "esteemed" }
 
 '2.95.7':
+  अक्षय्यं:
+    fix:
+      1: { a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "undecaying, inexhaustible" }
+    note: "It agrees with दत्तम्, 'what is given ... becomes inexhaustible', so nominative neuter."
   प्रियेण:
     fix:
       1: { gloss: "by a beloved one, a son" }
@@ -383,7 +394,7 @@
     fix:
       1: { gloss: "becomes" }
       2: { gloss: "thus" }
-      3: { a: लिट् प्रथमपुरुष बहुवचन परस्मैपद, gloss: "they say" }
+      3: { a: लट् प्रथमपुरुष बहुवचन परस्मैपद, gloss: "they say" }
       4: { lemma: भवत्, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "you" }
       6: { gloss: "indeed" }
   पितुः:
@@ -460,6 +471,9 @@
       3: { gloss: "ought" }
 
 '2.99.15':
+  वीर:
+    fix:
+      1: { gloss: "O hero" }
   अयोध्यां:
     fix:
       1: { gloss: "to Ayodhyā" }
@@ -475,10 +489,11 @@
       - { form: अनुरञ्जय, lemma: अनुरञ्ज्, a: लोट् मध्यमपुरुष एकवचन परस्मैपद णिच्, gloss: "please, win over" }
   शत्रुघ्न:
     fix:
-      1: { gloss: "O Shatrughna" }
+      1: { form: शत्रुघ्न, lemma: शत्रुघ्न, member: true, gloss: "Śatrughna" }
+    note: "The book prints the compound शत्रुघ्नसहितः as two words: Rāma tells Bharata (वीर) to go accompanied by Śatrughna; a vocative to Śatrughna would not fit the nominative सहितः."
   सहितो:
     fix:
-      1: { gloss: "accompanied" }
+      1: { lemma: सहित, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "accompanied (by)" }
   सह:
     fix:
       1: { gloss: "together with" }
@@ -528,9 +543,10 @@
       - { form: वत्सलः, lemma: वत्सल, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "devoted, loving" }
   भ्रातुर्वचनकारी:
     split:
-      - { form: भ्रातृ, lemma: भ्रातृ, member: true, gloss: "brother's" }
+      - { form: भ्रातुः, lemma: भ्रातृ, a: षष्ठी एकवचन पुंलिङ्ग, gloss: "of his brother" }
       - { form: वचन, lemma: वचन, member: true, gloss: "word" }
       - { form: कारी, lemma: कारिन्, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "obedient, doing" }
+    note: "भ्रातुः is the genitive (भ्रातुर् before व), its own word governing वचनकारी 'doer of the word'; a compound member would be भ्रातृ-."
   प्रतिज्ञापारगस्तदा:
     split:
       - { form: प्रतिज्ञा, lemma: प्रतिज्ञा, member: true, gloss: "vow" }
@@ -553,7 +569,7 @@
       1: { gloss: "indeed" }
   मङ्गलानि:
     fix:
-      1: { gloss: "auspicious rites" }
+      1: { a: द्वितीया बहुवचन नपुंसकलिङ्ग, gloss: "auspicious rites" }
   प्रयुञ्जानाः:
     fix:
       1: { gloss: "performing" }

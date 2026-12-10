@@ -81,15 +81,16 @@
       - { form: श्रेष्ठम्, lemma: श्रेष्ठ, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "the best (of arrows)" }
   धनुः:
     fix:
-      1: { lemma: धनुस्, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "bow" }
+      1: { form: धनुस्, lemma: धनुस्, member: true, gloss: "bow" }
+    note: "Printed apart, read as the compound धनुःश्रेष्ठे, 'on the best of bows', with धनुस् its first member."
   श्रेष्ठे:
     fix:
-      1: { lemma: श्रेष्ठ, a: द्वितीया द्विवचन नपुंसकलिङ्ग, gloss: "the two excellent ones" }
-    note: "A dual agreeing with the two objects शरश्रेष्ठं and धनुः, both accusative."
+      1: { lemma: श्रेष्ठ, a: सप्तमी एकवचन नपुंसकलिङ्ग, gloss: "on the best (of bows)" }
+    note: "Locative of धनुःश्रेष्ठ: he fitted the best of arrows on the best of bows."
   नरश्रेष्ठोऽभिसंदधे:
     split:
       - { form: नर, lemma: नर, member: true, gloss: "man" }
-      - { form: श्रेष्ठः, lemma: श्रेष्ठ, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "the best (Rāma)" }
+      - { form: श्रेष्ठः, lemma: श्रेष्ठ, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "the best of men (Lakṣmaṇa)" }
       - { form: अभिसंदधे, lemma: अभिसंधा, a: लिट् प्रथमपुरुष एकवचन आत्मनेपद, gloss: "fitted (the arrow to the bow)" }
 
 '6.88.36':
@@ -186,7 +187,7 @@
       1: { gloss: "despondency, dejection" }
   कृथा:
     split:
-      - { form: कृथाः, lemma: कृ, a: लुङ् मध्यमपुरुष एकवचन परस्मैपद, gloss: "do not make" }
+      - { form: कृथाः, lemma: कृ, a: लुङ् मध्यमपुरुष एकवचन आत्मनेपद, gloss: "do not make" }
     note: "The augmentless aorist with मा: मा कृथाः, 'do not make (me despondent)'."
   सप्राणोऽयमरिंदम:
     split:
@@ -220,7 +221,7 @@
       1: { gloss: "said" }
   परिष्वज्य:
     fix:
-      1: { a: अव्यय ल्यप्, gloss: "having embraced" }
+      1: { lemma: परिष्वञ्ज्, a: अव्यय ल्यप्, gloss: "having embraced" }
   सौमित्रिं:
     fix:
       1: { gloss: "Saumitri (Lakṣmaṇa)" }
@@ -247,6 +248,7 @@
       1: { gloss: "the chariot" }
   तमभिवाद्य:
     fix:
+      1: { gloss: "it (the chariot)" }
       2: { a: अव्यय ल्यप्, gloss: "having saluted" }
   रामो:
     fix:
@@ -437,6 +439,9 @@
       1: { gloss: "with you" }
 
 '6.105.4':
+  ततः:
+    fix:
+      1: { gloss: "then" }
   सहस्ताभरणान्प्रगृह्य:
     split:
       - { form: सह, lemma: सह, member: true, gloss: "with" }
@@ -478,7 +483,7 @@
       1: { gloss: "by Rāghava (Rāma)" }
   सुभाषितम्:
     fix:
-      1: { lemma: सुभाषित, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "a fine saying" }
+      1: { lemma: सुभाषित, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "well spoken" }
   इदं:
     fix:
       1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "this" }
@@ -548,13 +553,17 @@
       1: { gloss: "various" }
 
 '6.110.9':
+  ततो:
+    fix:
+      1: { gloss: "then" }
   ततस्तान्पूजितान्दृष्ट्वा:
     fix:
+      1: { gloss: "then" }
       3: { lemma: पूज्, a: द्वितीया बहुवचन पुंलिङ्ग क्त, gloss: "honoured" }
   रत्नैरर्थैश्च:
     fix:
       1: { gloss: "with jewels" }
-      2: { gloss: "with wealth" }
+      2: { a: तृतीया बहुवचन पुंलिङ्ग, gloss: "with wealth" }
   यूथपान्:
     fix:
       1: { gloss: "leaders of troops" }
@@ -566,6 +575,9 @@
       4: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "unsurpassed" }
 
 '6.113.1':
+  ततो:
+    fix:
+      1: { gloss: "then" }
   अयोध्यां:
     fix:
       1: { gloss: "Ayodhyā" }
@@ -585,8 +597,8 @@
     fix:
       1: { gloss: "among the monkeys" }
   न्यपातयत्:
-    fix:
-      2: { lemma: निपत्, a: लङ् प्रथमपुरुष एकवचन परस्मैपद णिच्, gloss: "cast down" }
+    split:
+      - { form: न्यपातयत्, lemma: निपत्, a: लङ् प्रथमपुरुष एकवचन परस्मैपद णिच्, gloss: "cast down" }
     note: "A causative of निपत्, with the preverb नि in the lemma (निपातयति)."
 
 '6.113.37':
@@ -631,7 +643,8 @@
       - { form: गन्धर्वाः, lemma: गन्धर्व, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "and the Gandharvas" }
   ननृतुश्चाप्सरो:
     fix:
-      3: { form: अप्सरसः, lemma: अप्सरस्, a: प्रथमा बहुवचन स्त्रीलिङ्ग, gloss: "the Apsarases" }
+      3: { form: अप्सरस्, lemma: अप्सरस्, member: true, gloss: "Apsaras" }
+    note: "अप्सरो is the compound member of अप्सरोगणाः, 'the troops of Apsarases', printed apart (a free अप्सरसः would read अप्सरसो before गणाः)."
   गणाः:
     fix:
       1: { gloss: "troops, hosts" }
@@ -669,7 +682,7 @@
       2: { gloss: "touched, harmed" }
   वृद्धा:
     fix:
-      1: { gloss: "old women" }
+      1: { lemma: वृद्ध, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "the old" }
   बालानां:
     fix:
       1: { lemma: बाल, a: षष्ठी बहुवचन पुंलिङ्ग, gloss: "of the young" }
