@@ -18,8 +18,8 @@
       1: { a: अव्यय, gloss: "violently, greatly" }
   तया:
     fix:
-      1: { form: तदा, lemma: तदा, a: अव्यय, gloss: "then" }
-    note: "The print reads तया, an instrumental 'by her', which does not construe; the sense needs तदा 'then'. Doubtful: the reading is taken as a slip for तदा, and the print is kept in text.yaml."
+      1: { lemma: तद्, a: तृतीया एकवचन स्त्रीलिङ्ग, gloss: "with that (mace)" }
+    note: "तया agrees with गदया: Indra had hurled his mace, Vṛtra caught it, and with that same mace struck the elephant (6.11.9)."
   महेन्द्रवाहं:
     split:
       - { form: महेन्द्र, lemma: महेन्द्र, member: true, gloss: "Indra's" }
@@ -36,14 +36,14 @@
   कुम्भस्थल:
     split:
       - { form: कुम्भस्थले, lemma: कुम्भस्थल, a: सप्तमी एकवचन नपुंसकलिङ्ग, gloss: "on the temple (of the elephant)" }
-    note: "The print drops the locative ending; the pada is कुम्भस्थले, 'on the frontal lobe'. The text keeps the print."
+    note: "कुम्भस्थले before उन्नदन्: ए becomes अय् before a vowel and the य् drops (8.3.19), leaving कुम्भस्थल उन्नदन्. The print is regular sandhi."
   उन्नदन्मृधे:
     fix:
       1: { gloss: "roaring" }
       2: { gloss: "in battle" }
   तत्कर्म:
     split:
-      - { form: तत्, lemma: तद्, member: true, gloss: "that" }
+      - { form: तत्, lemma: तद्, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "that" }
       - { form: कर्म, lemma: कर्मन्, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "deed, feat" }
   सर्वे:
     fix:
@@ -146,14 +146,14 @@
 '7.6.4':
   तत्प्रयासो:
     fix:
-      1: { a: प्रथमा एकवचन पुंलिङ्ग, gloss: "that" }
+      1: { a: अव्यय, gloss: "therefore" }
       2: { gloss: "effort, exertion" }
   कर्तव्यो:
     fix:
       1: { lemma: कृ, a: प्रथमा एकवचन पुंलिङ्ग तव्य, gloss: "to be done, should be made" }
   यत:
     fix:
-      1: { form: यतः, lemma: यत्, a: अव्यय, gloss: "since, because" }
+      1: { form: यतः, lemma: यतस्, a: अव्यय, gloss: "since, because" }
   आयुर्व्ययः:
     split:
       - { form: आयुर्, lemma: आयुस्, member: true, gloss: "life" }
@@ -194,10 +194,10 @@
       2: { gloss: "a mouse" }
   कुलिशाक्षतत्वचम्:
     split:
-      - { form: कुलिश, lemma: कुलिश, member: true, gloss: "thunderbolt-hard" }
+      - { form: कुलिश, lemma: कुलिश, member: true, gloss: "by the thunderbolt" }
       - { form: अक्षत, lemma: अक्षत, member: true, gloss: "unhurt" }
       - { form: त्वचम्, lemma: त्वच्, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "whose skin" }
-    note: "A बहुव्रीहि qualifying आखुम्: 'the mouse whose skin is unhurt'."
+    note: "A बहुव्रीहि qualifying the demon, the object of ददार (as स्फुरन्तम् and ग्रहणातुरम् do): 'whose skin even Indra's thunderbolt could not wound'."
   द्वार्यूरुमापत्य:
     split:
       - { form: द्वारि, lemma: द्वार, a: सप्तमी एकवचन नपुंसकलिङ्ग, gloss: "at the threshold" }
@@ -231,7 +231,7 @@
       - { form: गुरो, lemma: गुरु, a: सम्बोधन एकवचन पुंलिङ्ग, gloss: "O teacher" }
   घटेत:
     fix:
-      1: { a: विधिलिङ् प्रथमपुरुष एकवचन परस्मैपद, gloss: "would be, could come about" }
+      1: { a: विधिलिङ् प्रथमपुरुष एकवचन आत्मनेपद, gloss: "would be, could come about" }
   करुणात्मनः:
     split:
       - { form: करुणा, lemma: करुणा, member: true, gloss: "compassionate" }
@@ -283,7 +283,7 @@
       1: { gloss: "in the throat" }
   नीलं:
     fix:
-      1: { gloss: "a dark-blue mark" }
+      1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "blue (a blue mark)" }
   तच्च:
     fix:
       1: { a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "that" }
@@ -335,7 +335,14 @@
   भगवानगात्:
     fix:
       1: { gloss: "the venerable (Kaśyapa)" }
-      2: { lemma: गम्, gloss: "went" }
+      2: { lemma: इ, gloss: "went" }
+    note: "अगात् is the aorist of इ 'to go', which takes गा in the लुङ् (2.4.45)."
+  आश्रमं:
+    fix:
+      1: { gloss: "hermitage" }
+  निरानन्दं:
+    fix:
+      1: { gloss: "joyless" }
   निरुत्सवं:
     split:
       - { form: निर्, lemma: निर्, member: true, gloss: "without" }
@@ -355,7 +362,7 @@
       1: { gloss: "the Supreme Person (Puruṣa)" }
   भगवन्तं:
     fix:
-      1: { gloss: "the venerable Lord" }
+      1: { lemma: भगवत्, gloss: "the venerable Lord" }
   जनार्दनम्:
     fix:
       1: { gloss: "Janārdana (Viṣṇu)" }
@@ -403,7 +410,8 @@
   सजलं:
     split:
       - { form: स, lemma: स, member: true, gloss: "with" }
-      - { form: जलम्, lemma: जल, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "water" }
+      - { form: जलम्, lemma: जल, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "water" }
+    note: "A बहुव्रीहि qualifying कमण्डलुम्, 'a water-pot with water in it', so it takes the pot's masculine."
   कमण्डलुं:
     fix:
       1: { gloss: "a water-pot" }
@@ -448,6 +456,9 @@
   तस्येत्थं:
     fix:
       1: { gloss: "his" }
+  प्रह्रादो:
+    fix:
+      1: { gloss: "Prahlāda" }
       2: { gloss: "thus" }
   भाषमाणस्य:
     fix:
@@ -505,7 +516,7 @@
       1: { a: अव्यय ल्यप्, gloss: "having mounted" }
   बृहतीं:
     fix:
-      1: { gloss: "great" }
+      1: { lemma: बृहत्, gloss: "great" }
   नावं:
     fix:
       1: { gloss: "boat" }
@@ -550,7 +561,7 @@
   विहरंस्तत्त्वमब्रवीत्:
     fix:
       1: { gloss: "moving about, sporting" }
-      2: { gloss: "the truth" }
+      2: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "the truth" }
       3: { gloss: "declared" }
 
 '9.15.17':
@@ -573,7 +584,7 @@
       - { form: आराध्य, lemma: आराध्, a: अव्यय ल्यप्, gloss: "having propitiated" }
   परिकर्मभिः:
     fix:
-      1: { gloss: "by devoted services (austerities)" }
+      1: { a: तृतीया बहुवचन नपुंसकलिङ्ग, gloss: "by devoted services (austerities)" }
 
 '9.15.29':
   तमापतन्तं:
@@ -599,9 +610,9 @@
       - { form: चर्म, lemma: चर्मन्, member: true, gloss: "skin" }
       - { form: अम्बरम्, lemma: अम्बर, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "as a garment" }
       - { form: अर्क, lemma: अर्क, member: true, gloss: "sun's" }
-      - { form: धामभिः, lemma: धामन्, a: तृतीया बहुवचन नपुंसकलिङ्ग, gloss: "with the rays" }
-      - { form: युतम्, lemma: युज्, a: द्वितीया एकवचन पुंलिङ्ग क्त, gloss: "clad, endowed" }
-    note: "A बहुव्रीहि qualifying तम्: 'clad in antelope skin, and endowed with the sun's rays'."
+      - { form: धामभिः, lemma: धामन्, a: तृतीया बहुवचन नपुंसकलिङ्ग, gloss: "with the radiance (of his locks)" }
+      - { form: युतम्, lemma: यु, a: द्वितीया एकवचन पुंलिङ्ग क्त, gloss: "endowed" }
+    note: "ऐणेयचर्माम्बरम् is a बहुव्रीहि qualifying तम्, 'wearing an antelope skin'; अर्कधामभिः युतं जटाभिः, 'endowed with matted locks of the sun's radiance'. युत is the क्त of यु 'to join', not of युज्."
   जटाभिर्ददृशे:
     fix:
       1: { gloss: "with matted locks" }
@@ -628,12 +639,13 @@
       1: { gloss: "for me" }
   यदर्थतन्त्रो:
     split:
-      - { form: यत्, lemma: यद्, member: true, gloss: "whose" }
-      - { form: अर्थ, lemma: अर्थ, member: true, gloss: "aim" }
-      - { form: तन्त्रः, lemma: तन्त्र, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "one whose undertakings are governed by their aim" }
+      - { form: यत्, lemma: यद्, a: अव्यय, gloss: "since" }
+      - { form: अर्थ, lemma: अर्थ, member: true, gloss: "purpose" }
+      - { form: तन्त्रः, lemma: तन्त्र, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "intent on (his) purpose (the Lord)" }
+    note: "यत् 'since' stands alone; अर्थतन्त्रः is the Lord, bent on his purpose, who 'does not give up his prowess' (न विहन्ति विक्रमम्)."
   विहन्ति:
     fix:
-      1: { lemma: विहन्, a: लट् प्रथमपुरुष एकवचन परस्मैपद, gloss: "shatters, breaks down" }
+      1: { lemma: विहन्, a: लट् प्रथमपुरुष एकवचन परस्मैपद, gloss: "gives up, abandons" }
   विक्रमम्:
     fix:
       1: { gloss: "valour, prowess" }
@@ -643,7 +655,7 @@
   स्वसुर्गुरुमत्या:
     fix:
       1: { gloss: "of a sister" }
-      2: { a: षष्ठी एकवचन स्त्रीलिङ्ग, gloss: "pregnant" }
+      2: { lemma: गुरुमत्, a: षष्ठी एकवचन स्त्रीलिङ्ग, gloss: "pregnant" }
   वधोऽयं:
     fix:
       1: { gloss: "killing, murder" }
