@@ -62,6 +62,21 @@ if (!onlyProblems) {
     }
   }
 }
-const probs = r.problems.filter((p) => want.has(p.split('/')[0]));
+// the same gate as check-texts.ts, restricted to the range: the resolver's own
+// problems (an override problem reads "overrides.yaml: <section>/<word> …"),
+// and every word segmented, every pada analysed and glossed
+const secOf = (p: string) => p.replace(/^[^ ]*\.yaml: /, '').split('/')[0];
+const probs = r.problems.filter((p) => want.has(secOf(p)));
+for (const s of r.sections) {
+  if (!want.has(s.id)) continue;
+  for (const w of s.words) {
+    if (!/[ऄ-हऽॐक़-ॡॲ-ॿ]/.test(w.surface)) continue;
+    if (!w.padas.length) probs.push(`${s.id}/${w.surface} — not segmented`);
+    for (const p of w.padas as any[]) {
+      if (!p.lemma || (!p.a && !p.member)) probs.push(`${s.id}/${w.surface} — ${p.form} has no analysis`);
+      if (!p.gloss && !p.mw) probs.push(`${s.id}/${w.surface} — ${p.form} (${p.lemma}) has neither a gloss nor an MW entry`);
+    }
+  }
+}
 console.log(`\n${probs.length} problem(s) in ${first}–${last}${probs.length ? ':' : ''}`);
 for (const p of probs) console.log(`  ${p}`);
