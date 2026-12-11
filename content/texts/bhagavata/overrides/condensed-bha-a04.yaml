@@ -66,8 +66,9 @@
       1: { gloss: "to the king (Ugrasena)" }
   चोपायनान्यदात्:
     fix:
-      2: { gloss: "gifts, presents" }
-      3: { gloss: "gave" }
+      1: { lemma: च, a: अव्यय, gloss: "and" }
+      2: { lemma: उपायन, a: द्वितीया बहुवचन नपुंसकलिङ्ग, gloss: "gifts, presents" }
+      3: { lemma: दा, a: लुङ् प्रथमपुरुष एकवचन परस्मैपद, gloss: "gave" }
 
 '10.53.52':
   शुचिस्मितां:
@@ -400,7 +401,7 @@
       1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "battle" }
   ददामि:
     fix:
-      1: { gloss: "give, offer" }
+      1: { lemma: दा, a: लट् उत्तमपुरुष एकवचन परस्मैपद, gloss: "give, offer" }
   वः:
     fix:
       1: { a: चतुर्थी बहुवचन, gloss: "to you" }
@@ -662,6 +663,25 @@
       1: { a: षष्ठी एकवचन पुंलिङ्ग, gloss: "of death" }
 
 '8.2.1':
+  क्षीरोदेनावृतः:
+    split:
+      - { form: क्षीरोदेन, lemma: क्षीरोद, a: तृतीया एकवचन पुंलिङ्ग, gloss: "by the Milk Ocean" }
+      - { form: आवृतः, lemma: आवृ, a: प्रथमा एकवचन पुंलिङ्ग क्त, gloss: "surrounded" }
+  त्रिकूट:
+    fix:
+      1: { gloss: "Trikūṭa (name of the mountain)" }
+  विश्रुतः:
+    fix:
+      1: { gloss: "renowned, known as" }
+  आवृतः:
+    split:
+      - { form: आवृतः, lemma: आवृ, a: प्रथमा एकवचन पुंलिङ्ग क्त, gloss: "surrounded" }
+  श्रीमान्योजनायुतमुच्छ्रितः:
+    split:
+      - { form: श्रीमान्, lemma: श्रीमत्, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "glorious, beautiful" }
+      - { form: योजन, lemma: योजन, member: true, gloss: "yojana (a measure of distance)" }
+      - { form: अयुतम्, lemma: अयुत, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "ten thousand" }
+      - { form: उच्छ्रितः, lemma: उच्छ्रि, a: प्रथमा एकवचन पुंलिङ्ग क्त, gloss: "risen, tall" }
   आसीद्गिरिवरो:
     split:
       - { form: आसीत्, lemma: अस्, a: लङ् प्रथमपुरुष एकवचन परस्मैपद, gloss: "there was" }

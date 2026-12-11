@@ -53,7 +53,7 @@
       1: { gloss: "a husband" }
   दास्यत्यनुरूपाय:
     fix:
-      1: { gloss: "will give" }
+      1: { lemma: दा, a: लृट् प्रथमपुरुष एकवचन परस्मैपद, gloss: "will give" }
       2: { gloss: "suited, worthy (of her)" }
   ते:
     fix:
@@ -175,7 +175,7 @@
       - { form: आढ्याय, lemma: आढ्य, a: चतुर्थी एकवचन पुंलिङ्ग, gloss: "rich in" }
   ददौ:
     fix:
-      1: { gloss: "gave" }
+      1: { lemma: दा, a: लिट् प्रथमपुरुष एकवचन परस्मैपद, gloss: "gave" }
   तुल्यां:
     fix:
       1: { gloss: "(her who was his) equal" }
@@ -245,7 +245,7 @@
 '3.24.34':
   अ:
     fix:
-      1: { form: आ, lemma: आ, a: अव्यय, gloss: "(preverb of अभिपृच्छे, set apart by स्म) — आभिपृच्छे 'I take leave of'" }
+      1: { form: आ, lemma: आङ्, a: अव्यय, gloss: "(preverb of अभिपृच्छे, set apart by स्म) — आभिपृच्छे 'I take leave of'" }
     note: >-
       The text prints अ; the verse reads आ स्माभिपृच्छे (ā smābhipṛcche), the
       preverb आ separated from its verb by स्म (tmesis): "I take leave of (you)".
@@ -320,7 +320,7 @@
       - { form: इमम्, lemma: इदम्, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "this" }
   विद्धि:
     fix:
-      1: { gloss: "know" }
+      1: { lemma: विद्, a: लोट् मध्यमपुरुष एकवचन परस्मैपद, gloss: "know" }
   मया:
     fix:
       1: { form: मया, lemma: अस्मद्, a: तृतीया एकवचन, gloss: "by me" }
@@ -643,7 +643,7 @@
       1: { gloss: "the wise" }
   विदुः:
     fix:
-      1: { gloss: "know (it as)" }
+      1: { lemma: विद्, a: लट् प्रथमपुरुष बहुवचन परस्मैपद, gloss: "know (it as)" }
     note: "विदुः is the present, not the perfect: विद् takes the perfect endings in लट् optionally (3.4.83 विदो लटो वा)."
   स:
     fix:
@@ -1066,10 +1066,6 @@
   यावन्न:
     fix:
       1: { gloss: "as long as" }
-  वेद:
-    fix:
-      1: { gloss: "knows" }
-    note: "वेद, like विदुः, is the present of विद् with the perfect's endings (3.4.83)."
   स्वहृदि:
     split:
       - { form: स्व, lemma: स्व, member: true, gloss: "one's own" }
@@ -1080,6 +1076,10 @@
       - { form: भूतेषु, lemma: भूत, a: सप्तमी बहुवचन नपुंसकलिङ्ग, gloss: "in beings" }
       - { form: अवस्थितम्, lemma: अवस्था, a: द्वितीया एकवचन पुंलिङ्ग क्त, gloss: "abiding, present" }
 
+  वेद:
+    split:
+      - { form: वेद, lemma: विद्, a: लट् प्रथमपुरुष एकवचन परस्मैपद, gloss: "knows" }
+    note: "वेद, like विदुः, is the present of विद् with the perfect's endings (3.4.83)."
 '3.29.27':
   अथ:
     fix:
