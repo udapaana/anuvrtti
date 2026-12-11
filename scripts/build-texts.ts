@@ -19,6 +19,7 @@
  *   bun scripts/build-texts.ts            build, and report the author's fixes by kind
  *   bun scripts/build-texts.ts --report   the report only, written nowhere
  */
+import { readStories, resolveStories } from './lib/stories';
 import * as fs from 'fs';
 import * as path from 'path';
 import { slp, deva, mwUrl } from './analyze-text';
@@ -489,9 +490,12 @@ if (import.meta.main) {
       fs.writeFileSync(path.join(dir, partFile(part.id)), JSON.stringify({ id, part: part.id, sections: secs, paradigms: used }));
       meta.parts.push({ id: part.id, ...(part.title ? { title: part.title } : {}), file: partFile(part.id), sections: secs.map((x) => x.id), words: secs.reduce((n, x) => n + x.words.length, 0) });
     }
+    // the contents below the parts, where the text has one (stories.yaml)
+    const told = readStories(id);
+    if (told) (meta as any).stories = resolveStories(id, told, meta.parts);
     fs.writeFileSync(path.join(dir, 'index.json'), JSON.stringify(meta));
     fs.rmSync(path.join(OUT, `${id}.json`), { force: true }); // the single file of before
-    index.push({ id, title: t.title, title_en: t.title_en, work: t.work, place: t.place, sections: r.sections.length, words: r.words, parts: parts.length });
+    index.push({ id, title: t.title, title_en: t.title_en, work: t.work, place: t.place, sections: r.sections.length, words: r.words, parts: parts.length, ...(told ? { stories: told.length } : {}) });
   }
   if (!only) {
     fs.writeFileSync(path.join(OUT, 'index.json'), JSON.stringify(index));
