@@ -535,3 +535,15 @@ as active; fmtA now shows it, as termsOf always did.
 (निपातय्, अभिवादय्); they now name the root with its preverbs (निपत्, अभिवद्)
 and carry णिच्, as the Bhāgavata's do. Curādi verbs take the root alone
 (पीड्, भूष्, कॄत्); denominatives keep their stems (नमस्य्, असूय्).
+
+**The pass on those forms.** 6,333 padas still vidyut's own had a form that is
+equally nominative, accusative or vocative (neuter -म्, -आनि; duals in -औ,
+-ए). Five readers construed each verse and changed 1,996 (31.5%), nearly all
+to the accusative: वाक्यम् अब्रवीत्, तत् श्रुत्वा, objects of gerunds and
+infinitives, accusatives of extent and manner. I checked 40 of their changes
+against the verses and all the 53 that went to another case: every one held,
+except that a few forms also had the wrong number or gender (गरीयसी is a
+feminine singular, not a neuter dual; कुब्जे and सीते are singular
+vocatives), now set in full. Five author analyses on the same verses were
+wrong the same way and are fixed (हतं and निःसंज्ञं as objects of दृष्ट्वा and
+बन्ध).
