@@ -154,9 +154,11 @@ export type Resolved = {
   problems: string[];
 };
 
-export function resolveText(id: string): Resolved {
+/** `only`: resolve just these sections (an author's run of a long text), reading only their parts. */
+export function resolveText(id: string, only?: Set<string>): Resolved {
   const t = readText(id);
-  const snap = readSnapshot(id);
+  const parts = only ? new Set(partsOf(t).filter((p) => p.sections.some((x) => only.has(x.id))).map((p) => p.id)) : undefined;
+  const snap = readSnapshot(id, parts);
   if (!snap) throw new Error(`data/text-analyses/${id}/ missing or stale — run bun scripts/snapshot-text.ts ${id}`);
   const ov = readOverrides(id);
   const fixes: Record<FixKind, number> = { compound: 0, split: 0, pick: 0, supplied: 0, gloss: 0, note: 0 };
@@ -165,8 +167,10 @@ export function resolveText(id: string): Resolved {
   const sections: Resolved['sections'] = [];
   const used = new Set<string>();
 
+  const snapOf = new Map(snap.sections.map((x) => [x.id, x]));
   for (const s of t.sections) {
-    const ss = snap.sections.find((x) => x.id === s.id);
+    if (only && !only.has(s.id)) continue;
+    const ss = snapOf.get(s.id);
     if (!ss) { problems.push(`${s.id}: not in the snapshot — rerun snapshot-text.ts`); continue; }
     const ws = wordsOf(s);
     const keys = wordKeys(s);
@@ -260,7 +264,7 @@ export function resolveText(id: string): Resolved {
     sections.push({ id: s.id, kind: s.kind ?? 'prose', lines, words: out });
   }
   for (const [sid, sec] of Object.entries(ov))
-    for (const k of Object.keys(sec ?? {}))
+    if (!only || only.has(sid)) for (const k of Object.keys(sec ?? {}))
       if (!used.has(`${sid}/${k}`)) problems.push(`overrides.yaml: ${sid}/${k} names no word of the text`);
   return { id, snap, sections, fixes, words, padas, problems };
 }

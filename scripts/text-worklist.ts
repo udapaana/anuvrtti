@@ -25,7 +25,7 @@ const ids = t.sections.map((s) => s.id);
 const a = ids.indexOf(first), b = ids.indexOf(last);
 if (a < 0 || b < a) { console.error(`${first}–${last} is not a run of ${id}'s sections`); process.exit(1); }
 const want = new Set(ids.slice(a, b + 1));
-const r = resolveText(id);
+const r = resolveText(id, want);
 
 if (!onlyProblems) {
   for (const s of r.sections) {

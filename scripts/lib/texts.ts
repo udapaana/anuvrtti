@@ -351,8 +351,8 @@ export const snapPath = (id: string, part: string) => path.join(snapDir(id), par
  * or if the parts were not written by one run (their inputs differ) — both are
  * a stale snapshot, and check-texts says so.
  */
-export function readSnapshot(id: string): Snapshot | null {
-  const parts = partsOf(readText(id));
+export function readSnapshot(id: string, onlyParts?: Set<string>): Snapshot | null {
+  const parts = partsOf(readText(id)).filter((p) => !onlyParts || onlyParts.has(p.id));
   const files = parts.map((p) => snapPath(id, p.id));
   if (!files.every((f) => fs.existsSync(f))) return null;
   const snaps = files.map((f) => JSON.parse(fs.readFileSync(f, 'utf-8')) as Snapshot);
