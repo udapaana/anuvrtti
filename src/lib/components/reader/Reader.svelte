@@ -28,7 +28,7 @@
   import SaveControls from '$lib/components/reader/SaveControls.svelte';
   import { chapterToHtml, textToHtml, type ExportText } from '$lib/export';
   import {
-    partAsChapter, partLabel, type TextMeta, type PartMeta, type TextPart, type TextExtra
+    partAsChapter, partLabel, type TextMeta, type PartMeta, type StoryMeta, type TextPart, type TextExtra
   } from '$lib/reader/textAsReadings';
 
   import { paradigmIndex, resolve as resolveParadigm, PARADIGM_READING_IDS } from '$lib/reader/wordParadigm';
@@ -342,6 +342,35 @@
   }
   const slugOf = (s: string) => s.replace(/[^A-Za-z0-9._-]/g, '_');
   const tPartMeta = $derived(tMeta ? tMeta.parts[partIdx] : null);
+  /* The text's stories, flattened with their depth, each placed by its first
+     section's position in the whole text. */
+  const tStories = $derived.by(() => {
+    if (!tMeta?.stories) return [];
+    const offset = new Map<string, { i: number; base: number }>();
+    let base = 0;
+    tMeta.parts.forEach((p, i) => { offset.set(p.id, { i, base }); base += p.sections.length; });
+    const out: { s: StoryMeta; depth: number; part: number; start: number }[] = [];
+    const walk = (list: StoryMeta[], depth: number) => {
+      for (const s of list) {
+        const o = offset.get(s.part)!;
+        out.push({ s, depth, part: o.i, start: o.base + s.at });
+        if (s.stories) walk(s.stories, depth + 1);
+      }
+    };
+    walk(tMeta.stories, 0);
+    return out;
+  });
+  /** The innermost story the focused section belongs to, by its index in tStories. */
+  const tStoryAt = $derived.by(() => {
+    if (!tStories.length || !tMeta || !tPartMeta || !focused) return -1;
+    const at = tPartMeta.sections.indexOf(focused.id);
+    if (at < 0) return -1;
+    let here = at;
+    for (let i = 0; i < partIdx; i++) here += tMeta.parts[i].sections.length;
+    let best = -1;
+    tStories.forEach((t, i) => { if (t.start <= here && here < t.start + t.s.sections) best = i; });
+    return best;
+  });
 
   onMount(async () => {
     if (text) {
@@ -2126,7 +2155,7 @@
       <!-- a text: where in it you are, as the text page said it -->
       {#if tMeta && tPartMeta && focused}
         {@const at = list.findIndex((r) => r.id === focused.id)}
-        <span>{#if tMeta.parts.length > 1}<Sanskrit text={partLabel(tPartMeta)} source="devanagari" /> ({partIdx + 1} of {tMeta.parts.length}){' · '}{/if}§ {focused.id} · {at + 1} of {list.length}</span>
+        <span>{#if tMeta.parts.length > 1}<Sanskrit text={partLabel(tPartMeta)} source="devanagari" /> ({partIdx + 1} of {tMeta.parts.length}){' · '}{/if}{#if tStoryAt >= 0}<Sanskrit text={tStories[tStoryAt].s.title} source="devanagari" />{' · '}{/if}§ {focused.id} · {at + 1} of {list.length}</span>
       {/if}
     {:else}
     <!-- `checked` and `read` moved to the rail's own footer, beside the drill
@@ -2141,6 +2170,14 @@
   {#if textMode}
     <!-- a text's spine: its parts, the sections of the part open, the other texts -->
     {#if narrow}<a class="back sheet-back" href="/texts">← texts</a>{/if}
+    {#if tStories.length}
+      <Spine
+        title="stories"
+        items={tStories.map((t, i) => ({ id: String(i), label: t.s.title, script: 'devanagari' as const, sub: t.s.title_en, depth: t.depth }))}
+        activeId={tStoryAt >= 0 ? String(tStoryAt) : null}
+        onpick={(i) => { spineOpen = false; const t = tStories[Number(i)]; openPart(t.part, t.s.at); }}
+      />
+    {/if}
     {#if tMeta && tMeta.parts.length > 1}
       <Spine
         title="parts"

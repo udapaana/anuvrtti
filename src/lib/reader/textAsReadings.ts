@@ -67,6 +67,9 @@ export type TextTable = {
 };
 export type TextPart = { sections: TextSection[]; paradigms: Record<string, TextTable> };
 export type PartMeta = { id: string; title?: string; file: string; sections: string[]; words: number };
+/** A story in the text's contents (content/texts/<id>/stories.yaml): where it
+    begins, as a part and a section's index in it, and how many sections it runs. */
+export type StoryMeta = { title: string; title_en?: string; first: string; part: string; at: number; sections: number; stories?: StoryMeta[] };
 export type TextMeta = {
   id: string;
   title: string;
@@ -76,6 +79,7 @@ export type TextMeta = {
   source: Record<string, string>;
   credit: string;
   parts: PartMeta[];
+  stories?: StoryMeta[];
 };
 
 /** What the rail shows of a pada beyond a reader word's own fields. */

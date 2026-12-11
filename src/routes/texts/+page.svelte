@@ -17,7 +17,8 @@
     Two shelves: works given whole, and the epics as the Natesan books condense
     them — the poet's own verses, chosen and kept in order.
   */
-  type T = { id: string; title: string; title_en: string; work?: string; place?: string; sections: number; words: number; parts: number };
+  type T = { id: string; title: string; title_en: string; work?: string; place?: string; sections: number; words: number; parts: number; stories?: number };
+  type Story = { title: string; title_en?: string; first: string; part: string; stories?: Story[] };
   let texts = $state<T[]>([]);
   let failed = $state(false);
   /** where each text was left off: what to say, and the link straight there */
@@ -53,6 +54,18 @@
     at = marks;
     readOf = Object.fromEntries(texts.map((t) => [t.id, loadTextRead(t.id).size]));
   });
+
+  /** each text's contents, fetched when its list is first opened */
+  let told = $state<Record<string, Story[]>>({});
+  async function tell(id: string) {
+    if (told[id]) return;
+    try {
+      const r = await fetch(dataUrl(`/data/texts/${id}/index.json`));
+      if (r.ok) told[id] = (await r.json()).stories ?? [];
+    } catch { /* the list stays closed-empty */ }
+  }
+  const storyHref = (id: string, s: Story) =>
+    `/reader/text/${id}?part=${encodeURIComponent(s.part)}&section=${encodeURIComponent(s.first)}`;
 
   const condensed = (t: T) => t.id.endsWith('-condensed');
   const shelves = $derived([
@@ -95,6 +108,26 @@
             {#if t.place}<span class="place">{t.place}</span>{/if}
           </span>
         </a>
+        {#if t.stories}
+          <details class="stories" ontoggle={(e) => { if ((e.currentTarget as HTMLDetailsElement).open) tell(t.id); }}>
+            <summary>{t.stories} stories</summary>
+            {#if told[t.id]}
+              {#snippet tale(list: Story[])}
+                <ol>
+                  {#each list as s (s.first + s.title)}
+                    <li>
+                      <a href={storyHref(t.id, s)}><span class="font-{$displayScript}"><Sanskrit text={s.title} source="devanagari" /></span>{#if s.title_en}<span class="en">{s.title_en}</span>{/if}</a>
+                      {#if s.stories}{@render tale(s.stories)}{/if}
+                    </li>
+                  {/each}
+                </ol>
+              {/snippet}
+              {@render tale(told[t.id])}
+            {:else}
+              <p class="note">loading…</p>
+            {/if}
+          </details>
+        {/if}
       {/each}
     </section>
   {/each}
@@ -125,6 +158,17 @@
   .meta { display: flex; flex-direction: column; gap: 3px; font-family: var(--font-mono); font-size: 12px; color: var(--quiet); }
   .meta .at { color: var(--accent); }
   .meta .place { font-family: inherit; color: var(--muted); }
+
+  .stories { padding: 6px 0 10px; border-bottom: 1px solid var(--rule); }
+  .stories summary { cursor: pointer; font-family: var(--font-mono); font-size: 12px; color: var(--quiet); }
+  .stories summary:hover { color: var(--accent); }
+  .stories ol { list-style: none; margin: 6px 0 0; padding: 0; columns: 2 18rem; column-gap: 24px; }
+  .stories ol ol { columns: 1; margin: 2px 0 4px 16px; }
+  .stories li { break-inside: avoid; }
+  .stories li:has(ol) { break-inside: auto; }
+  .stories a { display: flex; gap: 8px; align-items: baseline; padding: 3px 0; text-decoration: none; color: var(--ink); font-size: 15px; }
+  .stories a:hover { color: var(--accent); }
+  .stories .en { font-size: 12px; color: var(--muted); font-style: italic; }
 
   @media (max-width: 560px) {
     .entry { grid-template-columns: 1fr; gap: 6px; }

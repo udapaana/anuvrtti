@@ -35,7 +35,7 @@
 
 {#each items as item (item.id)}
   {@const on = item.id === activeId}
-  <div class="row">
+  <div class="row" style={item.depth ? `padding-left: ${item.depth * 14}px` : undefined}>
     {#if item.href}
       <a class="item" class:on class:done={item.done} href={item.href}>
         <span class="name">

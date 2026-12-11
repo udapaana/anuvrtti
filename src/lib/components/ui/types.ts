@@ -23,6 +23,8 @@ export type SpineItem = {
   count?: number;
   /** How far through it the reader is, e.g. "12/40" — shown after the gloss. */
   progress?: string;
+  /** How far it is nested under the item above it (a story within a story). */
+  depth?: number;
   /** Marks the item complete — takes the done accent. */
   done?: boolean;
   href?: string;
