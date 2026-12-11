@@ -63,9 +63,10 @@
   बले:
     fix:
       1: { a: सप्तमी एकवचन नपुंसकलिङ्ग, gloss: "in strength" }
-  अन्येषां:
-    fix:
-      1: { gloss: "of others" }
+  चान्येषां:
+    split:
+      - { form: च, lemma: च, a: अव्यय, gloss: "and" }
+      - { form: अन्येषाम्, lemma: अन्य, a: षष्ठी बहुवचन पुंलिङ्ग, gloss: "of others" }
   भीमं:
     fix:
       1: { a: द्वितीया एकवचन पुंलिङ्ग, gloss: "Bhīma" }
@@ -198,9 +199,12 @@
       - { form: इति, lemma: इति, a: अव्यय, gloss: "thus" }
       - { form: उद्धव, lemma: उद्धव, member: true, gloss: "Uddhava" }
       - { form: वचः, lemma: वचस्, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "speech" }
-  अच्युतम्:
-    fix:
-      1: { gloss: "the infallible one" }
+  राजन्सर्वतोभद्रमच्युतम्:
+    split:
+      - { form: राजन्, lemma: राजन्, a: सम्बोधन एकवचन पुंलिङ्ग, gloss: "O king" }
+      - { form: सर्वतोभद्रम्, lemma: सर्वतोभद्र, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "wholly auspicious" }
+      - { form: अच्युतम्, lemma: अच्युत, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "unfailing" }
+    note: "सर्वतोभद्रम् and अच्युतम् are taken as adjectives of उद्धववचः, “Uddhava’s words, wholly auspicious and unfailing”; अच्युतम् as Kṛṣṇa's name is the other reading."
   देवर्षिर्यदुवृद्धाश्च:
     split:
       - { form: देवर्षिः, lemma: देवर्षि, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "the divine sage (Nārada)" }
@@ -521,9 +525,9 @@
       - { form: नृपतिः, lemma: नृपति, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "the king (Yudhiṣṭhira)" }
       - { form: हत, lemma: हत, member: true, gloss: "destroyed" }
       - { form: अशुभः, lemma: अशुभ, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "inauspiciousness (हताशुभ 'whose evils were destroyed')" }
-  पराम्:
-    fix:
-      1: { lemma: पर, gloss: "supreme" }
+  परां:
+    split:
+      - { form: पराम्, lemma: पर, a: द्वितीया एकवचन स्त्रीलिङ्ग, gloss: "supreme" }
   निर्वृतिमश्रुलोचनो:
     split:
       - { form: निर्वृतिम्, lemma: निर्वृति, a: द्वितीया एकवचन स्त्रीलिङ्ग, gloss: "bliss" }
@@ -6240,9 +6244,10 @@
       - { form: प्रयुज्य, lemma: प्रयुज्, a: अव्यय ल्यप्, gloss: "having bestowed" }
       - { form: अवितथ, lemma: अवितथ, member: true, gloss: "unfailing" }
       - { form: आशिषः, lemma: आशिस्, a: द्वितीया बहुवचन स्त्रीलिङ्ग, gloss: "blessings" }
-  महाभागा:
-    fix:
-      1: { form: महाभागाः, lemma: महाभाग, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "the illustrious" }
+  अभ्यषिञ्चन्महाभागा:
+    split:
+      - { form: अभ्यषिञ्चन्, lemma: अभिषिच्, a: लङ् प्रथमपुरुष बहुवचन परस्मैपद, gloss: "consecrated" }
+      - { form: महाभागाः, lemma: महाभाग, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "the illustrious" }
   वृत्रघ्नं:
     split:
       - { form: वृत्रघ्नम्, lemma: वृत्रघ्न, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "slayer of Vṛtra (Indra)" }
@@ -6287,9 +6292,6 @@
   अनुस्रोतेन:
     split:
       - { form: अनुस्रोतेन, lemma: अनुस्रोतस्, a: तृतीया एकवचन नपुंसकलिङ्ग, gloss: "along the current" }
-  उपगम्य:
-    fix:
-      1: { a: अव्यय ल्यप्, gloss: "having approached" }
   प्रयागमुपगम्य:
     fix:
       2: { a: अव्यय ल्यप्, gloss: "having reached" }

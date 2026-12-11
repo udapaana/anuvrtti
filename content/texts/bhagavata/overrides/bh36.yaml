@@ -595,10 +595,10 @@
   शल्ये:
     fix:
       1: { gloss: "(for) an arrow-head" }
-  अकरोत्:
-    fix:
-      1: { gloss: "made" }
-
+  लुब्धकोऽकरोत्:
+    split:
+      - { form: लुब्धकः, lemma: लुब्धक, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "hunter" }
+      - { form: अकरोत्, lemma: कृ, a: लङ् प्रथमपुरुष एकवचन परस्मैपद, gloss: "made" }
 '11.1.24':
   भगवान्ज्ञातसर्वार्थ:
     split:
@@ -816,9 +816,10 @@
       - { form: प्रीतः, lemma: प्री, a: प्रथमा एकवचन पुंलिङ्ग क्त, gloss: "pleased" }
       - { form: तम्, lemma: तद्, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "him" }
       - { form: आह, lemma: ब्रू, a: लिट् प्रथमपुरुष एकवचन परस्मैपद, gloss: "said" }
-  हरेः:
-    fix:
-      1: { gloss: "of Hari" }
+  देवर्षिर्हरेः:
+    split:
+      - { form: देवर्षिः, lemma: देवर्षि, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "the divine sage (Nārada)" }
+      - { form: हरेः, lemma: हरि, a: षष्ठी एकवचन पुंलिङ्ग, gloss: "of Hari" }
   संस्मारितो:
     split:
       - { form: संस्मारितः, lemma: संस्मृ, a: प्रथमा एकवचन पुंलिङ्ग क्त णिच्, gloss: "reminded" }
@@ -1539,12 +1540,10 @@
       2: { a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "fearlessness" }
 
 '11.2.39':
-  सुभद्राणि:
-    fix:
-      1: { gloss: "very auspicious" }
   शृण्वन्सुभद्राणि:
-    fix:
-      1: { gloss: "hearing" }
+    split:
+      - { form: शृण्वन्, lemma: श्रु, a: प्रथमा एकवचन पुंलिङ्ग शतृ, gloss: "hearing" }
+      - { form: सुभद्राणि, lemma: सुभद्र, a: द्वितीया बहुवचन नपुंसकलिङ्ग, gloss: "very auspicious" }
   रथाङ्गपाणेर्जन्मानि:
     split:
       - { form: रथाङ्ग, lemma: रथाङ्ग, member: true, gloss: "discus" }
@@ -2569,9 +2568,10 @@
   साधुषु:
     fix:
       1: { gloss: "among the saints" }
-  भूतेषु:
-    fix:
-      1: { a: सप्तमी बहुवचन नपुंसकलिङ्ग }
+  भूतेष्वद्धा:
+    split:
+      - { form: भूतेषु, lemma: भूत, a: सप्तमी बहुवचन नपुंसकलिङ्ग, gloss: "among beings" }
+      - { form: अद्धा, lemma: अद्धा, a: अव्यय, gloss: "truly" }
   प्रश्रयं:
     fix:
       1: { gloss: "humility" }
@@ -7662,9 +7662,6 @@
       - { form: ऋच्छति, lemma: ऋच्छ्, a: लट् प्रथमपुरुष एकवचन परस्मैपद, gloss: "attains" }
     note: "ऋच्छति is the present of √ṛ."
 '11.8.39':
-  उपकृतम्:
-    fix:
-      1: { a: द्वितीया एकवचन नपुंसकलिङ्ग क्त }
   तेनोपकृतमादाय:
     fix:
       2: { a: द्वितीया एकवचन नपुंसकलिङ्ग क्त, gloss: "the favour" }

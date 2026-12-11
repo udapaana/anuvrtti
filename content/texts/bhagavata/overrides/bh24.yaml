@@ -610,9 +610,11 @@
       - { form: आहरत्, lemma: आहृ, a: लङ् प्रथमपुरुष एकवचन परस्मैपद, gloss: "brought back" }
 
 '9.20.32':
-  दुदुहतुः:
-    fix:
-      1: { gloss: "yielded (as a cow its milk)" }
+  सर्वान्कामान्दुदुहतुः:
+    split:
+      - { form: सर्वान्, lemma: सर्व, a: द्वितीया बहुवचन पुंलिङ्ग, gloss: "all" }
+      - { form: कामान्, lemma: काम, a: द्वितीया बहुवचन पुंलिङ्ग, gloss: "desires" }
+      - { form: दुदुहतुः, lemma: दुह्, a: लिट् प्रथमपुरुष द्विवचन परस्मैपद, gloss: "yielded (as a cow its milk)" }
   रोदसी:
     fix:
       1: { a: प्रथमा द्विवचन स्त्रीलिङ्ग }
@@ -5755,8 +5757,8 @@
     fix:
       "1": { lemma: सुहृद्, a: द्वितीया बहुवचन पुंलिङ्ग, gloss: "friends" }
   भुवि:
-    fix:
-      "1": { gloss: "on earth" }
+    split:
+      - { form: भुवि, lemma: भू, a: सप्तमी एकवचन स्त्रीलिङ्ग, gloss: "on earth" }
 
 '9.20.29':
   भरतस्य:

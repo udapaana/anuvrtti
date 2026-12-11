@@ -1451,9 +1451,12 @@
       - { form: कीर्तये, lemma: कीर्ति, a: चतुर्थी एकवचन पुंलिङ्ग, gloss: "whose fame (is stainless)" }
 
 '10.87.47':
-  आनम्य:
-    fix:
-      1: { a: अव्यय ल्यप् }
+  इत्याद्यमृषिमानम्य:
+    split:
+      - { form: इति, lemma: इति, a: अव्यय, gloss: "thus" }
+      - { form: आद्यम्, lemma: आद्य, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "the primal" }
+      - { form: ऋषिम्, lemma: ऋषि, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "sage" }
+      - { form: आनम्य, lemma: आनम्, a: अव्यय ल्यप्, gloss: "having bowed" }
   तच्छिष्यांश्च:
     split:
       - { form: तद्, lemma: तद्, member: true, gloss: "his" }
@@ -2562,10 +2565,10 @@
     split:
       - { form: सम, lemma: सम, member: true, gloss: "equal" }
       - { form: चेतसाम्, lemma: चेतस्, a: षष्ठी बहुवचन पुंलिङ्ग, gloss: "of those whose minds (are even)" }
-  आहुः:
-    fix:
-      1: { lemma: ब्रू, a: लिट् प्रथमपुरुष बहुवचन परस्मैपद, gloss: "they say" }
-
+  यमाहुः:
+    split:
+      - { form: यम्, lemma: यद्, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "whom" }
+      - { form: आहुः, lemma: ब्रू, a: लिट् प्रथमपुरुष बहुवचन परस्मैपद, gloss: "they say" }
 '10.89.17':
   मूर्तिर्ब्राह्मणास्त्विष्टदेवताः:
     split:

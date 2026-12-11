@@ -2968,12 +2968,6 @@
       - { form: सीदत्, lemma: सद्, member: true, gloss: sinking }
       - { form: कर्म, lemma: कर्मन्, member: true, gloss: karma }
       - { form: तन्त्रम्, lemma: तन्त्र, a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "dependent on" }
-  उद्यत्सीदत्कर्मतन्त्रम्:
-    split:
-      - { form: उद्यत्, lemma: उद्या, member: true, gloss: rising }
-      - { form: सीदत्, lemma: सद्, member: true, gloss: sinking }
-      - { form: कर्म, lemma: कर्मन्, member: true, gloss: karma }
-      - { form: तन्त्रम्, lemma: तन्त्र, a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "dependent on" }
   स्मृतिस्तदनु:
     split:
       - { form: स्मृतिः, lemma: स्मृति, a: प्रथमा एकवचन स्त्रीलिङ्ग, gloss: memory }
@@ -4585,8 +4579,9 @@
   साङ्ख्यं:
     fix:
       1: { lemma: साङ्ख्य, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "Sāṅkhya" }
-  विनिश्चितम्:
+  पूर्वैर्विनिश्चितम्:
     split:
+      - { form: पूर्वैः, lemma: पूर्व, a: तृतीया बहुवचन पुंलिङ्ग, gloss: "by the ancients" }
       - { form: विनिश्चितम्, lemma: विनिश्चि, a: द्वितीया एकवचन नपुंसकलिङ्ग क्त, gloss: "determined" }
   यद्विज्ञाय:
     split:
@@ -5563,6 +5558,25 @@
       - { form: अव्यक्त, lemma: अव्यक्त, member: true, gloss: "the unmanifest" }
       - { form: अधिष्ठिताः, lemma: अधिष्ठा, a: प्रथमा बहुवचन पुंलिङ्ग क्त, gloss: "presided over" }
     note: "The edition prints पुरुषाव्यक्तधिष्ठिताः for पुरुषाव्यक्ताधिष्ठिताः; the corrected pada is given."
+  दृष्टं:
+    split:
+      - { form: दृष्टम्, lemma: दृश्, a: प्रथमा एकवचन नपुंसकलिङ्ग क्त, gloss: "seen" }
+  श्रुतं:
+    split:
+      - { form: श्रुतम्, lemma: श्रु, a: प्रथमा एकवचन नपुंसकलिङ्ग क्त, gloss: "heard" }
+  अनुध्यातं:
+    split:
+      - { form: अनुध्यातम्, lemma: अनुध्यै, a: प्रथमा एकवचन नपुंसकलिङ्ग क्त, gloss: "thought of" }
+  बुद्ध्या:
+    split:
+      - { form: बुद्ध्या, lemma: बुद्धि, a: तृतीया एकवचन स्त्रीलिङ्ग, gloss: "by the mind" }
+  वा:
+    split:
+      - { form: वा, lemma: वा, a: अव्यय, gloss: "or" }
+  पुरुषर्षभ:
+    split:
+      - { form: पुरुष, lemma: पुरुष, member: true, gloss: "man" }
+      - { form: ऋषभ, lemma: ऋषभ, a: सम्बोधन एकवचन पुंलिङ्ग, gloss: "bull (पुरुषर्षभ “best of men”)" }
 
 '11.25.32':
   गुणकर्मनिबन्धनाः:
@@ -6600,10 +6614,10 @@
   सुमनसो:
     fix:
       1: { form: सुमनसः, lemma: सुमनस्, a: प्रथमा बहुवचन स्त्रीलिङ्ग, gloss: flowers }
-  दीपोऽन्नाद्यम्:
-    fix:
-      2: { a: प्रथमा एकवचन नपुंसकलिङ्ग }
-
+  दीपोऽन्नाद्यं:
+    split:
+      - { form: दीपः, lemma: दीप, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "lamp" }
+      - { form: अन्नाद्यम्, lemma: अन्नाद्य, a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "food" }
 '11.27.19':
   सम्भृतसम्भारः:
     split:
@@ -6809,6 +6823,27 @@
     split:
       - { form: कुमुदेक्षणम्, lemma: कुमुदेक्षण, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "Kumudekṣaṇa" }
     note: "The edition prints कमुदेक्षणम् for कुमुदेक्षणम्; the corrected pada is given."
+  नन्दं:
+    split:
+      - { form: नन्दम्, lemma: नन्द, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "Nanda" }
+  सुनन्दं:
+    split:
+      - { form: सुनन्दम्, lemma: सुनन्द, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "Sunanda" }
+  गरुडं:
+    split:
+      - { form: गरुडम्, lemma: गरुड, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "Garuḍa" }
+  प्रचण्डं:
+    split:
+      - { form: प्रचण्डम्, lemma: प्रचण्ड, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "Pracaṇḍa" }
+  चण्डं:
+    split:
+      - { form: चण्डम्, lemma: चण्ड, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "Caṇḍa" }
+  एव:
+    split:
+      - { form: एव, lemma: एव, a: अव्यय, gloss: "indeed" }
+  च:
+    split:
+      - { form: च, lemma: च, a: अव्यय, gloss: "and" }
 
 '11.27.29':
   विष्वक्षेनं:
@@ -7121,7 +7156,7 @@
   शिरो:
     fix:
       1: { form: शिरः, lemma: शिरस्, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: head }
-  परस्परं:
+  परस्परम्:
     fix:
       1: { a: अव्यय, gloss: mutually }
   मामीश:

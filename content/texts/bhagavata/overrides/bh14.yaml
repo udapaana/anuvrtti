@@ -2540,8 +2540,8 @@
       - { form: दारान्, lemma: दार, a: द्वितीया बहुवचन पुंलिङ्ग, gloss: "wives" }
       - { form: प्रार्थ्याम्, lemma: प्रार्थ्, a: द्वितीया एकवचन स्त्रीलिङ्ग ण्यत्, gloss: "to be desired, coveted" }
   श्रियं:
-    fix:
-      1: { gloss: "fortune, royal splendour" }
+    split:
+      - { form: श्रियम्, lemma: श्री, a: द्वितीया एकवचन स्त्रीलिङ्ग, gloss: "fortune, royal splendour" }
   सदयावलोकाम्:
     split:
       - { form: सदय, lemma: सदय, member: true, gloss: "compassionate" }
@@ -3133,9 +3133,9 @@
     split:
       - { form: पुत्र, lemma: पुत्र, member: true, gloss: "son" }
       - { form: शतम्, lemma: शत, a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "hundred" }
-  सरघायाम्:
+  तस्मात्सरघायां:
     fix:
-      1: { gloss: "Saraghā (his wife)" }
+      2: { gloss: "Saraghā (his wife)" }
   मधुर्नामाभवन्मधोः:
     fix:
       1: { lemma: मधु, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Madhu (name)" }
@@ -3170,9 +3170,6 @@
   विषूच्यां:
     fix:
       1: { gloss: "Viṣūcī (his wife)" }
-  बिन्दुमत्यां:
-    fix:
-      1: { gloss: "Bindumatī (his wife)" }
   मरीचिर्मरीचेर्बिन्दुमत्यां:
     fix:
       1: { gloss: "Marīci (name)" }
@@ -3238,11 +3235,9 @@
       - { form: भूमण्डल, lemma: भूमण्डल, member: true, gloss: "the orb of the earth" }
       - { form: आयाम, lemma: आयाम, member: true, gloss: "extent" }
       - { form: विशेषः, lemma: विशेष, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "particular" }
-  आदित्यः:
-    fix:
-      1: { gloss: "the sun" }
   यावदादित्यस्तपति:
     fix:
+      2: { gloss: "the sun" }
       3: { lemma: तप्, a: लट् प्रथमपुरुष एकवचन परस्मैपद, gloss: "shines, burns" }
   ज्योतिषां:
     fix:
@@ -4375,8 +4370,8 @@
       - { form: प्रभाव, lemma: प्रभाव, member: true, gloss: "power" }
       - { form: अभिज्ञाः, lemma: अभिज्ञ, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "knowing" }
   आत्यन्तिकी:
-    fix:
-      1: { gloss: "final, absolute" }
+    split:
+      - { form: आत्यन्तिकी, lemma: आत्यन्तिक, a: प्रथमा एकवचन स्त्रीलिङ्ग, gloss: "final, absolute" }
   वासुदेवेऽनुपरतभक्तियोगलाभेनैवोपेक्षितान्यार्थात्मगतयो:
     split:
       - { form: वासुदेवे, lemma: वासुदेव, a: सप्तमी एकवचन पुंलिङ्ग, gloss: "in Vāsudeva" }
@@ -5022,8 +5017,9 @@
       - { form: अर्हणे, lemma: अर्हण, a: सप्तमी एकवचन नपुंसकलिङ्ग, gloss: "in worship" }
     note: "The edition prints अर्हण ईशिरे for अर्हणे ईशिरे."
   ईशिरे:
-    fix:
-      1: { gloss: "are able" }
+    split:
+      - { form: ईशिरे, lemma: ईश्, a: लट् प्रथमपुरुष बहुवचन आत्मनेपद, gloss: "are able" }
+    note: "ईशिरे: the epic/Vedic -इरे for -अते (ईशते), taken as लट् of ईश् (अदादि); not a लिट्, which would be ईशाञ्चक्रे."
   स्पर्शनधर्षितेन्द्रियाः:
     split:
       - { form: स्पर्शन, lemma: स्पर्शन, member: true, gloss: "touch" }
@@ -5818,6 +5814,97 @@
     fix:
       2: { gloss: "recites" }
 
+'5.18.18':
+  ओं:
+    split:
+      - { form: ओम्, lemma: ओम्, a: अव्यय, gloss: "Om" }
+  ह्रां:
+    split:
+      - { form: ह्रां, lemma: ह्रां, a: अव्यय, gloss: "the seed-syllable (बीजाक्षर) hrāṃ" }
+  ह्रीं:
+    split:
+      - { form: ह्रीं, lemma: ह्रीं, a: अव्यय, gloss: "the seed-syllable (बीजाक्षर) hrīṃ" }
+  ह्रूं:
+    split:
+      - { form: ह्रूं, lemma: ह्रूं, a: अव्यय, gloss: "the seed-syllable (बीजाक्षर) hrūṃ" }
+  ओं#2:
+    split:
+      - { form: ओम्, lemma: ओम्, a: अव्यय, gloss: "Om" }
+  नमो:
+    split:
+      - { form: नमः, lemma: नमस्, a: अव्यय, gloss: "homage" }
+  भगवते:
+    split:
+      - { form: भगवते, lemma: भगवत्, a: चतुर्थी एकवचन पुंलिङ्ग, gloss: "to the Lord" }
+  हृषीकेशाय:
+    split:
+      - { form: हृषीकेशाय, lemma: हृषीकेश, a: चतुर्थी एकवचन पुंलिङ्ग, gloss: "to Hṛṣīkeśa (the lord of the senses)" }
+  सर्वगुणविशेषैर्विलक्षितात्मने:
+    split:
+      - { form: सर्व, lemma: सर्व, member: true, gloss: "all" }
+      - { form: गुण, lemma: गुण, member: true, gloss: "quality" }
+      - { form: विशेषैः, lemma: विशेष, a: तृतीया बहुवचन पुंलिङ्ग, gloss: "by the particular features" }
+      - { form: विलक्षित, lemma: विलक्षित, member: true, gloss: "distinguished" }
+      - { form: आत्मने, lemma: आत्मन्, a: चतुर्थी एकवचन पुंलिङ्ग, gloss: "to the self" }
+    note: "to him whose self is made known by all the particular qualities"
+  आकूतीनां:
+    split:
+      - { form: आकूतीनाम्, lemma: आकूति, a: षष्ठी बहुवचन स्त्रीलिङ्ग, gloss: "of the intentions" }
+  चित्तीनां:
+    split:
+      - { form: चित्तीनाम्, lemma: चित्ति, a: षष्ठी बहुवचन स्त्रीलिङ्ग, gloss: "of the perceptions" }
+  चेतसां:
+    split:
+      - { form: चेतसाम्, lemma: चेतस्, a: षष्ठी बहुवचन नपुंसकलिङ्ग, gloss: "of the minds" }
+  विशेषाणां:
+    split:
+      - { form: विशेषाणाम्, lemma: विशेष, a: षष्ठी बहुवचन पुंलिङ्ग, gloss: "of the particulars" }
+  चाधिपतये:
+    split:
+      - { form: च, lemma: च, a: अव्यय, gloss: "and" }
+      - { form: अधिपतये, lemma: अधिपति, a: चतुर्थी एकवचन पुंलिङ्ग, gloss: "to the overlord" }
+  षोडशकलाय:
+    split:
+      - { form: षोडश, lemma: षोडशन्, member: true, gloss: "sixteen" }
+      - { form: कलाय, lemma: कल, a: चतुर्थी एकवचन पुंलिङ्ग, gloss: "to him of sixteen parts (षोडशकल बहुव्रीहि)" }
+  च्छन्दोमयायान्नमयायामृतमयाय:
+    split:
+      - { form: छन्दस्, lemma: छन्दस्, member: true, gloss: "the Vedic metres" }
+      - { form: मयाय, lemma: मय, a: चतुर्थी एकवचन पुंलिङ्ग, gloss: "to him made of (मय, मयट्)" }
+      - { form: अन्न, lemma: अन्न, member: true, gloss: "food" }
+      - { form: मयाय, lemma: मय, a: चतुर्थी एकवचन पुंलिङ्ग, gloss: "to him made of" }
+      - { form: अमृत, lemma: अमृत, member: true, gloss: "nectar, immortality" }
+      - { form: मयाय, lemma: मय, a: चतुर्थी एकवचन पुंलिङ्ग, gloss: "to him made of" }
+    note: "च्छ is छ doubled by sandhi after the long vowel (छन्दोमयाय)"
+  सर्वमयाय:
+    split:
+      - { form: सर्व, lemma: सर्व, member: true, gloss: "all" }
+      - { form: मयाय, lemma: मय, a: चतुर्थी एकवचन पुंलिङ्ग, gloss: "to him made of" }
+  सहसे:
+    split:
+      - { form: सहसे, lemma: सहस्, a: चतुर्थी एकवचन नपुंसकलिङ्ग, gloss: "to strength" }
+  ओजसे:
+    split:
+      - { form: ओजसे, lemma: ओजस्, a: चतुर्थी एकवचन नपुंसकलिङ्ग, gloss: "to vigour" }
+  बलाय:
+    split:
+      - { form: बलाय, lemma: बल, a: चतुर्थी एकवचन नपुंसकलिङ्ग, gloss: "to power" }
+  कान्ताय:
+    split:
+      - { form: कान्ताय, lemma: कान्त, a: चतुर्थी एकवचन पुंलिङ्ग, gloss: "to the beloved" }
+  कामाय:
+    split:
+      - { form: कामाय, lemma: काम, a: चतुर्थी एकवचन पुंलिङ्ग, gloss: "to Kāma, desire" }
+  नमस्ते:
+    split:
+      - { form: नमः, lemma: नमस्, a: अव्यय, gloss: "homage" }
+      - { form: ते, lemma: युष्मद्, a: चतुर्थी एकवचन, gloss: "to you" }
+  उभयत्र:
+    split:
+      - { form: उभयत्र, lemma: उभयत्र, a: अव्यय, gloss: "in both (worlds)" }
+  भूयात्:
+    split:
+      - { form: भूयात्, lemma: भू, a: आशीर्लिङ् प्रथमपुरुष एकवचन परस्मैपद, gloss: "may it be" }
 '5.18.19':
   परिपान्त्यपत्यं:
     split:

@@ -445,7 +445,7 @@
   सप्तदशोऽश्नुते:
     split:
       - { form: सप्तदशः, lemma: सप्तदश, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "the seventeenth" }
-      - { form: अश्नुते, lemma: अश्, a: लट् प्रथमपुरुष एकवचन आत्मनेपद, gloss: "enjoys" }
+      - { form: अश्नुते, lemma: अश्, a: लट् प्रथमपुरुष एकवचन आत्मनेपद, gloss: "enjoys, experiences" }
   स्वार्थान्पञ्च:
     fix:
       2: { lemma: पञ्चन्, a: द्वितीया बहुवचन पुंलिङ्ग, gloss: five }
@@ -453,9 +453,6 @@
     split:
       - { form: वेद, lemma: विद्, a: लिट् प्रथमपुरुष एकवचन परस्मैपद, gloss: knows }
       - { form: अथ, lemma: अथ, a: अव्यय, gloss: and }
-  अश्नुते:
-    fix:
-      1: { gloss: "enjoys, experiences" }
   पञ्चभिः:
     split:
       - { form: पञ्चभिः, lemma: पञ्चन्, a: तृतीया बहुवचन नपुंसकलिङ्ग, gloss: "by five (the five organs of action)" }
@@ -1695,7 +1692,7 @@
       - { form: यः, lemma: यद्, a: प्रथमा एकवचन पुंलिङ्ग, gloss: who }
       - { form: अनुग्रह, lemma: अनुग्रह, member: true, gloss: favour }
       - { form: अर्थम्, lemma: अर्थ, a: अव्यय, gloss: "for the sake of" }
-  भजताम्:
+  भजतां:
     split:
       - { form: भजताम्, lemma: भज्, a: षष्ठी बहुवचन पुंलिङ्ग शतृ, gloss: "of those who worship" }
   पादमूलमनामरूपो:
@@ -2556,10 +2553,6 @@
       - { form: न, lemma: न, a: अव्यय, gloss: not }
       - { form: अनुभूय, lemma: अनुभू, a: अव्यय ल्यप्, gloss: "without experiencing" }
     note: "न अनुभूय: the negative is with the gerund, 'if he has not experienced'."
-  विषयतीक्ष्णताम्:
-    split:
-      - { form: विषय, lemma: विषय, member: true, gloss: "sense-objects" }
-      - { form: तीक्ष्णताम्, lemma: तीक्ष्णता, a: द्वितीया एकवचन स्त्रीलिङ्ग, gloss: "the sharpness (pain)" }
   निर्विद्यते:
     fix:
       1: { gloss: "becomes disgusted, turns away" }
@@ -3401,9 +3394,6 @@
     note: "The edition drops the visarga of प्लवाः before इव."
 
 '6.7.15':
-  अथ:
-    fix:
-      1: { gloss: "therefore" }
   द्विजम्:
     fix:
       1: { gloss: "the brahmin" }
@@ -3809,13 +3799,6 @@
     split:
       - { form: स, lemma: स, member: true, gloss: "with" }
       - { form: विसर्गम्, lemma: विसर्ग, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "visarga" }
-  तत्:
-    fix:
-      1: { a: "द्वितीया एकवचन नपुंसकलिङ्ग", gloss: "that" }
-  सर्वदिक्षु:
-    split:
-      - { form: सर्व, lemma: सर्व, member: true, gloss: "all" }
-      - { form: दिक्षु, lemma: दिश्, a: सप्तमी बहुवचन स्त्रीलिङ्ग, gloss: "in the directions" }
   विनिर्दिशेत्:
     split:
       - { form: विनिर्दिशेत्, lemma: विनिर्दिश्, a: विधिलिङ् प्रथमपुरुष एकवचन परस्मैपद, gloss: "one should designate" }
@@ -9034,12 +9017,10 @@
     split:
       - { form: प्रत्युत्तिष्ठेत्, lemma: प्रत्युत्था, a: विधिलिङ् प्रथमपुरुष एकवचन परस्मैपद, gloss: "should rise to meet" }
       - { form: इति, lemma: इति, a: अव्यय, gloss: "thus" }
-  ब्रूयुः:
+  ब्रूयुर्धर्मं:
     fix:
       1: { gloss: "they should say" }
-  धर्मं:
-    fix:
-      1: { gloss: "dharma" }
+      2: { gloss: "dharma" }
   परं:
     fix:
       1: { a: "द्वितीया एकवचन पुंलिङ्ग", gloss: "the highest" }
@@ -10210,8 +10191,8 @@
       - { form: एव, lemma: एव, a: अव्यय, gloss: "itself" }
       - { form: अन्तर्दधे, lemma: अन्तर्धा, a: लिट् प्रथमपुरुष एकवचन आत्मनेपद, gloss: "vanished" }
   हरिः:
-    fix:
-      1: { gloss: "Hari" }
+    split:
+      - { form: हरिः, lemma: हरि, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Hari" }
 
 '6.10.3':
   अपि:

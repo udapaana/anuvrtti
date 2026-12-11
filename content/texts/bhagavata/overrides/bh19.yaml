@@ -435,8 +435,8 @@
 
 '7.10.47':
   मृगेन्द्रलीलां:
-    fix:
-      1: { gloss: "lion-lord (मृगेन्द्र 'the man-lion')" }
+    split:
+      - { form: मृगेन्द्रलीलाम्, lemma: मृगेन्द्रलीला, a: द्वितीया एकवचन स्त्रीलिङ्ग, gloss: "the sport of the lion-lord (मृगेन्द्र 'the man-lion')" }
   दैत्येन्द्रयूथपवधं:
     split:
       - { form: दैत्य, lemma: दैत्य, member: true, gloss: "Daitya" }
@@ -510,8 +510,9 @@
       - { form: पद्मज, lemma: पद्मज, member: true, gloss: "Brahmā" }
       - { form: आदिभिः, lemma: आदि, a: तृतीया बहुवचन पुंलिङ्ग }
   वस्तुतयोपवर्णितम्:
-    fix:
-      1: { gloss: "as a real thing" }
+    split:
+      - { form: वस्तुतया, lemma: वस्तुता, a: तृतीया एकवचन स्त्रीलिङ्ग, gloss: "as a real thing" }
+      - { form: उपवर्णितम्, lemma: उपवर्णित, a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "described" }
   धिया:
     split:
       - { form: धिया, lemma: धी, a: तृतीया एकवचन स्त्रीलिङ्ग, gloss: "by the mind" }
@@ -971,9 +972,13 @@
 
 '7.11.22':
   धृतिस्तेजस्त्यागश्चात्मजयः:
-    fix:
-      1: { gloss: "firmness" }
-      2: { gloss: "vigour" }
+    split:
+      - { form: धृतिः, lemma: धृति, a: प्रथमा एकवचन स्त्रीलिङ्ग, gloss: "firmness" }
+      - { form: तेजः, lemma: तेजस्, a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "vigour" }
+      - { form: त्यागः, lemma: त्याग, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "generosity" }
+      - { form: च, lemma: च, a: अव्यय, gloss: "and" }
+      - { form: आत्म, lemma: आत्मन्, member: true, gloss: "self" }
+      - { form: जयः, lemma: जय, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "conquest (आत्मजय 'self-mastery')" }
   क्षत्रलक्षणम्:
     split:
       - { form: क्षत्र, lemma: क्षत्र, member: true }
@@ -1406,8 +1411,9 @@
 
 '7.13.3':
   नारायणपरायणः:
-    fix:
-      1: { gloss: "Nārāyaṇa" }
+    split:
+      - { form: नारायण, lemma: नारायण, member: true, gloss: "Nārāyaṇa" }
+      - { form: परायणः, lemma: परायण, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "devoted to (नारायणपरायण 'whose refuge is Nārāyaṇa')" }
   चरेद्भिक्षुरात्मारामोऽनपाश्रयः:
     fix:
       1: { gloss: "should wander" }
@@ -1680,8 +1686,11 @@
 
 '7.13.26':
   मनःसंस्पर्शजान्दृष्ट्वा:
-    fix:
-      1: { gloss: "mind" }
+    split:
+      - { form: मनस्, lemma: मनस्, member: true, gloss: "mind" }
+      - { form: संस्पर्श, lemma: संस्पर्श, member: true, gloss: "contact" }
+      - { form: जान्, lemma: ज, a: द्वितीया बहुवचन पुंलिङ्ग, gloss: "born of" }
+      - { form: दृष्ट्वा, lemma: दृश्, a: अव्यय क्त्वा, gloss: "having seen" }
   सुखमस्यात्मनो:
     split:
       - { form: सुखम्, lemma: सुख, a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "happiness" }
@@ -1770,8 +1779,9 @@
       - { form: अलब्ध, lemma: अलब्ध, member: true, gloss: "not obtained" }
       - { form: निद्राणाम्, lemma: निद्र, a: षष्ठी बहुवचन पुंलिङ्ग, gloss: "whose sleep" }
   सर्वतोऽभिविशङ्किनाम्:
-    fix:
-      1: { gloss: "from all sides" }
+    split:
+      - { form: सर्वतः, lemma: सर्वतस्, a: अव्यय, gloss: "from all sides" }
+      - { form: अभिविशङ्किनाम्, lemma: अभिविशङ्किन्, a: षष्ठी बहुवचन पुंलिङ्ग, gloss: "of the suspicious" }
   लुब्धानामजितात्मनाम्:
     fix:
       1: { a: षष्ठी बहुवचन पुंलिङ्ग, gloss: "greedy" }
@@ -3550,9 +3560,9 @@
       - { form: जाया, lemma: जाया, member: true, gloss: "wife" }
       - { form: आत्मज, lemma: आत्मज, member: true, gloss: "son" }
       - { form: आदिषु, lemma: आदि, a: सप्तमी बहुवचन पुंलिङ्ग, gloss: "and so on" }
-  मुच्यमानेषु:
-    split:
-      - { form: मुच्यमानेषु, lemma: मुच्, a: सप्तमी बहुवचन पुंलिङ्ग शानच् कर्मणि, gloss: "being released" }
+  विमुञ्चेन्मुच्यमानेषु:
+    fix:
+      2: { lemma: मुच्, a: "सप्तमी बहुवचन पुंलिङ्ग शानच् कर्मणि", gloss: "being released" }
 
 '7.14.7':
   चान्तरीक्षं:
