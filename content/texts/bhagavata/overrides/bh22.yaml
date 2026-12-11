@@ -1043,7 +1043,7 @@
       - { form: आशयन्, lemma: आशंस्, a: प्रथमा एकवचन पुंलिङ्ग शतृ, gloss: "desiring, hoping for" }
       - { form: पुंस्त्वम्, lemma: पुंस्त्व, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "manhood" }
       - { form: उपाधावत, lemma: उपाधाव्, a: लङ् प्रथमपुरुष एकवचन आत्मनेपद, gloss: "ran up to, approached" }
-    note: "आशयन् is read as a participle meaning 'wishing for' (the commentators gloss it आशंसन्); the formation is irregular, and the sense — 'wishing to regain Sudyumna's manhood' — is not in doubt."
+    note: "आशयन् is the present participle of the denominative आशयति, from आशय 'intent, wish' (the commentators gloss it आशंसन्): 'wishing for Sudyumna's manhood'. The lemma names the root of the commentators' gloss; the denominative has none of its own."
   दशां:
     fix: { 1: { a: "द्वितीया एकवचन स्त्रीलिङ्ग", gloss: "condition, state" } }
   शङ्करम्:
@@ -3874,8 +3874,10 @@
       - { form: आसीत्, lemma: अस्, a: लङ् प्रथमपुरुष एकवचन परस्मैपद, gloss: "was (born)" }
       - { form: कृशाश्वः, lemma: कृशाश्व, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Kṛśāśva" }
   सहदेवजः:
-    fix: { 1: { gloss: "born together with Sahadeva" } }
-    note: "Doubtful compound; read as 'born along with (his brother) Sahadeva', the commentators supplying सहदेवश्च."
+    split:
+      - { form: सह, lemma: सह, member: true, gloss: "together with" }
+      - { form: देवजः, lemma: देवज, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Devaja (with Devaja)" }
+    note: "सह-देवजः is a bahuvrīhi with सह (2.2.28), agreeing with कृशाश्वः: Saṃyama's sons were Kṛśāśva and, with him, Devaja, as the genealogies name them. Read सहदेव-जः, 'born of Sahadeva', the compound is also grammatical, but no Sahadeva stands in this line."
 
 '9.2.35':
   इष्ट्वा:
@@ -4098,8 +4100,9 @@
     split:
       - { form: जरा, lemma: जरा, member: true, gloss: "old age" }
       - { form: ग्रस्तम्, lemma: ग्रस्, a: द्वितीया एकवचन पुंलिङ्ग क्त, gloss: "seized" }
-      - { form: असत्यसम्मतम्, lemma: असत्यसम्मत, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "(read) honoured by the good (cf. सत्सम्मत)" }
-    note: "असत्यसम्मतम् is obscure; taken here with the commentators as 'approved of by the virtuous', an epithet of the old husband in contrast with the paramour (जारम्)."
+      - { form: असति, lemma: असती, a: सम्बोधन एकवचन स्त्रीलिङ्ग, gloss: "O unchaste one" }
+      - { form: असम्मतम्, lemma: असम्मत, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "not to your liking" }
+    note: "असत्यसम्मतम् is असति असम्मतम्: Śaryāti calls his daughter असति, 'unchaste one', and the old husband she has left is असम्मतम्, 'not to your liking' (Śrīdhara: अनभिमतम्)."
   विहाय:
     fix: { 1: { a: "अव्यय ल्यप्", gloss: "having left" } }
   जारं:
@@ -4401,7 +4404,7 @@
     split:
       - { form: यत्, lemma: यद्, a: अव्यय, gloss: "so that, which (for which reason)" }
       - { form: कामाः, lemma: काम, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "desires" }
-    note: "Doubtful construction; read यत् as a connective, with कामाः (the pleasures of sovereignty, स्वाराज्यपरिभाविताः) as subject of संवर्धयन्ति."
+    note: "यत् is 'because' (यस्मात्), tying the verse to the last; कामाः is the subject of न … संवर्धयन्ति: the pleasures, slighted by his inner sovereignty (स्वाराज्यपरिभाविताः) and rare even for the siddhas, did not gladden him (पश्यतः, षष्ठी) who saw Mukunda in his heart."
   स्वाराज्यपरिभाविताः:
     split:
       - { form: स्वाराज्य, lemma: स्वाराज्य, member: true, gloss: "sovereignty, independent rule" }

@@ -1215,15 +1215,15 @@
   वृष्णिधूर्य:
     split:
       - { form: वृष्णि, lemma: वृष्णि, member: true, gloss: "the Vṛṣṇis" }
-      - { form: धूर्य, lemma: धूर्य, a: सम्बोधन एकवचन पुंलिङ्ग, gloss: "O foremost, bearer of the yoke" }
+      - { form: धूर्य, lemma: धुर्य, a: सम्बोधन एकवचन पुंलिङ्ग, gloss: "O foremost, bearer of the yoke" }
   ते:
     fix:
       1: { form: ते, lemma: युष्मद्, a: षष्ठी एकवचन, gloss: "your" }
   चरणमीयुषां:
     split:
       - { form: चरणम्, lemma: चरण, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "foot" }
-      - { form: ईयुषाम्, lemma: उपे, a: षष्ठी बहुवचन पुंलिङ्ग क्वसु, gloss: "of those who have approached" }
-    note: "ईयुषाम् is the perfect participle (क्वसु) of √इ, 'who have gone to'; the lemma is given with उप for 'approach'."
+      - { form: ईयुषाम्, lemma: इ, a: षष्ठी बहुवचन पुंलिङ्ग क्वसु, gloss: "of those who have gone to (your feet)" }
+    note: "ईयुषाम् is the perfect participle (क्वसु) of इ, 'who have gone to'."
   संसृतेर्भयात्:
     fix:
       1: { gloss: "of the cycle of rebirth, saṃsāra" }
@@ -4127,9 +4127,9 @@
   इवाचलभूतिः:
     split:
       - { form: इव, lemma: इव, a: अव्यय, gloss: "like" }
-      - { form: अचल, lemma: अचल, member: true, gloss: "mountain, unmoving" }
-      - { form: भूतिः, lemma: भूति, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "splendour (अचलभूतिः 'of mountain-like splendour')" }
-    note: "अचल read as 'mountain' (cf. the Lord's unmoving majesty); doubtful."
+      - { form: अचल, lemma: अचल, member: true, gloss: "unfailing, constant" }
+      - { form: भूतिः, lemma: भूति, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "fortune, Śrī (अचलभूतिः 'whose fortune never leaves him')" }
+    note: "अचलभूतिः is a bahuvrīhi, 'whose fortune (Śrī) is unfailing', as Śrīdhara takes it; अचल qualifies भूति, not 'mountain'."
   गिरितटेषु:
     split:
       - { form: गिरि, lemma: गिरि, member: true, gloss: "mountain" }
@@ -4265,8 +4265,8 @@
       - { form: हर्षः, lemma: हर्ष, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "joy (जातहर्षः 'delighted')" }
   उपरम्भति:
     split:
-      - { form: उपरम्भति, lemma: उपरम्भ्, a: लट् प्रथमपुरुष एकवचन परस्मैपद, gloss: "embraces, fills" }
-    note: "Doubtful verb; read as 'fills/embraces the universe' with the flute's sound."
+      - { form: उपरम्भति, lemma: उपरम्भ्, a: लट् प्रथमपुरुष एकवचन परस्मैपद, gloss: "fills with sound" }
+    note: "उपरम्भति is उप + रम्भ्, 'to sound' (रभि शब्दे, an आत्मनेपद root, here with an epic परस्मैपद ending): he fills the universe with the sound of his flute."
 
 '10.35.13':
   महदतिक्रमणशङ्कितचेता:
@@ -4380,11 +4380,11 @@
   वर्ष्मधुर्यगतिरीडितवेणुः:
     split:
       - { form: वर्ष्म, lemma: वर्ष्मन्, member: true, gloss: "stature" }
-      - { form: धुर्य, lemma: धुर्य, member: true, gloss: "lordly (elephant-like)" }
-      - { form: गतिः, lemma: गति, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "gait (वर्ष्मधुर्यगतिः 'of a gait like a noble elephant')" }
+      - { form: धुर्य, lemma: धुर्य, member: true, gloss: "foremost (वर्ष्मधुर्य 'foremost in bulk', the lordly elephant)" }
+      - { form: गतिः, lemma: गति, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "gait (वर्ष्मधुर्यगतिः 'with the gait of a lordly elephant')" }
       - { form: ईडित, lemma: ईड्, member: true, gloss: "praised" }
       - { form: वेणुः, lemma: वेणु, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "flute (ईडितवेणुः 'whose flute is praised')" }
-    note: "वर्ष्मधुर्यगतिः doubtful in sense; read as 'gait of a noble bearing'."
+    note: "वर्ष्मधुर्यगतिः is a bahuvrīhi: वर्ष्मधुर्य, 'the foremost in bulk', is the lordly elephant, and his gait is like its gait."
 
 '10.35.17':
   वयं:
@@ -4532,8 +4532,10 @@
       - { form: गवाम्, lemma: गो, a: षष्ठी बहुवचन स्त्रीलिङ्ग, gloss: "of the cows" }
   यदगध्रो:
     split:
-      - { form: यदगध्रः, lemma: यदगध्र, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "chief of the Yadus" }
-    note: "Obscure printed word; taken as 'foremost of the Yadus'."
+      - { form: यत्, lemma: यत्, a: अव्यय, gloss: "since, in that" }
+      - { form: अग, lemma: अग, member: true, gloss: "mountain" }
+      - { form: ध्रः, lemma: ध्र, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "holder (अगध्रः 'the mountain-holder')" }
+    note: "यदगध्रः is यत् + अगध्रः (Śrīdhara): ध्र, from धृ at the end of a compound, makes अगध्र, 'he who held up the mountain' (Govardhana)."
   वन्द्यमानचरणः:
     split:
       - { form: वन्द्यमान, lemma: वन्द्, member: true, gloss: "being saluted" }
@@ -4820,14 +4822,15 @@
       - { form: अच्युतम्, lemma: अच्युत, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "Acyuta (Kṛṣṇa)" }
   कटाक्षिप्याद्रवत्तूर्णमिन्द्रमुक्तोऽशनिर्यथा:
     split:
-      - { form: कटाक्षिप्य, lemma: कटाक्षिप्, a: अव्यय क्त्वा, gloss: "having glanced sidelong at" }
+      - { form: कट, lemma: कट, member: true, gloss: "the corner (of the eye), as in कटाक्ष" }
+      - { form: आक्षिप्य, lemma: आक्षिप्, a: अव्यय क्त्वा, gloss: "casting (a glance) at (कटाक्षिप्य 'glancing sidelong at')" }
       - { form: अद्रवत्, lemma: द्रु, a: लङ् प्रथमपुरुष एकवचन परस्मैपद, gloss: "rushed" }
       - { form: तूर्णम्, lemma: तूर्ण, a: अव्यय, gloss: "swiftly" }
       - { form: इन्द्र, lemma: इन्द्र, member: true, gloss: "Indra" }
       - { form: मुक्तः, lemma: मुच्, a: प्रथमा एकवचन पुंलिङ्ग क्त, gloss: "hurled" }
       - { form: अशनिः, lemma: अशनि, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "thunderbolt" }
       - { form: यथा, lemma: यथा, a: अव्यय, gloss: "like" }
-    note: "कटाक्षिप्य doubtful, perhaps कटाक्ष-क्षिप्य 'having cast a sidelong look'."
+    note: "कटाक्षिप्य is कट + आक्षिप्य, 'casting a sidelong look at' Acyuta: कट is the corner of the eye, as in कटाक्ष (कट + अक्ष)."
 
 '10.36.11':
   शृङ्गयोस्तं:
@@ -5546,9 +5549,9 @@
 '10.37.13':
   भूधरभूतानां:
     split:
-      - { form: भूधर, lemma: भूधर, member: true, gloss: "mountain, earth-bearing" }
-      - { form: भूतानाम्, lemma: भूत, a: षष्ठी बहुवचन पुंलिङ्ग, gloss: "who have become" }
-    note: "Probably for भूभारभूतानाम्, 'who have become a burden of the earth'; printed word kept."
+      - { form: भूधर, lemma: भूधर, member: true, gloss: "king (bearer of the earth)" }
+      - { form: भूतानाम्, lemma: भू, a: षष्ठी बहुवचन पुंलिङ्ग क्त, gloss: "who have become (भूधरभूतानाम् 'who have become kings')" }
+    note: "भूधरभूतानाम्, 'of the Daityas, Pramathas and Rākṣasas who have become kings': भूधर, 'earth-bearer', is the king here, as Śrīdhara takes it, not the mountain."
   दैत्यप्रमथरक्षसाम्:
     split:
       - { form: दैत्य, lemma: दैत्य, member: true, gloss: "Daitya" }
