@@ -1980,7 +1980,7 @@
       - { form: युधिष्ठिरः, lemma: युधिष्ठिर, a: प्रथमा एकवचन पुंलिङ्ग }
 
 '7.14.1':
-  यायाद्देवृषे:
+  यायाद्देवऋषे:
     split:
       - { form: यायात्, lemma: या, a: विधिलिङ् प्रथमपुरुष एकवचन परस्मैपद }
       - { form: देवर्षे, lemma: देवर्षि, a: सम्बोधन एकवचन पुंलिङ्ग, gloss: "O divine sage" }
@@ -2156,7 +2156,7 @@
       - { form: आसु, lemma: इदम्, a: सप्तमी बहुवचन स्त्रीलिङ्ग, gloss: "in these" }
 
 '7.14.27':
-  धर्मादिश्रेयाअवहान्:
+  धर्मादिश्रेयआवहान्:
     split:
       - { form: धर्म, lemma: धर्म, member: true }
       - { form: आदि, lemma: आदि, member: true }
@@ -4326,11 +4326,11 @@
       1: { a: लङ् प्रथमपुरुष एकवचन आत्मनेपद, gloss: "returned to" }
 
 '7.10.71':
-  विधान्यस्य:
+  एवंविधान्यस्य:
     split:
+      - { form: एवम्, lemma: एवम्, member: true, gloss: "thus, such" }
       - { form: विधानि, lemma: विध, a: प्रथमा बहुवचन नपुंसकलिङ्ग, gloss: "kinds (एवंविध 'of such a kind')" }
       - { form: अस्य, lemma: इदम्, a: षष्ठी एकवचन पुंलिङ्ग, gloss: "of this" }
-    note: "The edition prints एवं विधानि as two words; it is the one adjective एवंविधानि, \"of such kind\", agreeing with वीर्याणि."
   स्वमायया:
     split:
       - { form: स्व, lemma: स्व, member: true, gloss: "own" }
@@ -4807,10 +4807,10 @@
       - { form: प्रविष्टवत्, lemma: प्रविष्टवत्, a: अव्यय, gloss: "as if entered" }
 
 '7.12.16':
-  विधो:
-    fix:
-      1: { gloss: "of this sort (एवंविध)" }
-    note: "The edition prints एवं विधः as two words; it is the one adjective एवंविधः, \"of such a kind\"."
+  एवंविधो:
+    split:
+      - { form: एवम्, lemma: एवम्, member: true, gloss: "thus, such" }
+      - { form: विधः, lemma: विध, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "of this sort (एवंविध)" }
   यतिर्गृही:
     fix:
       1: { gloss: "ascetic" }

@@ -1,4 +1,6 @@
-# Carried from content/texts/bhagavata-condensed (the same verses, the same edition).
+# The edition's slips: those carried from content/texts/bhagavata-condensed (the
+# same verses, the same edition), and those the author passes of the whole text
+# met (overrides/bh*.yaml), each checked against the metre and the grammar.
 # The source's slips, put right in the printed line: section id → the word as
 # text.yaml prints it → { to, note }. See content/texts/OVERRIDES.md, "Corrections".
 # The notes are the authors' own, from the overrides of each word, shortened.
@@ -14,50 +16,1019 @@
   'वचस्तेशां': { to: 'वचस्तेषां', note: "The edition types तेशां for तेषां" }
 '1.2.28':
   'योग': { to: 'योगा', note: "The edition types योग; the line is वासुदेवपरा योगा वासुदेवपराः क्रियाः (योगाः before व), as the parallel members need" }
+'1.8.16':
+  'सर्वाश्चर्यमये': { to: 'सर्वाश्चर्यमयेऽच्युते', note: "The edition prints the avagraha of ऽच्युते as ञ् (सर्वाश्चर्यमये ञ्च्युते), an encoding slip for सर्वाश्चर्यमयेऽच्युते, \"in Acyuta, made of all wonders\"" }
+  'ञ्च्युते': { to: '', note: "The edition prints the avagraha of ऽच्युते as ञ् (सर्वाश्चर्यमये ञ्च्युते), an encoding slip for सर्वाश्चर्यमयेऽच्युते, \"in Acyuta, made of all wonders\"" }
+'1.12.33':
+  'भ्रातरो': { to: 'भ्रातरोऽच्युतचोदिताः', note: "The edition prints the avagraha as ञ् (भ्रातरो ञ्च्युतचोदिताः), an encoding slip for भ्रातरोऽच्युतचोदिताः, \"the brothers, urged by Acyuta\"" }
+  'ञ्च्युतचोदिताः': { to: '', note: "The edition prints the avagraha as ञ् (भ्रातरो ञ्च्युतचोदिताः), an encoding slip for भ्रातरोऽच्युतचोदिताः, \"the brothers, urged by Acyuta\"" }
+'1.14.6':
+  'जिष्णुर्बन्धुदिदृक्षयाज्': { to: 'जिष्णुर्बन्धुदिदृक्षया', note: "The edition carries the ज् of ज्ञातुम् onto the end of the first line (दिदृक्षयाज् | ञातुं), an encoding slip for दिदृक्षया | ज्ञातुं" }
+  'ञातुं': { to: 'ज्ञातुं', note: "The edition carries the ज् of ज्ञातुम् onto the end of the first line (दिदृक्षयाज् | ञातुं), an encoding slip for दिदृक्षया | ज्ञातुं" }
+'1.15.42':
+  'तच्चैकत्वे': { to: 'तच्चैकत्वेऽजुहोन्मुनिः', note: "The edition prints the avagraha as ञ् (तच्चैकत्वे ञ्जुहोत्), an encoding slip for तच्चैकत्वेऽजुहोत्, \"he offered (them) into oneness\"" }
+  'ञ्जुहोन्मुनिः': { to: '', note: "The edition prints the avagraha as ञ् (तच्चैकत्वे ञ्जुहोत्), an encoding slip for तच्चैकत्वेऽजुहोत्, \"he offered (them) into oneness\"" }
 '1.18.30':
-  'ब्रह्मृषेरंसे': { to: 'ब्रह्मर्षेरंसे', note: "The edition prints ब्रह्मृषेः; the stem is ब्रह्मर्षि (ब्रह्म + ऋषि, guṇa by 6.1.87)" }
+  'ब्रह्मृषेरंसे': { to: 'ब्रह्मऋषेरंसे', note: "The edition prints ब्रह्मृषेः, an encoding slip for ब्रह्मऋषेः (ब्रह्म + ऋषि with the hiatus the metre needs: ब्रह्मर्षेः would leave the pāda seven syllables)" }
 '1.19.4':
   'तक्षका': { to: 'तक्षकानलं', note: "तक्षकानलम् is one word, which the edition prints apart" }
   'नलं': { to: '', note: "तक्षकानलम् is one word, which the edition prints apart" }
+'2.2.9':
+  'रसन्नवक्त्रं': { to: 'प्रसन्नवक्त्रं', note: "The edition prints रसन्नवक्त्रं, a slip for प्रसन्नवक्त्रम् (the प्र lost), \"of gracious face\"" }
+'2.3.8':
+  'तन्वन्पित्न्यजेत्': { to: 'तन्वन्पितॄन्यजेत्', note: "The edition prints पित्न्यजेत् for पितॄन् यजेत्; the ॠ of पितॄन् has fallen out in the typing" }
+'2.3.21':
+  'कुरुते': { to: 'कुरुतः', note: "The edition prints कुरुते, a slip for कुरुतः: the subject is the dual करौ (\"the two hands\")" }
+'2.5.34':
+  'जीवो': { to: 'जीवोऽजीवमजीवयत्', note: "The edition prints the avagraha as ञ् (जीवो ञ्जीवम्), an encoding slip for जीवोऽजीवमजीवयत्, \"the Jīva quickened the lifeless (egg)\"" }
+  'ञ्जीवमजीवयत्': { to: '', note: "The edition prints the avagraha as ञ् (जीवो ञ्जीवम्), an encoding slip for जीवोऽजीवमजीवयत्, \"the Jīva quickened the lifeless (egg)\"" }
+'2.6.43':
+  'पित्णां': { to: 'पितॄणां', note: "The edition prints पित्णां for पितॄणाम् (the ॠ lost in the typing)" }
+'2.7.36':
+  'न्णां': { to: 'नृणां', note: "The edition prints न्णां for नृणाम् (the vowel ऋ lost in the typing)" }
+'2.7.49':
+  'विशीर्यते': { to: 'विशीर्यतेऽजः', note: "The edition prints the avagraha as ञ् (विशीर्यते ञ्जः), an encoding slip for विशीर्यतेऽजः, \"the unborn (Person) does not perish\"" }
+  'ञ्जः': { to: '', note: "The edition prints the avagraha as ञ् (विशीर्यते ञ्जः), an encoding slip for विशीर्यतेऽजः, \"the unborn (Person) does not perish\"" }
+'2.8.26':
+  'पिबतो': { to: 'पिबतोऽच्युतपीयूषम्तद्वाक्याब्धिविनिःसृतम्', note: "The edition prints the avagraha as ञ् (पिबतो ञ्च्युत-), an encoding slip for पिबतोऽच्युतपीयूषम्, \"drinking the nectar of Acyuta\"" }
+  'ञ्च्युतपीयूषम्तद्वाक्याब्धिविनिःसृतम्': { to: '', note: "The edition prints the avagraha as ञ् (पिबतो ञ्च्युत-), an encoding slip for पिबतोऽच्युतपीयूषम्, \"drinking the nectar of Acyuta\"" }
+'2.9.29':
+  'समुन्नद्धमदो': { to: 'समुन्नद्धमदोऽज', note: "The edition prints the avagraha as ञ् (समुन्नद्धमदो ञ्ज), an encoding slip for समुन्नद्धमदोऽज, with the vocative अज, \"O unborn\"" }
+  'ञ्ज': { to: '', note: "The edition prints the avagraha as ञ् (समुन्नद्धमदो ञ्ज), an encoding slip for समुन्नद्धमदोऽज, with the vocative अज, \"O unborn\"" }
+'2.10.51':
+  'राअज्ञः': { to: 'राज्ञः', note: "The edition prints राअज्ञः for राज्ञः (a stray अ)" }
+'3.1.20':
+  'क्षितिमेक': { to: 'क्षितिमेकचक्रामेकातपत्रामजितेन', note: "The edition breaks एकचक्राम् in two (एक | चक्राम्) and types a stray ल् in चक्राम्लेकातपत्राम्; the verse has क्षितिमेकचक्रामेकातपत्रामजितेन" }
+  'चक्राम्लेकातपत्रामजितेन': { to: '', note: "The edition breaks एकचक्राम् in two (एक | चक्राम्) and types a stray ल् in चक्राम्लेकातपत्राम्; the verse has क्षितिमेकचक्रामेकातपत्रामजितेन" }
+'3.1.27':
+  'स्वस्णां': { to: 'स्वसॄणां', note: "The edition prints स्वस्णाम् for स्वसॄणाम् (the ॠ lost in the typing)" }
+'3.3.26':
+  'पित्न्देवानृषींश्चैव': { to: 'पितॄन्देवानृषींश्चैव', note: "The edition prints पित्न् for पितॄन् (the ॠ lost in the typing)" }
+'3.7.33':
+  'ब्रह्मन्पित्णां': { to: 'ब्रह्मन्पितॄणां', note: "The edition prints पित्णां for पितॄणाम् (the ॠ lost in the typing)" }
+'3.11.12':
+  'न्णां': { to: 'नृणां', note: "The edition prints न्णाम् for नृणाम् (the vowel ऋ lost in the typing)" }
+'3.24.21':
+  'स्वदुहित्ः': { to: 'स्वदुहितॄः', note: "The edition prints स्वदुहित्ः, a slip for स्वदुहितॄः, the accusative plural of दुहितृ (the ॠ lost in the typing)" }
+'3.32.2':
+  'क्रतुभिर्देवान्पित्ंश्च': { to: 'क्रतुभिर्देवान्पितॄंश्च', note: "The edition prints पित्ंश्च, a slip for पितॄंश्च (पितॄन् + च)" }
+'3.32.17':
+  'पित्न्यजन्त्यनुदिनं': { to: 'पितॄन्यजन्त्यनुदिनं', note: "The edition prints पित्न्- for पितॄन्, a typing slip" }
+'4.4.28':
+  'महधा': { to: 'महद्धा', note: "The edition prints महधा, a slip for महद्धा (महत् + हा, the ह becoming ध after द् by 8.4.62): महद्धा हेति, \"a great cry of 'alas, alas'\"" }
+'4.6.42':
+  'आने': { to: 'जाने', note: "The edition prints आने, a typing slip for जाने (\"I know\", ज्ञा)" }
+  'यत्तद्ब्रह्मा': { to: 'यत्तद्ब्रह्म', note: "The edition prints ब्रह्मा, a slip for the neuter ब्रह्म that यत्, तत्, परम् and निरन्तरम् agree with: यत्तद्ब्रह्म निरन्तरम्, \"that unbroken Brahman\"" }
+'4.23.18':
+  'नानवैराग्यवीर्येण': { to: 'ज्ञानवैराग्यवीर्येण', note: "The edition prints नान-, a slip for ज्ञान-: ज्ञानवैराग्यवीर्येण, \"by the power of knowledge and dispassion\"" }
+'4.25.21':
+  'अञ्चशीर्षाहिना': { to: 'पञ्चशीर्षाहिना', note: "The edition prints अञ्च-, a slip for पञ्च-: a five-headed serpent" }
+'4.29.65':
+  'राज': { to: 'राजन्', note: "The edition prints राज, a slip for the vocative राजन्" }
+'5.2.2':
+  'आत्म': { to: 'आत्मैकाग्र्येण', note: "The edition breaks आत्मैकाग्र्येण (आत्म + एकाग्र्येण, \"with the mind one-pointed\") in two and garbles the sandhi as आत्म इकाग्र्येण" }
+  'इकाग्र्येण': { to: '', note: "The edition breaks आत्मैकाग्र्येण (आत्म + एकाग्र्येण, \"with the mind one-pointed\") in two and garbles the sandhi as आत्म इकाग्र्येण" }
+'5.2.12':
+  'मनौन्नयनौ': { to: 'मनउन्नयनौ', note: "The edition prints मनौन्नयनौ, an encoding slip for मनउन्नयनौ (मनस् + उन्नयनौ, the vowels left apart), which the vasantatilakā line needs for its fourteen syllables" }
+'5.2.23':
+  'मेरुदुहित्र्मेरुदेवीं': { to: 'मेरुदुहितॄर्मेरुदेवीं', note: "The edition prints मेरुदुहित्र्मेरुदेवीं, a slip for मेरुदुहितॄर्मेरुदेवीं (the accusative plural दुहितॄः, its visarga र् before म)" }
+'5.18.15':
+  'प्रजापतेर्दुहित्णां': { to: 'प्रजापतेर्दुहितॄणां', note: "The edition prints दुहित्णाम् for दुहितॄणाम्, the ॄ dropped" }
+'5.20.41':
+  'विरचितविविधलोकयात्रागोपीयायेत्यर्थः': { to: 'विरचितविविधलोकयात्रागोपीथायेत्यर्थः', note: "The edition prints गोपीय-; the word is गोपीथ, \"protection\" (गोपीथाय)" }
+'5.22.9':
+  'पित्णामहोरात्राणि': { to: 'पितॄणामहोरात्राणि', note: "The edition prints पित्णाम् for पितॄणाम्, the ॄ dropped" }
+'5.22.15':
+  'उपरिष्टाद्द्विलक्षयोजनान्तरगता': { to: 'उपरिष्टाद्द्विलक्षयोजनान्तरगतो', note: "The edition prints -गता, a slip for -गतो (गतः before भ), agreeing with the masculine भगवान्बृहस्पतिः" }
+'6.1.7':
+  'कुर्यान्मनौक्तपाणिभिः': { to: 'कुर्यान्मनउक्तपाणिभिः', note: "The edition prints मनौक्त-, an encoding slip for मनउक्त- (मनस् + उक्त, \"mind, speech\"), which the vaṃśastha pāda needs for its twelve syllables" }
+'6.1.16':
+  'तपाअदिभिः': { to: 'तपआदिभिः', note: "The edition prints तपाअदिभिः for तपआदिभिः (तपः + आदिभिः), \"by austerity and the rest\"" }
+'6.1.33':
+  'या': { to: 'वा', note: "The edition prints या for वा: किं देवा उपदेवा वा, \"gods or demigods?\"" }
+'6.6.5':
+  'देवृषभ': { to: 'देवऋषभ', note: "The edition prints देवृषभ, an encoding slip for देवऋषभ (देव + ऋषभ, the vowels left apart by 6.1.128), which the pāda needs for its eight syllables" }
+'6.7.35':
+  'धर्मशीलैर्ब्रह्मवर्चौपव्ययम्': { to: 'धर्मशीलैर्ब्रह्मवर्चउपव्ययम्', note: "The edition prints ब्रह्मवर्चौपव्ययम्, an encoding slip for ब्रह्मवर्चउपव्ययम् (ब्रह्मवर्चः + उपव्ययम्, \"the waste of Vedic lustre\"), which the pāda needs for its eight syllables" }
 '6.7.38':
   'पौरहित्यं': { to: 'पौरोहित्यं', note: "The text prints पौरहित्यं; read पौरोहित्यम् (from पुरोहित), a typing slip" }
 '6.9.54':
   'मत्तेजौपबृंहितः': { to: 'मत्तेजउपबृंहितः', note: "The print has मत्तेजौपबृंहितः; the verse reads मत्तेजउपबृंहितः 'strengthened by my power' (the Lord speaking)" }
+'6.10.27':
+  'द्रुमैर्दृषद्भिर्विविधाद्रिशृङ्गैरविक्षतांस्तत्रसुरिन्द्रसैनिकान्': { to: 'द्रुमैर्दृषद्भिर्विविधाद्रिशृङ्गैरविक्षतांस्तत्रसुरेन्द्रसैनिकान्', note: "The edition prints सुरिन्द्र for सुरेन्द्र (सुर + इन्द्र), \"Indra, king of the gods\"" }
+'6.12.16':
+  'शत्रु': { to: 'शत्रुं', note: "The edition prints शत्रु for शत्रुम्, the final anusvāra lost (मां निर्जितं शत्रुम्, object of पश्य)" }
+'6.15.19':
+  'नावासादितुमर्हसि': { to: 'नावसादितुमर्हसि', note: "The edition prints नावासादितुम्, a slip for नावसादितुम् (न + अवसादितुम्, \"you should not despond\"): अवासादितुम् is no word" }
+'6.16.1':
+  'देवृषी': { to: 'देवऋषी', note: "The edition prints देवृषी, an encoding slip for देवऋषी (देव + ऋषी, the vowels left apart by 6.1.128), which the pāda needs for its eight syllables" }
+'7.3.4':
+  'तीर्यगूर्ध्वमधो': { to: 'तिर्यगूर्ध्वमधो', note: "The edition prints तीर्यक् for तिर्यक्" }
 '7.5.15':
   'सन्निभर्त्स्य': { to: 'सन्निर्भर्त्स्य', note: "The print has सन्निभर्त्स्य; read सन्निर्भर्त्स्य, सम् + निर् + भर्त्स् 'to rebuke, threaten'" }
+'7.7.19':
+  'स्वदृघेतुर्व्यापकोऽसङ्ग्यनावृतः': { to: 'स्वदृग्घेतुर्व्यापकोऽसङ्ग्यनावृतः', note: "The edition prints स्वदृघेतुः for स्वदृग्घेतुः (स्व-दृक्-हेतुः, \"the cause of its own seeing\")" }
+'7.8.54':
+  'द्विष्ट्या': { to: 'दिष्ट्या', note: "The edition prints द्विष्ट्या for दिष्ट्या, \"by good fortune\"" }
+'7.9.32':
+  'शेषेत्मना': { to: 'शेषेऽऽत्मना', note: "The edition prints शेषेत्मना for शेषेऽऽत्मना (शेषे + आत्मना), the sign of the elided आ lost" }
+'7.10.71':
+  'एवं': { to: 'एवंविधान्यस्य', note: "The edition prints एवंविधानि (\"of such kind\") as two words inside the pāda" }
+  'विधान्यस्य': { to: '', note: "The edition prints एवंविधानि (\"of such kind\") as two words inside the pāda" }
+'7.12.16':
+  'एवं': { to: 'एवंविधो', note: "The edition prints एवंविधः (\"of such a kind\") as two words inside the pāda" }
+  'विधो': { to: '', note: "The edition prints एवंविधः (\"of such a kind\") as two words inside the pāda" }
+'7.14.1':
+  'यायाद्देवृषे': { to: 'यायाद्देवऋषे', note: "The edition prints देवृषे, an encoding slip for the vocative देवऋषे (देव + ऋषे, the vowels left apart by 6.1.128), which the pāda needs for its eight syllables" }
+'7.14.27':
+  'धर्मादिश्रेयाअवहान्': { to: 'धर्मादिश्रेयआवहान्', note: "The edition prints श्रेयाअवहान् for श्रेयआवहान् (श्रेयः + आवहान्, \"bringing welfare\")" }
+'8.1.15':
+  'विसज्जते': { to: 'विषज्जते', note: "The edition prints विसज्जते; the verb is विषज्जते (वि + सज्, ष after the preverb, 8.3.65)" }
+'8.2.4':
+  'समन्तात्पयूर्मिभिः': { to: 'समन्तात्पयऊर्मिभिः', note: "The edition prints पयूर्मिभिः, an encoding slip for पयऊर्मिभिः (पयस् + ऊर्मिभिः, \"with waves of water\"), which the pāda needs for its eight syllables" }
+'8.2.21':
+  'सरभाश्चमर्यः': { to: 'शरभाश्चमर्यः', note: "The edition prints सरभाः, a slip for शरभाः (the fabulous eight-legged beast)" }
 '8.3.33':
   'हरिरमूमुचदुच्छ्रियाणाम्': { to: 'हरिरमूमुचदुस्रियाणाम्', note: "The edition prints उच्छ्रियाणाम्, not a word; the 1937 book (OCR दुस्रियाणाम्) and the common text read हरिरमूमुचदुस्रियाणाम्, the gods looking on (genitive…" }
+'8.4.23':
+  'ब्रह्मृषीन्सप्त': { to: 'ब्रह्मऋषीन्सप्त', note: "The edition prints ब्रह्मृषीन्, an encoding slip for ब्रह्मऋषीन् (ब्रह्म + ऋषीन्, the vowels left apart by 6.1.128), which the pāda needs for its eight syllables" }
+'8.17.23':
+  'अमाहितमना': { to: 'समाहितमना', note: "The edition prints अमाहितमनाः for समाहितमनाः, \"with a collected mind\"; अमाहित is no word" }
+'8.21.25':
+  'राजन्विष्णुपार्षद': { to: 'राजन्विष्णुपार्षदताडिताः', note: "The edition prints विष्णुपार्षदताडिताः (\"struck by Viṣṇu's attendants\") as two words inside the pāda" }
+  'ताडिताः': { to: '', note: "The edition prints विष्णुपार्षदताडिताः (\"struck by Viṣṇu's attendants\") as two words inside the pāda" }
+'8.24.10':
+  'राजृषिः': { to: 'राजऋषिः', note: "The edition prints राजृषिः, an encoding slip for राजऋषिः (राज + ऋषिः, the vowels left apart by 6.1.128), which the pāda needs for its eight syllables" }
+'9.3.32':
+  'तत्पुत्रपौत्रनप्त्णां': { to: 'तत्पुत्रपौत्रनप्तॄणां', note: "The edition prints नप्त्णाम् with the ॄ dropped; the word is नप्तॄणाम्, genitive plural of नप्तृ" }
+'9.5.25':
+  'एवं': { to: 'एवंविधानेकगुणः', note: "The edition breaks the compound एवंविधानेकगुणः after एवम् (एवंविध-अनेक-गुणः, \"of many such virtues\")" }
+  'विधानेकगुणः': { to: '', note: "The edition breaks the compound एवंविधानेकगुणः after एवम्" }
+'9.9.10':
+  'स्वपित्णां': { to: 'स्वपितॄणां', note: "The edition prints स्वपित्णाम्, a typing slip for स्वपितॄणाम् (the vowel ॠ lost)" }
+'9.11.3':
+  'अन्यमान': { to: 'मन्यमान', note: "The edition prints अन्यमानः where the sense needs मन्यमानः (the म lost): \"thinking all this his own\"" }
+'9.11.18':
+  'धार्यन्नजुहोत्प्रभुः': { to: 'धारयन्नजुहोत्प्रभुः', note: "The edition prints धार्यन्, a slip for धारयन्, the शतृ of धृ + णिच्; without its र the pāda is a syllable short" }
+'9.11.24':
+  'भ्रात्न्वा': { to: 'भ्रातॄन्वा', note: "The edition prints भ्रात्न्वा for भ्रातॄन् वा (the ॄ dropped)" }
+'9.11.25':
+  'भ्रात्ंस्त्रिभुवनेश्वरः': { to: 'भ्रातॄंस्त्रिभुवनेश्वरः', note: "The edition prints भ्रात्ंस्- for भ्रातॄन् (the ॄ dropped)" }
+'9.13.3':
+  'विद्वान्सत्रमारभतामात्मवान्': { to: 'विद्वान्सत्रमारभतात्मवान्', note: "The edition prints आरभतामात्मवान्, a pāda of nine syllables with a stray मा; the words are आरभत आत्मवान्, \"the self-possessed one began\"" }
+'9.13.12':
+  'न्णां': { to: 'नॄणां', note: "The edition prints न्णाम् for नॄणाम् (the ॄ dropped)" }
+'9.15.13':
+  'भार्गवृषेः': { to: 'भार्गवऋषेः', note: "The edition prints भार्गवृषेः, the vowel sign ृ typed for the letter ऋ: the word is भार्गवऋषेः, with the hiatus the eight syllables of the pāda need" }
+'9.15.31':
+  'ततश्ततस्छिन्नभुजोरुकन्धरा': { to: 'ततस्ततश्छिन्नभुजोरुकन्धरा', note: "The edition prints ततश्ततस्छिन्न-, the two sibilants swapped; the sandhi of ततः ततः छिन्न- is ततस्ततश्छिन्न-" }
+'9.16.6':
+  'भ्रात्न्मात्रा': { to: 'भ्रातॄन्मात्रा', note: "The edition prints भ्रात्न्- for भ्रातॄन् (the ॄ dropped)" }
+'9.18.4':
+  'भ्रात्न्भ्राता': { to: 'भ्रातॄन्भ्राता', note: "The edition prints भ्रात्न्- for भ्रातॄन् (the ॄ dropped)" }
+'9.18.46':
+  'संयक्पितृवत्पालयन्प्रजाः': { to: 'सम्यक्पितृवत्पालयन्प्रजाः', note: "The edition prints संयक्, a typing slip for सम्यक्" }
+'9.19.14':
+  'शांयति': { to: 'शाम्यति', note: "The edition prints शांयति, a slip for शाम्यति (लट् of शम्): a म् inside a word does not become anusvāra before य" }
+'9.22.37':
+  'कालषेयं': { to: 'कावषेयं', note: "The edition prints कालषेयम्, a slip for कावषेयम् (Tura Kāvaṣeya, the priest of Janamejaya's horse sacrifice)" }
+'10.8.29':
+  'भिन्नत्ति': { to: 'भिनत्ति', note: "The edition prints भिन्नत्ति with a doubled न; the verb is भिनत्ति (रुधादि)" }
 '10.13.10':
   'हासयन्तश्चा': { to: 'हासयन्तश्चाभ्यवजह्रुः', note: "The print breaks हासयन्तश्चाभ्यवजह्रुः inside a sandhi" }
   'भ्यवजह्रुः': { to: '', note: "The print breaks हासयन्तश्चाभ्यवजह्रुः inside a sandhi" }
 '10.13.13':
   'विरमते': { to: 'विरमत', note: "The print divides विरमत इहानेष्ये at the wrong place" }
   'हानेष्ये': { to: 'इहानेष्ये', note: "The print divides विरमत इहानेष्ये at the wrong place" }
+'10.14.7':
+  'हितावतीऋनस्य': { to: 'हितावतीर्णस्य', note: "The edition prints हितावतीऋनस्य, a typing slip for हितावतीर्णस्य (हित-अवतीर्णस्य, \"descended for the good (of the world)\")" }
+'10.15.1':
+  'पौगण्डवयःश्रीतौ': { to: 'पौगण्डवयःश्रितौ', note: "The edition prints श्रीतौ, a typing slip for श्रितौ, from श्रि with क्त" }
+'10.16.40':
+  'ज्ञानविज्ञाननीधये': { to: 'ज्ञानविज्ञाननिधये', note: "The edition prints नीधये, a typing slip for निधये" }
+'10.17.6':
+  'करालजिह्रोच्छ्वसितोग्रलोचनः': { to: 'करालजिह्वोच्छ्वसितोग्रलोचनः', note: "The edition prints जिह्र, a typing slip for जिह्व (करालजिह्व-उच्छ्वसित-उग्र-लोचनः)" }
+'10.17.20':
+  'ऊषुर्व्रयौकसो': { to: 'ऊषुर्व्रजौकसो', note: "The edition prints व्रय-, a typing slip for व्रज- (व्रजौकसः, \"the dwellers of Vraja\")" }
+'10.20.6':
+  'महामेघाश्चण्ड': { to: 'महामेघाश्चण्डश्वसनवेपिताः', note: "The edition breaks the compound चण्डश्वसनवेपिताः, \"shaken by the fierce wind\", in three" }
+  'श्वसन': { to: '', note: "The edition breaks the compound चण्डश्वसनवेपिताः in three" }
+  'वेपिताः': { to: '', note: "The edition breaks the compound चण्डश्वसनवेपिताः in three" }
+'10.20.10':
+  'देहद्रविण': { to: 'देहद्रविणसम्पदः', note: "The edition breaks the compound देहद्रविणसम्पदः in two" }
+  'सम्पदः': { to: '', note: "The edition breaks the compound देहद्रविणसम्पदः in two" }
+'10.21.7':
+  'पशूननविवेशयतोर्वयस्यैः': { to: 'पशूननुविवेशयतोर्वयस्यैः', note: "The edition prints अनविवेशयतोः, a slip for अनुविवेशयतोः (अनु + वि + विश्, causative)" }
+'10.21.10':
+  'कीऋतिं': { to: 'कीर्तिं', note: "The edition prints कीऋतिं, a plain slip for कीर्तिं" }
+'10.21.18':
+  'यद्रामकृष्णचरणस्परशप्रमोदः': { to: 'यद्रामकृष्णचरणस्पर्शप्रमोदः', note: "The edition prints स्परश for स्पर्श" }
 '10.22.1':
   'नन्दव्रजकमारिकाः': { to: 'नन्दव्रजकुमारिकाः', note: "The text prints -कमारिकाः, a slip for कुमारिकाः (as in 10.22.28)" }
+'10.22.4':
+  'कमारिकाः': { to: 'कुमारिकाः', note: "The edition prints कमारिकाः, a slip for कुमारिकाः" }
+'10.22.6':
+  'ऊषस्युत्थाय': { to: 'उषस्युत्थाय', note: "The edition prints ऊषसि for उषसि, \"at dawn\"" }
+'10.22.8':
+  'कृष्नो': { to: 'कृष्णो', note: "The edition prints कृष्नो, a slip for कृष्णो" }
+'10.22.30':
+  'निदघार्कातपे': { to: 'निदाघार्कातपे', note: "The edition prints निदघ for निदाघ, \"heat\"" }
+'10.23.22':
+  'धातुप्रवालनटवेषमनव्रतांसे': { to: 'धातुप्रवालनटवेषमनुव्रतांसे', note: "The edition prints अनव्रतांसे, a slip for अनुव्रतांसे" }
+'10.23.23':
+  'प्रायःश्रुतप्रियतमोदयकर्णपूरैर्यस्मिन्निमग्नमनसस्तमथाक्षिरन्द्रैः': { to: 'प्रायःश्रुतप्रियतमोदयकर्णपूरैर्यस्मिन्निमग्नमनसस्तमथाक्षिरन्ध्रैः', note: "The edition prints अक्षिरन्द्रैः for अक्षिरन्ध्रैः, \"through the openings of the eyes\"" }
+'10.23.29':
+  'न्र्शंसं': { to: 'नृशंसं', note: "The edition prints न्र्शंसं for नृशंसं" }
+'10.23.35':
+  'हृडोपगुह्य': { to: 'हृदोपगुह्य', note: "The edition prints हृडोपगुह्य, a slip for हृदोपगुह्य" }
+'10.23.37':
+  'लीलानरवपुर्न्र्लोकमनुशीलयन्': { to: 'लीलानरवपुर्नृलोकमनुशीलयन्', note: "The edition prints न्र्लोकम् for नृलोकम्" }
+'10.23.46':
+  'कैवल्याद्यशिषां': { to: 'कैवल्याद्याशिषां', note: "The edition prints the short -अशिषाम्; the word is आशिषाम् (कैवल्याद्याशिषाम्)" }
+'10.23.51':
+  'अविज्ञतानुभावानां': { to: 'अविज्ञातानुभावानां', note: "The edition prints अविज्ञत- for अविज्ञात-" }
+'10.24.4':
+  'सधूनां': { to: 'साधूनां', note: "The edition prints सधूनाम् for साधूनाम्" }
+'10.24.6':
+  'ज्ञत्वाज्ञात्वा': { to: 'ज्ञात्वाज्ञात्वा', note: "The edition prints ज्ञत्वा for ज्ञात्वा" }
+'10.24.11':
+  'परम्पर्यागतं': { to: 'पारम्पर्यागतं', note: "The edition prints परम्पर्य- for पारम्पर्य-" }
 '10.24.18':
   'अन्जसा': { to: 'अञ्जसा', note: "The text prints अन्जसा; the word is अञ्जसा (with the palatal nasal before ज)" }
+'10.25.22':
+  'कृष्णाश्वासितमानसः': { to: 'कृष्णाश्वासितमानसाः', note: "The edition prints -मानसः for -मानसाः agreeing with the plural subject of निर्विविशुः (the metre wants the long मा)" }
+'10.27.2':
+  'व्रीडीतः': { to: 'व्रीडितः', note: "The edition prints व्रीडीतः for व्रीडितः" }
+'10.27.5':
+  'येऽबुधलिन्गभावाः': { to: 'येऽबुधलिङ्गभावाः', note: "The edition prints लिन्ग for लिङ्ग" }
+'10.27.22.0':
+  'शृईशुक': { to: 'श्रीशुक', note: "The edition prints शृईशुक, a slip for श्रीशुक" }
+'10.28.17':
+  'परमानन्दनिवृताः': { to: 'परमानन्दनिर्वृताः', note: "The edition prints निवृताः for निर्वृताः" }
 '10.29.1':
   'रातृईः': { to: 'रात्रीः', note: "The text prints रातृईः, a garbled रात्रीः (the accusative plural of रात्रि); GRETIL's transliteration broke on the conjunct" }
+'10.29.38':
+  'तेऽन्घ्रिमूलं': { to: 'तेऽङ्घ्रिमूलं', note: "The edition prints अन्घ्रि for अङ्घ्रि" }
+'10.29.39':
+  'कुण्दलश्री': { to: 'कुण्डलश्री', note: "The edition prints कुण्दल for कुण्डल" }
+'10.30.10':
+  'स्पर्शोत्सवोत्पुलकिताङ्गनहैर्विभासि': { to: 'स्पर्शोत्सवोत्पुलकिताङ्गरुहैर्विभासि', note: "The edition prints अङ्गनहैः, a slip for अङ्गरुहैः (\"by the hairs of the body\")" }
+'10.30.24':
+  'व्र्ण्दावनलतास्तरून्': { to: 'वृन्दावनलतास्तरून्', note: "The edition prints व्र्ण्दावन, a typing slip for वृन्दावन" }
+'10.30.30':
+  'भुन्क्तेऽच्युताधरम्': { to: 'भुङ्क्तेऽच्युताधरम्', note: "The edition prints भुन्क्ते for भुङ्क्ते" }
+'10.30.40':
+  'गोप्योऽविदूरितः': { to: 'गोप्योऽविदूरतः', note: "The edition prints अविदूरितः, a slip for अविदूरतः" }
+'10.33.28':
+  'शंशयं': { to: 'संशयं', note: "The edition prints शंशयम्, a slip for संशयम्" }
+'10.33.36':
+  'क्रीड': { to: 'क्रीडा', note: "The edition prints क्रीड, a slip for क्रीडा (क्रीडाः, its visarga dropped before याः), the object of भजते that याः takes up" }
+'10.34.2':
+  'णृपतेऽम्बिकाम्': { to: 'नृपतेऽम्बिकाम्', note: "The edition prints णृपते, a slip for नृपते" }
+'10.34.19':
+  'णृपाययुस्तत्कथयन्त': { to: 'नृपाययुस्तत्कथयन्त', note: "The edition prints णृप, a slip for नृप" }
+'10.34.29':
+  'विषृज्य': { to: 'विसृज्य', note: "The edition prints विषृज्य, a slip for विसृज्य" }
+'10.35.10':
+  'गीतामभीष्टमाद्रियन्यर्हि': { to: 'गीतमभीष्टमाद्रियन्यर्हि', note: "The edition prints गीताम्, a slip for गीतम्" }
+'10.35.21':
+  'मन्दवायुरुपवात्यनकूलं': { to: 'मन्दवायुरुपवात्यनुकूलं', note: "The edition prints अनकूलम्, a slip for अनुकूलम्" }
+'10.36.8':
+  'इत्यास्फोत्याच्युतोऽरिष्टं': { to: 'इत्यास्फोट्याच्युतोऽरिष्टं', note: "The edition prints आस्फोत्य, a slip for आस्फोट्य" }
+'10.37.3':
+  'मखेन': { to: 'मुखेन', note: "The edition prints मखेन, a slip for मुखेन" }
+'10.37.13':
+  'साधुनां': { to: 'साधूनां', note: "The edition prints साधुनाम् with a short vowel for साधूनाम्" }
+'10.38.5':
+  'कलनद्या': { to: 'कालनद्या', note: "The edition prints कलनद्या, a slip for कालनद्या, 'by the river of Time'" }
+'10.38.16':
+  'कालभुजाङ्गरंहसा': { to: 'कालभुजङ्गरंहसा', note: "The edition prints भुजाङ्ग-, a slip for भुजङ्ग, 'serpent' (कालभुजङ्ग, the serpent Time)" }
+  'णृनाम्': { to: 'नृणाम्', note: "The edition prints णृनाम्, a slip for नृणाम्; the retroflex ण belongs in the second syllable (8.4.1)" }
+'10.38.23':
+  'प्रवेष्याप्तसमस्तसत्कृतं': { to: 'प्रवेश्याप्तसमस्तसत्कृतं', note: "The edition prints प्रवेष्य-, a slip for प्रवेश्य, the ल्यप् of the causative of प्र-विश्" }
+'10.38.39':
+  'श्रान्तमाडृतः': { to: 'श्रान्तमादृतः', note: "The edition prints आडृतः, a slip for आदृतः" }
+'10.38.40':
+  'मखवासैर्गन्धमाल्यैः': { to: 'मुखवासैर्गन्धमाल्यैः', note: "The edition prints मख-, a slip for मुख-, as मुखवास, 'mouth-perfume', the usual offering after a meal" }
+'10.39.30':
+  'क्वणन्स्मितकताक्षनिरीक्षणेन': { to: 'क्वणन्स्मितकटाक्षनिरीक्षणेन', note: "The edition prints कताक्ष-, a slip for कटाक्ष-, 'sidelong glance'" }
+'10.39.35':
+  'स्वप्रस्थाणे': { to: 'स्वप्रस्थाने', note: "The edition prints प्रस्थाणे, a slip for प्रस्थाने (प्रस्थान, 'departure'; ण for न)" }
+  'सान्त्वयामस': { to: 'सान्त्वयामास', note: "The edition prints सान्त्वयामस, a slip for सान्त्वयामास, the periphrastic perfect" }
+'10.39.47':
+  'चरुकर्णं': { to: 'चारुकर्णं', note: "The edition prints चरु-, a slip for चारु-, as चारुकर्ण, 'fair-eared'" }
+'10.39.49':
+  'बृहत्कतिततश्रोणि': { to: 'बृहत्कटितटश्रोणि', note: "The edition prints -कतितत-, a slip for -कटितट-, 'hip'" }
+'10.40.8':
+  'भगवन्तर्नुपासते': { to: 'भगवन्तमुपासते', note: "The edition prints भगवन्तर्नुपासते, a slip for भगवन्तमुपासते" }
+'10.40.20':
+  'भृगुणां': { to: 'भृगूणां', note: "The edition prints भृगुणां, a slip for भृगूणाम्, the genitive plural of भृगु" }
+'10.41.17.0':
+  'श्रीभगवनुवाच': { to: 'श्रीभगवानुवाच', note: "The edition prints श्रीभगवनुवाच, a slip for श्रीभगवानुवाच" }
+'10.41.20':
+  'स्फाटिकतुण्गगोपुर': { to: 'स्फाटिकतुङ्गगोपुर', note: "The edition prints -तुण्ग-, a slip for -तुङ्ग-, 'lofty'" }
+'10.41.25':
+  'कृतैकपत्रश्रवनैकनूपुरा': { to: 'कृतैकपत्रश्रवणैकनूपुरा', note: "The edition prints श्रवन-, a slip for श्रवण-, 'ear' (न for ण)" }
+'10.41.35':
+  'वासांसी': { to: 'वासांसि', note: "The edition prints वासांसी, a slip for वासांसि, the neuter plural" }
+  'गिरिवनेचरः': { to: 'गिरिवनेचराः', note: "The edition prints -चरः, a slip for -चराः; the addressees are plural (परिधत्त)" }
+'10.41.36':
+  'जिजीवीषा': { to: 'जिजीविषा', note: "The edition prints जिजीवीषा, a slip for जिजीविषा (सन् of जीव्, then अ and टाप्)" }
+'10.41.48':
+  'तावज्ञापयतं': { to: 'तावाज्ञापयतं', note: "The edition prints तावज्ञापयतं, a slip for तावाज्ञापयतम् (तौ आज्ञापयतम्)" }
+'10.42.7':
+  'द्र्यङ्गुल्युत्तानपाणिना': { to: 'द्व्यङ्गुल्युत्तानपाणिना', note: "The edition prints द्र्यङ्गुलि-, a slip for द्व्यङ्गुलि-, 'two fingers'" }
+'10.42.9':
+  'उत्तरीयान्तमकृष्य': { to: 'उत्तरीयान्तमाकृष्य', note: "The edition prints अकृष्य, a slip for आकृष्य, the ल्यप् of आ-कृष्" }
 '10.42.36':
   'वाद्यमानेसु': { to: 'वाद्यमानेषु', note: "The text prints वाद्यमानेसु; read वाद्यमानेषु (8.3.59)" }
+'10.43.10':
+  'ततोऽभिमखमभ्येत्य': { to: 'ततोऽभिमुखमभ्येत्य', note: "The edition prints अभिमख, a slip for अभिमुख, 'facing'" }
+'10.43.11':
+  'धावन्कृईदया': { to: 'धावन्क्रीडया', note: "The edition prints कृईदया, a slip for क्रीडया, 'in sport'" }
+'10.44.1':
+  'चणूरं': { to: 'चाणूरं', note: "The edition prints चणूरम्, a slip for चाणूरम्, the wrestler Cāṇūra" }
+  'मुष्ट्तिकं': { to: 'मुष्टिकं', note: "The edition prints मुष्ट्तिकम्, a slip for मुष्टिकम्, the wrestler Muṣṭika" }
+'10.44.13':
+  'विक्रीदयाञ्चति': { to: 'विक्रीडयाञ्चति', note: "The edition prints विक्रीदया-, a slip for विक्रीडया-" }
+'10.44.20':
+  'भगवद्गात्रनिष्पातैर्वज्रनीष्पेषनिष्ठुरैः': { to: 'भगवद्गात्रनिष्पातैर्वज्रनिष्पेषनिष्ठुरैः', note: "The edition prints -नीष्पेष-, a slip for -निष्पेष-, 'crushing'" }
+'10.45.2':
+  'सात्वनर्षभः': { to: 'सात्वतर्षभः', note: "The edition prints सात्वन-, a slip for सात्वत- (सात्वतर्षभ, 'best of the Sātvatas')" }
 '10.45.20':
   'समसाद्य': { to: 'समासाद्य', note: "The text prints समसाद्य; read समासाद्य" }
+'10.45.33':
+  'वेदानखिलान्सङ्गोपनिषदो': { to: 'वेदानखिलान्साङ्गोपनिषदो', note: "The edition prints सङ्ग-, a slip for साङ्ग-; साङ्गोपनिषदः, 'with the limbs and the Upaniṣads', is one adjective on the Vedas" }
+'10.45.37':
+  'संलोक्ष्य': { to: 'संलक्ष्य', note: "The edition prints संलोक्ष्य, a slip for संलक्ष्य, 'having observed'" }
+  'राजन्नतिमानुसीं': { to: 'राजन्नतिमानुषीं', note: "The edition prints -मानुसीम्, a slip for -मानुषीम्, 'superhuman'" }
+'10.45.38':
+  'तेथेत्यथारुह्य': { to: 'तथेत्यथारुह्य', note: "The edition prints तेथेत्यथारुह्य, a slip for तथेत्यथारुह्य" }
+  'क्षनं': { to: 'क्षणं', note: "The edition prints क्षनम्, a slip for क्षणम् (न for ण)" }
+  'सिन्धुर्विदित्वार्हनमाहरत्तयोः': { to: 'सिन्धुर्विदित्वार्हणमाहरत्तयोः', note: "The edition prints अर्हनम्, a slip for अर्हणम्, 'homage' (न for ण)" }
+'10.46.4':
+  'तृष्ट्प्राणा': { to: 'मत्प्राणा', note: "The edition prints तृष्ट्प्राणा, a slip for मत्प्राणाः, as the verse needs (the visarga drops before the voiced म)" }
+'10.46.32':
+  'क्षनं': { to: 'क्षणं', note: "The edition prints क्षनम्, a slip for क्षणम् (न for ण)" }
+'10.46.44':
+  'दौधीन्यमन्थुन्': { to: 'दधीन्यमन्थन्', note: "The edition prints दौधीन्यमन्थुन्, a slip for दधीन्यमन्थन्, दधीनि अमन्थन्" }
+'10.47.1':
+  'कृषानुचरं': { to: 'कृष्णानुचरं', note: "The edition prints कृष-, a slip for कृष्ण- (a dropped ण्); the word is कृष्णानुचरम्, 'Kṛṣṇa's attendant'" }
+'10.47.10':
+  'प्रीयकर्माणि': { to: 'प्रियकर्माणि', note: "The edition prints प्रीय-, a slip for प्रिय-; the word is प्रियकर्माणि, 'his dear deeds'" }
+'10.47.16':
+  'चातुकारैरनुनयविदुषस्तेऽभ्येत्य': { to: 'चाटुकारैरनुनयविदुषस्तेऽभ्येत्य', note: "The edition prints चातुकारैः, a slip for चाटुकारैः, 'with flatteries' (त for ट)" }
+  'विषृष्टापत्यपत्यन्यलोका': { to: 'विसृष्टापत्यपत्यन्यलोका', note: "The edition prints विषृष्ट-, a slip for विसृष्ट-, 'given up' (the ष/स swap)" }
+'10.48.12':
+  'किञ्चिच्चिकीर्षयन्प्रागादक्रूरप्रीयकाम्यया': { to: 'किञ्चिच्चिकीर्षयन्प्रागादक्रूरप्रियकाम्यया', note: "The edition prints -प्रीय-, a slip for -प्रिय-; अक्रूरप्रियकाम्यया, 'out of a wish to please Akrūra'" }
+'10.48.19':
+  'ब्रह्मन्श्रु': { to: 'ब्रह्मन्श्रुतप्रत्यक्षगोचरम्', note: "श्रुतप्रत्यक्षगोचरम् is one word, which the edition breaks in two (श्रु | तप्रत्यक्षगोचरम्)" }
+  'तप्रत्यक्षगोचरम्': { to: '', note: "श्रुतप्रत्यक्षगोचरम् is one word, which the edition breaks in two (श्रु | तप्रत्यक्षगोचरम्)" }
+'10.49.2':
+  'कर्नं': { to: 'कर्णं', note: "The edition prints कर्नम्, a slip for कर्णम्, the warrior Karṇa (न for ण)" }
+'10.49.5':
+  'सहद्भिश्चिकीऋषितम्': { to: 'सहद्भिश्चिकीर्षितम्', note: "The edition prints चिकीऋषितम्, a slip for चिकीर्षितम्, the desiderative participle of कृ (ऋ for र्)" }
+'10.49.31':
+  'पाण्दवान्प्रति': { to: 'पाण्डवान्प्रति', note: "The edition prints पाण्दवान्, a slip for पाण्डवान् (द for ड)" }
+'10.50.20':
+  'बलीयसावृनोत्': { to: 'बलीयसावृणोत्', note: "The edition prints आवृनोत्, a slip for आवृणोत् (न for ण)" }
+'10.50.21':
+  'सुपर्णतालध्वजचिहित्नौ': { to: 'सुपर्णतालध्वजचिह्नितौ', note: "The edition prints -चिहित्नौ, a slip for -चिह्नितौ, 'marked'" }
+  'शुचार्दितः': { to: 'शुचार्दिताः', note: "The edition prints शुचार्दितः, a slip for शुचार्दिताः, which agrees with the plural स्त्रियः" }
+'10.50.23':
+  'गृह्णन्निशङ्गादथ': { to: 'गृह्णन्निषङ्गादथ', note: "The edition prints निशङ्गात्, a slip for निषङ्गात्, 'from the quiver'" }
+'10.50.32':
+  'सा': { to: 'स', note: "The edition prints सा, a slip for सः, the masculine pronoun (Jarāsandha), which before मुक्तः is स in saṃhitā" }
+'10.50.35':
+  'कुसुमैस्त्रीदशैरनुमोदितः': { to: 'कुसुमैस्त्रिदशैरनुमोदितः', note: "The edition prints त्रीदशैः, a slip for त्रिदशैः, 'by the gods'" }
+'10.50.52':
+  'रत्नकूतैर्गृहैर्हेमैर्महामारकतस्थलैः': { to: 'रत्नकूटैर्गृहैर्हेमैर्महामारकतस्थलैः', note: "The edition prints रत्नकूतैः, a slip for रत्नकूटैः, 'with jewelled pinnacles'" }
+'10.51.6':
+  'प्राद्रवद्तं': { to: 'प्राद्रवत्तं', note: "The edition prints प्राद्रवद्तम्, a slip for प्राद्रवत् तम् (saṃhitā प्राद्रवत्तम्)" }
+'10.51.7':
+  'हरीणा': { to: 'हरिणा', note: "The edition prints हरीणा, a slip for हरिणा" }
+'10.51.39':
+  'शृनुष्व': { to: 'शृणुष्व', note: "The edition prints शृनुष्व, a slip for शृणुष्व (न for ण)" }
+'10.52.1':
+  'सोऽनग्रहीतोऽन्ग': { to: 'सोऽनुग्रहीतोऽङ्ग', note: "The edition prints अनग्रहीत and अन्ग, slips for अनुग्रहीत ('favoured', the epic form) and अङ्ग" }
+  'कृष्णेनेक्ष्वाकु': { to: 'कृष्णेनेक्ष्वाकुनन्दनः', note: "The edition breaks कृष्णेनेक्ष्वाकुनन्दनः in two inside the pāda" }
+  'नन्दनः': { to: '', note: "The edition breaks कृष्णेनेक्ष्वाकुनन्दनः in two inside the pāda" }
+'10.52.31':
+  'स्वद्धर्मात्स': { to: 'स्वधर्मात्स', note: "The edition prints स्वद्धर्मात्, a slip for स्वधर्मात्" }
+'10.53.15':
+  'कुण्दीनं': { to: 'कुण्डिनं', note: "The edition prints कुण्दीनम्, a slip for कुण्डिनम्, Kuṇḍina, the capital of Vidarbha" }
+'10.53.41':
+  'मृडङ्गशङ्खपणवास्तूर्यभेर्यश्च': { to: 'मृदङ्गशङ्खपणवास्तूर्यभेर्यश्च', note: "The edition prints मृडङ्ग, a slip for मृदङ्ग, 'drum'" }
 '10.53.55':
   'वामकरजैरलकानपङ्गैः': { to: 'वामकरजैरलकानपाङ्गैः', note: "GRETIL types अपङ्गैः; the word is अपाङ्ग, the outer corner of the eye, and the standard editions read अलकानपाङ्गैः" }
+'10.54.3':
+  'रथोपस्थेऽस्त्र': { to: 'रथोपस्थेऽस्त्रकोविदाः', note: "The edition breaks अस्त्रकोविदाः ('skilled in weapons') off रथोपस्थे inside the pāda" }
+  'कोविदाः': { to: '', note: "The edition breaks अस्त्रकोविदाः ('skilled in weapons') off रथोपस्थे inside the pāda" }
+'10.54.4':
+  'सव्रीड्मैक्षत्तद्वक्त्रं': { to: 'सव्रीडमैक्षत्तद्वक्त्रं', note: "The edition prints सव्रीड्म-, a slip for सव्रीडम् (a stray virāma); the words are सव्रीडम् ऐक्षत् तद्वक्त्रम्" }
+'10.54.6':
+  'गदसङ्कर्षनादयः': { to: 'गदसङ्कर्षणादयः', note: "The edition prints सङ्कर्षन, a slip for सङ्कर्षण (न for ण)" }
+'10.54.26':
+  'दारीकाम्': { to: 'दारिकाम्', note: "The edition prints दारीकाम्, a slip for दारिकाम्, 'girl'" }
+'10.54.28':
+  'तैस्तादितः': { to: 'तैस्ताडितः', note: "The edition prints तादितः, a slip for ताडितः, 'struck' (त for ड)" }
+'10.54.35':
+  'तमसाधुकारीणं': { to: 'तमसाधुकारिणं', note: "The edition prints असाधुकारीणम्, a slip for असाधुकारिणम्, 'evildoer'" }
+'10.55.21':
+  'मयदर्शितम्': { to: 'मयदर्शिताम्', note: "The edition prints मयदर्शितम्, a slip for मयदर्शिताम्, which agrees with the feminine मायाम्" }
+'10.55.35':
+  'मीमांसमणायां': { to: 'मीमांसमानायां', note: "The edition prints मीमांसमणायाम्, a slip for मीमांसमानायाम्, the present participle of मीमांस्" }
+'10.56.2':
+  'किल्बिषः': { to: 'किल्बिषम्', note: "The edition prints किल्बिषः, a slip for किल्बिषम्, the object of अकरोत्" }
+'10.56.22':
+  'स्वामीनात्मनः': { to: 'स्वामिनात्मनः', note: "The edition prints स्वामीना, a slip for स्वामिना, the instrumental of स्वामिन्" }
+'10.56.24':
+  'आसीत्तदष्टाविम्शाहमितरेतरमुष्टिभिः': { to: 'आसीत्तदष्टाविंशाहमितरेतरमुष्टिभिः', note: "The edition prints अष्टाविम्श, a slip for अष्टाविंश (the anusvara before श)" }
+'10.56.25':
+  'निष्पिष्टाङ्गोरु': { to: 'निष्पिष्टाङ्गोरुबन्धनः', note: "The edition breaks निष्पिष्टाङ्गोरुबन्धनः in two inside the pāda" }
+  'बन्धनः': { to: '', note: "The edition breaks निष्पिष्टाङ्गोरुबन्धनः in two inside the pāda" }
+'10.56.26':
+  'सृवभूतानां': { to: 'सर्वभूतानां', note: "The edition prints सृव-, a slip for सर्व-" }
+'10.56.29':
+  'विज्ञातविइज्ञानमृक्षराजानमच्युतः': { to: 'विज्ञातविज्ञानमृक्षराजानमच्युतः', note: "The edition prints विइज्ञान, a slip for विज्ञान" }
+'10.56.34':
+  'रक्मिण्यानकदुन्दुभिः': { to: 'रुक्मिण्यानकदुन्दुभिः', note: "The edition prints रक्मिणी, a slip for रुक्मिणी" }
+'10.57.3':
+  'मनिः': { to: 'मणिः', note: "The edition prints मनिः, a slip for मणिः, 'the jewel' (न for ण)" }
+'10.57.5':
+  'क्षीण': { to: 'क्षीणजीवितः', note: "The edition breaks क्षीणजीवितः, 'whose life was spent', in two inside the pāda" }
+  'जीवितः': { to: '', note: "The edition breaks क्षीणजीवितः, 'whose life was spent', in two inside the pāda" }
+'10.57.12':
+  'नाहमीस्वरयोः': { to: 'नाहमीश्वरयोः', note: "The edition prints ईस्वरयोः, a slip for ईश्वरयोः" }
+'10.57.24':
+  'यदनन्दनः': { to: 'यदुनन्दनः', note: "The edition prints यदनन्दनः, a slip for यदुनन्दनः, 'son of the Yadu line'" }
+'10.57.32':
+  'गाण्दिनीं': { to: 'गान्दिनीं', note: "The edition prints गाण्दिनीम्, a slip for गान्दिनीम्, Gāndinī" }
+'10.57.35':
+  'विज्ञताखिलचित्त': { to: 'विज्ञाताखिलचित्तज्ञः', note: "The edition prints विज्ञता- for विज्ञाता- and breaks the word in two; the word is विज्ञाताखिलचित्तज्ञः, 'knower of all hearts'" }
+  'ज्ञः': { to: '', note: "The edition prints विज्ञता- for विज्ञाता- and breaks the word in two; the word is विज्ञाताखिलचित्तज्ञः, 'knower of all hearts'" }
+'10.57.36':
+  'मनिः': { to: 'मणिः', note: "The edition prints मनिः, a slip for मणिः, 'the jewel' (न for ण)" }
+'10.58.1':
+  'शृईमान्युयुधानादिभिर्वृतः': { to: 'श्रीमान्युयुधानादिभिर्वृतः', note: "The edition prints शृईमान्, a slip for श्रीमान्" }
+'10.58.9':
+  'ज्ञतीन्नः': { to: 'ज्ञातीन्नः', note: "The edition prints ज्ञतीन्, a slip for ज्ञातीन्, 'kinsmen'" }
+'10.58.24':
+  'परमाद्बुतम्': { to: 'परमाद्भुतम्', note: "The edition prints परमाद्बुतम्, a slip for परमाद्भुतम् (ब for भ)" }
+'10.58.37':
+  'शृईरब्यजः': { to: 'श्रीरब्जजः', note: "The edition prints शृईरब्यजः, a slip for श्रीरब्जजः (श्रीः अब्जजः)" }
+'10.58.46':
+  'व्यकर्सल्लीलया': { to: 'व्यकर्षल्लीलया', note: "The edition prints व्यकर्स-, a slip for व्यकर्ष-, from वि-कृष्" }
+'10.59.1':
+  'येने': { to: 'येन', note: "The edition prints येने, a slip for येन" }
+'10.59.14':
+  'आस्रवन्मदैर्#': { to: 'आस्रवन्मदैर्', note: "The edition leaves a stray # after मदैर्" }
+  '\': { to: '', note: "The edition leaves a stray backslash after धरासुतः" }
+'10.59.17':
+  'शरैरेकैकशस्त्रीभिः': { to: 'शरैरेकैकशस्त्रिभिः', note: "The edition prints -शस्त्रीभिः, a slip for -शस्त्रिभिः, एकैकशः + त्रिभिः with the sandhi स्" }
+'10.59.18':
+  'गुरुत्मता': { to: 'गरुत्मता', note: "The edition prints गुरुत्मता, a slip for गरुत्मता, 'the winged one', Garuḍa" }
+  'हन्यमानास्तुण्डपक्षनखेर्गजाः': { to: 'हन्यमानास्तुण्डपक्षनखैर्गजाः', note: "The edition prints नखेः, a slip for नखैः, the instrumental plural" }
+'10.59.36':
+  'महात्': { to: 'महत्', note: "The edition prints महात्, a slip for महत्, agreeing with द्रविणम्" }
+'10.59.38':
+  'महेन्द्र्याण्या': { to: 'महेन्द्राण्या', note: "The edition prints महेन्द्र्याण्या, a slip for महेन्द्राण्या, 'by Indrāṇī'" }
+'10.59.45':
+  'प्रत्युद्गमासनवरार्हणपदशौच': { to: 'प्रत्युद्गमासनवरार्हणपादशौच', note: "The edition prints पदशौच, a slip for पादशौच, 'washing the feet', as the metre (a long eleventh syllable) and the same verse at 10.61.6 have it" }
+'10.60.19':
+  'आनितासि': { to: 'आनीतासि', note: "The edition prints आनितासि, a slip for आनीता असि, 'you were brought', the past participle of आ-नी" }
+'10.60.36':
+  'न्र्पशुभिर्ननु': { to: 'नृपशुभिर्ननु', note: "The edition prints न्र्पशुभिः, a slip for नृपशुभिः, 'by human beasts'" }
+'10.60.41':
+  'नृपशिखामणयोऽन्गवैन्य': { to: 'नृपशिखामणयोऽङ्गवैन्य', note: "The edition prints अन्ग, a slip for अङ्ग" }
+  'ऐक्यपत्यम्': { to: 'ऐकपत्यम्', note: "The edition prints ऐक्यपत्यम्, a slip for ऐकपत्यम्, 'sole sovereignty'" }
+'10.60.42':
+  'सदोरुभयमर्थविविइतदृष्टिः': { to: 'सदोरुभयमर्थविविक्तदृष्टिः', note: "The edition prints विविइत, a slip for विविक्त, 'discerning', which the metre (one heavy syllable after विवि) needs" }
+'10.60.44':
+  'यत्कर्णमूलमन्कर्षण': { to: 'यत्कर्णमूलमरिकर्षण', note: "The edition prints -मन्कर्षण, a slip for -मरिकर्षण (यत्कर्णमूलम् अरिकर्षण, the vocative)" }
+'10.60.50':
+  'नित्यद': { to: 'नित्यदा', note: "The edition prints नित्यद, a slip for नित्यदा, 'always'" }
+'10.60.59':
+  'विभुर्गृहेसु': { to: 'विभुर्गृहेषु', note: "The edition prints गृहेसु, a slip for गृहेषु (ष/स swap)" }
+'10.61.1':
+  'पुत्रान्दशदशाबाः': { to: 'पुत्रान्दशदशाबलाः', note: "The edition prints दशदशाबाः, a slip for दशदशाबलाः (दशदश अबलाः), a lost ल" }
+'10.61.4':
+  'शोडशसहस्रमनङ्गबाणैर्यस्येन्द्रियं': { to: 'षोडशसहस्रमनङ्गबाणैर्यस्येन्द्रियं', note: "The edition prints शोडश-, a slip for षोडश-, 'sixteen'" }
+'10.61.12':
+  'विययश्चित्रकेतुश्च': { to: 'विजयश्चित्रकेतुश्च', note: "The edition prints विययः, a slip for विजयः, the name" }
+'10.61.15':
+  'ऊर्धगः': { to: 'ऊर्ध्वगः', note: "The edition prints ऊर्धगः, a slip for ऊर्ध्वगः, the name" }
+'10.61.18':
+  'प्रद्यम्नाच्चानिरुद्धोऽभूद्रुक्मवत्यां': { to: 'प्रद्युम्नाच्चानिरुद्धोऽभूद्रुक्मवत्यां', note: "The edition prints प्रद्यम्नात्, a slip for प्रद्युम्नात्, 'from Pradyumna'" }
+'10.61.22':
+  'साक्षादनण्गोऽण्गयुतस्तया': { to: 'साक्षादनङ्गोऽङ्गयुतस्तया', note: "The edition prints अनण्गः, अण्ग-, slips for अनङ्गः, अङ्ग-" }
+'10.61.38':
+  'दुद्रवर्भीता': { to: 'दुद्रुवुर्भीता', note: "The edition prints दुद्रवः, a slip for दुद्रुवुः, the perfect of द्रु" }
+  'पङ्घार्दिताः': { to: 'परिघार्दिताः', note: "The edition prints पङ्घ-, a slip for परिघ-, 'iron club'" }
+'10.61.39':
+  'रक्मिणीबलयो': { to: 'रुक्मिणीबलयो', note: "The edition prints रक्मिणी, a slip for रुक्मिणी; Rukmiṇī and Bala, the dvandva in the genitive dual" }
+'10.62.3':
+  'बानः': { to: 'बाणः', note: "The edition prints बानः, a slip for बाणः (the name Bāṇa)" }
+'10.62.20':
+  'वृष्नीन्शूरमानकदुन्दुभिम्': { to: 'वृष्णीन्शूरमानकदुन्दुभिम्', note: "The edition prints वृष्नीन्, a slip for वृष्णीन् (ण after ष, 8.4.1)" }
+'10.62.27':
+  'चक्रुरापृईतां': { to: 'चक्रुराप्रीतां', note: "The edition prints आपृईताम्, a corruption of आप्रीताम् (the encoding fault that prints श्रीशुक as शृईशुक): \"they perceived her gratified\"" }
+'10.63.1.0':
+  'शृईशुक': { to: 'श्रीशुक', note: "The edition prints शृईशुक, a corruption of श्रीशुक (the same encoding fault as आपृईताम् for आप्रीताम्)" }
+'10.63.16':
+  'दुद्रुवुस्तदनीकनि': { to: 'दुद्रुवुस्तदनीकानि', note: "The edition prints अनीकनि, a slip for अनीकानि (the neuter plural of अनीक, \"armies\")" }
+'10.63.20':
+  'मक्तशिरोरुहा': { to: 'मुक्तशिरोरुहा', note: "The edition prints मक्त, a typing slip for मुक्त (\"with loosened hair\")" }
+'10.63.22':
+  'त्रीशिरास्त्रीपात्': { to: 'त्रिशिरास्त्रिपात्', note: "The edition prints a long ई in त्रीशिरास्त्रीपात्, a slip for त्रिशिरास्त्रिपात् (\"three-headed, three-footed\"); the metre needs the short त्रि" }
+'10.63.28':
+  'तेऽन्घ्रिमूलं': { to: 'तेऽङ्घ्रिमूलं', note: "The edition prints अन्घ्रि, a typing slip for अङ्घ्रि (\"foot\")" }
+'10.63.33':
+  'भक्तानकम्प्युपव्रज्य': { to: 'भक्तानुकम्प्युपव्रज्य', note: "The edition prints भक्तानकम्पि-, a slip for भक्तानुकम्पी (the उ is lost): \"compassionate to his devotees\"" }
+'10.63.44':
+  'प्रसान्तं': { to: 'प्रशान्तं', note: "The edition prints प्रसान्तम्, a typing slip for प्रशान्तम्" }
+'10.64.4':
+  'नाशक्नुरन्समुद्धर्तुं': { to: 'नाशक्नुवन्समुद्धर्तुं', note: "The edition prints नाशक्नुरन् for नाशक्नुवन् (व misread as र)" }
+'10.64.17':
+  'दृष्ट्रोवाच': { to: 'दृष्ट्वोवाच', note: "The edition prints दृष्ट्रोवाच, a typing slip for दृष्ट्वोवाच (दृष्ट्वा + उवाच)" }
+'10.65.8':
+  'समाश्रीताः': { to: 'समाश्रिताः', note: "The edition prints समाश्रीताः for समाश्रिताः (a long ī typed for the short i of the क्त participle)" }
+'10.65.23':
+  'वनिताभिर्हलायुध': { to: 'वनिताभिर्हलायुधः', note: "The edition prints हलायुध without its visarga, a slip for हलायुधः, the subject of व्यचरत्; the visarga stands at the end of the half-verse, as everywhere in the edition" }
+'10.65.26':
+  'मयाहुता': { to: 'मयाहूता', note: "The edition prints आहुता, a short-vowel slip for आहूता (\"called\"): \"though called by me\"" }
+'10.65.31':
+  'सलिलादुत्तीर्णायासीताम्बरे': { to: 'सलिलादुत्तीर्णायासिताम्बरे', note: "The edition prints असीत- with a long ī, a slip for असिताम्बरे (\"dark-clad\"); the metre needs the short सि" }
+'10.65.32':
+  'रेये': { to: 'रेमे', note: "The edition prints रेये, a slip for रेमे (as in 10.65.21)" }
+'10.66.2':
+  'भगवानवतीऋनो': { to: 'भगवानवतीर्णो', note: "The edition prints अवतीऋनो, a corruption of अवतीर्णो (the encoding fault that turns र् into ऋ)" }
+'10.66.5':
+  'वासुदेवोऽवतीर्नोऽहमेक': { to: 'वासुदेवोऽवतीर्णोऽहमेक', note: "The edition prints अवतीर्नः for अवतीर्णः (a ण/न swap)" }
+'10.66.15':
+  'हरीः': { to: 'हरिः', note: "The edition prints हरीः, a typing slip for हरिः" }
+'10.66.16':
+  'शुलैर्गदाभिः': { to: 'शूलैर्गदाभिः', note: "The edition prints शुलैः, a slip for शूलैः (\"spears\")" }
+'10.66.19':
+  'तान्यस्त्रण्युत्सृजामि': { to: 'तान्यस्त्राण्युत्सृजामि', note: "The edition prints अस्त्रण्यु-, a slip for अस्त्राण्यु- (a long ā lost)" }
+'10.66.20':
+  'शरनं': { to: 'शरणं', note: "The edition prints शरनं, a slip for शरणं (a ण/न swap)" }
+'10.66.40':
+  'रथान्गपाणेरस्त्रौजसा': { to: 'रथाङ्गपाणेरस्त्रौजसा', note: "The edition prints रथान्ग-, a slip for रथाङ्ग- (ङ् typed as न्)" }
+'10.66.41':
+  'वारानसीं': { to: 'वाराणसीं', note: "The edition prints वारानसीं, a slip for वाराणसीं (a ण/न swap)" }
+'10.67.1':
+  'भुयोऽहं': { to: 'भूयोऽहं', note: "The edition prints भुयोऽहं, a slip for भूयोऽहं" }
+'10.67.7':
+  'क्ष्माभृद्द्रोनीगुहासु': { to: 'क्ष्माभृद्द्रोणीगुहासु', note: "The edition prints द्रोनी for द्रोणी (a ण/न swap)" }
+  'पेशष्कारीव': { to: 'पेशस्कारीव', note: "The edition prints पेशष्कारी, a slip for पेशस्कारी (the wasp that walls in an insect)" }
+'10.67.19':
+  'मूषलाहतमस्तिष्को': { to: 'मुषलाहतमस्तिष्को', note: "The edition prints मूषल-, a slip for मुषल- (\"pestle\")" }
+'10.68.11':
+  'चिच्छेदण्यः': { to: 'चिच्छेदान्यः', note: "The edition prints चिच्छेदण्यः, a slip (ण for न, the आ lost) for चिच्छेदान्यः (चिच्छेद + अन्यः, \"another cut the bow\")" }
+'10.68.21':
+  'क्षितेशेशो': { to: 'क्षितीशेशो', note: "The edition prints क्षितेशेशः, a slip for क्षितीशेशः (क्षिति + ईश + ईशः): \"lord of the lords of the earth\"" }
+'10.68.29':
+  'जन्मबन्धुश्रीयोन्नद्ध': { to: 'जन्मबन्धुश्रियोन्नद्ध', note: "The edition prints श्रीयो- with a long ī, a slip for श्रियो- (श्रिया + उन्नद्ध, \"puffed up with birth, kin and wealth\")" }
+'10.68.30':
+  'कुरूनां': { to: 'कुरूणां', note: "The edition prints कुरूनां, a slip for कुरूणां (a ण/न swap)" }
+'10.68.39':
+  'गिऋओ': { to: 'गिरो', note: "The edition prints गिऋओ, a corruption of गिरो (गिरः before रुक्षाः); the same encoding fault as ऋ for र in 10.66.2" }
+  'सहेतानुशासीता': { to: 'सहेतानुशासिता', note: "The edition prints अनुशासीता with a long ī, a slip for अनुशासिता (\"who would rule over us\")" }
+'10.69.8':
+  'विवेशैकतोमं': { to: 'विवेशैकतमं', note: "The edition prints एकतोमं, a slip for एकतमं" }
+'10.69.16':
+  'देवृषिवर्यमृषिः': { to: 'देवऋषिवर्यमृषिः', note: "The edition prints देवृषि, the अ of देवऋषि lost in the script (the IAST has deva-ṛṣi, ऋ kept after अ by 6.1.128, as the metre needs)" }
+'10.69.34':
+  'कूर्पाराममठादिभिः': { to: 'कूपाराममठादिभिः', note: "The edition prints कूर्प, a stray र for कूप (\"well\"): wells, gardens and hermitages" }
+'10.69.36':
+  'अव्यक्तलिन्गं': { to: 'अव्यक्तलिङ्गं', note: "The edition prints लिन्गं for लिङ्गं (ङ् typed as न्)" }
+'10.69.44':
+  'रेमेऽण्ग': { to: 'रेमेऽङ्ग', note: "The edition prints ण्ग for ङ्ग, a slip" }
+'10.69.45':
+  'हरीश्चकार': { to: 'हरिश्चकार', note: "The edition prints हरीश्चकार, a long ī typed for the short i of हरिः before the sandhi" }
+'10.70.18':
+  'तत्रोपविस्तः': { to: 'तत्रोपविष्टः', note: "The edition prints उपविस्तः, a slip (स्त for ष्ट) for उपविष्टः" }
+'10.70.31':
+  'भवद्दर्शनकङ्क्षिणः': { to: 'भवद्दर्शनकाङ्क्षिणः', note: "The edition prints कङ्क्षिणः, a slip (short a for long) for काङ्क्षिणः (\"desiring\")" }
+'10.70.45':
+  'तेष्वात्मपक्षेष्व': { to: 'तेष्वात्मपक्षेष्वगृणत्सु', note: "The edition breaks आत्मपक्षेष्वगृणत्सु in two; the word is अगृणत्सु, \"while they said nothing\" (आत्मपक्षेषु + अगृणत्सु)" }
+  'गृणत्सु': { to: '', note: "The edition breaks आत्मपक्षेष्वगृणत्सु in two; the word is अगृणत्सु, \"while they said nothing\" (आत्मपक्षेषु + अगृणत्सु)" }
+'10.71.1':
+  'देवृषेरुद्धवोऽब्रवीत्': { to: 'देवर्षेरुद्धवोऽब्रवीत्', note: "The edition prints देवृषेः, a slip for देवर्षेः (देव + ऋषि, guṇa)" }
+'10.71.2':
+  'यदुक्तमृषिना': { to: 'यदुक्तमृषिणा', note: "The edition prints ऋषिना; after ऋ the न is retroflexed (8.4.1), ऋषिणा" }
+'10.71.18':
+  'मुकुन्दसन्दरशननिर्वृतेन्द्रियः': { to: 'मुकुन्दसन्दर्शननिर्वृतेन्द्रियः', note: "The edition prints सन्दरशन, a slip for सन्दर्शन" }
 '10.71.23':
   'नृनाम्': { to: 'नृणाम्', note: "GRETIL types नृनाम्; after ऋ the न is retroflexed (8.4.1), नृणाम्" }
+'10.71.41':
+  'श्वशृवा': { to: 'श्वश्र्वा', note: "The edition prints श्वशृवा, a slip for श्वश्र्वा (श्वश्रू + आ, ū → v before a vowel)" }
+'10.71.43':
+  'सानुगामत्यं': { to: 'सानुगामात्यं', note: "The edition prints सानुगामत्यं, a slip for सानुगामात्यं (\"with followers and ministers\")" }
+'10.72.36':
+  'वज्रनिष्पेससन्निभः': { to: 'वज्रनिष्पेषसन्निभः', note: "The edition prints निष्पेस, a slip for निष्पेष (\"crushing\")" }
+'10.72.38':
+  'स्वमुष्टिभिरयःस्परशैरपिष्टाम्': { to: 'स्वमुष्टिभिरयःस्पर्शैरपिष्टाम्', note: "The edition prints स्परशैः, a slip for स्पर्शैः (\"blows\")" }
 '10.72.43':
   'शाखमिव': { to: 'शाखामिव', note: "GRETIL types शाखमिव; the word is the feminine शाखा, and the editions read शाखामिव" }
+'10.73.13':
+  'दुरन्तेवीर्येण': { to: 'दुरन्तवीर्येण', note: "The edition prints दुरन्तेवीर्येण, with a stray ए for दुरन्तवीर्येण" }
+'10.73.19':
+  'श्रीयैश्वर्यमदोन्नाहं': { to: 'श्रियैश्वर्यमदोन्नाहं', note: "The edition prints श्रीय- with a long ī, a slip for श्रियैश्वर्य- (श्री, ऐश्वर्य): \"the arrogance of wealth and power\"; the metre needs the syllable श्रि" }
+'10.74.2':
+  'लब्द्वा': { to: 'लब्ध्वा', note: "The edition prints लब्द्वा, a slip for लब्ध्वा" }
+'10.74.31':
+  'स्रुतिः': { to: 'श्रुतिः', note: "The edition prints स्रुतिः, a slip for श्रुतिः" }
+'10.74.32':
+  'बालभाषीतम्': { to: 'बालभाषितम्', note: "The edition prints बालभाषीतम्, a slip for बालभाषितम्" }
+'10.74.33':
+  'परमृषीन्ब्रह्मनिष्ठांल्लोकपालैश्च': { to: 'परमर्षीन्ब्रह्मनिष्ठांल्लोकपालैश्च', note: "The edition prints परमृषीन्, for परमर्षीन् (परम + ऋषीन्, guṇa)" }
+'10.74.47':
+  'दक्षिनां': { to: 'दक्षिणां', note: "The edition prints दक्षिनां, a slip for दक्षिणाम् (a ण/न swap)" }
+'10.74.48':
+  'क्रतुः': { to: 'क्रतुं', note: "The edition prints क्रतुः, a slip for क्रतुम्, the object of साधयित्वा (\"having completed the king's sacrifice\")" }
+'10.74.53':
+  'श्रीयं': { to: 'श्रियं', note: "The edition prints श्रीयं, a slip for श्रियम्" }
+'10.75.12':
+  'सैन्यैर्ययमानपुरःसराः': { to: 'सैन्यैर्यजमानपुरःसराः', note: "The edition prints ययमान, a slip for यजमान (यजमानपुरःसराः \"led by the sacrificer\")" }
+'10.75.14':
+  'स्वलण्कृता': { to: 'स्वलङ्कृता', note: "The edition prints स्वलण्कृता, a slip for स्वलङ्कृताः (ङ् typed as ण्)" }
+'10.75.18':
+  'सम्राड्रथमारुढः': { to: 'सम्राड्रथमारूढः', note: "The edition prints आरुढः with a short उ, a slip for आरूढः" }
+'10.75.19':
+  'पत्नीसम्याजावभृथ्यैश्चरित्वा': { to: 'पत्नीसंयाजावभृथ्यैश्चरित्वा', note: "The edition prints पत्नीसम्याज, a slip for पत्नीसंयाज (the पत्नीसंयाज offerings)" }
+'10.75.23':
+  'अभीक्ष्नं': { to: 'अभीक्ष्णं', note: "The edition prints अभीक्ष्नं, a slip for अभीक्ष्णम् (ण after ष, 8.4.1)" }
+'10.75.25':
+  'ब्रह्मक्षत्रियविट्शुद्रा': { to: 'ब्रह्मक्षत्रियविट्शूद्रा', note: "The edition prints शुद्रा with a short उ, a slip for शूद्राः" }
+'10.75.29':
+  'न्यावात्सीत्तत्प्रियंकरः': { to: 'न्यवात्सीत्तत्प्रियंकरः', note: "The edition prints न्यावात्सीत् with a long आ, a slip for न्यवात्सीत् (नि + अवात्सीत्)" }
+'10.75.35':
+  'पारमेष्ठ्यश्रीया': { to: 'पारमेष्ठ्यश्रिया', note: "The edition prints श्रीया, a slip for श्रिया" }
+'10.75.39':
+  'व्रीडितोऽवग्वदनो': { to: 'व्रीडितोऽवाग्वदनो', note: "The edition prints अवग्, a slip for अवाग् (अवाक् before the voiced व)" }
+'10.76.8':
+  'ययस्द्वारवतीं': { to: 'ययौद्वारवतीं', note: "The edition prints ययस्, a slip for ययौ" }
+'10.76.13':
+  'म': { to: 'मा', note: "The edition prints म, a slip for मा (मा भैष्ट)" }
+'10.76.26':
+  'प्रक्प्रपीडितः': { to: 'प्राक्प्रपीडितः', note: "The edition prints प्रक्, a slip for प्राक्" }
+'10.76.27':
+  'सीर्ण': { to: 'शीर्ण', note: "The edition prints सीर्ण, a slip for शीर्ण (शीर्णवक्षःस्थलम् \"whose chest was shattered\")" }
+'10.76.28':
+  'लब्धसम्ज्ञो': { to: 'लब्धसंज्ञो', note: "The edition prints सम्ज्ञ, a slip for संज्ञ" }
+'10.77.2':
+  'प्रत्यविध्यान्नाराचैरष्टभिः': { to: 'प्रत्यविध्यन्नाराचैरष्टभिः', note: "The edition prints प्रत्यविध्यान्, a slip for प्रत्यविध्यन् (the imperfect of व्यध्, with न्न from the following नाराचैः)" }
+'10.77.3':
+  'द्वाभ्यं': { to: 'द्वाभ्यां', note: "The edition prints द्वाभ्यं, a slip for द्वाभ्याम्" }
+'10.77.12':
+  'प्राहरत्कृष्णसूतय': { to: 'प्राहरत्कृष्णसूताय', note: "The edition prints सूतय, a slip for सूताय (the dative, \"at Kṛṣṇa's charioteer\")" }
+'10.77.14':
+  'बानैः': { to: 'बाणैः', note: "The edition prints बानैः, a slip for बाणैः" }
+'10.77.19':
+  'पौरुसं': { to: 'पौरुषं', note: "The edition prints पौरुसं, a slip for पौरुषम्" }
+'10.77.23':
+  'मानुसीं': { to: 'मानुषीं', note: "The edition prints मानुसीं, a slip for मानुषीम्" }
+'10.79.14':
+  'श्रीरन्गाख्यं': { to: 'श्रीरङ्गाख्यं', note: "The edition prints श्रीरन्गाख्यं, a slip for श्रीरङ्गाख्यम्" }
+'10.79.24':
+  'अभिवाद्याभवंस्तुष्णीं': { to: 'अभिवाद्याभवंस्तूष्णीं', note: "The edition prints तुष्णीं with a short उ, a slip for तूष्णीम्" }
+'10.79.32':
+  'स्वपत्यावभृथस्नातो': { to: 'स्वपत्न्यावभृथस्नातो', note: "The edition prints स्वपत्या, a slip for स्वपत्न्या (स्वपत्नी + आ, \"with his own wife\")" }
+'10.80.21':
+  'चन्दनागुरुकुङ्कमैः': { to: 'चन्दनागुरुकुङ्कुमैः', note: "The edition prints कुङ्कमैः, a slip for कुङ्कुमैः (\"saffron\")" }
+'10.80.38':
+  'महुरम्बुसम्प्लवे': { to: 'मुहुरम्बुसम्प्लवे', note: "The edition prints महुर्, a slip for मुहुः" }
 '10.81.21':
   'नियगृहान्तिकम्': { to: 'निजगृहान्तिकम्', note: "The text prints नियगृहान्तिकम्, a slip for निजगृहान्तिकम् (GRETIL's BhP 10.81.21 reads निज-): निय is not a word" }
 '10.81.22':
   'प्रोत्फुल्लकमुदाम्भोज': { to: 'प्रोत्फुल्लकुमुदाम्भोज', note: "One compound with the next word, broken by the line's space: प्रोत्फुल्ल-कुमुद-अम्भोज-कह्लार-उत्पल-वारिभिः" }
+'10.82.10':
+  'ददः': { to: 'ददुः', note: "The edition prints ददः, a slip for the perfect ददुः \"they gave\"" }
+'10.83.4':
+  'त्वात्म': { to: 'त्वात्मधामविधुतात्मकृतत्र्यवस्थामानन्दसम्प्लवमखण्डमकुण्ठबोधम्', note: "The edition puts a stray space inside the pāda, in the compound आत्मधामविधुतात्मकृतत्र्यवस्थाम् (त्वा + आत्मधाम-…), \"who by his own radiance dispels the three states the self makes\"" }
+  'धामविधुतात्मकृतत्र्यवस्थामानन्दसम्प्लवमखण्डमकुण्ठबोधम्': { to: '', note: "The edition puts a stray space inside the pāda, in the compound आत्मधामविधुतात्मकृतत्र्यवस्थाम् (त्वा + आत्मधाम-…), \"who by his own radiance dispels the three states the self makes\"" }
+'10.83.5':
+  'मिथोऽगृनंस्त्रिलोकगीताः': { to: 'मिथोऽगृणंस्त्रिलोकगीताः', note: "The edition prints अगृनन् with a dental न, a slip for अगृणन्; the कथाः are the object, and the three worlds are the singers" }
+'10.83.7':
+  'ब्रूते': { to: 'ब्रूत', note: "The edition prints ब्रूते, a slip for the imperative ब्रूत: Draupadī asks the wives, हे कृष्णपत्न्यः, \"tell us\" how the Lord married them" }
+'10.83.14':
+  'दासीभिश्चतुरन्गिणीम्': { to: 'दासीभिश्चतुरङ्गिणीम्', note: "The edition prints चतुरन्गिणीम् with न; the word is चतुरङ्गिणीम्" }
+'10.83.28':
+  'कनकोइज्वलरत्नमालाम्': { to: 'कनकोज्ज्वलरत्नमालाम्', note: "The edition prints कनकोइज्वल, a slip for कनकोज्ज्वल" }
+'10.84.14':
+  'कृष्णस्याकुण्थमेधसः': { to: 'कृष्णस्याकुण्ठमेधसः', note: "The edition prints अकुण्थ with थ, a slip for अकुण्ठ (\"of unblunted mind\")" }
+'10.84.26':
+  'आपुर्भवद्गतिमथानुगृहान': { to: 'आपुर्भवद्गतिमथानुगृहाण', note: "The edition prints अनुगृहान, a slip for अनुगृहाण (imperative of अनुग्रह्)" }
+  'उत्सिक्तभक्त्युपहताशय': { to: 'उत्सिक्तभक्त्युपहताशयजीवकोशा', note: "The edition puts a space inside the pāda, breaking the compound उत्सिक्तभक्त्युपहताशयजीवकोशाः, \"whose sheath of self was destroyed by overflowing devotion\"" }
+  'जीवकोशा': { to: '', note: "The edition puts a space inside the pāda, breaking the compound उत्सिक्तभक्त्युपहताशयजीवकोशाः, \"whose sheath of self was destroyed by overflowing devotion\"" }
+'10.84.34':
+  'राजन्नाभाष्यानल्सदुन्दभिम्': { to: 'राजन्नाभाष्यानकदुन्दुभिम्', note: "The edition prints आनल्सदुन्दभिम्, a garble of आनकदुन्दुभिम् (Vasudeva's name)" }
+'10.84.61':
+  'नृनां': { to: 'नृणां', note: "The edition prints नृनां, a ण/न slip for नृणाम्" }
+'10.85.6':
+  'पारतन्त्र्याद्वैसादृष्याद्द्वयोश्चेष्टैव': { to: 'पारतन्त्र्याद्वैसादृश्याद्द्वयोश्चेष्टैव', note: "The edition prints सादृष्यात्, a slip for सादृश्यात्" }
+'10.85.23':
+  'द्वारकाउकसः': { to: 'द्वारकौकसः', note: "The edition prints द्वारकाउकसः, a slip for द्वारकौकसः (द्वारका + ओकसः)" }
+'10.85.41':
+  'सिद्धविद्याध्रचारणाः': { to: 'सिद्धविद्याधरचारणाः', note: "The edition prints विद्याध्र, a slip for विद्याधर" }
+'10.85.50':
+  'शापाद्विनिर्मक्ता': { to: 'शापाद्विनिर्मुक्ता', note: "The edition prints विनिर्मक्ता, a slip for विनिर्मुक्ताः (visarga dropped before ल)" }
+'10.86.4':
+  'वार्षितान्मासानवात्सीत्स्वार्थसाधकः': { to: 'वार्षिकान्मासानवात्सीत्स्वार्थसाधकः', note: "The edition prints वार्षितान्, a slip for वार्षिकान् (\"the rainy-season months\")" }
+'10.86.13':
+  'कविरलम्पतः': { to: 'कविरलम्पटः', note: "The edition prints अलम्पतः, a slip for अलम्पटः" }
+'10.86.15':
+  'क्रिया': { to: 'क्रियाश्चक्रे', note: "The edition prints क्रिया चक्रे, a slip for क्रियाश्चक्रे: क्रियाः agrees with यथोचिताः, and its visarga before च is श्" }
+  'चक्रे': { to: '', note: "The edition prints क्रिया चक्रे, a slip for क्रियाश्चक्रे: क्रियाः agrees with यथोचिताः, and its visarga before च is श्" }
+'10.86.20':
+  'पपुर्दृशिभिर्न्र्नार्यः': { to: 'पपुर्दृशिभिर्नृनार्यः', note: "The edition prints न्र्नार्यः, a slip for नृनार्यः" }
+'10.86.23':
+  'प्रीत्युत्फुलाननाशयाः': { to: 'प्रीत्युत्फुल्लाननाशयाः', note: "The edition prints उत्फुल, a slip for उत्फुल्ल" }
+'10.86.41':
+  'तुलसीकुशाम्बुयैः': { to: 'तुलसीकुशाम्बुजैः', note: "The edition prints अम्बुयैः, a slip for अम्बुजैः" }
+'10.86.42':
+  'ममान्वभूत्गृहान्धकुपे': { to: 'ममान्वभूत्गृहान्धकूपे', note: "The edition prints अन्धकुपे, a slip for अन्धकूपे" }
+'10.86.46':
+  'णृणां': { to: 'नृणां', note: "The edition prints णृणां, a slip for नृणाम्" }
+'10.86.57':
+  'तस्माद्ब्रह्मृषीनेतान्ब्रह्मन्मच्छ्रद्धयार्चय': { to: 'तस्माद्ब्रह्मऋषीनेतान्ब्रह्मन्मच्छ्रद्धयार्चय', note: "The edition prints ब्रह्मृषीन्, the अ of ब्रह्मऋषीन् lost in the script (the IAST has brahma-ṛṣīn, ऋ kept after अ by 6.1.128, as the eight syllables need)" }
+'10.87.3':
+  'पूर्वेशां': { to: 'पूर्वेषां', note: "The edition prints पूर्वेशां for पूर्वेषाम् (a ष/श slip)" }
+  'श्र्रद्धया': { to: 'श्रद्धया', note: "The edition prints श्र्रद्धया with a doubled र; the word is श्रद्धया" }
+'10.87.13':
+  'प्रत्यूषेऽभेत्य': { to: 'प्रत्यूषेऽभ्येत्य', note: "The edition prints अभेत्य for अभ्येत्य (a dropped ्य)" }
+'10.87.30':
+  'ध्रव': { to: 'ध्रुव', note: "The edition prints ध्रव for ध्रुव" }
+'10.87.32':
+  'मयया': { to: 'मायया', note: "The edition prints मयया for मायया" }
+'10.87.49':
+  'नीऋगुणेऽपि': { to: 'निर्गुणेऽपि', note: "The edition prints नीऋगुणे for निर्गुणे (the र् encoded as ऋ)" }
+'10.88.1':
+  'देवासुरमनुष्येसु': { to: 'देवासुरमनुष्येषु', note: "The edition prints मनुष्येसु for मनुष्येषु" }
+'10.88.17':
+  'जुह्वानो': { to: 'जुह्वानोऽग्निमुखं', note: "The edition prints जुह्वानो ग्निमुखं, the avagraha lost: जुह्वानोऽग्निमुखं (जुह्वानः + अग्निमुखम्)" }
+  'ग्निमुखं': { to: '', note: "The edition prints जुह्वानो ग्निमुखं, the avagraha lost: जुह्वानोऽग्निमुखं (जुह्वानः + अग्निमुखम्)" }
+'10.88.24':
+  'कष्ठानामुदगादुदक्': { to: 'काष्ठानामुदगादुदक्', note: "The edition prints कष्ठानाम् for काष्ठानाम् (\"of the quarters\")" }
+'10.88.36':
+  'व्रजाहत': { to: 'वज्राहत', note: "The edition prints व्रजाहत for वज्राहत (\"struck by a thunderbolt\")" }
+'10.89.2':
+  'सोऽभ्जगाद्ब्रह्मणः': { to: 'सोऽभ्यगाद्ब्रह्मणः', note: "The edition prints अभ्जगाद् for अभ्यगाद् (य misprinted as ज)" }
+'10.89.57':
+  'प्रभुर्बेद्धाञ्जली': { to: 'प्रभुर्बद्धाञ्जली', note: "The edition prints बेद्धाञ्जली for बद्धाञ्जली (an ए/अ slip); the dual agrees with तौ" }
+'10.90.16':
+  'गत': { to: 'गता', note: "The edition prints गत, a slip for गता (गताः before वयम्, the gopīs speaking); the metre needs the long syllable" }
+'10.90.23':
+  'करशिता': { to: 'कर्शिता', note: "The edition prints करशिता for कर्शिताः (the र् lost its place); compare पुरुकर्शिताः below" }
+'10.90.36':
+  'ततोऽनिरुद्धोऽभूत्नागायतबलान्वितः': { to: 'ततोऽनिरुद्धोऽभूत्नागायुतबलान्वितः', note: "The edition prints नागायत for नागायुत (ten thousand elephants' strength)" }
+'11.1.10':
+  'उदारकीऋतिः': { to: 'उदारकीर्तिः', note: "The edition prints कीऋति, an encoding slip for कीर्ति (उदारकीर्तिः, \"of noble fame\")" }
+'11.1.11':
+  'कर्मानि': { to: 'कर्माणि', note: "The edition prints कर्मानि, a slip for कर्माणि (ण after र्, 8.4.1)" }
+'11.2.18':
+  'जनृनभिस्त्रिभिः': { to: 'जन्मभिस्त्रिभिः', note: "The edition prints जनृनभिः, an encoding slip for जन्मभिः (\"in three births\")" }
+'11.2.28':
+  'मधुद्विसः': { to: 'मधुद्विषः', note: "The edition prints मधुद्विसः, a slip for मधुद्विषः (\"the foe of Madhu\")" }
+'11.2.46':
+  'ईस्वरे': { to: 'ईश्वरे', note: "The edition prints ईस्वरे, a slip for ईश्वरे" }
+'11.3.12':
+  'विराजमुत्सृज्य्वैराजः': { to: 'विराजमुत्सृज्यवैराजः', note: "The edition prints उत्सृज्य् with a stray virāma; the absolutive उत्सृज्य is followed directly by वैराजः" }
+'11.3.40':
+  'शाक्षाद्यथामलदृशोः': { to: 'साक्षाद्यथामलदृशोः', note: "The edition prints शाक्षात्, a slip for साक्षात्" }
+'11.3.47':
+  'निर्जिहीऋषुः': { to: 'निर्जिहीर्षुः', note: "The edition prints निर्जिहीऋषुः, an encoding slip for निर्जिहीर्षुः (desiderative of निर्-हृ, \"wishing to cut out\")" }
+'11.3.50':
+  'द्रव्यक्षित्यात्मलिण्गानि': { to: 'द्रव्यक्षित्यात्मलिङ्गानि', note: "The edition prints लिण्गानि, a slip for लिङ्गानि" }
+'11.4.2':
+  'गुनाननन्ताननुक्रमिष्यन्स': { to: 'गुणाननन्ताननुक्रमिष्यन्स', note: "The edition prints गुनान्, a typing slip for गुणान् (the stem is गुण)" }
+'11.4.11':
+  'क्षुत्तृट्त्रिकालगुणमारुतजैह्वशैष्णानस्मानपारजलधीनतितीर्य': { to: 'क्षुत्तृट्त्रिकालगुणमारुतजैह्वशैश्न्यानस्मानपारजलधीनतितीर्य', note: "The edition prints शैष्णान्, a slip for शैश्न्यान् (from शिश्न), the ocean of the genitals beside that of the tongue (जैह्व)" }
+'11.4.17':
+  'कलयावतिर्णस्तेनाहृता': { to: 'कलयावतीर्णस्तेनाहृता', note: "The edition prints अवतिर्ण, a slip for अवतीर्ण (अव-तॄ + क्त)" }
+'11.4.21':
+  'लोकमलघ्नकीऋतिः': { to: 'लोकमलघ्नकीर्तिः', note: "The edition prints कीऋतिः, a typing slip for कीर्तिः" }
+'11.6.6':
+  'युदूत्तमम्': { to: 'यदूत्तमम्', note: "The edition prints युदू-, a typing slip for यदू- (यदु + उत्तमम्, \"the best of the Yadus\")" }
+'11.6.11':
+  'यस्चिन्त्यते': { to: 'यश्चिन्त्यते', note: "The edition prints यस्चिन्त्यते, a slip for यश्चिन्त्यते (यः + चिन्त्यते, the visarga becoming श् before च, 8.3.34 and 8.4.40)" }
+'11.6.17':
+  'तत्तस्थूषश्च': { to: 'तत्तस्थुषश्च', note: "The edition prints तस्थूषः with a long ū; the perfect participle is तस्थिवस्, genitive तस्थुषः" }
+'11.6.36':
+  'यक्ष्मणोदुराट्': { to: 'यक्ष्मणोडुराट्', note: "The edition prints -दुराट्, a typing slip for उडुराट् (यक्ष्मणा + उडुराट्, \"the Moon\")" }
+'11.6.37':
+  'भोजयित्वोषिजो': { to: 'भोजयित्वोशिजो', note: "The edition prints उषिजः, a slip for उशिजः (\"the devout\")" }
 '11.6.41':
   'शिरिसा': { to: 'शिरसा', note: "The text prints शिरिसा, a slip for शिरसा" }
+'11.6.44':
+  'नृनां': { to: 'नृणां', note: "The edition prints नृनाम्, a typing slip for नृणाम् (the न is retroflexed after ऋ, 8.4.1)" }
+'11.6.47':
+  'ऊर्ध्रमन्थिनः': { to: 'ऊर्ध्वमन्थिनः', note: "The edition prints ऊर्ध्र-, a typing slip for ऊर्ध्व- (ऊर्ध्वमन्थिन्, \"with the seed drawn upward\")" }
+  'सन्न्यासीनोऽमलाः': { to: 'सन्न्यासिनोऽमलाः', note: "The edition prints सन्न्यासीनः with a long ī; the stem is सन्न्यासिन्" }
 '11.7.6':
   'संयक्समदृग्विचरस्व': { to: 'सम्यक्समदृग्विचरस्व', note: "The text prints संयक्, a slip for सम्यक्" }
+'11.7.10':
+  'अत्मानुभवतुष्टात्मा': { to: 'आत्मानुभवतुष्टात्मा', note: "The edition prints अत्मा-, a typing slip for आत्मा-" }
+'11.7.25':
+  'द्वियं': { to: 'द्विजं', note: "The edition prints द्वियम्, a typing slip for द्विजम् (\"a brahmin\")" }
+'11.7.46':
+  'दातृणां': { to: 'दातॄणां', note: "The edition prints दातृणाम् with short ṛ; the genitive plural of दातृ is दातॄणाम्" }
+'11.7.57':
+  'स्तपत्युः': { to: 'स्वपत्युः', note: "The edition prints स्तपत्युः for स्वपत्युः, a typing slip (\"in her husband's presence\")" }
+'11.8.33':
+  'यदस्थिभिर्निर्मितवंशवंस्य': { to: 'यदस्थिभिर्निर्मितवंशवंश्य', note: "The edition prints वंशवंस्य for वंशवंश्य, a typing slip; the compound runs on into स्थूणम्" }
+'11.9.7':
+  'वृईडिता': { to: 'व्रीडिता', note: "The edition's वृईडिता is an encoding slip for व्रीडिता (\"abashed\")" }
+'11.9.26':
+  'जायात्मजार्थपशुभृत्यगृहाप्तवर्गान्पुष्नाति': { to: 'जायात्मजार्थपशुभृत्यगृहाप्तवर्गान्पुष्णाति', note: "The edition's पुष्नाति is a typing slip for पुष्णाति (पुष् + ना; ण after ष्, 8.4.1)" }
+'11.10.13':
+  'गुनांश्च': { to: 'गुणांश्च', note: "The edition's गुनांश्च is a typing slip for गुणांश्च" }
+  'शांयत्यसमिद्यथाग्निः': { to: 'शाम्यत्यसमिद्यथाग्निः', note: "The edition's शांयति is a typing slip for शाम्यति (\"becomes quiet\")" }
+'11.10.26':
+  'क्षीणपुन्यः': { to: 'क्षीणपुण्यः', note: "The edition's क्षीणपुन्यः is a typing slip for क्षीणपुण्यः" }
+'11.11.14':
+  'प्राणेन्द्रियर्ननोधियाम्': { to: 'प्राणेन्द्रियमनोधियाम्', note: "The edition prints प्राणेन्द्रियर्ननोधियाम्, a slip for प्राणेन्द्रियमनोधियाम् (of the breaths, senses, mind and intellect)" }
+'11.11.28':
+  'अवतीर्नोऽसि': { to: 'अवतीर्णोऽसि', note: "The edition's अवतीर्नोऽसि is a typing slip for अवतीर्णोऽसि (ण after र्, 8.4.1)" }
+'11.13.20':
+  'कृत्व': { to: 'कृत्वा', note: "The edition's कृत्व is a typing slip for the absolutive कृत्वा" }
+'11.13.42':
+  'संयक्संस्तुतः': { to: 'सम्यक्संस्तुतः', note: "The edition's संयक्संस्तुतः is a typing slip for सम्यक्संस्तुतः (as at 11.7.6)" }
+'11.14.34':
+  'हृद्यविच्छिनमोंकारं': { to: 'हृद्यविच्छिन्नमोंकारं', note: "The edition prints अविच्छिन-, a slip for अविच्छिन्न- (\"unbroken\")" }
+'11.14.41':
+  'प्रसादसुमुखेक्षनम्': { to: 'प्रसादसुमुखेक्षणम्', note: "The edition prints ईक्षन, a slip for ईक्षण (the stem is ईक्षण)" }
+'11.16.10':
+  'गुनाणां': { to: 'गुणानां', note: "The edition prints गुनाणां, a typing slip for गुणानाम्" }
+'11.16.12':
+  'च्छन्दुसामहम्': { to: 'च्छन्दसामहम्', note: "The edition prints छन्दुसाम्, a typing slip for छन्दसाम् (\"of the metres\")" }
+'11.16.29':
+  'किम्पुरुषानां': { to: 'किम्पुरुषाणां', note: "The edition prints किम्पुरुषानां, a typing slip for किम्पुरुषाणाम्" }
+'11.16.36':
+  'गत्युक्त्युत्सर्गोपादानमानन्दस्पर्शलक्षनम्': { to: 'गत्युक्त्युत्सर्गोपादानमानन्दस्पर्शलक्षणम्', note: "The edition prints लक्षनम्, a typing slip for लक्षणम्" }
+'11.16.42':
+  'प्राणान्यच्छेद्रियाणि': { to: 'प्राणान्यच्छेन्द्रियाणि', note: "The edition prints यच्छेद्रियाणि, a typing slip for यच्छेन्द्रियाणि (यच्छ + इन्द्रियाणि)" }
+'11.16.43':
+  'संयगसंयच्छन्धिया': { to: 'सम्यगसंयच्छन्धिया', note: "The edition prints संयग्-, a slip for सम्यग् (सम्यक् before असंयच्छन्), as at 11.7.6" }
+'11.17.1':
+  'वर्णाशमाचारवतां': { to: 'वर्णाश्रमाचारवतां', note: "The edition prints वर्णाशम-, a typing slip for वर्णाश्रम-" }
+'11.17.15':
+  'नॄनां': { to: 'नॄणां', note: "The edition prints नॄनां, a typing slip for नॄणाम् (8.4.1)" }
+'11.17.17':
+  'ब्रह्मन्यमैश्वर्यं': { to: 'ब्रह्मण्यमैश्वर्यं', note: "The edition prints ब्रह्मन्यम्, a typing slip for ब्रह्मण्यम्" }
+'11.17.32':
+  'अपृथग्धीरुपसीत': { to: 'अपृथग्धीरुपासीत', note: "The edition prints उपसीत, a typing slip for उपासीत (उप-आस्, \"let him worship\")" }
+'11.18.4':
+  'आकण्थमग्नः': { to: 'आकण्ठमग्नः', note: "The edition prints आकण्थ-, a typing slip for आकण्ठ- (\"up to the throat\")" }
+'11.18.38':
+  'अज्ज्ञासितमद्धर्मो': { to: 'अजिज्ञासितमद्धर्मो', note: "The edition prints अज्ज्ञासित-, a slip for अजिज्ञासित- (the negated desiderative participle of ज्ञा)" }
+'11.19.1':
+  'मयामात्रमिदं': { to: 'मायामात्रमिदं', note: "The edition prints मया for माया (मायामात्रम्, \"mere illusion\")" }
+'11.19.13':
+  'देवव्रतमखाच्छ्रुतान्': { to: 'देवव्रतमुखाच्छ्रुतान्', note: "The edition prints मख \"sacrifice\" for मुख \"mouth\" (देवव्रतमुखात्, \"from Bhīṣma's mouth\")" }
+'11.19.14':
+  'ईक्षेताथाइकमप्येषु': { to: 'ईक्षेताथैकमप्येषु', note: "The edition prints ईक्षेताथाइकम् for ईक्षेताथैकम् (अथ + एकम्, 6.1.88)" }
+'11.19.27':
+  'गुणेस्वसङ्गो': { to: 'गुणेष्वसङ्गो', note: "The edition prints गुणेस्व for गुणेष्व (locative plural of गुण, 8.3.59)" }
+'11.19.43':
+  'नरकस्तमौन्नाहो': { to: 'नरकस्तमउन्नाहो', note: "The edition prints तमौन्नाहः, a slip for तमउन्नाहः (तमः + उन्नाहः, the visarga lost before उ with no further sandhi, 8.3.19), as the pāda's eight syllables need" }
+'11.20.1':
+  'अवेक्षतेऽरविण्डाक्ष': { to: 'अवेक्षतेऽरविन्दाक्ष', note: "The edition prints अरविण्डाक्ष for अरविन्दाक्ष (\"lotus-eyed\")" }
+'11.20.4':
+  'पितृदेवमनुष्यानां': { to: 'पितृदेवमनुष्याणां', note: "The edition prints मनुष्यानाम् for मनुष्याणाम् (8.4.1)" }
+'11.21.8':
+  'देशानामब्रह्मण्योऽसुचिर्भवेत्': { to: 'देशानामब्रह्मण्योऽशुचिर्भवेत्', note: "The edition prints असुचिः for अशुचिः (\"unclean\")" }
+'11.22.18':
+  'व्यक्तादायो': { to: 'व्यक्तादयो', note: "The edition prints व्यक्तादायः for व्यक्तादयः (व्यक्त + आदयः)" }
+'11.22.20':
+  'तैर्युइत': { to: 'तैर्युक्त', note: "The edition prints युइत for युक्त (\"joined with them\")" }
+'11.22.37':
+  'णॄणामिन्द्रियैः': { to: 'नॄणामिन्द्रियैः', note: "The edition prints णॄणाम् for नॄणाम् (\"of men\")" }
+'11.22.54':
+  'चक्षुसा': { to: 'चक्षुषा', note: "The edition prints चक्षुसा for चक्षुषा (instrumental of चक्षुस्, 8.3.59)" }
+'11.22.55':
+  'विषय्षानुभवो': { to: 'विषयानुभवो', note: "The edition prints विषय्षानुभवः for विषयानुभवः (a stray ष्)" }
+'11.22.59':
+  'निष्ठ्युतो': { to: 'निष्ठ्यूतो', note: "The edition prints निष्ठ्युतः, a slip for निष्ठ्यूतः (नि-ष्ठिव् + क्त, the व becoming ऊ by 6.4.19)" }
+'11.22.60':
+  'सुदुःषहमिमं': { to: 'सुदुःसहमिमं', note: "The edition prints सुदुःषहम्, a slip for सुदुःसहम् (सह takes no ष after दुस्)" }
+'11.23.2':
+  'दुरक्तैर्भिन्नमात्मानं': { to: 'दुरुक्तैर्भिन्नमात्मानं', note: "The edition prints दुरक्तैः for दुरुक्तैः (\"by harsh words\")" }
+'11.23.8':
+  'दुह्शीलस्य': { to: 'दुःशीलस्य', note: "The edition prints दुह्शीलस्य for दुःशीलस्य (\"of the ill-natured\")" }
+'11.23.11':
+  'ज्ञात्यो': { to: 'ज्ञातयो', note: "The edition prints ज्ञात्यः for ज्ञातयः (\"kinsmen\")" }
+'11.23.15':
+  'प्रायेणाथाः': { to: 'प्रायेणार्थाः', note: "The edition prints प्रायेणाथाः for प्रायेणार्थाः" }
+'11.24.26':
+  'गुणेसु': { to: 'गुणेषु', note: "The edition prints गुणेसु for गुणेषु (8.3.59)" }
+'11.25.11':
+  'विद्याथिंसामाशास्य': { to: 'विद्याद्धिंसामाशास्य', note: "The edition prints विद्याथिंसाम् for विद्याद्धिंसाम् (विद्यात् + हिंसाम्)" }
+'11.26.5':
+  'व्रयन्तीं': { to: 'व्रजन्तीं', note: "The edition prints व्रयन्तीम् for व्रजन्तीम् (\"going away\")" }
+'11.26.25':
+  'उपारमज्ज्ञाअनविधूतमोहः': { to: 'उपारमज्ज्ञानविधूतमोहः', note: "The edition prints उपारमज्ज्ञाअन- with a stray अ, for उपारमज्ज्ञान-" }
+'11.27.7':
+  'समर्चरेत्': { to: 'समर्चयेत्', note: "The edition prints समर्चरेत्, a slip for समर्चयेत् (\"let him worship\"), र for य" }
+'11.27.28':
+  'कमुदेक्षणम्': { to: 'कुमुदेक्षणम्', note: "The edition prints कमुदेक्षणम् for कुमुदेक्षणम् (the attendant Kumudekṣaṇa)" }
+'11.27.29':
+  'विष्वक्षेनं': { to: 'विष्वक्सेनं', note: "The edition prints विष्वक्षेनम् for विष्वक्सेनम् (\"whose host goes everywhere\")" }
+'11.27.43':
+  'विष्वक्षेनाय': { to: 'विष्वक्सेनाय', note: "The edition prints विष्वक्षेनाय for विष्वक्सेनाय" }
 '11.28.1':
   'विश्वमेकामकं': { to: 'विश्वमेकात्मकं', note: "The text prints एकामकं, a slip for एकात्मकं (GRETIL, BhP 11.28.1)" }
+'11.28.20':
+  'कारणकर्यकर्तृ': { to: 'कारणकार्यकर्तृ', note: "The edition prints कर्य- for कार्य-" }
+'11.28.22':
+  'एसः': { to: 'एषः', note: "The edition prints एसः for एषः" }
+'11.28.23':
+  'स्फुतं': { to: 'स्फुटं', note: "The edition prints स्फुतम् for स्फुटम् (\"plainly\")" }
+'11.28.30':
+  'आनिपतात्': { to: 'आनिपातात्', note: "The edition prints आनिपतात्, a slip for आनिपातात् (\"until the body falls\"), as the metre needs and as 11.13.35 prints it" }
+'11.28.33':
+  'विसृय्य': { to: 'विसृज्य', note: "The edition prints विसृय्य for विसृज्य (वि-सृज् + ल्यप्)" }
+'11.29.2':
+  'पुण्दरीकाक्ष': { to: 'पुण्डरीकाक्ष', note: "The edition prints ण्द for ण्ड (पुण्डरीकाक्ष, \"lotus-eyed\")" }
+  'युञ्यन्तो': { to: 'युञ्जन्तो', note: "The edition prints ञ्य for ञ्ज (युञ्जन्तः, \"practising yoga\")" }
+'11.29.4':
+  'दासेष्वनन्यशरणेसु': { to: 'दासेष्वनन्यशरणेषु', note: "The edition prints शरणेसु for शरणेषु (8.3.59)" }
+'11.29.18':
+  'मुइतसंशयः': { to: 'मुक्तसंशयः', note: "The edition prints मुइत for मुक्त (\"freed from doubt\")" }
+'11.30.20':
+  'हीयमाएषु': { to: 'हीयमानेषु', note: "The edition prints हीयमाएषु for हीयमानेषु" }
+  'भज्यमानेसु': { to: 'भज्यमानेषु', note: "The edition prints भज्यमानेसु for भज्यमानेषु (8.3.59)" }
 '11.30.27':
   'तुष्णीमासाद्य': { to: 'तूष्णीमासाद्य', note: "The text prints तुष्णीम्, a slip for तूष्णीम्" }
+'11.30.28':
+  'भ्रायिष्णु': { to: 'भ्राजिष्णु', note: "The edition prints भ्रायिष्णु for भ्राजिष्णु (\"shining\")" }
+'11.30.49':
+  'विज्ञयोपशमं': { to: 'विज्ञायोपशमं', note: "The edition prints विज्ञय for विज्ञाय (the absolutive of वि-ज्ञा)" }
+'11.31.9':
+  'यथाक्लाशे': { to: 'यथाकाशे', note: "The edition prints यथाक्लाशे for यथाकाशे (यथा + आकाशे)" }
+'11.31.16':
+  'शोकविर्मूर्च्छिताः': { to: 'शोकविमूर्च्छिताः', note: "The edition prints विर्मूर्च्छिताः for विमूर्च्छिताः (a stray र्)" }
+'12.1.1':
+  'बारहद्रथः': { to: 'बार्हद्रथः', note: "The edition prints बारहद्रथः for बार्हद्रथः (the descendant of बृहद्रथ)" }
+'12.1.6':
+  'सष्ट्युत्तरशतत्रयम्': { to: 'षष्ट्युत्तरशतत्रयम्', note: "The edition prints सष्टि- for षष्टि- (षष्ट्युत्तरशतत्रयम्, \"three hundred and sixty\")" }
+'12.3.20':
+  'हिंषासन्तोषविग्रहैः': { to: 'हिंसासन्तोषविग्रहैः', note: "The edition prints हिंषा, a slip for हिंसा (हिंसा + असन्तोष)" }
+'12.3.23':
+  'आध्याः': { to: 'आढ्याः', note: "The edition prints आध्याः, a slip for आढ्याः (ढ for ध; \"rich\")" }
+'12.6.75':
+  'समगस्यासीत्सुमन्तुस्तनयो': { to: 'सामगस्यासीत्सुमन्तुस्तनयो', note: "The edition prints समगस्य, a slip for सामगस्य (\"of the Sāmaveda teacher\", Jaimini)" }
+'12.6.79':
+  'पौष्यञ्जिसिष्या': { to: 'पौष्यञ्जिशिष्या', note: "The edition prints -सिष्या, a slip for -शिष्याः (स for श; पौष्यञ्जि's pupils)" }
+'12.7.3':
+  'शिष्योऽथान्गिरसः': { to: 'शिष्योऽथाङ्गिरसः', note: "The edition prints अथान्गिरसः with न्; the name is अङ्गिरस्" }
+'12.7.5':
+  'सावर्णिरकृतव्रनः': { to: 'सावर्णिरकृतव्रणः', note: "The edition prints व्रनः, a typing slip for व्रणः (the sage Akṛtavraṇa)" }
+'12.7.7':
+  'रामशिष्योऽकृतव्रनः': { to: 'रामशिष्योऽकृतव्रणः', note: "The edition prints व्रनः, a typing slip for व्रणः (the sage Akṛtavraṇa)" }
+'12.7.9':
+  'वंशानुचरीतं': { to: 'वंशानुचरितं', note: "The edition prints चरीतं, a typing slip for चरितं" }
+'12.7.15':
+  'र्षयोऽंशावताराश्च': { to: 'ऋषयोऽंशावताराश्च', note: "The edition prints र्षयः, a typing slip for ऋषयः (the initial ऋ is lost)" }
+'12.7.16':
+  'वंशधरास्च': { to: 'वंशधराश्च', note: "The edition prints वंशधरास्च, a typing slip for वंशधराश्च" }
+'12.7.21':
+  'योगेर्ल': { to: 'योगेन', note: "The edition prints योगेर्ल, an encoding slip for योगेन (\"by yoga\")" }
+'12.8.18':
+  'पुण्यद्विजकुलाकीऋनं': { to: 'पुण्यद्विजकुलाकीर्णं', note: "The edition prints कीऋनं, a typing slip for कीर्णं (\"crowded with\")" }
+'12.8.37':
+  'बभाशे': { to: 'बभाषे', note: "The edition prints बभाशे, a typing slip for बभाषे" }
+'12.9.17':
+  'क्रचिन्मग्नो': { to: 'क्वचिन्मग्नो', note: "The edition prints क्रचित्, a typing slip for क्वचित्" }
+'12.9.20':
+  'न्याग्रोधपोतं': { to: 'न्यग्रोधपोतं', note: "The edition prints न्याग्रोध, a typing slip for न्यग्रोध (\"banyan\")" }
+'12.9.26':
+  'प्रोत्फुल्लहृत्पौल्मविलोचनाम्बुजः': { to: 'प्रोत्फुल्लहृत्पद्मविलोचनाम्बुजः', note: "The edition prints -पौल्म-, a typing slip for -पद्म- (\"his heart-lotus and lotus eyes in bloom\")" }
+'12.10.26':
+  'धर्मगह्योपबृंहितम्': { to: 'धर्मगुह्योपबृंहितम्', note: "The edition prints गह्य, a typing slip for गुह्य (\"secret\")" }
+'12.11.20':
+  'शृईः': { to: 'श्रीः', note: "The edition prints शृईः, a typing slip for श्रीः" }
+  'विष्वक्षेनस्तन्त्रमूर्तिर्विदितः': { to: 'विष्वक्सेनस्तन्त्रमूर्तिर्विदितः', note: "The edition prints विष्वक्षेनः, a typing slip for विष्वक्सेनः" }
+'12.11.24':
+  'द्विजृषभ': { to: 'द्विजऋषभ', note: "The edition prints द्विजृषभ, a slip for द्विजऋषभ (द्विज + ऋषभ in hiatus), which the mālinī's six opening light syllables need" }
+'12.11.43':
+  'सतजिद्धृतराष्ट्र': { to: 'शतजिद्धृतराष्ट्र', note: "The edition prints सतजित्, a typing slip for शतजित् (a name of the sun's host)" }
+'12.12.1':
+  'ब्रह्मणेभ्यो': { to: 'ब्राह्मणेभ्यो', note: "The edition prints ब्रह्मणेभ्यः, a typing slip for ब्राह्मणेभ्यः (\"to the brahmins\")" }
+'12.12.25':
+  'निःक्षतृईकरणं': { to: 'निःक्षत्रीकरणं', note: "The edition prints निःक्षतृईकरणं, a typing slip for निःक्षत्रीकरणम्" }
+'12.12.27':
+  'यत्रावतीऋणो': { to: 'यत्रावतीर्णो', note: "The edition prints यत्रावतीऋणो, a typing slip for यत्रावतीर्णो" }
+'12.12.33':
+  'यज्ञभिषेकः': { to: 'यज्ञाभिषेकः', note: "The edition prints यज्ञभिषेकः, dropping a long ā; read यज्ञाभिषेकः" }
+'12.12.51':
+  'तद्ध्वाङ्क्षतीऋथं': { to: 'तद्ध्वाङ्क्षतीर्थं', note: "The edition prints तद्ध्वाङ्क्षतीऋथं, a typing slip for तद्ध्वाङ्क्षतीर्थम्" }
+'12.12.61':
+  'मथुरयां': { to: 'मथुरायां', note: "The edition prints मथुरयां, a typing slip for मथुरायाम् (locative of मथुरा)" }
+'12.12.68':
+  'उपलब्धिमात्रधम्ने': { to: 'उपलब्धिमात्रधाम्ने', note: "The edition prints धम्ने, a typing slip for धाम्ने" }
+  'सुरृषभाय': { to: 'सुरऋषभाय', note: "The edition prints सुरृषभाय, a slip for सुरऋषभाय (सुर + ऋषभाय in hiatus), which the puṣpitāgrā's four opening light syllables need" }
+'12.13.18':
+  'नैष्कर्म्यमाविस्कृतं': { to: 'नैष्कर्म्यमाविष्कृतं', note: "The edition prints आविस्कृतं, a typing slip for आविष्कृतम् (8.3.46)" }
