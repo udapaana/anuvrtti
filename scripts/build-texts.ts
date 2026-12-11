@@ -56,6 +56,12 @@ const PARTICLES: Record<string, string> = (() => {
   return fs.existsSync(f) ? (parseYaml(fs.readFileSync(f, 'utf-8')) ?? {}) : {};
 })();
 
+/** content/texts/lemmas.yaml: the gloss of a common noun or adjective whose MW first sense misleads, by lemma. */
+const LEMMAS: Record<string, string> = (() => {
+  const f = path.join(ROOT, 'content/texts/lemmas.yaml');
+  return fs.existsSync(f) ? (parseYaml(fs.readFileSync(f, 'utf-8')) ?? {}) : {};
+})();
+
 /** content/texts/pronouns.yaml: the personal pronouns' glosses, by number and case. */
 const PRONOUNS: Record<string, Record<string, string[] | string>> = (() => {
   const f = path.join(ROOT, 'content/texts/pronouns.yaml');
@@ -240,12 +246,15 @@ export function resolveText(id: string, only?: Set<string>): Resolved {
           return out.replace(/[,;.\s…:]+$/, '').trim() || g;
         };
         const mwGloss = m?.senses[0] ? clean(verbal ? first(m.senses[0]) : m.senses[0]) : null;
-        const gloss = r.spec?.gloss ?? particle ?? mwGloss ?? null;
+        // a common noun or adjective nobody glossed takes content/texts/lemmas.yaml:
+        // MW's first sense of आत्मन् is "the breath", of भगवत् a compound's "like a vulva"
+        const common = r.spec?.gloss || particle || verbal || fmtA(a) === 'अव्यय' ? undefined : LEMMAS[a.lemma_full ?? a.lemma];
+        const gloss = r.spec?.gloss ?? particle ?? common ?? mwGloss ?? null;
         if (!gloss) problems.push(`${s.id}/${w.surface}: ${r.form} (${a.lemma}) — no MW entry and no gloss; add gloss: in overrides.yaml`);
         return {
           form: r.form, lemma: a.lemma_full ?? a.lemma, a: fmtA(a), terms: termsOf(a),
           ...(a.type === 'member' ? { member: true } : {}),
-          gloss, glossBy: r.spec?.gloss || particle ? 'author' : m ? 'mw' : null,
+          gloss, glossBy: r.spec?.gloss || particle || common ? 'author' : m ? 'mw' : null,
           mw: m ? { key: m.key, url: m.url ?? mwUrl(m.key), ...verbalSenses(m, verbal) } : null,
           ...(r.spec?.note ? { note: r.spec.note } : {}),
           source: r.source, alts: r.alts,
