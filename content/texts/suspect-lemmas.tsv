@@ -1,0 +1,201 @@
+# Lemmas the segmenter produces wrongly far more often than rightly — a word cut
+# wrong that still found a dictionary entry (मन for मनस्, अचित् from क्वचित्).
+# An unreviewed pada with one of these lemmas is listed by
+# `bun scripts/text-worklist.ts <id> <first> <last> --suspect`; a reviewer
+# re-splits it, or confirms a true use (अप् "water") with a fix. AUTHORED.
+# Columns: lemma, the likely true word(s), why.
+वप्	उप- (prefix), रूप् (निरूप्य)	all 448 uses are क्विप् fragments: उपावृत्ते, उपामन्त्रितो, निरूप्य
+अप्	अप् "water" (genuine in अपां, अप्सु); otherwise fragments	most of 341 are fragments (नाकपृष्ठं, गृहीतपादः); MW's "work" is the wrong homonym even where genuine
+भस्	परि-, पुत्र-, पुम्- (पुंस्)	all uses are a bare "प्" fragment cut from परित्यज्य, पुत्रशतं, पुम्भिः
+मन	मनस्	मनः/मनो analysed as masc. stem मन
+अज्	-क-/-ज- fragments	क्विप् fragments: नाकपृष्ठं, परिष्वज्य, किरीटकटक
+नम	नमस्	नमः/नमो/नमस्ते analysed as masc. stem नम
+म	आत्म-, मम, माया	fragment: आत्ममायया, ममाहमिति, मानवि
+अचित्	क्वचित्	क्व+चित् split as क्व + अचित्
+मय	मया (pronoun "by me"); -मय (suffix "made of")	मया/मयैव as stem मय; मनोमयं is suffix -मय
+कु	क्वचित्, कूट	क्वचित् split as कु + ...
+कृत्	कृत	कृतम्/कृतं analysed under कृत्
+ऋध्	वर्त्, भर्त्स्	क्विप् fragments of निर्भर्त्स्य, वर्त्मनि, सन्निवर्त्य
+इन्ध्	निभ, जित्, सिद्धि	fragments: फेननिभाः, विनिर्जित्य, योगसिद्धीः
+अय	-मय (सर्वदेवमय), विश्वाय, वरय	fragment of -मय compounds and of dative/imperative endings
+र	सत्र, मैत्र, सहस्र	fragment: सत्रं, कृतमैत्रस्य, द्विसहस्रं
+अञ्च्	रचित, सङ्ग्रह	fragments: मायारचितेषु, लोकसङ्ग्रहम्
+दय्	आदि (-आदयः)	सनकादयः, सुरादयः cut as -दयः
+सरु	सर्व	सर्वदेवमयं, सर्वभावेन, सर्वपापैः: सर्व- read as सरु
+यत्	यतः (indeclinable "whence, because")	यतः/यतो analysed as a कृत् of यत्
+देवा	देव	देवाः, देवानाम् analysed as feminine
+विप्रा	विप्र	विप्रा/विप्राः/विप्रो "brahmin" analysed as a root प्रा with वि
+वि	विना (indeclinable); prefix वि-	विना, विसिस्मिरे, विरचितं cut as noun वि "bird"
+ईर्	-धी, -तीर्ण, -कीर्य	fragments: उदारधीः, अवतीर्णो, विकीर्य
+पु	पुंस् (पुमान्)	पुमान् analysed under पु
+प्रजस्	प्रजा	प्रजाः analysed as masc. -स् stem
+ॠ	सत्र, राम, रस	fragments: सत्रे, रामजनार्दनौ, रसाधिपत्यम्
+नि	निर्- (prefix)	निरूप्य, निराशिषः cut as noun निः
+इत	-इत (परीत, प्रहसित, पतित)	participial ending cut off a longer word
+ऋच्	दृश् (-दृक्), वर्चस्	स्वदृक्, स्वप्नदृक्, अर्कवर्चसा cut as ऋक्
+अव	व्यवसित, हेतवः, वादिन्	fragments: व्यवसितो, भूतिहेतवः, वेदवादिनो
+भा	भोः (vocative particle)	भोः analysed as noun भा
+अत्	-त- passive/superlative endings	fragments: कथ्यतां, कार्यते, धन्यतमा
+इन	एनम् (pronoun)	एनं, नैनं analysed as इन
+थ	-स्थ (देहस्थ, आत्मस्थ)	-स्थ suffix cut as थ
+महा	महत् (as महा- in compounds)	महाक्रतौ, महामृधे: compound form taken as fem. noun "a cow"
+अनु	अनु (preposition), prefix अनु-	तमनु, तदनु, अनुस्मृत्य; nominal analyses are fragments
+भूता	भूत	भूतानाम् analysed as feminine
+स	सम्- (prefix), सान्त्व-	fragments: सान्त्वयामास, समपद्यत, समाचक्ष्व
+तमा	तम् (pronoun) + एव/आह	तमेव, तमाह, तमापतन्तं cut as noun तमा "night"
+व	-त्व (abstract suffix), स्व, वात	ब्रह्मस्वं, अमानित्वं, वातवर्षं cut as व
+अण्	-आणि (सर्वाणि), ब्रह्माणं, परायण	fragments of endings and of परायण
+उङ्ख्	पुम्भिः, उद्-/उन्- (prefix)	fragments: पुम्भिः, उन्मील्य
+कृष्णा	कृष्ण	कृष्णे (loc. "in Kṛṣṇa") analysed as feminine; a few may be Draupadī
+तन्	ता (pronoun), सप्त	ता, सप्तभिः, तोषितः cut as तन्
+चित्	-चित् (particle in कश्चित्, कुतश्चित्), चित्र	indefinite particle and चित्र- cut as noun चित्
+स्वप्	स्व- (own)	स्वपुर्यां, स्वपार्षदैः, स्वप्न- cut as root स्वप्
+वच	वचस्	वचः/वचो analysed as masc. stem वच
+रज	रजस्	रजः/रजो analysed as masc. stem रज
+ग	-ग (भाग, योग)	स्वभागं, समाधियोगः cut as ग
+मित्	स्मित, -स्मिन्, अमित, निर्मित	fragments: शुचिस्मिते, एकस्मिन्, अमिततेजसः
+अप्य	-आप्य (absolutive)	प्राप्य, स्थाप्य, अनुज्ञाप्य cut as noun अप्य
+तु	तव (pronoun), वस्तु	तवैव, तावकानां, वस्तुतया cut as root तु
+वा	वा (particle "or")	वा, यद्वा analysed as feminine noun
+शंस्	शनैः (indeclinable "slowly")	शनैः cut as क्विप् of शंस् (the real verb forms are fine)
+अन्	-मानिन्, यातुधानी	fragments: पण्डितमानिनः, यातुधान्यः
+पात्	पाद	पादमूलं, पादरजसा cut as पात्
+एज्	एक	एकराट्, धर्मैकफलं cut as root एज्
+अस्ता	ततस्, ताः (pronoun)	ततस्ते, तास्ता cut as अस्ता "arrow"
+भ	भोः (vocative particle), स्तम्भ, लोभ	भो, कदलीस्तम्भैः, प्रवृद्धलोभं cut as भ
+श	शम् (indeclinable), शाल	शं, शमयामास cut as noun श
+अन	मनस् (-मनाः), वदन	प्रीतमनाः, प्रसन्नवदनं cut as अन "breath"
+दा	(nominal uses only) दैत्यराट्, दास, उद्दाम	the verbal uses are right; the nominal ones are fragments
+उल	कुल, मूल	यदुकुलस्य, यन्मूलः cut as उल
+आन	-मान (participle), यान	विभ्राजमानं, ध्यायमानः, विमानयानाः cut as आन "face"
+सुत्	सु- (prefix)	सुदुर्मनाः, सुदुर्लभम्, सुदुःखिताः cut as सुत्
+ण	-ण (अवतीर्ण, विषण्ण)	participial ending cut as ण
+विद्	विदामः (verb), विद्रुम, वित-	nominal uses are fragments (विद्रुमवेदिभिः, विताय); verbal uses fine
+भुव	भू (f. "earth")	भुवः, भुवम् are forms of भू, not a stem भुव "Agni"
+जना	जन	जनाः, जनानाम् analysed as feminine
+आम	-काम, विदामः	पुत्रकामस्य, पूर्णकामस्य, विदामः cut as आम "raw"
+ज्ञ	ज्ञान	ज्ञानमलं, ज्ञानवैराग्य cut as ज्ञ
+ज	जात, -ज	जातनिर्वेद, तवाज cut as ज
+रु	रूप, द्रुम	रूपपेशल, विद्रुम cut as root रु
+धि	ध्यै (ध्यायति, ध्यात्वा), धिया	verb forms of ध्यै analysed as nominal धी/धि
+अवि	अविस्मृति, -विस्मय, विस्तार	fragments: अविस्मृतिः, विश्वविस्मये
+काला	काल	काले (loc. "at the time") analysed as feminine
+अनस्	मनस्, -अन (भावन)	सन्तुष्टमनसः, लोकभावनः cut as अनस् "cart"
+वाच	वाच्	वाचम्, वाचः analysed as masc. stem वाच "a fish"
+अच्	-क (कामदुघ, कारक)	fragments: सर्वकामदुघा, कार्यकारण
+पॄ	पर, पार्श्व, परीत	परतः, पार्श्वस्थं analysed under पॄ
+जनस्	जन	जनः/जनो analysed as neuter -स् stem
+न	न (negation) + अन्य/आत्मन्	नान्यं, नात्मनः cut as noun न
+अरूप	रूप (नामरूप, विश्वरूप, स्वरूप)	नामरूपे, विश्वरूपः cut as अ-रूप "formless": reverses the sense
+भु	भू, भूत	भूतले, भूतिहेतवः cut as भु
+उखा	मुख, सुख	प्रमुखा, सुखावहम्, विप्रमुखे cut as उखा "a boiler"
+अगुण	गुण	रूपगुणौदार्य, अनेकगुणः cut as अ-गुण: reverses the sense
+हा	हा (interjection "alas"), हा- of हाहा	interjection analysed as feminine noun "coition"
+हन्	ह (particle), हन्येत (verb)	nominal uses are the particle ह (होवाच) and verb forms
+मयी	मयि (pronoun "in me"), -मयी	मय्यावेश्य, मय्यर्पितात्मनः cut as मयी "a mare"
+अकर्मन्	कर्मन्	स्वकर्मभिः, अद्भुतकर्मणः cut as अ-कर्मन्: reverses the sense
+पा	पालय, पावित, पैतृ-	nominal uses are fragments; verbal uses (पाहि, पीत्वा) fine
+अद्	पद, पाद्य	यद्वचश्चित्रपदं, सम्पाद्यतां cut as अद्
+अरि	परि- (prefix)	mostly परिसृत्य, परिसङ्ख्यान cut as अरि; a few genuine "enemy"
+गा	गायन्ति (verb गै)	गायन्ति cut as feminine noun गा
+अह्	सहस्र	वर्षसहस्राणि, द्विसहस्रं cut as अहः
+विदु	विदुः (verb "they know")	perfect of विद् analysed as nominative of a stem विदु
+प्रथ्	प्र- (prefix)	प्रदर्शय, प्रतीयते cut as root प्रथ्
+ईवत्	देवता	पतिदेवता, सर्वदेवता cut as ईवता
+श्रिया	श्री	श्रिया is instr. of श्री, not a stem
+रद	नारद	श्रीनारद cut as -रद
+अनि	-अनि- fragments (निर्वृति, अन्य)	स्वनिर्वृतिः, त्यजन्त्यन्य cut as अनि "axle-pin"
+अर	-राज् (एकराट्, भूतराट्), सूकर	fragments of -राट्, -कर
+आश्रि	आश्रय	आश्रयः analysed as a fem. root noun
+ऐ	माया	आत्ममायां, देवमायां cut as आयाम् of ऐ
+अगत	आगत, गत	यदृच्छयागतः, मध्यगतः cut as अ-गत: reverses the sense
+एव	सेवा, देव	साधुसेवया, पितृदेवेभ्यः cut as एव
+अट्	-राज् (-राट्)	हव्यवाट्, एकराट्, भूतराट् cut as अट्
+महन्	महा- (महत्)	महानुभाव, महाशिषः cut as महन्
+अभि	-भाव, -भि- fragments	स्वभाव, लोकभावनः, अभिष्टूय cut as noun अभि
+सा	सा (pronoun "she")	सा analysed as feminine noun "Lakṣmī"
+अर्ग	सर्ग	प्रजासर्गे cut as -अर्ग
+तक्	-न्तक, त्यक्त	अन्तकरः, त्यक्तसमस्त cut as तक्
+प्रहा	प्र+हस् (प्रहस्य "smiling")	प्रहस्य analysed as प्र+हा
+रै	-रा (वीर, वैर), अयम्	यदुप्रवीरा, निर्वैराः, तत्रायं cut as रै
+श्रथ्	श्रत् (श्रद्दधान)	श्रद्दधानस्य cut as root श्रथ्
+लोक्	लोक (noun)	लोकभावनः, लोककल्पः: noun लोक analysed as root लोक्
+ब्रह्म	ब्रह्मन्	ब्रह्मा (Brahmā) analysed as a-stem ब्रह्म "a priest"
+द	-द (नन्द, दस्यु, -उद)	श्रीनन्द, दस्युपीडिताः, दधिमण्डोदेन cut as द
+भगवन्त	भगवत्	भगवन्तम् (acc. of भगवत्) analysed as a-stem भगवन्त
+निज्	निज ("own")	निजं, निजमायया: adjective निज analysed as root निज्
+इभ	निभ, भाग, भाव	फेननिभाः, भूरिभागा, हरिभावेन cut as इभ
+निर्दिश्	दिश् (f. "direction")	दिक्षु, दिग्भ्यः analysed as a कृत् of निर्दिश्
+तप्	-तम (superlative), तप्	महत्तमैकान्त cut as तप्
+असुरा	असुर	असुराणाम्, असुराः analysed as feminine
+दू	द्वि, द्वार	द्वाभ्यां, द्वारः cut as दू
+अयुत	युत, आयुत	वर्णाश्रमाचारयुतं, योजनायुतम् cut as अ-युत
+अजन	जन (स्वजन), जनार्दन	स्वजनं, रामजनार्दनौ cut as अजन
+महता	महत्	महताम्, महता (forms of महत्) analysed as fem. noun "greatness"
+अस्त	तस्य, तम्	यतस्तं, मीमांसतस्तस्य cut as अस्त
+स्वद्	स्व- (own)	स्वदृक्, स्वदृष्ट्या cut as root स्वद्
+अभी	-भ्याम्, अभि- (prefix)	द्वाभ्यां, समभ्यसेत् cut as अभी "fearless"
+स्थ	संस्था, स्थाप्य	स्वसंस्थया, स्थाप्य cut as स्थ
+ण्य	आकर्ण्य	आकर्ण्य cut as ण्य
+जि	-जिर-, -जी-	रणाजिरात्, आत्मयाजी cut as जि
+असन्	आसन् (verb "they were")	तस्यासन्, चासन् analysed as noun असन्
+वाचा	वाच्	वाचा is instr. of वाच्; MW shows "speech, a word; Sch"
+अस्तृ	अस्त्र, स्त्री, शास्त्र	उपासितस्त्रियः, महास्त्र, उच्छास्त्र cut as अस्तृ
+ल	-ल (वत्सल)	भक्तवत्सलः cut as ल
+अङ्गस्	अङ्ग, सङ्ग	मुक्तसङ्गः, अङ्गः cut as neuter अङ्गस्
+आस	निवास, श्वास, विन्यास	fragments of -वास, -श्वास, -न्यास
+आधि	समाधि, साधय	तपोयोगसमाधिना, साधये cut as आधि
+अज्ञ	-ज्ञ (तत्त्वज्ञ, वेदज्ञ), अज्ञान	तत्त्वज्ञो, वेदज्ञा cut as अ-ज्ञ: reverses the sense
+च	च (particle)	particle च glued to the next word analysed as a noun
+ह	हंस	हंससारस, हंसरूपेण cut as ह
+आवृत्	आवृत (आ-वृ "covered")	participle आवृत analysed under the root आवृत्
+नाह	न + अहम्	नाहं analysed as noun नाह "binding"
+अशन्	शाप, शान्त	विप्रशापेन, अशान्त, प्रशान्ति cut as अशन् "stone"
+कृत्य	-कृत्य (absolutive)	नमस्कृत्य, पुरस्कृत्य cut as noun कृत्य
+वे	-ओति (धुनोति), इत्यभिष्टूय	verb forms of धू, स्तु cut as root वे
+अनामन्	आनन, मनस्	रुचिराननाम्, चिरोत्कण्ठमना cut as अ-नामन्
+भी	(nominal uses) भीम, गम्भीर, -भी-	mostly fragments: भीमरवां, अतिगम्भीर; few genuine "fear"
+इला	लीला	स्वलीलया, हरिलीलामृतं cut as इला
+आवे	ओ- fragments	कौतुकतोरणाम्, तेजसोद्वेजित cut as आवे
+अजा	परिषस्वजे, अजानती	verb forms cut as अजा "goat"
+विप्	विप्र	विप्रशापेन, गोविप्र cut as विप्
+धा	-ध (अन्ध, इद्ध), धा (interjection)	fragments: मदान्ध, समिद्धे
+अश्	-राज् (स्वराट्), प्राश्य, आशिष्	mostly fragments of स्वराट्
+लग्	लक्ष्, तल	लक्षये, रसातलगतां cut as root लग्
+सूरी	सूर्य	सूर्यः analysed as feminine सूरी
+अम	सम, -तम	नारायणसमः, दर्शनीयतमं cut as अम
+मृध्	मृद्, अमृत, स्मृ	मृच्छिलामयाः, अमृतत्वं, अनुस्मृत्य cut as मृध्
+क्षुत्	क्षुध्	क्षुत्तृड्भ्यां "hunger and thirst": क्षुध् read as क्षुत् "a sneeze"
+पश्यत	पश्यत् (participle)	पश्यताम्, पश्यतः "while (they) looked" analysed as adjective "visible"
+वश्	-शा- (अनुशाधि), वशिन्	fragments: अनुशाधि, सेतुशैलाः
+अर्मन्	कर्मन्	जन्मकर्माणि, अद्भुतकर्मणः cut as -अर्मन्
+आपस्	अप् (f. pl. "waters")	आपः is nom. pl. of अप्, not a stem आपस् "ceremony"
+अण्ड	दण्ड	रत्नदण्डं, न्यस्तदण्डानां cut as अण्ड; a few are genuine "cosmic egg"
+श्वि	शून्य, शूर	शून्यकल्पितम्, शूरभूम्यां cut as root श्वि
+मस	आत्म-सम्-, जन्म-सं-	आत्मसम्भूतैः, आत्मसमाधिना cut as मस
+अनुज्ञा	अनुज्ञाप्य, अनुज्ञात (verb)	verb forms analysed as feminine noun
+अवर	वर, प्रवर	कामवरं, पार्षदप्रवरौ cut as अवर; परावर is genuine
+उख्य	मुख्य	मरीचिमुख्याः, ऋषिमुख्यानां cut as उख्य
+मध्या	मध्य	मध्ये (loc. "in the midst") analysed as feminine मध्या "a girl"
+मन्या	मन्ये (verb "I think")	verb मन्ये analysed as a noun
+वपु	वपुस्	वपुः analysed as u-stem वपु
+प्रजाना	प्रजा	प्रजानाम् (gen. pl. of प्रजा) analysed as a stem प्रजाना
+दी	दीन, कालिन्दी, द्यो	दीननाथः, श्रीकालिन्द्युवाच cut as दी
+सह	सहस्, सहस्र	सहः, सहस्रपरिवत्सरान् cut as सह
+ऋष्	ऋषि, वर्ष, पार्षद	परमर्षिभिः, सप्तवर्षाणि, स्वपार्षदैः cut as root ऋष्
+अचेतस्	चेतस्	मोहितचेतसः, दीनचेतसाम् cut as अ-चेतस्: reverses the sense
+सन्त	सत्	सन्तम्, सन्तः are forms of सत्, not a stem सन्त
+सिद्धा	सिद्ध	सिद्धाः, सिद्धानाम् analysed as feminine
+अभाव	भाव	सर्वभावेन, मायामनुष्यभावेन cut as अ-भाव: reverses the sense
+आभा	लाभ, नाभ	सर्वलाभ, अजनाभे cut as आभा
+भिद्	-भित्व, भिन्न, शोभित	अमानित्वमदम्भित्वं, शोभितानि cut as भिद्
+प्र	प्र- (prefix)	प्रागायता, प्रसारितः cut as noun प्र
+ब	बाल्य, बाह्लीक	fragments of words beginning ब
+अकाम	काम	अपत्यकामा, प्रजाकामं cut as अ-काम: reverses the sense
+रभ्	-रप्र-, -रप- fragments	सहस्रपरिवत्सरान्, अक्रूरप्रमुखा cut as root रभ्
+ठ	-पृष्ठ	नाकपृष्ठं, घृतपृष्ठः cut as ठ
+दशा	दशन् ("ten"), दशा ("state")	दशैते, दशाष्टौ (the numeral) analysed as fem. दशा
+मृति	स्मृति, मृत	नष्टस्मृतिः, अविस्मृतिः cut as मृति "death"
+कत्थ्	कद्- (कदाचन, कदाचित्)	कदाचन, कदाचिदपि cut as root कत्थ्
+वय	वयस्	वयः/वयो analysed as masc. stem वय "a weaver"
+दर	उदर, आनन्द-रस	अश्मनोदरं, नगोदरे, रसोदधेः cut as दर

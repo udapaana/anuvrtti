@@ -6,7 +6,8 @@
  *   bun scripts/text-worklist.ts <id> <first-section> <last-section>
  *   … --problems   only the check problems in the run
  *   … --suspect    only the padas that look like a wrong cut: a bare vowel as
- *                  lemma (अ, इ, उ, ऋ …), save a form of the verb इ or the particle उ
+ *                  lemma (अ, इ, उ, ऋ …), save a form of the verb इ or the particle
+ *                  उ; or, unreviewed, a lemma in content/texts/suspect-lemmas.tsv
  *
  * For each section: its lines, then each word's padas as
  *   form | lemma | analysis | gloss  (source)
@@ -24,7 +25,11 @@ const onlyProblems = process.argv.includes('--problems');
 const onlySuspect = process.argv.includes('--suspect');
 const VOWELS = new Set(['अ', 'आ', 'इ', 'ई', 'उ', 'ऊ', 'ऋ', 'ॠ', 'ऌ', 'ए', 'ऐ', 'ओ', 'औ']);
 const LAKARA = /लट्|लङ्|लिट्|लोट्|लृट्|लुट्|लुङ्|लृङ्|विधिलिङ्|आशीर्लिङ्|क्त|शतृ|शानच्|क्त्वा|ल्यप्|तुमुन्/;
-const suspect = (p: any) => VOWELS.has(p.lemma) && !(p.lemma === 'इ' && LAKARA.test(p.a)) && !(p.lemma === 'उ' && p.a === 'अव्यय');
+const SUSPECT = new Set(
+  (() => { try { return require('fs').readFileSync('content/texts/suspect-lemmas.tsv', 'utf-8') as string; } catch { return ''; } })()
+    .split('\n').filter((l) => l && !l.startsWith('#')).map((l) => l.split('\t')[0].trim())
+);
+const suspect = (p: any) => (SUSPECT.has(p.lemma) && p.source === 'vidyut' && p.a !== 'अव्यय') || VOWELS.has(p.lemma) && !(p.lemma === 'इ' && LAKARA.test(p.a)) && !(p.lemma === 'उ' && p.a === 'अव्यय');
 
 const t = readText(id);
 const ids = t.sections.map((s) => s.id);
