@@ -4,6 +4,10 @@
  *
  *   bun scripts/snapshot-text.ts [<id> …]     → data/text-analyses/<id>/<part>.json
  *   bun scripts/snapshot-text.ts --check      regenerate in memory, fail on any difference
+ *   bun scripts/snapshot-text.ts <id> --parts <first> <last>
+ *                                             only those parts (by part id, inclusive):
+ *                                             for an author of a long text, whose
+ *                                             whole snapshot takes minutes
  *
  * LOCAL ONLY. It needs the native engine and the MW cache, neither of which CI
  * has (docs/ARCHITECTURE.md, "Whole texts", says why the snapshot is committed
@@ -28,7 +32,19 @@ import {
 
 const args = process.argv.slice(2);
 const check = args.includes('--check');
-const ids = args.filter((a) => !a.startsWith('--'));
+const pi = args.indexOf('--parts');
+const partRange = pi >= 0 ? [args[pi + 1], args[pi + 2]] : null;
+const ids = args.filter((a, i) => !a.startsWith('--') && (pi < 0 || (i !== pi + 1 && i !== pi + 2)));
+if (partRange && (ids.length !== 1 || check || !partRange[1])) { console.error('--parts takes one text and two part ids'); process.exit(1); }
+
+/** The part ids --parts names, or null for all. */
+function partsWanted(id: string): Set<string> | null {
+  if (!partRange) return null;
+  const all = partsOf(readText(id)).map((p) => p.id);
+  const a = all.indexOf(partRange[0]), b = all.indexOf(partRange[1]);
+  if (a < 0 || b < a) { console.error(`${partRange.join('–')} is not a run of ${id}'s parts`); process.exit(1); }
+  return new Set(all.slice(a, b + 1));
+}
 
 const enc = (a: any) => encodeA(a as Analysis);
 
@@ -64,7 +80,10 @@ async function snapshot(engine: Engine, id: string): Promise<Snapshot & { uses: 
   const sections: Snapshot['sections'] = [];
   const lemmas = new Set<string>();
   const uses: Uses = {};
+  const want = partsWanted(id);
+  const only = want ? new Set(partsOf(t).filter((p) => want.has(p.id)).flatMap((p) => p.sections.map((x) => x.id))) : null;
   for (const s of t.sections) {
+    if (only && !only.has(s.id)) continue;
     const use = (uses[s.id] = { lemmas: new Set<string>(), forms: new Set<string>() });
     for (const w of Object.values(ov[s.id] ?? {})) {
       for (const p of [...(w.split ?? []), ...Object.values(w.fix ?? {})]) for (const l of [p.lemma, p.root]) if (l) use.lemmas.add(slp(l));
@@ -170,7 +189,8 @@ function serialize(s: Snapshot): string {
 
 /** One file per part: its sections, and only the kosha and lexicon they use. */
 function partFiles(snap: Snapshot & { uses: Uses }): { file: string; json: string }[] {
-  return partsOf(readText(snap.id)).map((part) => {
+  const want = partsWanted(snap.id);
+  return partsOf(readText(snap.id)).filter((p) => !want || want.has(p.id)).map((part) => {
     const ids = new Set(part.sections.map((x) => x.id));
     const lem = new Set<string>(), forms = new Set<string>();
     for (const sid of ids) { snap.uses[sid]?.lemmas.forEach((l) => lem.add(l)); snap.uses[sid]?.forms.forEach((f) => forms.add(f)); }
@@ -199,6 +219,11 @@ for (const id of ids.length ? ids : textIds()) {
       if (old !== f.json) { stale++; console.log(`✗ ${path.relative(process.cwd(), f.file)} differs from what vidyut gives now — rerun bun scripts/snapshot-text.ts ${id}`); }
     }
     if (!stale) console.log(`✓ ${rel} matches the engine`);
+  } else if (partRange) {
+    // only some parts: each file written beside itself and renamed over, so a
+    // reader never meets a half-written one
+    for (const f of files) { const tmp = `${f.file}.tmp-${process.pid}`; fs.writeFileSync(tmp, f.json); fs.renameSync(tmp, f.file); }
+    console.log(`✓ ${rel}/ parts ${partRange.join('–')} (${files.length}): ${snap.sections.length} sections (${Math.round(performance.now() - t0)} ms)`);
   } else {
     // Written whole, then swapped in: several authors may snapshot one text at
     // once, and a reader must never meet a half-written directory. A part that
