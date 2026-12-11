@@ -24,7 +24,7 @@ if (!id || !first || !last) { console.error('usage: bun scripts/text-worklist.ts
 const onlyProblems = process.argv.includes('--problems');
 const onlySuspect = process.argv.includes('--suspect');
 const VOWELS = new Set(['अ', 'आ', 'इ', 'ई', 'उ', 'ऊ', 'ऋ', 'ॠ', 'ऌ', 'ए', 'ऐ', 'ओ', 'औ']);
-const LAKARA = /लट्|लङ्|लिट्|लोट्|लृट्|लुट्|लुङ्|लृङ्|विधिलिङ्|आशीर्लिङ्|क्त|शतृ|शानच्|क्त्वा|ल्यप्|तुमुन्/;
+const LAKARA = /लट्|लङ्|लिट्|लोट्|लृट्|लुट्|लुङ्|लृङ्|विधिलिङ्|आशीर्लिङ्|क्त|शतृ|शानच्|क्त्वा|ल्यप्|तुमुन्|क्वसु|कानच्/;
 const SUSPECT = new Set(
   (() => { try { return require('fs').readFileSync('content/texts/suspect-lemmas.tsv', 'utf-8') as string; } catch { return ''; } })()
     .split('\n').filter((l) => l && !l.startsWith('#')).map((l) => l.split('\t')[0].trim())
