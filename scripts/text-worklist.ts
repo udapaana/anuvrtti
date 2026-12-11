@@ -29,7 +29,7 @@ const SUSPECT = new Set(
   (() => { try { return require('fs').readFileSync('content/texts/suspect-lemmas.tsv', 'utf-8') as string; } catch { return ''; } })()
     .split('\n').filter((l) => l && !l.startsWith('#')).map((l) => l.split('\t')[0].trim())
 );
-const suspect = (p: any) => (SUSPECT.has(p.lemma) && p.source === 'vidyut' && p.a !== 'अव्यय') || VOWELS.has(p.lemma) && !(p.lemma === 'इ' && LAKARA.test(p.a)) && !(p.lemma === 'उ' && p.a === 'अव्यय');
+const suspect = (p: any) => (SUSPECT.has(p.lemma) && p.source === 'vidyut' && p.a !== 'अव्यय') || VOWELS.has(p.lemma) && !((p.lemma === 'इ' || p.lemma === 'ऋ') && LAKARA.test(p.a)) && !(p.lemma === 'उ' && p.a === 'अव्यय');
 
 const t = readText(id);
 const ids = t.sections.map((s) => s.id);
