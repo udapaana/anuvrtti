@@ -8,6 +8,9 @@
       - { form: उवाच, lemma: वच्, a: लिट् प्रथमपुरुष एकवचन परस्मैपद, gloss: "said" }
 
 '9.20.1':
+  पूरोर्वंशं:
+    fix:
+      1: { gloss: "of Pūru" }
   वंश्या:
     fix:
       "1": { lemma: वंश्य, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "belonging to the line, descendants" }
@@ -36,6 +39,15 @@
       - { form: अभवत्, lemma: भू, a: लङ् प्रथमपुरुष एकवचन परस्मैपद, gloss: "was born" }
 
 '9.20.3':
+  रौद्राश्वस्तत्सुतः:
+    split:
+      - { form: रौद्राश्वः, lemma: रौद्राश्व, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Raudrāśva, a king of the Pūru line" }
+      - { form: तत्, lemma: तद्, member: true, gloss: "his" }
+      - { form: सुतः, lemma: सुत, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "son (तत्सुत 'his son')" }
+  संयातिस्तस्याहंयाती:
+    fix:
+      1: { gloss: "Saṃyāti, a king of the Pūru line" }
+      3: { gloss: "Ahaṃyāti, a king of the Pūru line" }
   सुद्युरभूत्पुत्रस्तस्माद्बहुगवस्ततः:
     split:
       - { form: सुद्युः, lemma: सुद्यु, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Sudyu, a king of the Pūru line" }
@@ -46,6 +58,12 @@
       - { form: ततः, lemma: ततस्, a: अव्यय, gloss: "from him, then" }
 
 '9.20.4':
+  धर्मसत्यव्रतेयवः:
+    split:
+      - { form: धर्म, lemma: धर्मेयु, member: true, gloss: "Dharmeyu (धर्म- stands for धर्मेयु)" }
+      - { form: सत्य, lemma: सत्येयु, member: true, gloss: "Satyeyu (सत्य- stands for सत्येयु)" }
+      - { form: व्रतेयवः, lemma: व्रतेयु, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "Vrateyu, with Dharmeyu and Satyeyu three sons of Raudrāśva" }
+    note: "The three names धर्मेयु, सत्येयु, व्रतेयु are run together, the first two clipped; a द्वन्द्व."
   स्थण्डिलेयुः:
     split:
       - { form: स्थण्डिलेयुः, lemma: स्थण्डिलेयु, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Sthaṇḍileyu, a son of Raudrāśva" }
@@ -54,6 +72,15 @@
       "1": { gloss: "Kṛteyuka (= Kṛteyu), a son of Raudrāśva" }
 
 '9.20.5':
+  घृताच्यामिन्द्रियाणीव:
+    fix:
+      1: { gloss: "Ghṛtācī, an apsaras" }
+  मुख्यस्य:
+    fix:
+      1: { gloss: "of the chief (the chief vital breath, prāṇa)" }
+  जगदात्मनः:
+    fix:
+      1: { gloss: "of the self (life-breath) of the world" }
   दशैतेऽप्सरसः:
     split:
       - { form: दश, lemma: दशन्, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "ten" }
@@ -125,6 +152,9 @@
       "1": { gloss: "Ramā, i.e. Lakṣmī, the goddess of fortune" }
 
 '9.20.9':
+  कतिपयैर्वृतः:
+    fix:
+      2: { gloss: "surrounded, attended" }
   मुमुहे:
     fix:
       "1": { a: लिट् प्रथमपुरुष एकवचन आत्मनेपद, gloss: "was bewildered" }
@@ -175,6 +205,18 @@
       "1": { lemma: भवत्, gloss: "by you (honorific, feminine)" }
 
 '9.20.12':
+  वेद्म्यहं:
+    fix:
+      1: { lemma: विद्, a: लट् उत्तमपुरुष एकवचन परस्मैपद, gloss: "I know" }
+  व्यक्तं:
+    fix:
+      1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "clearly, evidently" }
+  चेतः:
+    fix:
+      1: { gloss: "mind, heart" }
+  रमते:
+    fix:
+      1: { gloss: "takes delight" }
   राजन्यतनयां:
     split:
       - { form: राजन्य, lemma: राजन्य, member: true, gloss: "a Kṣatriya" }
@@ -191,6 +233,15 @@
       - { form: उवाच, lemma: वच्, a: लिट् प्रथमपुरुष एकवचन परस्मैपद, gloss: "said" }
 
 '9.20.13':
+  त्यक्ता:
+    fix:
+      1: { a: प्रथमा एकवचन स्त्रीलिङ्ग क्त, gloss: "abandoned" }
+  मेनकया:
+    fix:
+      1: { gloss: "by Menakā, the apsaras" }
+  ते:
+    fix:
+      1: { lemma: युष्मद्, a: चतुर्थी एकवचन, gloss: "for you" }
   विश्वामित्रात्मजैवाहं:
     split:
       - { form: विश्वामित्र, lemma: विश्वामित्र, member: true, gloss: "Viśvāmitra" }
@@ -205,6 +256,19 @@
       - { form: कण्वः, lemma: कण्व, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Kaṇva, the sage" }
 
 '9.20.14':
+  भुज्यतां:
+    fix:
+      1: { gloss: "let it be eaten, enjoyed" }
+  गृह्यतामर्हणं:
+    fix:
+      2: { gloss: "honouring gift, hospitality" }
+  नीवारा:
+    split:
+      - { form: नीवाराः, lemma: नीवार, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "wild rice" }
+    note: "The visarga is lost before the vowel of उष्यताम् in the saṃhitā."
+  उष्यतां:
+    fix:
+      1: { gloss: "let (it) be dwelt in, stay" }
   ह्यरविन्दाक्ष:
     split:
       - { form: हि, lemma: हि, a: अव्यय, gloss: "indeed" }
@@ -218,6 +282,15 @@
       - { form: दुष्मन्तः, lemma: दुष्मन्त, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Duṣmanta" }
 
 '9.20.15':
+  जातायाः:
+    fix:
+      1: { lemma: जन्, a: षष्ठी एकवचन स्त्रीलिङ्ग क्त, gloss: "born" }
+  वृणुते:
+    fix:
+      1: { gloss: "chooses (as husband)" }
+  वरम्:
+    fix:
+      1: { gloss: "bridegroom, suitor" }
   उपपन्नमिदं:
     split:
       - { form: उपपन्नम्, lemma: उपपद्, a: प्रथमा एकवचन नपुंसकलिङ्ग क्त, gloss: "fitting, proper" }
@@ -231,6 +304,9 @@
       - { form: अन्वये, lemma: अन्वय, a: सप्तमी एकवचन पुंलिङ्ग, gloss: "in the family" }
 
 '9.20.16':
+  यथाधर्ममुपयेमे:
+    fix:
+      2: { gloss: "married" }
   ओमित्युक्ते:
     split:
       - { form: ओम्, lemma: ओम्, a: अव्यय, gloss: "yes (word of assent)" }
@@ -248,6 +324,16 @@
       - { form: वित्, lemma: विद्, a: प्रथमा एकवचन पुंलिङ्ग क्विप्, gloss: "knowing" }
 
 '9.20.17':
+  श्वोभूते:
+    split:
+      - { form: श्वः, lemma: श्वस्, member: true, gloss: "tomorrow" }
+      - { form: भूते, lemma: भू, a: सप्तमी एकवचन नपुंसकलिङ्ग क्त, gloss: "(when it) had come about (श्वोभूत 'the next day')" }
+  स्वपुरं:
+    fix:
+      1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "his own city" }
+  वीर्यमादधे:
+    fix:
+      2: { gloss: "placed, deposited" }
   अमोघवीर्यो:
     split:
       - { form: अमोघ, lemma: अमोघ, member: true, gloss: "unfailing" }
@@ -258,11 +344,23 @@
       - { form: असूत, lemma: सू, a: लङ् प्रथमपुरुष एकवचन आत्मनेपद, gloss: "bore" }
 
 '9.20.18':
+  क्रियाः:
+    fix:
+      1: { lemma: क्रिया, a: द्वितीया बहुवचन स्त्रीलिङ्ग, gloss: "rites, ceremonies" }
+  तरसा:
+    fix:
+      1: { gloss: "by force" }
+  स्म:
+    fix:
+      1: { gloss: "(particle marking past time)" }
   समुचिताः:
     split:
       - { form: समुचिताः, lemma: समुचित, a: प्रथमा बहुवचन स्त्रीलिङ्ग, gloss: "suitable, fitting" }
 
 '9.20.19':
+  भर्तुरन्तिकमागमत्:
+    fix:
+      2: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "the neighbourhood, presence" }
   दुरत्ययविक्रान्तमादाय:
     split:
       - { form: दुरत्यय, lemma: दुरत्यय, member: true, gloss: "hard to overcome" }
@@ -280,6 +378,12 @@
       - { form: सम्भूतम्, lemma: सम्भू, a: द्वितीया एकवचन पुंलिङ्ग क्त, gloss: "born, produced" }
 
 '9.20.20':
+  जगृहे:
+    fix:
+      1: { gloss: "accepted" }
+  खे:
+    fix:
+      1: { a: सप्तमी एकवचन नपुंसकलिङ्ग, gloss: "in the sky" }
   भार्यापुत्रावनिन्दितौ:
     split:
       - { form: भार्या, lemma: भार्या, member: true, gloss: "wife" }
@@ -292,6 +396,12 @@
       - { form: अशरीरिणी, lemma: अशरीरिन्, a: प्रथमा एकवचन स्त्रीलिङ्ग, gloss: "disembodied" }
 
 '9.20.21':
+  माता:
+    fix:
+      1: { a: प्रथमा एकवचन स्त्रीलिङ्ग }
+  भरस्व:
+    fix:
+      1: { gloss: "support, maintain" }
   दुष्मन्त:
     split:
       - { form: दुष्मन्त, lemma: दुष्मन्त, a: सम्बोधन एकवचन पुंलिङ्ग, gloss: "O Duṣmanta" }
@@ -301,12 +411,27 @@
       - { form: अवमंस्थाः, lemma: अवमन्, a: लुङ् मध्यमपुरुष एकवचन आत्मनेपद, gloss: "do not despise" }
 
 '9.20.22':
+  रेतोधाः:
+    fix:
+      1: { gloss: "bearer of the seed (the son born of his father's seed)" }
+  नयति:
+    fix:
+      1: { gloss: "leads, rescues" }
+  धाता:
+    fix:
+      1: { gloss: "placer, begetter" }
   यमक्षयात्:
     split:
       - { form: यम, lemma: यम, member: true, gloss: "Yama" }
       - { form: क्षयात्, lemma: क्षय, a: पञ्चमी एकवचन पुंलिङ्ग, gloss: "from the abode (यमक्षय 'Yama's abode, hell')" }
 
 '9.20.23':
+  चक्रवर्ती:
+    fix:
+      1: { gloss: "universal emperor" }
+  गीयते:
+    fix:
+      1: { lemma: गा, a: लट् प्रथमपुरुष एकवचन आत्मनेपद कर्मणि, gloss: "is sung" }
   पितर्युपरते:
     split:
       - { form: पितरि, lemma: पितृ, a: सप्तमी एकवचन पुंलिङ्ग, gloss: "father" }
@@ -321,6 +446,9 @@
       - { form: भुवि, lemma: भू, a: सप्तमी एकवचन स्त्रीलिङ्ग, gloss: "on earth" }
 
 '9.20.24':
+  ईजे:
+    fix:
+      1: { gloss: "sacrificed, performed sacrifice" }
   दक्षिणहस्तेऽस्य:
     split:
       - { form: दक्षिण, lemma: दक्षिण, member: true, gloss: "right" }
@@ -334,6 +462,16 @@
       - { form: विभुः, lemma: विभु, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "the mighty" }
 
 '9.20.25':
+  मेध्यैर्गङ्गायामनु:
+    fix:
+      1: { gloss: "fit for sacrifice (of horses)" }
+      3: { lemma: अनु, a: अव्यय, gloss: "along (the Gaṅgā)" }
+  वाजिभिः:
+    fix:
+      1: { gloss: "by horses" }
+  यमुनामनु:
+    fix:
+      2: { lemma: अनु, a: अव्यय, gloss: "along (the Yamunā)" }
   पञ्चपञ्चाशता:
     fix:
       "1": { gloss: "fifty-five" }
@@ -342,6 +480,19 @@
       - { form: पुरोधाय, lemma: पुरोधा, a: अव्यय ल्यप्, gloss: "having made his family priest" }
 
 '9.20.26':
+  भरतस्य:
+    fix:
+      1: { gloss: "of Bharata" }
+  चितः:
+    fix:
+      1: { lemma: चि, a: प्रथमा एकवचन पुंलिङ्ग क्त, gloss: "piled (the sacrificial fire-altar)" }
+  गा:
+    split:
+      - { form: गाः, lemma: गो, a: द्वितीया बहुवचन स्त्रीलिङ्ग, gloss: "cows" }
+    note: "The visarga is lost before the voiced विभेजिरे in the saṃhitā."
+  विभेजिरे:
+    fix:
+      1: { gloss: "divided among themselves, shared" }
   अष्टसप्ततिमेध्याश्वान्बबन्ध:
     split:
       - { form: अष्टसप्तति, lemma: अष्टसप्तति, member: true, gloss: "seventy-eight" }
@@ -366,6 +517,9 @@
       - { form: ब्राह्मणाः, lemma: ब्राह्मण, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "Brāhmaṇas" }
 
 '9.20.27':
+  देवानां:
+    fix:
+      1: { lemma: देव, a: षष्ठी बहुवचन पुंलिङ्ग, gloss: "of the gods" }
   त्रयस्त्रिंशच्छतं:
     split:
       - { form: त्रयस्त्रिंशत्, lemma: त्रयस्त्रिंशत्, member: true, gloss: "thirty-three" }
@@ -381,6 +535,18 @@
       - { form: मायाम्, lemma: माया, a: द्वितीया एकवचन स्त्रीलिङ्ग, gloss: "the magic power" }
 
 '9.20.28':
+  अदात्कर्मणि:
+    fix:
+      1: { lemma: दा, a: लुङ् प्रथमपुरुष एकवचन परस्मैपद, gloss: "gave" }
+  नियुतानि:
+    fix:
+      1: { lemma: नियुत, a: द्वितीया बहुवचन नपुंसकलिङ्ग, gloss: "myriads, a very large number" }
+  चतुर्दश:
+    fix:
+      1: { lemma: चतुर्दशन्, a: द्वितीया बहुवचन नपुंसकलिङ्ग, gloss: "fourteen" }
+  कृष्णान्हिरण्येन:
+    fix:
+      1: { gloss: "black" }
   मृगान्छुक्लदतः:
     split:
       - { form: मृगान्, lemma: मृग, a: द्वितीया बहुवचन पुंलिङ्ग, gloss: "beasts (here elephants)" }
@@ -411,6 +577,21 @@
       - { form: अखिलान्, lemma: अखिल, a: द्वितीया बहुवचन पुंलिङ्ग, gloss: "all" }
 
 '9.20.31':
+  जित्वा:
+    fix:
+      1: { lemma: जि, a: अव्यय क्त्वा, gloss: "having conquered" }
+  भेजिरे:
+    fix:
+      1: { gloss: "took possession of, occupied" }
+  रसां:
+    fix:
+      1: { gloss: "Rasā, the nether world" }
+  नीताः:
+    fix:
+      1: { a: प्रथमा बहुवचन स्त्रीलिङ्ग क्त, gloss: "carried off" }
+  प्राणिभिः:
+    fix:
+      1: { gloss: "(together) with living beings, alive" }
   पुरासुरा:
     split:
       - { form: पुरा, lemma: पुरा, a: अव्यय, gloss: "formerly" }
@@ -429,6 +610,15 @@
       - { form: आहरत्, lemma: आहृ, a: लङ् प्रथमपुरुष एकवचन परस्मैपद, gloss: "brought back" }
 
 '9.20.32':
+  दुदुहतुः:
+    fix:
+      1: { gloss: "yielded (as a cow its milk)" }
+  रोदसी:
+    fix:
+      1: { a: प्रथमा द्विवचन स्त्रीलिङ्ग }
+  चक्रमवर्तयत्:
+    fix:
+      2: { gloss: "set rolling, made turn" }
   समास्त्रिणवसाहस्रीर्दिक्षु:
     split:
       - { form: समाः, lemma: समा, a: द्वितीया बहुवचन स्त्रीलिङ्ग, gloss: "years" }
@@ -437,6 +627,9 @@
       - { form: दिक्षु, lemma: दिश्, a: सप्तमी बहुवचन स्त्रीलिङ्ग, gloss: "in the quarters" }
 
 '9.20.33':
+  ह:
+    fix:
+      1: { gloss: "indeed (expletive)" }
   संराड्लोकपालाख्यमैश्वर्यमधिराट्श्रियम्:
     split:
       - { form: संराट्, lemma: सम्राज्, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "universal emperor" }
@@ -474,15 +667,40 @@
       "2": { a: सप्तमी एकवचन नपुंसकलिङ्ग क्त, gloss: "having been said" }
 
 '9.20.35':
+  यजतः:
+    fix:
+      1: { lemma: यज्, a: षष्ठी एकवचन पुंलिङ्ग शतृ, gloss: "sacrificing" }
+  मरुतो:
+    fix:
+      1: { a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "the Maruts, storm-gods" }
+  भरद्वाजमुपाददुः:
+    fix:
+      1: { gloss: "Bharadvāja (the son of Bṛhaspati and Mamatā)" }
+      2: { lemma: उपादा, a: लिट् प्रथमपुरुष बहुवचन परस्मैपद, gloss: "presented, gave" }
   तदर्थं:
     split:
       - { form: तत्, lemma: तद्, member: true, gloss: "that" }
       - { form: अर्थम्, lemma: अर्थ, a: अव्यय, gloss: "for the sake of (तदर्थम् 'for that purpose')" }
-  भरद्वाजमुपाददुः:
-    fix:
-      "2": { lemma: उपादा, a: लिट् प्रथमपुरुष एकवचन परस्मैपद, gloss: "presented" }
 
 '9.20.36':
+  मैथुनाय:
+    fix:
+      1: { gloss: "for copulation" }
+  प्रवृत्तो:
+    fix:
+      1: { gloss: "engaged, set on (it)" }
+  वारितो:
+    fix:
+      1: { lemma: वृ, a: प्रथमा एकवचन पुंलिङ्ग क्त णिच्, gloss: "prevented, stopped" }
+  गर्भं:
+    fix:
+      1: { gloss: "the embryo" }
+  शप्त्वा:
+    fix:
+      1: { gloss: "having cursed" }
+  वीर्यमुपासृजत्:
+    fix:
+      1: { gloss: "semen" }
   अन्तर्वत्न्यां:
     split:
       - { form: अन्तर्वत्न्याम्, lemma: अन्तर्वत्नी, a: सप्तमी एकवचन स्त्रीलिङ्ग, gloss: "pregnant" }
@@ -491,6 +709,12 @@
       "1": { gloss: "brother's wife" }
 
 '9.20.37':
+  ममतां:
+    fix:
+      1: { gloss: "Mamatā (the wife of Bṛhaspati's brother)" }
+  जगुः:
+    fix:
+      1: { lemma: गा, a: लिट् प्रथमपुरुष बहुवचन परस्मैपद, gloss: "sang" }
   त्यक्तुकामां:
     split:
       - { form: त्यक्तु, lemma: त्यज्, member: true, gloss: "to abandon (the infinitive stem before -काम)" }
@@ -510,6 +734,18 @@
       - { form: एनम्, lemma: एनद्, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "this" }
 
 '9.20.38':
+  मूढे:
+    fix:
+      1: { a: सम्बोधन एकवचन स्त्रीलिङ्ग, gloss: "O foolish one" }
+  भर:
+    fix:
+      1: { lemma: भृ, a: लोट् मध्यमपुरुष एकवचन परस्मैपद, gloss: "bear, support" }
+  यातौ:
+    fix:
+      1: { lemma: या, a: प्रथमा द्विवचन पुंलिङ्ग क्त, gloss: "gone (departed)" }
+  पितरौ:
+    fix:
+      1: { gloss: "the two parents" }
   द्वाजमिमं:
     split:
       - { form: द्वाजम्, lemma: द्वाज, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "child of two (father and mother)" }
@@ -518,6 +754,7 @@
   यदुक्त्वा:
     fix:
       "1": { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "which" }
+      2: { gloss: "having said" }
   भरद्वाजस्ततस्त्वयम्:
     split:
       - { form: भरद्वाजः, lemma: भरद्वाज, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Bharadvāja" }
@@ -526,6 +763,9 @@
       - { form: अयम्, lemma: इदम्, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "this one" }
 
 '9.20.39':
+  मत्वा:
+    fix:
+      1: { gloss: "having considered" }
   चोद्यमाना:
     split:
       - { form: चोद्यमाना, lemma: चुद्, a: प्रथमा एकवचन स्त्रीलिङ्ग शानच् णिच्, gloss: "being urged" }
@@ -541,6 +781,22 @@
       "1": { a: सप्तमी एकवचन पुंलिङ्ग }
 
 '9.21.1':
+  जयस्ततः:
+    fix:
+      1: { gloss: "Jaya, a king of the lunar line" }
+      2: { gloss: "from him, then" }
+  महावीर्यो:
+    fix:
+      1: { gloss: "Mahāvīrya, a king" }
+  नरो:
+    fix:
+      1: { gloss: "Nara, a king" }
+  गर्गः:
+    fix:
+      1: { gloss: "Garga, a king" }
+  सङ्कृतिस्तु:
+    fix:
+      1: { gloss: "Saṅkṛti, a king" }
   सुतान्मन्योर्बृहत्क्षत्रो:
     split:
       - { form: सुतात्, lemma: सुत, a: पञ्चमी एकवचन पुंलिङ्ग, gloss: "from the son" }
@@ -552,12 +808,36 @@
       - { form: आत्मजः, lemma: आत्मज, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "son (नरात्मज 'Nara's son')" }
 
 '9.21.2':
+  गुरुश्च:
+    fix:
+      1: { gloss: "Guru, a king" }
+  सङ्कृतेः:
+    fix:
+      1: { gloss: "Saṅkṛti" }
+  इहामुत्र:
+    fix:
+      2: { gloss: "in the next world" }
+  गीयते:
+    fix:
+      1: { lemma: गा, a: लट् प्रथमपुरुष एकवचन आत्मनेपद कर्मणि, gloss: "is sung" }
   पाण्डुनन्दन:
     split:
       - { form: पाण्डु, lemma: पाण्डु, member: true, gloss: "Pāṇḍu" }
       - { form: नन्दन, lemma: नन्दन, a: सम्बोधन एकवचन पुंलिङ्ग, gloss: "O descendant (पाण्डुनन्दन 'O son of the Pāṇḍavas', Parīkṣit)" }
 
 '9.21.3':
+  ददतो:
+    fix:
+      1: { lemma: दा, a: षष्ठी एकवचन पुंलिङ्ग शतृ, gloss: "giving" }
+  लब्धं:
+    fix:
+      1: { gloss: "whatever was obtained" }
+  लब्धं#2:
+    fix:
+      1: { gloss: "whatever was obtained" }
+  सीदतः:
+    fix:
+      1: { a: षष्ठी एकवचन पुंलिङ्ग शतृ, gloss: "suffering, languishing" }
   वियद्वित्तस्य:
     split:
       - { form: वियत्, lemma: वियत्, member: true, gloss: "the sky" }
@@ -571,6 +851,9 @@
       - { form: कुटुम्बस्य, lemma: कुटुम्ब, a: षष्ठी एकवचन पुंलिङ्ग, gloss: "family (सकुटुम्ब 'with his family')" }
 
 '9.21.4':
+  किल:
+    fix:
+      1: { gloss: "indeed, it is said" }
   व्यतीयुरष्टचत्वारिंशदहान्यपिबतः:
     split:
       - { form: व्यतीयुः, lemma: व्यती, a: लिट् प्रथमपुरुष बहुवचन परस्मैपद, gloss: "passed by" }
@@ -587,6 +870,12 @@
       "2": { a: प्रथमा एकवचन नपुंसकलिङ्ग क्त, gloss: "brought, set before him" }
 
 '9.21.5':
+  अतिथिर्ब्राह्मणः:
+    fix:
+      1: { gloss: "guest" }
+  काले:
+    fix:
+      1: { lemma: काल, a: सप्तमी एकवचन पुंलिङ्ग, gloss: "at the (proper) time" }
   कृच्छ्रप्राप्तकुटुम्बस्य:
     split:
       - { form: कृच्छ्र, lemma: कृच्छ्र, member: true, gloss: "distress" }
@@ -602,17 +891,48 @@
       - { form: कामस्य, lemma: काम, a: षष्ठी एकवचन पुंलिङ्ग, gloss: "wishing (भोक्तुकाम 'wishing to eat')" }
 
 '9.21.6':
+  श्रद्धयान्वितः:
+    fix:
+      2: { gloss: "endowed with, accompanied by" }
+  भुक्त्वा:
+    fix:
+      1: { gloss: "having eaten" }
+  द्विजः:
+    fix:
+      1: { gloss: "the brahmin" }
   संव्यभजत्सोऽन्नमादृत्य:
     fix:
       "3": { a: द्वितीया एकवचन नपुंसकलिङ्ग }
 
 '9.21.7':
+  भोक्ष्यमाणस्य:
+    fix:
+      1: { gloss: "about to eat" }
+  विभक्तं:
+    fix:
+      1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "the share allotted" }
+  वृषलाय:
+    fix:
+      1: { gloss: "to the śūdra, the low-born man" }
+  स्मरन्:
+    fix:
+      1: { gloss: "remembering" }
   अथान्यो:
     split:
       - { form: अथ, lemma: अथ, a: अव्यय, gloss: "then" }
       - { form: अन्यः, lemma: अन्य, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "another" }
 
 '9.21.8':
+  याते:
+    fix:
+      1: { lemma: या, a: सप्तमी एकवचन पुंलिङ्ग क्त, gloss: "having gone away" }
+  दीयतामन्नं:
+    fix:
+      1: { lemma: दा, a: लोट् प्रथमपुरुष एकवचन आत्मनेपद कर्मणि, gloss: "let it be given" }
+      2: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "food" }
+  सगणाय:
+    fix:
+      1: { gloss: "with his troop (of dogs)" }
   तमन्योऽगादतिथिः:
     split:
       - { form: तम्, lemma: तद्, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "him" }
@@ -627,6 +947,18 @@
       "1": { lemma: भुज्, a: चतुर्थी एकवचन पुंलिङ्ग शतृ सन्, gloss: "to the hungry one" }
 
 '9.21.9':
+  आदृत्यावशिष्टं:
+    fix:
+      2: { a: द्वितीया एकवचन नपुंसकलिङ्ग क्त, gloss: "what was left over" }
+  तच्च:
+    fix:
+      1: { a: द्वितीया एकवचन नपुंसकलिङ्ग }
+  दत्त्वा:
+    fix:
+      1: { lemma: दा, gloss: "having given" }
+  विभुः:
+    fix:
+      1: { lemma: विभु, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "the mighty one, the lord (Rantideva)" }
   यद्बहुमानपुरस्कृतम्:
     split:
       - { form: यत्, lemma: यद्, a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "which" }
@@ -642,6 +974,13 @@
       - { form: पतये, lemma: पति, a: चतुर्थी एकवचन पुंलिङ्ग, gloss: "lord (श्वपति 'master of the dogs')" }
 
 '9.21.10':
+  पास्यतः:
+    fix:
+      1: { lemma: पा, a: षष्ठी एकवचन पुंलिङ्ग शतृ, gloss: "about to drink" }
+  देह्यशुभाय:
+    fix:
+      1: { lemma: दा, a: लोट् मध्यमपुरुष एकवचन परस्मैपद, gloss: "give" }
+      2: { gloss: "to the wretched (me)" }
   पानीयमात्रमुच्छेषं:
     split:
       - { form: पानीय, lemma: पानीय, member: true, gloss: "drinkable, water" }
@@ -658,6 +997,15 @@
       "3": { lemma: अप्, a: द्वितीया बहुवचन स्त्रीलिङ्ग, gloss: "water" }
 
 '9.21.11':
+  वाचं:
+    fix:
+      1: { lemma: वाच्, gloss: "speech, words" }
+  निशम्य:
+    fix:
+      1: { gloss: "having heard" }
+  वचः:
+    fix:
+      1: { lemma: वचस्, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "words, speech" }
   विपुलश्रमाम्:
     split:
       - { form: विपुल, lemma: विपुल, member: true, gloss: "great" }
@@ -695,6 +1043,14 @@
       - { form: अन्तःस्थितः, lemma: अन्तःस्था, a: प्रथमा एकवचन पुंलिङ्ग क्त, gloss: "abiding within" }
 
 '9.21.13':
+  क्षुत्तृट्श्रमो:
+    split:
+      - { form: क्षुत्, lemma: क्षुध्, member: true, gloss: "hunger" }
+      - { form: तृट्, lemma: तृष्, member: true, gloss: "thirst" }
+      - { form: श्रमः, lemma: श्रम, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "fatigue (क्षुत्तृट्श्रम 'the fatigue of hunger and thirst')" }
+  निवृत्ताः:
+    fix:
+      1: { gloss: "ceased, gone" }
   गात्रपरिभ्रमश्च:
     split:
       - { form: गात्र, lemma: गात्र, member: true, gloss: "limb, body" }
@@ -715,6 +1071,9 @@
       - { form: मे, lemma: अस्मद्, a: षष्ठी एकवचन, gloss: "my" }
 
 '9.21.14':
+  पुल्कसायाददाद्धीरो:
+    fix:
+      2: { lemma: दा, a: लङ् प्रथमपुरुष एकवचन परस्मैपद, gloss: "gave" }
   निसर्गकरुणो:
     split:
       - { form: निसर्ग, lemma: निसर्ग, member: true, gloss: "nature, innate" }
@@ -738,6 +1097,18 @@
       - { form: विनिर्मिताः, lemma: विनिर्मा, a: प्रथमा बहुवचन स्त्रीलिङ्ग क्त, gloss: "made, fashioned" }
 
 '9.21.16':
+  वै:
+    fix:
+      1: { gloss: "indeed" }
+  निःसङ्गो:
+    fix:
+      1: { gloss: "free from attachment" }
+  मनः:
+    fix:
+      1: { lemma: मनस्, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "mind" }
+  परम्:
+    fix:
+      1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "wholly, supremely" }
   नमस्कृत्य:
     split:
       - { form: नमस्कृत्य, lemma: नमस्कृ, a: अव्यय ल्यप्, gloss: "having paid homage" }
@@ -781,6 +1152,26 @@
       - { form: परायणाः, lemma: परायण, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "devoted to (नारायणपरायण 'taking Nārāyaṇa as the supreme goal')" }
 
 '9.21.19':
+  गर्गाच्छिनिस्ततो:
+    fix:
+      2: { gloss: "Śini, a king" }
+      3: { gloss: "from him, then" }
+  गार्ग्यः:
+    fix:
+      1: { lemma: गार्ग्य, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Gārgya, son of Garga (Śini's son)" }
+  क्षत्राद्ब्रह्म:
+    fix:
+      1: { gloss: "from the Kṣatriya (Gārgya)" }
+      2: { gloss: "brahmanhood, the brahmin estate" }
+  ह्यवर्तत:
+    fix:
+      2: { gloss: "arose, came about" }
+  त्रय्यारुणिः:
+    fix:
+      1: { gloss: "Trayyāruṇi, a son of Duritakṣaya" }
+  कविः:
+    fix:
+      1: { gloss: "Kavi, a son of Duritakṣaya" }
   दुरितक्षयो:
     split:
       - { form: दुरित, lemma: दुरित, member: true, gloss: "sin" }
@@ -791,6 +1182,9 @@
       - { form: तस्य, lemma: तद्, a: षष्ठी एकवचन पुंलिङ्ग, gloss: "his" }
 
 '9.21.20':
+  पुत्रोऽभूद्धस्ती:
+    fix:
+      3: { gloss: "Hastin, a king, founder of Hastināpura" }
   पुष्करारुणिरित्यत्र:
     split:
       - { form: पुष्करारुणिः, lemma: पुष्करारुणि, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Puṣkarāruṇi" }
@@ -806,12 +1200,34 @@
       - { form: हस्तिनापुरम्, lemma: हस्तिनापुर, a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "Hastināpura" }
 
 '9.21.21':
+  अजमीढो:
+    fix:
+      1: { gloss: "Ajamīḍha, a son of Hastin" }
+  हस्तिनः:
+    fix:
+      1: { a: षष्ठी एकवचन पुंलिङ्ग, gloss: "of Hastin" }
+  अजमीढस्य:
+    fix:
+      1: { gloss: "of Ajamīḍha" }
+  वंश्याः:
+    fix:
+      1: { lemma: वंश्य, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "descendants" }
+  द्विजाः:
+    fix:
+      1: { gloss: "brahmins" }
   प्रियमेधादयो:
     split:
       - { form: प्रियमेध, lemma: प्रियमेध, member: true, gloss: "Priyamedha" }
       - { form: आदयः, lemma: आदि, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "and others (प्रियमेधादि 'Priyamedha and the rest')" }
 
 '9.21.22':
+  अजमीढाद्बृहदिषुस्तस्य:
+    fix:
+      1: { gloss: "from Ajamīḍha" }
+      2: { gloss: "Bṛhadiṣu, a king" }
+  बृहद्धनुः:
+    fix:
+      1: { gloss: "Bṛhaddhanu, a king" }
   बृहत्कायस्ततस्तस्य:
     split:
       - { form: बृहत्कायः, lemma: बृहत्काय, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Bṛhatkāya" }
@@ -819,6 +1235,15 @@
       - { form: तस्य, lemma: तद्, a: षष्ठी एकवचन पुंलिङ्ग, gloss: "his" }
 
 '9.21.23':
+  विशदस्तस्य:
+    fix:
+      1: { gloss: "Viśada, a king" }
+  काश्यो:
+    fix:
+      1: { gloss: "Kāśya, a king" }
+  वत्सश्च:
+    fix:
+      1: { gloss: "Vatsa, a king" }
   तत्सुतो:
     split:
       - { form: तत्, lemma: तद्, member: true, gloss: "his" }
@@ -833,6 +1258,15 @@
       - { form: सुताः, lemma: सुत, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "sons" }
 
 '9.21.24':
+  पारः:
+    fix:
+      1: { lemma: पार, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Pāra, a king" }
+  पारस्य:
+    fix:
+      1: { a: षष्ठी एकवचन पुंलिङ्ग, gloss: "of Pāra" }
+  नीपस्तस्य:
+    fix:
+      1: { gloss: "Nīpa, a king" }
   रुचिराश्वसुतः:
     split:
       - { form: रुचिराश्व, lemma: रुचिराश्व, member: true, gloss: "Rucirāśva" }
@@ -848,6 +1282,12 @@
       - { form: शतम्, lemma: शत, a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "a hundred (पुत्रशत 'a hundred sons')" }
 
 '9.21.25':
+  गवि:
+    fix:
+      1: { a: सप्तमी एकवचन स्त्रीलिङ्ग, gloss: "Gau, name of his wife" }
+  विष्वक्सेनमधात्सुतम्:
+    fix:
+      2: { lemma: धा, a: लुङ् प्रथमपुरुष एकवचन परस्मैपद, gloss: "begot" }
   शुककन्यायां:
     split:
       - { form: शुक, lemma: शुक, member: true, gloss: "Śuka" }
@@ -858,6 +1298,13 @@
       - { form: अजीजनत्, lemma: जन्, a: लुङ् प्रथमपुरुष एकवचन परस्मैपद णिच्, gloss: "begot" }
 
 '9.21.26':
+  ह:
+    fix:
+      1: { gloss: "indeed (expletive)" }
+  उदक्सेनस्ततस्तस्माद्भल्लाटो:
+    fix:
+      2: { gloss: "from him, then" }
+      4: { gloss: "Bhallāṭa, a king" }
   जैगीषव्योपदेशेन:
     split:
       - { form: जैगीषव्य, lemma: जैगीषव्य, member: true, gloss: "the sage Jaigīṣavya" }
@@ -868,6 +1315,12 @@
       - { form: तन्त्रम्, lemma: तन्त्र, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "treatise (योगतन्त्र 'a manual of yoga')" }
 
 '9.21.27':
+  नाम्ना:
+    fix:
+      1: { gloss: "by name" }
+  सत्यधृतिस्तस्य:
+    fix:
+      1: { gloss: "Satyadhṛti, a king" }
   कृतिमांस्तत्सुतः:
     split:
       - { form: कृतिमान्, lemma: कृतिमत्, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Kṛtimān" }
@@ -879,6 +1332,15 @@
       - { form: कृत्, lemma: कृत्, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "maker, begetter (सुपार्श्वकृत् 'the father of Supārśva')" }
 
 '9.21.28':
+  कृती:
+    fix:
+      1: { lemma: कृतिन्, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Kṛti, a king" }
+  जगौ:
+    fix:
+      1: { lemma: गा, a: लिट् प्रथमपुरुष एकवचन परस्मैपद, gloss: "sang, recited" }
+  षट्:
+    fix:
+      1: { a: द्वितीया बहुवचन नपुंसकलिङ्ग, gloss: "six (Sāma-saṃhitās)" }
   सुपार्श्वात्सुमतिस्तस्य:
     split:
       - { form: सुपार्श्वात्, lemma: सुपार्श्व, a: पञ्चमी एकवचन पुंलिङ्ग, gloss: "from Supārśva" }
@@ -893,6 +1355,27 @@
       - { form: प्राप्य, lemma: प्राप्, a: अव्यय ल्यप्, gloss: "having attained" }
 
 '9.21.29':
+  संहिताः:
+    fix:
+      1: { gloss: "collections (of verses)" }
+  वै:
+    fix:
+      1: { gloss: "indeed" }
+  नीपो:
+    fix:
+      1: { gloss: "Nīpa, a king" }
+  क्षेम्यः:
+    fix:
+      1: { gloss: "Kṣemya, a king" }
+  सुवीरोऽथ:
+    fix:
+      1: { gloss: "Suvīra, a king" }
+  सुवीरस्य:
+    fix:
+      1: { gloss: "of Suvīra" }
+  रिपुञ्जयः:
+    fix:
+      1: { gloss: "Ripuñjaya, a king" }
   ह्युद्ग्रायुधस्ततः:
     split:
       - { form: हि, lemma: हि, a: अव्यय, gloss: "indeed" }
@@ -900,6 +1383,22 @@
       - { form: ततः, lemma: ततस्, a: अव्यय, gloss: "from him" }
 
 '9.21.30':
+  ततो:
+    fix:
+      1: { gloss: "from him, then" }
+  बहुरथो:
+    fix:
+      1: { gloss: "Bahuratha, a king" }
+  पुरुमीढोऽप्रजोऽभवत्:
+    fix:
+      1: { gloss: "Purumīḍha, a king" }
+  नलिन्यामजमीढस्य:
+    fix:
+      1: { gloss: "Nalinī, a wife of Ajamīḍha" }
+      2: { gloss: "of Ajamīḍha" }
+  नीलः:
+    fix:
+      1: { gloss: "Nīla, a son" }
   शान्तिस्तु:
     fix:
       "1": { a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Śānti (a king; masculine)" }
@@ -909,6 +1408,14 @@
       - { form: सुतः, lemma: सुत, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "son" }
 
 '9.21.31':
+  शान्तेः:
+    fix:
+      1: { a: पञ्चमी एकवचन पुंलिङ्ग, gloss: "from Śānti" }
+  पुरुजोऽर्कस्ततोऽभवत्:
+    fix:
+      1: { gloss: "Puruja, a king" }
+      2: { gloss: "Arka, a king" }
+      3: { gloss: "from him, then" }
   सुशान्तिस्तत्पुत्रः:
     split:
       - { form: सुशान्तिः, lemma: सुशान्ति, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Suśānti" }
@@ -927,6 +1434,24 @@
       - { form: आदयः, lemma: आदि, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "and others (मुद्गलादि 'Mudgala and the rest')" }
 
 '9.21.32':
+  काम्पिल्लः:
+    fix:
+      1: { gloss: "Kāmpilya, a king" }
+  सञ्जयः:
+    fix:
+      1: { gloss: "Sañjaya, a king" }
+  सुताः:
+    fix:
+      1: { lemma: सुत, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "sons" }
+  प्राह:
+    fix:
+      1: { a: लिट् प्रथमपुरुष एकवचन परस्मैपद, gloss: "said" }
+  मे:
+    fix:
+      1: { a: षष्ठी एकवचन, gloss: "my" }
+  रक्षणाय:
+    fix:
+      1: { a: चतुर्थी एकवचन नपुंसकलिङ्ग, gloss: "for the protection" }
   बृहद्विश्वः:
     split:
       - { form: बृहद्विश्वः, lemma: बृहद्विश्व, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Bṛhadviśva" }
@@ -935,6 +1460,9 @@
       - { form: भर्म्याश्वः, lemma: भर्म्याश्व, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Bharmyāśva" }
 
 '9.21.33':
+  गोत्रं:
+    fix:
+      1: { a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "lineage, clan" }
   विषयाणामलमिमे:
     split:
       - { form: विषयाणाम्, lemma: विषय, a: षष्ठी बहुवचन पुंलिङ्ग, gloss: "of the districts" }
@@ -956,6 +1484,12 @@
       - { form: संज्ञितम्, lemma: संज्ञित, a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "named" }
 
 '9.21.34':
+  मिथुनं:
+    fix:
+      1: { gloss: "a pair, twins" }
+  गौतमात्:
+    fix:
+      1: { gloss: "from Gautama" }
   मुद्गलाद्भार्म्याद्दिवोदासः:
     split:
       - { form: मुद्गलात्, lemma: मुद्गल, a: पञ्चमी एकवचन पुंलिङ्ग, gloss: "from Mudgala" }
@@ -987,6 +1521,16 @@
       - { form: किल, lemma: किल, a: अव्यय, gloss: "it is said" }
 
 '9.21.36':
+  शरस्तम्बेऽपतद्रेतो:
+    fix:
+      2: { gloss: "fell" }
+      3: { gloss: "semen" }
+  मिथुनं:
+    fix:
+      1: { gloss: "a pair, twins" }
+  कुमारः:
+    fix:
+      1: { gloss: "a boy" }
   तदभूच्छुभम्:
     split:
       - { form: तत्, lemma: तद्, a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "that" }
@@ -1000,6 +1544,24 @@
       - { form: कृपी, lemma: कृपी, a: प्रथमा एकवचन स्त्रीलिङ्ग, gloss: "Kṛpī" }
 
 '9.22.1':
+  मित्रायुश्च:
+    fix:
+      1: { gloss: "Mitrāyu, a king" }
+  दिवोदासाच्च्यवनस्तत्सुतो:
+    split:
+      - { form: दिवोदासात्, lemma: दिवोदास, a: पञ्चमी एकवचन पुंलिङ्ग, gloss: "from Divodāsa" }
+      - { form: च्यवनः, lemma: च्यवन, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Cyavana, a king" }
+      - { form: तत्, lemma: तद्, member: true, gloss: "his" }
+      - { form: सुतः, lemma: सुत, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "son (तत्सुत 'his son')" }
+  सुदासः:
+    fix:
+      1: { gloss: "Sudāsa, a king" }
+  सहदेवोऽथ:
+    fix:
+      1: { gloss: "Sahadeva, a king" }
+  सोमको:
+    fix:
+      1: { gloss: "Somaka, a king" }
   जन्तुजन्मकृत्:
     split:
       - { form: जन्तु, lemma: जन्तु, member: true, gloss: "Jantu, a king's son" }
@@ -1007,6 +1569,9 @@
       - { form: कृत्, lemma: कृत्, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "maker, father (जन्तुजन्मकृत् 'father of Jantu')" }
 
 '9.22.2':
+  सुताः:
+    fix:
+      1: { lemma: सुत, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "sons" }
   पुत्रशतं:
     split:
       - { form: पुत्र, lemma: पुत्र, member: true, gloss: "son" }
@@ -1036,6 +1601,16 @@
       - { form: आदयः, lemma: आदि, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "and others (धृष्टद्युम्नादि 'Dhṛṣṭadyumna and the rest')" }
 
 '9.22.3':
+  पाञ्चालका:
+    fix:
+      1: { gloss: "the Pāñcālas, kings of Pāñcāla" }
+  ऋक्षः:
+    fix:
+      1: { gloss: "Ṛkṣa, a king" }
+  संवरणस्ततः:
+    fix:
+      1: { gloss: "Saṃvaraṇa, a king" }
+      2: { gloss: "from him, then" }
   धृष्टद्युम्नाद्धृष्टकेतुर्भार्म्याः:
     split:
       - { form: धृष्टद्युम्नात्, lemma: धृष्टद्युम्न, a: पञ्चमी एकवचन पुंलिङ्ग, gloss: "from Dhṛṣṭadyumna" }
@@ -1055,6 +1630,17 @@
       - { form: अन्यः, lemma: अन्य, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "another" }
 
 '9.22.4':
+  कुरुः:
+    fix:
+      1: { gloss: "Kuru, a king" }
+  सुधनुर्जह्नुर्निषधश्च:
+    fix:
+      1: { gloss: "Sudhanu, a king" }
+      2: { gloss: "Jahnu, a king" }
+      3: { gloss: "Niṣadha, a king" }
+  सुताः:
+    fix:
+      1: { lemma: सुत, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "sons" }
   सूर्यकन्यायां:
     split:
       - { form: सूर्य, lemma: सूर्य, member: true, gloss: "the Sun" }
@@ -1068,6 +1654,17 @@
       - { form: परीक्षिः, lemma: परीक्षि, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Parīkṣi, a son of Kuru (an ancestor, not Parīkṣit the listener)" }
 
 '9.22.5':
+  सुहोत्रोऽभूत्सुधनुषश्च्यवनोऽथ:
+    fix:
+      1: { gloss: "Suhotra, a king" }
+      4: { gloss: "Cyavana, a king" }
+  कृती:
+    fix:
+      1: { lemma: कृतिन्, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Kṛti, a king" }
+  वसुस्तस्योपरिचरो:
+    fix:
+      1: { gloss: "Vasu, king of Cedi" }
+      3: { gloss: "Uparicara ('who moves above'), a name of Vasu" }
   बृहद्रथमुखास्ततः:
     split:
       - { form: बृहद्रथ, lemma: बृहद्रथ, member: true, gloss: "Bṛhadratha" }
@@ -1075,6 +1672,9 @@
       - { form: ततः, lemma: ततस्, a: अव्यय, gloss: "from him" }
 
 '9.22.6':
+  चेदिपाः:
+    fix:
+      1: { gloss: "rulers of Cedi" }
   कुशाम्बमत्स्यप्रत्यग्र:
     split:
       - { form: कुशाम्ब, lemma: कुशाम्ब, member: true, gloss: "Kuśāmba" }
@@ -1099,6 +1699,22 @@
       - { form: सुतः, lemma: सुत, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "son" }
 
 '9.22.7':
+  सत्यहितोऽपत्यं:
+    fix:
+      1: { gloss: "Satyahita, a king" }
+  जहुः:
+    split:
+      - { form: जहुः, lemma: जहु, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Jahu (= Jahnu), a king" }
+    note: "जहुः is the king's name (the Jahnu of the usual spelling), not a form of हा."
+  शकले:
+    fix:
+      1: { a: प्रथमा द्विवचन नपुंसकलिङ्ग, gloss: "two fragments" }
+  द्वे:
+    fix:
+      1: { a: प्रथमा द्विवचन नपुंसकलिङ्ग, gloss: "two" }
+  बृहद्रथात्:
+    fix:
+      1: { gloss: "from Bṛhadratha" }
   पुष्पवांस्तत्सुतो:
     split:
       - { form: पुष्पवान्, lemma: पुष्पवत्, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Puṣpavān" }
@@ -1110,6 +1726,18 @@
       - { form: अपि, lemma: अपि, a: अव्यय, gloss: "also" }
 
 '9.22.8':
+  ये:
+    fix:
+      1: { a: प्रथमा द्विवचन नपुंसकलिङ्ग, gloss: "which (two pieces)" }
+  मात्रा:
+    split:
+      - { form: मात्रा, lemma: मातृ, a: तृतीया एकवचन स्त्रीलिङ्ग, gloss: "by the mother" }
+  जरया:
+    fix:
+      1: { gloss: "by Jarā (the rākṣasī)" }
+  जीव:
+    split:
+      - { form: जीव, lemma: जीव्, a: लोट् मध्यमपुरुष एकवचन परस्मैपद, gloss: "live!" }
   बहिरुत्सृष्टे:
     split:
       - { form: बहिः, lemma: बहिस्, a: अव्यय, gloss: "outside" }
@@ -1124,6 +1752,12 @@
       - { form: इति, lemma: इति, a: अव्यय, gloss: "thus" }
 
 '9.22.9':
+  नाम:
+    fix:
+      1: { lemma: नाम, a: अव्यय, gloss: "by name, named" }
+  ततश्च:
+    fix:
+      1: { gloss: "from him, then" }
   सहदेवोऽभूत्सोमापिर्यच्छ्रुतश्रवाः:
     split:
       - { form: सहदेवः, lemma: सहदेव, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Sahadeva" }
@@ -1143,6 +1777,19 @@
       - { form: जाह्नवः, lemma: जाह्नव, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "descendant of Jahnu" }
 
 '9.22.10':
+  ततो:
+    fix:
+      1: { gloss: "from him, then" }
+  विदूरथस्तस्मात्सार्वभौमस्ततोऽभवत्:
+    fix:
+      1: { gloss: "Vidūratha, a king" }
+      3: { gloss: "Sārvabhauma, a king" }
+      4: { gloss: "from him, then" }
+  जयसेनस्तत्तनयो:
+    split:
+      - { form: जयसेनः, lemma: जयसेन, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Jayasena, a king" }
+      - { form: तत्, lemma: तद्, member: true, gloss: "his" }
+      - { form: तनयः, lemma: तनय, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "son (तत्तनय 'his son')" }
   राधिकोऽतोऽयुताय्वभूत्:
     split:
       - { form: राधिकः, lemma: राधिक, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Rādhika" }
@@ -1152,6 +1799,9 @@
     note: "The edition prints अयुताय्वभूत्, -u + a with no र; the regular sandhi is अयुतायुरभूत्."
 
 '9.22.12':
+  वनं:
+    fix:
+      1: { a: द्वितीया एकवचन नपुंसकलिङ्ग }
   बाह्लीक:
     split:
       - { form: बाह्लीकः, lemma: बाह्लीक, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Bāhlīka" }
@@ -1167,6 +1817,12 @@
       - { form: परित्यज्य, lemma: परित्यज्, a: अव्यय ल्यप्, gloss: "having abandoned" }
 
 '9.22.13':
+  कराभ्यां:
+    fix:
+      1: { gloss: "hand" }
+  यौवनमेति:
+    fix:
+      2: { gloss: "goes to, regains" }
   प्राङ्महाभिषसंज्ञितः:
     split:
       - { form: प्राक्, lemma: प्राक्, a: अव्यय, gloss: "formerly" }
@@ -1174,12 +1830,25 @@
       - { form: संज्ञितः, lemma: संज्ञित, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "named" }
 
 '9.22.14':
+  समा:
+    split:
+      - { form: समाः, lemma: समा, a: द्वितीया बहुवचन स्त्रीलिङ्ग, gloss: "years" }
+    note: "The visarga is lost before the voiced द्वादश in the saṃhitā."
+  द्वादश:
+    fix:
+      1: { lemma: द्वादशन्, a: द्वितीया बहुवचन स्त्रीलिङ्ग }
+  विभुः:
+    fix:
+      1: { lemma: विभु, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "the lord (Indra, god of rain)" }
   तद्राज्ये:
     split:
       - { form: तत्, lemma: तद्, member: true, gloss: "his" }
       - { form: राज्ये, lemma: राज्य, a: सप्तमी एकवचन नपुंसकलिङ्ग, gloss: "in the kingdom" }
 
 '9.22.15':
+  राज्यं:
+    fix:
+      1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "kingdom" }
   परिवेत्तायमग्रभुक्:
     fix:
       "1": { gloss: "a younger brother who marries (or reigns) before his elder" }
@@ -1194,6 +1863,9 @@
       - { form: विवृद्धये, lemma: विवृद्धि, a: चतुर्थी एकवचन स्त्रीलिङ्ग, gloss: "for the growth" }
 
 '9.22.16':
+  छन्दयामास:
+    fix:
+      1: { gloss: "solicited, urged" }
   तन्मन्त्रिप्रहितैर्विप्रैर्वेदाद्विभ्रंशितो:
     split:
       - { form: तत्, lemma: तद्, member: true, gloss: "his" }
@@ -1204,6 +1876,15 @@
       - { form: विभ्रंशितः, lemma: विभ्रंश्, a: प्रथमा एकवचन पुंलिङ्ग क्त णिच्, gloss: "made to fall away" }
 
 '9.22.17':
+  देवो:
+    fix:
+      1: { gloss: "the god (Indra)" }
+  ह:
+    fix:
+      1: { gloss: "indeed (expletive)" }
+  देवापिर्योगमास्थाय:
+    fix:
+      3: { gloss: "having resorted to" }
   वेदवादातिवादान्वै:
     split:
       - { form: वेदवाद, lemma: वेदवाद, member: true, gloss: "Vedic doctrine" }
@@ -1215,6 +1896,9 @@
       - { form: आश्रितः, lemma: आश्रि, a: प्रथमा एकवचन पुंलिङ्ग क्त, gloss: "having resorted to" }
 
 '9.22.18':
+  नष्टे:
+    fix:
+      1: { lemma: नश्, a: सप्तमी एकवचन पुंलिङ्ग क्त, gloss: "destroyed" }
   कृतादौ:
     split:
       - { form: कृत, lemma: कृत, member: true, gloss: "the Kṛta age" }
@@ -1232,6 +1916,12 @@
       - { form: ततः, lemma: ततस्, a: अव्यय, gloss: "then" }
 
 '9.22.20':
+  रामोऽपि:
+    fix:
+      1: { gloss: "Rāma (Paraśurāma)" }
+  चित्राङ्गदः:
+    fix:
+      1: { gloss: "Citrāṅgada" }
   वीरयूथाग्रणीर्येन:
     split:
       - { form: वीर, lemma: वीर, member: true, gloss: "hero" }
@@ -1248,6 +1938,21 @@
       - { form: कन्यायाम्, lemma: कन्या, a: सप्तमी एकवचन स्त्रीलिङ्ग, gloss: "on the daughter" }
 
 '9.22.21':
+  विचित्रवीर्यश्चावरजो:
+    fix:
+      3: { gloss: "younger (brother)" }
+  नाम्ना:
+    fix:
+      1: { gloss: "by name" }
+  चित्राङ्गदो:
+    fix:
+      1: { gloss: "Citrāṅgada" }
+  हतः:
+    fix:
+      1: { lemma: हन्, a: प्रथमा एकवचन पुंलिङ्ग क्त, gloss: "killed" }
+  कला:
+    fix:
+      1: { gloss: "part-manifestation" }
   यस्यां:
     split:
       - { form: यस्याम्, lemma: यद्, a: सप्तमी एकवचन स्त्रीलिङ्ग, gloss: "in whom" }
@@ -1258,6 +1963,12 @@
       - { form: अवतीर्णः, lemma: अवतॄ, a: प्रथमा एकवचन पुंलिङ्ग क्त, gloss: "descended (as an incarnation)" }
 
 '9.22.22':
+  कृष्णो:
+    fix:
+      1: { gloss: "Kṛṣṇa (Vyāsa)" }
+  हित्वा:
+    fix:
+      1: { lemma: हा, a: अव्यय क्त्वा, gloss: "having left" }
   वेदगुप्तो:
     split:
       - { form: वेद, lemma: वेद, member: true, gloss: "the Veda" }
@@ -1278,6 +1989,12 @@
       - { form: बादरायणः, lemma: बादरायण, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Bādarāyaṇa (Vyāsa)" }
 
 '9.22.23':
+  परं:
+    fix:
+      1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "supreme" }
+  जगौ:
+    fix:
+      1: { lemma: गा, a: लिट् प्रथमपुरुष एकवचन परस्मैपद, gloss: "recited, taught" }
   गुह्यमिदं:
     fix:
       "1": { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "secret" }
@@ -1289,6 +2006,12 @@
       - { form: सुते, lemma: सुता, a: द्वितीया द्विवचन स्त्रीलिङ्ग, gloss: "the two daughters" }
 
 '9.22.24':
+  उभे:
+    fix:
+      1: { a: प्रथमा द्विवचन स्त्रीलिङ्ग, gloss: "both" }
+  गृहीतो:
+    fix:
+      1: { gloss: "seized (by consumption)" }
   स्वयंवरादुपानीते:
     split:
       - { form: स्वयंवरात्, lemma: स्वयंवर, a: पञ्चमी एकवचन पुंलिङ्ग, gloss: "from the svayaṃvara (bride's own choice)" }
@@ -1304,6 +2027,21 @@
       - { form: हृदयः, lemma: हृदय, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "heart (आसक्तहृदय 'whose heart clung to them')" }
 
 '9.22.25':
+  क्षेत्रेऽप्रजस्य:
+    fix:
+      1: { gloss: "in the wife (lit. field)" }
+  वै:
+    fix:
+      1: { gloss: "indeed" }
+  बादरायणः:
+    fix:
+      1: { gloss: "Bādarāyaṇa (Vyāsa)" }
+  धृतराष्ट्रं:
+    fix:
+      1: { gloss: "Dhṛtarāṣṭra" }
+  पाण्डुं:
+    fix:
+      1: { gloss: "Pāṇḍu" }
   भ्रातुर्मात्रोक्तो:
     split:
       - { form: भ्रातुः, lemma: भ्रातृ, a: षष्ठी एकवचन पुंलिङ्ग, gloss: "of the brother" }
@@ -1316,12 +2054,28 @@
       - { form: अजीजनत्, lemma: जन्, a: लुङ् प्रथमपुरुष एकवचन परस्मैपद णिच्, gloss: "begot" }
 
 '9.22.26':
+  ज्येष्ठो:
+    fix:
+      1: { gloss: "eldest" }
   पुत्रशतं:
     split:
       - { form: पुत्र, lemma: पुत्र, member: true, gloss: "son" }
       - { form: शतम्, lemma: शत, a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "a hundred (पुत्रशत 'a hundred sons')" }
 
 '9.22.27':
+  पाण्डोः:
+    fix:
+      1: { a: षष्ठी एकवचन पुंलिङ्ग, gloss: "of Pāṇḍu" }
+  कुन्त्यां:
+    fix:
+      1: { gloss: "Kuntī" }
+  महारथाः:
+    fix:
+      1: { gloss: "great chariot-warriors" }
+  जाता:
+    split:
+      - { form: जाताः, lemma: जन्, a: प्रथमा बहुवचन पुंलिङ्ग क्त, gloss: "born" }
+    note: "The visarga is lost before the voiced धर्म- in the saṃhitā."
   शापान्मैथुनरुद्धस्य:
     split:
       - { form: शापात्, lemma: शाप, a: पञ्चमी एकवचन पुंलिङ्ग, gloss: "through a curse" }
@@ -1339,6 +2093,18 @@
       - { form: त्रयः, lemma: त्रि, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "three" }
 
 '9.22.28':
+  नकुलः:
+    fix:
+      1: { gloss: "Nakula" }
+  सहदेवश्च:
+    fix:
+      1: { gloss: "Sahadeva" }
+  माद्र्यां:
+    fix:
+      1: { gloss: "Mādrī, wife of Pāṇḍu" }
+  पञ्च:
+    fix:
+      1: { lemma: पञ्चन्, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "five" }
   नासत्यदस्रयोः:
     split:
       - { form: नासत्य, lemma: नासत्य, member: true, gloss: "Nāsatya (one of the Aśvins)" }
@@ -1352,6 +2118,12 @@
       - { form: ते, lemma: तद्, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "they" }
 
 '9.22.30':
+  पौरव्यां:
+    fix:
+      1: { gloss: "Pauravī, wife of Yudhiṣṭhira" }
+  देवकोऽथ:
+    fix:
+      1: { gloss: "Devaka, a son" }
   सहदेवसुतो:
     split:
       - { form: सहदेव, lemma: सहदेव, member: true, gloss: "Sahadeva" }
@@ -1366,12 +2138,35 @@
       - { form: अपरे, lemma: अपर, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "others" }
 
 '9.22.31':
+  काल्यां:
+    fix:
+      1: { gloss: "Kālī, a wife of Bhīma" }
+  सहदेवात्सुहोत्रं:
+    fix:
+      1: { gloss: "from Sahadeva" }
+      2: { gloss: "Suhotra" }
+  पार्वती:
+    fix:
+      1: { gloss: "Pārvatī, of the mountain tribe" }
   विजयासूत:
     split:
       - { form: विजया, lemma: विजया, a: प्रथमा एकवचन स्त्रीलिङ्ग, gloss: "Vijayā" }
       - { form: असूत, lemma: सू, a: लङ् प्रथमपुरुष एकवचन आत्मनेपद, gloss: "bore" }
 
 '9.22.32':
+  नकुलो:
+    fix:
+      1: { gloss: "Nakula" }
+  तथार्जुनः:
+    fix:
+      2: { gloss: "Arjuna" }
+  वै:
+    fix:
+      1: { gloss: "indeed" }
+  सोऽपि:
+    split:
+      - { form: सः, lemma: तद्, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "he" }
+      - { form: अपि, lemma: अपि, a: अव्यय, gloss: "also" }
   नरमित्रं:
     split:
       - { form: नरमित्रम्, lemma: नरमित्र, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "Naramitra" }
@@ -1393,6 +2188,12 @@
       - { form: सुतः, lemma: सुत, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "son (पुत्रिकासुत 'son of an appointed daughter')" }
 
 '9.22.33':
+  उत्तरायां:
+    fix:
+      1: { gloss: "Uttarā, wife of Abhimanyu" }
+  भवान्:
+    fix:
+      1: { lemma: भवत्, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "you (honorific)" }
   सुभद्रायामभिमन्युरजायत:
     fix:
       "3": { a: लङ् प्रथमपुरुष एकवचन आत्मनेपद, gloss: "was born" }
@@ -1419,6 +2220,15 @@
       - { form: अन्तकात्, lemma: अन्तक, a: पञ्चमी एकवचन पुंलिङ्ग, gloss: "from Death" }
 
 '9.22.35':
+  श्रुतसेनो:
+    fix:
+      1: { gloss: "Śrutasena" }
+  भीमसेन:
+    fix:
+      1: { gloss: "Bhīmasena" }
+  उग्रसेनश्च:
+    fix:
+      1: { gloss: "Ugrasena" }
   तवेमे:
     split:
       - { form: तव, lemma: युष्मद्, a: षष्ठी एकवचन, gloss: "your" }
@@ -1432,6 +2242,19 @@
       - { form: पूर्वकाः, lemma: पूर्वक, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "headed by (जनमेजयपूर्वक 'Janamejaya and the others')" }
 
 '9.22.36':
+  विदित्वा:
+    fix:
+      1: { lemma: विद्, a: अव्यय क्त्वा, gloss: "having learned" }
+  गतम्:
+    fix:
+      1: { a: द्वितीया एकवचन पुंलिङ्ग क्त, lemma: गम्, gloss: "gone" }
+  सर्पान्वै:
+    fix:
+      1: { gloss: "snakes" }
+      2: { gloss: "indeed" }
+  रुषान्वितः:
+    fix:
+      2: { gloss: "filled with" }
   तक्षकान्निधनं:
     split:
       - { form: तक्षकात्, lemma: तक्षक, a: पञ्चमी एकवचन पुंलिङ्ग, gloss: "from Takṣaka" }
@@ -1443,6 +2266,15 @@
       - { form: अग्नौ, lemma: अग्नि, a: सप्तमी एकवचन पुंलिङ्ग, gloss: "in the fire" }
 
 '9.22.37':
+  तुरं:
+    fix:
+      1: { gloss: "Tura, a priest" }
+  जित्वा:
+    fix:
+      1: { lemma: जि, a: अव्यय क्त्वा, gloss: "having conquered" }
+  चाध्वरैः:
+    fix:
+      2: { gloss: "sacrifices" }
   कालषेयं:
     split:
       - { form: कावषेयम्, lemma: कावषेय, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "Kāvaṣeya (Tura Kāvaṣeya), a priest" }
@@ -1460,6 +2292,9 @@
       "1": { lemma: समन्तात्, a: अव्यय, gloss: "from all sides, everywhere" }
 
 '9.22.38':
+  शतानीको:
+    fix:
+      1: { gloss: "Śatānīka" }
   अस्त्रज्ञानं:
     split:
       - { form: अस्त्र, lemma: अस्त्र, member: true, gloss: "weapon" }
@@ -1498,6 +2333,18 @@
       - { form: सुतः, lemma: सुत, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "son" }
 
 '9.22.41':
+  वृष्टिमांस्तस्य:
+    fix:
+      1: { gloss: "Vṛṣṭimat, a king" }
+  सुषेणोऽथ:
+    fix:
+      1: { gloss: "Suṣeṇa, a king" }
+  सुनीथस्तस्य:
+    fix:
+      1: { gloss: "Sunītha, a king" }
+  भविता:
+    fix:
+      1: { lemma: भू, a: लुट् प्रथमपुरुष एकवचन परस्मैपद, gloss: "will be" }
   नृचक्षुर्यत्सुखीनलः:
     split:
       - { form: नृचक्षुः, lemma: नृचक्षुस्, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Nṛcakṣus" }
@@ -1505,6 +2352,12 @@
       - { form: सुखीनलः, lemma: सुखीनल, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Sukhīnala (Sukhībala), a king" }
 
 '9.22.42':
+  परिप्लवः:
+    fix:
+      1: { gloss: "Pariplava, a king" }
+  सुतस्तस्मान्मेधावी:
+    fix:
+      3: { gloss: "Medhāvin, a king" }
   सुनयात्मजः:
     split:
       - { form: सुनय, lemma: सुनय, member: true, gloss: "Sunaya" }
@@ -1517,6 +2370,11 @@
       - { form: जनिष्यति, lemma: जन्, a: लृट् प्रथमपुरुष एकवचन परस्मैपद, gloss: "will be born" }
 
 '9.22.43':
+  तिमेर्बृहद्रथस्तस्माच्छतानीकः:
+    fix:
+      1: { gloss: "of Timi" }
+      2: { gloss: "Bṛhadratha, a king" }
+      4: { gloss: "Śatānīka, a king" }
   सुदासजः:
     split:
       - { form: सुदास, lemma: सुदास, member: true, gloss: "Sudāsa" }
@@ -1532,12 +2390,42 @@
       - { form: महीनरः, lemma: महीनर, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Mahīnara" }
 
 '9.22.44':
+  क्षेमको:
+    fix:
+      1: { gloss: "Kṣemaka, a king" }
+  भविता:
+    fix:
+      1: { lemma: भू, a: लुट् प्रथमपुरुष एकवचन परस्मैपद, gloss: "will be" }
+  यतः:
+    fix:
+      1: { lemma: यतस्, a: अव्यय, gloss: "from whom" }
+  वै:
+    fix:
+      1: { gloss: "indeed" }
+  योनिर्वंशो:
+    fix:
+      1: { gloss: "source, origin" }
   देवर्षिसत्कृतः:
     split:
       - { form: देवर्षि, lemma: देवर्षि, member: true, gloss: "divine seer" }
       - { form: सत्कृतः, lemma: सत्कृ, a: प्रथमा एकवचन पुंलिङ्ग क्त, gloss: "honoured" }
 
 '9.22.45':
+  क्षेमकं:
+    fix:
+      1: { gloss: "Kṣemaka" }
+  संस्थां:
+    fix:
+      1: { gloss: "end, death" }
+  वै:
+    fix:
+      1: { gloss: "indeed" }
+  कलौ:
+    fix:
+      1: { gloss: "in the Kali age" }
+  भाविनो:
+    fix:
+      1: { gloss: "future, who will be" }
   प्राप्य:
     split:
       - { form: प्राप्य, lemma: प्राप्, a: अव्यय ल्यप्, gloss: "having reached" }
@@ -1550,6 +2438,12 @@
       - { form: राजानः, lemma: राजन्, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "kings" }
 
 '9.22.46':
+  भविता:
+    fix:
+      1: { lemma: भू, a: लुट् प्रथमपुरुष एकवचन परस्मैपद, gloss: "will be born" }
+  निरमित्रोऽथ:
+    fix:
+      1: { gloss: "Niramitra, a king" }
   मार्जारिर्यच्छ्रुतश्रवाः:
     split:
       - { form: मार्जारिः, lemma: मार्जारि, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Mārjāri" }
@@ -1566,6 +2460,15 @@
       - { form: सुतः, lemma: सुत, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "son" }
 
 '9.22.47':
+  सुनक्षत्रः:
+    fix:
+      1: { gloss: "Sunakṣatra, a king" }
+  कर्मजित्:
+    fix:
+      1: { gloss: "Karmajit, a king" }
+  शुचिस्तस्य:
+    fix:
+      1: { gloss: "Śuci, a king" }
   सुनक्षत्राद्बृहत्सेनोऽथ:
     fix:
       "1": { a: पञ्चमी एकवचन पुंलिङ्ग }
@@ -1575,6 +2478,24 @@
       - { form: विप्रः, lemma: विप्र, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Vipra, a king" }
 
 '9.22.48':
+  क्षेमोऽथ:
+    fix:
+      1: { gloss: "Kṣema, a king" }
+  समस्ततः:
+    fix:
+      1: { gloss: "Sama, a king" }
+  द्युमत्सेनोऽथ:
+    fix:
+      1: { gloss: "Dyumatsena, a king" }
+  सुमतिः:
+    fix:
+      1: { a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Sumati, a king" }
+  सुबलो:
+    fix:
+      1: { gloss: "Subala, a king" }
+  जनिता:
+    fix:
+      1: { lemma: जन्, a: लुट् प्रथमपुरुष एकवचन आत्मनेपद, gloss: "will be born" }
   सुव्रतस्तस्माद्धर्मसूत्रः:
     split:
       - { form: सुव्रतः, lemma: सुव्रत, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Suvrata" }
@@ -1582,6 +2503,18 @@
       - { form: धर्मसूत्रः, lemma: धर्मसूत्र, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Dharmasūtra" }
 
 '9.22.49':
+  सुनीथः:
+    fix:
+      1: { gloss: "Sunītha, a king" }
+  सत्यजिदथ:
+    fix:
+      1: { gloss: "Satyajit, a king" }
+  बार्हद्रथाश्च:
+    fix:
+      1: { gloss: "the Bārhadrathas, descendants of Bṛhadratha" }
+  भाव्याः:
+    fix:
+      1: { gloss: "who are to be, future" }
   विश्वजिद्यद्रिपुञ्जयः:
     split:
       - { form: विश्वजित्, lemma: विश्वजित्, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Viśvajit" }
@@ -1593,6 +2526,22 @@
       - { form: वत्सरम्, lemma: वत्सर, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "years (साहस्रवत्सरम् 'for a thousand years')" }
 
 '9.23.1':
+  अनोः:
+    fix:
+      1: { lemma: अनु, a: षष्ठी एकवचन पुंलिङ्ग, gloss: "of Anu (a son of Yayāti)" }
+  सभानरश्चक्षुः:
+    fix:
+      1: { gloss: "Sabhānara, a son of Anu" }
+      2: { lemma: चक्षुस्, gloss: "Cakṣus, a son of Anu" }
+  सुताः:
+    fix:
+      1: { lemma: सुत, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "sons" }
+  सृञ्जयस्तत्सुतस्ततः:
+    split:
+      - { form: सृञ्जयः, lemma: सृञ्जय, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Sṛñjaya, a king" }
+      - { form: तत्, lemma: तद्, member: true, gloss: "his" }
+      - { form: सुतः, lemma: सुत, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "son (तत्सुत 'his son')" }
+      - { form: ततः, lemma: ततस्, a: अव्यय, gloss: "from him" }
   परेष्णुश्च:
     split:
       - { form: परेष्णुः, lemma: परेष्णु, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Pareṣṇu, a son of Anu" }
@@ -1603,6 +2552,15 @@
       - { form: कालनरः, lemma: कालनर, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Kālanara" }
 
 '9.23.3':
+  सुधीरश्च:
+    fix:
+      1: { gloss: "Sudhīra, a king" }
+  मद्रः:
+    fix:
+      1: { gloss: "Madra, a king" }
+  केकय:
+    fix:
+      1: { gloss: "Kekaya, a king" }
   शिबिर्वरः:
     split:
       - { form: शिबिः, lemma: शिबि, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Śibi, a son of Uśīnara" }
@@ -1620,6 +2578,15 @@
       - { form: वृषादर्भः, lemma: वृषादर्भ, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Vṛṣādarbha, a son of Śibi" }
 
 '9.23.4':
+  होमोऽथ:
+    fix:
+      1: { gloss: "Homa, a king" }
+  सुतपा:
+    fix:
+      1: { lemma: सुतपस्, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Sutapas, a king" }
+  बलिः:
+    fix:
+      1: { gloss: "Bali, a king" }
   शिबेश्चत्वार:
     split:
       - { form: शिबेः, lemma: शिबि, a: षष्ठी एकवचन पुंलिङ्ग, gloss: "of Śibi" }
@@ -1635,6 +2602,18 @@
       "1": { a: पञ्चमी एकवचन पुंलिङ्ग, gloss: "from Sutapas" }
 
 '9.23.5':
+  दीर्घतमसो:
+    fix:
+      1: { a: पञ्चमी एकवचन पुंलिङ्ग, gloss: "from Dīrghatamas, a ṛṣi" }
+  बलेः:
+    fix:
+      1: { gloss: "of Bali, a king" }
+  क्षेत्रे:
+    fix:
+      1: { gloss: "in the wife (lit. field)" }
+  महीक्षितः:
+    fix:
+      1: { a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "kings" }
   अङ्गवङ्गकलिङ्गाद्याः:
     split:
       - { form: अङ्ग, lemma: अङ्ग, member: true, gloss: "Aṅga" }
@@ -1649,6 +2628,9 @@
       - { form: संज्ञिताः, lemma: संज्ञित, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "named" }
 
 '9.23.6':
+  तस्माद्दिविरथस्ततः:
+    fix:
+      2: { gloss: "Divaratha, a king" }
   स्वनाम्ना:
     split:
       - { form: स्व, lemma: स्व, member: true, gloss: "own" }
@@ -1666,12 +2648,28 @@
       - { form: अङ्गतः, lemma: अङ्गतस्, a: अव्यय, gloss: "from Aṅga" }
 
 '9.23.7':
+  ख्यातस्तस्मै:
+    fix:
+      1: { gloss: "known as, called" }
+  दशरथः:
+    fix:
+      1: { gloss: "Daśaratha, king of Ayodhyā" }
   चित्ररथोऽप्रजाः:
     split:
       - { form: चित्ररथः, lemma: चित्ररथ, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Citraratha" }
       - { form: अप्रजाः, lemma: अप्रजस्, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "childless" }
 
 '9.23.8':
+  शान्तां:
+    fix:
+      1: { gloss: "Śāntā, daughter of Daśaratha" }
+  उवाह:
+    fix:
+      1: { gloss: "married" }
+  रामा:
+    split:
+      - { form: रामाः, lemma: रामा, a: प्रथमा बहुवचन स्त्रीलिङ्ग, gloss: "charming women (the courtesans)" }
+    note: "The visarga is lost before the vowel of आनिन्युः in the saṃhitā."
   स्वकन्यां:
     split:
       - { form: स्व, lemma: स्व, member: true, gloss: "own" }
@@ -1691,6 +2689,9 @@
       - { form: सुतम्, lemma: सुत, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "son (हरिणीसुत 'the doe's son', Ṛṣyaśṛṅga)" }
 
 '9.23.9':
+  मरुत्वते:
+    fix:
+      1: { gloss: "to Indra (Marutvat)" }
   नाट्यसङ्गीतवादित्रैर्विभ्रमालिङ्गनार्हणैः:
     split:
       - { form: नाट्य, lemma: नाट्य, member: true, gloss: "dance, drama" }
@@ -1705,18 +2706,61 @@
       - { form: इष्टिम्, lemma: इष्टि, a: द्वितीया एकवचन स्त्रीलिङ्ग, gloss: "sacrifice" }
 
 '9.23.10':
+  प्रजामदाद्दशरथो:
+    fix:
+      2: { lemma: दा, a: लुङ् प्रथमपुरुष एकवचन परस्मैपद, gloss: "gave" }
+      3: { gloss: "Daśaratha" }
+  प्रजाः:
+    fix:
+      1: { lemma: प्रजा, a: द्वितीया बहुवचन स्त्रीलिङ्ग, gloss: "children" }
+  चतुरङ्गो:
+    fix:
+      1: { gloss: "Caturaṅga, a king" }
+  रोमपादात्पृथुलाक्षस्तु:
+    fix:
+      2: { gloss: "Pṛthulākṣa, a king" }
+  तत्सुतः:
+    split:
+      - { form: तत्, lemma: तद्, member: true, gloss: "his" }
+      - { form: सुतः, lemma: सुत, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "son (तत्सुत 'his son')" }
   लेभेऽप्रजाः:
     split:
       - { form: लेभे, lemma: लभ्, a: लिट् प्रथमपुरुष एकवचन आत्मनेपद, gloss: "obtained" }
       - { form: अप्रजाः, lemma: अप्रजस्, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "being childless" }
 
 '9.23.11':
+  बृहद्रथो:
+    fix:
+      1: { gloss: "Bṛhadratha, a king" }
+  बृहत्कर्मा:
+    fix:
+      1: { gloss: "Bṛhatkarman, a king" }
+  बृहद्भानुश्च:
+    fix:
+      1: { gloss: "Bṛhadbhānu, a king" }
+  आद्याद्बृहन्मनास्तस्माज्जयद्रथ:
+    fix:
+      1: { gloss: "from the first (Bṛhadratha)" }
+      2: { gloss: "Bṛhanmanas, a king" }
+      4: { gloss: "Jayadratha, a king" }
+  उदाहृतः:
+    fix:
+      1: { gloss: "is declared, is named" }
   तत्सुताः:
     split:
       - { form: तत्, lemma: तद्, member: true, gloss: "his" }
       - { form: सुताः, lemma: सुत, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "sons" }
 
 '9.23.12':
+  विजयस्तस्य:
+    fix:
+      1: { gloss: "Vijaya, a king" }
+  सम्भूत्यां:
+    fix:
+      1: { gloss: "Sambhūti, the wife of Jayadratha" }
+  धृतव्रतस्तस्य:
+    fix:
+      1: { gloss: "Dhṛtavrata, a king" }
   धृतिरजायत:
     split:
       - { form: धृतिः, lemma: धृति, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Dhṛti (a king; masculine)" }
@@ -1728,6 +2772,12 @@
       - { form: ततः, lemma: ततस्, a: अव्यय, gloss: "from him" }
 
 '9.23.13':
+  कुन्त्यापविद्धं:
+    fix:
+      1: { gloss: "by Kuntī" }
+  कानीनमनपत्योऽकरोत्सुतम्:
+    fix:
+      1: { gloss: "born of an unmarried girl" }
   गङ्गातटे:
     split:
       - { form: गङ्गा, lemma: गङ्गा, member: true, gloss: "the Ganges" }
@@ -1739,6 +2789,14 @@
       - { form: अन्तर्गतम्, lemma: अन्तर्गम्, a: द्वितीया एकवचन पुंलिङ्ग क्त, gloss: "lying inside" }
 
 '9.23.16':
+  वह्निर्वह्नेर्भर्गोऽथ:
+    fix:
+      1: { gloss: "Vahni, a king" }
+      2: { gloss: "of Vahni" }
+      3: { gloss: "Bharga, a king" }
+  भानुमान्:
+    fix:
+      1: { gloss: "Bhānumat, a king" }
   म्लेच्छाधिपतयोऽभूवन्नुदीचीं:
     split:
       - { form: म्लेच्छ, lemma: म्लेच्छ, member: true, gloss: "barbarian" }
@@ -1747,6 +2805,19 @@
       - { form: उदीचीम्, lemma: उदीची, a: द्वितीया एकवचन स्त्रीलिङ्ग, gloss: "northern" }
 
 '9.23.17':
+  करन्धम:
+    fix:
+      1: { a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Karandhama, a king" }
+  मरुतस्तत्सुतोऽपुत्रः:
+    split:
+      - { form: मरुतः, lemma: मरुत्त, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Marutta, a king" }
+      - { form: तत्, lemma: तद्, member: true, gloss: "his" }
+      - { form: सुतः, lemma: सुत, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "son (तत्सुत 'his son')" }
+      - { form: अपुत्रः, lemma: अपुत्र, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "childless" }
+    note: "The edition prints मरुतः (the king's name Marutta is meant)."
+  पौरवमन्वभूत्:
+    fix:
+      2: { gloss: "obtained, took (as his son)" }
   त्रिभानुस्तत्सुतोऽस्यापि:
     split:
       - { form: त्रिभानुः, lemma: त्रिभानु, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Tribhānu" }
@@ -1760,6 +2831,9 @@
       - { form: धीः, lemma: धी, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "minded (उदारधी 'noble-minded')" }
 
 '9.23.18':
+  पुनर्भेजे:
+    fix:
+      2: { gloss: "went back to, resumed" }
   दुष्मन्तः:
     split:
       - { form: दुष्मन्तः, lemma: दुष्मन्त, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Duṣmanta" }
@@ -1803,6 +2877,19 @@
       - { form: पापैः, lemma: पाप, a: तृतीया बहुवचन नपुंसकलिङ्ग, gloss: "from sins" }
 
 '9.23.20':
+  सहस्रजित्क्रोष्टा:
+    fix:
+      1: { gloss: "Sahasrajit, a son of Yadu" }
+      2: { gloss: "Kroṣṭu, a son of Yadu" }
+  नलो:
+    fix:
+      1: { gloss: "Nala, a son of Yadu" }
+  रिपुरिति:
+    fix:
+      1: { gloss: "Ripu, a son of Yadu" }
+  श्रुताः:
+    fix:
+      1: { lemma: श्रु, a: प्रथमा बहुवचन पुंलिङ्ग क्त, gloss: "known (as)" }
   यत्रावतीर्णो:
     split:
       - { form: यत्र, lemma: यत्र, a: अव्यय, gloss: "where" }
@@ -1813,6 +2900,9 @@
       - { form: आकृतिः, lemma: आकृति, a: प्रथमा एकवचन स्त्रीलिङ्ग, gloss: "form, shape (नराकृति 'in the form of a man')" }
 
 '9.23.21':
+  सूनवस्तत्र:
+    fix:
+      1: { gloss: "sons" }
   चत्वारः:
     fix:
       "1": { gloss: "four" }
@@ -1838,6 +2928,15 @@
       - { form: सुताः, lemma: सुत, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "sons" }
 
 '9.23.22':
+  धर्मस्तु:
+    fix:
+      1: { gloss: "Dharma, a king" }
+  नेत्रः:
+    fix:
+      1: { gloss: "Netra, a king" }
+  कुन्तेः:
+    fix:
+      1: { gloss: "of Kunti, a king" }
   हैहयसुतो:
     split:
       - { form: हैहय, lemma: हैहय, member: true, gloss: "Haihaya" }
@@ -1851,6 +2950,12 @@
       - { form: भद्रसेनकः, lemma: भद्रसेनक, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Bhadrasenaka" }
 
 '9.23.23':
+  दुर्मदो:
+    fix:
+      1: { gloss: "Durmada, a king" }
+  धनकः:
+    fix:
+      1: { gloss: "Dhanaka, a king" }
   कृतवीर्यसूः:
     split:
       - { form: कृतवीर्य, lemma: कृतवीर्य, member: true, gloss: "Kṛtavīrya" }
@@ -1861,6 +2966,12 @@
       - { form: आत्मजाः, lemma: आत्मज, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "sons" }
 
 '9.23.24':
+  अर्जुनः:
+    fix:
+      1: { gloss: "Arjuna (Kārtavīrya)" }
+  कृतवीर्यस्य:
+    fix:
+      1: { gloss: "of Kṛtavīrya" }
   सप्तद्वीपेश्वरोऽभवत्:
     split:
       - { form: सप्तद्वीप, lemma: सप्तद्वीप, member: true, gloss: "the seven continents" }
@@ -1877,6 +2988,18 @@
       - { form: गुणः, lemma: गुण, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "quality (the great powers of yoga)" }
 
 '9.23.25':
+  नूनं:
+    fix:
+      1: { gloss: "surely" }
+  कार्तवीर्यस्य:
+    fix:
+      1: { gloss: "of Kārtavīrya (Arjuna)" }
+  यास्यन्ति:
+    fix:
+      1: { gloss: "will attain" }
+  पार्थिवाः:
+    fix:
+      1: { gloss: "kings" }
   यज्ञदानतपोयोगैः:
     split:
       - { form: यज्ञ, lemma: यज्ञ, member: true, gloss: "sacrifice" }
@@ -1912,6 +3035,15 @@
       - { form: वसु, lemma: वसु, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "wealth (षड्वसु 'the six kinds of wealth')" }
 
 '9.23.27':
+  जयध्वजः:
+    fix:
+      1: { gloss: "Jayadhvaja, a king" }
+  शूरसेनो:
+    fix:
+      1: { gloss: "Śūrasena, a king" }
+  वृषभो:
+    fix:
+      1: { gloss: "Vṛṣabha, a king" }
   पुत्रसहस्रेषु:
     split:
       - { form: पुत्र, lemma: पुत्र, member: true, gloss: "son" }
@@ -1927,6 +3059,13 @@
       - { form: ऊर्जितः, lemma: ऊर्जित, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Ūrjita" }
 
 '9.23.28':
+  जयध्वजात्तालजङ्घस्तस्य:
+    fix:
+      1: { gloss: "from Jayadhvaja" }
+      2: { gloss: "Tālajaṅgha, a king" }
+  क्षत्रं:
+    fix:
+      1: { gloss: "the warrior class, the Kṣatriyas" }
   पुत्रशतं:
     split:
       - { form: पुत्र, lemma: पुत्र, member: true, gloss: "son" }
@@ -1941,6 +3080,21 @@
       - { form: उपसंहृतम्, lemma: उपसंहृ, a: प्रथमा एकवचन नपुंसकलिङ्ग क्त, gloss: "destroyed" }
 
 '9.23.29':
+  वीतिहोत्रो:
+    fix:
+      1: { gloss: "Vītihotra, a king" }
+  वृष्णिः:
+    fix:
+      1: { gloss: "Vṛṣṇi, a king" }
+  मधोः:
+    fix:
+      1: { gloss: "of Madhu" }
+  यतः:
+    fix:
+      1: { lemma: यतस्, a: अव्यय, gloss: "from whom, since" }
+  कुलम्:
+    fix:
+      1: { a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "family, line" }
   पुत्रशतं:
     split:
       - { form: पुत्र, lemma: पुत्र, member: true, gloss: "son" }
@@ -1953,6 +3107,16 @@
       - { form: ज्येष्ठम्, lemma: ज्येष्ठ, a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "eldest, chief (वृष्णिज्येष्ठ 'headed by Vṛṣṇi')" }
 
 '9.23.30':
+  माधवा:
+    split:
+      - { form: माधवाः, lemma: माधव, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "the Mādhavas, descendants of Madhu" }
+    note: "The visarga is lost before the voiced वृष्णयः in the saṃhitā."
+  वृष्णयो:
+    fix:
+      1: { a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "the Vṛṣṇis, descendants of Vṛṣṇi" }
+  वृजिनवांस्ततः:
+    fix:
+      1: { gloss: "Vṛjinavat, a son of Kroṣṭu" }
   राजन्यादवाश्चेति:
     split:
       - { form: राजन्, lemma: राजन्, a: सम्बोधन एकवचन पुंलिङ्ग, gloss: "O king" }
@@ -1968,6 +3132,9 @@
       - { form: पुत्रस्य, lemma: पुत्र, a: षष्ठी एकवचन पुंलिङ्ग, gloss: "of the son" }
 
 '9.23.31':
+  शशबिन्दुर्महायोगी:
+    fix:
+      1: { gloss: "Śaśabindu, a king" }
   स्वाहितोऽतो:
     split:
       - { form: स्वाहितः, lemma: स्वाहित, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Svāhita" }
@@ -1978,6 +3145,9 @@
       - { form: वै, lemma: वै, a: अव्यय, gloss: "indeed" }
 
 '9.23.32':
+  दशानां:
+    fix:
+      1: { lemma: दशन्, a: षष्ठी बहुवचन नपुंसकलिङ्ग, gloss: "ten" }
   चतुर्दशमहारत्नश्चक्रवर्त्यपराजितः:
     split:
       - { form: चतुर्दश, lemma: चतुर्दशन्, member: true, gloss: "fourteen" }
@@ -1996,6 +3166,10 @@
       - { form: यशाः, lemma: यशस्, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "renowned (सुमहायशस् 'of very great fame')" }
 
 '9.23.33':
+  पृथुश्रवस:
+    split:
+      - { form: पृथुश्रवसः, lemma: पृथुश्रवस्, a: षष्ठी एकवचन पुंलिङ्ग, gloss: "of Pṛthuśravas, a king" }
+    note: "The visarga is lost before the vowel of आत्मजः in the saṃhitā."
   दशलक्षसहस्राणि:
     split:
       - { form: दश, lemma: दशन्, member: true, gloss: "ten" }
@@ -2011,6 +3185,16 @@
       - { form: प्रधानानाम्, lemma: प्रधान, a: षष्ठी बहुवचन पुंलिङ्ग, gloss: "of the chief ones" }
 
 '9.23.34':
+  धर्मो:
+    fix:
+      1: { gloss: "Dharma, a king" }
+  तत्सुतो:
+    split:
+      - { form: तत्, lemma: तद्, member: true, gloss: "his" }
+      - { form: सुतः, lemma: सुत, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "son (तत्सुत 'his son')" }
+  रुचकस्तस्य:
+    fix:
+      1: { gloss: "Rucaka, a king" }
   नामोशना:
     split:
       - { form: नाम, lemma: नाम, a: अव्यय, gloss: "by name" }
@@ -2030,6 +3214,9 @@
       - { form: आत्मजाः, lemma: आत्मज, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "sons" }
 
 '9.23.35':
+  ज्यामघस्त्वप्रजोऽप्यन्यां:
+    fix:
+      1: { gloss: "Jyāmagha, a king" }
   पुरुजिद्रुक्मरुक्मेषु:
     split:
       - { form: पुरुजित्, lemma: पुरुजित्, member: true, gloss: "Purujit" }
@@ -2048,6 +3235,12 @@
       - { form: भयात्, lemma: भय, a: पञ्चमी एकवचन नपुंसकलिङ्ग, gloss: "from fear" }
 
 '9.23.36':
+  रथस्थां:
+    fix:
+      1: { lemma: रथस्थ, a: द्वितीया एकवचन स्त्रीलिङ्ग, gloss: "seated in the chariot" }
+  शैब्या:
+    fix:
+      1: { gloss: "Śaibyā, the wife of Jyāmagha" }
   नाविन्दच्छत्रुभवनाद्भोज्यां:
     split:
       - { form: न, lemma: न, a: अव्यय, gloss: "not" }
@@ -2069,6 +3262,16 @@
       "2": { gloss: "indignant, angry" }
 
 '9.23.37':
+  केयं:
+    split:
+      - { form: का, lemma: किम्, a: प्रथमा एकवचन स्त्रीलिङ्ग, gloss: "who?" }
+      - { form: इयम्, lemma: इदम्, a: प्रथमा एकवचन स्त्रीलिङ्ग, gloss: "this woman" }
+  कुहक:
+    fix:
+      1: { a: सम्बोधन एकवचन पुंलिङ्ग, gloss: "O cheat, deceiver" }
+  वै:
+    fix:
+      1: { gloss: "indeed" }
   मत्स्थानं:
     split:
       - { form: मत्, lemma: अस्मद्, member: true, gloss: "my" }
@@ -2088,6 +3291,15 @@
       - { form: स्मयन्ती, lemma: स्मि, a: प्रथमा एकवचन स्त्रीलिङ्ग शतृ, gloss: "smiling" }
 
 '9.23.38':
+  युज्यते:
+    fix:
+      1: { gloss: "is fitting" }
+  जनयिष्यसि:
+    fix:
+      1: { lemma: जन्, gloss: "will bear" }
+  राज्ञि:
+    fix:
+      1: { lemma: राज्ञी, a: सम्बोधन एकवचन स्त्रीलिङ्ग, gloss: "O queen" }
   बन्ध्यासपत्नी:
     split:
       - { form: बन्ध्या, lemma: बन्ध्या, member: true, gloss: "barren" }
@@ -2099,6 +3311,27 @@
       - { form: उपयुज्यते, lemma: उपयुज्, a: लट् प्रथमपुरुष एकवचन आत्मनेपद कर्मणि, gloss: "is fitting, is suitable" }
 
 '9.23.39':
+  देवाः:
+    fix:
+      1: { lemma: देव, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "the gods" }
+  पितर:
+    fix:
+      1: { gloss: "the Fathers (Pitṛs)" }
+  सुषुवे:
+    fix:
+      1: { gloss: "gave birth to" }
+  शुभम्:
+    fix:
+      1: { lemma: शुभ, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "fine, auspicious" }
+  विदर्भ:
+    fix:
+      1: { gloss: "Vidarbha (the name given to the boy)" }
+  उपयेमे:
+    fix:
+      1: { gloss: "married" }
+  सतीम्:
+    fix:
+      1: { gloss: "virtuous, chaste" }
   अन्वमोदन्त:
     split:
       - { form: अन्वमोदन्त, lemma: अनुमुद्, a: लङ् प्रथमपुरुष बहुवचन आत्मनेपद, gloss: "approved, rejoiced" }
@@ -2108,9 +3341,13 @@
       - { form: विश्वे, lemma: विश्व, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "all (विश्वे देवाः 'the Viśvedevas')" }
   गर्भमधात्काले:
     fix:
+      "2": { lemma: धा, a: लुङ् प्रथमपुरुष एकवचन परस्मैपद, gloss: "placed, conceived" }
       "3": { lemma: काल, a: सप्तमी एकवचन पुंलिङ्ग, gloss: "in time" }
 
 '9.24.1':
+  नाम्ना:
+    fix:
+      1: { gloss: "by name" }
   तस्यां:
     split:
       - { form: तस्याम्, lemma: तद्, a: सप्तमी एकवचन स्त्रीलिङ्ग, gloss: "in her" }
@@ -2130,6 +3367,10 @@
       - { form: नन्दनम्, lemma: नन्दन, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "delight, joy (विदर्भकुलनन्दन 'the joy of the Vidarbha line')" }
 
 '9.24.2':
+  बभ्रुर्बभ्रोः:
+    fix:
+      1: { gloss: "Babhru, a king" }
+      2: { gloss: "of Babhru" }
   रोमपादसुतो:
     split:
       - { form: रोमपाद, lemma: रोमपाद, member: true, gloss: "Romapāda" }
@@ -2149,11 +3390,37 @@
       - { form: आदयः, lemma: आदि, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "and others" }
 
 '9.24.4':
+  जीमूतो:
+    fix:
+      1: { gloss: "Jīmūta, a king" }
+  भीमरथः:
+    fix:
+      1: { gloss: "Bhīmaratha, a king" }
+  नवरथः:
+    fix:
+      1: { gloss: "Navaratha, a king" }
+  दशरथस्ततः:
+    fix:
+      1: { gloss: "Daśaratha, a king" }
   विकृतिस्तस्य:
     fix:
       "1": { a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Vikṛti (a king; masculine)" }
 
 '9.24.5':
+  शकुनेः:
+    fix:
+      1: { gloss: "of Śakuni, a king" }
+  देवरातस्तदात्मजः:
+    split:
+      - { form: देवरातः, lemma: देवरात, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Devarāta, a king" }
+      - { form: तत्, lemma: तद्, member: true, gloss: "his" }
+      - { form: आत्मजः, lemma: आत्मज, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "son (तदात्मज 'his son')" }
+  मधुः:
+    fix:
+      1: { lemma: मधु, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Madhu, a king" }
+  कुरुवशादनुः:
+    fix:
+      2: { lemma: अनु, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Anu, a king" }
   देवक्षत्रस्ततस्तस्य:
     split:
       - { form: देवक्षत्रः, lemma: देवक्षत्र, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Devakṣatra" }
@@ -2161,6 +3428,18 @@
       - { form: तस्य, lemma: तद्, a: षष्ठी एकवचन पुंलिङ्ग, gloss: "his" }
 
 '9.24.6':
+  पुरुहोत्रस्त्वनोः:
+    fix:
+      3: { lemma: अनु, a: षष्ठी एकवचन पुंलिङ्ग, gloss: "of Anu" }
+  पुत्रस्तस्यायुः:
+    fix:
+      3: { lemma: आयु, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Āyu, a king" }
+  भजमानो:
+    fix:
+      1: { gloss: "Bhajamāna, a king" }
+  वृष्णिर्देवावृधोऽन्धकः:
+    fix:
+      3: { gloss: "Andhaka, a king" }
   सात्वतस्ततः:
     fix:
       "1": { lemma: सात्वत, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Sātvata" }
@@ -2169,6 +3448,15 @@
       "2": { lemma: दिव्य, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Divya" }
 
 '9.24.7':
+  सुताः:
+    fix:
+      1: { lemma: सुत, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "sons" }
+  सप्त:
+    fix:
+      1: { lemma: सप्तन्, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "seven" }
+  भजमानस्य:
+    fix:
+      1: { gloss: "of Bhajamāna" }
   किङ्कणो:
     split:
       - { form: किङ्कणः, lemma: किङ्कण, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Kiṅkaṇa" }
@@ -2177,6 +3465,12 @@
       "1": { a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Dhṛṣṭi (a son of Bhajamāna; masculine)" }
 
 '9.24.8':
+  सुताः:
+    fix:
+      1: { lemma: सुत, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "sons" }
+  शताजिच्च:
+    fix:
+      1: { gloss: "Śatājit, a son of Bhajamāna" }
   एकस्यामात्मजाः:
     split:
       - { form: एकस्याम्, lemma: एक, a: सप्तमी एकवचन स्त्रीलिङ्ग, gloss: "in one" }
@@ -2187,6 +3481,9 @@
       - { form: अन्यस्याम्, lemma: अन्य, a: सप्तमी एकवचन स्त्रीलिङ्ग, gloss: "another" }
 
 '9.24.9':
+  श्लोकौ:
+    fix:
+      1: { gloss: "two verses" }
   बभ्रुर्देवावृधसुतस्तयोः:
     split:
       - { form: बभ्रुः, lemma: बभ्रु, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Babhru" }
@@ -2195,6 +3492,18 @@
       - { form: तयोः, lemma: तद्, a: षष्ठी द्विवचन पुंलिङ्ग, gloss: "of the two" }
 
 '9.24.10':
+  बभ्रुः:
+    fix:
+      1: { gloss: "Babhru, a king" }
+  श्रेष्ठो:
+    fix:
+      1: { gloss: "the best" }
+  देवैर्देवावृधः:
+    fix:
+      2: { gloss: "Devāvṛdha, a king" }
+  पुरुषाः:
+    fix:
+      1: { gloss: "men, persons" }
   पञ्चषष्टिश्च:
     fix:
       "1": { gloss: "sixty-five" }
@@ -2208,6 +3517,9 @@
       - { form: अष्ट, lemma: अष्टन्, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "eight" }
 
 '9.24.11':
+  भोजा:
+    fix:
+      1: { lemma: भोज, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "the Bhojas" }
   येऽमृतत्वमनुप्राप्ता:
     split:
       - { form: ये, lemma: यद्, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "who" }
@@ -2225,6 +3537,12 @@
       - { form: अन्वये, lemma: अन्वय, a: सप्तमी एकवचन पुंलिङ्ग, gloss: "in the line" }
 
 '9.24.12':
+  सुमित्रः:
+    fix:
+      1: { gloss: "Sumitra, a king" }
+  पुत्रोऽभूद्युधाजिच्च:
+    fix:
+      3: { gloss: "Yudhājit, a king" }
   निघ्नोऽभूदनमित्रतः:
     split:
       - { form: निघ्नः, lemma: निघ्न, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Nighna" }
@@ -2232,6 +3550,19 @@
       - { form: अनमित्रतः, lemma: अनमित्रतस्, a: अव्यय, gloss: "from Anamitra" }
 
 '9.24.13':
+  सत्राजितः:
+    fix:
+      1: { gloss: "Satrājit, a king" }
+  प्रसेनश्च:
+    fix:
+      1: { gloss: "Prasena, a king" }
+  निघ्नस्याथासतुः:
+    fix:
+      1: { gloss: "of Nighna, a king" }
+      3: { gloss: "were, became" }
+  सुतौ:
+    fix:
+      1: { lemma: सुत, a: प्रथमा द्विवचन पुंलिङ्ग, gloss: "two sons" }
   अनमित्रसुतो:
     split:
       - { form: अनमित्र, lemma: अनमित्र, member: true, gloss: "Anamitra" }
@@ -2242,6 +3573,12 @@
       - { form: अन्यः, lemma: अन्य, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "another" }
 
 '9.24.15':
+  द्वादश:
+    fix:
+      1: { lemma: द्वादशन्, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "twelve" }
+  विश्रुताः:
+    fix:
+      1: { gloss: "renowned" }
   श्वफल्कतः:
     split:
       - { form: श्वफल्कतः, lemma: श्वफल्कतस्, a: अव्यय, gloss: "from Śvaphalka" }
@@ -2251,6 +3588,15 @@
       - { form: प्रमुखाः, lemma: प्रमुख, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "headed by" }
 
 '9.24.16':
+  आसङ्गः:
+    fix:
+      1: { gloss: "Āsaṅga, a son of Śvaphalka" }
+  सारमेयश्च:
+    fix:
+      1: { gloss: "Sārameya, a son of Śvaphalka" }
+  मृदुरो:
+    fix:
+      1: { gloss: "Mṛdura, a son of Śvaphalka" }
   मृदुविद्गिरिः:
     split:
       - { form: मृदुविद्, lemma: मृदुविद्, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Mṛduvid" }
@@ -2264,6 +3610,15 @@
       - { form: अरिमर्दनः, lemma: अरिमर्दन, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Arimardana" }
 
 '9.24.17':
+  शत्रुघ्नो:
+    fix:
+      1: { gloss: "Śatrughna, a son of Śvaphalka" }
+  प्रतिबाहुश्च:
+    fix:
+      1: { gloss: "Pratibāhu, a son of Śvaphalka" }
+  द्वादश:
+    fix:
+      1: { lemma: द्वादशन्, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "twelve" }
   सुचाराख्या:
     split:
       - { form: सुचारा, lemma: सुचारा, member: true, gloss: "Sucārā" }
@@ -2276,6 +3631,10 @@
       - { form: अपि, lemma: अपि, a: अव्यय, gloss: "also" }
 
 '9.24.18':
+  देववानुपदेवश्च:
+    fix:
+      1: { gloss: "Devavān, a son of Śvaphalka" }
+      2: { gloss: "Upadeva, a son of Śvaphalka" }
   चित्ररथात्मजाः:
     split:
       - { form: चित्ररथ, lemma: चित्ररथ, member: true, gloss: "Citraratha" }
@@ -2292,6 +3651,15 @@
       - { form: नन्दनाः, lemma: नन्दन, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "sons, scions (वृष्णिनन्दन 'delights of the Vṛṣṇi line')" }
 
 '9.24.20':
+  कपोतरोमा:
+    fix:
+      1: { gloss: "Kapotaroman, a king" }
+  तस्यानुः:
+    fix:
+      2: { lemma: अनु, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Anu, a king" }
+  पुनर्वसुः:
+    fix:
+      1: { gloss: "Punarvasu, a king" }
   अन्धकाद्दुन्दुभिस्तस्मादविद्योतः:
     split:
       - { form: अन्धकात्, lemma: अन्धक, a: पञ्चमी एकवचन पुंलिङ्ग, gloss: "from Andhaka" }
@@ -2300,6 +3668,14 @@
       - { form: अविद्योतः, lemma: अविद्योत, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Avidyota" }
 
 '9.24.21':
+  तस्याहुकश्चाहुकी:
+    fix:
+      2: { gloss: "Āhuka, a king" }
+      4: { gloss: "Āhukī, daughter of Āhuka" }
+  देवकश्चोग्रसेनश्च:
+    fix:
+      1: { gloss: "Devaka, a king" }
+      3: { gloss: "Ugrasena, a king" }
   चैवाहुकात्मजौ:
     split:
       - { form: च, lemma: च, a: अव्यय, gloss: "and" }
@@ -2315,6 +3691,16 @@
       - { form: आत्मजाः, lemma: आत्मज, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "sons" }
 
 '9.24.22':
+  देववानुपदेवश्च:
+    fix:
+      1: { gloss: "Devavān, a son of Devaka" }
+      2: { gloss: "Upadeva, a son of Devaka" }
+  सुदेवो:
+    fix:
+      1: { gloss: "Sudeva, a son of Devaka" }
+  स्वसारः:
+    fix:
+      1: { gloss: "sisters" }
   सप्तासन्धृतदेवादयो:
     split:
       - { form: सप्त, lemma: सप्तन्, a: प्रथमा बहुवचन स्त्रीलिङ्ग, gloss: "seven" }
@@ -2323,17 +3709,44 @@
       - { form: आदयः, lemma: आदि, a: प्रथमा बहुवचन स्त्रीलिङ्ग, gloss: "and the others" }
 
 '9.24.23':
+  सहदेवा:
+    fix:
+      1: { gloss: "Sahadevā, a daughter of Devaka" }
+  उवाह:
+    fix:
+      1: { gloss: "married" }
   शान्तिदेवोपदेवा:
     split:
       - { form: शान्तिदेवा, lemma: शान्तिदेवा, a: प्रथमा एकवचन स्त्रीलिङ्ग, gloss: "Śāntidevā" }
       - { form: उपदेवा, lemma: उपदेवा, a: प्रथमा एकवचन स्त्रीलिङ्ग, gloss: "Upadevā" }
 
 '9.24.24':
+  सुनामा:
+    fix:
+      1: { gloss: "Sunāman, a son of Ugrasena" }
+  न्यग्रोधः:
+    fix:
+      1: { gloss: "Nyagrodha, a son of Ugrasena" }
+  कङ्कः:
+    fix:
+      1: { gloss: "Kaṅka, a son of Ugrasena" }
+  शङ्कुः:
+    fix:
+      1: { gloss: "Śaṅku, a son of Ugrasena" }
+  सुहूस्तथा:
+    fix:
+      1: { gloss: "Suhū, a son of Ugrasena" }
+  तुष्टिमानौग्रसेनयः:
+    fix:
+      1: { gloss: "Tuṣṭimat, a son of Ugrasena" }
   धृष्टिश्च:
     fix:
       "1": { a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Dhṛṣṭi (a son of Ugrasena; masculine)" }
 
 '9.24.25':
+  कङ्का:
+    fix:
+      1: { gloss: "Kaṅkā, a daughter of Ugrasena" }
   शूरभू:
     split:
       - { form: शूरभूः, lemma: शूरभू, a: प्रथमा एकवचन स्त्रीलिङ्ग, gloss: "Śūrabhū" }
@@ -2351,12 +3764,30 @@
       - { form: स्त्रियः, lemma: स्त्री, a: प्रथमा बहुवचन स्त्रीलिङ्ग, gloss: "wives" }
 
 '9.24.27':
+  देवमीढः:
+    fix:
+      1: { gloss: "Devamīḍha, a king" }
+  शतधनुः:
+    fix:
+      1: { gloss: "Śatadhanu, a king" }
+  कृतवर्मेति:
+    fix:
+      1: { gloss: "Kṛtavarman, a king" }
+  मारिषा:
+    fix:
+      1: { lemma: मारिषा, a: प्रथमा एकवचन स्त्रीलिङ्ग, gloss: "Māriṣā, wife of Śūra" }
   तत्सुताः:
     split:
       - { form: तत्, lemma: तद्, member: true, gloss: "his" }
       - { form: सुताः, lemma: सुत, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "sons" }
 
 '9.24.28':
+  दश:
+    fix:
+      1: { lemma: दशन्, a: द्वितीया बहुवचन पुंलिङ्ग, gloss: "ten" }
+  देवश्रवसमानकम्:
+    fix:
+      2: { gloss: "Ānaka, a son of Śūra" }
   तस्यां:
     split:
       - { form: तस्याम्, lemma: तद्, a: सप्तमी एकवचन स्त्रीलिङ्ग, gloss: "in her" }
@@ -2365,11 +3796,35 @@
       - { form: जनयामास, lemma: जन्, a: लिट् प्रथमपुरुष एकवचन परस्मैपद णिच्, gloss: "begot" }
 
 '9.24.29':
+  श्यामकं:
+    fix:
+      1: { gloss: "Śyāmaka, a son of Śūra" }
+  कङ्कं:
+    fix:
+      1: { gloss: "Kaṅka, a son of Śūra" }
+  शमीकं:
+    fix:
+      1: { gloss: "Śamīka, a son of Śūra" }
+  वत्सकं:
+    fix:
+      1: { gloss: "Vatsaka, a son of Śūra" }
+  वृकम्:
+    fix:
+      1: { gloss: "Vṛka, a son of Śūra" }
+  देवदुन्दुभयो:
+    fix:
+      1: { gloss: "the kettledrums of the gods" }
   नेदुरानका:
     fix:
       "2": { gloss: "kettledrums" }
 
 '9.24.32':
+  दुर्वाससो:
+    fix:
+      1: { gloss: "of Durvāsas, the sage" }
+  शुचिः:
+    fix:
+      1: { a: प्रथमा एकवचन स्त्रीलिङ्ग, gloss: "pure, chaste (Pṛthā)" }
   साप:
     split:
       - { form: सा, lemma: तद्, a: प्रथमा एकवचन स्त्रीलिङ्ग, gloss: "she" }
@@ -2391,6 +3846,15 @@
       - { form: आजुहाव, lemma: आह्वा, a: लिट् प्रथमपुरुष एकवचन परस्मैपद, gloss: "summoned" }
 
 '9.24.33':
+  वीक्ष्य:
+    split:
+      - { form: वीक्ष्य, lemma: वीक्ष्, a: अव्यय ल्यप्, gloss: "having seen" }
+  प्रयुक्ता:
+    split:
+      - { form: प्रयुक्ता, lemma: प्रयुज्, a: प्रथमा एकवचन स्त्रीलिङ्ग क्त, gloss: "(the mantra) applied, used" }
+  मे:
+    fix:
+      1: { a: तृतीया एकवचन, gloss: "by me" }
   तदैवोपागतं:
     split:
       - { form: तदा, lemma: तदा, a: अव्यय, gloss: "then" }
@@ -2409,6 +3873,15 @@
       - { form: अर्थम्, lemma: अर्थ, a: अव्यय, gloss: "for the sake of (प्रत्ययार्थम् 'to test it')" }
 
 '9.24.34':
+  योनिर्यथा:
+    fix:
+      1: { gloss: "womb" }
+  दुष्येत:
+    fix:
+      1: { gloss: "may be spoiled" }
+  ते:
+    fix:
+      1: { lemma: युष्मद्, a: चतुर्थी एकवचन, gloss: "for you" }
   देवसन्दर्शमादधे:
     split:
       - { form: देव, lemma: देव, member: true, gloss: "god" }
@@ -2419,11 +3892,33 @@
       - { form: त्वयि, lemma: युष्मद्, a: सप्तमी एकवचन, gloss: "in you" }
 
 '9.24.35':
+  गर्भं:
+    fix:
+      1: { gloss: "the embryo" }
+  सूर्यो:
+    fix:
+      1: { lemma: सूर्य, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "the Sun" }
+  सञ्जज्ञे:
+    fix:
+      1: { lemma: संजन्, gloss: "was born" }
   तस्यां:
     split:
       - { form: तस्याम्, lemma: तद्, a: सप्तमी एकवचन स्त्रीलिङ्ग, gloss: "in her" }
 
 '9.24.36':
+  बिभ्यती:
+    fix:
+      1: { lemma: भी, a: प्रथमा एकवचन स्त्रीलिङ्ग शतृ, gloss: "fearing" }
+  कृच्छ्राल्लोकस्य:
+    fix:
+      1: { gloss: "with difficulty, reluctantly" }
+  प्रपितामहस्तामुवाह:
+    fix:
+      3: { gloss: "married" }
+  पाण्डुर्वै:
+    fix:
+      1: { gloss: "Pāṇḍu" }
+      2: { gloss: "indeed" }
   सात्यजन्नदीतोये:
     split:
       - { form: सा, lemma: तद्, a: प्रथमा एकवचन स्त्रीलिङ्ग, gloss: "she" }
@@ -2436,6 +3931,12 @@
       - { form: विक्रमः, lemma: विक्रम, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "prowess (सत्यविक्रम 'of true prowess')" }
 
 '9.24.37':
+  समग्रहीत्:
+    fix:
+      1: { gloss: "took (as wife), married" }
+  दितेः:
+    fix:
+      1: { a: षष्ठी एकवचन स्त्रीलिङ्ग, gloss: "of Diti" }
   वृद्धशर्मा:
     split:
       - { form: वृद्धशर्मा, lemma: वृद्धशर्मन्, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Vṛddhaśarman" }
@@ -2450,6 +3951,12 @@
       - { form: शप्तः, lemma: शप्, a: प्रथमा एकवचन पुंलिङ्ग क्त, gloss: "cursed (ऋषिशप्त 'cursed by seers')" }
 
 '9.24.38':
+  श्रुतकीर्तिमविन्दत:
+    fix:
+      2: { lemma: विद्, a: लङ् प्रथमपुरुष एकवचन आत्मनेपद, gloss: "obtained, married" }
+  सुताः:
+    fix:
+      1: { lemma: सुत, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "sons" }
   सन्तर्दनादयस्तस्यां:
     split:
       - { form: सन्तर्दन, lemma: संतर्दन, member: true, gloss: "Santardana" }
@@ -2462,6 +3969,15 @@
       - { form: कैकयाः, lemma: कैकय, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "the Kaikeyas" }
 
 '9.24.39':
+  जयसेनोऽजनिष्ट:
+    fix:
+      1: { gloss: "Jayasena, a king" }
+  ह:
+    fix:
+      1: { gloss: "indeed (expletive)" }
+  श्रुतश्रवसमग्रहीत्:
+    fix:
+      2: { gloss: "took (as wife), married" }
   राजाधिदेव्यामावन्त्यौ:
     fix:
       "2": { lemma: आवन्त्य, a: प्रथमा द्विवचन पुंलिङ्ग, gloss: "the two Āvantyas (Vinda and Anuvinda), of Avanti" }
@@ -2472,6 +3988,9 @@
       - { form: राजः, lemma: राज, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "king (चेदिराज 'king of Cedi')" }
 
 '9.24.40':
+  सम्भवः:
+    fix:
+      1: { gloss: "birth, origin" }
   सुतस्तस्याः:
     split:
       - { form: सुतः, lemma: सुत, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "son" }
@@ -2485,6 +4004,15 @@
       - { form: बृहद्बलौ, lemma: बृहद्बल, a: प्रथमा द्विवचन पुंलिङ्ग, gloss: "Bṛhadbala (चित्रकेतुबृहद्बलौ 'Citraketu and Bṛhadbala')" }
 
 '9.24.42':
+  सृञ्जयो:
+    fix:
+      1: { gloss: "Sṛñjaya, a king" }
+  राष्ट्रपाल्यां:
+    fix:
+      1: { gloss: "Rāṣṭrapālī, wife of Sṛñjaya" }
+  श्यामकः:
+    fix:
+      1: { gloss: "Śyāmaka, a king" }
   च:
     split:
       - { form: च, lemma: च, a: अव्यय, gloss: "and" }
@@ -2502,6 +4030,17 @@
       - { form: शूरभूम्याम्, lemma: शूरभूमी, a: सप्तमी एकवचन स्त्रीलिङ्ग, gloss: "on Śūrabhūmī" }
 
 '9.24.43':
+  मिश्रकेश्यामप्सरसि:
+    fix:
+      1: { gloss: "Miśrakeśī" }
+      2: { gloss: "an apsaras" }
+  वृक:
+    split:
+      - { form: वृकः, lemma: वृक, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Vṛka, a son of Śūra" }
+    note: "The visarga is lost before the vowel of आदधे in the saṃhitā."
+  आदधे:
+    fix:
+      1: { gloss: "begot" }
   वृकादीन्वत्सकस्तथा:
     split:
       - { form: वृक, lemma: वृक, member: true, gloss: "Vṛka" }
@@ -2517,6 +4056,16 @@
       - { form: दुर्वाक्ष्याम्, lemma: दुर्वाक्षी, a: सप्तमी एकवचन स्त्रीलिङ्ग, gloss: "on Durvākṣī" }
 
 '9.24.44':
+  सुदामनी:
+    split:
+      - { form: सुदामनी, lemma: सुदामनी, a: प्रथमा एकवचन स्त्रीलिङ्ग, gloss: "Sudāmanī, the wife of Śamīka" }
+    note: "सुदामनी is Śamīka's wife (the verb is understood from आदधे of the preceding verse): Sumitra, Arjunapāla and others were begotten by Śamīka on Sudāmanī."
+  आनकः:
+    fix:
+      1: { gloss: "Ānaka, a son of Vatsaka" }
+  वै:
+    fix:
+      1: { gloss: "indeed" }
   सुमित्रार्जुनपालादीन्समीकात्तु:
     split:
       - { form: सुमित्र, lemma: सुमित्र, member: true, gloss: "Sumitra" }
@@ -2531,6 +4080,24 @@
       - { form: अपि, lemma: अपि, a: अव्यय, gloss: "also" }
 
 '9.24.45':
+  पौरवी:
+    fix:
+      1: { gloss: "Pauravī, a wife of Vasudeva" }
+  रोहिणी:
+    fix:
+      1: { gloss: "Rohiṇī, a wife of Vasudeva" }
+  भद्रा:
+    fix:
+      1: { gloss: "Bhadrā, a wife of Vasudeva" }
+  मदिरा:
+    fix:
+      1: { gloss: "Madirā, a wife of Vasudeva" }
+  रोचना:
+    fix:
+      1: { gloss: "Rocanā, a wife of Vasudeva" }
+  इला:
+    fix:
+      1: { lemma: इला, a: प्रथमा एकवचन स्त्रीलिङ्ग, gloss: "Ilā, a wife of Vasudeva" }
   देवकीप्रमुखाश्चासन्पत्न्य:
     split:
       - { form: देवकी, lemma: देवकी, member: true, gloss: "Devakī" }
@@ -2540,6 +4107,27 @@
       - { form: पत्न्यः, lemma: पत्नी, a: प्रथमा बहुवचन स्त्रीलिङ्ग, gloss: "wives" }
 
 '9.24.46':
+  बलं:
+    fix:
+      1: { a: द्वितीया एकवचन पुंलिङ्ग, gloss: "Bala, a son of Rohiṇī" }
+  गदं:
+    fix:
+      1: { gloss: "Gada, a son of Rohiṇī" }
+  सारणं:
+    fix:
+      1: { gloss: "Sāraṇa, a son of Rohiṇī" }
+  दुर्मदं:
+    fix:
+      1: { gloss: "Durmada, a son of Rohiṇī" }
+  विपुलं:
+    fix:
+      1: { gloss: "Vipula, a son of Rohiṇī" }
+  ध्रुवम्:
+    fix:
+      1: { gloss: "Dhruva, a son of Rohiṇī" }
+  रोहिण्यां:
+    fix:
+      1: { gloss: "Rohiṇī" }
   कृतादीनुदपादयत्:
     split:
       - { form: कृत, lemma: कृत, member: true, gloss: "Kṛta" }
@@ -2547,6 +4135,18 @@
       - { form: उदपादयत्, lemma: उत्पद्, a: लङ् प्रथमपुरुष एकवचन परस्मैपद णिच्, gloss: "begot" }
 
 '9.24.47':
+  सुभद्रो:
+    fix:
+      1: { gloss: "Subhadra, a son of Pauravī" }
+  भद्रबाहुश्च:
+    fix:
+      1: { gloss: "Bhadrabāhu, a son of Pauravī" }
+  दुर्मदो:
+    fix:
+      1: { gloss: "Durmada, a son of Pauravī" }
+  भद्र:
+    fix:
+      1: { gloss: "Bhadra, a son of Pauravī" }
   पौरव्यास्तनया:
     split:
       - { form: पौरव्याः, lemma: पौरवी, a: षष्ठी एकवचन स्त्रीलिङ्ग, gloss: "of Pauravī (Rohiṇī)" }
@@ -2561,6 +4161,15 @@
       - { form: अभवन्, lemma: भू, a: लङ् प्रथमपुरुष बहुवचन परस्मैपद, gloss: "were" }
 
 '9.24.48':
+  कौशल्या:
+    fix:
+      1: { lemma: कौशल्या, a: प्रथमा एकवचन स्त्रीलिङ्ग, gloss: "Kauśalyā, a wife of Vasudeva" }
+  केशिनं:
+    fix:
+      1: { gloss: "Keśin, a son of Kauśalyā" }
+  त्वेकमसूत:
+    fix:
+      3: { gloss: "bore" }
   नन्दोपनन्दकृतक:
     split:
       - { form: नन्द, lemma: नन्द, member: true, gloss: "Nanda" }
@@ -2577,6 +4186,10 @@
       - { form: आत्मजाः, lemma: आत्मज, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "sons" }
 
 '9.24.49':
+  जाता:
+    split:
+      - { form: जाताः, lemma: जन्, a: प्रथमा बहुवचन पुंलिङ्ग क्त, gloss: "born" }
+    note: "The visarga is lost before the voiced हस्त- in the saṃhitā."
   रोचनायामतो:
     split:
       - { form: रोचनायाम्, lemma: रोचना, a: सप्तमी एकवचन स्त्रीलिङ्ग, gloss: "on Rocanā" }
@@ -2615,6 +4228,9 @@
       - { form: आदयः, lemma: आदि, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "and others" }
 
 '9.24.51':
+  दश:
+    fix:
+      1: { lemma: दशन्, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "ten" }
   राजन्यकल्पवर्षाद्या:
     split:
       - { form: राजन्य, lemma: राजन्य, member: true, gloss: "Rājanya" }
@@ -2637,6 +4253,19 @@
       - { form: सुताः, lemma: सुत, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "sons" }
 
 '9.24.52':
+  देवरक्षितया:
+    fix:
+      1: { gloss: "Devarakṣitā, a wife of Vasudeva" }
+  लब्धा:
+    split:
+      - { form: लब्धाः, lemma: लभ्, a: प्रथमा बहुवचन पुंलिङ्ग क्त, gloss: "obtained, begotten" }
+    note: "The visarga is lost before the voiced नव in the saṃhitā."
+  नव:
+    fix:
+      1: { lemma: नवन्, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "nine" }
+  सहदेवया:
+    fix:
+      1: { gloss: "Sahadevā, a wife of Vasudeva" }
   गदादयः:
     split:
       - { form: गद, lemma: गद, member: true, gloss: "Gada" }
@@ -2648,6 +4277,16 @@
       - { form: आदधे, lemma: आधा, a: लिट् प्रथमपुरुष एकवचन आत्मनेपद, gloss: "begot" }
 
 '9.24.53':
+  साक्षाद्धर्मो:
+    fix:
+      1: { gloss: "in person, visibly" }
+      2: { gloss: "Dharma, the god" }
+  वसूनिव:
+    fix:
+      1: { gloss: "the Vasus" }
+  देवक्यामष्ट:
+    fix:
+      2: { a: द्वितीया बहुवचन पुंलिङ्ग, gloss: "eight" }
   प्रवरश्रुतमुख्यांश्च:
     split:
       - { form: प्रवर, lemma: प्रवर, member: true, gloss: "Pravara" }
@@ -2660,6 +4299,21 @@
       - { form: अजीजनत्, lemma: जन्, a: लुङ् प्रथमपुरुष एकवचन परस्मैपद णिच्, gloss: "begot" }
 
 '9.24.54':
+  कीर्तिमन्तं:
+    fix:
+      1: { gloss: "Kīrtimat, a son of Devakī" }
+  सुषेणं:
+    fix:
+      1: { gloss: "Suṣeṇa, a son of Devakī" }
+  ऋजुं:
+    fix:
+      1: { gloss: "Ṛju, a son of Devakī" }
+  सम्मर्दनं:
+    fix:
+      1: { gloss: "Sammardana, a son of Devakī" }
+  भद्रं:
+    fix:
+      1: { gloss: "Bhadra, a son of Devakī" }
   भद्रसेनमुदारधीः:
     split:
       - { form: भद्रसेनम्, lemma: भद्रसेन, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "Bhadrasena" }
@@ -2672,6 +4326,15 @@
       - { form: ईश्वरम्, lemma: ईश्वर, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "lord (अहीश्वर 'lord of serpents', Śeṣa)" }
 
 '9.24.56':
+  क्षयो:
+    fix:
+      1: { lemma: क्षय, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "decline, decay" }
+  वृद्धिश्च:
+    fix:
+      1: { gloss: "increase, growth" }
+  आत्मानं:
+    fix:
+      1: { gloss: "himself" }
   भगवानीश:
     split:
       - { form: भगवान्, lemma: भगवत्, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "the Lord" }
@@ -2681,6 +4344,15 @@
       "1": { lemma: सृज्, a: लट् प्रथमपुरुष एकवचन आत्मनेपद, gloss: "creates, brings forth" }
 
 '9.24.57':
+  जन्मनो:
+    fix:
+      1: { a: षष्ठी एकवचन नपुंसकलिङ्ग }
+  कर्मणो:
+    fix:
+      1: { a: षष्ठी एकवचन नपुंसकलिङ्ग }
+  द्रष्टुरात्मनः:
+    fix:
+      1: { a: षष्ठी एकवचन पुंलिङ्ग, gloss: "of the seer" }
   आत्ममायां:
     split:
       - { form: आत्म, lemma: आत्मन्, member: true, gloss: "own" }
@@ -2691,6 +4363,13 @@
       - { form: ईशस्य, lemma: ईश, a: षष्ठी एकवचन पुंलिङ्ग, gloss: "of the Lord" }
 
 '9.24.58':
+  पुंसः:
+    fix:
+      1: { a: षष्ठी एकवचन पुंलिङ्ग, gloss: "of the Person, of the Lord" }
+  चेष्यते:
+    split:
+      - { form: च, lemma: च, a: अव्यय, gloss: "and" }
+      - { form: इष्यते, lemma: इष्, a: लट् प्रथमपुरुष एकवचन आत्मनेपद कर्मणि, gloss: "is intended, is meant" }
   यन्मायाचेष्टितं:
     split:
       - { form: यत्, lemma: यद्, member: true, gloss: "whose" }
@@ -2710,6 +4389,12 @@
       - { form: लाभाय, lemma: लाभ, a: चतुर्थी एकवचन पुंलिङ्ग, gloss: "for the gaining (आत्मलाभ 'attainment of the Self')" }
 
 '9.24.59':
+  भुव:
+    fix:
+      1: { lemma: भू, a: षष्ठी एकवचन स्त्रीलिङ्ग, gloss: "of the Earth" }
+  आक्रम्यमाणाया:
+    split:
+      - { form: आक्रम्यमाणायाः, lemma: आक्रम्, a: षष्ठी एकवचन स्त्रीलिङ्ग शानच् कर्मणि, gloss: "being trampled, oppressed" }
   पतिभिरसुरैर्नृपलाञ्छनैः:
     split:
       - { form: पतिभिः, lemma: पति, a: तृतीया बहुवचन पुंलिङ्ग, gloss: "by the lords" }
@@ -2732,6 +4417,9 @@
       - { form: चक्रे, lemma: कृ, a: लिट् प्रथमपुरुष एकवचन आत्मनेपद, gloss: "performed" }
 
 '9.24.61':
+  सुपुण्यं:
+    fix:
+      1: { a: द्वितीया एकवचन नपुंसकलिङ्ग }
   दुःखशोकतमोनुदम्:
     split:
       - { form: दुःख, lemma: दुःख, member: true, gloss: "sorrow" }
@@ -2740,6 +4428,12 @@
       - { form: नुदम्, lemma: नुद, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "dispelling (दुःखशोकतमोनुद 'dispelling the darkness of sorrow and grief')" }
 
 '9.24.62':
+  सकृत्:
+    fix:
+      1: { gloss: "once" }
+  धुनुते:
+    fix:
+      1: { gloss: "shakes off" }
   यस्मिन्सत्कर्णपीयुषे:
     split:
       - { form: यस्मिन्, lemma: यद्, a: सप्तमी एकवचन नपुंसकलिङ्ग, gloss: "in which" }
@@ -2785,6 +4479,9 @@
       - { form: पाण्डुभिः, lemma: पाण्डु, a: तृतीया बहुवचन पुंलिङ्ग, gloss: "by the Pāṇḍavas" }
 
 '9.24.64':
+  मूर्त्या:
+    fix:
+      1: { gloss: "form, figure" }
   स्निग्धस्मितेक्षितोदारैर्वाक्यैर्विक्रमलीलया:
     split:
       - { form: स्निग्ध, lemma: स्निग्ध, member: true, gloss: "tender" }
@@ -2804,6 +4501,18 @@
       - { form: रम्यया, lemma: रम्य, a: तृतीया एकवचन स्त्रीलिङ्ग, gloss: "lovely" }
 
 '9.24.65':
+  पिबन्त्यो:
+    fix:
+      1: { lemma: पा, a: प्रथमा बहुवचन स्त्रीलिङ्ग शतृ, gloss: "drinking (in)" }
+  मुदिताः:
+    fix:
+      1: { lemma: मुद्, a: प्रथमा बहुवचन पुंलिङ्ग क्त, gloss: "delighted" }
+  कुपिता:
+    fix:
+      1: { gloss: "angered" }
+  निमेश्च:
+    fix:
+      1: { gloss: "of Nimi (the king)" }
   यस्याननं:
     fix:
       "2": { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "face" }
@@ -2833,6 +4542,21 @@
       "2": { lemma: दृश्, gloss: "with the eyes" }
 
 '9.24.66':
+  हत्वा:
+    fix:
+      1: { lemma: हन्, a: अव्यय क्त्वा, gloss: "having slain" }
+  उत्पाद्य:
+    fix:
+      1: { lemma: उत्पद्, a: अव्यय ल्यप् णिच्, gloss: "having begotten" }
+  पुरुषः:
+    fix:
+      1: { gloss: "the Supreme Person" }
+  क्रतुभिः:
+    fix:
+      1: { gloss: "by sacrifices" }
+  समीजे:
+    fix:
+      1: { gloss: "sacrificed (to himself)" }
   पितृगृहाद्व्रजमेधितार्थो:
     split:
       - { form: पितृ, lemma: पितृ, member: true, gloss: "father" }
@@ -2861,6 +4585,18 @@
       - { form: जनेषु, lemma: जन, a: सप्तमी बहुवचन पुंलिङ्ग, gloss: "among the people" }
 
 '9.24.67':
+  वै:
+    fix:
+      1: { gloss: "indeed" }
+  दृष्ट्या:
+    split:
+      - { form: दृष्ट्या, lemma: दृष्टि, a: तृतीया एकवचन स्त्रीलिङ्ग, gloss: "by (his) glance" }
+  विजये:
+    fix:
+      1: { lemma: विजय, a: सप्तमी एकवचन पुंलिङ्ग, gloss: "in Vijaya (Arjuna)" }
+  परं:
+    fix:
+      1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "the supreme (teaching)" }
   गुरुभरं:
     split:
       - { form: गुरु, lemma: गुरु, member: true, gloss: "heavy" }
@@ -2896,6 +4632,13 @@
       - { form: उवाच, lemma: वच्, a: लिट् प्रथमपुरुष एकवचन परस्मैपद, gloss: "said" }
 
 '10.1.1':
+  परमाद्भुतम्:
+    split:
+      - { form: परम, lemma: परम, member: true, gloss: "supremely" }
+      - { form: अद्भुतम्, lemma: अद्भुत, a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "wonderful (परमाद्भुत 'most wonderful')" }
+  चरितं:
+    fix:
+      1: { gloss: "story of the deeds" }
   कथितो:
     fix:
       "1": { gloss: "told, narrated" }
@@ -2909,6 +4652,18 @@
       - { form: सूर्ययोः, lemma: सूर्य, a: षष्ठी द्विवचन पुंलिङ्ग, gloss: "of the Sun (सोमसूर्ययोः 'of the Moon and the Sun', i.e. the two dynasties)" }
 
 '10.1.2':
+  नितरां:
+    fix:
+      1: { gloss: "greatly, exceedingly" }
+  विष्णोर्वीर्याणि:
+    fix:
+      2: { gloss: "heroic deeds" }
+  शंस:
+    split:
+      - { form: शंस, lemma: शंस्, a: लोट् मध्यमपुरुष एकवचन परस्मैपद, gloss: "relate, tell" }
+  नः:
+    split:
+      - { form: नः, lemma: अस्मद्, a: चतुर्थी बहुवचन, gloss: "to us" }
   मुनिसत्तम:
     split:
       - { form: मुनि, lemma: मुनि, member: true, gloss: "sage" }
@@ -2920,6 +4675,15 @@
       - { form: अवतीर्णस्य, lemma: अवतॄ, a: षष्ठी एकवचन पुंलिङ्ग क्त, gloss: "who descended" }
 
 '10.1.3':
+  नो:
+    split:
+      - { form: नः, lemma: अस्मद्, a: चतुर्थी बहुवचन, gloss: "to us" }
+  भगवान्भूतभावनः:
+    fix:
+      2: { gloss: "creator of beings" }
+  विस्तरात्:
+    fix:
+      1: { gloss: "in detail" }
   अवतीर्य:
     split:
       - { form: अवतीर्य, lemma: अवतॄ, a: अव्यय ल्यप्, gloss: "having descended" }
@@ -2929,6 +4693,12 @@
       - { form: यानि, lemma: यद्, a: द्वितीया बहुवचन नपुंसकलिङ्ग, gloss: "which (deeds)" }
 
 '10.1.4':
+  विना:
+    fix:
+      1: { lemma: विना, a: अव्यय, gloss: "without, except" }
+  पशुघ्नात्:
+    fix:
+      1: { gloss: "a slaughterer of beasts, a butcher" }
   निवृत्ततर्षैरुपगीयमानाद्भवौषधाच्छ्रोत्रमनोऽभिरामात्:
     split:
       - { form: निवृत्त, lemma: निवृत्, member: true, gloss: "ceased, quit" }
@@ -2950,6 +4720,12 @@
       - { form: विरज्येत, lemma: विरञ्ज्, a: विधिलिङ् प्रथमपुरुष एकवचन आत्मनेपद, gloss: "would turn away, lose taste" }
 
 '10.1.5':
+  मे:
+    fix:
+      1: { a: षष्ठी एकवचन, gloss: "my" }
+  स्म:
+    fix:
+      1: { gloss: "(particle marking past time)" }
   समरेऽमरञ्जयैर्देवव्रताद्यातिरथैस्तिमिङ्गिलैः:
     split:
       - { form: समरे, lemma: समर, a: सप्तमी एकवचन पुंलिङ्ग, gloss: "in battle" }
@@ -2978,6 +4754,15 @@
       - { form: प्लवाः, lemma: प्लव, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "boat (यत्प्लव 'having Him as the boat')" }
 
 '10.1.6':
+  जुगोप:
+    fix:
+      1: { gloss: "protected" }
+  मे:
+    fix:
+      1: { a: षष्ठी एकवचन, gloss: "my" }
+  शरणं:
+    fix:
+      1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "refuge" }
   द्रौण्यस्त्रविप्लुष्टमिदं:
     split:
       - { form: द्रौणि, lemma: द्रौणि, member: true, gloss: "Droṇa's son (Aśvatthāman)" }
@@ -3002,6 +4787,12 @@
       - { form: च, lemma: च, a: अव्यय, gloss: "and" }
 
 '10.1.7':
+  वीर्याणि:
+    fix:
+      1: { gloss: "heroic deeds" }
+  विद्वन्:
+    fix:
+      1: { lemma: विद्वस्, a: सम्बोधन एकवचन पुंलिङ्ग, gloss: "O learned one" }
   तस्याखिलदेहभाजामन्तर्बहिः:
     split:
       - { form: तस्य, lemma: तद्, a: षष्ठी एकवचन पुंलिङ्ग, gloss: "his" }
@@ -3026,6 +4817,15 @@
       - { form: मनुष्यस्य, lemma: मनुष्य, a: षष्ठी एकवचन पुंलिङ्ग, gloss: "of the man (मायामनुष्य 'who has taken a human form through māyā')" }
 
 '10.1.8':
+  रोहिण्यास्तनयः:
+    fix:
+      1: { gloss: "of Rohiṇī" }
+  कुतो:
+    fix:
+      1: { gloss: "how, from where?" }
+  विना:
+    fix:
+      1: { lemma: विना, a: अव्यय, gloss: "without" }
   सङ्कर्षणस्त्वया:
     split:
       - { form: सङ्कर्षणः, lemma: संकर्षण, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Saṅkarṣaṇa (Balarāma)" }
@@ -3040,6 +4840,12 @@
       - { form: अन्तरम्, lemma: अन्तर, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "another (देहान्तर 'another body')" }
 
 '10.1.9':
+  वासं:
+    fix:
+      1: { gloss: "dwelling, residence" }
+  क्व:
+    fix:
+      1: { gloss: "where?" }
   भगवान्पितुर्गेहाद्व्रजं:
     split:
       - { form: भगवान्, lemma: भगवत्, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "the Lord" }
@@ -3052,16 +4858,30 @@
       - { form: सात्वताम्, lemma: सात्वत, a: षष्ठी बहुवचन पुंलिङ्ग, gloss: "of the Sātvatas" }
 
 '10.1.10':
+  वसन्किमकरोन्मधुपुर्यां:
+    fix:
+      1: { gloss: "dwelling" }
+  चावधीत्कंसं:
+    fix:
+      2: { lemma: हन्, a: लुङ् प्रथमपुरुष एकवचन परस्मैपद, gloss: "killed" }
   मातुरद्धातदर्हणम्:
     split:
       - { form: मातुः, lemma: मातृ, a: षष्ठी एकवचन स्त्रीलिङ्ग, gloss: "of his mother (Kaṁsa's mother's brother, i.e. of Devakī)" }
       - { form: अद्धा, lemma: अद्धा, a: अव्यय, gloss: "indeed" }
-      - { form: अ, lemma: अ, member: true, gloss: "not" }
-      - { form: तत्, lemma: तद्, member: true, gloss: "that" }
-      - { form: अर्हणम्, lemma: अर्हण, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "deserving (अतदर्हण 'undeserving of that')" }
+      - { form: अतदर्हणम्, lemma: अतदर्हण, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "undeserving of that" }
     note: "मातुः read with the following line's context; the split follows the word division of मातुः अद्धा अतदर्हणम्, with अतदर्हणम् qualifying कंसम्."
 
 '10.1.11':
+  देहं:
+    fix:
+      1: { a: द्वितीया एकवचन नपुंसकलिङ्ग }
+  वर्षाणि:
+    fix:
+      1: { lemma: वर्ष, a: द्वितीया बहुवचन नपुंसकलिङ्ग, gloss: "years" }
+  सहावात्सीत्पत्न्यः:
+    fix:
+      1: { gloss: "together with" }
+      2: { gloss: "lived" }
   मानुषमाश्रित्य:
     split:
       - { form: मानुषम्, lemma: मानुष, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "human" }
@@ -3077,6 +4897,9 @@
       - { form: प्रभोः, lemma: प्रभु, a: षष्ठी एकवचन पुंलिङ्ग, gloss: "of the Lord" }
 
 '10.1.12':
+  विस्तृतम्:
+    fix:
+      1: { gloss: "in full, at length" }
   कृष्णविचेष्टितम्:
     split:
       - { form: कृष्ण, lemma: कृष्ण, member: true, gloss: "Kṛṣṇa" }
@@ -3086,6 +4909,12 @@
       - { form: श्रद्दधानाय, lemma: श्रद्धा, a: चतुर्थी एकवचन पुंलिङ्ग शानच्, gloss: "to one who has faith" }
 
 '10.1.13':
+  पिबन्तं:
+    fix:
+      1: { lemma: पा, a: द्वितीया एकवचन पुंलिङ्ग शतृ, gloss: "drinking" }
+  च्युतं:
+    fix:
+      1: { gloss: "dripped, flowed" }
   नैषातिदुःसहा:
     split:
       - { form: न, lemma: न, a: अव्यय, gloss: "not" }
@@ -3114,6 +4943,18 @@
       - { form: अमृतम्, lemma: अमृत, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "nectar (हरिकथामृत 'the nectar of Hari's tales')" }
 
 '10.1.14':
+  निशम्य:
+    fix:
+      1: { gloss: "having heard" }
+  भृगुनन्दन:
+    fix:
+      1: { gloss: "O descendant of Bhṛgu (Śaunaka)" }
+  वैयासकिः:
+    fix:
+      1: { gloss: "son of Vyāsa (Śuka)" }
+  प्रत्यर्च्य:
+    split:
+      - { form: प्रत्यर्च्य, lemma: प्रत्यर्च्, a: अव्यय ल्यप्, gloss: "having honoured, having welcomed" }
   कृष्णचरितं:
     split:
       - { form: कृष्ण, lemma: कृष्ण, member: true, gloss: "Kṛṣṇa" }
@@ -3129,6 +4970,9 @@
       - { form: प्रधानः, lemma: प्रधान, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "chief (भागवतप्रधान 'foremost of the Bhāgavatas')" }
 
 '10.1.15':
+  ते:
+    fix:
+      1: { lemma: युष्मद्, a: षष्ठी एकवचन, gloss: "your" }
   सम्यग्व्यवसिता:
     split:
       - { form: सम्यक्, lemma: सम्यक्, a: अव्यय, gloss: "rightly" }
@@ -3150,6 +4994,12 @@
       - { form: नैष्ठिकी, lemma: नैष्ठिक, a: प्रथमा एकवचन स्त्रीलिङ्ग, gloss: "steadfast, unwavering" }
 
 '10.1.16':
+  पुरुषांस्त्रीन्पुनाति:
+    fix:
+      1: { gloss: "persons" }
+  प्रच्छकं:
+    fix:
+      1: { gloss: "the questioner" }
   वासुदेवकथाप्रश्नः:
     split:
       - { form: वासुदेव, lemma: वासुदेव, member: true, gloss: "Vāsudeva" }
@@ -3163,6 +5013,21 @@
       - { form: सलिलम्, lemma: सलिल, a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "water (तत्पादसलिल 'the water that touched His feet', the Gaṅgā)" }
 
 '10.1.18':
+  खिन्ना:
+    fix:
+      1: { gloss: "distressed" }
+  क्रन्दन्ती:
+    fix:
+      1: { gloss: "crying out, lamenting" }
+  करुणं:
+    fix:
+      1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "piteously" }
+  विभोः:
+    fix:
+      1: { lemma: विभु, a: षष्ठी एकवचन पुंलिङ्ग, gloss: "of the lord (Brahmā)" }
+  व्यसनं:
+    fix:
+      1: { gloss: "distress, misfortune" }
   गौर्भूत्वाश्रुमुखी:
     split:
       - { form: गौः, lemma: गो, a: प्रथमा एकवचन स्त्रीलिङ्ग, gloss: "cow" }
@@ -3178,6 +5043,12 @@
       - { form: समवोचत, lemma: संवच्, a: लुङ् प्रथमपुरुष एकवचन आत्मनेपद, gloss: "told" }
 
 '10.1.19':
+  सह:
+    fix:
+      1: { gloss: "together with" }
+  सह#2:
+    fix:
+      1: { gloss: "together with" }
   ब्रह्मा:
     split:
       - { form: ब्रह्मा, lemma: ब्रह्मन्, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Brahmā" }
@@ -3198,6 +5069,30 @@
       - { form: निधेः, lemma: निधि, a: षष्ठी एकवचन पुंलिङ्ग, gloss: "of the ocean (क्षीरपयोनिधि 'the ocean of milk')" }
 
 '10.1.21':
+  समाधौ:
+    fix:
+      1: { lemma: समाधि, a: सप्तमी एकवचन पुंलिङ्ग, gloss: "in trance, in meditation" }
+  समीरितां:
+    fix:
+      1: { gloss: "uttered" }
+  निशम्य:
+    fix:
+      1: { gloss: "having heard" }
+  ह:
+    fix:
+      1: { gloss: "indeed (expletive)" }
+  गां:
+    fix:
+      1: { a: द्वितीया एकवचन स्त्रीलिङ्ग, gloss: "voice, speech" }
+  पौरुषीं:
+    fix:
+      1: { gloss: "of the Person (Puruṣa)" }
+  पुनर्विधीयतामाशु:
+    fix:
+      2: { gloss: "let it be carried out" }
+  मा:
+    fix:
+      1: { lemma: मा, a: अव्यय, gloss: "not (prohibitive)" }
   वेधास्त्रिदशानुवाच:
     split:
       - { form: वेधाः, lemma: वेधस्, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Brahmā, the creator" }
@@ -3209,6 +5104,14 @@
       - { form: अमराः, lemma: अमर, a: सम्बोधन बहुवचन पुंलिङ्ग, gloss: "O immortals" }
 
 '10.1.22':
+  पुंसावधृतो:
+    fix:
+      2: { gloss: "ascertained, determined" }
+  यावदुर्व्या:
+    split:
+      - { form: यावत्, lemma: यावत्, a: अव्यय, gloss: "as long as" }
+      - { form: उर्व्याः, lemma: उर्वी, a: षष्ठी एकवचन स्त्रीलिङ्ग, gloss: "of the Earth" }
+    note: "The visarga of उर्व्याः is lost before the voiced भरम् in the saṃhitā."
   धराज्वरो:
     split:
       - { form: धरा, lemma: धरा, member: true, gloss: "earth" }
@@ -3242,6 +5145,18 @@
       - { form: भूभुजाम्, lemma: भूभुज्, a: षष्ठी बहुवचन पुंलिङ्ग, gloss: "of kings" }
 
 '10.1.31':
+  पारिबर्हं:
+    fix:
+      1: { gloss: "dowry, wedding gift" }
+  गजानां:
+    fix:
+      1: { gloss: "of elephants" }
+  अश्वानामयुतं:
+    fix:
+      2: { lemma: अयुत, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "ten thousand" }
+  सार्धं:
+    fix:
+      1: { lemma: सार्धम्, a: अव्यय, gloss: "together with, in addition" }
   चतुःशतं:
     split:
       - { form: चतुः, lemma: चतुर्, member: true, gloss: "four" }
@@ -3253,6 +5168,21 @@
       - { form: शतम्, lemma: शत, a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "hundred (त्रिषट्शत 'three times six hundred', eighteen hundred)" }
 
 '10.1.32':
+  सुकुमारीणां:
+    fix:
+      1: { gloss: "tender, delicate" }
+  द्वे:
+    fix:
+      1: { a: द्वितीया द्विवचन नपुंसकलिङ्ग, gloss: "two" }
+  शते:
+    fix:
+      1: { a: द्वितीया द्विवचन नपुंसकलिङ्ग, gloss: "hundred" }
+  देवकः:
+    fix:
+      1: { gloss: "Devaka, king of the Bhojas" }
+  प्रादाद्याने:
+    fix:
+      2: { gloss: "in (her) carriage, for the journey" }
   समलङ्कृते:
     split:
       - { form: समलङ्कृते, lemma: समलंकृ, a: प्रथमा द्विवचन नपुंसकलिङ्ग क्त, gloss: "well adorned" }
@@ -3262,6 +5192,12 @@
       - { form: वत्सलः, lemma: वत्सल, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "affectionate (दुहितृवत्सल 'fond of his daughter')" }
 
 '10.1.33':
+  नेदुर्दुन्दुभयः:
+    fix:
+      1: { gloss: "sounded" }
+  समम्:
+    fix:
+      1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "together, at the same time" }
   शङ्खतूर्यमृदङ्गाश्च:
     split:
       - { form: शङ्ख, lemma: शङ्ख, member: true, gloss: "conch" }
@@ -3281,6 +5217,15 @@
       - { form: वध्वोः, lemma: वधू, a: षष्ठी द्विवचन स्त्रीलिङ्ग, gloss: "of the bride (वरवध्वोः 'of the bride and groom')" }
 
 '10.1.35':
+  खलः:
+    fix:
+      1: { gloss: "wicked, a villain" }
+  पापो:
+    fix:
+      1: { gloss: "sinful" }
+  भोजानां:
+    fix:
+      1: { lemma: भोज, a: षष्ठी बहुवचन पुंलिङ्ग, gloss: "of the Bhojas" }
   कुलपांसनः:
     split:
       - { form: कुल, lemma: कुल, member: true, gloss: "family" }
@@ -3297,6 +5242,18 @@
       - { form: वसुदेवः, lemma: वसुदेव, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Vasudeva" }
 
 '10.1.38':
+  सह:
+    fix:
+      1: { gloss: "together with" }
+  अद्य:
+    fix:
+      1: { gloss: "today" }
+  मृत्युर्वै:
+    fix:
+      2: { gloss: "indeed" }
+  ध्रुवः:
+    fix:
+      1: { gloss: "certain, sure" }
   वाब्दशतान्ते:
     split:
       - { form: वा, lemma: वा, a: अव्यय, gloss: "or" }
@@ -3305,6 +5262,27 @@
       - { form: अन्ते, lemma: अन्त, a: सप्तमी एकवचन पुंलिङ्ग, gloss: "at the end" }
 
 '10.1.39':
+  पञ्चत्वमापन्ने:
+    fix:
+      1: { gloss: "dissolution into the five elements, death" }
+      2: { gloss: "having reached" }
+  देही:
+    fix:
+      1: { lemma: देहिन्, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "the embodied one, the soul" }
+  कर्मानुगोऽवशः:
+    split:
+      - { form: कर्म, lemma: कर्मन्, member: true, gloss: "action, karma" }
+      - { form: अनुगः, lemma: अनुग, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "following (कर्मानुग 'following his karma')" }
+      - { form: अवशः, lemma: अवश, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "helpless" }
+  प्राक्तनं:
+    fix:
+      1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "former, previous" }
+  त्यजते:
+    fix:
+      1: { a: लट् प्रथमपुरुष एकवचन आत्मनेपद, gloss: "casts off" }
+  वपुः:
+    fix:
+      1: { lemma: वपुस्, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "body" }
   देहान्तरमनुप्राप्य:
     split:
       - { form: देह, lemma: देह, member: true, gloss: "body" }
@@ -3312,6 +5290,9 @@
       - { form: अनुप्राप्य, lemma: अनुप्राप्, a: अव्यय ल्यप्, gloss: "having attained" }
 
 '10.1.40':
+  देही:
+    fix:
+      1: { lemma: देहिन्, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "the embodied one" }
   तृणजलौकैवं:
     split:
       - { form: तृण, lemma: तृण, member: true, gloss: "blade of grass" }
@@ -3319,6 +5300,15 @@
       - { form: एवम्, lemma: एवम्, a: अव्यय, gloss: "so" }
 
 '10.1.41':
+  देहमीदृशं:
+    fix:
+      2: { gloss: "such, of this kind" }
+  ह्यपस्मृतिः:
+    fix:
+      2: { lemma: अपस्मृति, a: प्रथमा एकवचन स्त्रीलिङ्ग, gloss: "forgetfulness, loss of memory" }
+  पश्यति:
+    fix:
+      1: { gloss: "sees" }
   मनोरथेनाभिनिविष्टचेतनः:
     split:
       - { form: मनोरथेन, lemma: मनोरथ, a: तृतीया एकवचन पुंलिङ्ग, gloss: "by desire, by fancy" }
@@ -3331,6 +5321,24 @@
       - { form: प्रपद्यते, lemma: प्रपद्, a: लट् प्रथमपुरुष एकवचन आत्मनेपद, gloss: "enters into, attains" }
 
 '10.1.42':
+  यतो:
+    fix:
+      1: { lemma: यतस्, a: अव्यय, gloss: "whither, from where" }
+  यतो#2:
+    fix:
+      1: { lemma: यतस्, a: अव्यय, gloss: "whither, from where" }
+  धावति:
+    fix:
+      1: { lemma: धाव्, gloss: "runs" }
+  मनो:
+    fix:
+      1: { a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "the mind" }
+  प्रपद्यमानः:
+    fix:
+      1: { gloss: "entering into, taking on" }
+  सह:
+    fix:
+      1: { lemma: सह, a: अव्यय, gloss: "together with" }
   दैवचोदितं:
     split:
       - { form: दैव, lemma: दैव, member: true, gloss: "fate" }
@@ -3388,6 +5396,12 @@
       - { form: विमुह्यति, lemma: विमुह्, a: लट् प्रथमपुरुष एकवचन परस्मैपद, gloss: "is bewildered" }
 
 '10.1.44':
+  परतो:
+    fix:
+      1: { lemma: परतस्, a: अव्यय, gloss: "from others, from another quarter" }
+  आत्मनः:
+    fix:
+      1: { gloss: "of oneself" }
   कस्यचिद्द्रोहमाचरेत्स:
     split:
       - { form: कस्यचित्, lemma: किम्, a: षष्ठी एकवचन पुंलिङ्ग, gloss: "to anyone" }
@@ -3402,6 +5416,13 @@
       - { form: वै, lemma: वै, a: अव्यय, gloss: "indeed" }
 
 '10.1.45':
+  पुत्रिकोपमा:
+    split:
+      - { form: पुत्रिका, lemma: पुत्रिका, member: true, gloss: "little daughter" }
+      - { form: उपमा, lemma: उपमा, a: प्रथमा एकवचन स्त्रीलिङ्ग, gloss: "like (पुत्रिकोपमा 'like a little daughter')" }
+  हन्तुं:
+    split:
+      - { form: हन्तुम्, lemma: हन्, a: अव्यय तुमुन्, gloss: "to kill" }
   तवानुजा:
     split:
       - { form: तव, lemma: युष्मद्, a: षष्ठी एकवचन, gloss: "your" }
@@ -3433,6 +5454,12 @@
     note: "यावत् with the compound बुद्धिबलोदयम्, 'as far as the strength of one's intelligence arises', used adverbially."
 
 '10.1.49':
+  प्रदाय:
+    split:
+      - { form: प्रदाय, lemma: प्रदा, a: अव्यय ल्यप्, gloss: "having given over" }
+  सुता:
+    split:
+      - { form: सुताः, lemma: सुत, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "sons" }
   पुत्रान्मोचये:
     split:
       - { form: पुत्रान्, lemma: पुत्र, a: द्वितीया बहुवचन पुंलिङ्ग, gloss: "sons" }
@@ -3446,6 +5473,9 @@
       - { form: चेत्, lemma: चेत्, a: अव्यय, gloss: "if" }
 
 '10.1.51':
+  निमित्तमस्ति:
+    fix:
+      1: { gloss: "cause" }
   दारुवियोगयोगयोरदृष्टतोऽन्यन्न:
     split:
       - { form: दारु, lemma: दारु, member: true, gloss: "wood" }
@@ -3465,6 +5495,15 @@
       - { form: हेतुः, lemma: हेतु, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "cause (the cause of the union and separation of the body)" }
 
 '10.1.52':
+  विमृश्य:
+    fix:
+      1: { gloss: "having considered" }
+  पापं:
+    fix:
+      1: { gloss: "wicked, sinful" }
+  वै:
+    fix:
+      1: { gloss: "indeed" }
   यावदात्मनिदर्शनम्:
     split:
       - { form: यावत्, lemma: यावत्, a: अव्यय, gloss: "as far as" }
@@ -3481,6 +5520,12 @@
       - { form: पुरःसरम्, lemma: पुरःसर, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "preceded by (बहुमानपुरःसरम् 'with great respect')" }
 
 '10.1.53':
+  नृशंसं:
+    fix:
+      1: { gloss: "cruel" }
+  दूयमानेन:
+    fix:
+      1: { lemma: दू, gloss: "being tormented, distressed" }
   प्रसन्नवदनाम्भोजो:
     split:
       - { form: प्रसन्न, lemma: प्रसद्, member: true, gloss: "bright" }
@@ -3499,6 +5544,12 @@
       - { form: वसुदेवः, lemma: वसुदेव, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Vasudeva" }
 
 '10.1.56':
+  पुत्रान्प्रसुषुवे:
+    fix:
+      2: { gloss: "bore, gave birth to" }
+  चैवानुवत्सरम्:
+    fix:
+      3: { a: अव्यय, gloss: "year after year" }
   उपावृत्ते:
     split:
       - { form: उपावृत्ते, lemma: उपावृत्, a: सप्तमी एकवचन पुंलिङ्ग क्त, gloss: "having come round" }
@@ -3526,6 +5577,15 @@
       - { form: विह्वलः, lemma: विह्वल, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "agitated" }
 
 '10.1.58':
+  दुःसहं:
+    fix:
+      1: { gloss: "hard to bear" }
+  विदुषां:
+    fix:
+      1: { lemma: विद्वस्, a: षष्ठी बहुवचन पुंलिङ्ग, gloss: "of the learned" }
+  कदर्याणां:
+    fix:
+      1: { gloss: "of the miserly" }
   किमपेक्षितम्:
     split:
       - { form: किम्, lemma: किम्, a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "what" }
@@ -3543,6 +5603,12 @@
       - { form: आत्मनाम्, lemma: आत्मन्, a: षष्ठी बहुवचन पुंलिङ्ग, gloss: "of those whose self is steady" }
 
 '10.1.59':
+  तच्छौरेः:
+    fix:
+      1: { a: द्वितीया एकवचन नपुंसकलिङ्ग }
+  सत्ये:
+    fix:
+      1: { lemma: सत्य, a: सप्तमी एकवचन नपुंसकलिङ्ग, gloss: "in truth" }
   कंसस्तुष्टमना:
     split:
       - { form: कंसः, lemma: कंस, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Kaṁsa" }
@@ -3556,6 +5622,15 @@
       - { form: अब्रवीत्, lemma: ब्रू, a: लङ् प्रथमपुरुष एकवचन परस्मैपद, gloss: "said" }
 
 '10.1.60':
+  प्रतियातु:
+    fix:
+      1: { gloss: "let him go back" }
+  विहितः:
+    fix:
+      1: { gloss: "ordained, fixed" }
+  किल:
+    fix:
+      1: { gloss: "indeed, so they say" }
   ह्यस्मादस्ति:
     split:
       - { form: हि, lemma: हि, a: अव्यय, gloss: "for" }
@@ -3570,6 +5645,12 @@
       - { form: मे, lemma: अस्मद्, a: चतुर्थी एकवचन, gloss: "for me" }
 
 '10.1.61':
+  सुतमादाय:
+    fix:
+      2: { gloss: "having taken" }
+  ययावानकदुन्दुभिः:
+    fix:
+      1: { gloss: "went" }
   तद्वाक्यमसतोऽविजितात्मनः:
     split:
       - { form: तत्, lemma: तद्, member: true, gloss: "his" }
@@ -3583,6 +5664,12 @@
       - { form: अभ्यनन्दत, lemma: अभिनन्द्, a: लङ् प्रथमपुरुष एकवचन आत्मनेपद, gloss: "welcomed, trusted" }
 
 '10.1.62':
+  गोपा:
+    fix:
+      1: { lemma: गोप, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "cowherds" }
+  वृष्णयो:
+    fix:
+      1: { gloss: "the Vṛṣṇis (a Yādava clan)" }
   नन्दाद्या:
     split:
       - { form: नन्द, lemma: नन्द, member: true, gloss: "Nanda" }
@@ -3604,6 +5691,9 @@
       - { form: स्त्रियः, lemma: स्त्री, a: प्रथमा बहुवचन स्त्रीलिङ्ग, gloss: "women (यदुस्त्री 'women of the Yadu line')" }
 
 '10.1.63':
+  वै:
+    fix:
+      1: { gloss: "indeed" }
   देवताप्राया:
     split:
       - { form: देवता, lemma: देवता, member: true, gloss: "god" }
@@ -3618,6 +5708,9 @@
       - { form: सुहृदः, lemma: सुहृद्, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "friends (बन्धुसुहृद् 'kinsmen and friends')" }
 
 '10.1.64':
+  दैत्यानां:
+    fix:
+      1: { lemma: दैत्य, a: षष्ठी बहुवचन पुंलिङ्ग, gloss: "of the Daityas" }
   भगवाञ्छशंसाभ्येत्य:
     split:
       - { form: भगवान्, lemma: भगवत्, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "the venerable" }
@@ -3633,6 +5726,9 @@
       - { form: उद्यमम्, lemma: उद्यम, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "effort, plan (वधोद्यम 'the endeavour to kill')" }
 
 '10.1.65':
+  यदून्मत्वा:
+    fix:
+      2: { gloss: "having thought, supposing" }
   गर्भसम्भूतं:
     split:
       - { form: गर्भ, lemma: गर्भ, member: true, gloss: "womb" }
@@ -3643,9 +5739,324 @@
       - { form: वधम्, lemma: वध, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "killing" }
 
 '10.1.67':
+  घ्नन्ति:
+    fix:
+      1: { a: लट् प्रथमपुरुष बहुवचन परस्मैपद, gloss: "kill" }
+  ह्यसुतृपो:
+    fix:
+      2: { gloss: "feeding on the lives (of others), selfish" }
+  लुब्धा:
+    fix:
+      1: { gloss: "greedy" }
+  भ्रातॄन्सर्वांश्च:
+    fix:
+      1: { gloss: "brother" }
   सुहृदस्तथा:
     fix:
       "1": { lemma: सुहृद्, a: द्वितीया बहुवचन पुंलिङ्ग, gloss: "friends" }
   भुवि:
     fix:
       "1": { gloss: "on earth" }
+
+'9.20.29':
+  भरतस्य:
+    fix:
+      1: { gloss: "of Bharata" }
+  महत्कर्म:
+    split:
+      - { form: महत्, lemma: महत्, member: true, gloss: "great" }
+      - { form: कर्म, lemma: कर्मन्, a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "deed (महत्कर्म 'great deed')" }
+  पूर्वे:
+    fix:
+      1: { lemma: पूर्व, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "former (kings)" }
+  नापरे:
+    fix:
+      2: { lemma: अपर, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "later (kings)" }
+  नैवापुर्नैव:
+    fix:
+      3: { form: आपुः, lemma: आप्, a: लिट् प्रथमपुरुष बहुवचन परस्मैपद, gloss: "reached, attained" }
+  प्राप्स्यन्ति:
+    split:
+      - { form: प्राप्स्यन्ति, lemma: प्राप्, a: लृट् प्रथमपुरुष बहुवचन परस्मैपद, gloss: "will attain" }
+
+'9.22.11':
+  ततश्चाक्रोधनस्तस्माद्देवातिथिरमुष्य:
+    fix:
+      1: { gloss: "from him, then" }
+      3: { gloss: "Akrodhana, a king" }
+      5: { gloss: "Devātithi, a king" }
+      6: { gloss: "of him (the latter)" }
+  ऋक्षस्तस्य:
+    fix:
+      1: { gloss: "Ṛkṣa, a king" }
+  दिलीपोऽभूत्प्रतीपस्तस्य:
+    fix:
+      1: { gloss: "Dilīpa, a king" }
+      3: { gloss: "Pratīpa, a king" }
+
+'9.22.19':
+  शलश्च:
+    fix:
+      1: { gloss: "Śala, a king" }
+  भीष्म:
+    fix:
+      1: { gloss: "Bhīṣma" }
+  श्रेष्ठो:
+    fix:
+      1: { gloss: "the best" }
+
+'9.22.29':
+  श्रुतसेनो:
+    fix:
+      1: { gloss: "Śrutasena" }
+  अर्जुनाच्छ्रुतकीर्तिस्तु:
+    fix:
+      1: { gloss: "from Arjuna" }
+  शतानीकस्तु:
+    fix:
+      1: { gloss: "Śatānīka" }
+
+'9.22.40':
+  गजाह्वये:
+    fix:
+      1: { gloss: "Hastināpura ('named after the elephant')" }
+  हृते:
+    fix:
+      1: { lemma: हृ, a: सप्तमी एकवचन नपुंसकलिङ्ग क्त, gloss: "carried away" }
+  नद्या:
+    fix:
+      1: { gloss: "by the river (the Gaṅgā)" }
+  साधु:
+    fix:
+      1: { gloss: "well" }
+  वत्स्यति:
+    fix:
+      1: { gloss: "will dwell" }
+  उक्तस्ततश्चित्ररथस्तस्माच्छुचिरथः:
+    fix:
+      1: { gloss: "Ukta, a king" }
+      3: { gloss: "Citraratha, a king" }
+      5: { gloss: "Śuciratha, a king" }
+
+'9.23.2':
+  महाशालो:
+    fix:
+      1: { gloss: "Mahāśāla, a king" }
+  महामनाः:
+    fix:
+      1: { gloss: "Mahāmanas, a king" }
+  उशीनरस्तितिक्षुश्च:
+    fix:
+      1: { gloss: "Uśīnara, a king" }
+      2: { gloss: "Titikṣu, a king" }
+  महामनस:
+    fix:
+      1: { a: षष्ठी एकवचन पुंलिङ्ग, gloss: "of Mahāmanas" }
+
+'9.23.14':
+  वृषसेनः:
+    fix:
+      1: { gloss: "Vṛṣasena, a king" }
+  कर्णस्य:
+    fix:
+      1: { gloss: "of Karṇa" }
+  द्रुह्योश्च:
+    fix:
+      1: { gloss: "of Druhyu, a son of Yayāti" }
+  बभ्रुः:
+    fix:
+      1: { gloss: "Babhru, a king" }
+  सेतुस्तस्यात्मजस्ततः:
+    fix:
+      1: { gloss: "Setu, a king" }
+
+'9.23.15':
+  आरब्धस्तस्य:
+    fix:
+      1: { gloss: "Ārabdha, a king" }
+  गान्धारस्तस्य:
+    fix:
+      1: { gloss: "Gāndhāra, a king" }
+  धर्मस्ततो:
+    fix:
+      1: { gloss: "Dharma, a king" }
+  धृतः:
+    fix:
+      1: { gloss: "Dhṛta, a king" }
+  धृतस्य:
+    fix:
+      1: { gloss: "of Dhṛta" }
+  दुर्मदस्तस्मात्प्रचेताः:
+    fix:
+      1: { gloss: "Durmada, a king" }
+      3: { gloss: "Pracetas, a king" }
+  प्राचेतसः:
+    fix:
+      1: { gloss: "the Prācetasas, sons of Pracetas" }
+
+'9.24.3':
+  क्रथस्य:
+    fix:
+      1: { gloss: "of Kratha, a king" }
+  कुन्तिः:
+    fix:
+      1: { gloss: "Kunti, a king" }
+  निर्वृतिः:
+    fix:
+      1: { a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Nirvṛti, a king" }
+  दशार्हो:
+    fix:
+      1: { gloss: "Daśārha, a king" }
+  नाम्नाभूत्तस्य:
+    fix:
+      1: { gloss: "by name" }
+  व्योमः:
+    fix:
+      1: { gloss: "Vyoma, a king" }
+
+'9.24.14':
+  युयुधानः:
+    fix:
+      1: { gloss: "Yuyudhāna, a king" }
+  सात्यकिर्वै:
+    fix:
+      1: { gloss: "Sātyaki, descendant of Satyaka" }
+      2: { gloss: "indeed" }
+  जयस्तस्य:
+    fix:
+      1: { gloss: "Jaya, a king" }
+  कुणिस्ततः:
+    fix:
+      1: { gloss: "Kuṇi, a king" }
+  युगन्धरोऽनमित्रस्य:
+    fix:
+      1: { gloss: "Yugandhara, a king" }
+
+'9.24.19':
+  कुकुरो:
+    fix:
+      1: { gloss: "Kukura, a son of Andhaka" }
+  भजमानश्च:
+    fix:
+      1: { gloss: "Bhajamāna, a son of Andhaka" }
+  शुचिः:
+    fix:
+      1: { gloss: "Śuci, a son of Andhaka" }
+  कम्बलबर्हिषः:
+    fix:
+      1: { gloss: "Kambalabarhiṣa, a son of Andhaka" }
+  कुकुरस्य:
+    fix:
+      1: { gloss: "of Kukura" }
+  वह्निर्विलोमा:
+    fix:
+      1: { gloss: "Vahni, a king" }
+      2: { gloss: "Viloman, a king" }
+
+'9.24.26':
+  शूरो:
+    fix:
+      1: { gloss: "Śūra, a king" }
+  तत्सुतः:
+    split:
+      - { form: तत्, lemma: तद्, member: true, gloss: "his" }
+      - { form: सुतः, lemma: सुत, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "son (तत्सुत 'his son')" }
+  शिनिस्तस्मात्स्वयं:
+    fix:
+      3: { gloss: "Svayam- (first part of the name Svayaṃbhoja)" }
+  भोजो:
+    fix:
+      1: { gloss: "-bhoja (Svayaṃbhoja, a king)" }
+  हृदिकस्तत्सुतो:
+    split:
+      - { form: हृदिकः, lemma: हृदिक, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Hṛdika, a king" }
+      - { form: तत्, lemma: तद्, member: true, gloss: "his" }
+      - { form: सुतः, lemma: सुत, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "son (तत्सुत 'his son')" }
+
+'9.24.31':
+  पञ्च:
+    fix:
+      1: { lemma: पञ्चन्, a: प्रथमा बहुवचन स्त्रीलिङ्ग, gloss: "five" }
+  कुन्तेः:
+    fix:
+      1: { gloss: "of Kunti (Kuntibhoja)" }
+  ह्यपुत्रस्य:
+    fix:
+      2: { gloss: "childless" }
+  पृथामदात्:
+    fix:
+      2: { lemma: दा, a: लुङ् प्रथमपुरुष एकवचन परस्मैपद, gloss: "gave" }
+
+'9.24.41':
+  देवश्रवसः:
+    fix:
+      1: { a: षष्ठी एकवचन पुंलिङ्ग, gloss: "of Devaśravas" }
+  इषुमांस्तथा:
+    fix:
+      1: { gloss: "Iṣumat, a son of Devaśravas" }
+  बकः:
+    fix:
+      1: { gloss: "Baka, a son of Kaṅka" }
+  कङ्कात्तु:
+    fix:
+      1: { gloss: "from Kaṅka" }
+  कङ्कायां:
+    fix:
+      1: { gloss: "Kaṅkā, wife of Kaṅka" }
+  सत्यजित्पुरुजित्तथा:
+    fix:
+      1: { gloss: "Satyajit, a son of Kaṅka" }
+      2: { gloss: "Purujit, a son of Kaṅka" }
+
+'9.24.55':
+  तयोरासीत्स्वयमेव:
+    fix:
+      3: { gloss: "himself" }
+  किल:
+    fix:
+      1: { gloss: "indeed, it is said" }
+  सुभद्रा:
+    fix:
+      1: { gloss: "Subhadrā" }
+  महाभागा:
+    fix:
+      1: { gloss: "highly fortunate" }
+
+'10.1.20':
+  वृषाकपिम्:
+    fix:
+      1: { gloss: "Vṛṣākapi, a name of Viṣṇu" }
+  पुरुषं:
+    fix:
+      1: { gloss: "the Supreme Person" }
+
+'10.1.50':
+  विपर्ययो:
+    fix:
+      1: { gloss: "reversal, contrary outcome" }
+  स्याद्गतिर्धातुर्दुरत्यया:
+    split:
+      - { form: स्यात्, lemma: अस्, a: विधिलिङ् प्रथमपुरुष एकवचन परस्मैपद, gloss: "might be" }
+      - { form: गतिः, lemma: गति, a: प्रथमा एकवचन स्त्रीलिङ्ग, gloss: "course, way" }
+      - { form: धातुः, lemma: धातृ, a: षष्ठी एकवचन पुंलिङ्ग, gloss: "of the Creator, of providence" }
+      - { form: दुरत्यया, lemma: दुरत्यय, a: प्रथमा एकवचन स्त्रीलिङ्ग, gloss: "hard to cross, insurmountable" }
+  उपस्थितो:
+    fix:
+      1: { gloss: "arrived, present" }
+  पुनरापतेत्:
+    fix:
+      2: { gloss: "may fall upon, may return" }
+
+'10.1.68':
+  हतम्:
+    fix:
+      1: { a: द्वितीया एकवचन पुंलिङ्ग, gloss: "killed" }
+  महासुरं:
+    fix:
+      1: { gloss: "great Asura" }
+  कालनेमिं:
+    fix:
+      1: { gloss: "Kālanemi (an Asura slain by Viṣṇu)" }
+  व्यरुध्यत:
+    fix:
+      1: { a: लङ् प्रथमपुरुष एकवचन आत्मनेपद, gloss: "was at enmity with" }
