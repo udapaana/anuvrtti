@@ -3346,7 +3346,7 @@
       1: { gloss: "the wise" }
   घ्नन्ति:
     fix:
-      1: { gloss: "destroy" }
+      1: { lemma: हन्, a: लट् प्रथमपुरुष बहुवचन परस्मैपद, gloss: "destroy" }
   मुहूर्तसेवया:
     split:
       - { form: मुहूर्त, lemma: मुहूर्त, member: true, gloss: "a moment" }
@@ -3436,6 +3436,12 @@
     split:
       - { form: स्मयन्तः, lemma: स्मि, a: प्रथमा बहुवचन पुंलिङ्ग शतृ, gloss: "smiling" }
       - { form: तम्, lemma: तद्, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "him" }
+
+'10.84.16.0':
+  श्रीमुनय:
+    split:
+      - { form: श्री, lemma: श्री, member: true, gloss: "revered, holy" }
+      - { form: मुनयः, lemma: मुनि, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "sages" }
 
 '10.84.16':
   यन्मायया:
@@ -4476,7 +4482,7 @@
   वर्णानाश्वभ्योऽन्नेन:
     split:
       - { form: वर्णान्, lemma: वर्ण, a: द्वितीया बहुवचन पुंलिङ्ग, gloss: "the classes of people" }
-      - { form: आ, lemma: आ, a: अव्यय, gloss: "down to" }
+      - { form: आ, lemma: आङ्, a: अव्यय, gloss: "down to" }
       - { form: श्वभ्यः, lemma: श्वन्, a: पञ्चमी बहुवचन पुंलिङ्ग, gloss: "dogs" }
       - { form: अन्नेन, lemma: अन्न, a: तृतीया एकवचन नपुंसकलिङ्ग, gloss: "with food" }
   पूजयत्:
@@ -4523,6 +4529,9 @@
   क्रतुम्:
     fix:
       1: { gloss: "the sacrifice" }
+  शंसन्तः:
+    fix:
+      1: { lemma: शंस्, a: प्रथमा बहुवचन पुंलिङ्ग शतृ, gloss: "praising, taking leave with praise" }
 
 '10.84.57':
   द्रोणः:
@@ -4719,8 +4728,8 @@
       - { form: स्वजनान्, lemma: स्वजन, a: द्वितीया बहुवचन पुंलिङ्ग, gloss: "own people" }
       - { form: उत, lemma: उत, a: अव्यय, gloss: "or" }
   पश्यति:
-    fix:
-      1: { lemma: दृश्, a: लट् प्रथमपुरुष एकवचन परस्मैपद, gloss: "sees" }
+    split:
+      - { form: पश्यति, lemma: दृश्, a: लट् प्रथमपुरुष एकवचन परस्मैपद, gloss: "sees" }
   ययान्धदृक्:
     split:
       - { form: यया, lemma: यद्, a: तृतीया एकवचन स्त्रीलिङ्ग, gloss: "by which" }
@@ -5978,6 +5987,10 @@
   योगेशा:
     split:
       - { form: योगेशाः, lemma: योगेश, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "masters of yoga" }
+  विदन्त्यपि:
+    fix:
+      1: { lemma: विद्, a: लट् प्रथमपुरुष बहुवचन परस्मैपद, gloss: "know" }
+      2: { lemma: अपि, a: अव्यय, gloss: "even" }
 
 '10.85.45':
   तन्नः:
@@ -7550,6 +7563,14 @@
       - { form: अकारण, lemma: अकारण, member: true, gloss: "without cause" }
       - { form: लिङ्गम्, lemma: लिङ्ग, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "form" }
       - { form: ईयुषे, lemma: इ, a: चतुर्थी एकवचन पुंलिङ्ग क्वसु, gloss: "to him who has assumed" }
+  स्वमाययासंवृतरुद्धदृष्टये:
+    split:
+      - { form: स्व, lemma: स्व, member: true, gloss: "own" }
+      - { form: मायया, lemma: माया, a: तृतीया एकवचन स्त्रीलिङ्ग, gloss: "by the power of illusion" }
+      - { form: संवृत, lemma: संवृ, member: true, gloss: "covered" }
+      - { form: रुद्ध, lemma: रुध्, member: true, gloss: "obstructed" }
+      - { form: दृष्टये, lemma: दृष्टि, a: चतुर्थी एकवचन स्त्रीलिङ्ग, gloss: "to him whose sight (of the deluded) is covered and obstructed" }
+    note: "स्वमायया is the instrument; संवृतरुद्धदृष्टि is a बहुव्रीहि, \"whose vision (of the ignorant) is veiled and blocked by his own māyā\"."
 
 '10.86.49':
   शाधि:
