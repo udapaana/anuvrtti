@@ -248,13 +248,24 @@ export function matchCondensed(opts: MatchOptions) {
     const num = (id: string) => (id.match(/\d+/g) ?? []).map(Number);
     const before = (a: number[], b: number[]) => { for (let i = 0; i < Math.min(a.length, b.length); i++) if (a[i] !== b[i]) return a[i] < b[i]; return a.length < b.length; };
     const have = new Set(entries.map((e) => e[ID]).filter(Boolean));
-    for (const r of JSON.parse(fs.readFileSync(ADDED, 'utf-8'))) {
+    const added = JSON.parse(fs.readFileSync(ADDED, 'utf-8')).sort((a: any, b: any) => (before(num(a[ID]), num(b[ID])) ? -1 : before(num(b[ID]), num(a[ID])) ? 1 : 0));
+    for (const r of added) {
       if (have.has(r[ID]) || !byId.has(r[ID])) continue;
       const k = num(r[ID]);
-      let at = -1;
-      entries.forEach((e, i) => { if (e[ID] && group(e[ID]) === group(r[ID]) && before(num(e[ID]), k)) at = i; });
+      // right after its nearest predecessor in the edition's numbering. The
+      // book does not keep the edition's order (it recaps, and quotes ahead),
+      // so "after the last verse before it" or "before the first after it"
+      // can each set it down far from its place; the verse just before it in
+      // the edition cannot.
+      let at = -1, best: number[] | null = null;
+      entries.forEach((e, i) => {
+        if (!e[ID] || group(e[ID]) !== group(r[ID])) return;
+        const n = num(e[ID]);
+        if (before(n, k) && (!best || !before(n, best))) { best = n; at = i + 1; }
+      });
+      if (at < 0) at = entries.findIndex((e) => e[ID] && group(e[ID]) === group(r[ID]));
       if (at < 0) continue;
-      entries.splice(at + 1, 0, { ocr_line: null, ambuda_line: r.ambuda_line, [ID]: r[ID], [GROUP]: group(r[ID]), band: 'ambuda', confidence: r.confidence, ocr: r.ambuda, edition: byId.get(r[ID])!.join(' / ') });
+      entries.splice(at, 0, { ocr_line: null, ambuda_line: r.ambuda_line, [ID]: r[ID], [GROUP]: group(r[ID]), band: 'ambuda', confidence: r.confidence, ocr: r.ambuda, edition: byId.get(r[ID])!.join(' / ') });
       have.add(r[ID]);
     }
   }
