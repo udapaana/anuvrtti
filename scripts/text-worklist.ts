@@ -5,6 +5,8 @@
  *
  *   bun scripts/text-worklist.ts <id> <first-section> <last-section>
  *   … --problems   only the check problems in the run
+ *   … --suspect    only the padas that look like a wrong cut: a bare vowel as
+ *                  lemma (अ, इ, उ, ऋ …), save a form of the verb इ or the particle उ
  *
  * For each section: its lines, then each word's padas as
  *   form | lemma | analysis | gloss  (source)
@@ -19,6 +21,10 @@ import { readText } from './lib/texts';
 const [id, first, last] = process.argv.slice(2).filter((a) => !a.startsWith('--'));
 if (!id || !first || !last) { console.error('usage: bun scripts/text-worklist.ts <id> <first> <last> [--problems]'); process.exit(1); }
 const onlyProblems = process.argv.includes('--problems');
+const onlySuspect = process.argv.includes('--suspect');
+const VOWELS = new Set(['अ', 'आ', 'इ', 'ई', 'उ', 'ऊ', 'ऋ', 'ॠ', 'ऌ', 'ए', 'ऐ', 'ओ', 'औ']);
+const LAKARA = /लट्|लङ्|लिट्|लोट्|लृट्|लुट्|लुङ्|लृङ्|विधिलिङ्|आशीर्लिङ्|क्त|शतृ|शानच्|क्त्वा|ल्यप्|तुमुन्/;
+const suspect = (p: any) => VOWELS.has(p.lemma) && !(p.lemma === 'इ' && LAKARA.test(p.a)) && !(p.lemma === 'उ' && p.a === 'अव्यय');
 
 const t = readText(id);
 const ids = t.sections.map((s) => s.id);
@@ -27,6 +33,18 @@ if (a < 0 || b < a) { console.error(`${first}–${last} is not a run of ${id}'s 
 const want = new Set(ids.slice(a, b + 1));
 const r = resolveText(id, want);
 
+if (onlySuspect) {
+  let n = 0;
+  for (const s of r.sections) {
+    if (!want.has(s.id)) continue;
+    for (const w of s.words) if (w.padas.some(suspect)) {
+      n++;
+      console.log(`  ${s.id}/${w.surface}: ${w.padas.map((p: any) => `${p.form} (${p.lemma} ${p.a})`).join(' + ')}`);
+    }
+  }
+  console.log(`\n${n} suspect word(s) in ${first}–${last}`);
+  process.exit(0);
+}
 if (!onlyProblems) {
   for (const s of r.sections) {
     if (!want.has(s.id)) continue;
