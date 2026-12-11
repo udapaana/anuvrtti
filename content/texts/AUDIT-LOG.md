@@ -501,3 +501,37 @@ keeps the root's first sense group, at most three senses.
 The judge also noted that passive participles (भक्ष्यमाणः, शानच्) carry no
 कर्मणि marker where finite passives (उच्यते) do. Left as is, with the lemma
 convention, for the harmonising pass.
+
+## 2026-12-11 · Rāmāyaṇa (whole): blind sample, and what it showed
+
+The author passes (ra01–ra47) left 125,271 of 254,976 padas as vidyut gave
+them. Before reading those again, a blind sample measured them.
+
+**Blind sample:** 150 padas (seed 7171: 88 vidyut's own, 44 picks, 18
+authors'): 139 right, 11 wrong (7.3%), every one vidyut's own (11 of 88).
+
+**Seven were glosses, and general.** MW's first sense was the default for
+any word nobody glossed, and the epic's commonest words open badly: ततस्
+"used for the abl. of" (1,344 padas), रावण "causing to cry", सीता "a
+furrow", पर्वत "knotty", रक्षस् "guarding". content/texts/lemmas.yaml now
+glosses eighty of the poem's names and nouns, and particles.yaml twenty-five
+more indeclinables, ranked by how often the default showed; a second sense
+stays where another text needs it (खर "hard, harsh; Khara"). All seven are
+fixed by the tables.
+
+**Four were case, and alike.** Each was an object that vidyut read as
+nominative, in a form that can be either: अनुत्तमम्, तौ, अवशेषम्, and यत्
+kept with a passive (यदुक्तस्त्वम् "what you were told"). The same four verses
+held eight more of the kind, now fixed. A form that is equally nominative and
+accusative is where the unreviewed padas are weakest, and the next pass reads
+those.
+
+**Causative passives.** 38 author analyses of a causative passive participle
+(वार्यमाण, निपात्यमान) lacked कर्मणि; it is added. The one-line analysis also
+dropped प्रयोग for every participle, so even the 241 that carried कर्मणि read
+as active; fmtA now shows it, as termsOf always did.
+
+**Causative lemmas.** 47 analyses named the causative stem as the lemma
+(निपातय्, अभिवादय्); they now name the root with its preverbs (निपत्, अभिवद्)
+and carry णिच्, as the Bhāgavata's do. Curādi verbs take the root alone
+(पीड्, भूष्, कॄत्); denominatives keep their stems (नमस्य्, असूय्).
