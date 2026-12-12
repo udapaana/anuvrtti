@@ -547,3 +547,25 @@ feminine singular, not a neuter dual; कुब्जे and सीते are si
 vocatives), now set in full. Five author analyses on the same verses were
 wrong the same way and are fixed (हतं and निःसंज्ञं as objects of दृष्ट्वा and
 बन्ध).
+
+## 2026-12-12 · The same pass on the Bhāgavata and the smaller texts
+
+The Rāmāyaṇa's pass on forms equally nominative, accusative or vocative was run
+on every other whole text: 7,634 padas still vidyut's own. Readers construed
+each verse as before.
+
+**Bhāgavata.** 1,659 of 5,060 changed (33%), again nearly all to the
+accusative. Three listed words were not found in their verses and were left. A
+word that appears twice in one verse (पदं, धनं, स्नानं) was set by its own
+key, not by the first match. Six more, met while checking, were set by hand:
+तुर्ये and क्षेमे are locatives, not duals, and उपतिष्ठन्ति is a present of
+उपस्था.
+
+**The smaller texts.** 80 of 1,574 changed across the condensed Bhāgavata,
+Rāmāyaṇa and Mahābhārata, the Kaṭha, the Nītiśataka, the Pañcatantra and the
+first Vetāla tale. Their authors had read most of these verses already, which
+is why so few changed.
+
+I checked 80 changes against the verses in four samples; all held. A few
+Bhāgavata verses stay uncertain and are left as vidyut reads them: 12.13.5–8,
+यत् in 12.12.49 and 64, 6.9.11, कति in 11.15.2, and 11.16.2.
