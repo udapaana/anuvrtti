@@ -554,14 +554,14 @@ The Rāmāyaṇa's pass on forms equally nominative, accusative or vocative was 
 on every other whole text: 7,634 padas still vidyut's own. Readers construed
 each verse as before.
 
-**Bhāgavata.** 1,659 of 5,060 changed (33%), again nearly all to the
+**Bhāgavata.** 1,659 of 5,170 changed (32%), again nearly all to the
 accusative. Three listed words were not found in their verses and were left. A
 word that appears twice in one verse (पदं, धनं, स्नानं) was set by its own
 key, not by the first match. Six more, met while checking, were set by hand:
 तुर्ये and क्षेमे are locatives, not duals, and उपतिष्ठन्ति is a present of
 उपस्था.
 
-**The smaller texts.** 80 of 1,574 changed across the condensed Bhāgavata,
+**The smaller texts.** 80 of 2,464 changed across the condensed Bhāgavata,
 Rāmāyaṇa and Mahābhārata, the Kaṭha, the Nītiśataka, the Pañcatantra and the
 first Vetāla tale. Their authors had read most of these verses already, which
 is why so few changed.
