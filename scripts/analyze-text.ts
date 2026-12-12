@@ -349,7 +349,13 @@ export const normSlp = (s: string) => s.replace(/H(?=$|\s)/g, 's').replace(/M/g,
 export async function analyzeSentence(engine: Engine, text: string): Promise<Token[]> {
   const clean = text.replace(/[।॥|/0-9०-९"“”‘’\[\]().,;:!?=—–-]+/g, ' ').replace(/\s+/g, ' ').trim();
   if (!clean) return [];
-  const r = await engine.ask({ text: clean });
+  // What cheda is sent, not what the reader shows. A line ending in anusvāra
+  // (कुरुजाङ्गलं) comes back with no tokens at all: the pausal ं is म्. The
+  // southern texts write ā + a and ā + ā with an avagraha (वाऽपि, तथाऽऽसीत्),
+  // which cheda cannot undo, and reads वापि as वापी "a pond": the padas are
+  // sent apart (वा अपि, तथा आसीत्). The surface words below stay as written.
+  const asked = clean.replace(/ं$/, 'म्').replace(/ाऽऽ/g, 'ा आ').replace(/ाऽ/g, 'ा अ');
+  const r = await engine.ask({ text: asked });
   const toks: Token[] = (r.tokens ?? []).map(toToken);
   // group padas under the surface word they were cut from
   const surf = clean.split(' ').map((w) => normSlp(/^[\x00-\x7f]*$/.test(w) ? w : slp(w)));
