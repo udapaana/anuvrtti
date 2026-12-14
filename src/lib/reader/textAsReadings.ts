@@ -56,7 +56,7 @@ export type TextPada = {
 export type TextWord = { surface: string; padas: TextPada[]; note?: string; printed?: string; printedNote?: string };
 /** `translation`: a published translation of the section, where the text has one (Hume's Kaṭha) —
  *  modernized where `translationOriginal` holds the translator's own wording */
-export type TextSection = { id: string; kind: string; lines: number[][]; words: TextWord[]; text: string[]; translation?: string; translationOriginal?: string; translationWith?: { id: string; above: boolean }; translationSpeaker?: string };
+export type TextSection = { id: string; kind: string; lines: number[][]; words: TextWord[]; text: string[]; translation?: string; translationOriginal?: string; translationWith?: { id: string; above: boolean }; translationSpeaker?: string; translationOurs?: boolean; translationNote?: string };
 export type TextTable = {
   stem: string;
   lakara: string | null;
@@ -263,6 +263,9 @@ export function sectionAsReading(
     translationOriginal: sec.translationOriginal ?? '',
     // rendered by the translator together with an earlier verse
     translationSpeaker: sec.translationSpeaker ?? '',
+    // the site's own translation, and its note on the verse
+    translationOurs: sec.translationOurs ?? false,
+    translationNote: sec.translationNote ?? '',
     translationWith: sec.translationWith ? (sec.translationWith.above ? 'translated with the verse above' : `translated with ${shortId(sec.translationWith.id, partId)}`) : '',
     words,
     tokens,

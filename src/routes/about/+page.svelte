@@ -215,7 +215,17 @@
         <a href="https://archive.org/details/in.ernet.dli.2015.272582" target="_blank" rel="noopener noreferrer"
           >scans on archive.org</a
         >; public domain. The scans are damaged in places, and a verse whose English cannot be read
-        with certainty is left without one. No free translation of the rest of Book X, or of XI–XII, has been found.
+        with certainty is left without one.
+      </dd>
+
+      <dt>Śrīdhara's Bhāgavata</dt>
+      <dd>
+        for the rest of Book X and for Books XI–XII no free translation exists, so the site made its own: from the
+        Sanskrit, kept close to it, with words it supplies in brackets. It was read with Śrīdhara Svāmin's commentary,
+        the <i>Bhāvārthadīpikā</i>, in the Nirnaya Sagar edition (Bombay, 1940), from
+        <a href="https://archive.org/details/shrimad-bhagavata-maha-purana-bhavartha-dipika-by-shridhar-swami-by-vyasa-edited"
+          target="_blank" rel="noopener noreferrer">its scan on archive.org</a
+        >; a note marked Ś. under a verse gives his reading.
       </dd>
 
       <dt>Ryder's Pañcatantra</dt>

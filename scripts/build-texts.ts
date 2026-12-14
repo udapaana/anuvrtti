@@ -456,6 +456,22 @@ if (import.meta.main) {
     */
     const trFile = path.join(process.cwd(), 'content/texts', id, 'translation.yaml');
     const tr: any = fs.existsSync(trFile) ? parseYaml(fs.readFileSync(trFile, 'utf-8')) ?? {} : {};
+    /*
+      Where no free translation exists, the site's own (translation.ours.yaml):
+      made from the Sanskrit, close to it, words it lacks in brackets, with a
+      note where the commentator it was read with settles a point. It fills
+      only the sections the published one leaves empty, and says so in its
+      own credit line.
+    */
+    const oursIn = (tid: string): any => {
+      const f = path.join(process.cwd(), 'content/texts', tid, 'translation.ours.yaml');
+      return fs.existsSync(f) ? parseYaml(fs.readFileSync(f, 'utf-8')) ?? {} : {};
+    };
+    // a selection from a whole text (the condensed books) reads the whole text's
+    // translation by section id: its file says only `from: <text id>`
+    const oursHere = oursIn(id);
+    const ours: any = oursHere.from ? oursIn(String(oursHere.from)) : oursHere;
+    const oursOf = (sid: string): any => (tr[sid] === undefined && sid !== 'source' ? ours[sid] : undefined);
     // Hume prints who speaks a verse in brackets before it ("[Death:]"), and
     // so does the page: the Kaṭha is a dialogue, and its Sanskrit names no
     // speaker
@@ -475,7 +491,8 @@ if (import.meta.main) {
       gets no translation of its own, only a pointer to where it is.
     */
     const withOf = (sid: string): string | undefined => String(tr[sid]?.text ?? '').match(/^\(with (\S+)\)\s*$/)?.[1];
-    const translationOf = (sid: string): string | undefined => (withOf(sid) ? undefined : tr[sid]?.modern ? String(tr[sid].modern) : original(tr[sid]));
+    const translationOf = (sid: string): string | undefined =>
+      oursOf(sid) ? String(oursOf(sid).text) : withOf(sid) ? undefined : tr[sid]?.modern ? String(tr[sid].modern) : original(tr[sid]);
     /* who speaks, kept apart so the page can set it as a label (only a
        modernized entry: an unmodernized one shows the translator's own form) */
     const speakerOf = (sid: string): string | undefined => {
@@ -486,7 +503,8 @@ if (import.meta.main) {
     const originalOf = (sid: string): string | undefined => (modern(tr[sid]) ? original(tr[sid]) : undefined);
     const adapted = Object.entries(tr).some(([k, e]) => k !== 'source' && (e as any)?.modern);
     const meta = { id, title: t.title, title_en: t.title_en, work: t.work, place: t.place, source: t.source, credit: CREDIT,
-      ...(tr.source ? { translation: { ...tr.source, ...(adapted ? { adapted: true } : {}) } } : {}), parts: [] as any[] };
+      ...(tr.source ? { translation: { ...tr.source, ...(adapted ? { adapted: true } : {}) } } : {}),
+      ...(ours.source ? { translationOurs: ours.source } : {}), parts: [] as any[] };
     for (const part of parts) {
       const ids = new Set(part.sections.map((x) => x.id));
       const secs = r.sections.filter((x) => ids.has(x.id)).map((x) => {
@@ -495,7 +513,9 @@ if (import.meta.main) {
         const w = withOf(x.id);
         const at = r.sections.findIndex((y) => y.id === x.id);
         const joined = w ? { translationWith: { id: w, above: r.sections[at - 1]?.id === w || withOf(r.sections[at - 1]?.id ?? '') === w } } : {};
-        return { ...x, text: linesOf(t.sections.find((y) => y.id === x.id)!), ...(en ? { translation: en } : {}), ...(orig ? { translationOriginal: orig } : {}), ...(speakerOf(x.id) ? { translationSpeaker: speakerOf(x.id) } : {}), ...joined };
+        const own = oursOf(x.id);
+        const mine = own ? { translationOurs: true, ...(own.note ? { translationNote: String(own.note) } : {}) } : {};
+        return { ...x, ...mine, text: linesOf(t.sections.find((y) => y.id === x.id)!), ...(en ? { translation: en } : {}), ...(orig ? { translationOriginal: orig } : {}), ...(speakerOf(x.id) ? { translationSpeaker: speakerOf(x.id) } : {}), ...joined };
       });
       // only the tables this part's words light
       const keys = new Set(secs.flatMap((x) => x.words.flatMap((w) => w.padas.map((p) => (p as any).para?.key).filter(Boolean))));

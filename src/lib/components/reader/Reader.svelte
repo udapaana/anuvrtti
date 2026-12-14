@@ -854,6 +854,7 @@
       translationOriginal: r.translationOriginal || '',
       translationWith: (r as any).translationWith || '',
       translationSpeaker: (r as any).translationSpeaker || '',
+      translationNote: (r as any).translationNote || '',
       vyakhya: r.vyakhya || '',
       vyakhya_en: (r.vyakhya_en || '').trim()
     };
@@ -3041,6 +3042,7 @@
                 <!-- who speaks: its own field (build-texts.ts), never guessed from the text -->
                 {#if row.translationSpeaker}<p class="tr-speaker">{row.translationSpeaker}</p>{/if}
                 <p class="translation"><Sanskrit text={row.translation} source="devanagari" /></p>
+                {#if row.translationNote}<p class="tr-note">{row.translationNote}</p>{/if}
                 {#if row.translationOriginal && originalShown.has(row.id)}
                   <p class="translation original"><Sanskrit text={row.translationOriginal} source="devanagari" /></p>
                 {/if}
@@ -3098,6 +3100,10 @@
             {:else}
               <p>Translation: {tr.translator}, <i>{tr.title}</i> ({tr.publisher}, {tr.year}); public domain.</p>
             {/if}
+          {/if}
+          {#if (tMeta as any).translationOurs}
+            {@const own = (tMeta as any).translationOurs}
+            <p>{own.credit}</p>
           {/if}
           <p>
             Segmentation and analysis by <a href="https://github.com/ambuda-org/vidyut" target="_blank" rel="noopener">vidyut</a>,
@@ -3310,6 +3316,13 @@
     font-size: calc(14.5px * var(--read-scale, 1));
     border-left: 2px solid var(--rule-2);
     padding-left: 10px;
+  }
+  /* a note on the site's own translation: what the commentator settles, or the grammar */
+  .tr-note {
+    margin: 2px 0 0;
+    font-size: calc(13.5px * var(--read-scale, 1));
+    line-height: 1.5;
+    color: var(--quiet);
   }
   .tr-speaker {
     margin: 0 0 -4px;
