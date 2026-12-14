@@ -457,11 +457,11 @@ if (import.meta.main) {
     const trFile = path.join(process.cwd(), 'content/texts', id, 'translation.yaml');
     const tr: any = fs.existsSync(trFile) ? parseYaml(fs.readFileSync(trFile, 'utf-8')) ?? {} : {};
     /*
-      Where no free translation exists, the site's own (translation.ours.yaml):
+      The site's own translation (translation.ours.yaml), the Bhāgavata's:
       made from the Sanskrit, close to it, words it lacks in brackets, with a
-      note where the commentator it was read with settles a point. It fills
-      only the sections the published one leaves empty, and says so in its
-      own credit line.
+      note where the commentator it was read with settles a point. Beside a
+      published one it would fill only the sections that one leaves empty;
+      it carries its own credit line.
     */
     const oursIn = (tid: string): any => {
       const f = path.join(process.cwd(), 'content/texts', tid, 'translation.ours.yaml');

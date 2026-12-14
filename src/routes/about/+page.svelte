@@ -208,19 +208,9 @@
         the critical edition; a verse he has no sentence for is left without one.
       </dd>
 
-      <dt>Dutt's Bhāgavata</dt>
-      <dd>
-        the translation under the Bhāgavata's verses, Books I–IX and the first seven chapters of X, is adapted from Manmatha Nath
-        Dutt, <i>A Prose English Translation of Srimadbhagavatam</i> (Calcutta, 1895–96), read from
-        <a href="https://archive.org/details/in.ernet.dli.2015.272582" target="_blank" rel="noopener noreferrer"
-          >scans on archive.org</a
-        >; public domain. The scans are damaged in places, and a verse whose English cannot be read
-        with certainty is left without one.
-      </dd>
-
       <dt>Śrīdhara's Bhāgavata</dt>
       <dd>
-        for the rest of Book X and for Books XI–XII no free translation exists, so the site made its own: from the
+        the translation under the Bhāgavata's verses, whole and condensed, is the site's own: made from the
         Sanskrit, kept close to it, with words it supplies in brackets. It was read with Śrīdhara Svāmin's commentary,
         the <i>Bhāvārthadīpikā</i>, in the Nirnaya Sagar edition (Bombay, 1940), from
         <a href="https://archive.org/details/shrimad-bhagavata-maha-purana-bhavartha-dipika-by-shridhar-swami-by-vyasa-edited"
