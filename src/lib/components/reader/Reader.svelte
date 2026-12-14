@@ -6,6 +6,7 @@
   import Shell from '$lib/components/ui/Shell.svelte';
   import Shelf from '$lib/components/ui/Shelf.svelte';
   import Spine from '$lib/components/ui/Spine.svelte';
+  import TextContents from './TextContents.svelte';
   import Segmented from '$lib/components/ui/Segmented.svelte';
   import Disclose from '$lib/components/ui/Disclose.svelte';
   import Grid from '$lib/components/ui/Grid.svelte';
@@ -2171,30 +2172,19 @@
   {#if textMode}
     <!-- a text's spine: its parts, the sections of the part open, the other texts -->
     {#if narrow}<a class="back sheet-back" href="/texts">← texts</a>{/if}
-    {#if tStories.length}
-      <Spine
-        title="stories"
-        items={tStories.map((t, i) => ({ id: String(i), label: t.s.title, script: 'devanagari' as const, sub: t.s.title_en, depth: t.depth }))}
-        activeId={tStoryAt >= 0 ? String(tStoryAt) : null}
-        onpick={(i) => { spineOpen = false; const t = tStories[Number(i)]; openPart(t.part, t.s.at); }}
+    {#if tMeta}
+      <TextContents
+        meta={tMeta}
+        {partIdx}
+        stories={tStories}
+        storyAt={tStoryAt}
+        sections={list.map((r: any) => r.id)}
+        {seen}
+        focusedId={focused?.id ?? null}
+        onpart={(i, at) => { spineOpen = false; openPart(i, at); }}
+        onsection={(id) => { spineOpen = false; jumpToReading(id); }}
       />
     {/if}
-    {#if tMeta && tMeta.parts.length > 1}
-      <Spine
-        title="parts"
-        items={tMeta.parts.map((p, i) => ({ id: String(i), label: partLabel(p), script: 'devanagari' as const, sub: `${p.sections.length} sections` }))}
-        activeId={String(partIdx)}
-        onpick={(i) => { spineOpen = false; openPart(Number(i)); }}
-      />
-    {/if}
-    <div class={tMeta && tMeta.parts.length > 1 ? 'sources-shelf' : ''}>
-      <Spine
-        title="sections"
-        items={list.map((r: any) => ({ id: r.id, label: r.kind === 'verse' ? `verse ${r.id}` : `§ ${r.id}`, done: seen.has(r.id) }))}
-        activeId={focused?.id ?? null}
-        onpick={(id) => { spineOpen = false; jumpToReading(id); }}
-      />
-    </div>
     {#if others.length > 1 && text}
       <div class="sources-shelf">
         <Spine
