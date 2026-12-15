@@ -2110,10 +2110,11 @@
          desktop it is a column that is simply there. -->
     {#snippet chapterLabel()}
       {#if textMode}
-        <!-- a text: the section being read (the part is named in the head and
+        <!-- a text: the section being read, by its whole id, as the head's
+             link and the go-to box give it (the part is named in the head and
              the sheet; beside the gloss mode a long part name pushes the
              padaccheda toggle off the phone) -->
-        § {focused?.label ?? ''}
+        § {focused?.id ?? ''}
       {:else}
         <Sanskrit text={chapterTitle(focusedChapter).dev} source="devanagari" />
       {/if}
@@ -2897,7 +2898,7 @@
                 files={[`${tBase(tm.id)}/index.json`, ...tm.parts.map((q) => partUrl(tm.id, q))]}
                 downloads={[
                   { label: 'the text', filename: `${tm.id}.html`, html: async () => textToHtml(await wholeText()) },
-                  ...(tm.parts.length > 1 ? [{ label: partLabel(p), filename: `${tm.id}-${slugOf(p.id)}.html`,
+                  ...(tm.parts.length > 1 ? [{ label: /^\d+(\.\d+)+$/.test(p.id) ? `chapter ${p.id}` : 'this part', filename: `${tm.id}-${slugOf(p.id)}.html`,
                     html: async () => textToHtml({ ...(tm as any), sections: tPart!.sections, place: `${tm.place ?? ''} · ${partLabel(p)}` } as ExportText) }] : []),
                   ...(sec ? [{ label: `§ ${sec.id}`, filename: `${tm.id}-${slugOf(sec.id)}.html`,
                     html: async () => textToHtml({ ...(tm as any), sections: [sec], place: `§ ${sec.id}` } as ExportText) }] : [])

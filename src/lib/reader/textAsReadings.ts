@@ -108,11 +108,14 @@ export const partLabel = (p: PartMeta) => p.title ?? (p.id === 'all' ? 'the whol
 /*
   The number printed beside a verse: the section's place within its part, not
   its whole id, which outgrows the margin. The part names the rest.
+  A part that is a chapter takes its whole id off: Bhāgavata 11.11.29 (in
+  adhyāya 11.11) → 29, as the contents' grid numbers it. Otherwise the book:
   Mahābhārata adi-1-1-1 (in the Ādiparvan) → 1.1, chapter and verse;
-  Bhāgavata 11.11.29 (in skandha 11) → 11.29; Pañcatantra 1.21+3 (in tantra 1)
-  → 21+3. The whole id stays in the picker, the links and the aria-label.
+  Pañcatantra 1.21+3 (in tantra 1) → 21+3. The whole id stays in the shelf,
+  the picker, the links and the aria-label.
 */
 export function shortId(secId: string, partId: string | undefined): string {
+  if (partId && secId.startsWith(partId + '.') && secId.length > partId.length + 1) return secId.slice(partId.length + 1);
   const named = secId.match(/^[A-Za-z]+-\d+-(.+)$/); // parvan-number-chapter-verse
   if (named) return named[1].replace(/-/g, '.');
   const head = partId?.match(/^\d+/)?.[0];

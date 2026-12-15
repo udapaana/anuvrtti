@@ -65,7 +65,7 @@
   /* A verse's number within its chapter: 10.29.5 → 5, 10.29.5.0 → 5.0. */
   function verseNo(id: string): string {
     const pid = meta.parts[partIdx]?.id;
-    return pid && id.startsWith(pid + '.') ? id.slice(pid.length + 1) : shortId(id, pid);
+    return shortId(id, pid);
   }
 
   /* A speaker's line ("Śuka said", 10.29.12.0) has no tile of its own: it
