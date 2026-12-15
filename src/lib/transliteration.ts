@@ -75,6 +75,8 @@ export async function initTransliteration(): Promise<void> {
   return initPromise;
 }
 
+const ROMAN = new Set<Script>(["iast", "iso15919", "slp1", "hk", "itrans", "velthuis"]);
+
 /** Transliterate text between scripts */
 export async function transliterate(
   text: string,
@@ -84,6 +86,9 @@ export async function transliterate(
   if (!INDIC_SCRIPTS.has(from)) return text;
   await initTransliteration();
   if (from === to) return text;
+  // shlesha drops Devanagari numerals going into a roman scheme ("अध्यायः १"
+  // came out "adhyāyaḥ "); the Indic scripts keep their own. Roman takes ASCII.
+  if (from === "devanagari" && ROMAN.has(to)) text = text.replace(/[०-९]/g, (d) => String(d.charCodeAt(0) - 0x966));
   return shleshaTransliterate(text, from, to);
 }
 
