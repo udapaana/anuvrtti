@@ -146,7 +146,7 @@
     {#if meta.parts.length > 1}{@const b = books?.[here]}{#if b}<Sanskrit text={b.name} source="devanagari" /> · {chapterNo(partIdx, b)}{:else}<Sanskrit text={partLabel(meta.parts[partIdx])} source="devanagari" />{/if}{:else}sections{/if}
   </span>
   {#if folds}
-    <button class="fold" aria-expanded={versesOpen} onclick={() => (versesOpen = !versesOpen)}>
+    <button class="fold" data-keep-sheet aria-expanded={versesOpen} onclick={() => (versesOpen = !versesOpen)}>
       <span class="twist" aria-hidden="true">{versesOpen ? '▾' : '▸'}</span> {tiles.length} verses
     </button>
   {/if}
@@ -172,7 +172,7 @@
     {@const open = opened.has(bi)}
     {@const bookStories = stories.map((t, i) => ({ t, i })).filter(({ t }) => b.parts.includes(t.part))}
     <div class="book" class:here={bi === here}>
-      <button class="book-head" aria-expanded={open} onclick={() => toggle(bi)}>
+      <button class="book-head" data-keep-sheet aria-expanded={open} onclick={() => toggle(bi)}>
         <span class="twist" aria-hidden="true">{open ? '▾' : '▸'}</span>
         <span class="book-name"><Sanskrit text={b.name} source="devanagari" /></span>
         <span class="count">{b.parts.length}</span>
