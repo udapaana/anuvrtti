@@ -151,13 +151,12 @@
     </button>
   {/if}
   {#if !folds || versesOpen}
-  <div class="grid verses" role="list" aria-label="sections">
+  <div class="grid verses" role="group" aria-label="sections">
     {#each tiles as id (id)}
       <button
         class="cell"
         class:on={id === focusedTile}
         class:done={seen.has(id)}
-        role="listitem"
         title={id}
         aria-current={id === focusedTile ? 'true' : undefined}
         onclick={() => onsection(id)}>{verseNo(id)}</button>
@@ -178,12 +177,11 @@
         <span class="count">{b.parts.length}</span>
       </button>
       {#if open}
-        <div class="grid" role="list" aria-label="chapters">
+        <div class="grid" role="group" aria-label="chapters">
           {#each b.parts as i (i)}
             <button
               class="cell"
               class:on={i === partIdx}
-              role="listitem"
               title={partLabel(meta.parts[i])}
               aria-current={i === partIdx ? 'true' : undefined}
               onclick={() => onpart(i)}>{chapterNo(i, b)}</button>
