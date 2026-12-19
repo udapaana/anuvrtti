@@ -21,6 +21,9 @@
  *
  * Rerun after editing text.yaml, after adding an override with a new lemma,
  * and after moving VIDYUT_REV. `bun run check` says when (check-texts.ts).
+ *
+ * After a VIDYUT_REV move, review the regenerated snapshots with
+ * `bun scripts/diff-snapshots.ts`: only the changes a reader would see.
  */
 import * as fs from 'fs';
 import * as path from 'path';

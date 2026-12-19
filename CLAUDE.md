@@ -152,6 +152,13 @@ matches CI. To move it: bump `VIDYUT_REV`, rerun the script, run `bun run
 check`, and commit the three together. **If the baselines move, that is the
 review** — an engine change that alters the corpus should be visible as one.
 
+A bump regenerates every text snapshot, too large to read as a diff. The
+text review is `bun scripts/diff-snapshots.ts`: it compares the snapshots on
+disk with those at `HEAD` (`--base <ref>`) and lists only what the reader would
+show differently — the shown analysis or segmentation of a pada no override
+decides — grouped, plus overrides the new snapshot no longer supports.
+`--accept` records the reviewed groups in `content/snapshot-reviews/`.
+
 Where vidyut is wrong, log it in **`content/vidyut-issues.yaml`**: the input,
 what it gave, what is right and by which sūtra, and the workaround. `bun
 scripts/check-vidyut-issues.ts` reruns every case; after a bump, a *fixed*
