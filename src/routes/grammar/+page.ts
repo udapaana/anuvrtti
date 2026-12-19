@@ -30,11 +30,19 @@ let cache: {
   knownSutraIds: string[];
 } | null = null;
 
+/* the grammar, rewritten (content/grammar/): which chapter covers each Kāle section */
+export type Rewritten = { chapters: { slug: string; title: string; part: string; summary: string; kale: number[] }[]; byKale: Record<string, string> };
+let rewritten: Rewritten | null = null;
+
 export async function load({ url }) {
   if (!cache) {
     const resp = await fetch('/data/dukrnkarane.json');
     if (!resp.ok) throw new Error(`dukrnkarane.json: ${resp.status}`);
     cache = await resp.json();
+  }
+  if (!rewritten) {
+    const r = await fetch('/data/grammar-index.json');
+    rewritten = r.ok ? await r.json() : { chapters: [], byKale: {} };
   }
 
   /*
@@ -53,5 +61,6 @@ export async function load({ url }) {
     missing: raw !== null && current === null ? raw : null,
     coreCount: cache!.coreCount,
     knownSutraIds: cache!.knownSutraIds ?? [],
+    rewritten: rewritten!,
   };
 }

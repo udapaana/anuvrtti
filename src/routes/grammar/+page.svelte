@@ -15,7 +15,7 @@
   import Disclose from '$lib/components/ui/Disclose.svelte';
   import Chip from '$lib/components/ui/Chip.svelte';
   import { MATRIX_RULES } from './sandhi-matrix';
-  import type { Rule, Chapter } from './+page';
+  import type { Rule, Chapter, Rewritten } from './+page';
   import { onMount } from 'svelte';
   import { dataUrl } from '$lib/dataUrl';
 
@@ -27,8 +27,15 @@
       missing: string | null;
       coreCount: number;
       knownSutraIds: string[];
+      rewritten: Rewritten;
     };
   } = $props();
+
+  /** the rewritten chapter that covers a Kāle section, if one does */
+  const rewriteOf = (n: number) => {
+    const slug = data.rewritten.byKale[String(n)];
+    return slug ? data.rewritten.chapters.find((c) => c.slug === slug) ?? null : null;
+  };
 
   let rules = $derived(data.rules);
   let byNumber = $derived(new Map(rules.map((r) => [r.n, r])));
@@ -357,6 +364,21 @@
         uses what it describes. Search with <kbd>/</kbd>.
       </p>
     </header>
+    {#if data.rewritten.chapters.length}
+      <section class="rw">
+        <h2>The grammar, rewritten</h2>
+        <p>
+          Kāle's chapters reorganised for reading: the general rule first, the exceptions after,
+          the tables derived by the grammar engine rather than typed, and examples from the texts.
+          Each chapter links back to the sections it covers.
+        </p>
+        <ul>
+          {#each data.rewritten.chapters as c}
+            <li><a href="/grammar/{c.slug}"><span class="toc-t">{c.title}</span><span class="toc-r">{c.part} · § {c.kale[0]}–{c.kale[c.kale.length - 1]}</span></a>{#if c.summary}<span class="rw-sum">{c.summary}</span>{/if}</li>
+          {/each}
+        </ul>
+      </section>
+    {/if}
     <ol class="toc">
       {#each data.chapters as c}
         <li><button onclick={() => open(c.first)}><span class="toc-t">{c.title}</span><span class="toc-r">{range(c)}</span></button></li>
@@ -376,6 +398,10 @@
           <div class="rule-id">
             <span>{label(r)}</span>
             {#if r.kind === 'appendix'}<Chip label="appendix" />{/if}
+            {#if rewriteOf(r.n)}
+              {@const rw = rewriteOf(r.n)!}
+              <a class="rewritten" href="/grammar/{rw.slug}" title="this section, reorganised with its neighbours, tables derived">rewritten in {rw.title} →</a>
+            {/if}
           </div>
           <h2><Title text={r.title} /></h2>
         </header>
@@ -612,6 +638,56 @@
   }
   .ex-toggle:hover {
     color: var(--accent);
+  }
+
+  /* a section the rewritten grammar covers points forward to its chapter */
+  .rewritten {
+    margin-left: auto;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .rewritten:hover {
+    text-decoration: underline;
+  }
+  .rw {
+    border: 1px solid var(--rule);
+    border-left: 2px solid var(--accent);
+    padding: 14px 18px;
+    margin: 6px 0 22px;
+  }
+  .rw h2 {
+    margin: 0 0 6px;
+    font-size: 18px;
+    font-weight: 600;
+  }
+  .rw p {
+    margin: 0 0 10px;
+    font-size: 14px;
+    line-height: 1.55;
+    color: var(--ink-2);
+  }
+  .rw ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .rw li a {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    text-decoration: none;
+    color: var(--ink);
+  }
+  .rw li a:hover .toc-t {
+    color: var(--accent);
+  }
+  .rw-sum {
+    display: block;
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 2px;
   }
 
   /* ── contents (the front door) ───────────────────────────────────────── */
