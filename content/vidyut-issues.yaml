@@ -24,7 +24,9 @@
 # A case is fixed when every `want` form comes back and none of the wrong
 # ones (in `got`, not in `want`) does.
 #
-# `reported` is the upstream issue's URL once there is one.
+# `reported` is the upstream issue's or pull request's URL once there is one.
+# `upstream` says where the fix stands: fixed on upstream main after our pin
+# (bump VIDYUT_REV to get it), or proposed from our fork.
 
 pinned: cf61c6fc51444033c99efba259855021a5274b6f
 issues:
@@ -38,6 +40,7 @@ issues:
     - content/grammar/consonant-stems.md (the महत् table is typed)
     - content/paradigms-constructed.yaml (महत्)
   reported: null
+  upstream: fixed on ambuda-org/vidyut main as of 13beec7, after our pin; bump VIDYUT_REV to take it
   cases:
     - input: { krdanta: { dhatu: { aupadeshika: 'maha~', gana: Bhvadi, sanadi: [], prefixes: [] }, unadi: ati } }
       gender: m
@@ -54,6 +57,7 @@ issues:
     - content/grammar/consonant-stems.md (the -अञ्च् tables are typed)
     - content/paradigms-constructed.yaml (उदञ्च्, feminine)
   reported: null
+  upstream: fixed on ambuda-org/vidyut main as of 13beec7, after our pin; bump VIDYUT_REV to take it
   cases:
     - input: { krdanta: { dhatu: { aupadeshika: 'ancu~', gana: Bhvadi, sanadi: [], prefixes: [pra] }, krt: kvin } }
       gender: m
@@ -77,6 +81,7 @@ issues:
   workaround:
     - content/grammar/consonant-stems.md (typed)
   reported: null
+  upstream: proposed — skmnktl/vidyut branch fix/consonant-stems (6.3.93, 6.3.94)
   cases:
     - input: { krdanta: { dhatu: { aupadeshika: 'ancu~', gana: Bhvadi, sanadi: [], prefixes: [sam] }, krt: kvin } }
       gender: m
@@ -96,6 +101,7 @@ issues:
   kale: 97
   workaround: []
   reported: null
+  upstream: proposed — skmnktl/vidyut branch fix/consonant-stems (8.3.25)
   cases:
     - input: { krdanta: { dhatu: { aupadeshika: 'rAjf~^', gana: Bhvadi, sanadi: [], prefixes: [sam] }, krt: kvip } }
       gender: m
@@ -111,6 +117,7 @@ issues:
   workaround:
     - content/grammar/consonant-stems.md (the विश्ववाह् table is typed)
   reported: null
+  upstream: fixed on ambuda-org/vidyut main as of 13beec7, after our pin; bump VIDYUT_REV to take it
   cases:
     - input: { krdanta: { dhatu: { aupadeshika: 'va\ha~^', gana: Bhvadi, sanadi: [], prefixes: [] }, krt: Rvi, upapada: { stem: viSva, linga: Pum, vibhakti: Dvitiya, vacana: Eka } } }
       gender: m
@@ -125,6 +132,7 @@ issues:
   workaround:
     - content/grammar/consonant-stems.md (only filters to ददती)
   reported: null
+  upstream: fixed on ambuda-org/vidyut main as of 13beec7, after our pin; bump VIDYUT_REV to take it
   cases:
     - input: { krdanta: { dhatu: { aupadeshika: 'qudA\Y', gana: Juhotyadi, sanadi: [], prefixes: [] }, krt: Satf } }
       gender: n
