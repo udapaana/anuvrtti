@@ -77,7 +77,7 @@ rm -f "$SOUT/package.json" "$SOUT/.gitignore" "$SOUT/README.md" "$SOUT/LICENSE"*
 
 # wasm-pack leaves package metadata that only matters to npm publishing, and
 # committing it invites someone to think this directory is a package.
-rm -f "$OUT/package.json" "$OUT/.gitignore" "$OUT/README.md" "$OUT/LICENSE"*
+rm -f "$OUT/package.json" "$OUT/.gitignore" "$OUT/README.md" "$OUT/LICENSE"* "$OUT/"*.d.ts
 
 echo "✓ $OUT and $SOUT rebuilt at $REV"
 echo "  now run: bun run check   (baselines moving IS the review)"
