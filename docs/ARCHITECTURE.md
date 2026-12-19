@@ -168,6 +168,7 @@ TOMLs which are now the source.
 | `sutras.json` | `build-sutras.ts` |
 | `sutra-refs/` (3,984 files), `readings-by-sutra.json` | `build-sutra-refs.ts` |
 | `balabodhini.json` | `build-balabodhini.ts` |
+| `grammar.json`, `grammar-index.json` | `build-grammar.ts` (from `content/grammar/`) |
 | `jargon.json` | `build-jargon.ts` |
 | `dhatu-map.json` | `build-dhatu-map.ts` |
 | `stats.json` | `build-stats.ts` |

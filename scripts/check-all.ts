@@ -221,6 +221,17 @@ if (/SUTRA_COUNT is/.test(cnt)) {
   console.log('  ✓ ' + cnt.trim());
 }
 
+// 8b. the rewritten grammar — HARD. content/grammar/ claims Kāle's sections and
+// derives its tables with vidyut; a section claimed twice, a broken @ref or
+// @sutra, or a table vidyut cannot fill is a wrong book, not a thin one.
+const gram = await run(['bun', 'scripts/build-grammar.ts', '--check']);
+if (lastExit !== 0) {
+  problems.push('grammar:\n' + gram.trim());
+  console.log('  ✗ ' + gram.trim().split('\n')[0]);
+} else {
+  console.log('  ✓ ' + gram.trim().split('\n').pop());
+}
+
 /*
   The three staleness gates that stood here are gone.
 
