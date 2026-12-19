@@ -148,7 +148,11 @@ function resolveSpec(spec: PadaSpec, base: Analysis | null, pool: Analysis[]): {
   // or when nothing else fits.
   const voiced = (xs: Analysis[]) => (want.प्रयोग ? xs : [...xs.filter((x) => !x.प्रयोग || x.प्रयोग === 'कर्तरि'), ...xs.filter((x) => x.प्रयोग && x.प्रयोग !== 'कर्तरि')]);
   const hit = (spec.lemma && spec.a ? voiced(pool).find((x) => plain(x) && agrees(x, want, lemma)) : undefined)
-    ?? (spec.lemma && spec.a ? undefined : voiced(pool).find((x) => agrees(x, want, lemma)));
+    ?? (spec.lemma && spec.a ? undefined : voiced(pool).find((x) => agrees(x, want, lemma)))
+    // A lemma the author did not name is vidyut's top reading's, and that can
+    // be a homograph of the stem meant (दिवम्: दिव, not दिव्): where it has no
+    // such cell, the first reading that has it, under any lemma.
+    ?? (spec.lemma ? undefined : voiced(pool).find((x) => agrees(x, want)));
   return hit ? { a: hit, source: 'pick' } : { a: want, source: 'author' };
 }
 

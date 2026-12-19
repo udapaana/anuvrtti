@@ -30,7 +30,7 @@ import * as path from 'path';
 import { Engine, analyzeSentence, analyzeWord, gloss, slp, type Token } from './analyze-text';
 import {
   SNAP_DIR, textIds, readText, readOverrides, linesOf, wordsOf, inputsOf, snapPath, snapDir, partsOf,
-  encodeA, type Snapshot, type SnapWord, type Analysis
+  encodeA, parseA, agrees, type Snapshot, type SnapWord, type Analysis
 } from './lib/texts';
 
 const args = process.argv.slice(2);
@@ -71,7 +71,7 @@ export function overrideLemmas(id: string): string[] {
   return [...out];
 }
 
-/** How many of vidyut's ranked alternatives a snapshot keeps per pada. */
+/** How many of vidyut's ranked readings a snapshot keeps per pada (see the cut, below). */
 const MAX_ALTS = 12;
 
 /** What each section draws on, so each part's file carries only its own lexicon and kosha. */
@@ -119,10 +119,24 @@ async function snapshot(engine: Engine, id: string): Promise<Snapshot & { uses: 
         */
         const ranked = [...new Set(tk.alts.map(enc))];
         const pick = tk.vidyut ? enc(tk.vidyut) : null;
-        const alts = ranked.slice(0, MAX_ALTS);
+        // The cut counts readings, not kosha entries: a homonymous root's
+        // other entries (भू is four) come with the reading they share, since an
+        // override may name the गण it means.
+        const sig = (a: any) => enc({ ...a, aupadeshika: undefined, गण: undefined });
+        const kept = new Set(tk.alts.map(sig).filter((x, i, xs) => xs.indexOf(x) === i).slice(0, MAX_ALTS));
+        const alts = [...new Set(tk.alts.filter((a) => kept.has(sig(a))).map(enc))];
         if (pick && ranked.includes(pick) && !alts.includes(pick)) alts.push(pick);
+        const word = words[base + (read[wi] ?? Math.min(wi, n - 1))];
+        // and a reading an override names is kept wherever it ranks, so that
+        // a re-ranking never turns the author's pick into an authored guess
+        const spec = ov[s.id]?.[word.surface]?.fix?.[word.padas.length + 1];
+        if (spec?.a) {
+          const want = parseA(spec.a, spec.lemma ?? '');
+          const named = tk.alts.find((a) => agrees(a as any, want, spec.lemma || undefined));
+          if (named && !alts.includes(enc(named))) alts.push(enc(named));
+        }
         const v = pick ? alts.indexOf(pick) : -1;
-        words[base + (read[wi] ?? Math.min(wi, n - 1))].padas.push({ form: tk.form, slp1: tk.slp1, alts, vidyut: v });
+        word.padas.push({ form: tk.form, slp1: tk.slp1, alts, vidyut: v });
       }
       base += n;
     }

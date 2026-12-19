@@ -116,8 +116,11 @@ export function toAnalysis(e: any): Analysis {
   if (stem) {
     a.stem = stem.kind;
     if (stem.kind === 'krdanta') {
-      a.कृत् = deva(stem.krt);
-      a._krt = stem.krt;
+      // vidyut labels kvip `kvp` since #278 (its own comment: "the grammar writes
+      // it kvip"); the reader keeps the dhātupāṭha's spelling, क्विप्
+      const krt = stem.krt === 'kvp' ? 'kvi~p' : stem.krt;
+      a.कृत् = deva(krt);
+      a._krt = krt;
       if (stem.lakara && LAKARA[stem.lakara]) a.लकार = LAKARA[stem.lakara];
       dhatuFields(stem.dhatu, a);
     } else if (stem.lingas?.length) {
@@ -219,11 +222,50 @@ function mwGenders(lemmaDeva: string): Set<string> | undefined {
  */
 const weak = (a: Analysis) =>
   !!(a._krt && (RARE_KRT.has(a._krt) || ((a._krt === 'Satf~' || a._krt === 'SAnac') && a.विभक्ति === 'सप्तमी' && a.वचन === 'एकवचन')));
+/**
+ * Two kinds of tie the kosha breaks badly by its own order: a particle beside
+ * a noun or participle of the same shape, and a root the dhātupāṭha lists more
+ * than once. These lists decide them instead; any other tie still goes by the
+ * kosha's order, which is as fixed as its pinned data (data-0.4.0; see
+ * scripts/build-vidyut-native.sh).
+ *
+ * PARTICLES: forms that are nearly always the particle (च, not "O ca"; हा, not
+ * a woman's name; इतः "hence", not इ + क्त "gone"). MW cannot decide: it folds
+ * homonyms into one headword.
+ */
+const PARTICLES = new Set(['ca', 'vA', 'hi', 'tu', 'eva', 'api', 'iti', 'iva', 'hA', 'cit', 'cana', 'ha', 'sma', 'nu', 'khalu', 'kila', 'Dik', 'itas', 'atas', 'yatas', 'tatas', 'kutas', 'na', 'nanu', 'aho', 'bata', 'Am']);
+/**
+ * DHATU_PRIOR: for a root the dhātupāṭha lists more than once, the entry a
+ * reader means by default — aupadeshika and गण, as vidyut spells them. The
+ * others stay in the list; an override picks one where the text means it. It
+ * decides only between analyses alike in all else, and outweighs nothing: so
+ * कारयित्वा takes kṛ's tanādi entry, but नीयमाना stays नी (never नि + इ) and
+ * वचनम् stays वचन (never वच् + ल्यु).
+ */
+const DHATU_PRIOR: Record<string, string> = {
+  vac: 'va\\ca~ अदादि', vad: 'vada~ भ्वादि', kf: 'qukf\\Y तनादि', dA: 'qudA\\Y जुहोत्यादि',
+  hf: 'hf\\Y भ्वादि', man: 'ma\\na~\\ दिवादि', i: 'i\\R अदादि', hfz: 'hfza~ दिवादि',
+  vid: 'vida~ अदादि', sfj: 'sf\\ja~ तुदादि', ci: 'ci\\Y स्वादि', BU: 'BU भ्वादि', gam: 'ga\\mx~ भ्वादि',
+  sTA: 'zWA\\ भ्वादि', as: 'asa~ अदादि', DA: 'quDA\\Y जुहोत्यादि', jYA: 'jYA\\ क्र्यादि',
+};
+const dhatuOf = (a: Analysis) => (a.aupadeshika && a.गण ? `${a.aupadeshika} ${a.गण}` : '');
+const PRIOR_DHATUS = new Set(Object.values(DHATU_PRIOR));
+
 export function rerank(alts: Analysis[], vidyutPick: Analysis | null): Analysis[] {
   const m = mw();
-  const pk = vidyutPick ? key(vidyutPick) : '';
+  // the analysis less its root's identity: homonymous roots share it
+  const rest = (a: Analysis) => JSON.stringify({ ...a, aupadeshika: undefined, गण: undefined, lingas: undefined, _krt: undefined });
+  // Vidyut's pick counts for each homonym of the root it picked: among those
+  // it chose by the kosha's order, which says nothing (DHATU_PRIOR decides).
+  const pk = vidyutPick ? rest(vidyutPick) : '';
+  const roots = new Map<string, Set<string>>();
+  for (const a of alts) if (dhatuOf(a)) roots.set(rest(a), (roots.get(rest(a)) ?? new Set()).add(dhatuOf(a)));
+  const hasNonAvyaya = alts.some((a) => a.type !== 'avyaya');
   const score = (a: Analysis) => {
     let s = 0;
+    if ((roots.get(rest(a))?.size ?? 0) > 1 && PRIOR_DHATUS.has(dhatuOf(a))) s += 0.25;
+    // as much as a pronoun gets: it must outweigh vidyut's pick of the participle
+    if (a.type === 'avyaya' && hasNonAvyaya && PARTICLES.has(a.lemma_slp1)) s += 8;
     if (m.has(a.lemma_slp1)) s += 2;
     if (a._krt && RARE_KRT.has(a._krt)) s -= 4;
     if (a.stem === 'basic') s += 1;
@@ -243,7 +285,7 @@ export function rerank(alts: Analysis[], vidyutPick: Analysis | null): Analysis[
     if (a.type === 'tinanta' && a.लकार) s += LAKARA_PRIOR[a.लकार] ?? 0;
     const g = a.type === 'subanta' && a.stem === 'basic' && a.लिङ्ग && !SARVANAMA.has(a.lemma_slp1) ? mwGenders(a.lemma) : undefined;
     if (g) s += g.has(a.लिङ्ग!) ? 2 : -2;
-    if (key(a) === pk) s += 1.5;
+    if (rest(a) === pk) s += 1.5;
     // Keep vidyut's word type unless its pick is a rare root-noun: वसति is a verb
     // to cheda's context model, and वसती (a dwelling) only to the dictionary.
     if (vidyutPick && a.type === vidyutPick.type && !weak(vidyutPick)) s += a.type === 'tinanta' ? 6 : 3;

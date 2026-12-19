@@ -48,7 +48,7 @@ the small thing it emits:
 | `content/texts/mahabharata-condensed/selection.json` | the verse list of *The Mahabharata Condensed in the Poet's Own Words*, matched into the Kumbhakonam TEI | `bun run mbh` emits `content/texts/mahabharata-condensed/selection.json` — committed in `content/` because, once a human corrects entries, the selection is authored |
 | `data/mw-linga.tsv` | Monier-Williams, 50 MB | `scripts/import-mw.ts` |
 | `data/mw/` (git-ignored) | Monier-Williams senses, csl-orig pinned by commit + sha256 (CC BY-SA 4.0) | **pinned, not vendored**: `scripts/import-mw-gloss.ts` fetches `mw.txt` and writes `gloss.tsv`. Build-time input to `analyze-text.ts` only |
-| `data/vidyut/` (git-ignored) | vidyut-cheda + vidyut-kosha, native, at `VIDYUT_REV`, plus vidyut's `data-0.4.0.zip` (sha256-checked) | `scripts/build-vidyut-native.sh`. Machine annotation of whole texts (`scripts/analyze-text.ts`); see `docs/AUTO-ANNOTATION-EVAL.md`. Never shipped |
+| `data/vidyut/` (git-ignored) | vidyut-cheda + vidyut-kosha, native, at `VIDYUT_REV`, plus vidyut's `data-0.4.0.zip` (sha256-checked; its kosha migrated to the pin's format) | `scripts/build-vidyut-native.sh`. Machine annotation of whole texts (`scripts/analyze-text.ts`); see `docs/AUTO-ANNOTATION-EVAL.md`. Never shipped |
 
 | `data/text-analyses/<id>/<part>.json` (committed) | vidyut's analysis of a whole text in `content/texts/<id>/`, one file per part | `scripts/snapshot-text.ts`, **local only**. A snapshot, not a cache — see *Whole texts* below |
 

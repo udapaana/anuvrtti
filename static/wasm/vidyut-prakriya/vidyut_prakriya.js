@@ -221,7 +221,7 @@ export const Antargana = Object.freeze({
  * Rust's naming convention is to start enum values with capital letters. However, we allow mixed
  * case explicitly here so that we can name pratyayas more concisely with SLP1. Doing so helps us
  * distinguish between pratyayas like `naN` and `nan`.
- * @enum {0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79 | 80 | 81 | 82 | 83 | 84 | 85 | 86 | 87 | 88 | 89 | 90 | 91 | 92 | 93 | 94 | 95 | 96 | 97 | 98 | 99 | 100 | 101 | 102 | 103 | 104 | 105 | 106 | 107 | 108 | 109 | 110 | 111 | 112 | 113 | 114 | 115 | 116 | 117 | 118 | 119 | 120 | 121}
+ * @enum {0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79 | 80 | 81 | 82 | 83 | 84 | 85 | 86 | 87 | 88 | 89 | 90 | 91 | 92 | 93 | 94 | 95 | 96 | 97 | 98 | 99 | 100 | 101 | 102 | 103 | 104 | 105 | 106 | 107 | 108 | 109 | 110 | 111 | 112 | 113 | 114 | 115 | 116 | 117 | 118 | 119 | 120 | 121 | 122}
  */
 export const BaseKrt = Object.freeze({
     /**
@@ -712,6 +712,10 @@ export const BaseKrt = Object.freeze({
      * -se
      */
     sen: 121, "121": "sen",
+    /**
+     * -a (3.3.43). Listed last so that no other variant is renumbered.
+     */
+    Rac: 122, "122": "Rac",
 });
 /**
  * The pada of some *tiṅanta* or *kṛdanta*.
@@ -983,7 +987,7 @@ export const Sanadi = Object.freeze({
  * Rust's naming convention is to start enum values with capital letters. However, we allow mixed
  * case explicitly here so that we can name pratyayas more concisely with SLP1. Doing so helps us
  * distinguish between pratyayas like `naN` and `nan`.
- * @enum {0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79 | 80 | 81 | 82 | 83 | 84 | 85 | 86 | 87 | 88 | 89 | 90 | 91 | 92 | 93 | 94 | 95 | 96 | 97 | 98 | 99 | 100 | 101 | 102 | 103 | 104 | 105 | 106 | 107 | 108 | 109 | 110 | 111 | 112 | 113 | 114 | 115 | 116 | 117 | 118 | 119 | 120 | 121 | 122 | 123 | 124 | 125 | 126 | 127 | 128 | 129 | 130 | 131 | 132 | 133 | 134 | 135 | 136 | 137 | 138 | 139 | 140 | 141 | 142 | 143 | 144 | 145 | 146 | 147 | 148 | 149 | 150 | 151 | 152 | 153 | 154 | 155 | 156 | 157 | 158 | 159 | 160 | 161 | 162 | 163 | 164 | 165 | 166 | 167 | 168 | 169 | 170 | 171 | 172 | 173 | 174}
+ * @enum {0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79 | 80 | 81 | 82 | 83 | 84 | 85 | 86 | 87 | 88 | 89 | 90 | 91 | 92 | 93 | 94 | 95 | 96 | 97 | 98 | 99 | 100 | 101 | 102 | 103 | 104 | 105 | 106 | 107 | 108 | 109 | 110 | 111 | 112 | 113 | 114 | 115 | 116 | 117 | 118 | 119 | 120 | 121 | 122 | 123 | 124 | 125 | 126 | 127 | 128 | 129 | 130 | 131 | 132 | 133 | 134 | 135 | 136 | 137 | 138 | 139 | 140 | 141 | 142 | 143 | 144 | 145 | 146 | 147 | 148 | 149 | 150 | 151 | 152 | 153 | 154 | 155 | 156 | 157 | 158 | 159 | 160 | 161 | 162 | 163 | 164 | 165 | 166 | 167 | 168 | 169 | 170 | 171 | 172 | 173 | 174 | 175 | 176 | 177 | 178 | 179 | 180}
  */
 export const Taddhita = Object.freeze({
     /**
@@ -1175,517 +1179,541 @@ export const Taddhita = Object.freeze({
      */
     cvi: 46, "46": "cvi",
     /**
-     * -Iya
+     * -A
      */
-    Ca: 47, "47": "Ca",
+    qAc: 47, "47": "qAc",
     /**
      * -Iya
      */
-    CaR: 48, "48": "CaR",
+    Ca: 48, "48": "Ca",
     /**
      * -Iya
      */
-    Cas: 49, "49": "Cas",
+    CaR: 49, "49": "CaR",
+    /**
+     * -Iya
+     */
+    Cas: 50, "50": "Cas",
     /**
      * -jAtIya
      */
-    jAtIyar: 50, "50": "jAtIyar",
+    jAtIyar: 51, "51": "jAtIyar",
     /**
      * -jAha
      */
-    jAhac: 51, "51": "jAhac",
+    jAhac: 52, "52": "jAhac",
     /**
      * -a
      */
-    Ya: 52, "52": "Ya",
+    Ya: 53, "53": "Ya",
     /**
      * -ika
      */
-    YiWa: 53, "53": "YiWa",
+    YiWa: 54, "54": "YiWa",
     /**
      * -ya
      */
-    Yya: 54, "54": "Yya",
+    Yya: 55, "55": "Yya",
     /**
      * -ya
      */
-    YyaN: 55, "55": "YyaN",
+    YyaN: 56, "56": "YyaN",
     /**
      * -ya
      */
-    Yyaw: 56, "56": "Yyaw",
+    Yyaw: 57, "57": "Yyaw",
     /**
      * -a
      */
-    wac: 57, "57": "wac",
+    wac: 58, "58": "wac",
     /**
      * -a
      */
-    waq: 58, "58": "waq",
+    waq: 59, "59": "waq",
     /**
      * -iWa
      */
-    wiWan: 59, "59": "wiWan",
+    wiWan: 60, "60": "wiWan",
     /**
      * -wIwa
      */
-    wIwac: 60, "60": "wIwac",
+    wIwac: 61, "61": "wIwac",
     /**
      * -eRya
      */
-    weRyaR: 61, "61": "weRyaR",
+    weRyaR: 62, "62": "weRyaR",
     /**
      * -ya
      */
-    wyaR: 62, "62": "wyaR",
+    wyaR: 63, "63": "wyaR",
     /**
      * -ana
      */
-    wyu: 63, "63": "wyu",
+    wyu: 64, "64": "wyu",
     /**
      * -ana
      */
-    wyul: 64, "64": "wyul",
+    wyul: 65, "65": "wyul",
     /**
      * -la
      */
-    wlaY: 65, "65": "wlaY",
+    wlaY: 66, "66": "wlaY",
     /**
      * -ika
      */
-    Wak: 66, "66": "Wak",
+    Wak: 67, "67": "Wak",
     /**
      * -ika
      */
-    Wac: 67, "67": "Wac",
+    Wac: 68, "68": "Wac",
     /**
      * -ika
      */
-    WaY: 68, "68": "WaY",
+    WaY: 69, "69": "WaY",
     /**
      * -ika
      */
-    Wan: 69, "69": "Wan",
+    Wan: 70, "70": "Wan",
     /**
      * -ika
      */
-    Wap: 70, "70": "Wap",
+    Wap: 71, "71": "Wap",
     /**
      * -a
      */
-    qaw: 71, "71": "qaw",
+    qa: 72, "72": "qa",
+    /**
+     * -a
+     */
+    qaw: 73, "73": "qaw",
     /**
      * -ati
      */
-    qati: 72, "72": "qati",
+    qati: 74, "74": "qati",
     /**
      * -atara
      */
-    qatarac: 73, "73": "qatarac",
+    qatarac: 75, "75": "qatarac",
     /**
      * -atama
      */
-    qatamac: 74, "74": "qatamac",
+    qatamac: 76, "76": "qatamac",
     /**
      * -pa
      */
-    qupac: 75, "75": "qupac",
+    qupac: 77, "77": "qupac",
     /**
      * -mat
      */
-    qmatup: 76, "76": "qmatup",
+    qmatup: 78, "78": "qmatup",
     /**
      * -ya
      */
-    qyaR: 77, "77": "qyaR",
+    qyaR: 79, "79": "qyaR",
     /**
      * -vala
      */
-    qvalac: 78, "78": "qvalac",
+    qvalac: 80, "80": "qvalac",
     /**
      * -aka
      */
-    qvun: 79, "79": "qvun",
+    qvun: 81, "81": "qvun",
     /**
      * -eya
      */
-    Qak: 80, "80": "Qak",
+    Qak: 82, "82": "Qak",
     /**
      * -eyaka
      */
-    QakaY: 81, "81": "QakaY",
+    QakaY: 83, "83": "QakaY",
     /**
      * -eya
      */
-    Qa: 82, "82": "Qa",
+    Qa: 84, "84": "Qa",
     /**
      * -eya
      */
-    QaY: 83, "83": "QaY",
+    QaY: 85, "85": "QaY",
     /**
      * -eyin
      */
-    Qinuk: 84, "84": "Qinuk",
+    Qinuk: 86, "86": "Qinuk",
     /**
      * -era
      */
-    Qrak: 85, "85": "Qrak",
+    Qrak: 87, "87": "Qrak",
     /**
      * -a
      */
-    Ra: 86, "86": "Ra",
+    Ra: 88, "88": "Ra",
     /**
      * -in
      */
-    Rini: 87, "87": "Rini",
+    Rini: 89, "89": "Rini",
     /**
      * -ya
      */
-    Rya: 88, "88": "Rya",
+    Rya: 90, "90": "Rya",
     /**
      * -tama
      */
-    tamap: 89, "89": "tamap",
+    tamap: 91, "91": "tamap",
+    /**
+     * -tama
+     */
+    tamaw: 92, "92": "tamaw",
     /**
      * -taya
      */
-    tayap: 90, "90": "tayap",
+    tayap: 93, "93": "tayap",
     /**
      * -tara
      */
-    tarap: 91, "91": "tarap",
+    tarap: 94, "94": "tarap",
     /**
      * -ta (becomes -tA)
      */
-    tal: 92, "92": "tal",
+    tal: 95, "95": "tal",
     /**
      * -tas
      */
-    tasi: 93, "93": "tasi",
+    tasi: 96, "96": "tasi",
     /**
      * -tas
      */
-    tasil: 94, "94": "tasil",
+    tasil: 97, "97": "tasil",
     /**
      * -ti
      */
-    ti: 95, "95": "ti",
+    ti: 98, "98": "ti",
     /**
      * -tika
      */
-    tikan: 96, "96": "tikan",
+    tikan: 99, "99": "tikan",
     /**
      * -tIya
      */
-    tIya: 97, "97": "tIya",
+    tIya: 100, "100": "tIya",
     /**
      * -tya
      */
-    tyak: 98, "98": "tyak",
+    tyak: 101, "101": "tyak",
     /**
      * -tyaka
      */
-    tyakan: 99, "99": "tyakan",
+    tyakan: 102, "102": "tyakan",
     /**
      * -tya
      */
-    tyap: 100, "100": "tyap",
+    tyap: 103, "103": "tyap",
     /**
      * -tana
      */
-    tyu: 101, "101": "tyu",
+    tyu: 104, "104": "tyu",
     /**
      * -tana
      */
-    tyul: 102, "102": "tyul",
+    tyul: 105, "105": "tyul",
     /**
      * -tra
      */
-    tral: 103, "103": "tral",
+    tral: 106, "106": "tral",
     /**
      * -trA
      */
-    trA: 104, "104": "trA",
+    trA: 107, "107": "trA",
     /**
      * -tva
      */
-    tva: 105, "105": "tva",
+    tva: 108, "108": "tva",
     /**
      * -Tam
      */
-    Tamu: 106, "106": "Tamu",
+    Tamu: 109, "109": "Tamu",
     /**
      * -Tya
      */
-    Tyan: 107, "107": "Tyan",
+    Tyan: 110, "110": "Tyan",
     /**
      * -TA
      */
-    TAl: 108, "108": "TAl",
+    TAl: 111, "111": "TAl",
     /**
      * -daGna
      */
-    daGnac: 109, "109": "daGnac",
+    daGnac: 112, "112": "daGnac",
     /**
      * -dA
      */
-    dA: 110, "110": "dA",
+    dA: 113, "113": "dA",
     /**
      * -dAnIm
      */
-    dAnIm: 111, "111": "dAnIm",
+    dAnIm: 114, "114": "dAnIm",
     /**
      * -deSya
      */
-    deSya: 112, "112": "deSya",
+    deSya: 115, "115": "deSya",
     /**
      * -deSIya
      */
-    deSIyar: 113, "113": "deSIyar",
+    deSIyar: 116, "116": "deSIyar",
     /**
      * -dvayasa
      */
-    dvayasac: 114, "114": "dvayasac",
+    dvayasac: 117, "117": "dvayasac",
     /**
      * -dhA
      */
-    DA: 115, "115": "DA",
+    DA: 118, "118": "DA",
     /**
      * -na
      */
-    na: 116, "116": "na",
+    na: 119, "119": "na",
     /**
      * -na
      */
-    naY: 117, "117": "naY",
+    naY: 120, "120": "naY",
     /**
      * -nAwa
      */
-    nAwac: 118, "118": "nAwac",
+    nAwac: 121, "121": "nAwac",
     /**
      * -Ayana
      */
-    Pak: 119, "119": "Pak",
+    Pak: 122, "122": "Pak",
     /**
      * -Ayana
      */
-    PaY: 120, "120": "PaY",
+    PaY: 123, "123": "PaY",
     /**
      * -Ayani
      */
-    PiY: 121, "121": "PiY",
+    PiY: 124, "124": "PiY",
     /**
      * -bahu
      */
-    bahuc: 122, "122": "bahuc",
+    bahuc: 125, "125": "bahuc",
     /**
      * -biqa
      */
-    biqac: 123, "123": "biqac",
+    biqac: 126, "126": "biqac",
     /**
      * -birIsa
      */
-    birIsac: 124, "124": "birIsac",
+    birIsac: 127, "127": "birIsac",
     /**
      * -Bakta
      */
-    Baktal: 125, "125": "Baktal",
+    Baktal: 128, "128": "Baktal",
     /**
      * -Brawa
      */
-    Brawac: 126, "126": "Brawac",
+    Brawac: 129, "129": "Brawac",
     /**
      * -ma
      */
-    ma: 127, "127": "ma",
+    ma: 130, "130": "ma",
+    /**
+     * -va
+     */
+    va: 131, "131": "va",
     /**
      * -mat
      */
-    matup: 128, "128": "matup",
+    matup: 132, "132": "matup",
     /**
      * -ma
      */
-    map: 129, "129": "map",
+    map: 133, "133": "map",
     /**
      * -maya
      */
-    mayaw: 130, "130": "mayaw",
+    mayaw: 134, "134": "mayaw",
     /**
      * -mAtra
      */
-    mAtrac: 131, "131": "mAtrac",
+    mAtrac: 135, "135": "mAtrac",
     /**
      * -pASa
      */
-    pASap: 132, "132": "pASap",
+    pASap: 136, "136": "pASap",
     /**
      * -piwa
      */
-    piwac: 133, "133": "piwac",
+    piwac: 137, "137": "piwac",
     /**
      * -ya
      */
-    ya: 134, "134": "ya",
+    ya: 138, "138": "ya",
     /**
      * -ya
      */
-    yak: 135, "135": "yak",
+    yak: 139, "139": "yak",
     /**
      * -ya
      */
-    yaY: 136, "136": "yaY",
+    yaY: 140, "140": "yaY",
     /**
      * -ya
      */
-    yat: 137, "137": "yat",
+    yat: 141, "141": "yat",
     /**
      * -ya
      */
-    yan: 138, "138": "yan",
+    yan: 142, "142": "yan",
     /**
      * -yu
      */
-    yus: 139, "139": "yus",
+    yus: 143, "143": "yus",
+    /**
+     * -ura
+     */
+    urac: 144, "144": "urac",
     /**
      * -ra
      */
-    ra: 140, "140": "ra",
+    ra: 145, "145": "ra",
     /**
      * -rUpa
      */
-    rUpap: 141, "141": "rUpap",
+    rUpap: 146, "146": "rUpap",
     /**
      * -rhi
      */
-    rhil: 142, "142": "rhil",
+    rhil: 147, "147": "rhil",
     /**
      * -rUpya
      */
-    rUpya: 143, "143": "rUpya",
+    rUpya: 148, "148": "rUpya",
     /**
      * -la
      */
-    lac: 144, "144": "lac",
+    lac: 149, "149": "lac",
     /**
      * -vat
      */
-    vati: 145, "145": "vati",
+    vati: 150, "150": "vati",
     /**
      * -vat
      */
-    vatup: 146, "146": "vatup",
+    vatup: 151, "151": "vatup",
     /**
      * -vaya
      */
-    vaya: 147, "147": "vaya",
+    vaya: 152, "152": "vaya",
     /**
      * -vala
      */
-    valac: 148, "148": "valac",
+    valac: 153, "153": "valac",
     /**
      * -vin
      */
-    vini: 149, "149": "vini",
+    vini: 154, "154": "vini",
     /**
      * -viDu
      */
-    viDal: 150, "150": "viDal",
+    viDal: 155, "155": "viDal",
     /**
      * -aka
      */
-    vuk: 151, "151": "vuk",
+    vuk: 156, "156": "vuk",
     /**
      * -aka
      */
-    vuY: 152, "152": "vuY",
+    vuY: 157, "157": "vuY",
     /**
      * -aka
      */
-    vun: 153, "153": "vun",
+    vun: 158, "158": "vun",
     /**
      * -vya
      */
-    vyat: 154, "154": "vyat",
+    vyat: 159, "159": "vyat",
     /**
      * -vya
      */
-    vyan: 155, "155": "vyan",
+    vyan: 160, "160": "vyan",
     /**
      * -Sa
      */
-    Sa: 156, "156": "Sa",
+    Sa: 161, "161": "Sa",
     /**
      * -SaNkawa
      */
-    SaNkawac: 157, "157": "SaNkawac",
+    SaNkawac: 162, "162": "SaNkawac",
     /**
      * -SAla
      */
-    SAlac: 158, "158": "SAlac",
+    SAlac: 163, "163": "SAlac",
     /**
      * -Sas
      */
-    Sas: 159, "159": "Sas",
+    Sas: 164, "164": "Sas",
     /**
      * -za
      */
-    za: 160, "160": "za",
+    za: 165, "165": "za",
+    /**
+     * -a
+     */
+    zac: 166, "166": "zac",
     /**
      * -ka
      */
-    zkan: 161, "161": "zkan",
+    zkan: 167, "167": "zkan",
     /**
      * -tara
      */
-    zwarac: 162, "162": "zwarac",
+    zwarac: 168, "168": "zwarac",
     /**
      * -ika
      */
-    zWac: 163, "163": "zWac",
+    zWac: 169, "169": "zWac",
     /**
      * -ika
      */
-    zWan: 164, "164": "zWan",
+    zWan: 170, "170": "zWan",
     /**
      * -ika
      */
-    zWal: 165, "165": "zWal",
+    zWal: 171, "171": "zWal",
     /**
      * Ayana
      */
-    zPak: 166, "166": "zPak",
+    zPak: 172, "172": "zPak",
     /**
      * -ya
      */
-    zyaN: 167, "167": "zyaN",
+    zyaN: 173, "173": "zyaN",
     /**
      * -ya
      */
-    zyaY: 168, "168": "zyaY",
+    zyaY: 174, "174": "zyaY",
     /**
      * -sa
      */
-    sa: 169, "169": "sa",
+    sa: 175, "175": "sa",
     /**
      * -sna
      */
-    sna: 170, "170": "sna",
+    sna: 176, "176": "sna",
     /**
      * -sAt
      */
-    sAti: 171, "171": "sAti",
+    sAti: 177, "177": "sAti",
     /**
      * -s
      */
-    suc: 172, "172": "suc",
+    suc: 178, "178": "suc",
     /**
      * -sna
      */
-    snaY: 173, "173": "snaY",
+    snaY: 179, "179": "snaY",
     /**
      * -ha
      */
-    ha: 174, "174": "ha",
+    ha: 180, "180": "ha",
 });
 /**
  * The complete list of *uṇādi pratyaya*s.
@@ -2933,7 +2961,7 @@ export const Unadi = Object.freeze({
     /**
      * -sTa
      */
-    sTan: 308, "308": "sTan",
+    Tan: 308, "308": "Tan",
     /**
      * -sma
      */
@@ -3046,12 +3074,59 @@ export class Vidyut {
         wasm.__wbg_vidyut_free(ptr, 0);
     }
     /**
+     * Decodes a string made by `encodeLisp` into the canonical Lisp expression (SLP1). Returns
+     * `{ value, error }`: `value` is the expression, or null (and `error` is set) if the string
+     * is not valid or was changed.
+     * @param {string} encoded
+     * @returns {any}
+     */
+    decodeLisp(encoded) {
+        const ptr0 = passStringToWasm0(encoded, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
+        const len0 = WASM_VECTOR_LEN;
+        const ret = wasm.vidyut_decodeLisp(this.__wbg_ptr, ptr0, len0);
+        return ret;
+    }
+    /**
+     * Encodes a Lisp expression (SLP1) as a short, tamper-evident string. Returns
+     * `{ value, error }`: `value` is the string, or null if the expression cannot be encoded.
+     * @param {string} expression
+     * @returns {any}
+     */
+    encodeLisp(expression) {
+        const ptr0 = passStringToWasm0(expression, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
+        const len0 = WASM_VECTOR_LEN;
+        const ret = wasm.vidyut_encodeLisp(this.__wbg_ptr, ptr0, len0);
+        return ret;
+    }
+    /**
      * Wrapper for `Vyakarana::derive_dhatus`.
      * @param {any} val
      * @returns {any}
      */
     deriveDhatus(val) {
         const ret = wasm.vidyut_deriveDhatus(this.__wbg_ptr, val);
+        return ret;
+    }
+    /**
+     * Evaluates a Lisp-style expression (see `vyakarana_lisp_wrap`) and returns a
+     * `WebEvaluation`. Errors are returned in the `error` field.
+     * @param {string} input
+     * @returns {any}
+     */
+    evaluateLisp(input) {
+        const ptr0 = passStringToWasm0(input, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
+        const len0 = WASM_VECTOR_LEN;
+        const ret = wasm.vidyut_evaluateLisp(this.__wbg_ptr, ptr0, len0);
+        return ret;
+    }
+    /**
+     * Returns the names (`puM`, `strI`, `napuMsaka`) of the lingas in which the krdanta of `val`
+     * (`KrdantaArgs`) is shown as a subanta. See `Krt::krdanta_lingas`.
+     * @param {any} val
+     * @returns {any}
+     */
+    krdantaLingas(val) {
+        const ret = wasm.vidyut_krdantaLingas(this.__wbg_ptr, val);
         return ret;
     }
     /**
@@ -3084,6 +3159,18 @@ export class Vidyut {
         return ret;
     }
     /**
+     * Loads the dhatupatha (the text of `dhatupatha.tsv`) that `evaluateLisp` uses to resolve a
+     * dhatu whose svara markers were left out. Returns false if the text is not valid.
+     * @param {string} tsv
+     * @returns {boolean}
+     */
+    loadDhatupatha(tsv) {
+        const ptr0 = passStringToWasm0(tsv, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
+        const len0 = WASM_VECTOR_LEN;
+        const ret = wasm.vidyut_loadDhatupatha(this.__wbg_ptr, ptr0, len0);
+        return ret !== 0;
+    }
+    /**
      * Wrapper for `Vyakarana::derive_stryantas`.
      * @param {any} val
      * @returns {any}
@@ -3093,12 +3180,34 @@ export class Vidyut {
         return ret;
     }
     /**
+     * Returns the values that an expression accepts in its enum-valued slots (krts, taddhitas,
+     * lakaras, ...), so that an editor can suggest them.
+     * @returns {any}
+     */
+    lispCompletions() {
+        const ret = wasm.vidyut_lispCompletions(this.__wbg_ptr);
+        return ret;
+    }
+    /**
      * Wrapper for `Vyakarana::derive_taddhitantas`.
      * @param {any} val
      * @returns {any}
      */
     deriveTaddhitantas(val) {
         const ret = wasm.vidyut_deriveTaddhitantas(this.__wbg_ptr, val);
+        return ret;
+    }
+    /**
+     * Returns the expression `(sup (:kft ...) LINGA)` for the krdanta of `val` (`KrdantaArgs`),
+     * or `null` if it cannot be written. `linga` is `puM`, `strI` or `napuMsaka`.
+     * @param {any} val
+     * @param {string} linga
+     * @returns {any}
+     */
+    krdantaSubantaLisp(val, linga) {
+        const ptr0 = passStringToWasm0(linga, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
+        const len0 = WASM_VECTOR_LEN;
+        const ret = wasm.vidyut_krdantaSubantaLisp(this.__wbg_ptr, val, ptr0, len0);
         return ret;
     }
     /**
@@ -3155,9 +3264,6 @@ function __wbg_get_imports() {
         const ret = arg0.call(arg1);
         return ret;
     }, arguments) };
-    imports.wbg.__wbg_debug_fac91d3e1dcb5682 = function(arg0, arg1) {
-        console.debug(getStringFromWasm0(arg0, arg1));
-    };
     imports.wbg.__wbg_done_f22c1561fa919baa = function(arg0) {
         const ret = arg0.done;
         return ret;
@@ -3272,6 +3378,10 @@ function __wbg_get_imports() {
         const ret = arg0.value;
         return ret;
     };
+    imports.wbg.__wbindgen_bigint_from_u64 = function(arg0) {
+        const ret = BigInt.asUintN(64, arg0);
+        return ret;
+    };
     imports.wbg.__wbindgen_boolean_get = function(arg0) {
         const v = arg0;
         const ret = typeof(v) === 'boolean' ? (v ? 1 : 0) : 2;
@@ -3332,6 +3442,10 @@ function __wbg_get_imports() {
         const ret = typeof(obj) === 'number' ? obj : undefined;
         getDataViewMemory0().setFloat64(arg0 + 8 * 1, isLikeNone(ret) ? 0 : ret, true);
         getDataViewMemory0().setInt32(arg0 + 4 * 0, !isLikeNone(ret), true);
+    };
+    imports.wbg.__wbindgen_number_new = function(arg0) {
+        const ret = arg0;
+        return ret;
     };
     imports.wbg.__wbindgen_string_get = function(arg0, arg1) {
         const obj = arg1;
