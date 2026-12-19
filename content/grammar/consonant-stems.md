@@ -255,15 +255,7 @@ gender: m
 gloss: great
 grades: true
 from: 115
-forms: |
-  महान् महान्तौ महान्तः
-  महान्तम् महान्तौ महतः
-  महता महद्भ्याम् महद्भिः
-  महते महद्भ्याम् महद्भ्यः
-  महतः महद्भ्याम् महद्भ्यः
-  महतः महतोः महताम्
-  महति महतोः महत्सु
-  महन् महान्तौ महान्तः
+derive: { krdanta: { dhatu: { aupadeshika: 'maha~', gana: Bhvadi, sanadi: [], prefixes: [] }, unadi: ati } }
 ```
 
 > @deva[पश्चिमायाम् अपि दिशि महान्तम् अचलोपमम्]
@@ -475,25 +467,17 @@ gender: m
 gloss: eastern
 grades: true
 from: 104
-forms: |
-  प्राङ् प्राञ्चौ प्राञ्चः
-  प्राञ्चम् प्राञ्चौ प्राचः
-  प्राचा प्राग्भ्याम् प्राग्भिः
-  प्राचे प्राग्भ्याम् प्राग्भ्यः
-  प्राचः प्राग्भ्याम् प्राग्भ्यः
-  प्राचः प्राचोः प्राचाम्
-  प्राचि प्राचोः प्राक्षु
-  प्राङ् प्राञ्चौ प्राञ्चः
+derive: { krdanta: { dhatu: { aupadeshika: 'ancu~', gana: Bhvadi, sanadi: [], prefixes: [pra] }, krt: kvin } }
 ```
 
 ```forms
 cells: [N.s, A.p, I.s, I.p]
 from: 104
 stems:
-  - { stem: प्रत्यञ्च्, gender: m, gloss: western, at: { N.s: प्रत्यङ्, A.p: प्रतीचः, I.s: प्रतीचा, I.p: प्रत्यग्भिः } }
-  - { stem: उदञ्च्, gender: m, gloss: northern, at: { N.s: उदङ्, A.p: उदीचः, I.s: उदीचा, I.p: उदग्भिः } }
+  - { stem: प्रत्यञ्च्, gender: m, gloss: western, derive: { krdanta: { dhatu: { aupadeshika: 'ancu~', gana: Bhvadi, sanadi: [], prefixes: [prati] }, krt: kvin } } }
+  - { stem: उदञ्च्, gender: m, gloss: northern, derive: { krdanta: { dhatu: { aupadeshika: 'ancu~', gana: Bhvadi, sanadi: [], prefixes: [ud] }, krt: kvin } } }
   - { stem: सम्यञ्च्, gender: m, gloss: "right, together", at: { N.s: सम्यङ्, A.p: समीचः, I.s: समीचा, I.p: सम्यग्भिः } }
-  - { stem: अन्वञ्च्, gender: m, gloss: following, at: { N.s: अन्वङ्, A.p: अनूचः, I.s: अनूचा, I.p: अन्वग्भिः } }
+  - { stem: अन्वञ्च्, gender: m, gloss: following, derive: { krdanta: { dhatu: { aupadeshika: 'ancu~', gana: Bhvadi, sanadi: [], prefixes: [anu] }, krt: kvin } } }
   - { stem: तिर्यञ्च्, gender: m, gloss: crosswise; animal, at: { N.s: तिर्यङ्, A.p: तिरश्चः, I.s: तिरश्चा, I.p: तिर्यग्भिः } }
 ```
 
@@ -557,15 +541,7 @@ gender: m
 gloss: bearing all
 grades: true
 from: 100
-forms: |
-  विश्ववाट् विश्ववाहौ विश्ववाहः
-  विश्ववाहम् विश्ववाहौ विश्वौहः
-  विश्वौहा विश्ववाड्भ्याम् विश्ववाड्भिः
-  विश्वौहे विश्ववाड्भ्याम् विश्ववाड्भ्यः
-  विश्वौहः विश्ववाड्भ्याम् विश्ववाड्भ्यः
-  विश्वौहः विश्वौहोः विश्वौहाम्
-  विश्वौहि विश्वौहोः विश्ववाट्सु
-  विश्ववाट् विश्ववाहौ विश्ववाहः
+derive: { krdanta: { dhatu: { aupadeshika: 'va\ha~^', gana: Bhvadi, sanadi: [], prefixes: [] }, krt: Rvi, upapada: { stem: viSva, linga: Pum, vibhakti: Dvitiya, vacana: Eka } } }
 ```
 
 - @deva[तुरासाह्] "Indra": स् becomes ष् where the stem ends in ड् or ट्,

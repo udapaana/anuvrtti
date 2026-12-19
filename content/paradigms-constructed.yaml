@@ -23,16 +23,9 @@
   पुंलिङ्ग:
     kale: 115
     note: अ is lengthened and न् inserted in the strong cases (महान्, महान्तम्); vocative महन्; the rest like धीमत्
-    base: { basic: mahat }
-    cells:
-      प्रथमा|एकवचन: महान्
-      प्रथमा|द्विवचन: महान्तौ
-      प्रथमा|बहुवचन: महान्तः
-      सम्बोधन|एकवचन: महन्
-      सम्बोधन|द्विवचन: महान्तौ
-      सम्बोधन|बहुवचन: महान्तः
-      द्वितीया|एकवचन: महान्तम्
-      द्वितीया|द्विवचन: महान्तौ
+    # derived, since 13beec7, from the root and its uṇādi affix (vidyut-issues: mahat);
+    # the bare stem mahat still misses 6.4.10
+    base: { krdanta: { dhatu: { aupadeshika: 'maha~', gana: Bhvadi, sanadi: [], prefixes: [] }, unadi: ati } }
   नपुंसकलिङ्ग:
     kale: 115
     note: neuter N. V. A. महत्, महती, महान्ति; the rest like the masculine
