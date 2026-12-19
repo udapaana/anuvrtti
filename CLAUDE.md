@@ -82,6 +82,12 @@ scripts/import-mw-gloss.ts` once) and commit the snapshot with the change —
 `docs/ARCHITECTURE.md`. The glosses are Monier-Williams, CC BY-SA 4.0: keep the
 credit on the text page and at `/about#credits`.
 
+A text's own translation (`translation.ours.yaml`, read with a commentary, as
+the Bhāgavata's was with Śrīdhara) is made by the **`translate-text`** skill
+(`.claude/skills/translate-text/`, tools in `scripts/translate/`). Its working
+files go to a `claude/wip-translate-<id>` branch as they land
+(`scripts/translate/wip.sh`), never only to the container's disk.
+
 ## Working on the sūtra path
 
 Read **`docs/PATH_AUTHORING.md` first**, especially the voice section — the
