@@ -73,3 +73,7 @@ static/data/analyses/
 # snapshot-text.ts swaps a text's analyses in through these
 data/text-analyses/*.tmp-*/
 data/text-analyses/*.old-*/
+
+# Working files of a translation in progress (scripts/translate/); snapshotted
+# to a claude/wip-translate-<id> branch by scripts/translate/wip.sh.
+/work/
