@@ -151,3 +151,8 @@ earlier: two different grammars, no diff, nothing to say so.
 matches CI. To move it: bump `VIDYUT_REV`, rerun the script, run `bun run
 check`, and commit the three together. **If the baselines move, that is the
 review** — an engine change that alters the corpus should be visible as one.
+
+Where vidyut is wrong, log it in **`content/vidyut-issues.yaml`**: the input,
+what it gave, what is right and by which sūtra, and the workaround. `bun
+scripts/check-vidyut-issues.ts` reruns every case; after a bump, a *fixed*
+entry means its workaround can go.

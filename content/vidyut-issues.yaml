@@ -1,0 +1,206 @@
+# Where vidyut-prakriya is wrong, or hard to use — AUTHORED.
+#
+# vidyut decides what the corpus means (CLAUDE.md, "The grammar engine is
+# pinned"), so an error in it is an error on the site unless something here
+# works around it. This file records each one: what we asked, what it gave,
+# what is right and on whose authority, and where we patched over it.
+#
+#   bun scripts/check-vidyut-issues.ts
+#
+# reruns every case against the pinned engine and says, for each, whether it
+# is still open, fixed, or changed. Run it after moving VIDYUT_REV: a fixed
+# issue means its workaround can go.
+#
+# Kinds:
+#   wrong     correct input, wrong form — an engine bug, to report upstream
+#   input     the form is wrong only because the stem was given bare; the
+#             right derivation fixes it. Not a bug: a note for authors.
+#   feature   something the grammar allows that the API cannot ask for
+#   api       how the engine fails, rather than what it derives
+#
+# Per case: `input` is a pratipadika exactly as deriveSubantas takes it,
+# `gender` m/f/n, and `cells` maps a cell (N A I D Ab G L V . s d p) to
+# `got` (every form vidyut gave at the pin) and `want` (the correct forms).
+# A case is fixed when every `want` form comes back and none of the wrong
+# ones (in `got`, not in `want`) does.
+#
+# `reported` is the upstream issue's URL once there is one.
+
+pinned: cf61c6fc51444033c99efba259855021a5274b6f
+issues:
+
+- id: mahat
+  kind: wrong
+  title: महत् does not lengthen its अ in the strong cases
+  rule: 6.4.10 सान्तमहतः संयोगस्य — the penult of महत् is lengthened before a सर्वनामस्थान ending
+  kale: 115
+  workaround:
+    - content/grammar/consonant-stems.md (the महत् table is typed)
+    - content/paradigms-constructed.yaml (महत्)
+  reported: null
+  cases:
+    - input: { krdanta: { dhatu: { aupadeshika: 'maha~', gana: Bhvadi, sanadi: [], prefixes: [] }, unadi: ati } }
+      gender: m
+      cells:
+        N.s: { got: [महन्], want: [महान्] }
+        A.s: { got: [महन्तम्], want: [महान्तम्] }
+
+- id: anc-weak
+  kind: wrong
+  title: -अञ्च् stems do not lengthen the vowel before the weak stem -च्
+  rule: 6.3.138 चौ — after अच् loses its अ (6.4.138), the preceding vowel is lengthened; 6.4.139 उद ईत् for उदञ्च्
+  kale: 104
+  workaround:
+    - content/grammar/consonant-stems.md (the -अञ्च् tables are typed)
+    - content/paradigms-constructed.yaml (उदञ्च्, feminine)
+  reported: null
+  cases:
+    - input: { krdanta: { dhatu: { aupadeshika: 'ancu~', gana: Bhvadi, sanadi: [], prefixes: [pra] }, krt: kvin } }
+      gender: m
+      cells:
+        A.p: { got: [प्रचः], want: [प्राचः] }
+        I.s: { got: [प्रचा], want: [प्राचा] }
+    - input: { krdanta: { dhatu: { aupadeshika: 'ancu~', gana: Bhvadi, sanadi: [], prefixes: [prati] }, krt: kvin } }
+      gender: m
+      cells:
+        A.p: { got: [प्रतिचः], want: [प्रतीचः] }
+    - input: { krdanta: { dhatu: { aupadeshika: 'ancu~', gana: Bhvadi, sanadi: [], prefixes: [ud] }, krt: kvin } }
+      gender: m
+      cells:
+        A.p: { got: [उच्चः], want: [उदीचः] }
+
+- id: samyanc-tiryanc
+  kind: wrong
+  title: सम्यञ्च् and तिर्यञ्च् are not formed at all
+  rule: 6.3.93 समः समि (सम् becomes समि before अञ्च्); 6.3.94 तिरसस्तिर्यलोपे (तिरस् becomes तिरि where अ is not lost)
+  kale: 104
+  workaround:
+    - content/grammar/consonant-stems.md (typed)
+  reported: null
+  cases:
+    - input: { krdanta: { dhatu: { aupadeshika: 'ancu~', gana: Bhvadi, sanadi: [], prefixes: [sam] }, krt: kvin } }
+      gender: m
+      cells:
+        N.s: { got: [समङ्], want: [सम्यङ्] }
+        A.p: { got: [संचः, सञ्चः], want: [समीचः] }
+    - input: { krdanta: { dhatu: { aupadeshika: 'ancu~', gana: Bhvadi, sanadi: [], prefixes: [tiras] }, krt: kvin } }
+      gender: m
+      cells:
+        N.s: { got: [तिरोङ्], want: [तिर्यङ्] }
+        A.p: { got: [तिरश्चः], want: [तिरश्चः] }
+
+- id: samraj
+  kind: wrong
+  title: सम् before राज् keeps its म्
+  rule: 8.3.25 मो राजि समः क्वौ — the म् of सम् stays म् (not anusvāra) before राज् + क्विप्
+  kale: 97
+  workaround: []
+  reported: null
+  cases:
+    - input: { krdanta: { dhatu: { aupadeshika: 'rAjf~^', gana: Bhvadi, sanadi: [], prefixes: [sam] }, krt: kvip } }
+      gender: m
+      cells:
+        N.s: { got: [संराट्, संराड्], want: [सम्राट्] }
+        I.s: { got: [संराजा], want: [सम्राजा] }
+
+- id: visvavah
+  kind: wrong
+  title: विश्ववाह् takes a consonantal ending in the genitive plural
+  rule: 6.4.132 वाह ऊठ् — the weak stem is विश्वौह्, and -आम् begins with a vowel
+  kale: 100
+  workaround:
+    - content/grammar/consonant-stems.md (the विश्ववाह् table is typed)
+  reported: null
+  cases:
+    - input: { krdanta: { dhatu: { aupadeshika: 'va\ha~^', gana: Bhvadi, sanadi: [], prefixes: [] }, krt: Rvi, upapada: { stem: viSva, linga: Pum, vibhakti: Dvitiya, vacana: Eka } } }
+      gender: m
+      cells:
+        G.p: { got: [विश्ववाट्त्साम्, विश्ववाट्साम्], want: [विश्वौहाम्] }
+
+- id: dadat-neuter-dual
+  kind: wrong
+  title: ददत् inserts न् in the neuter dual
+  rule: 7.1.78 नाभ्यस्ताच्छतुः — a शतृ after a reduplicated stem takes no नुम्; 7.1.79 allows it in the neuter plural only
+  kale: 116
+  workaround:
+    - content/grammar/consonant-stems.md (only filters to ददती)
+  reported: null
+  cases:
+    - input: { krdanta: { dhatu: { aupadeshika: 'qudA\Y', gana: Juhotyadi, sanadi: [], prefixes: [] }, krt: Satf } }
+      gender: n
+      cells:
+        N.d: { got: [ददन्ती, ददती], want: [ददती] }
+        N.p: { got: [ददन्ति, ददति], want: [ददन्ति, ददति] }
+
+- id: bare-root-nouns
+  kind: input
+  title: a root noun given as a bare stem misses the rules its root and affix bring
+  rule: "8.2.76 र्वोरुपधाया दीर्घ इकः (गीः), 8.2.32 दादेर्धातोर्घः (कामधुक्), 8.3.59 आदेशप्रत्यययोः (दीर्घायुषौ) — each needs the root or the affix to be known"
+  note: >
+    Give the derivation instead: गिर् and पुर् as gF/pF + kvip; आशिस् as AN +
+    SAsu~ + kvip; -दुह् with its upapada + kvip; भगवत् as Baga + matup;
+    -आयुस् from its uṇādi affix. content/paradigms-constructed.yaml still
+    builds आशिष् and कामदुह् from Kāle for want of this; both derive correctly
+    and could move to their derivations.
+  workaround:
+    - content/paradigms-constructed.yaml (आशिष्, कामदुह्, दीर्घायुस्)
+  reported: null
+  cases:
+    - input: { basic: gir }
+      gender: f
+      cells:
+        N.s: { got: [गिः], want: [गीः] }
+    - input: { basic: ASiz }
+      gender: f
+      cells:
+        N.s: { got: [आशिट्, आशिड्], want: [आशीः] }
+    - input: { basic: kAmaduh }
+      gender: f
+      cells:
+        N.s: { got: [कामदुट्, कामदुड्], want: [कामधुक्] }
+    - input: { basic: dIrGAyus }
+      gender: m
+      cells:
+        N.d: { got: [दीर्घायुसौ], want: [दीर्घायुषौ] }
+    - input: { basic: Bagavat }
+      gender: m
+      cells:
+        N.s: { got: [भगवत्, भगवद्], want: [भगवान्] }
+
+- id: anvadesa
+  kind: feature
+  title: no way to ask for एतद्'s and इदम्'s re-mention forms (एनम्, एनेन)
+  rule: 2.4.34 द्वितीयाटौस्स्वेनः — in re-mention (अन्वादेश) एतद् and इदम् become एन before the accusative, the instrumental singular and -ओस्
+  kale: 135
+  workaround:
+    - content/paradigms-constructed.yaml (एतद्)
+  reported: null
+
+- id: bad-input-unreachable
+  kind: api
+  title: a malformed input traps with "unreachable" instead of an error
+  note: >
+    An unknown gaṇa, for one, raises RuntimeError "Unreachable code should
+    not be executed", with nothing to say which field was wrong. The module
+    recovers: later valid calls succeed.
+  workaround: []
+  reported: null
+
+- id: required-optionals
+  kind: api
+  title: fields that read as optional trap the module when left out
+  note: >
+    A dhātu without sanadi or prefixes, or a tiṅanta without skip_at_agama,
+    traps with "unreachable" and no message (CLAUDE.md, src/lib/prakriya.ts).
+    An error naming the missing field would save an afternoon each time.
+  workaround:
+    - src/lib/prakriya.ts (always passes them)
+  reported: null
+
+- id: upapada-debug
+  kind: api
+  title: a derivation with an upapada prints a debug line
+  note: every such call writes "[vidyut debug]" to console.log; build-grammar.ts silences it around the call.
+  workaround:
+    - scripts/build-grammar.ts
+  reported: null

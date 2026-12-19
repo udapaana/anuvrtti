@@ -155,6 +155,12 @@ const ok = cites.match(/confirmed\s+(\d+)/);
 const miss = cites.match(/MISSING\s+(\d+)/);
 console.log(`  · citations: ${ok ? ok[1] : '?'} confirmed against vidyut, ${miss ? miss[1] : '?'} to review`);
 
+// 4b. the engine's known errors — soft. content/vidyut-issues.yaml logs where
+// vidyut is wrong; a fixed or changed entry after a VIDYUT_REV bump is the cue
+// to drop a workaround or rewrite the entry.
+const vi = (await run(['bun', 'scripts/check-vidyut-issues.ts', '--quiet'])).trim().split('\n').pop();
+console.log(`  · ${vi} (content/vidyut-issues.yaml)`);
+
 // 5. grammatical completeness — soft, and the largest backlog in the corpus.
 // Reported as one line here; `bun run complete` breaks it down and names the
 // readings to fix first.
