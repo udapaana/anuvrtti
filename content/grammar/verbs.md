@@ -51,8 +51,8 @@ rows:
 The boundary between the two kinds is not quite the boundary between the
 classes. Nearly every root of the tenth class is formed with the causal affix,
 and so is really derivative; and a few roots of the other classes take an
-affix of their own before the terminations, गुप् "protect" making गोपायति,
-कम् "love" making कामयते, and so on. Kāle counts all these as derivative.
+affix of their own before the terminations, गुप् "protect" making गोपायति
+(@sutra[3.1.28]), कम् "love" making कामयते (@sutra[3.1.30]), and so on. Kāle counts all these as derivative.
 
 In Kāle: @ref[378] (a), @ref[379] and @ref[385].
 
@@ -308,15 +308,15 @@ it begins with and the word आदि "and the rest". The class decides the
 | class | name | विकरण | the base |
 |---|---|---|---|
 | 1 | भ्वादि | शप् (@sutra[3.1.68]) | अ, after the root strengthened: भव |
-| 2 | अदादि | none: शप् is lost | the root: अद् |
-| 3 | जुहोत्यादि | none: शप् is lost, and the root reduplicated | जुहो, जुहु |
+| 2 | अदादि | none: शप् is lost (@sutra[2.4.72]) | the root: अद् |
+| 3 | जुहोत्यादि | none: शप् is lost (@sutra[2.4.75]), and the root reduplicated | जुहो, जुहु |
 | 4 | दिवादि | श्यन् (@sutra[3.1.69]) | य: दीव्य |
 | 5 | स्वादि | श्नु (@sutra[3.1.73]) | नु, नो: सुनु, सुनो |
 | 6 | तुदादि | श (@sutra[3.1.77]) | अ, after the root unchanged: तुद |
 | 7 | रुधादि | श्नम् (@sutra[3.1.78]) | न inside the root: रुणध्, रुन्ध् |
 | 8 | तनादि | उ (@sutra[3.1.79]) | उ, ओ: तनु, तनो |
 | 9 | क्र्यादि | श्ना (@sutra[3.1.81]) | ना, नी: क्रीणा, क्रीणी |
-| 10 | चुरादि | णिच्, then शप् | अय, after the root strengthened: चोरय |
+| 10 | चुरादि | णिच् (@sutra[3.1.25]), then शप् | अय, after the root strengthened: चोरय |
 
 ```verbforms
 cells: [3.s, 3.p, 1.s]
@@ -366,7 +366,7 @@ terminations in the shapes the rules leave them, and for the first group
 Kāle gives them as they meet a base in अ. The reader should learn these four
 tables; nearly every finite verb of the special tenses is made from them.
 
-**लट्, the present.**
+**लट्, the present** (@sutra[3.2.123]).
 
 | | परस्मैपद sg. | du. | pl. | आत्मनेपद sg. | du. | pl. |
 |---|---|---|---|---|---|---|
