@@ -144,11 +144,13 @@ issues:
   note: >
     Give the derivation instead: गिर् and पुर् as gF/pF + kvip; आशिस् as AN +
     SAsu~ + kvip; -दुह् with its upapada + kvip; भगवत् as Baga + matup;
-    -आयुस् from its uṇādi affix. content/paradigms-constructed.yaml still
+    -आयुस् from its uṇādi affix; दोस् as dam + डोसि (unadi qosi), whose स्
+    is an affix's and so becomes ष्. content/paradigms-constructed.yaml still
     builds आशिष् and कामदुह् from Kāle for want of this; both derive correctly
     and could move to their derivations.
   workaround:
     - content/paradigms-constructed.yaml (आशिष्, कामदुह्, दीर्घायुस्)
+    - content/grammar/irregular-nouns.md (दोस्, typed with from: 129)
   reported: null
   cases:
     - input: { basic: gir }
@@ -171,6 +173,503 @@ issues:
       gender: m
       cells:
         N.s: { got: [भगवत्, भगवद्], want: [भगवान्] }
+    - input: { basic: dos }
+      gender: m
+      cells:
+        N.d: { got: [दोसौ], want: [दोषौ] }
+
+- id: ugit-nadi-nut
+  kind: wrong
+  title: a feminine in ई made by उगितश्च gets no नुट् in the genitive plural
+  rule: 7.1.54 ह्रस्वनद्यापो नुट् — -आम् after a नदी takes नुट्; the ई of 4.1.6 उगितश्च makes a नदी like any other
+  note: >
+    The feminine of a stem in -मत्, -ईयस् or -अत् (शतृ), derived with its
+    linga, gives -याम् in the genitive plural: the locative singular's
+    ending, with no न्. The other 23 cells are right. कर्त्री (4.1.5) is not
+    affected. The same stems given as nyap decline correctly.
+  kale: 75
+  workaround:
+    - content/grammar/declension.md (धीमती as nyap DImatI)
+    - content/grammar/comparison.md (गरीयसी as nyap garIyasI)
+  reported: null
+  cases:
+    - input: { taddhitanta: { stem: DI, taddhita: matup } }
+      gender: f
+      cells:
+        G.p: { got: [धीमत्याम्], want: [धीमतीनाम्] }
+    - input: { taddhitanta: { stem: guru, taddhita: Iyasun } }
+      gender: f
+      cells:
+        G.p: { got: [गरीयस्याम्], want: [गरीयसीनाम्] }
+    - input: { taddhitanta: { stem: laGu, taddhita: Iyasun } }
+      gender: f
+      cells:
+        G.p: { got: [लघीयस्याम्], want: [लघीयसीनाम्] }
+    - input: { krdanta: { dhatu: { aupadeshika: 'BU', gana: Bhvadi, sanadi: [], prefixes: [] }, krt: Satf } }
+      gender: f
+      cells:
+        G.p: { got: [भवन्त्याम्], want: [भवन्तीनाम्] }
+
+- id: asthi-anan
+  kind: wrong
+  title: अस्थि, दधि, सक्थि, अक्षि take अनङ् before consonant endings too
+  rule: 7.1.75 अस्थिदधिसक्थ्यक्ष्णामनङुदात्तः — from the instrumental on, but only before a vowel, which it takes from 7.1.73 (इकोऽचि विभक्तौ)
+  note: >
+    vidyut puts the substitute before -भ्याम्, -भिस्, -भ्यस् and -सु as well
+    (अस्थभिः, अस्थसु), and in the genitive plural keeps the अ of अन्
+    (अस्थानाम्), where -आम् should drop it (6.4.134) to give अस्थ्नाम्.
+  kale: 126
+  workaround:
+    - content/grammar/irregular-nouns.md (अस्थि's paradigm and the other three, typed with from: 126)
+  reported: null
+  cases:
+    - input: { basic: asTi }
+      gender: n
+      cells:
+        I.d: { got: [अस्थभ्याम्], want: [अस्थिभ्याम्] }
+        I.p: { got: [अस्थभिः], want: [अस्थिभिः] }
+        L.p: { got: [अस्थसु], want: [अस्थिषु] }
+        G.p: { got: [अस्थानाम्], want: [अस्थ्नाम्] }
+    - input: { basic: daDi }
+      gender: n
+      cells:
+        I.p: { got: [दधभिः], want: [दधिभिः] }
+        G.p: { got: [दधानाम्], want: [दध्नाम्] }
+    - input: { basic: sakTi }
+      gender: n
+      cells:
+        I.p: { got: [सक्थभिः], want: [सक्थिभिः] }
+        G.p: { got: [सक्थानाम्], want: [सक्थ्नाम्] }
+    - input: { basic: akzi }
+      gender: n
+      cells:
+        I.p: { got: [अक्षभिः], want: [अक्षिभिः] }
+        G.p: { got: [अक्षाणाम्], want: [अक्ष्णाम्] }
+
+- id: jaras
+  kind: wrong
+  title: जरा's substitute जरस् takes -आम् in the locative singular
+  rule: 7.2.101 जराया जरसन्यतरस्याम् — जरस् before a vowel ending; once it stands, the stem is no longer आ-final, so 7.3.116 ङेराम्नद्याम्नीभ्यः cannot give -आम्
+  note: >
+    Given as nyap. The locative singular has जरसाम् for जरसि, and the
+    genitive plural lacks जरसाम्. Given bare (basic jarA), the paradigm is
+    broken throughout, as any आ-stem given bare is.
+  kale: 128
+  workaround:
+    - content/grammar/irregular-nouns.md (जरा, typed with from: 128)
+  reported: null
+  cases:
+    - input: { nyap: jarA }
+      gender: f
+      cells:
+        L.s: { got: [जरसाम्, जरायाम्], want: [जरसि, जरायाम्] }
+        G.p: { got: [जराणाम्], want: [जराणाम्, जरसाम्] }
+
+- id: nirjara
+  kind: feature
+  title: no way to give निर्जर and अजर as compounds of जरा, and so no जरस्
+  rule: 7.2.101 जराया जरसन्यतरस्याम्, reaching the shortened -जर by एकदेशविकृतमनन्यवत्
+  note: >
+    deriveSubantas takes no samāsa, and a bare stem cannot say that its -जर
+    is जरा. evaluateLisp does take one, (:samAsa bahuvrIhi (:avyaya nis)
+    (:sup (:nyAp jarA) ...)), but gives the masculine nominative dual
+    निर्जरे and निर्जरकौ, still with no जरस्.
+  kale: 128
+  workaround:
+    - content/grammar/irregular-nouns.md (निर्जर, typed with from: 128)
+  reported: null
+  cases:
+    - input: { basic: nirjara }
+      gender: m
+      cells:
+        N.d: { got: [निर्जरौ], want: [निर्जरौ, निर्जरसौ] }
+        I.s: { got: [निर्जरेण], want: [निर्जरेण, निर्जरसा] }
+        L.s: { got: [निर्जरे], want: [निर्जरे, निर्जरसि] }
+
+- id: padadi-substitutes
+  kind: wrong
+  title: नासिका, निशा, पृतना, मांस, सानु and a derived दोस् never take their short stems
+  rule: "6.1.63 पद्दन्नोमास्हृन्निशसन्यूषन्दोषन्यकञ्छकन्नुदन्नासञ्छस्प्रभृतिषु, and its वार्त्तिक मांसपृतनासानूनां मांस्पृत्स्नवो वाच्याः — optional substitutes from the accusative plural on"
+  note: >
+    The rule works for पाद, दन्त, मास, हृदय and the others given bare, and
+    for नासिका and निशा given bare too, but those then decline wrongly as
+    आ-stems given bare (nominative नासिकाः). Given as nyap, the right input,
+    they get no substitute. The वार्त्तिक's three are not done at all. दोस्
+    given bare has दोष्णा, but derived (see bare-root-nouns) it loses it.
+  kale: 129
+  workaround:
+    - content/grammar/irregular-nouns.md (the six, typed with from: 129)
+  reported: null
+  cases:
+    - input: { nyap: nAsikA }
+      gender: f
+      cells:
+        A.p: { got: [नासिकाः], want: [नासिकाः, नसः] }
+        I.s: { got: [नासिकया], want: [नासिकया, नसा] }
+    - input: { nyap: niSA }
+      gender: f
+      cells:
+        A.p: { got: [निशाः], want: [निशाः, निशः] }
+        I.s: { got: [निशया], want: [निशया, निशा] }
+    - input: { nyap: pftanA }
+      gender: f
+      cells:
+        A.p: { got: [पृतनाः], want: [पृतनाः, पृतः] }
+        I.s: { got: [पृतनया], want: [पृतनया, पृता] }
+    - input: { basic: mAMsa }
+      gender: n
+      cells:
+        I.s: { got: [मांसेन], want: [मांसेन, मांसा] }
+        I.p: { got: [मांसैः], want: [मांसैः, मान्भिः] }
+    - input: { basic: sAnu }
+      gender: n
+      cells:
+        I.s: { got: [सानुना], want: [सानुना, स्नुना] }
+        I.p: { got: [सानुभिः], want: [सानुभिः, स्नुभिः] }
+    - input: { krdanta: { dhatu: { aupadeshika: 'damu~', gana: Divadi, sanadi: [], prefixes: [] }, unadi: qosi } }
+      gender: m
+      cells:
+        A.p: { got: [दोषः], want: [दोषः, दोष्णः] }
+        I.s: { got: [दोषा], want: [दोषा, दोष्णा] }
+
+- id: bhasitapumska
+  kind: feature
+  title: no way to ask deriveSubantas for the masculine forms of a neuter adjective
+  rule: 7.1.74 तृतीयादिषु भाषितपुंस्कं पुंवद्गालवस्य — a neuter that is also used in the masculine with the same sense may take the masculine forms before a vowel ending from the instrumental on
+  note: >
+    The engine has the rule: evaluateLisp with the atom BAzitapuMska, as in
+    (sup (:prAtipadika Suci) napuMsaka caturTI eka BAzitapuMska), gives
+    शुचये and शुचिने. deriveSubantas has no field for it, and does not apply
+    it even to a तृच् derivation, which is always भाषितपुंस्क.
+  kale: 70
+  workaround:
+    - content/grammar/short-vowel-stems.md (शुचि, typed with from: 70)
+    - content/grammar/long-vowel-stems.md (धातृ neuter, typed with from: 81)
+  reported: null
+  cases:
+    - input: { basic: Suci }
+      gender: n
+      cells:
+        D.s: { got: [शुचिने], want: [शुचये, शुचिने] }
+        G.s: { got: [शुचिनः], want: [शुचेः, शुचिनः] }
+        G.d: { got: [शुचिनोः], want: [शुच्योः, शुचिनोः] }
+        L.s: { got: [शुचिनि], want: [शुचौ, शुचिनि] }
+    - input: { basic: guru }
+      gender: n
+      cells:
+        D.s: { got: [गुरुणे], want: [गुरवे, गुरुणे] }
+        G.s: { got: [गुरुणः], want: [गुरोः, गुरुणः] }
+    - input: { krdanta: { dhatu: { aupadeshika: 'quDA\Y', gana: Juhotyadi, sanadi: [], prefixes: [] }, krt: tfc } }
+      gender: n
+      cells:
+        I.s: { got: [धातृणा], want: [धात्रा, धातृणा] }
+        D.s: { got: [धातृणे], want: [धात्रे, धातृणे] }
+        G.d: { got: [धातृणोः], want: [धात्रोः, धातृणोः] }
+
+- id: susakhi
+  kind: wrong
+  title: a compound in -सखि does not take सखि's strong forms
+  rule: 7.1.92 सख्युरसम्बुद्धौ and 7.1.93 अनङ् सौ, which reach a stem ending in सखि by 1.1.72 येन विधिस्तदन्तस्य
+  note: >
+    सुसखि is declined like हरि throughout. evaluateLisp's tatpuruṣa gives
+    सुसखः instead, adding टच् (5.4.91), which 5.4.69 न पूजनात् forbids
+    after सु.
+  kale: 72
+  workaround:
+    - content/grammar/short-vowel-stems.md (सुसखि, typed with from: 72)
+  reported: null
+  cases:
+    - input: { basic: susaKi }
+      gender: m
+      cells:
+        N.s: { got: [सुसखिः], want: [सुसखा] }
+        A.s: { got: [सुसखिम्], want: [सुसखायम्] }
+        N.d: { got: [सुसखी], want: [सुसखायौ] }
+        N.p: { got: [सुसखयः], want: [सुसखायः] }
+
+- id: gotra-plural
+  kind: wrong
+  title: a गोत्र word keeps its affix in the plural
+  rule: 2.4.64 यञञोश्च — यञ् and अञ् are dropped in the plural, and the वृद्धि they caused goes with them (1.1.63); for इञ् after उडुलोमन्, the वार्त्तिक लोम्नोऽपत्येषु बहुष्वकारो वक्तव्यः (on 4.1.85)
+  note: >
+    Kāle prints गार्गाः; the rule gives गर्गाः, which the chapter uses.
+  kale: 74
+  workaround:
+    - content/grammar/short-vowel-stems.md (गार्ग्य and औडुलोमि, typed with from: 74)
+  reported: null
+  cases:
+    - input: { taddhitanta: { stem: garga, taddhita: yaY } }
+      gender: m
+      cells:
+        N.p: { got: [गार्ग्याः], want: [गर्गाः] }
+        A.p: { got: [गार्ग्यान्], want: [गर्गान्] }
+        I.p: { got: [गार्ग्यैः], want: [गर्गैः] }
+    - input: { taddhitanta: { stem: uquloman, taddhita: iY } }
+      gender: m
+      cells:
+        N.p: { got: [औडुलोमयः], want: [उडुलोमाः] }
+        A.p: { got: [औडुलोमीन्], want: [उडुलोमान्] }
+        I.p: { got: [औडुलोमिभिः], want: [उडुलोमैः] }
+
+- id: khalapu-acc-pl
+  kind: wrong
+  title: खलपू has खलपुतः in the accusative plural
+  rule: 6.4.83 ओः सुपि — the ऊ of a compound of a root in ऊ becomes व् before a vowel ending, as in the nominative plural खलप्वः
+  kale: 77
+  workaround:
+    - content/grammar/long-vowel-stems.md (the accusative plural is not shown; the prose gives खलप्वः)
+  reported: null
+  cases:
+    - input: { krdanta: { dhatu: { aupadeshika: 'pUY', gana: Kryadi, sanadi: [], prefixes: [] }, krt: kvip, upapada: { stem: Kala, linga: Pum, vibhakti: Dvitiya, vacana: Eka } } }
+      gender: m
+      cells:
+        A.p: { got: [खलपुतः], want: [खलप्वः] }
+
+- id: varsabhu
+  kind: wrong
+  title: वर्षाभू takes उवङ् instead of व्
+  rule: 6.4.84 वर्षाभ्वश्च — वर्षाभू's ऊ becomes व् before a vowel ending, against 6.4.85 न भूसुधियोः
+  note: >
+    Kāle's genitive plural is वर्षाभूणाम्; vidyut gives वर्षाभूनाम्. Not
+    recorded: ṇatva across a compound needs 8.4.3, and is not clear here.
+  kale: 77
+  workaround:
+    - content/grammar/long-vowel-stems.md (in prose only, in the list of other stems)
+  reported: null
+  cases:
+    - input: { krdanta: { dhatu: { aupadeshika: 'BU', gana: Bhvadi, sanadi: [], prefixes: [] }, krt: kvip, upapada: { stem: varzA, linga: Stri, vibhakti: Saptami, vacana: Bahu } } }
+      gender: f
+      cells:
+        N.d: { got: [वर्षाभुवौ], want: [वर्षाभ्वौ] }
+        I.s: { got: [वर्षाभुवा], want: [वर्षाभ्वा] }
+        D.s: { got: [वर्षाभुवै], want: [वर्षाभ्वै] }
+
+- id: idam-neuter-plural
+  kind: wrong
+  title: इदम् has इदानि in the neuter plural
+  rule: 7.2.109 दश्च — the द् of इदम् becomes म् before a case ending, as in the masculine इमे; so इमानि
+  kale: 135
+  workaround:
+    - content/grammar/pronouns.md (the neuter row, typed with from: 135)
+  reported: null
+  cases:
+    - input: { basic: idam }
+      gender: n
+      cells:
+        N.p: { got: [इदानि], want: [इमानि] }
+        A.p: { got: [इदानि], want: [इमानि] }
+
+- id: asmaka-yusmaka
+  kind: wrong
+  title: अस्मद् and युष्मद् are not replaced before अण् and खञ्
+  rule: 4.3.2 तस्मिन्नणि च युष्माकास्माकौ — before खञ् and अण् they become युष्माक and अस्माक (4.3.3 तवकममकावेकवचने, in the singular, तवक and ममक)
+  note: >
+    With अण्, आस्मदः and यौष्मदः for आस्माकः and यौष्माकः. With खञ् the
+    right form comes, beside a spurious आस्मदीनः, यौष्मदीनः. taddhitanta
+    takes no meaning (अर्थ), so vidyut may have chosen an अण् in another
+    sense; but खञ् after these two has only the sense of 4.3.1. The singular
+    मामक, तावक cannot be asked for.
+  kale: 146
+  workaround:
+    - content/grammar/pronominal-words.md (the possessives, as a table in prose)
+  reported: null
+  cases:
+    - input: { taddhitanta: { stem: asmad, taddhita: aR } }
+      gender: m
+      cells:
+        N.s: { got: [आस्मदः], want: [आस्माकः] }
+    - input: { taddhitanta: { stem: yuzmad, taddhita: aR } }
+      gender: m
+      cells:
+        N.s: { got: [यौष्मदः], want: [यौष्माकः] }
+    - input: { taddhitanta: { stem: asmad, taddhita: KaY } }
+      gender: m
+      cells:
+        N.s: { got: [आस्माकीनः, आस्मदीनः], want: [आस्माकीनः] }
+
+- id: turiya
+  kind: wrong
+  title: चतुर् does not lose its first syllable before छ and यत्
+  rule: the वार्त्तिक on 5.2.51 चतुरश्छयतावाद्यक्षरलोपश्च — तुरीय, तुर्य "fourth"
+  kale: 163
+  workaround:
+    - content/grammar/numerals.md (in prose only)
+  reported: null
+  cases:
+    - input: { taddhitanta: { stem: catur, taddhita: Ca } }
+      gender: m
+      cells:
+        N.s: { got: [चतुरीयः], want: [तुरीयः] }
+    - input: { taddhitanta: { stem: catur, taddhita: yat } }
+      gender: m
+      cells:
+        N.s: { got: [चतुर्यः], want: [तुर्यः] }
+
+- id: sodha
+  kind: wrong
+  title: षष् + धा gives षड्धा but not षोढा
+  rule: the वार्त्तिक on 6.3.109 षष उत्वं दतृदशधासूत्तरपदादेः ष्टुत्वं च — षष् becomes षउ before धा, whose ध् becomes ढ्
+  kale: 169
+  workaround:
+    - content/grammar/numerals.md (in prose only)
+  reported: null
+  cases:
+    - input: { taddhitanta: { stem: zaz, taddhita: DA } }
+      gender: m
+      cells:
+        N.s: { got: [षड्धा], want: [षोढा, षड्धा] }
+
+- id: tiya-pronominal
+  kind: wrong
+  title: द्वितीय and तृतीय derived with तीय lose their pronominal endings
+  rule: the वार्त्तिक on 1.1.36 विभाषाप्रकरणे तीयस्य ङित्सूपसंख्यानम् — a stem in तीय may take the pronominal endings in the four ङित् cases
+  note: >
+    Given bare (basic dvitIya), vidyut gives द्वितीयस्मै or द्वितीयाय, as it
+    should; derived with its affix, only द्वितीयाय.
+  kale: 168
+  workaround:
+    - content/grammar/numerals.md (द्वितीय, तृतीय and द्वितीया as basic stems)
+  reported: null
+  cases:
+    - input: { taddhitanta: { stem: dvi, taddhita: tIya } }
+      gender: m
+      cells:
+        D.s: { got: [द्वितीयाय], want: [द्वितीयस्मै, द्वितीयाय] }
+    - input: { taddhitanta: { stem: tri, taddhita: tIya } }
+      gender: f
+      cells:
+        D.s: { got: [तृतीयायै], want: [तृतीयस्यै, तृतीयायै] }
+        G.s: { got: [तृतीयायाः], want: [तृतीयस्याः, तृतीयायाः] }
+
+- id: sas-visarga
+  kind: wrong
+  title: numeral + शस् loses its final स्
+  rule: 5.4.43 बह्वल्पार्थाच्छस्कारकादन्यतरस्याम् — एकशः, द्विशः, with the स् of the affix kept and become visarga at the end of the word
+  note: >
+    The indeclinable comes out as एकश. In the neuter, द्विशम्: it is not
+    made an indeclinable at all. Perhaps the name Sas is read with a final
+    it-marker.
+  kale: 169
+  workaround:
+    - content/grammar/numerals.md (in prose only)
+  reported: null
+  cases:
+    - input: { taddhitanta: { stem: eka, taddhita: Sas } }
+      gender: m
+      cells:
+        N.s: { got: [एकश], want: [एकशः] }
+    - input: { taddhitanta: { stem: dvi, taddhita: Sas } }
+      gender: n
+      cells:
+        N.s: { got: [द्विशम्], want: [द्विशः] }
+
+- id: vin-matup-luk
+  kind: wrong
+  title: -मत् and -विन् are not dropped before ईयसुन्
+  rule: 5.3.65 विन्मतोर्लुक् — before इष्ठन् and ईयसुन्, विन् and मतुप् are dropped; 6.4.163 keeps the last vowel of a one-vowel remainder (स्रजीयस्)
+  note: >
+    Not an input limit: the stem derived in evaluateLisp, (:tadDita
+    (:tadDita (:prAtipadika mati) matu~p) Iyasu~n), gives मतिमतीयान्, and
+    मेधा + विनि gives मेधाविनीयान्.
+  kale: 175
+  workaround:
+    - content/grammar/comparison.md (in prose only)
+  reported: null
+  cases:
+    - input: { taddhitanta: { stem: matimat, taddhita: Iyasun } }
+      gender: m
+      cells:
+        N.s: { got: [मतिमीयान्], want: [मतीयान्] }
+    - input: { taddhitanta: { stem: meDAvin, taddhita: Iyasun } }
+      gender: m
+      cells:
+        N.s: { got: [मेधावीयान्], want: [मेधीयान्] }
+    - input: { taddhitanta: { stem: sragvin, taddhita: Iyasun } }
+      gender: m
+      cells:
+        N.s: { got: [स्रग्वीयान्], want: [स्रजीयान्] }
+
+- id: tr-iyasun
+  kind: wrong
+  title: तृ is not dropped before ईयसुन्
+  rule: 6.4.154 तुरिष्ठेमेयस्सु — तृ is dropped before इष्ठन्, इमनिच् and ईयसुन्; करीयस्, स्तवीयस्
+  note: >
+    Given bare, कर्तीयान्; derived in evaluateLisp, (:tadDita (:kft (:DAtu
+    (qukf\Y tanAdi)) tfc) Iyasu~n), कर्त्रीयान्. Neither drops तृ.
+    deriveSubantas cannot take the derived stem (nested-taddhitanta).
+  kale: 175
+  workaround:
+    - content/grammar/comparison.md (in prose only)
+  reported: null
+  cases:
+    - input: { taddhitanta: { stem: kartf, taddhita: Iyasun } }
+      gender: m
+      cells:
+        N.s: { got: [कर्तीयान्], want: [करीयान्] }
+    - input: { taddhitanta: { stem: stotf, taddhita: Iyasun } }
+      gender: m
+      cells:
+        N.s: { got: [स्तोतीयान्], want: [स्तवीयान्] }
+
+- id: taddhita-bare-base
+  kind: input
+  title: a kṛdanta given bare as a taddhita's base misses the rules its root and affix bring
+  rule: 8.2.72 वसुस्रंसुध्वंस्वनडुहां दः (विद्वत्तर), 8.2.37 एकाचो बशो भष् झषन्तस्य स्ध्वोः (धर्मभुत्तर) — each needs the affix वसु or the root बुध् to be known
+  note: >
+    Derived in evaluateLisp, विद् + शतृ (7.1.36 gives वसु) + तरप् is
+    विद्वत्तरः, and बुध् + क्विप् + तरप् is भुत्तरः, both right. deriveSubantas
+    cannot nest them (nested-taddhitanta), so the bare stem is all it takes.
+  kale: 171
+  workaround:
+    - content/grammar/comparison.md (in prose only)
+  reported: null
+  cases:
+    - input: { taddhitanta: { stem: vidvas, taddhita: tarap } }
+      gender: m
+      cells:
+        N.s: { got: [विद्वस्तरः], want: [विद्वत्तरः] }
+    - input: { taddhitanta: { stem: DarmabuD, taddhita: tarap } }
+      gender: m
+      cells:
+        N.s: { got: [धर्मबुत्तरः], want: [धर्मभुत्तरः] }
+
+- id: nadi-hrasva-optional
+  kind: wrong
+  title: a नदी other than a ङी stem is not shortened, optionally, before तरप्
+  rule: 6.3.44 नद्याः शेषस्यान्यतरस्याम् — a नदी not covered by 6.3.43 (ङी of more than one syllable) is optionally shortened before घ (तरप्, तमप्) and the rest
+  note: >
+    6.3.43 itself works (ब्राह्मणितरा, नदितरा, when the stem is given as a
+    string to taddhitanta; evaluateLisp's (:nyAp nadI) gives नदीतरा).
+  kale: 172
+  workaround:
+    - content/grammar/comparison.md (in prose only)
+  reported: null
+  cases:
+    - input: { taddhitanta: { stem: strI, taddhita: tarap } }
+      gender: f
+      cells:
+        N.s: { got: [स्त्रीतरा], want: [स्त्रीतरा, स्त्रितरा] }
+    - input: { taddhitanta: { stem: brahmabanDU, taddhita: tarap } }
+      gender: f
+      cells:
+        N.s: { got: [ब्रह्मबन्धूतरा], want: [ब्रह्मबन्धूतरा, ब्रह्मबन्धुतरा] }
+
+- id: iyasun-gunavacana
+  kind: wrong
+  title: ईयसुन् is added to a word that names no quality
+  rule: 5.3.58 अजादी गुणवचनादेव — इष्ठन् and ईयसुन् only after a word for a quality; पाचक "cook" has पाचकतर, पाचकतम only
+  note: >
+    गुणवचन is a class of meaning, not of form, so the engine would need a
+    list, or at least to refuse an agent noun in -अक (ण्वुल्).
+  kale: 174
+  workaround:
+    - content/grammar/comparison.md (in prose only)
+  reported: null
+  cases:
+    - input: { taddhitanta: { stem: pAcaka, taddhita: Iyasun } }
+      gender: m
+      cells:
+        N.s: { got: [पाचकीयान्], want: [] }
 
 - id: anvadesa
   kind: feature
@@ -241,4 +740,18 @@ issues:
     re-ranker's rare-affix rule, which matched the old name.
   workaround:
     - scripts/analyze-text.ts (toAnalysis maps kvp back to kvi~p)
+  reported: null
+
+- id: nested-taddhitanta
+  kind: api
+  title: a taddhitanta's base can only be a plain string
+  note: >
+    deriveSubantas's taddhitanta takes `stem` as a string. Given a krdanta
+    or another taddhitanta there, it panics ("invalid type ... expected a
+    string") and traps with "unreachable". So कर्तृ, विद्वस्, धर्मबुध् or
+    मतिमत् can be a taddhita's base only bare, and lose what their
+    derivation would bring (taddhita-bare-base). evaluateLisp nests them:
+    (:tadDita (:kft (:DAtu (qukf\Y tanAdi)) tfc) Iyasu~n).
+  workaround:
+    - content/grammar/comparison.md (the comparatives of derived stems in prose only)
   reported: null
