@@ -1650,3 +1650,397 @@ issues:
   workaround:
     - content/grammar/tatpurusa-finals.md (in prose only)
   reported: null
+
+- id: nyat-kutva
+  kind: wrong
+  title: याच् and त्यज् take the velar before ण्यत्
+  rule: "7.3.66 यजयाचरुचप्रवचर्चश्च — no कुत्व (7.3.52 चजोः कु घिण्ण्यतोः) for याच् before ण्यत्: याच्य; for त्यज्, the वार्त्तिक त्यजेश्च as the Siddhāntakaumudī cites it there (unchecked against a printed text): त्याज्य"
+  note: >
+    The dhātupāṭha carries याच् twice, as quyAcf~^ (01.0954) and wuyAcf~^
+    (01.1001); quyAcf~^ gives याच्य alone, so 7.3.66 knows only that
+    spelling. त्यज् may be a gap rather than a wrong rule: Kāle § 737 a gives
+    त्याज्य only.
+  kale: 737
+  workaround:
+    - content/grammar/potential-participles.md (याच्यम्, त्याज्यम् typed)
+  reported: null
+  cases:
+    - input: { krdanta: { dhatu: { aupadeshika: 'wuyAcf~^', gana: Bhvadi, sanadi: [], prefixes: [] }, krt: Ryat } }
+      gender: n
+      cells:
+        N.s: { got: [याच्यम्, याक्यम्], want: [याच्यम्] }
+    - input: { krdanta: { dhatu: { aupadeshika: 'tya\ja~', gana: Bhvadi, sanadi: [], prefixes: [] }, krt: Ryat } }
+      gender: n
+      cells:
+        N.s: { got: [त्याज्यम्, त्याग्यम्], want: [त्याज्यम्] }
+
+- id: in-satr
+  kind: wrong
+  title: शतृ after इङ् (अधि-इ 'study') derives nothing
+  rule: "3.2.130 इङ्धार्योः शत्रकृच्छ्रिणि — शतृ after इङ् and धृ where the act is easy, though both are आत्मनेपदी: अधीयन् पारायणम् (Kāśikā)"
+  kale: 667
+  workaround:
+    - content/grammar/present-participles.md (अधीयत् typed)
+  reported: null
+  cases:
+    - input: { krdanta: { dhatu: { aupadeshika: 'i\N', gana: Adadi, sanadi: [], prefixes: [aDi] }, krt: Satf } }
+      gender: m
+      cells:
+        N.s: { got: [], want: [अधीयन्] }
+
+- id: nipatana-kta-sup
+  kind: wrong
+  title: फुल्ल, क्षीब, कृश, उल्लाघ take no case ending
+  rule: 8.2.55 अनुपसर्गात् फुल्लक्षीबकृशोल्लाघाः — the क्त-stems by निपातन, declined as stems in अ
+  note: >
+    The stem comes out right; the सुप् is lost, and every cell is the bare
+    stem.
+  kale: 701
+  workaround:
+    - content/grammar/past-participles-2.md (typed)
+  reported: null
+  cases:
+    - input: { krdanta: { dhatu: { aupadeshika: 'YiPalA~', gana: Bhvadi, sanadi: [], prefixes: [] }, krt: kta } }
+      gender: m
+      cells:
+        N.s: { got: [फुल्ल], want: [फुल्लः] }
+        N.p: { got: [फुल्ल], want: [फुल्लाः] }
+    - input: { krdanta: { dhatu: { aupadeshika: 'kzIbf~\', gana: Bhvadi, sanadi: [], prefixes: [] }, krt: kta } }
+      gender: m
+      cells:
+        N.s: { got: [क्षीब], want: [क्षीबः] }
+    - input: { krdanta: { dhatu: { aupadeshika: 'kfSa~', gana: Divadi, sanadi: [], prefixes: [] }, krt: kta } }
+      gender: m
+      cells:
+        N.s: { got: [कृश], want: [कृशः] }
+    - input: { krdanta: { dhatu: { aupadeshika: 'lAGf~\', gana: Bhvadi, sanadi: [], prefixes: [ud] }, krt: kta } }
+      gender: m
+      cells:
+        N.s: { got: [उल्लाघ], want: [उल्लाघः] }
+
+- id: pratistabdha
+  kind: wrong
+  title: स्तम्भ् after प्रति and नि takes ष् in the क्त-stem
+  rule: 8.3.114 प्रतिस्तब्धनिस्तब्धौ च — निपातन, blocking the ष् of 8.3.67 स्तम्भेः
+  kale: 701
+  workaround:
+    - content/grammar/past-participles-2.md (typed)
+  reported: null
+  cases:
+    - input: { krdanta: { dhatu: { aupadeshika: 'stanBu~', gana: Kryadi, sanadi: [], prefixes: [prati] }, krt: kta } }
+      gender: m
+      cells:
+        N.s: { got: [प्रतिष्टब्धः], want: [प्रतिस्तब्धः] }
+    - input: { krdanta: { dhatu: { aupadeshika: 'stanBu~', gana: Kryadi, sanadi: [], prefixes: [ni] }, krt: kta } }
+      gender: m
+      cells:
+        N.s: { got: [निष्टब्धः], want: [निस्तब्धः] }
+
+- id: hlad-nistha
+  kind: wrong
+  title: ह्लाद् keeps its long vowel before the निष्ठा
+  rule: "6.4.95 ह्लादो निष्ठायाम् — the vowel is shortened: ह्लन्न"
+  kale: 701
+  workaround:
+    - content/grammar/past-participles-2.md (typed)
+  reported: null
+  cases:
+    - input: { krdanta: { dhatu: { aupadeshika: 'hlAdI~\', gana: Bhvadi, sanadi: [], prefixes: [] }, krt: kta } }
+      gender: m
+      cells:
+        N.s: { got: [ह्लान्नः], want: [ह्लन्नः] }
+
+- id: sas-yat
+  kind: wrong
+  title: यत् after शस् derives nothing
+  rule: "the वार्त्तिक on 3.1.97 तकिशसिचतियतिजनीनाम् उपसंख्यानम् — यत् after these consonant-final roots: शस्य. The engine has it for तक्, चत्, यत् and जन्."
+  kale: 716
+  workaround:
+    - content/grammar/future-participles.md (शस्य typed)
+  reported: null
+  cases:
+    - input: { krdanta: { dhatu: { aupadeshika: 'Sasu~', gana: Bhvadi, sanadi: [], prefixes: [] }, krt: yat } }
+      gender: n
+      cells:
+        N.s: { got: [], want: [शस्यम्] }
+
+- id: avadya-panya-varya
+  kind: wrong
+  title: अवद्य, पण्य and वर्या are not formed
+  rule: 3.1.101 अवद्यपण्यवर्या गर्ह्यपणितव्यानिरोधेषु — यत् by निपातन, each in one sense (blameworthy, saleable, to be chosen)
+  note: >
+    Each turns on a sense the API cannot give, so the cases ask only that
+    the form come back. पण् gives पणाय्य (with आय, 3.1.28) for यत् and पाण्य
+    for ण्यत्; अव + वद् and वृङ् give nothing for यत्.
+  kale: 718
+  workaround:
+    - content/grammar/future-participles.md (in prose only)
+  reported: null
+  cases:
+    - input: { krdanta: { dhatu: { aupadeshika: 'paRa~\', gana: Bhvadi, sanadi: [], prefixes: [] }, krt: yat } }
+      gender: n
+      cells:
+        N.s: { got: [पणाय्यम्], want: [पणाय्यम्, पण्यम्] }
+    - input: { krdanta: { dhatu: { aupadeshika: 'vada~', gana: Bhvadi, sanadi: [], prefixes: [ava] }, krt: yat } }
+      gender: n
+      cells:
+        N.s: { got: [], want: [अवद्यम्] }
+    - input: { krdanta: { dhatu: { aupadeshika: 'vfN', gana: Kryadi, sanadi: [], prefixes: [] }, krt: yat } }
+      gender: f
+      cells:
+        N.s: { got: [], want: [वर्या] }
+
+- id: kvasu-f
+  kind: wrong
+  title: the क्वसु and कानच् of ऋ do not lengthen the reduplicated अ
+  rule: "7.4.70 अत आदेः — the initial अ of the abhyāsa is lengthened: आरिवस्, आराण, as in the tiṅanta आर, आरुः (which the engine gets right)"
+  kale: 675
+  workaround:
+    - content/grammar/perfect-participles.md (typed)
+  reported: null
+  cases:
+    - input: { krdanta: { dhatu: { aupadeshika: 'f\', gana: Bhvadi, sanadi: [], prefixes: [] }, krt: kvasu } }
+      gender: m
+      cells:
+        N.s: { got: [अरिवान्], want: [आरिवान्] }
+    - input: { krdanta: { dhatu: { aupadeshika: 'f\', gana: Bhvadi, sanadi: [], prefixes: [] }, krt: kAnac } }
+      gender: m
+      cells:
+        N.s: { got: [अराणः], want: [आराणः] }
+
+- id: kvasu-vid-it
+  kind: wrong
+  title: the क्वसु of विद् 'find' lacks the optional इट्
+  rule: 7.2.68 विभाषा गमहनविदविशाम् — विविद्वस् or विविदिवस्; the engine gives the option for गम्, हन् and विश्
+  kale: 675
+  workaround:
+    - content/grammar/perfect-participles.md (typed)
+  reported: null
+  cases:
+    - input: { krdanta: { dhatu: { aupadeshika: 'vi\dx~^', gana: Tudadi, sanadi: [], prefixes: [] }, krt: kvasu } }
+      gender: m
+      cells:
+        N.s: { got: [विविद्वान्], want: [विविद्वान्, विविदिवान्] }
+
+- id: kvasu-gamahana
+  kind: wrong
+  title: the क्वसु of जन्, गम्, हन्, खन् misses the उपधा-लोप
+  rule: 6.4.98 गमहनजनखनघसां लोपः क्ङित्यनङि — before the vowel-initial weak stem उष्; for जन् the engine applies 6.4.120 (ए and no abhyāsa) instead, though its tiṅanta जज्ञतुः is right
+  note: >
+    The strong stem of जन् is जजन्वस् (Kāle § 675; no इट् by 7.2.67, जजन्
+    not being एकाच्); the भागवत has जज्ञिवान् (4.23.2), which the cell does
+    not ask for. गम्, हन्, खन् give the right weak stem beside a wrong one,
+    built on the strong stem without इट् (Kāle § 124: जग्मुषा for both जग्मिवस्
+    and जगन्वस्). The कानच् जज्ञानः is right.
+  kale: 675
+  workaround:
+    - content/grammar/perfect-participles.md (typed)
+  reported: null
+  cases:
+    - input: { krdanta: { dhatu: { aupadeshika: 'janI~\', gana: Divadi, sanadi: [], prefixes: [] }, krt: kvasu } }
+      gender: m
+      cells:
+        N.s: { got: [जेनिवान्], want: [जजन्वान्] }
+        A.p: { got: [जेनुषः], want: [जज्ञुषः] }
+    - input: { krdanta: { dhatu: { aupadeshika: 'ga\mx~', gana: Bhvadi, sanadi: [], prefixes: [] }, krt: kvasu } }
+      gender: m
+      cells:
+        A.p: { got: [जग्मुषः, जगमुषः], want: [जग्मुषः] }
+        I.s: { got: [जग्मुषा, जगमुषा], want: [जग्मुषा] }
+    - input: { krdanta: { dhatu: { aupadeshika: 'ha\na~', gana: Adadi, sanadi: [], prefixes: [] }, krt: kvasu } }
+      gender: m
+      cells:
+        A.p: { got: [जघ्नुषः, जघनुषः], want: [जघ्नुषः] }
+    - input: { krdanta: { dhatu: { aupadeshika: 'Kanu~^', gana: Bhvadi, sanadi: [], prefixes: [] }, krt: kvasu } }
+      gender: m
+      cells:
+        A.p: { got: [चखनुषः], want: [चख्नुषः] }
+
+- id: kvasu-bhu-weak
+  kind: wrong
+  title: the weak stem of बभूवस् shortens its ऊ
+  rule: "6.4.88 भुवो वुग्लुङ्लिटोः — बभूव् + उष्, and nothing shortens the ऊ: बभूवुषः, as in the tiṅanta बभूवुः (which the engine gets right)"
+  note: Every periphrastic -म्बभूवस् inherits it (दयाम्बभुवुषः).
+  kale: 675
+  workaround:
+    - content/grammar/perfect-participles.md (weak cases typed)
+  reported: null
+  cases:
+    - input: { krdanta: { dhatu: { aupadeshika: 'BU', gana: Bhvadi, sanadi: [], prefixes: [] }, krt: kvasu } }
+      gender: m
+      cells:
+        A.p: { got: [बभुवुषः], want: [बभूवुषः] }
+    - input: { krdanta: { dhatu: { aupadeshika: 'daya~\', gana: Bhvadi, sanadi: [], prefixes: [] }, krt: kvasu } }
+      gender: m
+      cells:
+        A.p: { got: [दयाम्बभुवुषः, दयामासुषः, दयाञ्चक्रुषः], want: [दयाम्बभूवुषः, दयामासुषः] }
+
+- id: periphrastic-krt-pada
+  kind: wrong
+  title: the periphrastic perfect participles ignore the pada of the auxiliary
+  rule: 1.3.63 आम्प्रत्ययवत्कृञोऽनुप्रयोगस्य — only कृ takes the pada of the root before आम्; अस् and भू stay परस्मैपदी
+  note: >
+    So after an आत्मनेपदी root the कानच् is -ञ्चक्राण alone and the क्वसु
+    is -मासिवस्, -म्बभूवस् alone; the engine gives all three auxiliaries for
+    both. Its tiṅanta (दयाम्बभूव, दयामास, दयाञ्चक्रे) is right.
+  kale: 678
+  workaround:
+    - content/grammar/perfect-participles.md (filtered to the कृ forms, only cakr)
+  reported: null
+  cases:
+    - input: { krdanta: { dhatu: { aupadeshika: 'daya~\', gana: Bhvadi, sanadi: [], prefixes: [] }, krt: kAnac } }
+      gender: m
+      cells:
+        N.s: { got: [दयाम्बभूवानः, दयामासानः, दयाञ्चक्राणः], want: [दयाञ्चक्राणः] }
+    - input: { krdanta: { dhatu: { aupadeshika: 'daya~\', gana: Bhvadi, sanadi: [], prefixes: [] }, krt: kvasu } }
+      gender: m
+      cells:
+        N.s: { got: [दयाम्बभूवान्, दयामासिवान्, दयाञ्चकृवान्], want: [दयाम्बभूवान्, दयामासिवान्] }
+
+- id: vrasc
+  kind: wrong
+  title: व्रश्च् keeps its श् before a consonant, and its क्त्वा is not always सेट्
+  rule: "8.2.29 स्कोः संयोगाद्योरन्ते च drops the स् (श् is 8.4.40's, asiddha), then 8.2.36 व्रश्चभ्रस्ज… makes च् ष्: व्रष्टुम्; 7.2.55 जॄव्रश्च्योः क्त्वि: व्रश्चित्वा only; the क्त is वृक्ण (6.1.16 ग्रहिज्या… संप्रसारण, 8.2.45 ओदितश्च)"
+  note: >
+    व्रश्क्तुम्, व्रश्क्त्वा and व्रश्क्न are malformed in themselves; the
+    क्त also misses its संप्रसारण.
+  kale: 776
+  workaround:
+    - content/grammar/gerund-am.md (व्रष्टुम् typed)
+    - content/grammar/gerunds.md (व्रश्चित्वा typed)
+  reported: null
+  cases:
+    - input: { krdanta: { dhatu: { aupadeshika: 'o~vraScU~', gana: Tudadi, sanadi: [], prefixes: [] }, krt: tumun } }
+      gender: m
+      cells:
+        N.s: { got: [व्रश्चितुम्, व्रश्क्तुम्], want: [व्रश्चितुम्, व्रष्टुम्] }
+    - input: { krdanta: { dhatu: { aupadeshika: 'o~vraScU~', gana: Tudadi, sanadi: [], prefixes: [] }, krt: ktvA } }
+      gender: m
+      cells:
+        N.s: { got: [व्रश्चित्वा, व्रश्क्त्वा], want: [व्रश्चित्वा] }
+    - input: { krdanta: { dhatu: { aupadeshika: 'o~vraScU~', gana: Tudadi, sanadi: [], prefixes: [] }, krt: kta } }
+      gender: m
+      cells:
+        N.s: { got: [व्रश्क्नः], want: [वृक्णः] }
+
+- id: kutadi-nit
+  kind: wrong
+  title: कुट् takes गुण before क्त्वा and तुमुन्
+  rule: 1.2.1 गाङ्कुटादिभ्योऽञ्णिन्ङित् — affixes after the कुटादि are ङित्, so no गुण (1.1.5), whatever 1.2.18 न क्त्वा सेट् or 1.2.26 says of कित्
+  kale: 746
+  workaround:
+    - content/grammar/gerunds.md (कुटित्वा typed)
+  reported: null
+  cases:
+    - input: { krdanta: { dhatu: { aupadeshika: 'kuwa~', gana: Tudadi, sanadi: [], prefixes: [] }, krt: ktvA } }
+      gender: m
+      cells:
+        N.s: { got: [कुटित्वा, कोटित्वा], want: [कुटित्वा] }
+    - input: { krdanta: { dhatu: { aupadeshika: 'kuwa~', gana: Tudadi, sanadi: [], prefixes: [] }, krt: tumun } }
+      gender: m
+      cells:
+        N.s: { got: [कोटितुम्], want: [कुटितुम्] }
+
+- id: ksi-lyap
+  kind: wrong
+  title: क्षि does not lengthen its vowel before ल्यप्
+  rule: 6.4.59 क्षियः — प्रक्षीय
+  kale: 755
+  workaround:
+    - content/grammar/gerunds.md (typed)
+  reported: null
+  cases:
+    - input: { krdanta: { dhatu: { aupadeshika: 'kzi\', gana: Bhvadi, sanadi: [], prefixes: [pra] }, krt: ktvA } }
+      gender: m
+      cells:
+        N.s: { got: [प्रक्षित्य], want: [प्रक्षीय] }
+
+- id: apah-lyap
+  kind: wrong
+  title: the causal of आप् lacks the optional अय् before ल्यप्
+  rule: "6.4.57 विभाषापः — णि becomes अय् optionally after आप्: प्रापय्य beside प्राप्य"
+  kale: 759
+  workaround:
+    - content/grammar/gerunds.md (typed)
+  reported: null
+  cases:
+    - input: { krdanta: { dhatu: { aupadeshika: 'A\px~', gana: Svadi, sanadi: [Ric], prefixes: [pra] }, krt: ktvA } }
+      gender: m
+      cells:
+        N.s: { got: [प्राप्य], want: [प्राप्य, प्रापय्य] }
+
+- id: styana
+  kind: wrong
+  title: the क्त of स्त्यै keeps त
+  rule: "8.2.43 संयोगादेरातो धातोर्यण्वतः — स्त्या begins with a cluster, ends in आ and holds a यण्: स्त्यान"
+  kale: 689
+  workaround:
+    - content/grammar/past-participles.md (typed)
+  reported: null
+  cases:
+    - input: { krdanta: { dhatu: { aupadeshika: 'styE\', gana: Bhvadi, sanadi: [], prefixes: [] }, krt: kta } }
+      gender: m
+      cells:
+        N.s: { got: [स्त्यातः], want: [स्त्यानः] }
+
+- id: du-gu-nistha
+  kind: wrong
+  title: the क्त of दु and गु is neither lengthened nor given न
+  rule: the वार्त्तिक on 8.2.44 दुग्वोर्दीर्घश्च — दून, गून
+  kale: 691
+  workaround:
+    - content/grammar/past-participles.md (typed)
+  reported: null
+  cases:
+    - input: { krdanta: { dhatu: { aupadeshika: 'wudu\', gana: Svadi, sanadi: [], prefixes: [] }, krt: kta } }
+      gender: m
+      cells:
+        N.s: { got: [दुतः], want: [दूनः] }
+    - input: { krdanta: { dhatu: { aupadeshika: 'gu\', gana: Tudadi, sanadi: [], prefixes: [] }, krt: kta } }
+      gender: m
+      cells:
+        N.s: { got: [गुतः], want: [गूनः] }
+
+- id: lvadi-nistha
+  kind: wrong
+  title: री, ली, व्ली, प्ली keep त in the निष्ठा
+  rule: 8.2.44 ल्वादिभ्यः — the ल्वादि run from लूञ् to प्ली (Kryādi); the engine has लूञ् (लून) and ज्या (जीन) but not the last four
+  kale: 690
+  workaround:
+    - content/grammar/past-participles.md (typed)
+  reported: null
+  cases:
+    - input: { krdanta: { dhatu: { aupadeshika: 'rI\', gana: Kryadi, sanadi: [], prefixes: [] }, krt: kta } }
+      gender: m
+      cells:
+        N.s: { got: [रीतः], want: [रीणः] }
+    - input: { krdanta: { dhatu: { aupadeshika: 'lI\', gana: Kryadi, sanadi: [], prefixes: [] }, krt: kta } }
+      gender: m
+      cells:
+        N.s: { got: [लीतः], want: [लीनः] }
+    - input: { krdanta: { dhatu: { aupadeshika: 'vlI\', gana: Kryadi, sanadi: [], prefixes: [] }, krt: kta } }
+      gender: m
+      cells:
+        N.s: { got: [व्लीतः], want: [व्लीनः] }
+    - input: { krdanta: { dhatu: { aupadeshika: 'plI\', gana: Kryadi, sanadi: [], prefixes: [] }, krt: kta } }
+      gender: m
+      cells:
+        N.s: { got: [प्लीतः], want: [प्लीनः] }
+
+- id: anc-kta
+  kind: wrong
+  title: the क्त of अञ्च् keeps its nasal, and declines to malformed forms
+  rule: "6.4.24 अनिदितां हल उपधायाः क्ङिति drops the nasal of the aniṭ stem (7.2.15 यस्य विभाषा, the root being उदित्): अक्त; 8.2.48 अञ्चोऽनपादाने: अक्न outside the ablative sense; 7.2.53 अञ्चेः पूजायाम् with 6.4.30 नाञ्चेः पूजायाम्: अञ्चित 'worshipped', which keeps it"
+  note: >
+    deriveKrdantas gives the stems अक्न and अक्त beside the wrong अङ्क्न,
+    अङ्क्त and अचित; deriveSubantas then declines them to अन्ङ्क्नः,
+    अन्ङ्क्तः, with the nasal doubled. सम् + अञ्च् is the same (समन्ङ्क्नः).
+  kale: 687
+  workaround:
+    - content/grammar/past-participles.md (अञ्चित, अक्त, समक्त typed)
+  reported: null
+  cases:
+    - input: { krdanta: { dhatu: { aupadeshika: 'ancu~', gana: Bhvadi, sanadi: [], prefixes: [] }, krt: kta } }
+      gender: m
+      cells:
+        N.s: { got: [अञ्चितः, अचितः, अन्ङ्क्नः, अन्ङ्क्तः, अङ्क्नः, अङ्क्तः], want: [अञ्चितः, अक्नः, अक्तः] }
