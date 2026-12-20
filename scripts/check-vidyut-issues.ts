@@ -10,6 +10,10 @@
  *   changed  neither: the output moved, and the entry needs a look
  * Issues without cases (feature, api) are listed, not tested.
  *
+ * A case with `dhatu` is a tiṅanta, rerun with deriveTinantas: its cells are
+ * person.number (3.s … 1.p), and `lakara`, `prayoga`, `pada` are vidyut's own
+ * names. A case with `input` is a subanta, rerun with deriveSubantas.
+ *
  * Never a failure: the issues are expected to be open. Run it after moving
  * VIDYUT_REV; a fixed issue's workaround can go, and a changed one's entry
  * needs rewriting.
@@ -38,7 +42,7 @@ const VAC: Record<string, string> = { s: 'Eka', d: 'Dvi', p: 'Bahu' };
 const LINGA: Record<string, string> = { m: 'Pum', f: 'Stri', n: 'Napumsaka' };
 
 type Cell = { got: string[]; want: string[] };
-type Case = { input: unknown; gender: string; cells: Record<string, Cell> };
+type Case = { input?: unknown; gender?: string; dhatu?: unknown; lakara?: string; prayoga?: string; pada?: string; cells: Record<string, Cell> };
 type Issue = { id: string; kind: string; title: string; cases?: Case[] };
 
 function derive(input: unknown, gender: string, cell: string): string[] {
@@ -48,6 +52,28 @@ function derive(input: unknown, gender: string, cell: string): string[] {
   console.log = console.info = console.debug = () => {}; // an upapada prints a debug line
   try {
     return [...new Set<string>(vidyut.deriveSubantas({ pratipadika: input, linga: LINGA[gender], vibhakti: VIB[c], vacana: VAC[n] }).map((p: { text: string }) => deva(p.text)))];
+  } catch {
+    return [];
+  } finally {
+    Object.assign(console, { log, info, debug });
+  }
+}
+
+const PUR: Record<string, string> = { 3: 'Prathama', 2: 'Madhyama', 1: 'Uttama' };
+// अभवत् beside अभवद्: one form, its final as the pada ends or before a voiced sound
+const UNVOICED: Record<string, string> = { d: 't', g: 'k', q: 'w', b: 'p' };
+
+function conj(k: Case, cell: string): string[] {
+  const [p, n] = cell.split('.');
+  if (!PUR[p] || !VAC[n] || !k.lakara) throw new Error(`bad tiṅanta cell ${k.lakara} ${cell}`);
+  const { log, info, debug } = console;
+  console.log = console.info = console.debug = () => {};
+  try {
+    const out = new Set<string>(vidyut.deriveTinantas({
+      dhatu: k.dhatu, lakara: k.lakara, prayoga: k.prayoga ?? 'Kartari', purusha: PUR[p], vacana: VAC[n],
+      pada: k.pada ?? null, skip_at_agama: false,
+    }).map((x: { text: string }) => x.text));
+    return [...out].filter((f) => !(UNVOICED[f.at(-1)!] && out.has(f.slice(0, -1) + UNVOICED[f.at(-1)!]))).map(deva);
   } catch {
     return [];
   } finally {
@@ -69,7 +95,7 @@ for (const issue of doc.issues) {
   const detail: string[] = [];
   for (const k of issue.cases) {
     for (const [cell, { got, want }] of Object.entries(k.cells)) {
-      const out = derive(k.input, k.gender, cell);
+      const out = k.dhatu ? conj(k, cell) : derive(k.input, k.gender!, cell);
       const wrong = got.filter((f) => !want.includes(f));
       const fixed = want.every((f) => out.includes(f)) && !out.some((f) => wrong.includes(f));
       const same = out.length === got.length && got.every((f) => out.includes(f));
