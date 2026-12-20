@@ -43,9 +43,9 @@ cells: [3.s, 3.p, 1.s]
 caption: One root and three verbs derived from it, in the present
 rows:
   - { root: भू, dhatu: { aupadeshika: BU, gana: Bhvadi }, lakara: लट्, gloss: be }
-  - { root: भावि, dhatu: { aupadeshika: BU, gana: Bhvadi, sanadi: [Ric] }, lakara: लट्, pada: P, gloss: cause to be }
-  - { root: बुभूष, dhatu: { aupadeshika: BU, gana: Bhvadi, sanadi: [san] }, lakara: लट्, gloss: wish to be }
-  - { root: बोभूय, dhatu: { aupadeshika: BU, gana: Bhvadi, sanadi: [yaN] }, lakara: लट्, gloss: be again and again }
+  - { root: भू, dhatu: { aupadeshika: BU, gana: Bhvadi, sanadi: [Ric] }, lakara: लट्, pada: P, gloss: "causal: cause to be" }
+  - { root: भू, dhatu: { aupadeshika: BU, gana: Bhvadi, sanadi: [san] }, lakara: लट्, gloss: "desiderative: wish to be" }
+  - { root: भू, dhatu: { aupadeshika: BU, gana: Bhvadi, sanadi: [yaN] }, lakara: लट्, gloss: "frequentative: be again and again" }
 ```
 
 The boundary between the two kinds is not quite the boundary between the
@@ -59,9 +59,10 @@ In Kāle: @ref[378] (a), @ref[379] and @ref[385].
 ## The ten लकारs
 
 Every verb, primitive or derivative, may be conjugated in ten tenses and
-moods. Pāṇini names them by ten artificial words, the *लकार*s: each is ल्
+moods. पाणिनि names them by ten artificial words, the *लकार*s: each is ल्
 with a vowel, and some with a final consonant. The grammar's terms are used
-here, because they are exact and English has no names for half of them.
+here, because they are exact and the English names fit several of them
+poorly; Kāle's are given beside them.
 
 | लकार | Kāle's name | its chief use |
 |---|---|---|
@@ -76,7 +77,7 @@ here, because they are exact and English has no names for half of them.
 | आशीर्लिङ् | benedictive | a blessing, a wish (@sutra[3.3.173]) |
 | लृङ् | conditional | what would have happened, and did not (@sutra[3.3.139]) |
 
-Kāle calls the first six tenses, काल, and the last four moods, अर्थ; Pāṇini
+Kāle calls the first six tenses (काल) and the last four moods (अर्थ); पाणिनि
 draws no such line. The grammarians remember the list by a verse:
 
 > लट् वर्तमाने लेट् वेदे भूते लुङ्लङ्लिटस्तथा ।
@@ -107,9 +108,9 @@ rows:
 ```
 
 The reader should notice two things in this table, since the rest of the
-chapter explains them. The first four rows after लट् that begin with अ (लङ्,
-लुङ्, लृङ्) take an augment अ before the root, अट् (@sutra[6.4.71]). And the
-stem भव of the first, second, seventh and eighth rows is found nowhere else.
+chapter explains them. The forms of लङ्, लुङ् and लृङ् begin with an augment
+अ, अट्, put before the root (@sutra[6.4.71]). And the base भव, of the rows
+for लट्, लङ्, लोट् and विधिलिङ्, is found in no other row.
 
 In Kāle: @ref[378] (b) and its note.
 
@@ -223,7 +224,7 @@ Two further facts complete the picture. The passive and the impersonal are
 always आत्मनेपद (@sutra[1.3.13]), whatever the root takes in the active; so
 भक्ष्यते and गम्यताम् above. And many roots change pada after a particular
 prefix or in a particular sense: स्था "stand" is परस्मैपद, तिष्ठति, but with
-सम् it is आत्मनेपद, संतिष्ठते. Those changes are listed in the chapter on the
+सम् it is आत्मनेपद, संतिष्ठते (@sutra[1.3.22]). Those changes are listed in the chapter on the
 two padas.
 
 ```verbforms
@@ -267,11 +268,10 @@ Now look at which लकारs this affects.
   termination, the termination is सार्वधातुक, and the root takes its class
   affix. These are the *special* tenses: भू + शप् = भव, and so भवति, अभवत्,
   भवतु, भवेत्.
-- In लृट् and लृङ् the root takes स्य (@sutra[3.1.33]); in लुट्, तास्; in लुङ्,
-  च्लि (@sutra[3.1.43]), with its replacements. These affixes stand where the
-  class affix would, and replace it. They are आर्धधातुक, so a root before them
-  is treated as before any आर्धधातुक affix, which is not as before शप्:
-  भविष्यति, भविता, अभूत्.
+- In लृट् and लृङ् the root takes स्य, in लुट् तास् (@sutra[3.1.33]), and in
+  लुङ् च्लि (@sutra[3.1.43]), with its replacements. These affixes stand where
+  the class affix would, and replace it. They are आर्धधातुक, and the root
+  before them is the same whatever its class: भविष्यति, भविता, अभूत्.
 - In लिट् and आशीर्लिङ् the terminations are themselves आर्धधातुक, and there
   is no class affix at all: बभूव, भूयात्.
 
@@ -287,7 +287,7 @@ differ in every special tense, form their futures in the same way.
 भविष्यति and भविता, which the special tenses lack. Which roots refuse it is
 the subject of the chapter on the general tenses and the augment इ.
 
-Kāle's account is simpler than Pāṇini's, and the reader should know where
+Kāle's account is simpler than पाणिनि's, and the reader should know where
 they part. Kāle calls the four special tenses सार्वधातुक and the six general
 ones आर्धधातुक. Strictly the names belong to affixes, not to tenses, and by
 @sutra[3.4.113] the terminations of the futures and the aorist are as
@@ -328,7 +328,7 @@ rows:
   - { root: रुध्, dhatu: { aupadeshika: ru\Di~^r, gana: Rudhadi }, lakara: लट्, pada: P, gloss: "7, obstruct" }
   - { root: तन्, dhatu: { aupadeshika: tanu~^, gana: Tanadi }, lakara: लट्, pada: P, gloss: "8, stretch" }
   - { root: क्री, dhatu: { aupadeshika: qukrI\Y, gana: Kryadi }, lakara: लट्, pada: P, gloss: "9, buy" }
-  - { root: चुर्, dhatu: { aupadeshika: cura~, gana: Curadi }, lakara: लट्, gloss: "10, steal" }
+  - { root: चुर्, dhatu: { aupadeshika: cura~, gana: Curadi }, lakara: लट्, pada: P, gloss: "10, steal" }
 ```
 
 The ten look like ten separate systems, but they fall into two groups.
@@ -348,7 +348,7 @@ In Kāle: @ref[384] names the classes, @ref[386] divides them into two groups.
 
 ## The terminations
 
-Pāṇini gives one list of eighteen terminations, which replace every लकार
+पाणिनि gives one list of eighteen terminations, which replace every लकार
 (@sutra[3.4.78]); the rules that follow it reshape them for each लकार. Here
 is the list as he gives it, with its markers.
 
@@ -371,7 +371,7 @@ tables; nearly every finite verb of the special tenses is made from them.
 | मध्यम | सि | थस् | थ | से | इथे | ध्वे |
 | उत्तम | मि | वस् | मस् | इ | वहे | महे |
 
-The परस्मैपद is Pāṇini's list without its markers. In the आत्मनेपद the
+The परस्मैपद is पाणिनि's list without its markers. In the आत्मनेपद the
 final vowel, with what follows it, becomes ए (@sutra[3.4.79]), and थास्
 becomes से (@sutra[3.4.80]): त → ते, महि → महे.
 
@@ -406,8 +406,8 @@ When the imperative expresses a blessing, तात् may replace तु and th
 (@sutra[7.1.35]): भवतात् "may you be", "may he be".
 
 **विधिलिङ्, the potential.** The परस्मैपद terminations take या before them
-(@sutra[3.4.103]), and after a base in अ this becomes इय्, whose य् is lost
-before a consonant (@sutra[7.2.80]); अ and इ then make ए. The प्रथम plural
+(@sutra[3.4.103]), and after a base in अ this becomes इय् (@sutra[7.2.80]),
+whose य् is lost before a consonant (@sutra[6.1.66]); अ and इ then make ए. The प्रथम plural
 ends in उस् (@sutra[3.4.108]), and the आत्मनेपद प्रथम plural in रन्
 (@sutra[3.4.105]). Kāle writes the terminations with their ई, as they stand
 before the अ of the base combines with them.
@@ -426,8 +426,9 @@ another before the second.
 ### The terminations at work
 
 The base of भू in the special tenses is भव. Before a termination that begins
-with म् or व्, its अ is lengthened: भवामि, भवावः. Before a termination in अ
-the two vowels make one अ: भव + अन्ति → भवन्ति. Everything else is the base
+with म् or व्, its अ is lengthened (@sutra[7.3.101]): भवामि, भवावः. Before a
+termination in अ the two vowels make one अ (@sutra[6.1.97]): भव + अन्ति →
+भवन्ति. Everything else is the base
 followed by the termination. The reader should derive each form below from
 the tables above.
 
@@ -459,9 +460,9 @@ lakara: विधिलिङ्
 gloss: be, become
 ```
 
-लभ् "obtain" takes only the आत्मनेपद. Its base is लभ, and the root is not
-strengthened, since its vowel is already followed by a single consonant and
-is short अ, which has no गुण of its own beyond itself.
+लभ् "obtain" takes only the आत्मनेपद. Its base is लभ: the root's vowel is
+अ, and अ is its own गुण (@sutra[1.1.2]), so the strengthening that makes भव
+from भू leaves लभ् as it is.
 
 ```conjugation
 root: लभ्

@@ -35,11 +35,11 @@ noun, and the compound so made is called by the same name, प्रादि.
 preposition and whose second is a noun.
 
 A preposition by itself has no case, and so the question is how the compound
-is to be resolved. The वार्त्तिकs on @sutra[2.2.18] answer it: the preposition
+is to be expounded. The वार्त्तिकs on @sutra[2.2.18] answer it: the preposition
 stands for a past participle of motion or state, and the noun is in whatever
 case that participle governs. There are five patterns.
 
-| first member | stands for | the noun is in the | example | resolved |
+| first member | stands for | the noun is in the | example | विग्रह |
 |---|---|---|---|---|
 | प्र &c. | गत "gone forth", &c. | nominative | प्राचार्य "an eminent teacher" | प्रगत आचार्यः |
 | अति &c. | क्रान्त "gone beyond" | accusative | अतिरथ "a warrior without equal" | अतिक्रान्तो रथिनम् |
@@ -47,7 +47,7 @@ case that participle governs. There are five patterns.
 | परि &c. | ग्लान "wearied" | dative | पर्यध्ययन "tired of study" | परिग्लानो ऽध्ययनाय |
 | निर् &c. | क्रान्त "gone out" | ablative | निष्कौशाम्बि "gone out of कौशाम्बी" | निष्क्रान्तः कौशाम्ब्याः |
 
-In the first pattern the participle simply qualifies the noun, and the
+In the first pattern the participle only qualifies the noun, and the
 compound is descriptive: प्रवात "a strong wind" is प्रकृष्टो वातः. In the other
 four the noun is the object, the agent or the starting point of the participle,
 and the compound as a whole describes something else: अतिमाल "surpassing a
@@ -56,7 +56,7 @@ second place is shortened (@sutra[1.2.48]): माला, अतिमाल; �
 निष्कौशाम्बि. The changes at the end of a तत्पुरुष are the subject of the next
 chapter.
 
-Kāle resolves पर्यध्ययन with the ablative, अध्ययनात्, though the वार्त्तिक he
+Kāle expounds पर्यध्ययन with the ablative, अध्ययनात्, though the वार्त्तिक he
 quotes in his own note says the dative. We follow the वार्त्तिक.
 
 > इक्ष्वाकूणाम् अतिरथो यज्वा धर्मरतो वशी
@@ -82,7 +82,7 @@ locative. All of them stand before the root (@sutra[1.4.80]), as प्र does 
 प्रकरोति.
 
 **Definition.** A *गति compound* is a तत्पुरुष whose first member is a गति and
-whose second is a form made from a root by a कृत् affix: a gerund, a
+whose second is a form made from a root by a कृत् suffix: a gerund, a
 participle, or a noun of action.
 
 The compound shows itself most plainly in the gerund. After a compound the
@@ -154,7 +154,7 @@ in the sense of binding: प्राध्वंकृत्य.
 ### With nouns of action
 
 The second member need not be a gerund. Any form made from the root by a कृत्
-affix will do, and the गति compound with a noun of action is common:
+suffix will do, and the गति compound with a noun of action is common:
 अस्तमय "setting", पुरस्कार "honouring", तिरस्कार "contempt", सत्कार
 "hospitality", अलंकृति "ornament". These are declined as any noun of their
 stem.
@@ -169,9 +169,9 @@ noun of action.
 
 ## Words in च्वि
 
-**Definition.** *च्वि* is the affix added to a noun when a thing becomes, or is
+**Definition.** *च्वि* is the suffix added to a noun when a thing becomes, or is
 made, what it was not before, and the verb is कृ, भू or अस् (@sutra[5.4.50]).
-The affix itself leaves nothing behind (@sutra[6.1.67]); what shows that it was
+The suffix itself leaves nothing behind (@sutra[6.1.67]); what shows that it was
 there is the change it makes in the stem.
 
 - A final अ or आ becomes ई (@sutra[7.4.32]): कृष्ण, कृष्णीकरोति "he makes
@@ -195,10 +195,10 @@ preposition is in प्रकरोति.
 > Burnt up by the fire of my arrows, you will be turned to ash. —
 > रामायण [3.60.20](/reader/text/ramayana?part=3.60&section=3.60.20)
 
-डाच्, the affix of a doubled sound-word (@sutra[5.4.57]), is a गति on the same
+डाच्, the suffix of a doubled sound-word (@sutra[5.4.57]), is a गति on the same
 terms: पटत्, पटपटाकरोति "he says पटत्, पटत्". The chapter on secondary derivatives
-gives च्वि and डाच् in full, with सात्, which is similar in sense but is not a
-गति.
+returns to च्वि and डाच् among the suffixes that make adverbs, with सात्, which
+is similar in sense but is not a गति.
 
 In Kāle: @ref[234].
 
@@ -206,7 +206,7 @@ In Kāle: @ref[234].
 
 ### What an उपपद is
 
-Many कृत् affixes are given only on a condition: that a certain kind of word
+Many कृत् suffixes are given only on a condition: that a certain kind of word
 stand beside the root. @sutra[3.2.1] कर्मण्यण् gives अण् to a root "when an
 object is present", and so कृ with कुम्भ "pot" for its object gives कार, and
 the compound कुम्भकार "potter". The condition is stated in the locative
@@ -214,8 +214,8 @@ the compound कुम्भकार "potter". The condition is stated in the l
 the उपपद.
 
 **Definition.** An *उपपद* is a word whose presence beside a root is the
-condition for a कृत् affix. An *उपपद compound* is the तत्पुरुष of the उपपद and
-the word made with that affix (@sutra[2.2.19]).
+condition for a कृत् suffix. An *उपपद compound* is the तत्पुरुष of the उपपद and
+the word made with that suffix (@sutra[2.2.19]).
 
 उपपदमतिङ् says also what the second member may not be: a finite verb. कुम्भं
 करोति is a sentence, never a compound.
@@ -223,7 +223,7 @@ the word made with that affix (@sutra[2.2.19]).
 The essential point is that the second member does not exist by itself. There
 is no word कार "maker" from which कुम्भकार might be made as राजपुरुष is made
 from पुरुष; there is only कृ, which takes अण् because कुम्भ is there. For the
-same reason the compound cannot be resolved with its own words. कुम्भकार is
+same reason the compound has no विग्रह in its own words. कुम्भकार is
 explained as कुम्भं करोतीति, with the verb in place of कार: it is one of the
 compounds that the chapter on the general rules calls obligatory.
 
@@ -241,7 +241,7 @@ A few of the conditions, and the compounds they give:
   "speaking kindly". Before खच् a first member ending in a vowel takes म्
   (@sutra[6.3.67]), and so also धनंजय, अरिंदम, परंतप, which @sutra[3.2.46]
   allows as names.
-- @sutra[3.2.61], and others: a root alone, with no affix left, क्विप्.
+- @sutra[3.2.61], and others: a root alone, with no suffix left, क्विप्.
   वेदविद् "knower of the वेद", वृत्रहन्, मधुलिह्.
 
 The compound is declined as a noun of its last member's stem. The reader has
@@ -264,8 +264,8 @@ stems:
 > You know all and see all, राघव, and you are wise. —
 > रामायण [2.98.44](/reader/text/ramayana?part=2.98&section=2.98.44)
 
-**The feminine** depends on the affix, as it does for any derived stem. An
-affix marked with ट् or ण्, such as टक् or अण्, takes ई (@sutra[4.1.15]):
+**The feminine** depends on the suffix, as it does for any derived stem. An
+suffix marked with ट् or ण्, such as टक् or अण्, takes ई (@sutra[4.1.15]):
 कुम्भकारी, सामगी. But a वार्त्तिक on @sutra[3.2.1] gives ण, not अण्, after
 काम्, शील्, भक्ष् and चर्, and ण is not in that list: मांसकामा "desirous of
 meat". A past participle with an instrument for its उपपद takes ई by
@@ -295,7 +295,7 @@ In Kāle: @ref[235], with its N. B.
 ### With the gerund
 
 A gerund is an indeclinable, and an उपपद compounds with an indeclinable only
-when it ends in अम् (@sutra[2.2.20]). The gerund in अम्, the affix the grammar
+when it ends in अम् (@sutra[2.2.20]). The gerund in अम्, the suffix the grammar
 calls णमुल्, is therefore the one gerund that takes an उपपद freely:
 स्वादुंकारं भुङ्क्ते "he eats, having sweetened [his food]" (@sutra[3.4.26]),
 अग्रेभोजम् "having eaten first" (@sutra[3.4.24]). For the उपपदs named from
@@ -311,7 +311,7 @@ few adverbs, each with its own condition:
 - an indeclinable with कृ, when unwelcome news is told (@sutra[3.4.59]):
   उच्चैःकृत्य or उच्चैः कृत्वा, नीचैःकृत्य;
 - तिर्यक् with कृ, in the sense of finishing (@sutra[3.4.60]): तिर्यक्कृत्य;
-- a part of the body with the affix तस्, with कृ or भू (@sutra[3.4.61]):
+- a part of the body with the suffix तस्, with कृ or भू (@sutra[3.4.61]):
   मुखतःकृत्य, मुखतोभूय;
 - a word in नाना or धा, in the sense of च्वि (@sutra[3.4.62]): नानाकृत्य,
   एकधाभूय "having become one".

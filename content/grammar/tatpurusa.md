@@ -31,9 +31,10 @@ Three facts follow from the definition and the general rules, and they hold
 for every compound in this chapter.
 
 1. The first member loses its case ending (@sutra[2.4.71]). What case it had
-   is recovered only by dissolving the compound, that is, by restating it as
-   the two words it came from: राजपुरुषः = राज्ञः पुरुषः.
-2. The dependent word is placed first (@sutra[1.2.43], @sutra[2.2.30]). The
+   is recovered only by expounding the compound, that is, by giving its
+   विग्रह, the phrase it stands for: राजपुरुषः = राज्ञः पुरुषः.
+2. The dependent word, the उपसर्जन, is placed first (@sutra[1.2.43],
+   @sutra[2.2.30]). The
    rule has exceptions, which the sections below point out as they come.
 3. Since the second member is the principal word, the compound takes its
    gender (@sutra[2.4.26]): ग्रामगता स्त्री, ग्रामगतं कुलम्. The chapter on
@@ -60,7 +61,7 @@ A compound of any of these kinds may be a noun (राजपुरुषः), an
 **The case तत्पुरुष.** There are six oblique cases, and so six kinds of case
 तत्पुरुष: the accusative, instrumental, dative, ablative, genitive and
 locative तत्पुरुष (द्वितीयातत्पुरुष, तृतीयातत्पुरुष and so on). The kind is
-named by the case the first member takes when the compound is dissolved.
+named by the case the first member takes in the विग्रह.
 
 The reader may object that if any noun in an oblique case could be compounded
 with any word it depends on, there would be nothing to learn. That is not how
@@ -143,11 +144,6 @@ The instrumental is compounded in five ways.
 > रामायण [2.79.9](/reader/text/ramayana?part=2.79&section=2.79.9).
 > पितृसमः is पित्रा समः, by the third pattern.
 
-> स हिरण्यगर्भो राजा युधिष्ठिरसमो महाशयः सत्यवाक्
->
-> That king हिरण्यगर्भ is like युधिष्ठिर: high-minded, true of speech. —
-> हितोपदेश 4, the prose after verse 56
-
 In Kāle: @ref[205].
 
 ## The dative
@@ -160,9 +156,9 @@ rule adds अर्थ "purpose", बलि "offering", हित "good", सु
 - भूतेभ्यो बलिः → भूतबलिः, an offering to the spirits
 - गवे हितम् → गोहितम्, good for a cow; likewise गोसुखम्, गोरक्षितम्
 
-A compound in -अर्थ "for the sake of" is, in Kāle's word, a नित्यसमास: it
-is always made as a compound, and its dissolution does not use अर्थ at all
-(द्विजाय अयम् → द्विजार्थः). Unlike the others, it takes the gender of the
+A compound in -अर्थ "for the sake of" is one of the obligatory compounds
+of the chapter on the general rules: it is always made as a compound, and
+its विग्रह does not use अर्थ at all (द्विजाय अयम् → द्विजार्थः). Unlike the others, it takes the gender of the
 noun it describes, not that of अर्थ.
 Broth, gruel and milk are masculine, feminine and neuter, and so:
 
@@ -303,10 +299,10 @@ II. 2. 45–47; they are @sutra[2.1.45]–@sutra[2.1.47].
 
 ## Compounds that keep the case ending
 
-**Definition.** A compound whose first member keeps its case ending is an
-*अलुक्* compound (अलुक्, "no dropping"). The rules that allow it stand under
-the heading @sutra[6.3.1], "there is no dropping before a last member", and
-each names the case, the first member and, often, the last.
+A compound whose first member keeps its case ending is an अलुक् compound,
+as the chapter on the general rules defined it. The rules that allow it stand
+under the heading @sutra[6.3.1], "there is no dropping before a last member",
+and each names the case, the first member and, often, the last.
 
 The rule of the first section, that a first member loses its case ending, is
 the rule; the अलुक् compounds are the exceptions, and they are learned by
@@ -433,7 +429,7 @@ giving अन्.
 A list of words keeps the न unchanged (@sutra[6.3.75]): नभ्राट् "a cloud",
 नपात् "not protecting", नवेदाः "not knowing", नासत्यौ "the two अश्विन्s", नमुचिः, नकुलः "the mongoose",
 नखम् "the nail", नपुंसकम् "neuter", नक्षत्रम् "a star", नक्रः "the
-crocodile", नाकः "heaven". The dissolutions Kāle gives for them are etymologies: नपुंसकम् is न स्त्री न पुमान्, "neither woman nor man", and नासत्य is
+crocodile", नाकः "heaven". The विग्रहs Kāle gives for them are etymologies: नपुंसकम् is न स्त्री न पुमान्, "neither woman nor man", and नासत्य is
 न असत्य, "not untrue", with a double negative. Kāle notes that some of these
 are बहुव्रीहिs. नग, when it does not describe a living being, keeps the न or
 not (@sutra[6.3.77]): नगः or अगः, a mountain, a tree; but अगो वृषलः, a

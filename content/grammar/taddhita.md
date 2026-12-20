@@ -3,38 +3,38 @@ title: Secondary derivatives (तद्धित)
 part: Derived nouns
 order: 420
 kale: 337-343
-summary: Nouns made from nouns — what a तद्धित affix does to the stem, the common affixes grouped by meaning, the possessives in मत् and their kin, and the affixes that make adverbs.
+summary: Nouns made from nouns — what a तद्धित suffix does to the stem, the common suffixes grouped by meaning, the possessives in मत् and their kin, and the suffixes that make adverbs.
 ---
 
 Most Sanskrit nouns are made, not given. A noun is made either from a root or
-from another noun, and the affixes that do the making fall into two classes
-accordingly. This chapter is about the second class, the affixes added to a
+from another noun, and the suffixes that do the making fall into two classes
+accordingly. This chapter is about the second class, the suffixes added to a
 noun. There are several hundred of them, and Kāle's list of the common ones
 runs to many pages; but almost all of them act on the stem in the same few
-ways. We set out those ways first: how the affixes are named, since the name
-says what the affix will do, and what happens to the stem before an affix.
-With these in hand the affixes themselves can be grouped by meaning and
+ways. We set out those ways first: how the suffixes are named, since the name
+says what the suffix will do, and what happens to the stem before a suffix.
+With these in hand the suffixes themselves can be grouped by meaning and
 learned by sample. The possessives in मत् and their kin, which are the
-commonest of all, have a section of their own, and the affixes that make
+commonest of all, have a section of their own, and the suffixes that make
 adverbs come last.
 
 ## कृत् and तद्धित
 
-**Definition.** A *कृत्* is an affix added to a root (@sutra[3.1.91]), other
-than a personal ending (@sutra[3.1.93]). A *तद्धित* is any affix taught in the
+**Definition.** A *कृत्* is a suffix added to a root (@sutra[3.1.91]), other
+than a personal ending (@sutra[3.1.93]). A *तद्धित* is any suffix taught in the
 stretch of the अष्टाध्यायी that begins at @sutra[4.1.76] and runs to the end
 of its fifth book.
 
-So कर्तृ "doer" is the root कृ with the कृत् affix तृ, and धीमत् "wise" is the
-noun धी "thought" with the तद्धित affix मत्. Both are stems
+So कर्तृ "doer" is the root कृ with the कृत् suffix तृ, and धीमत् "wise" is the
+noun धी "thought" with the तद्धित suffix मत्. Both are stems
 (@sutra[1.2.46]), as the chapter on declension explains, and both are declined
 like any other stem of their shape. Kāle calls the first kind *primary* and the
-second *secondary* derivatives. The कृत् affixes are the subject of the part of
+second *secondary* derivatives. The कृत् suffixes are the subject of the part of
 this book on participles; this chapter treats only the तद्धित.
 
 A तद्धित stands for a phrase. औपगवः "a son of उपगु" says in one word what the
 phrase उपगोः अपत्यम् "उपगु's offspring" says in two, and the grammar teaches
-the affix as an alternative to the phrase: it is added, optionally, to the
+the suffix as an alternative to the phrase: it is added, optionally, to the
 first of the words that are connected in sense (@sutra[4.1.82]). The phrase is
 always available, and Kāle gives most of his examples with it, as the
 commentators do. The reader who meets an unfamiliar derivative should try to
@@ -46,21 +46,21 @@ it, and the rules state it as such a phrase: तस्यापत्यम् "
 In Kāle: @ref[337] defines the two classes, and @ref[338] defers the कृत् to a
 later chapter.
 
-## The names of the affixes
+## The names of the suffixes
 
-पाणिनि names each affix with letters that are not pronounced, its *markers*
-(इत्), and the markers say what the affix does. A final consonant is a marker
+पाणिनि names each suffix with letters that are not pronounced, its *markers*
+(इत्), and the markers say what the suffix does. A final consonant is a marker
 (@sutra[1.3.3]), and so is an initial ष् (@sutra[1.3.6]) or an initial
 consonant of the च- or ट-row (@sutra[1.3.7]). An initial consonant of the क-row
-is a marker in other affixes, but not in a तद्धित (@sutra[1.3.8]). So ढक् is
-the affix ढ with the marker क्, and खञ् is ख with ञ्.
+is a marker in other suffixes, but not in a तद्धित (@sutra[1.3.8]). So ढक् is
+the suffix ढ with the marker क्, and खञ् is ख with ञ्.
 
 A तद्धित may therefore begin with ख् or घ्. These, and फ्, ढ्, छ्, never
-appear as they are written: at the beginning of an affix each is replaced by a
+appear as they are written: at the beginning of a suffix each is replaced by a
 fixed sequence (@sutra[7.1.2]), ठ् is replaced likewise (@sutra[7.3.50]), and so
-are the यु and वु of an affix (@sutra[7.1.1]).
+are the यु and वु of a suffix (@sutra[7.1.1]).
 
-| written | becomes | affix | example |
+| written | becomes | suffix | example |
 |---|---|---|---|
 | फ् | आयन् | फक् | दाक्षायण "a descendant of दाक्षि" |
 | ढ् | एय् | ढक्, ढञ् | आत्रेय "a son of अत्रि" |
@@ -71,12 +71,12 @@ are the यु and वु of an affix (@sutra[7.1.1]).
 | यु | अन | ट्युल् | सायंतन "of the evening" |
 | वु | अक | वुञ् | राजक "a body of kings" |
 
-Kāle names each affix by the shape it takes in the word, with पाणिनि's name in
+Kāle names each suffix by the shape it takes in the word, with पाणिनि's name in
 brackets: एय (ढक्, ढञ्). We do the same, and give पाणिनि's name where its
 markers matter. One marker matters more than all the others, and the next
 section is about it.
 
-## What the affix does to the stem
+## What the suffix does to the stem
 
 ### The first vowel
 
@@ -85,18 +85,18 @@ its वृद्धि (@sutra[7.2.117]), and the same holds before one marked w
 (@sutra[7.2.118]). अ and आ become आ, इ and ई become ऐ, उ and ऊ become औ, ऋ
 becomes आर्: उपगु → औपगव, दक्ष → दाक्षि, वेद → वैदिक, पृथिवी → पार्थिव.
 
-Kāle states the rule by the shape of the affix: "the first vowel of a word
+Kāle states the rule by the shape of the suffix: "the first vowel of a word
 takes its वृद्धि before अ, य, इक, ईन, एय, त्य &c." The shape is a fair guide,
-but it is not the test, for the same shape may come from affixes with
+but it is not the test, for the same shape may come from suffixes with
 different markers. इक is ठक् in धार्मिक, from धर्म, and ठन् in दण्डिक, from
 दण्ड; त्य is त्यक् in दाक्षिणात्य "southern", from दक्षिणा, and त्यप् in
 इहत्य "of this place", from इह; य is यञ् in गार्ग्य and यत् in राजन्य. Only
-the marked affix causes वृद्धि. The affixes with no such marker, among them तर,
+the marked suffix causes वृद्धि. The suffixes with no such marker, among them तर,
 मत्, त्व and ता, leave the first vowel alone.
 
 ### The end of the stem
 
-Before a तद्धित the stem is a पद when the affix begins with a consonant other
+Before a तद्धित the stem is a पद when the suffix begins with a consonant other
 than य (@sutra[1.4.17]), and भ when it begins with a vowel or य
 (@sutra[1.4.18]). These are the middle and weak stems of the chapter on
 consonant stems, and they behave as there. Before त्व, युवन् is a पद and loses
@@ -159,31 +159,31 @@ stems:
 
 In Kāle: @ref[339]. His closing note, that "other changes the student will
 easily note from the instances given", is candid: the rules above are the
-general ones, and particular affixes add particular changes, given below with
-the affix.
+general ones, and particular suffixes add particular changes, given below with
+the suffix.
 
 ## Descent
 
 **Definition.** A *patronymic* is a noun meaning "a son, daughter or
 descendant of" (@sutra[4.1.92]). The grammar distinguishes the son or daughter
 from the *गोत्र*, the descendant from the grandson onward (@sutra[4.1.162]),
-and some affixes are restricted to one or the other.
+and some suffixes are restricted to one or the other.
 
-The affix that applies when no other is taught is अ (अण्) (@sutra[4.1.83]),
+The suffix that applies when no other is taught is अ (अण्) (@sutra[4.1.83]),
 and it takes वृद्धि: उपगु → औपगव, रघु → राघव "a descendant of रघु", वसुदेव →
 वासुदेव. Its feminine is in ई, as the chapter on feminine stems in आ and ई
 explains: जनक → जानकी, विदेह → वैदेही, मिथिला → मैथिली, all names of सीता.
-Three other affixes take the place of अण् for particular stems.
+Three other suffixes take the place of अण् for particular stems.
 
 - इ (इञ्) after a stem in अ (@sutra[4.1.95]): दक्ष → दाक्षि, दशरथ →
   दाशरथि. A list of names takes it whatever their ending (@sutra[4.1.96]):
   सुमित्रा → सौमित्रि.
 - य (यञ्) after गर्ग and the words listed with it (@sutra[4.1.105]): गार्ग्य.
-  In the plural the affix is dropped (@sutra[2.4.64]), गर्गाः, as the
+  In the plural the suffix is dropped (@sutra[2.4.64]), गर्गाः, as the
   chapter on stems in अ, आ, इ and उ explains.
 - एय (ढक्) after a feminine (@sutra[4.1.120]): विनता → वैनतेय "the son of
   विनता", that is गरुड; भगिनी → भागिनेय "a sister's son". Also after a word of
-  two syllables in इ, unless its इ is the affix इञ् (@sutra[4.1.122]): अत्रि →
+  two syllables in इ, unless its इ is the suffix इञ् (@sutra[4.1.122]): अत्रि →
   आत्रेय. And after शुभ्र and a list of others (@sutra[4.1.123]): शौभ्रेय.
 
 ```forms
@@ -203,11 +203,11 @@ stems:
   - { stem: विनता, gender: m, gloss: "ढक्", at: { N.s: वैनतेयः } }
 ```
 
-A patronymic may itself take a patronymic affix. After a गोत्र name in इञ् or
+A patronymic may itself take a patronymic suffix. After a गोत्र name in इञ् or
 यञ्, आयन (फक्) makes a further descendant (@sutra[4.1.101]): दाक्षि →
 दाक्षायण, गार्ग्य → गार्ग्यायण. Kāle gives आयनि beside it.
 
-The words for kin are made by affixes found nowhere else, and the grammar
+The words for kin are made by suffixes found nowhere else, and the grammar
 lists the results rather than deriving them (@sutra[4.2.36]): पितामह "father's
 father", मातामह "mother's father", पितृव्य "father's brother", मातुल
 "mother's brother". Beside them stand भ्रातृव्य "brother's son"
@@ -224,24 +224,24 @@ In Kāle: @ref[340], under अ, इ, आयन, आमह and एय.
 
 ## Belonging, origin, material, collection
 
-Most of the remaining affixes of Kāle's list say that one thing belongs to
+Most of the remaining suffixes of Kāle's list say that one thing belongs to
 another in some way, and the way is given by the rule. अ (अण्) is again the
-affix used when no other is taught, and it serves for nearly every relation:
+suffix used when no other is taught, and it serves for nearly every relation:
 
 - *dyed with* (@sutra[4.2.1]): हारिद्र "dyed with turmeric", from हरिद्रा;
 - *made of* (@sutra[4.3.134]): दैवदारव "made of pine", from देवदारु;
 - *belonging to* (@sutra[4.3.120]): दैव "divine", शैव "of शिव", ग्रैष्म "of
   the hot season", नैश "nocturnal", सांवत्सर "yearly";
 - *lord of* (@sutra[5.1.42]): पार्थिव "king", from पृथिवी "earth", where
-  the affix is अञ् (@sutra[5.1.41]), which here acts as अण् does;
+  the suffix is अञ् (@sutra[5.1.41]), which here acts as अण् does;
 - *a collection of* (@sutra[4.2.37]): काक "a flock of crows", मायूर "a
   gathering of peacocks", and भैक्ष "a collection of alms" (@sutra[4.2.38]);
 - *studying* (@sutra[4.2.59]): वैयाकरण "a student of grammar".
 
-Of the other affixes, each has a small group of senses or a small group of
+Of the other suffixes, each has a small group of senses or a small group of
 stems.
 
-- इक (ठक्) is the general affix for "by means of": a man who lives by, works
+- इक (ठक्) is the general suffix for "by means of": a man who lives by, works
   with, crosses by or fights with the thing named (@sutra[4.4.1]). धार्मिक
   "who practises the law" (@sutra[4.4.41]), वैतनिक "who lives on wages"
   (@sutra[4.4.12]); नाविक "boatman" has इक as ठन् (@sutra[4.4.7]), and its आ
@@ -252,7 +252,7 @@ stems.
   (@sutra[4.2.60]). आस्तिक and नास्तिक, "who holds that there
   is [another world]" and "who holds that there is not", are made from the
   verbs अस्ति and नास्ति (@sutra[4.4.60]).
-- ईय (छ) is the affix of belonging after a stem whose first vowel is a वृद्धि
+- ईय (छ) is the suffix of belonging after a stem whose first vowel is a वृद्धि
   vowel (@sutra[4.2.114], @sutra[1.1.73]): शालीय, पाणिनीय. A few words insert
   क् before it: स्वकीय "one's own", परकीय, राजकीय.
 - ईन (ख, खञ्): कुलीन "of good family" (@sutra[4.1.139]), ग्रामीण "rustic"
@@ -306,7 +306,7 @@ In Kāle: @ref[340], under अ, अक, इक, इय, ईन, ईय, एय, 
 ## Abstract nouns
 
 An abstract noun names the quality or state that a word implies: पटु
-"clever", पटुत्व or पटिमा "cleverness". Four affixes make them.
+"clever", पटुत्व or पटिमा "cleverness". Four suffixes make them.
 
 - त्व (neuter) and ता (तल्, feminine) after any noun (@sutra[5.1.119]): गोत्व
   "cowhood", प्रभुत्व "lordship", सत्यता "truthfulness". Kāle notes that ता
@@ -328,7 +328,7 @@ An abstract noun names the quality or state that a word implies: पटु
   a stem in इ or उ with a light vowel before it (@sutra[5.1.131]): यौवन
   "youth", मौन "silence" (from मुनि), शौच "purity", पार्थव "breadth".
 
-The affixes are often alternatives. पृथु has पृथुत्व,
+The suffixes are often alternatives. पृथु has पृथुत्व,
 पृथुता, प्रथिमन् and पार्थव, and all four mean "breadth".
 
 ```forms
@@ -351,16 +351,17 @@ stems:
 > एकैकम् अप्य् अनर्थाय किम् उ यत्र चतुष्टयम्
 >
 > Youth, wealth, lordship, want of judgement: each one alone leads to ruin;
-> what then where all four are? — हितोपदेश, introduction 11. Four of the
-> nouns are तद्धितs: यौवन with अण्, प्रभुत्व with त्व, अविवेकिता with ता on
-> अविवेकिन् "undiscerning", and चतुष्टय "a set of four", as the chapter on
-> numerals explains.
+> what then where all four are? — हितोपदेश, introduction 11
+
+Four of the nouns are तद्धितs: यौवन with अण्, प्रभुत्व with त्व, अविवेकिता
+with ता on अविवेकिन् "undiscerning", and चतुष्टय "a set of four", as the
+chapter on numerals explains.
 
 In Kāle: @ref[340], under अ, इमन्, ता, त्व and य.
 
 ## Smallness, likeness and measure
 
-A group of affixes modifies the meaning of a noun without changing what it
+A group of suffixes modifies the meaning of a noun without changing what it
 names. None of them takes वृद्धि, and the stem before most of them is a पद.
 
 - क (कन्) makes diminutives (@sutra[5.3.86]): वृक्षक "a little tree". It also
@@ -405,7 +406,7 @@ In Kāle: @ref[340], under क, कल्प, चण, तर, दघ्न, प�
 
 ## Possession: मत्
 
-**Definition.** A *मत्वर्थीय* affix is one that has the meaning of मत्
+**Definition.** A *मत्वर्थीय* suffix is one that has the meaning of मत्
 (मतुप्): "whose is it", or "in which is it" (@sutra[5.2.94]). गोमत् is "one who
 has cows", or "a place in which there are cows".
 
@@ -437,7 +438,7 @@ stays: धीमत्, बुद्धिमत्, श्रीमत्, अ�
 The reader will notice that विद्युत्वत् keeps its त्, and यशस्वत् its स्,
 though the stem should be a पद before a consonant and take the forms of the end
 of a word. The reason is that a stem ending in त् or स् is भ before a
-मत्वर्थीय affix (@sutra[1.4.19]), and a भ stem is left alone. Kāle gives the
+मत्वर्थीय suffix (@sutra[1.4.19]), and a भ stem is left alone. Kāle gives the
 same fact for विद्युत्: its त् "is not changed to द् as it is not at the end
 of a पद". The same rule gives तेजस्विन् and यशस्विन्, below.
 
@@ -476,14 +477,14 @@ Two words are irregular in a particular sense. राजन्वत् means "h
 king" (@sutra[8.2.14]); a country that merely has a king is राजवत्. उदन्वत्
 means "the sea" (@sutra[8.2.13]); a jar that holds water is उदकवत्.
 
-After a word for a quality the affix is dropped, by a वार्त्तिक (गुणवचनेभ्यो
+After a word for a quality the suffix is dropped, by a वार्त्तिक (गुणवचनेभ्यो
 मतुपो लुगिष्टः): शुक्लः पटः "a white cloth", that is, a cloth that has
 whiteness. The adjective and the noun for the quality are then the same word.
 
 In Kāle: @ref[341] on the senses and on मत्; @ref[342] on वत्; the dropped
 मत् opens @ref[343].
 
-## Possession: the other affixes
+## Possession: the other suffixes
 
 **इन् and इक.** After a stem in अ, इन् (इनि) and इक (ठन्) are added in the
 sense of मत् (@sutra[5.2.115]): दण्डिन् or दण्डिक "who carries a staff",
@@ -518,8 +519,8 @@ stems:
   - { stem: स्रज्, gender: m, gloss: "विनि", derive: { taddhitanta: { stem: sraj, taddhita: vini } } }
 ```
 
-**Lesser affixes.** Each of the following is added to a small list of words,
-and the reader should learn the words as vocabulary rather than the affixes as
+**Lesser suffixes.** Each of the following is added to a small list of words,
+and the reader should learn the words as vocabulary rather than the suffixes as
 rules.
 
 - इल (इलच्) (@sutra[5.2.117]): तुन्दिल "pot-bellied", पिच्छिल "slimy",
@@ -562,10 +563,10 @@ stems:
   - { stem: ऊर्णा, gender: m, gloss: "युस्", derive: { taddhitanta: { stem: UrRA, taddhita: yus } } }
 ```
 
-Kāle adds that none of these affixes is added to a कर्मधारय compound (न
+Kāle adds that none of these suffixes is added to a कर्मधारय compound (न
 कर्मधारयान्मत्वर्थीयः). The maxim in full adds a condition,
 बहुव्रीहिश्चेत्तदर्थप्रतिपत्तिकरः, "if a बहुव्रीहि conveys the sense": the
-possessive affix is refused because a बहुव्रीहि already says what it would
+possessive suffix is refused because a बहुव्रीहि already says what it would
 say.
 
 In Kāle: @ref[341] on अ, आट, आल, आलु, इत, इन्, इक, इन, इल, उर, ऊल and ग्मिन्;
@@ -573,8 +574,8 @@ In Kāle: @ref[341] on अ, आट, आल, आलु, इत, इन्, इक
 
 ## Adverbs
 
-The last group of affixes makes indeclinables. The chapter on indeclinables
-lists the adverbs as words; here we give the affixes that make them.
+The last group of suffixes makes indeclinables. The chapter on indeclinables
+lists the adverbs as words; here we give the suffixes that make them.
 
 - तस् (तसि, तसिल्) has the sense of an ablative (@sutra[5.4.44],
   @sutra[5.3.7]): आदितः "from the beginning", मध्यतः, वर्णतः "in respect of
@@ -592,18 +593,11 @@ lists the adverbs as words; here we give the affixes that make them.
   its meaning (@sutra[5.3.71]): उच्चैः, उच्चकैः.
 - ना after वि and नञ् (@sutra[5.2.27]): विना "without", नाना "variously".
 
-**च्वि.** With a form of कृ, भू or अस्, the affix च्वि says that a thing
-becomes, or is made, what it was not (@sutra[5.4.50]). The affix itself is
-lost, but it changes the stem: a final अ or आ becomes ई (@sutra[7.4.32]), a
-final इ or उ is lengthened (@sutra[7.4.26]), and a final ऋ becomes री
-(@sutra[7.4.27]). A final न्, and the last consonant of अरुस्, मनस्,
-चक्षुस्, चेतस्, रहस् and रजस्, is dropped first (@sutra[5.4.51]). So कृष्ण
-"black" gives कृष्णीकरोति "he blackens", शुचि gives शुचीभवति "it becomes
-pure", मातृ gives मात्रीभवति, and उन्मनस् gives उन्मनीस्यात्. An
-indeclinable keeps its vowel: दिवाभूता रात्रिः "night turned into day".
-
-The word with च्वि counts as a गति (@sutra[1.4.61]), and behaves as a prefix of
-the verb. So its gerund is in य, as after a prefix: कृष्णीकृत्य, not
+**च्वि.** The suffix च्वि, with a form of कृ, भू or अस्, says that a thing
+becomes, or is made, what it was not (@sutra[5.4.50]). The chapter on compounds
+with indeclinables defined it and gave the changes it makes in the stem:
+कृष्णीकरोति "he blackens", शुचीभवति "it becomes pure". The word with च्वि is a
+गति (@sutra[1.4.61]), and so its gerund is in य: कृष्णीकृत्य, not
 कृष्णीकृत्वा.
 
 **सात्.** When the change is complete, सात् may be used instead
@@ -627,7 +621,7 @@ days".
 
 In Kāle: @ref[343].
 
-## Rarer affixes
+## Rarer suffixes
 
 The reader may pass over this section on a first reading. Kāle lists each of
 the following under @ref[340].

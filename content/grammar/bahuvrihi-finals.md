@@ -3,11 +3,11 @@ title: Changes at the end of a बहुव्रीहि
 part: Compounds
 order: 365
 kale: 254-267
-summary: The words that change shape at the end of a बहुव्रीहि — धर्म, धनुष्, जानु, जाया, नासिका, पाद, दन्त, हृदय and the rest — the affix क, and the masculine that the first member takes back.
+summary: The words that change shape at the end of a बहुव्रीहि — धर्म, धनुष्, जानु, जाया, नासिका, पाद, दन्त, हृदय and the rest — the suffix क, and the masculine that the first member takes back.
 ---
 
 The chapter on the बहुव्रीहि said what such a compound means and how it is
-dissolved. This chapter is about its form. A reader who meets सुहृद् "friend",
+expounded. This chapter is about its form. A reader who meets सुहृद् "friend",
 शार्ङ्गधन्वा "armed with the horn bow", द्विपात् "biped", महोरस्कः
 "broad-chested" or चित्रगुः "owner of dappled cows" will look in vain for
 हृद्, धन्वन्, पात्, उरस्क or गु as the last word: the dictionary gives हृदय,
@@ -16,10 +16,10 @@ first member may change too.
 
 The changes are of three kinds, and we take them in this order.
 
-1. Certain words, at the end of a बहुव्रीहि, take an affix or are replaced by
+1. Certain words, at the end of a बहुव्रीहि, take a suffix or are replaced by
    another stem. Each change is made by a rule of its own, and the words form a
    closed list.
-2. Any बहुव्रीहि may take the affix क, and some must.
+2. Any बहुव्रीहि may take the suffix क, and some must.
 3. A feminine first member takes the form of its masculine.
 
 The first is the longest part of the chapter, but it is the least connected:
@@ -27,18 +27,16 @@ the reader should learn its common cases (सुहृद्, -धन्वन�
 सुमेधस्) and know that the rest exist. The second and third are general rules,
 and apply to every बहुव्रीहि.
 
-## Affixes at the end of a compound
+## Suffixes at the end of a compound
 
 The changes of the first kind are made, almost all, by the rules @sutra[5.4.113]
-to @sutra[5.4.160], at the end of the fifth book. They fall under the heading
-@sutra[5.4.68], which calls every affix taught from there to the end of the
-book a *समासान्त*, an affix that comes at the end of a compound. Being
-taught within the तद्धित section (@sutra[4.1.76]), a समासान्त is a तद्धित, and
-two rules about तद्धितs apply to it. Before it a final अ, आ, इ or ई is lost
-(@sutra[6.4.148]), and so is a final -अन् together with its vowel
-(@sutra[6.4.144]). That is why Kāle can describe the commonest change in one
-sentence: the word "drops its final vowel, or its final consonant with the
-vowel before it, and takes अ".
+to @sutra[5.4.160], at the end of the fifth book. Their suffixes are समासान्तs,
+in the sense of the chapter on the changes at the end of a तत्पुरुष
+(@sutra[5.4.68]), and the two facts set out there hold here: a समासान्त is a
+तद्धित, and before it a final अ, आ, इ or ई is lost (@sutra[6.4.148]), and so is
+a final -अन् together with its vowel (@sutra[6.4.144]). That is why Kāle can
+describe the commonest change in one sentence: the word "drops its final
+vowel, or its final consonant with the vowel before it, and takes अ".
 
 Why these words and not others, the grammar does not say. Most of them name a
 part of the body (eye, thigh, knee, nose, foot, tooth, heart), but not all do,
@@ -50,11 +48,12 @@ The commonest समासान्त is अ, in its several forms.
 
 - **अक्षि** "eye" and **सक्थि** "thigh", when they mean a part of the body
   (@sutra[5.4.113]): जलजाक्षः "lotus-eyed", दीर्घसक्थः "long-thighed". The
-  affix has the marker ष् (षच्), and so the feminine is in ई
+  suffix has the marker ष् (षच्), and so the feminine is in ई
   (@sutra[4.1.41]): कमलाक्षी "lotus-eyed (woman)". Where the word is not a
-  part of the body, there is no affix: दीर्घसक्थि शकटम् "a cart with long
+  part of the body, there is no suffix: दीर्घसक्थि शकटम् "a cart with long
   shafts". Of a thing that does not see, अक्षि takes another अ, whose feminine
-  is in आ (@ref[282]): स्थूलाक्षा वेणुयष्टिः "a bamboo staff with large
+  is in आ, by a rule of the chapter on the added अ and other finals
+(@ref[282]): स्थूलाक्षा वेणुयष्टिः "a bamboo staff with large
   eye-like knots".
 - **हलि** "plough" and **सक्थि**, after अ, दुस् or सु, take अ or not
   (@sutra[5.4.121]): अहलः or अहलिः "without a plough", सुसक्थः or सुसक्थिः.
@@ -130,7 +129,7 @@ replaced always, some only after particular words or in a particular sense.
   "friend" or "enemy" (@sutra[5.4.150]): सुहृद्, दुर्हृद्. In any other sense
   it stays: सुहृदयः "good-hearted", दुर्हृदयः "evil-minded". The new stem is a
   consonant stem with one form.
-- **जाया** "wife" becomes जानि (@sutra[5.4.134]). The affix is नि, and the य्
+- **जाया** "wife" becomes जानि (@sutra[5.4.134]). The suffix is नि, and the य्
   before it is lost by @sutra[6.1.66]: युवजानिः "whose wife is young",
   भूजानिः "whose wife is the earth", a king. युव- for युवती is the third
   change of this chapter, described in its last section.
@@ -243,9 +242,9 @@ stems:
 
 In Kāle: @ref[257] on पाद, दन्त, ककुद and काकुद.
 
-## The affix क
+## The suffix क
 
-**Definition.** The affix *कप्*, written क, may be added to a बहुव्रीहि as a
+**Definition.** The suffix *कप्*, written क, may be added to a बहुव्रीहि as a
 whole (@sutra[5.4.151]–@sutra[5.4.154]). It is a समासान्त, the last in the
 book. The compound so made is declined as a stem in अ, and its feminine is in
 आ.
@@ -322,7 +321,7 @@ Each condition in the rule excludes something, and the reader should see what.
 
 - The first member must have a masculine counterpart (भाषितपुंस्क). गङ्गा
   has none: गङ्गाभार्यः.
-- It must not end in the feminine affix ऊ (ऊङ्): वामोरूभार्यः "whose wife
+- It must not end in the feminine suffix ऊ (ऊङ्): वामोरूभार्यः "whose wife
   has fair thighs".
 - The second member must be feminine and in apposition with it: रूपवती भार्या
   यस्य, रूपवद्भार्यः "whose wife is beautiful"; जरती गौः यस्य, जरद्गुः;
@@ -344,10 +343,10 @@ feminine in ई naming a part of the body (@sutra[6.3.40]): सुकेशी�
 अकेशभार्यः, since अकेशा does not end in ई. And it stays when it names a
 class (@sutra[6.3.41]): शूद्राभार्यः.
 
-One further change in चित्रगुः belongs to the second member. A stem that
-ends in गो or in a feminine affix is shortened when it is a subordinate
-member (उपसर्जन) of a compound (@sutra[1.2.48]), and every member of a
-बहुव्रीहि is subordinate: चित्रगुः, not *चित्रगौः; बहुमालः from माला.
+One further change in चित्रगुः belongs to the second member: the shortening
+of गो and of a feminine last member (@sutra[1.2.48]), given in the chapter on
+the तत्पुरुष. Every member of a बहुव्रीहि is उपसर्जन, and so the rule applies to
+every बहुव्रीहि: चित्रगुः, बहुमालः from माला.
 
 In Kāle: @ref[267].
 

@@ -23,29 +23,29 @@ The first kind is the largest, and it rests on one piece of machinery, which
 we set up first. Each rule after it then names only a word and the
 circumstances.
 
-## The compound-final affix
+## The compound-final suffix
 
-**Definition.** A *समासान्त* is an affix added at the end of a compound, to
+**Definition.** A *समासान्त* is a suffix added at the end of a compound, to
 the compound as a whole (@sutra[5.4.68]).
 
 The rules that teach the समासान्त stand in the fifth book of the
-अष्टाध्यायी, within the heading that makes every affix up to the end of that
+अष्टाध्यायी, within the heading that makes every suffix up to the end of that
 book a तद्धित (@sutra[4.1.76]); so a समासान्त is a तद्धित. Those of this
-chapter all have the shape अ. पाणिनि calls the affix अच् in some rules and टच्
+chapter all have the shape अ. पाणिनि calls the suffix अच् in some rules and टच्
 in others. The two differ in accent, which does not concern us here, and in the
 marker ट्, which matters once, for अहन्, below. We call both "the added अ".
 
 Two facts about the तद्धित decide what the last member looks like before it.
 
-- An affix beginning with a vowel makes the stem before it भ (@sutra[1.4.18]),
+- A suffix beginning with a vowel makes the stem before it भ (@sutra[1.4.18]),
   the weak stem of the chapter on consonant stems.
 - Before a तद्धित, a भ stem loses part of its end. A stem in -न् loses its
   last vowel together with the न् (@sutra[6.4.144]): राजन् + अ → राज. A stem
   in -अ or -इ loses that vowel (@sutra[6.4.148]): सखि + अ → सख, रात्रि + अ →
   रात्र.
 
-The word अहन् needs a rule of its own. Before most तद्धित affixes its -अन्
-stays, and only before an affix marked with ट् or ख्, such as टच्, is it lost
+The word अहन् needs a rule of its own. Before most तद्धित suffixes its -अन्
+stays, and only before a suffix marked with ट् or ख्, such as टच्, is it lost
 (@sutra[6.4.145]): अहन् + अ → अह. गो keeps its vowel and turns it into अव्
 (@sutra[6.1.78]): गो + अ → गव. A stem in -स् loses nothing: उरस् + अ → उरस.
 
@@ -218,7 +218,7 @@ describe the last member it stays: महतः सेवा, "service of the gr
 
 > विजयतां महाराजः
 >
-> Victory to the great king! — हितोपदेश, book 2, after verse 183
+> Victory to the great king! — हितोपदेश 2, the prose after verse 183
 
 महाराजः shows two rules of this chapter at once: महत् → महा- by
 @sutra[6.3.46], and राजन् → -राज by @sutra[5.4.91].
@@ -251,8 +251,9 @@ first reading.
    मध्याह्नः, सप्ताहः. But रात्र after a numeral is neuter (a वार्त्तिक on
    @sutra[2.4.29]): नवरात्रम्, त्रिरात्रम्. And अह after पुण्य and सुदिन is
    neuter (a वार्त्तिक on @sutra[2.4.30]): पुण्याहम्, सुदिनाहम्.
-3. **The collective द्विगु** is neuter (@sutra[2.4.17]): पञ्चगवम्, त्रिभुवनम्,
-   चतुर्युगम्. But a collective द्विगु whose last member ends in अ is
+3. **The collective द्विगु** is neuter (@sutra[2.4.17]), as the chapter on
+   descriptive and numeral compounds said: पञ्चगवम्, त्रिभुवनम्, चतुर्युगम्.
+   But a collective द्विगु whose last member ends in अ is
    usually feminine (a वार्त्तिक on @sutra[2.4.30]), and then takes ई
    (@sutra[4.1.21]): त्रयाणां लोकानां समाहारः → त्रिलोकी. पात्र and a few
    other words keep the neuter: पञ्चपात्रम्. A last member in आ may go either

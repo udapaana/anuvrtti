@@ -152,10 +152,11 @@ The first class of exceptions is the largest, and the easiest to learn,
 because it is decided by the form of the word: a stem in अ made with
 particular suffixes takes ई.
 
-**Definition.** The member of a compound that is subordinate to another, as
-the first member of a तत्पुरुष is, or as every member of a बहुव्रीहि is to
-the noun the compound describes, is *उपसर्जन*. A stem takes the ई of the
-rules from here on only if it is not उपसर्जन (@sutra[4.1.14]).
+A stem takes the ई of the rules from here on only if it is not उपसर्जन
+(@sutra[4.1.14]): not subordinate to another member of a compound, as the first
+member of a तत्पुरुष is, or as every member of a बहुव्रीहि is to the noun the
+compound describes. The chapter on the general rules of compounds gave the
+term.
 
 This explains a pair Kāle gives. कुरुचर "one who wanders in the कुरु land"
 has the feminine कुरुचरी, by the first rule below; but बहुकुरुचरा नगरी "a
@@ -163,7 +164,7 @@ city with many wanderers from the कुरु land" has आ, because in that �
 कुरुचर is उपसर्जन. Kāle's phrase for the condition is "when they are not
 used adjectively".
 
-**The affixes of @sutra[4.1.15].** A stem in अ takes ई if it was made with
+**The suffixes of @sutra[4.1.15].** A stem in अ takes ई if it was made with
 any of these.
 
 - A suffix marked with ट्: कुरुचर (ट), कुरुचरी; भोगकर "conducing to
@@ -296,8 +297,8 @@ names कुन्ती.
 
 ### The augment आन्
 
-**Definition.** An *augment*, आगम, is a sound added to a stem or suffix
-without being a suffix itself.
+The augment, आगम, a sound added to a stem or suffix without being a suffix
+itself, was met in the chapter on inserted sounds in compounds.
 
 Twelve words take ई with the augment आन् before it (@sutra[4.1.49]). The
 augment is taught as आनुक्; its marker क् places it at the end of the stem

@@ -31,8 +31,10 @@ Kāle counts five.
 - एकशेषवृत्ति: of two or more like words, one is kept and stands for all, in
   the dual or plural: रामश्च रामश्च → रामौ "the two रामs" (@sutra[1.2.64]).
 
-The first three have their own parts of this book. The fourth is the subject of
-this part. The fifth is not a compound, since nothing is joined; but it does the
+The first three are treated elsewhere in this book: the primary derivatives in
+the part on participles and the chapter on gender, the secondary in the chapter
+on secondary derivatives, and the derived verbs in the part on the verb. The
+fourth is the subject of this part. The fifth is not a compound, since nothing is joined; but it does the
 work of a द्वन्द्व, and the chapter on the द्वन्द्व takes it up there.
 
 In Kāle: @ref[179].
@@ -136,6 +138,22 @@ are not predicted by the rule above. The commonest is महत्, which become
 महा- when the two members refer to the same thing (@sutra[6.3.46]): महारथ "a
 great chariot-fighter", महाशय "high-minded". Such changes belong to the
 chapters on the several classes.
+
+**The subordinate member.** In a rule that teaches a compound, one word is
+named in the nominative case, and that word has a name of its own.
+
+**Definition.** The member of a compound that a rule of compounding names in
+the nominative is its *उपसर्जन*, its subordinate member (@sutra[1.2.43]).
+
+@sutra[2.2.30] places the उपसर्जन first. In @sutra[2.2.8], the rule that
+compounds a genitive with the word it depends on, the genitive is named in the
+nominative, षष्ठी; so in राजपुरुष the genitive राज्ञः is the उपसर्जन, and it
+stands first. The chapters that follow use the fact to explain the order of the
+members, class by class. The word is also used more widely, of any member that
+is subordinate to another in sense: the first member of a तत्पुरुष to the
+second, and every member of a बहुव्रीहि to the noun the compound describes.
+Rules about the feminine and about the end of a compound use it in that sense
+(@sutra[1.2.48], @sutra[4.1.14]).
 
 In Kāle: @ref[181] on the first member, and @ref[182] on sandhi between members.
 

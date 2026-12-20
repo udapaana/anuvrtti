@@ -21,11 +21,11 @@ compounds. The irregular compounds come last.
 
 ## The definition
 
-**Definition.** A *कर्मधारय* is a तत्पुरुष whose members, when the compound
-is dissolved, stand in the same case (@sutra[1.2.42]). The grammar's word for
+**Definition.** A *कर्मधारय* is a तत्पुरुष whose members, in its विग्रह,
+stand in the same case (@sutra[1.2.42]). The grammar's word for
 "standing in the same case" is *समानाधिकरण*.
 
-So नीलोत्पलम् is dissolved नीलं च तद् उत्पलं च "it is blue and it is a
+So नीलोत्पलम् is expounded नीलं च तद् उत्पलं च "it is blue and it is a
 lotus", and कृष्णसर्पः as कृष्णश् चासौ सर्पश् च "he is black and he is a
 snake". The pronoun repeated with each member shows that both name one thing.
 The first member is an adjective, or a noun in apposition to the second; in
@@ -33,16 +33,16 @@ either case it describes the second, and it is to the second that the whole
 compound refers.
 
 The difference from the तत्पुरुष compounds of the last chapter is therefore
-one of dissolution alone. In राजपुरुष the first member is in the genitive;
+one of विग्रह alone. In राजपुरुष the first member is in the genitive;
 in नीलोत्पल it is in the case of the second. The compounds are made, joined
 and declined in the same way.
 
 The gender of the compound is that of its last member (@sutra[2.4.26]): कृष्णसर्पः,
 नीलोत्पलम्. A feminine adjective in the first place takes the form of its
 masculine (@sutra[6.3.42]), as इभ in इभयुवतिः below; and महत् becomes महा
-(@sutra[6.3.46]): महाराजः, महर्षिः. These changes to the first member, and the
-राज of महाराज, which is not राजन् (@sutra[5.4.91]), are taken up in the later
-chapters on the forms of compounds.
+(@sutra[6.3.46]): महाराजः, महर्षिः. The महा- of महाराज, and its राज, which is not
+राजन् (@sutra[5.4.91]), are taken up in the chapter on the changes at the end of
+a तत्पुरुष.
 
 In Kāle: @ref[220].
 
@@ -59,9 +59,9 @@ that happens to be black. It is not made at all where usage does not make it:
 जामदग्न्यो रामः "राम, son of जमदग्नि" stays two words.
 
 **The order of the members.** The adjective comes first, and the grammar
-gives the reason. In a सूत्र that makes a compound, the word named in the
-nominative is the subordinate member, the उपसर्जन (@sutra[1.2.43]), and the
-उपसर्जन is placed first (@sutra[2.2.30]). In @sutra[2.1.57] the nominative
+gives the reason, which the chapter on the general rules set out. In a सूत्र
+that makes a compound, the word named in the nominative is the उपसर्जन
+(@sutra[1.2.43]), and the उपसर्जन is placed first (@sutra[2.2.30]). In @sutra[2.1.57] the nominative
 is विशेषणम्, the qualifier; so the qualifier comes first.
 
 The same reasoning explains every exception. Where another सूत्र names the
@@ -139,7 +139,7 @@ are declined as राजन् and सखि.
 one stage or another), and प्रवक्तृ, श्रोत्रिय, अध्यापक, धूर्त, the word that
 names a kind comes first (@sutra[2.1.65]): इभयुवतिः "a young she-elephant",
 अग्निस्तोकः "a little fire", गोधेनुः "a milch cow", कठश्रोत्रियः "a learned
-brahmin of the कठ school". The first member has its masculine form, इभ, not
+ब्राह्मण of the कठ school". The first member has its masculine form, इभ, not
 इभी, by @sutra[6.3.42].
 
 **Four smaller groups.** कतर and कतम come first, and are compounded only when
@@ -170,14 +170,14 @@ In Kāle: @ref[222] (a)–(h) and @ref[225] (b), (d).
 
 A word that names the standard of comparison, the *उपमान*, is compounded with
 a word for the quality compared (@sutra[2.1.55]): घनश्यामः "dark as a cloud",
-dissolved घन इव श्यामः. The उपमान comes first. Kāle calls these
+expounded घन इव श्यामः. The उपमान comes first. Kāle calls these
 उपमानपूर्वपद.
 
 A word that names the thing compared, the *उपमेय*, is compounded with a word
 for an उपमान that stands for excellence: व्याघ्र "tiger", सिंह "lion", ऋषभ
 "bull", चन्द्र "moon", कमल and पद्म "lotus", and others like them
 (@sutra[2.1.56]). This time the उपमेय comes first: पुरुषव्याघ्रः "a tiger of
-a man", dissolved पुरुषो व्याघ्र इव; मुखचन्द्रः "a moon of a face",
+a man", expounded पुरुषो व्याघ्र इव; मुखचन्द्रः "a moon of a face",
 मुखकमलम्. Kāle calls these उपमानोत्तरपद.
 
 The two differ in what is said. In the first the quality compared is named,
@@ -191,9 +191,9 @@ compound: पुरुषो व्याघ्र इव शूरः "a man br
 > Fortune comes to the man who strives, a lion among men; "it is fate's to
 > give", say cowards. — हितोपदेश, introduction 33
 
-A compound such as मुखचन्द्रः may also be dissolved मुखम् एव चन्द्रः "the face
-is itself the moon". The compound is the same; the figure is not. Dissolved
-with इव it is an उपमा, a simile, and the moon is what is stressed; dissolved
+A compound such as मुखचन्द्रः may also be expounded मुखम् एव चन्द्रः "the face
+is itself the moon". The compound is the same; the figure is not. Expounded
+with इव it is an उपमा, a simile, and the moon is what is stressed; expounded
 with एव it is a रूपक, an identification, and the face is. Kāle, following
 the commentators, calls the second kind अवधारणापूर्वपद: पादपद्मम्, विद्याधनम्
 "learning, which is wealth".
@@ -237,7 +237,7 @@ A word for a quarter of the sky, or a numeral, forms a कर्मधारय 
 conditions. The first is that the compound be a name (@sutra[2.1.50]):
 सप्तर्षयः "the Seven Seers", the stars of the Great Bear; पूर्वेषुकामशमी, a
 town in the east. Where no name is meant there is no compound: उत्तरे वृक्षाः
-"the northern trees", पञ्च ब्राह्मणाः "five brahmins".
+"the northern trees", पञ्च ब्राह्मणाः "five ब्राह्मणs".
 
 > आच्छादितास् ते वासोभिः पुष्पैर् गन्धैश् च भूषिताः
 > सप्तर्षयो दीप्तिमन्तो विराजन्ते यथा दिवि
@@ -311,7 +311,7 @@ list. There is no rule to learn here; the words are learned one by one.
 
 **मध्यमपदलोपी.** In some compounds the last member of a first member that is
 itself a compound is dropped. शाकपार्थिवः "a king (fond) of vegetables"
-stands for शाकप्रियः पार्थिवः, and देवब्राह्मणः "a brahmin (who worships) the
+stands for शाकप्रियः पार्थिवः, and देवब्राह्मणः "a ब्राह्मण (who worships) the
 gods" for देवपूजको ब्राह्मणः. A वार्त्तिक on @sutra[2.1.60] allows the loss.
 The dropped word is the last of the first member, not the middle of the
 compound, but the usual name is मध्यमपदलोपी, "dropping the middle word". The

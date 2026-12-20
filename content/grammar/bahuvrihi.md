@@ -11,7 +11,7 @@ man, a नीलोत्पल is a lotus. The compound of this chapter does no
 is not an arm, great or otherwise; it is someone whose arm is great. That one
 fact governs the chapter. Because the compound describes something outside
 itself, it is an adjective, it takes the gender of whatever it describes, and
-it is dissolved with a relative pronoun. We give the definition first, with
+its विग्रह is made with a relative pronoun. We give the definition first, with
 what follows from it; then the two ways in which the grammar divides these
 compounds; then the बहुव्रीहि made with a negative, with a preposition and
 with सह, which are the commonest in the texts. The compounds of numerals and of
@@ -34,9 +34,9 @@ thing which is not named at all.
 - पीताम्बरः "one whose garment is yellow", that is, कृष्ण: पीतम् अम्बरं
   यस्य सः.
 
-The analysis is the test. A बहुव्रीहि is dissolved with यद् in one of the
+The विग्रह is the test. A बहुव्रीहि is expounded with यद् in one of the
 oblique cases, and the compound stands for the सः that answers it. Where the
-analysis needs यस्य, यस्मै, येन and the like, the compound is a बहुव्रीहि;
+विग्रह needs यस्य, यस्मै, येन and the like, the compound is a बहुव्रीहि;
 where it does not, it is something else.
 
 **The gender.** Since the compound describes a thing outside itself, it is an
@@ -65,8 +65,8 @@ and वारि differ from अग्नि, and for no other reason: the endin
 the gender the compound has in the sentence. The neuter has a second dative,
 गदापाणये: an adjective that is also used in the masculine may take the
 masculine forms in the neuter where the ending begins with a vowel and is not a
-nominative or accusative (@sutra[7.1.74]), as the chapter on stems in इ and उ
-explains.
+nominative or accusative (@sutra[7.1.74]), as the chapter on stems in अ, आ, इ
+and उ explains.
 
 > प्रभग्नधन्वा विरथो हताश्वो हतसारथिः
 > गदापाणिर् अवप्लुत्य तस्थौ भूमौ खरस् तदा
@@ -98,15 +98,18 @@ In Kāle: @ref[246], with his note on the difference from the कर्मधा
 
 The grammar divides बहुव्रीहि compounds by the relation between their members.
 
-**Definition.** A बहुव्रीहि is *समानाधिकरण* when its members stand in the same
-case in the analysis, one in apposition to the other. It is *व्यधिकरण* when
-they stand in different cases.
+A बहुव्रीहि is समानाधिकरण, in the sense of the chapter on descriptive
+compounds, when its members stand in the same case in the विग्रह, one in
+apposition to the other.
+
+**Definition.** A बहुव्रीहि is *व्यधिकरण* when its members stand in different
+cases in the विग्रह.
 
 Nearly every बहुव्रीहि is समानाधिकरण, and there are six kinds of it, as the
-यद् of the analysis stands in one of the six oblique cases. Kāle gives an
+यद् of the विग्रह stands in one of the six oblique cases. Kāle gives an
 example of each.
 
-| यद् in the | compound | analysis | meaning |
+| यद् in the | compound | विग्रह | meaning |
 |---|---|---|---|
 | accusative | प्राप्तोदकः ग्रामः | प्राप्तम् उदकं यम् | a village water has reached |
 | instrumental | ऊढरथः अनड्वान् | ऊढः रथः येन | an ox by which a cart has been drawn |
@@ -121,7 +124,7 @@ first (@sutra[2.2.36]): प्राप्तोदक, not उदकप्र�
 the commonest; it is the "possessive" compound of the English books.
 
 A व्यधिकरण बहुव्रीहि is allowed only when its first member stands in the
-genitive or the locative of the analysis.
+genitive or the locative of the विग्रह.
 
 - चक्रपाणिः "having a discus in the hand", that is, विष्णु: चक्रं पाणौ यस्य
   सः. So शस्त्रपाणि, गदापाणि, शशिशेखर "having the moon on the crest".
@@ -138,10 +141,10 @@ locative would be pointless unless a बहुव्रीहि could contain o
 strictly, not a division of the बहुव्रीहि but an exception to its definition.
 
 चन्द्रकान्ति needs one more step. A वार्त्तिक allows the word after a
-standard of comparison to be dropped, so that चन्द्रकान्ति is analysed as
+standard of comparison to be dropped, so that चन्द्रकान्ति is expounded as
 चन्द्रस्य कान्तिः इव कान्तिः यस्य, with the second कान्ति lost. Kāle reports
 that the later grammarians, भट्टोजि among them, set this वार्त्तिक aside, and
-analyse the compound as above.
+expound the compound as above.
 
 In Kāle: @ref[247], @ref[248].
 
@@ -159,16 +162,16 @@ who has the garment on, and the garment comes with him. चित्रगुं
 his cows. The form of the compound does not show which kind it is; only the
 sentence does.
 
-In चित्रगु the गो of the analysis चित्राः गावः यस्य has become गु: the final
-of गो is shortened when it is not the chief member of a compound
-(@sutra[1.2.48]).
+In चित्रगु the गो of the विग्रह चित्राः गावः यस्य has become गु, by the rule
+of the chapter on the तत्पुरुष for a last member that is गो or a feminine
+(@sutra[1.2.48]); every member of a बहुव्रीहि is उपसर्जन.
 
 In Kāle: @ref[249].
 
 ## With the negative and with prepositions
 
 The negative अ, अन् before a vowel (@sutra[6.3.73], @sutra[6.3.74]), and the
-prepositions form बहुव्रीहि compounds with nouns. The analysis supplies a
+prepositions form बहुव्रीहि compounds with nouns. The विग्रह supplies a
 participle that the compound leaves out.
 
 - अपुत्रः "sonless": अविद्यमानः पुत्रः यस्य सः, "whose son is not".
@@ -252,7 +255,8 @@ makes the last vowel of the numeral drop, together with any consonant after it
 (@sutra[6.4.143]): दशन् → दश, त्रिंशत् → त्रिंश. Of विंशति the whole ति goes
 (@sutra[6.4.142]): विंश. बहु and गण take no डच्, by the same सूत्र, and so
 उपबहवः, उपगणाः. After त्रि and उप, चतुर् takes अ but loses nothing: त्रिचतुराः
-"three or four", उपचतुराः "about four"; that अ is the subject of @ref[284].
+"three or four", उपचतुराः "about four"; that अ is given in the chapter on the added अ and
+other finals (@ref[284]).
 
 ```forms
 cells: [N.p, A.p, I.p, G.p]

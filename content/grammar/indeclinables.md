@@ -38,9 +38,9 @@ word that are अव्यय, and the rule that follows from it.
 as one. They are:
 
 1. the words of the स्वरादि list, and the निपातs (@sutra[1.1.37]);
-2. a word made by a तद्धित affix that is not used in every case
+2. a word made by a तद्धित suffix that is not used in every case
    (@sutra[1.1.38]): ततः, तत्र, तदा, सर्वथा;
-3. a word made by a कृत् affix that ends in म्, or in ए, ऐ, ओ or औ
+3. a word made by a कृत् suffix that ends in म्, or in ए, ऐ, ओ or औ
    (@sutra[1.1.39]): the infinitive गन्तुम्, the gerund in अम्;
 4. a word in क्त्वा, तोसुन् or कसुन् (@sutra[1.1.40]): the gerund कृत्वा;
 5. an अव्ययीभाव compound (@sutra[1.1.41]): उपकृष्णम् "near कृष्ण".
@@ -108,7 +108,7 @@ The augment अ of the past tenses goes between the preposition and the root:
 अभि-अ-गच्छत् → अभ्यगच्छत्, not आभिगच्छत् with the augment before the
 preposition. The reason
 is the definition of the stem. The augment is added to the अङ्ग
-(@sutra[6.4.71]), and the अङ्ग begins where the affix is taught to follow
+(@sutra[6.4.71]), and the अङ्ग begins where the suffix is taught to follow
 (@sutra[1.4.13]), that is, with the root; the preposition is outside it.
 
 Two or more prepositions may stand before one root: अभिनिविश् "to enter into
@@ -228,15 +228,14 @@ prepositions, together with a number of other words that the rules from
   पुरोगत "gone before".
 
 A noun in च्वि is a गति too (@sutra[1.4.61]): कृष्णीकरण, घनीभूत "become
-solid". The affix and its effects were the subject of the same chapter.
+solid". The suffix and its effects were the subject of the same chapter.
 
-**सात्.** A noun with the तद्धित affix सात् stands before कृ and भू in the
-same way. The affix is taught in two senses: of a thing changed entirely into
-another (@sutra[5.4.52]), अग्निसात्कृ "consign to the flames", भस्मसात्कृत
-"reduced to ashes"; and of a thing made over to someone's power
-(@sutra[5.4.54]), राजसात्कृता "made over to the king". Kāle treats such words
-"like prepositions". The grammar does not make them गतिs; the rule that names
-the च्वि words, @sutra[1.4.61], does not name सात्.
+**सात्.** A noun with the तद्धित suffix सात्, of the chapter on secondary
+derivatives, stands before कृ and भू in the same way: अग्निसात्कृ "consign to
+the flames" (@sutra[5.4.52]), राजसात्कृता "made over to the king"
+(@sutra[5.4.54]). Kāle treats such words "like prepositions". The grammar does
+not make them गतिs; the rule that names the च्वि words, @sutra[1.4.61], does
+not name सात्.
 
 In Kāle: @ref[369] for the गतिs, @ref[370] for च्वि, @ref[371] for सात्.
 
@@ -252,7 +251,7 @@ sources of them.
    day", नक्तम् "by night", ह्यस् "yesterday", श्वस् "tomorrow", सायम् "in
    the evening", मिथ्या "falsely".
 2. **The तद्धित adverbs**, made from pronouns, from the पूर्व group and from
-   numerals by affixes such as -तः, -त्र, -दा, -था, -धा and -कृत्वस्: ततः,
+   numerals by suffixes such as -तः, -त्र, -दा, -था, -धा and -कृत्वस्: ततः,
    तत्र, तदा, तथा, पुरः, सप्तधा, पञ्चकृत्वः. The chapters on words declined
    like pronouns and on numerals give them with their rules.
 3. **Case forms** of nouns and adjectives, used as adverbs. These are the
@@ -322,12 +321,10 @@ be consulted, not learned. We sample it by sense.
 | degree | भृशम्, अतीव, निकामम् "exceedingly", ईषत्, मनाक्, किंचित् "a little", सामि "half", प्रायः "mostly", केवलम् "only" |
 | accompaniment and exclusion | सह, साकम्, सार्धम्, समम् "with", विना, ऋते, अन्तरेण "without", हिरुक् "apart from" |
 
-The days are given in a list of their own, @sutra[5.3.22], which gives its
-words ready-made, without a rule for their affixes: सद्यः "on the same day",
-परुत् "last year", परारि "the year before last", ऐषमः "this year", परेद्यवि
-"on the next day", अद्य "today", पूर्वेद्युः "on the day before", अन्येद्युः
-and इतरेद्युः "on another day", उभयेद्युः "on both days", उत्तरेद्युः "on the
-following day".
+The adverbs of days and years, सद्यः, परुत्, परारि, ऐषमः, अद्य, पूर्वेद्युः,
+परेद्यवि and the rest, are given ready-made by one rule (@sutra[5.3.22]), as
+the chapter on secondary derivatives explains; Kāle adds इतरेद्युः "on another
+day" and उत्तरेद्युः "on the following day".
 
 Many of the words in the last row of the table, and some in the second,
 govern a case: सह the instrumental (@sutra[2.3.19]), विना the instrumental,

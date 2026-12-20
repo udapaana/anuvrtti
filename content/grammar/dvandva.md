@@ -39,9 +39,9 @@ counted separately. A *समाहारद्वन्द्व* is a द्�
 taken together, as one collection.
 
 Kāle gives a third kind, एकशेष, and adds in a note that it is not strictly a
-द्वन्द्व. The grammar treats it as a separate process, beside the compounds
-(Kāle lists the kinds of वृत्ति at @ref[179]), and we take
-it up in its own section below.
+द्वन्द्व. The grammar treats it as a separate वृत्ति, beside the compounds, as
+the chapter on the general rules says, and we take it up in its own section
+below.
 
 ## The इतरेतरद्वन्द्व
 
@@ -191,8 +191,9 @@ fixed lists; @ref[195] on the added अ.
 
 ## The order of the members
 
-In most compounds the subordinate member is placed first (@sutra[2.2.30]).
-In a द्वन्द्व no member is subordinate, and so that rule decides nothing; the
+In most compounds the उपसर्जन is placed first (@sutra[2.2.30]), as the
+chapter on the general rules explains. In a द्वन्द्व no member is subordinate,
+and so that rule decides nothing; the
 grammar supplies three others.
 
 1. A stem in short इ or उ, a घि (@sutra[1.4.7]), stands first
@@ -318,13 +319,15 @@ form to be learned; Kāle lists them as irregular.
 > दक्षिणसमुद्रतीरे टिट्टिभदम्पती निवसतः
 >
 > On the shore of the southern ocean there lived a pair of टिट्टिभ birds,
-> husband and wife. — हितोपदेश, book 2, the ninth story
+> husband and wife. — हितोपदेश 2, the prose after verse 149
 
 - A fixed list of द्वन्द्वs take the suffix अ, and so are declined as stems
   in -अ (@sutra[5.4.77]): स्त्रीपुंसौ, धेन्वनडुहौ, ऋक्सामे,
   वाङ्मनसे, अक्षिभ्रुवम्, दारगवम्, ऊर्वष्ठीवम्, पदष्ठीवम्, and three words
   for "day and night", नक्तंदिवम्, रात्रिंदिवम्, अहर्दिवम्; @ref[196] (c),
-  @ref[192] (b). In ऋक्सामे the न् of सामन् is lost with the added अ.
+  @ref[192] (b). In ऋक्सामे the न् of सामन् is lost with the added अ. The
+  rest of the list, which is not of द्वन्द्वs, is in the chapter on the added
+  अ and other finals.
 - स्त्रीकुमारम्, उष्ट्रखरम्, उष्ट्रशशम्, दर्भशरम्, तृणोलपम्: further
   members of the list of fixed समाहारs (@sutra[2.4.11]); @ref[192] (a).
 - अध्ययनतपसी, आद्यवसाने, सर्पिर्मधुनी and मधुसर्पिषी: further members of

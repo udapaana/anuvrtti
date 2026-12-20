@@ -10,19 +10,19 @@ The chapter on feminine stems in आ and ई dealt with stems in अ. This one t
 the rest: stems in इ and उ, in ऋ and न्, the consonant stems that end in
 -अत्, and the compounds whose feminine is decided by their last member. Two
 questions are asked of every stem, and they are the same two as before: which
-affix it takes, आ, ई, ऊ or none; and what the stem becomes before it. The
+suffix it takes, आ, ई, ऊ or none; and what the stem becomes before it. The
 second question is answered once for all by the rule recalled from that
 chapter (@ref[306]): before ई a consonant stem takes the form it has before
 the instrumental singular, so राजन् gives राज्ञी as it gives राज्ञा. Nearly
 all of what follows is therefore an answer to the first.
 
-The affix is added to the masculine stem, and the stem so made is declined by
+The suffix is added to the masculine stem, and the stem so made is declined by
 the chapters on nouns: a stem in ई as नदी, a stem in ऊ as वधू, a stem in आ as
 रमा. No new endings are needed.
 
 ## Stems in इ and उ
 
-### इ: no affix
+### इ: no suffix
 
 An adjective in इ or ई keeps its masculine stem in the feminine: शुचिः "pure",
 सुधीः "wise". The stem is then declined as a feminine, with the नदी forms
@@ -51,11 +51,11 @@ stems:
 The first row is declined as धेनु, with the नदी forms beside the others in the
 dative; the second as नदी. The third shows both at once.
 
-### ऊ: the affix ऊ
+### ऊ: the suffix ऊ
 
 A stem in उ takes ऊ (@sutra[4.1.66]) when it names a human kind (a जाति) and
 has no य् before the उ: कुरूः "a woman of the कुरु people", but अध्वर्युः
-"the wife of an अध्वर्यु", whose उ follows य्. A वार्त्तिक extends the affix to
+"the wife of an अध्वर्यु", whose उ follows य्. A वार्त्तिक extends the suffix to
 stems that name no living kind, except रज्जु "rope" and हनु "jaw": अलाबूः "a
 gourd", कर्कन्धूः "a jujube", but रज्जुः, हनुः.
 
@@ -91,7 +91,7 @@ stems:
 The vocatives करभोरु, वामोरु and रम्भोरु are common in the poets, as words of
 address to a woman.
 
-In Kāle: @ref[319] on इ; @ref[320] on उ; @ref[321] on the affix ऊ, with
+In Kāle: @ref[319] on इ; @ref[320] on उ; @ref[321] on the suffix ऊ, with
 बाहु and पङ्गु in (a); @ref[322] on ऊरु.
 
 ## Stems in ऋ and न्
@@ -104,7 +104,7 @@ Two kinds take nothing (@sutra[4.1.10]). The numerals in -न्, as the chapter
 on numerals explains: पञ्च कन्याः "five girls". And स्वसृ, दुहितृ, ननान्दृ,
 यातृ, मातृ, and the numeral stems तिसृ and चतसृ, which are feminine already.
 
-**युवन्** "young" does not take ई. The affix is ति, and the न् is dropped
+**युवन्** "young" does not take ई. The suffix is ति, and the न् is dropped
 before it (@sutra[4.1.77]): युवतिः "a young woman", declined as मति.
 
 ```forms
@@ -177,7 +177,7 @@ stems:
   - { stem: बहुराजन्, gender: f, gloss: "the same, with ई", derive: { basic: bahurAjan } }
 ```
 
-The third form, with no affix, is declined exactly as the masculine राजन्:
+The third form, with no suffix, is declined exactly as the masculine राजन्:
 बहुराजा, बहुराजानम्, बहुराज्ञा.
 
 ### ऊधस् "udder"
@@ -262,7 +262,7 @@ A बहुव्रीहि in पाद्, the form पाद takes at the e
 chapter on changes at the end of a बहुव्रीहि explains), may take ई
 (@sutra[4.1.8]), and before it the weak stem पद् stands: व्याघ्रपदी or
 व्याघ्रपात् "with feet like a tiger's", द्विपदी or द्विपात्. When the foot is
-the foot of a verse of the वेद, the affix is आ (@sutra[4.1.9]): द्विपदा ऋक्
+the foot of a verse of the वेद, the suffix is आ (@sutra[4.1.9]): द्विपदा ऋक्
 "a verse of two feet", एकपदा. The compounds of the list कुम्भपदी, given in
 that chapter, have ई and nothing else.
 
@@ -276,8 +276,8 @@ descriptive and numeral compounds explains. The exception is a last member of
 the list अज, which keeps आ: त्रिफला "the three myrobalans", त्र्यनीका सेना "an
 army of three divisions".
 
-A तद्धित affix added to a द्विगु is often dropped (@sutra[4.1.88]):
-पञ्चाश्व "bought for five horses", पञ्चभिः अश्वैः क्रीत, has lost the affix
+A तद्धित suffix added to a द्विगु is often dropped (@sutra[4.1.88]):
+पञ्चाश्व "bought for five horses", पञ्चभिः अश्वैः क्रीत, has lost the suffix
 that means "bought with". Such a द्विगु refuses ई when its last member is not a measure, and also for
 the measures विस्त, आचित and कम्बल्य (@sutra[4.1.22]): पञ्चाश्वा,
 द्विविस्ता स्थाली "a pot that cooks two विस्तs", द्व्याचिता, द्विकम्बल्या.
@@ -292,7 +292,7 @@ In Kāle: @ref[333] on पाद्; @ref[334] on the द्विगु and the
 
 ## Participles, and adjectives in -मत् and -वत्
 
-An affix whose marker is उ or ऋ makes a stem that takes ई (@sutra[4.1.6]).
+A suffix whose marker is उ or ऋ makes a stem that takes ई (@sutra[4.1.6]).
 The present and future participles in -अत् (शतृ), the possessives in -मत्
 and -वत् (मतुप्), the comparatives in -ईयस् (ईयसुन्) and the perfect
 participles in -वस् (वसु) are all of this kind, and so is महत्. Their
@@ -329,7 +329,7 @@ stems:
 > deity standing in human form. — हितोपदेश 2.82
 
 Kāle says that "adjectives ending in a consonant" take ई. That is too wide: it
-is the marker of the affix that decides, not the final consonant, and a stem
+is the marker of the suffix that decides, not the final consonant, and a stem
 without one keeps its masculine form. सुमनस् "kind" has the feminine सुमनाः.
 The participles of the आत्मनेपद, in -मान and -आन, are stems in अ and take आ:
 पचमाना.

@@ -35,8 +35,8 @@ from the rules, and every compound of the chapter has them.
 2. It is neuter (@sutra[2.4.18]). Since it is not declined, this matters only
    for its stem, and the next section shows how.
 3. The indeclinable stands first. @sutra[2.1.6] names it in the nominative,
-   अव्ययम्, and a word so named in a rule of compounding is the subordinate
-   member, which is placed first (@sutra[1.2.43], @sutra[2.2.30]). Where a rule
+   अव्ययम्, and a word so named in a rule of compounding is the उपसर्जन,
+   which is placed first (@sutra[1.2.43], @sutra[2.2.30]). Where a rule
    names the noun in the nominative instead, the noun stands first, and the
    last section but one collects those cases.
 
@@ -77,9 +77,9 @@ of a neuter": the अम् of उपकृष्णम् is the ending of ज�
 - नदी "river": उपनदि "near the river", beside उपनदम् (below).
 
 **The added अ.** Certain stems add अ at the end of the compound, which then
-takes -अम् by the first rule. The added अ (टच्) is a suffix of the kind the
-chapters on the finals of compounds treat at length; here we need only the
-stems that take it.
+takes -अम् by the first rule. The added अ (टच्) is a समासान्त, in the sense of the
+chapter on the changes at the end of a तत्पुरुष; here we need only the stems
+that take it.
 
 1. Any stem in -अन्, which then loses its अन् before the अ (@sutra[5.4.108],
    @sutra[6.4.144]): राजन् → उपराजम् "near the king", आत्मन् → अध्यात्मम् "on

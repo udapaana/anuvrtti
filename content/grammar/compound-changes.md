@@ -3,7 +3,7 @@ title: "Compounds: inserted sounds and irregular forms"
 part: Compounds
 order: 385
 kale: 292-304
-summary: The compounds whose members are not simply joined — an inserted म्, स् or द्, सह and समान shortened to स, a lengthened vowel, ष् and ण् across the join — and the words that no rule explains.
+summary: The compounds whose members are not merely joined — an inserted म्, स् or द्, सह and समान shortened to स, a lengthened vowel, ष् and ण् across the join — and the words that no rule explains.
 ---
 
 The chapter on the general rules showed how a compound is made: each member
@@ -43,7 +43,8 @@ that takes it. The म् then becomes अनुस्वार, or the nasal of
 class, by the ordinary rules of sandhi: सत्य + म् + कार → सत्यंकार, which may
 be written सत्यङ्कार.
 
-The chapter on compounds with verbal nouns met this म् before the affix खच्,
+The chapter on compounds with indeclinables and verbal nouns met this म्
+before the suffix खच्,
 where it is always inserted (@sutra[6.3.67]): प्रियंवद. Here it is inserted
 before particular final members. @sutra[6.3.70] gives two: सत्य and अगद
 before कार.
@@ -67,9 +68,9 @@ The म् often makes the first member look like an accusative singular, and in
 धेनुंभव्या no accusative could stand, and the rule is stated for the sound,
 not for the case.
 
-**रात्रि.** Before a word made with a कृत् affix, रात्रि takes the nasal or
+**रात्रि.** Before a word made with a कृत् suffix, रात्रि takes the nasal or
 not (@sutra[6.3.72]): रात्रिंचर or रात्रिचर "night-rover, a demon",
-रात्रिमट or रात्र्यट. Before an affix marked with ख्, such as खच्, it takes it always,
+रात्रिमट or रात्र्यट. Before a suffix marked with ख्, such as खच्, it takes it always,
 by the general rule: रात्रिंमन्य "taking it for night".
 
 ### The स्
@@ -117,7 +118,7 @@ inserted and the त् of the first member is lost: तस्कर "thief", �
 अन्य "other" takes the augment दुक्, a द्, before certain final members
 (@sutra[6.3.99]), and so appears as अन्यद्- or, before a voiceless sound,
 अन्यत्-. The final members are आशिस्, आशा, आस्था, आस्थित, उत्सुक, ऊति,
-कारक and राग, and the affix छ (-ईय).
+कारक and राग, and the suffix छ (-ईय).
 
 - अन्यदाशीः "another blessing", अन्यदाशा "another hope", अन्यदास्था
   "attachment to another", अन्यदुत्सुक "longing for another", अन्यद्राग
@@ -164,7 +165,7 @@ The chapter on the बहुव्रीहि gave the general rule: सह at 
    until the star or the sun that rose with the death has set.
 2. Before ब्रह्मचारिन्, when the two are of the same branch of the वेद
    (@sutra[6.3.86]): सब्रह्मचारिन् "fellow-student".
-3. Before तीर्थ with the affix य (@sutra[6.3.87]): सतीर्थ्य "a pupil of the
+3. Before तीर्थ with the suffix य (@sutra[6.3.87]): सतीर्थ्य "a pupil of the
    same teacher". Before उदर with य, optionally (@sutra[6.3.88]): सोदर्य or
    समानोदर्य "born of the same womb, a full brother".
 4. Before दृश् and दृश, and by a वार्त्तिक before दृक्ष (@sutra[6.3.89]):
@@ -194,14 +195,14 @@ In Kāle: @ref[294] on सह, and @ref[295] on समान.
 ## The lengthened vowel
 
 In the compounds of this section the last vowel of the first member is
-lengthened. Each सूत्र names a final member, or an affix, and most add a
+lengthened. Each सूत्र names a final member, or a suffix, and most add a
 condition of meaning.
 
 **Before a root noun.** Before a noun made with क्विप् from नह्, वृत्, वृष्,
 व्यध्, रुच्, सह् or तन्, the vowel of a prefix or of a governed noun is
 lengthened (@sutra[6.3.116]): उप + नह् gives उपानह् "shoe", नि + वृत् gives
 नीवृत् "a realm", प्र + वृष् gives प्रावृष् "the rains". The क्विप् is
-necessary: परिणहन "binding round" has another affix, and the vowel stays
+necessary: परिणहन "binding round" has another suffix, and the vowel stays
 short. The nouns are declined as the consonant stems are.
 
 ```forms
@@ -230,7 +231,7 @@ in every root noun from a root that ends in one (@sutra[6.1.71]). नीरु�
 > on, working their magic. —
 > रामायण [1.29.10](/reader/text/ramayana?part=1.29&section=1.29.10)
 
-**Before an affix, in names.** Before the affix वल, in a name
+**Before a suffix, in names.** Before the suffix वल, in a name
 (@sutra[6.3.118]): कृषीवल "farmer". Before मत् or वत् (@sutra[6.3.119]), when
 the first member has more than two vowels and the whole is a name: अमरावती,
 the city of इन्द्र, and इरावती, a river. But अजिरवती, since अजिर, खदिर,
@@ -251,7 +252,7 @@ is meant: प्रासाद "palace", प्राकार "rampart", besid
 **A prefix before काश.** A prefix ending in इ or उ lengthens it before काश
 (@sutra[6.3.123]): नीकाश "like", वीकाश "brightness", अनूकाश. प्र does not
 end in इ or उ, and so प्रकाश. The काशिका observes that this काश is made with
-the affix अच्, not with घञ्, and so falls outside the rule before it.
+the suffix अच्, not with घञ्, and so falls outside the rule before it.
 
 **In names of persons.** अष्टन् before a final member in a name
 (@sutra[6.3.125]): अष्टापद "gold; a spider", but अष्टपुत्र "having eight

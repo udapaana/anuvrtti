@@ -12,7 +12,7 @@ compound: a word changes at the end of a बहुव्रीहि and not at 
 तत्पुरुष, or the reverse. This chapter collects what is left, and it is of
 two kinds.
 
-1. An affix अ added at the end of a compound, whatever its class. In
+1. A suffix अ added at the end of a compound, whatever its class. In
    अर्धर्चः "half a verse", जलपथः "a waterway", द्वीपम् "an island" and
    निःश्रेयसम् "final bliss" the last word is ऋच्, पथिन्, अप् and श्रेयस्,
    and each compound is declined as a stem in अ.
@@ -20,29 +20,29 @@ two kinds.
    In पदातिः "foot-soldier", हृद्यम् "pleasing to the heart" and उदधिः "the
    ocean" the first member is पाद, हृदय and उदक, shortened.
 
-The first is a matter of affixes, and is made by rules of the fifth book; the
+The first is a matter of suffixes, and is made by rules of the fifth book; the
 second is a matter of substitution, and is made by rules of the sixth. Both
 are lists of words, and the reader should learn the common cases and know
 that the rest exist.
 
 ## The added अ
 
-The affix of this chapter is a *समासान्त*, an affix that comes at the end of a
-compound, in the sense that the chapter on changes at the end of a बहुव्रीहि
+The suffix of this chapter is a समासान्त, a suffix that comes at the end of a
+compound, in the sense that the chapter on the changes at the end of a तत्पुरुष
 defined (@sutra[5.4.68]). The two facts stated there apply here unchanged. A
 समासान्त is a तद्धित, and so before it a final अ, आ, इ or ई is lost
 (@sutra[6.4.148]), and so is a final -अन् together with its vowel
 (@sutra[6.4.144]); the compound that results is declined as a stem in अ.
 
-What is new is the scope. The बहुव्रीहि affixes are taught under the heading
-of that compound (@sutra[5.4.113]), and the तत्पुरुष affixes under its own.
+What is new is the scope. The बहुव्रीहि suffixes are taught under the heading
+of that compound (@sutra[5.4.113]), and the तत्पुरुष suffixes under its own.
 The rules of this section name no class of compound, and so, as the काशिका
 says of the first of them, they apply to every compound alike.
 
 ### ऋच्, पुर्, अप्, धुर् and पथिन्
 
 These five words take अ at the end of any compound (@sutra[5.4.74]). Each
-ends in a consonant, so nothing is lost before the affix except the -इन् of
+ends in a consonant, so nothing is lost before the suffix except the -इन् of
 पथिन्, which goes by @sutra[6.4.144] as the -अन् of a stem does.
 
 - **ऋच्** "a verse of the ऋग्वेद": अर्धर्चः "half a verse".
@@ -57,13 +57,13 @@ ends in a consonant, so nothing is lost before the affix except the -इन् o
 
 Two of the five carry a condition.
 
-- **धुर्** takes no affix when it is the yoke of a cart (अक्ष): the rule
+- **धुर्** takes no suffix when it is the yoke of a cart (अक्ष): the rule
   says so in its last word, अनक्षे. अक्षधूः "the yoke of a cart", दृढधूः
   अक्षः "a cart with a strong yoke".
-- **ऋच्** after the negative अन् or after बहु takes the affix only when the
+- **ऋच्** after the negative अन् or after बहु takes the suffix only when the
   compound names a student (a वार्त्तिक): अनृचः "one who has not learned the
   ऋग्वेद", बह्वृचः "one learned in it". Of a hymn or a सामन् there is no
-  affix: अनृक् साम "a सामन् with no verses", बह्वृक् सूक्तम् "a hymn of many
+  suffix: अनृक् साम "a सामन् with no verses", बह्वृक् सूक्तम् "a hymn of many
   verses".
 
 The table sets each simple word beside a compound made from it. The simple
@@ -96,7 +96,7 @@ stems:
 In a compound with अप् a second rule applies, to the vowel of the word
 itself. After द्वि, after अन्तर् and after a prefix, the अ of अप् becomes ई
 (@sutra[6.3.97]); after अनु, in the name of a country, it becomes ऊ
-(@sutra[6.3.98]). The affix of the last subsection is added as well.
+(@sutra[6.3.98]). The suffix of the last subsection is added as well.
 
 - द्वीपम् "an island", द्विगताः आपः यस्मिन्, "where the waters go two
   ways"; अन्तरीपम् "an island", अन्तर्गताः आपः यस्मिन्.
@@ -119,8 +119,8 @@ In Kāle: @ref[280] on the five words and the conditions on ऋच् and धु
 ### Words that lose their last syllable
 
 The words of this subsection end in a vowel, or in -अन्, and so lose it before
-the affix, by the two rules recalled at the start of the section. Each takes
-the affix only after particular words.
+the suffix, by the two rules recalled at the start of the section. Each takes
+the suffix only after particular words.
 
 - **सामन्** "a सामन्" and **लोमन्** "hair", after प्रति, अनु and अव
   (@sutra[5.4.75]): अनुसामः "friendly", अवसामम् "a poor सामन्", अनुलोमम् "in
@@ -137,7 +137,7 @@ the affix only after particular words.
 - **नदी** "river" and **गोदावरी**, after a numeral (a वार्त्तिक): पञ्चनदम्
   "the land of five rivers", सप्तगोदावरम्.
 - **नाभि** "navel", in पद्मनाभः "lotus-naveled", विष्णु. Here there is no
-  rule that names the word. The सिद्धान्तकौमुदी obtains the affix by reading
+  rule that names the word. The सिद्धान्तकौमुदी obtains the suffix by reading
   the first word of @sutra[5.4.75], अच्, as a rule by itself, which would
   allow it anywhere. Kāle warns that this is a device to explain words found
   in use, and no licence to make new compounds in -नाभ.
@@ -161,7 +161,7 @@ In Kāle: @ref[282].
 
 ### Words in स्, and गो
 
-Four nouns in -अस् take the affix after particular words, and so become stems
+Four nouns in -अस् take the suffix after particular words, and so become stems
 in -अस. Nothing is lost before it, since the -अस् is neither a vowel nor -अन्.
 
 - **वर्चस्** "splendour", after ब्रह्मन् and हस्तिन् (@sutra[5.4.78]):
@@ -191,7 +191,7 @@ are these.
 - बहुव्रीहि: अचतुरः "without four", विचतुरः, सुचतुरः. The चतुर् of the
   first member is not lost, since it ends in a consonant: चतुर् + अ.
 - अव्ययीभाव: सरजसम् "with the dust", उपशुनम् "near the dog". As a
-  बहुव्रीहि, without the affix, सरजः "dusty".
+  बहुव्रीहि, without the suffix, सरजः "dusty".
 - तत्पुरुष: निःश्रेयसम् "final bliss", पुरुषायुषम् "the span of a man's
   life", गोष्ठश्वः "a dog in a cow-pen", and hence one who idles at home and
   slanders others.
@@ -211,10 +211,10 @@ in -आयुषम्, -श्रेयसम्, -रजसम् and -यज�
 
 In Kāle: @ref[284], with @ref[192] and @ref[196] for the द्वन्द्वs.
 
-### Where no affix is added
+### Where no suffix is added
 
 After सु and अति in the sense of praise, and after किम् in the sense of
-blame, no समासान्त is added (@sutra[5.4.69], @sutra[5.4.70]). The affixes
+blame, no समासान्त is added (@sutra[5.4.69], @sutra[5.4.70]). The suffixes
 that this withholds are mostly those of the chapter on changes at the end of a
 तत्पुरुष, such as the अ of राजन् and गो.
 
@@ -225,8 +225,8 @@ that this withholds are mostly those of the chapter on changes at the end of a
 - किंराजा "a bad king", किंसखा "a bad friend". But किंराजः "whose king?",
   किंसखः, where किम् asks and does not blame.
 
-A वार्त्तिक confines the prohibition to the affixes taught before the
-बहुव्रीहि rules (@sutra[5.4.113]); the बहुव्रीहि affixes are added after सु
+A वार्त्तिक confines the prohibition to the suffixes taught before the
+बहुव्रीहि rules (@sutra[5.4.113]); the बहुव्रीहि suffixes are added after सु
 as after any word: सुसक्थः "fair-thighed", स्वक्षः "fair-eyed".
 
 In Kāle: @ref[285].
@@ -270,10 +270,10 @@ chapter on changes at the end of a बहुव्रीहि. In Kāle: @ref[2
 ### हृदय "heart"
 
 - हृदय becomes हृद् always before लेख (when it is made with अण्), लास, and
-  the तद्धित affixes य (यत्) and अ (अण्) (@sutra[6.3.50]): हृल्लेखः
+  the तद्धित suffixes य (यत्) and अ (अण्) (@sutra[6.3.50]): हृल्लेखः
   "heartache", हृल्लासः "hiccough, unease", हृद्यम् "dear to the heart",
   हार्दम् "affection".
-- It becomes हृद् optionally before शोक, रोग and the affix य (ष्यञ्)
+- It becomes हृद् optionally before शोक, रोग and the suffix य (ष्यञ्)
   (@sutra[6.3.51]): हृच्छोकः or हृदयशोकः "grief of heart", हृद्रोगः or
   हृदयरोगः "heart disease".
 
@@ -314,7 +314,7 @@ A first member in ई or ऊ may shorten its vowel (@sutra[6.3.61]):
 ग्रामणीपुत्रः or ग्रामणिपुत्रः "the son of a village headman". The rule has
 three exceptions, and each is exact.
 
-- Not when the ई is the feminine affix (ङी): गौरीपतिः, never *गौरिपतिः. The
+- Not when the ई is the feminine suffix (ङी): गौरीपतिः, never *गौरिपतिः. The
   rule says अङ्यः, "not of ङी".
 - Not in a word whose ई or ऊ becomes इय् or उव् before a vowel (a वार्त्तिक):
   श्रीमत्, भ्रूभङ्गः "a frown".
@@ -331,10 +331,10 @@ In Kāle: @ref[289].
 
 The reader may pass over this section on a first reading.
 
-- **A feminine first member in a name.** The feminine affix आ or ई of a first
+- **A feminine first member in a name.** The feminine suffix आ or ई of a first
   member is shortened, in most cases, when the compound is a name or in the
   वेद (@sutra[6.3.63]): रेवतिपुत्रः, भरणिपुत्रः, अजक्षीरम्; but नान्दीकरः,
-  फाल्गुनीपौर्णमासी, where it stays. Before the affix त्व it may be
+  फाल्गुनीपौर्णमासी, where it stays. Before the suffix त्व it may be
   shortened (@sutra[6.3.64]): अजत्वम् or अजात्वम्, रोहिणित्वम् or
   रोहिणीत्वम्; @ref[290].
 - **इष्टका, इषीका, माला** shorten their आ before चित, तूल and भारिन्

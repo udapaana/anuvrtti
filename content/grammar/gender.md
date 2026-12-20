@@ -68,8 +68,9 @@ In Kāle: @ref[344].
 
 ### Nouns made from roots
 
-**Definition.** A *कृदन्त* is a noun made from a root by a कृत् suffix. The
-chapter on declension counts every such word a stem.
+**Definition.** A *कृदन्त* is a noun made from a root by a कृत् suffix, in the
+sense of the chapter on secondary derivatives. The chapter on declension counts
+every such word a stem.
 
 The suffixes that make nouns of action, and nouns of the thing acted on, fall
 into three groups by the gender of what they make.
@@ -123,8 +124,8 @@ masculine.
 ### Nouns made from nouns
 
 **Definition.** A *तद्धितान्त* is a noun made from another noun by a तद्धित
-suffix. The chapter on secondary derivatives treats them in full; here we need
-only their gender.
+suffix, in the sense of the chapter on secondary derivatives, which treats them
+in full; here we need only their gender.
 
 The nouns that name a quality or a state, "-ness", are neuter, with one
 exception.
@@ -153,16 +154,9 @@ stems:
   - { stem: द्वैहायन, gender: n, gloss: "two years (अण्)", derive: { taddhitanta: { stem: dvihAyana, taddhita: aR } } }
 ```
 
-A single line of the हितोपदेश shows four suffixes of this section and the
-last:
-
-> यौवनं धनसम्पत्तिः प्रभुत्वम् अविवेकिता
-> एकैकम् अप्य् अनर्थाय किम् उ यत्र चतुष्टयम्
->
-> Youth, wealth, power, thoughtlessness: each one alone leads to ruin; what
-> then where all four are together? — हितोपदेश, introduction 11
-
-यौवन "youth" (युवन् with अ and वृद्धि) and प्रभुत्व "power" (त्व) are
+The line of the हितोपदेश quoted in the chapter on secondary derivatives,
+यौवनं धनसम्पत्तिः प्रभुत्वम् अविवेकिता, shows four suffixes of this section
+and the last. यौवन "youth" (युवन् with अ and वृद्धि) and प्रभुत्व "power" (त्व) are
 neuter; सम्पत्ति "wealth" (क्तिन्) and अविवेकिता "thoughtlessness" (ता) are
 feminine.
 
@@ -251,7 +245,7 @@ though दिवस is masculine; अभ्र "cloud" is neuter, though मे�
 
 **Fruits and hundreds** (@ref[356]). The name of a fruit is neuter, and the
 name of its tree usually masculine: आम्रः "mango tree", आम्रम् "mango". पाणिनि
-derives the one from the other by an affix that is then dropped
+derives the one from the other by a suffix that is then dropped
 (@sutra[4.3.163]), so that the two words have the same stem. The numerals from
 शत "hundred" upward are neuter (शत, सहस्र), except शङ्कु, masculine, and
 कोटि "ten million", feminine; लक्ष "a hundred thousand" is neuter or
@@ -369,5 +363,5 @@ They are given here only in sample; the dictionary gives each word's gender.
 
 Two cautions. The gender of a compound is not that of these lists but is
 decided by the kind of compound; the chapters on compounds give it, and in
-particular the chapter on the end of a तत्पुरुष. And an adjective has no
+particular the chapter on the changes at the end of a तत्पुरुष. And an adjective has no
 gender of its own: it takes that of the noun it qualifies.
