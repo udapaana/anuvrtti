@@ -80,7 +80,8 @@ Three further sounds are written with signs of their own (@ref[6]).
 - The *अनुनासिक*, a dot in a crescent (सँ), marks that the vowel itself is
   nasalized, said through the mouth and the nose at once (@sutra[1.1.8]).
   Any vowel may be nasalized, so every vowel has a nasal and a plain form.
-- The *विसर्ग*, two dots after the letter (कः), is a breath after the vowel.
+- The *विसर्ग*, two dots after the letter (कः), is a breath after the vowel;
+  in English it is called the visarga, and this book does so.
   It is not an original sound of the language: it stands only for a स् or र्
   at the end of a word. रामस् → रामः, पुनर् → पुनः. What it becomes before the
   next word is the subject of the chapter on visarga sandhi.
@@ -97,9 +98,9 @@ above, and they extend to every sound.
 There are five places in the mouth (@ref[8]): the throat, the palate, the
 roof of the mouth, the teeth and the lips.
 
-| place | stops | nasal | semivowel | sibilant | vowels |
+| place | stops | nasal | semivowel | sibilant, ह् | vowels |
 |---|---|---|---|---|---|
-| throat, कण्ठ | क् ख् ग् घ् | ङ् | ह् | विसर्ग | अ आ |
+| throat, कण्ठ | क् ख् ग् घ् | ङ् | | ह्, विसर्ग | अ आ |
 | palate, तालु | च् छ् ज् झ् | ञ् | य् | श् | इ ई |
 | roof, मूर्धन् | ट् ठ् ड् ढ् | ण् | र् | ष् | ऋ ॠ |
 | teeth, दन्त | त् थ् द् ध् | न् | ल् | स् | ऌ |
@@ -145,8 +146,8 @@ columns of the stops.
 
 So ख् is an unvoiced aspirated velar stop, and ब् a voiced unaspirated labial
 one. Every rule that turns one stop into another changes one coordinate and
-keeps the rest: the rule that unvoices a final stop (the chapter on consonant
-stems, rule 2) moves ग् to क् and leaves its place alone.
+keeps the rest: the rule that unvoices a stop before an unvoiced consonant
+(the chapter on consonant sandhi) moves ग् to क् and leaves its place alone.
 
 ## Like sounds: सवर्ण
 
@@ -245,18 +246,19 @@ stems:
 ```
 
 The vocative singular of a short-vowel stem takes गुण (@sutra[7.3.108]):
-मुने, गुरो, सखे, and पितः, the गुण अर् with its र् become विसर्ग. ऋ takes गुण in
-the strong cases as well (@sutra[7.3.110]): पितरौ. सखि and गो take वृद्धि in
-the same cases, because a rule marks those endings for वृद्धि
+मुने, गुरो, सखे, and पितः, the गुण अर् with its र् become visarga. ऋ takes
+गुण in the strong cases as well (@sutra[7.3.110]): पितरौ. सखि and गो take
+वृद्धि in the same cases, because a rule marks those endings for वृद्धि
 (@sutra[7.1.92], @sutra[7.1.90], @sutra[7.2.115]): सखायौ, गावौ, and गौः in
 both the nominative and the vocative singular. पिता and सखा come about
-otherwise, by the loss of a final न्, and so do not belong here. The reasons are taken up in the chapters on the
-vowel stems; here the reader should only see that each form is a grade of
-the stem's last vowel, and say which.
+otherwise, by the loss of a final न्, and so do not belong here. The reasons
+are taken up in the chapters on the vowel stems; here the reader should only
+see that each form is a grade of the stem's last vowel, and say which. (The
+strong cases are defined in the chapter on declension.)
 
 One caution. The *grades of the vowel* defined here are not the *grades of
-the stem* (strong, middle, weak) of the chapter on consonant stems. Those
-are classes of case endings; these are steps of a single vowel. The two meet
+the stem* (strong, middle, weak) of the chapter on declension. Those are
+classes of case endings; these are steps of a single vowel. The two meet
 only in that a strong ending often calls for गुण or वृद्धि.
 
 ## Writing it down
@@ -343,9 +345,10 @@ the first half of a verse; the double bar ॥ ends a verse. The verse from the
 हितोपदेश above shows both.
 
 **The अवग्रह.** The sign ऽ marks where a short अ has been lost after ए or ओ at
-the beginning of the next word (@ref[13]): ते + अपि → ते ऽपि, कालो + अस्ति →
+the beginning of the next word (@ref[13]): ते + अपि → ते ऽपि, कालः + अस्ति →
 कालो ऽस्ति. The line from the भगवद्गीता above has one: अकारो ऽस्मि. The rule
-that drops the अ belongs to the chapter on vowel sandhi. A doubled sign ऽऽ is
+that drops the अ belongs to the chapter on vowel sandhi, and the ओ of कालो
+to the chapter on visarga sandhi. A doubled sign ऽऽ is
 sometimes written for a lost आ: तथा + आस्ते → तथाऽऽस्ते.
 
 **Abbreviation.** A small circle after part of a word, ॰, shows that the rest
@@ -381,7 +384,7 @@ needed for classical prose.
   (@sutra[8.3.37]). They are written ᳵ and ᳶ, and most printed texts write an
   ordinary विसर्ग instead; @ref[6].
 - **Nasalized semivowels.** A final म् before य्, ल् or व् may become the
-  same semivowel nasalized, written with the अनुनासिक sign: य्ँ, ल्ँ, वँ
+  same semivowel nasalized, written with the अनुनासिक sign: य्ँ, ल्ँ, व्ँ
   (@sutra[8.4.59]). This belongs to the chapter on consonant sandhi;
   @ref[16].
 

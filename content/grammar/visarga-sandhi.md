@@ -13,17 +13,18 @@ nominative singular in -अः, -इः or -उः, every genitive in -अः, e
 -तः or -थः passes through these rules. The rules look many, but they turn on
 two questions only. Where did the visarga come from, स् or र्? And what vowel
 stands before it? We set up the two sources first, then take the sound that
-follows: a hard consonant, where the source does not matter, and a vowel or
-soft consonant, where it does. The pronouns सः and एषः have a rule of their
+follows: an unvoiced consonant, where the source does not matter, and a vowel or
+voiced consonant, where it does. The pronouns सः and एषः have a rule of their
 own, and the chapter closes with the rarer changes before क् and प्.
 
 ## Two sources of visarga
 
-**Definition.** The *hard* consonants are the unvoiced stops, क् ख् च् छ्
-ट् ठ् त् थ् प् फ्, and the sibilants श् ष् स्: पाणिनि's खर्. The *soft*
-consonants are the rest: the voiced stops, the nasals, the semivowels and
-ह्: पाणिनि's हश्. (The classes of consonant are set out in the chapter on the
-alphabet.)
+The rules turn on the division of the consonants, made in the chapter on the
+alphabet, into *unvoiced* and *voiced*. The unvoiced consonants are the
+unvoiced stops, क् ख् च् छ् ट् ठ् त् थ् प् फ्, and the sibilants श् ष् स्:
+पाणिनि's खर्. The voiced consonants are the rest: the voiced stops, the
+nasals, the semivowels and ह्: पाणिनि's हश्. Kāle calls them "hard" and
+"soft".
 
 Two rules make every final visarga.
 
@@ -31,14 +32,14 @@ Two rules make every final visarga.
    सजुष् "companion". पाणिनि writes this र् as रु, with an उ that is not
    pronounced, so that later rules can tell it apart from a र् that was र्
    from the start. We keep his name: *रु* is the र् that was स्.
-2. Before a hard consonant and at a pause, र् and रु alike become visarga
+2. Before an unvoiced consonant and at a pause, र् and रु alike become visarga
    (@sutra[8.3.15]).
 
 Thus रामस् → रामः "राम"; पितर् → पितः "O father"; भ्रातुर् + कन्यका →
 भ्रातुः कन्यका "a brother's daughter".
 
 At a pause, then, the two sources cannot be told apart: रामः and पितः end in
-the same sound. They part company before a vowel or a soft consonant, and
+the same sound. They part company before a vowel or a voiced consonant, and
 there the reader must know which stood at the end. The words in र् are few,
 and can be listed: पुनर् "again", प्रातर् "early", अन्तर् "within", स्वर्
 "heaven", the vocative singular of nouns in ऋ (पितर्, मातर्, धातर्), the
@@ -49,12 +50,13 @@ singular in -स्, the endings -अस्, -भिस्, -भ्यस्, th
 -उस् (मनस्, हविस्, धनुस्), and the verbal endings -तस्, -थस्, -मस् and the
 -स् of the imperfect (भवतः, भवथः, भवामः, अभवः).
 
-## Before a hard consonant
+## Before an unvoiced consonant
 
-Here रु and र् behave alike. Visarga before a hard consonant becomes स्
+Here रु and र् behave alike. Visarga before an unvoiced consonant becomes स्
 (@sutra[8.3.34]), and the स् then takes the place of the stop that follows,
-as any स् would (@sutra[8.4.40], @sutra[8.4.41]; @ref[28]): श् before a
-palatal, ष् before a retroflex, स् before a dental.
+as any स् would by the rules of place in the chapter on consonant sandhi
+(@sutra[8.4.40], @sutra[8.4.41]): श् before a palatal, ष् before a
+retroflex, स् before a dental.
 
 | next sound | visarga becomes | example |
 |---|---|---|
@@ -72,7 +74,7 @@ Three limits are written into the rules.
   seldom show them.
 - Before a sibilant the change to स् is optional (@sutra[8.3.36]): हरिः शेते
   or हरिश्शेते "हरि sleeps". Most printed texts keep the visarga.
-- A hard consonant that is itself followed by a sibilant leaves the visarga
+- An unvoiced consonant that is itself followed by a sibilant leaves the visarga
   alone (@sutra[8.3.35]): कः + त्सरुः → कः त्सरुः, not कस्त्सरुः.
 
 The reader may object that the route is roundabout: स् becomes रु, रु becomes
@@ -88,32 +90,32 @@ assimilated; before क् and प् and at a pause it is visarga.
 > visarga of साधुः stays before the स् of सत्य; the रामो is the subject of
 > the next section.
 
-## Before a vowel or a soft consonant
+## Before a vowel or a voiced consonant
 
 Now the source matters, and so does the vowel before the visarga. We take रु
 after अ, रु after आ, and then everything else.
 
 ### रु after अ
 
-Before अ and before a soft consonant, रु after अ becomes उ (@sutra[6.1.113],
+Before अ and before a voiced consonant, रु after अ becomes उ (@sutra[6.1.113],
 @sutra[6.1.114]). The उ joins the अ before it as ओ (@sutra[6.1.87]), and an
 अ that follows ओ at the end of a word is lost (@sutra[6.1.109]); its place is
-marked, when it is marked at all, with ऽ (the vowel sandhi of @ref[25]).
+marked, when it is marked at all, with ऽ (rule 6 of the chapter on vowel
+sandhi).
 
-- शिवः + अर्च्यः → शिव + उ + अर्च्यः → शिवो + अर्च्यः → शिवोऽर्च्यः "शिव is
+- शिवः + अर्च्यः → शिव + उ + अर्च्यः → शिवो + अर्च्यः → शिवो ऽर्च्यः "शिव is
   to be worshipped"
 - देवः + वन्द्यः → देवो वन्द्यः "the god is to be saluted"
 
 Before any other vowel the रु becomes य् (@sutra[8.3.17]), and the य् may be
 dropped (@sutra[8.3.19]): रामः + इति → राम इति or रामयिति. The grammar
-allows both; the texts drop the य्.
+allows both; the texts generally drop the य्.
 
-The gap left by the dropped य् is not closed. राम इति does not go on to
-become रामेति, and the reason is the grammar's own: the loss of य् is taught
-in the eighth book, and to the vowel sandhi rules of the sixth book a rule of
-the last three quarters of the eighth is as if it had not applied
-(@sutra[8.2.1]). For them the य् is still there, and between अ and इ there is
-nothing to combine.
+The gap left by the dropped य् is not closed: राम इति does not go on to
+become रामेति. The reason is the one given in the chapter on vowel sandhi for
+हर एहि: the loss of य् is taught in the last three quarters of the eighth
+book, whose rules do not exist in the eyes of the vowel sandhi rules of the
+sixth (@sutra[8.2.1]).
 
 None of this touches a र्. प्रातर् + अत्र → प्रातरत्र "here in the
 morning"; प्रातर् + गच्छ → प्रातर्गच्छ "go early"; पुनर् + अपि → पुनरपि
@@ -127,7 +129,7 @@ morning"; प्रातर् + गच्छ → प्रातर्गच�
 
 ### रु after आ
 
-After आ the रु becomes य् as well (@sutra[8.3.17]). Before a soft consonant
+After आ the रु becomes य् as well (@sutra[8.3.17]). Before a voiced consonant
 the य् is always lost (@sutra[8.3.22]); before a vowel it may be lost
 (@sutra[8.3.19]), and in the texts it is. The gap again stays open, for the
 reason just given.
@@ -143,14 +145,14 @@ way (@sutra[8.3.17]): भो अच्युत "O अच्युत", भग�
 >
 > Endowed with beauty and youth, born of great families, men without learning
 > do not shine, like किंशुक flowers without scent. — हितोपदेश, introduction
-> 38. -सम्पन्नाः and विद्याहीनाः lose their visarga before a soft consonant,
+> 38. -सम्पन्नाः and विद्याहीनाः lose their visarga before a voiced consonant,
 > निर्गन्धाः before a vowel.
 
 ### After any other vowel
 
 After every vowel but अ and आ, the रु that @sutra[8.2.66] made is not turned
-into anything else. @sutra[8.3.15] makes visarga only before a hard consonant
-or a pause; before a vowel or a soft consonant the र् therefore stays.
+into anything else. @sutra[8.3.15] makes visarga only before an unvoiced consonant
+or a pause; before a vowel or a voiced consonant the र् therefore stays.
 
 - हरिः + जयति → हरिर्जयति "हरि conquers"
 - भानुः + उदेति → भानुरुदेति "the sun rises"
@@ -180,7 +182,7 @@ This is the one place where a र् after अ does not stay.
 The subsections above come to this. "From स्" means रु; a visarga from र्
 follows the last row whatever vowel precedes it.
 
-| visarga | before a hard consonant | before अ | before another vowel | before a soft consonant | at a pause |
+| visarga | before an unvoiced consonant | before अ | before another vowel | before a voiced consonant | at a pause |
 |---|---|---|---|---|---|
 | -अः, from स् | श् ष् स्, or ः | -ोऽ | -अ | -ो | -अः |
 | -आः, from स् | श् ष् स्, or ः | -आ | -आ | -आ | -आः |
@@ -194,7 +196,7 @@ the -सु of the locative plural a रु becomes visarga (@sutra[8.3.16]), �
 but a र् stays, गीर्षु; before भ् the रु after अ becomes ओ by the rule of this
 section, मनोभिः.
 
-In Kāle: @ref[45] on the two sources; @ref[46] on hard consonants;
+In Kāle: @ref[45] on the two sources; @ref[46] on unvoiced consonants;
 @ref[47] on रु after अ; @ref[48] on आ and on अ before other vowels; @ref[49]
 on the other vowels and on र् before र्.
 
@@ -205,14 +207,14 @@ The nominative singular masculine of तद् "that, he" and एतद् "this
 "this विष्णु", स करोति "he does".
 
 Before a vowel, and at a pause, they follow the rules above: सः + अत्र →
-सोऽत्र, एषः + अत्र → एषोऽत्र; सः + इति → स इति. The loss does not happen when
+सो ऽत्र, एषः + अत्र → एषो ऽत्र; सः + इति → स इति. The loss does not happen when
 the pronoun takes the suffix -क (एषकः + रुद्रः → एषको रुद्रः "this रुद्र"),
 nor in a negative compound (असः + अशिवः → असोऽशिवः
 "that is not शिव").
 
-In verse सः and एषः may lose their स् before a vowel other than अ as well,
-when the metre needs one syllable where two would stand; the vowels then
-combine (@sutra[6.1.134]): स + एषः → सैषः.
+In verse सः may lose its स् before a vowel other than अ as well, when the
+metre needs one syllable where two would stand; the vowels then combine
+(@sutra[6.1.134]): सः + एषः → सैषः.
 
 > एवं स राजा तं शापम् उपभुज्यारिमर्दनः।
 > प्रतिलेभे पुना राज्यं प्रजाश् चैवान्वपालयत्॥

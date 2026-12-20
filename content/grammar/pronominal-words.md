@@ -8,8 +8,8 @@ summary: The pronominal declension of सर्व and its list; the words that 
 
 The pronouns of the last chapter have endings of their own in a few cases:
 तस्मै beside रामाय, तेषाम् beside रामाणाम्. These endings are not peculiar to
-the pronouns. Pāṇini gives a list of some thirty words, headed by सर्व "all",
-and every word on it takes them. This chapter has two halves. The first sets
+the pronouns. पाणिनि gives a list of some thirty-five words, headed by सर्व
+"all", and every word on it takes them. This chapter has two halves. The first sets
 out that declension and its list: who is on it, who is on it only in certain
 senses, and who loses it in a compound. The second takes the words that are
 made from pronouns — "someone", "so much", "each other", "my", "there" —
@@ -18,10 +18,10 @@ which are mostly declined as ordinary nouns, or not declined at all.
 ## The pronominal declension
 
 **Definition.** A *सर्वनाम* is a word of the list that begins with सर्व
-(@sutra[1.1.27]). Its members, in Kāle's order: सर्व, विश्व, उभ, उभय, the
+(@sutra[1.1.27]). The list runs: सर्व, विश्व, उभ, उभय, the
 words in -तर and -तम that mean "which of two" and "which of many" (कतर,
-कतम, यतर, यतम, ततर, ततम, एकतर, एकतम), अन्य, अन्यतर, इतर, त्वत्, त्व, नेम,
-सम, सिम, then पूर्व, पर, अवर, दक्षिण, उत्तर, अपर, अधर, स्व, अन्तर, and last
+कतम, यतर, यतम, ततर, ततम, एकतर, एकतम), अन्य, अन्यतर, इतर, त्वत् (or त्व),
+त्व, नेम, सम, सिम, then पूर्व, पर, अवर, दक्षिण, उत्तर, अपर, अधर, स्व, अन्तर, and last
 the pronouns proper, त्यद्, तद्, यद्, एतद्, इदम्, अदस्, एक, द्वि, युष्मद्,
 भवत्, अस्मद्, किम्.
 
@@ -69,13 +69,13 @@ vocative: सर्वम्, सर्वे, सर्वाणि, as ज्�
 
 विश्व, सम and सिम mean "all" as well and are declined in the same way. सम
 belongs to the list only in that sense. When it means "equal" it is an
-ordinary adjective: समाय, समानाम्. Pāṇini himself writes समानाम् in this
+ordinary adjective: समाय, समानाम्. पाणिनि himself writes समानाम् in this
 sense (@sutra[1.3.10]).
 
 ### The neuter in -त्
 
-Five words take -त् in the neuter nominative and accusative singular, as तद्
-and यद् do: अन्य, अन्यतर, इतर, and the words in -तर and -तम that mean
+Five entries of the list take -त् in the neuter nominative and accusative
+singular, as तद् and यद् do: अन्य, अन्यतर, इतर, and the words in -तर and -तम that mean
 "which of two" and "which of many" (@sutra[7.1.25]). So अन्यत्, कतरत्,
 कतमत्. Of the words in -तर one is excluded, एकतर, which has एकतरम् like
 सर्वम् (a वार्त्तिक on @sutra[7.1.26]). And अन्यतम "one of many" is not on the
@@ -94,12 +94,6 @@ stems:
   - { stem: अन्यतम, gender: n, gloss: one of many }
 ```
 
-> सा स्त्री-स्वभावाद् असहा भरस्य तयोर् द्वयोर् एकतरं जहाति
->
-> She, being a woman by nature, cannot bear the weight, and leaves one of the
-> two. — हितोपदेश 2.127. The subject is श्री, fortune; the two are an
-> over-mighty minister and the king.
-
 In Kāle: @ref[147] on अन्य, कतर and their kind, with the note on अन्यतम;
 @ref[148] on सर्व, विश्व, सम, सिम, उभ, उभय, एकतर, and सम "equal".
 
@@ -113,9 +107,9 @@ short, but they are rules about meaning, which no table can show.
 "posterior, western", दक्षिण "southern", उत्तर "northern, later", अपर
 "other" and अधर "lower" are सर्वनाम when they state a relation in space or
 time to some point, and are not a name (@sutra[1.1.34]). Even then the
-masculine nominative plural may be -आः as well as -ए (@sutra[1.1.32]
-continued into @sutra[1.1.34]), and the ablative and locative singular may
-be -आत् and -ए as well as -स्मात् and -स्मिन् (@sutra[7.1.16]).
+masculine nominative plural may be -आः as well as -ए, for before जस्, the
+nominative plural ending, @sutra[1.1.34] makes them सर्वनाम only as an
+option; and the ablative and locative singular may be -आत् and -ए as well as -स्मात् and -स्मिन् (@sutra[7.1.16]).
 
 ```paradigm
 stem: पूर्व
@@ -186,7 +180,7 @@ the same family as I".
 
 **द्वि** "two" is declined in the dual only. Its इ becomes अ before every
 case ending (@sutra[7.2.102]), which is why it is on the list beside त्यद्,
-तद् and यद>: the stem द्व is then declined as सर्व, and in the dual a
+तद् and यद्: the stem द्व is then declined as सर्व, and in the dual a
 सर्वनाम differs from राम in nothing.
 
 ```forms
@@ -202,10 +196,12 @@ stems:
 उभ "both" is likewise used in the dual only. उभय, also "both", has according
 to कैयट and other grammarians no dual: उभयः, उभये, and in the neuter उभयम्.
 
-> अत्युच्छ्रिते मन्त्रिणि पार्थिवे च … तयोर् द्वयोर् एकतरं जहाति
+> सा स्त्री-स्वभावाद् असहा भरस्य तयोर् द्वयोर् एकतरं जहाति
 >
-> When minister and king both stand too high, … she leaves one of the two. —
-> हितोपदेश 2.127, the line quoted above: द्वयोः is the genitive dual of द्वि.
+> She, a woman by nature, cannot bear the weight, and leaves one of the two.
+> — हितोपदेश 2.127. The subject is श्री, fortune; the two are a minister and
+> a king who have both risen too high. द्वयोः is the genitive dual of द्वि,
+> and एकतरम् the neuter of एकतर, with -म् and not -त्.
 
 In Kāle: @ref[154] on एक and द्वि; @ref[155] on the senses of एक; @ref[148]
 on उभ and उभय. The other numerals are set out in the chapter on numerals.
@@ -215,7 +211,8 @@ on उभ and उभय. The other numerals are set out in the chapter on numera
 A सर्वनाम keeps its declension when it ends a compound and is still its
 head; it loses it in the cases below, and is then declined like राम.
 
-- When the compound is a बहुव्रीहि (@sutra[1.1.29]), or the pronoun is a
+- When the compound is a बहुव्रीहि (@sutra[1.1.29]); in a बहुव्रीहि of
+  the directions the pronominal forms are optional (@sutra[1.1.28]). Or the pronoun is a
   subordinate member of it, as in अतिसर्व "surpassing all": तस्मै अतिसर्वाय,
   not -सर्वस्मै (a वार्त्तिक, संज्ञोपसर्जनीभूतास्तु न सर्वादयः). So also
   अतिकतरम् कुलम्, not -कतरत्.
@@ -301,8 +298,8 @@ what kind". The forms in -दृश are declined like राम, with the femini
 **"How many".** किम् takes the suffix -अति in the sense of number
 (@sutra[5.2.41]): कति "how many". Kāle adds तति "so many" and यति "as many",
 made in the same way. A word in this suffix counts as a numeral and is
-declined in the plural only (@sutra[1.1.23]); it is called षट् like the
-numerals in -ष् and -न् (@sutra[1.1.25]), and so its nominative and
+used in the plural only (@sutra[1.1.23]); it is called षट् like the
+numerals in -ष् and -न् (@sutra[1.1.24], @sutra[1.1.25]), and so its nominative and
 accusative have no ending at all (@sutra[7.1.22]). The other cases are those of
 हरि.
 
@@ -315,7 +312,7 @@ plural: true
 
 ### Reciprocals
 
-Each other is said by doubling अन्य, इतर or पर: अन्योन्य, इतरेतर, परस्पर.
+"Each other" is said by doubling अन्य, इतर or पर: अन्योन्य, इतरेतर, परस्पर.
 These are used in the singular, most often as an adverb in the accusative,
 परस्परम्, or the instrumental, परस्परेण, and still more often as the first
 member of a compound: अन्योन्यशोभा "each other's beauty", इतरेतरयोग "joining
@@ -332,12 +329,12 @@ with one another".
 **Definition.** A *possessive* is an adjective "my", "your", "his", made
 from a pronoun by a suffix.
 
-- -ईय (Pāṇini's छ, @sutra[4.2.114]) is added to तद्, एतद्, अस्मद् and
+- -ईय (पाणिनि's छ, @sutra[4.2.114]) is added to तद्, एतद्, अस्मद् and
   युष्मद्, which count as वृद्ध for the purpose (@sutra[1.1.74]): तदीय "his",
   एतदीय, अस्मदीय "our", युष्मदीय "your". In the singular अस्मद् and युष्मद्
   become मद् and त्वद् (@sutra[7.2.98]): मदीय "my", त्वदीय "thy".
-- -ईन and -अ are added to अस्मद् and युष्मद् alone (@sutra[4.3.1]), which
-  become आस्माक- and यौष्माक- (@sutra[4.3.2]), and in the singular मामक- and
+- -ईन and -अ are added to अस्मद् and युष्मद् alone (@sutra[4.3.1],
+  @sutra[4.3.2]), which become आस्माक- and यौष्माक- (@sutra[4.3.2]), and in the singular मामक- and
   तावक- (@sutra[4.3.3]).
 
 | | my | our | thy | your |
@@ -350,9 +347,9 @@ The ण् of यौष्माकीण is the ष् of the stem acting at a 
 (@sutra[8.4.2]); आस्माकीन has no ष्, and keeps its न्.
 
 All of these are declined like राम, and in the feminine like रमा, except
-the feminines in -अ. Those take ई (@sutra[4.1.15]), but मामक is named among
-the words that take it only in a name (@sutra[4.1.30]), and otherwise has
-मामिका: so तावकी, आस्माकी, यौष्माकी, but मामिका.
+the feminines in -अ. Those take ई (@sutra[4.1.15]), but मामक is named in a
+rule that gives it ई only in a name or in the Veda (@sutra[4.1.30]); elsewhere
+it has मामिका (@sutra[7.3.44]). So तावकी, आस्माकी, यौष्माकी, but मामिका.
 
 स्व "own" is a possessive by itself, and a सर्वनाम (above).
 
@@ -386,7 +383,7 @@ The irregular cells each have a rule.
   (@sutra[5.3.11]): इतः, इह. For time it takes -दानीम् and has अधुना as well
   (@sutra[5.3.18], @sutra[5.3.17]).
 - एतद् becomes अ (@sutra[5.3.5]): अतः, अत्र. Kāle gives these under इदम्
-  too, and in अन्वादेश इदम् has them (@sutra[2.4.33]).
+  as well.
 - Before र् इदम् becomes एत, and before थ्, इत (@sutra[5.3.4]): एतर्हि
   "now" (@sutra[5.3.16]), and with -थम् in place of -था (@sutra[5.3.24],
   @sutra[5.3.25]), इत्थम् "thus", कथम् "how".
@@ -398,14 +395,15 @@ The irregular cells each have a rule.
 **Adverbs of direction.** The words of the पूर्व group make adverbs of
 place, time and direction.
 
-- -अस्तात् (@sutra[5.3.27]): पुरस्तात् "in front", अधस्तात् and अधरस्तात्
-  "below", अवस्तात् and अवरस्तात् "behind".
 - -अस्, with पूर्व, अधर, अवर cut to पुर्, अध्, अव् (@sutra[5.3.39]): पुरः
-  "before", अधः "below", अवः; and the same three stems with -अस्तात्
-  (@sutra[5.3.40]).
+  "before", अधः "below", अवः "behind".
+- -अस्तात् (@sutra[5.3.27]), before which the same three may be cut the same
+  way (@sutra[5.3.40]): पुरस्तात् "in front", अधस्तात् or अधरस्तात् "below",
+  अवस्तात् or अवरस्तात् "behind".
 - -आत् to उत्तर, अधर, दक्षिण (@sutra[5.3.34]): उत्तरात्, अधरात्, दक्षिणात्.
-  दक्षिण and उत्तर also take -आ (@sutra[5.3.36]), and -आहि of what is far
-  (@sutra[5.3.37]): दक्षिणा, दक्षिणाहि "to the south, far off".
+  दक्षिण takes -आ as well (@sutra[5.3.36]), and so does उत्तर
+  (@sutra[5.3.38]); of what is far, both take -आहि (@sutra[5.3.37]):
+  दक्षिणा, उत्तरा; दक्षिणाहि, उत्तराहि "far to the south, far to the north".
 - पश्चात् "behind, afterwards, westward" stands for अपर (@sutra[5.3.32]).
 
 In Kāle: @ref[157]; the suffixes तस् and त्र as case endings are at

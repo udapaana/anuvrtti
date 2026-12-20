@@ -123,7 +123,7 @@ The reader should find each of the rules at work in the next three lines.
 > expression in every matter, and the knowledge of policy. — हितोपदेश,
 > introduction 2. हित + उपदेशः → हितोपदेशः by rule 2; हितोपदेशः + अयम् loses
 > its अ by rule 6, once the visarga has become ओ (the subject of the chapter
-> on visarga); संस्कृत + उक्तिषु → संस्कृतोक्तिषु by rule 2.
+> on visarga sandhi); संस्कृत + उक्तिषु → संस्कृतोक्तिषु by rule 2.
 
 > एवम् उक्तस् तु रामेण महर्षिर् लोकविश्रुतः । अब्रवीन् मधुरं वाक्यं हर्षेण महताप्लुतः
 >
@@ -148,10 +148,9 @@ Rule 4 is seen most often between a preverb and its root, where the
 > रामायण [2.86.27](/reader/text/ramayana?part=2.86&section=2.86.27). प्रति +
 > उवाच → प्रत्युवाच.
 
-In Kāle: @ref[19] on like vowels, @ref[20] on गुण, @ref[21] on वृद्धि,
-@ref[22] on the semivowels (Kāle numbers the rule of गुण 6.1.86; it is
-@sutra[6.1.87]), @ref[24] on अय्, अव्, आय्, आव्, and @ref[25] on
-the अवग्रह.
+In Kāle: @ref[19] on like vowels, @ref[20] on गुण (Kāle numbers the rule
+6.1.86; it is @sutra[6.1.87]), @ref[21] on वृद्धि, @ref[22] on the
+semivowels, @ref[24] on अय्, अव्, आय्, आव्, and @ref[25] on the अवग्रह.
 
 ## The य् and व् at the end of a word
 
@@ -166,10 +165,10 @@ before a vowel (@sutra[8.3.19]), and in the texts it nearly always is:
 
 The two vowels thus brought together are not joined again: हर एहि, not
 हरैहि. There is a reason. @sutra[8.3.19] stands in the last three quarters of
-the eighth book of the अष्टाध्यायी, whose rules do not exist in the eyes of the earlier ones
-(@sutra[8.2.1]); so for rules 1 to 3, which come earlier, the य् is still
-there and the vowels have not met. The same holds when a visarga is dropped
-between vowels, as the chapter on visarga will show.
+the eighth book of the अष्टाध्यायी, whose rules do not exist in the eyes of
+the earlier ones (@sutra[8.2.1]); so for rules 1 to 3, which come earlier,
+the य् is still there and the vowels have not met. The same holds when a visarga is dropped
+between vowels, as the chapter on visarga sandhi will show.
 
 The rule applies only at the end of a word. Within a word the semivowel
 stays: हरये, नायकः, पावकः.
@@ -207,8 +206,8 @@ grammar, and combines: आ + उष्णम् → ओष्णम्, "slightl
 in ओ before इति may be treated as a प्रगृह्य or not (@sutra[1.1.16]): विष्णो
 इति, or विष्णविति, or by the previous section विष्ण इति.
 
-**प्लुत vowels.** A vowel may be prolonged to three measures, written with
-the figure ३; such a vowel is *प्लुत*. It, too, is never combined
+**प्लुत vowels.** The protracted vowel of the chapter on the alphabet, three
+मात्रा long and written with the figure ३, is never combined either
 (@sutra[6.1.125]): एहि कृष्ण३ अत्र गौश्चरति, "come, कृष्ण, here the cow is
 grazing". The last vowel of a sentence becomes प्लुत in two situations above
 all: in returning a greeting, when the person greeted is named
@@ -252,7 +251,7 @@ given, with its examples, in Kāle.
 - ओतु "cat" and ओष्ठ "lip" in a compound take वृद्धि or lose the अ:
   स्थूलोतुः or स्थूलौतुः, बिम्बोष्ठः or बिम्बौष्ठः; @ref[21] (d).
 - A list of words in which the first vowel, or a final consonant with its
-  vowel, is simply lost: शकन्धुः, कर्कन्धुः, कुलटा, सीमन्तः, मनीषा,
+  vowel, is lost: शकन्धुः, कर्कन्धुः, कुलटा, सीमन्तः, मनीषा,
   पतञ्जलिः, सारङ्गः, मार्तण्डः. The list is open; Kāle gives the meanings;
   @ref[21] (e). An imitative word in -अत् before इति does the same
   (@sutra[6.1.98]): पटत् + इति → पटिति.
@@ -265,8 +264,8 @@ given, with its examples, in Kāle.
   @sutra[6.1.123]): गोअग्रम्, गोऽग्रम्, गवाग्रम्; before इन्द्र and अक्ष
   always गव (@sutra[6.1.124]): गवेन्द्रः, गवाक्षः; @ref[25] (a).
 - The Vedic ए of अस्मे, युष्मे is प्रगृह्य (@sutra[1.1.13]); @ref[26].
-- The particle उ after a consonant other than ञ् may become व् before a
-  vowel (@sutra[8.3.33]): किमु उक्तम् or किम्वुक्तम्; @ref[27].
+- The particle उ after a stop or a nasal other than ञ् may become व्
+  before a vowel (@sutra[8.3.33]): किमु उक्तम् or किम्वुक्तम्; @ref[27].
 - A consonant after a vowel may be doubled when no vowel follows
   (@sutra[8.4.47]), and after र् or ह् (@sutra[8.4.46]); a semivowel after a
   stop may be doubled too. So मधु + अरिः gives मध्वरिः, मद्ध्वरिः and more;

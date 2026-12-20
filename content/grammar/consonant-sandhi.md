@@ -15,31 +15,32 @@ word, a न् or a स् may be turned retroflex by a sound some distance befo
 We take them in that order. Voice comes first, because every other rule
 assumes it.
 
-The classes of consonants, and the terms *unvoiced* (the first and second of
-each class, and श्, ष्, स्) and *voiced* (the rest, and all vowels), are
-those of the chapter on the alphabet. Kāle calls them "hard" and "soft".
+The rows and columns of the consonants, and the terms *unvoiced* (the first
+and second of each row, and श्, ष्, स्) and *voiced* (the rest, and all
+vowels), are those of the chapter on the alphabet. Kāle calls them "hard" and "soft".
 
 A word of warning about the word "optionally", which recurs below. Within a
 word and in a compound sandhi is obligatory; between the words of a sentence
-it is the writer's choice (@ref[18]). But where a rule itself is optional
+it is the writer's choice, as the chapter on vowel sandhi explains. But where a rule itself is optional
 (पाणिनि's वा, अन्यतरस्याम्), both results are correct Sanskrit, inside a word
 as much as between words, and the reader will meet both in the texts.
 
 ## Voice
 
-**Definition.** Write *झल्* for the consonants that are neither nasals nor
-semivowels: the stops of the five classes, the sibilants श्, ष्, स्, and ह्.
+Recall from the chapter on the alphabet that *झल्* names the consonants that
+are neither nasals nor semivowels: the stops of the five rows, the sibilants
+श्, ष्, स्, and ह्.
 
 Three rules settle the voice of a झल् that is followed by a consonant or by
 nothing.
 
-1. Before an unvoiced consonant it becomes the first of its class, unvoiced
+1. Before an unvoiced consonant it becomes the first of its row, unvoiced
    and unaspirated (@sutra[8.4.55]): तद् + पुत्रः → तत्पुत्रः, लभ् + स्यते →
    लप्स्यते.
-2. Before a voiced stop it becomes the third of its class, voiced and
+2. Before a voiced stop it becomes the third of its row, voiced and
    unaspirated (@sutra[8.4.53]): लभ् + ध → लब्ध (the ध् is the त् of the suffix
    -त, aspirated by @sutra[8.2.40]), वाक् + दानम् → वाग्दानम्.
-3. At the end of a word it becomes the third of its class (@sutra[8.2.39]),
+3. At the end of a word it becomes the third of its row (@sutra[8.2.39]),
    and so stays before a vowel or any voiced sound of the next word: जगत् +
    ईशः → जगदीशः, वाक् + ईशः → वागीशः. At a pause, with nothing after it, the
    first is allowed as well (@sutra[8.4.56]): वाक् or वाग्.
@@ -59,7 +60,7 @@ In Kāle: @ref[34]; rule 2 is given among the vowel rules, at @ref[22].
 ## Place
 
 A dental, or स्, that meets a palatal or a retroflex takes its place. Two
-rules do the work, one for each class, and each has its exceptions.
+rules do the work, one for each place, and each has its exceptions.
 
 ### Palatals
 
@@ -132,7 +133,7 @@ last section.
 
 Here it is the second consonant that changes.
 
-- ह् after a stop may become the fourth of the stop's class, the voiced
+- ह् after a stop may become the fourth of the stop's row, the voiced
   aspirate (@sutra[8.4.62]). The stop is already voiced by rule 3 of the first
   section: वाक् + हरिः → वाग्हरिः or वाग्घरिः; तद् + हितम् → तद्धितम्; उद् +
   हरति → उद्धरति. The rule is optional, but तद्धित and उद्धरति are the
@@ -186,7 +187,7 @@ read together, since what the second makes the third often unmakes.
 ### A stop before a nasal
 
 A stop at the end of a word, before a nasal, may become the nasal of its own
-class (@sutra[8.4.45]): एतद् + मुरारिः → एतन्मुरारिः or एतद्मुरारिः; षड् +
+row (@sutra[8.4.45]): एतद् + मुरारिः → एतन्मुरारिः or एतद्मुरारिः; षड् +
 मासाः → षण्मासाः or षड्मासाः. Before a suffix that begins with a nasal the
 change is obligatory: तत् + मात्रम् → तन्मात्रम्, चित् + मात्रम् →
 चिन्मात्रम्, वाक् + मय → वाङ्मय.
@@ -206,7 +207,7 @@ A न् at the end of a word is not affected by either rule: ग्रामा
 ### The अनुस्वार becomes a nasal
 
 The अनुस्वार before any consonant but श्, ष्, स्, ह् becomes the nasal of the
-class of that consonant (@sutra[8.4.58]). Inside a word this is obligatory; at
+row of that consonant (@sutra[8.4.58]). Inside a word this is obligatory; at
 the end of a word it is optional (@sutra[8.4.59]).
 
 | before | the अनुस्वार becomes | example |
@@ -219,11 +220,11 @@ the end of a word it is optional (@sutra[8.4.59]).
 | य् ल् व् | the same semivowel, nasalised | सय्ँयन्ता, यल्ँलोकम्, सव्ँवत्सरः |
 | श् ष् स् ह् | stays | यशांसि, संहारः |
 
-So inside a word a nasal before a stop is always of the stop's own class. At
+So inside a word a nasal before a stop is always of the stop's own row. At
 the end of a word both spellings are correct: त्वं करोषि or त्वङ्करोषि, यं
 लोकम् or यल्ँलोकम्, संयन्ता or सय्ँयन्ता. Printed books often write the
 अनुस्वार sign inside a word too (संकल्प for सङ्कल्प); the sound meant is the
-class nasal all the same.
+nasal of the row all the same.
 
 In Kāle: @ref[30] on the stop before a nasal; @ref[36] on म् and न्; @ref[37]
 on the अनुस्वार.
@@ -390,8 +391,9 @@ sibilant does not block the change (@sutra[8.3.58]): धनु-न्-स् + �
 हविस् + सु → हविःषु, पिपठीष् + सु → पिपठीष्षु.
 
 Once a स् has become ष्, a dental after it becomes retroflex by the rule for
-retroflexes, as after any ष्: सर्पिस् + तमम् → सर्पिष्टमम्. The स् of a root becomes ष् after certain prefixes, as सिच् does in
-अभिषिञ्चति; those rules are many, and Kāle does not give them here.
+retroflexes, as after any ष्: सर्पिस् + तमम् → सर्पिष्टमम्. The स् of a
+root becomes ष् after certain prefixes, as सिच् does in अभिषिञ्चति; those
+rules are many, and Kāle does not give them here.
 
 In Kāle: @ref[41] on ण्, and @ref[42] on ष्.
 
@@ -406,8 +408,8 @@ beginners omit most of § 43.
   before ह्य्, ह्व्, ह्ल् a nasalised semivowel: किंह्यः or किय्ँह्यः;
   @ref[36].
 - सम्राट्: the म् of सम् stays before राज् (@sutra[8.3.25]); @ref[36].
-- A वार्त्तिक lets a first-class stop become the second before a sibilant,
-  so प्राङ्क्षष्ठः may also be प्राङ्ख्षष्ठः, and सुगण्ट्षष्ठः
+- A वार्त्तिक lets a stop of the first column become the second before a
+  sibilant, so प्राङ्क्षष्ठः may also be प्राङ्ख्षष्ठः, and सुगण्ट्षष्ठः
   सुगण्ठ्षष्ठः; @ref[38].
 - ककुद्मत् keeps its द् before -मत्, against the rule on stops before a
   nasal; @ref[30].
