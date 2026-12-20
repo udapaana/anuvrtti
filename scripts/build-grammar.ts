@@ -160,7 +160,7 @@ function forms(spec: any, where: string): string {
     };
     return `<tr><th scope="row"><span class="pd-stem">@deva[${s.stem}]</span> <span class="pd-g">${s.gender}.</span>${s.gloss ? ` <span class="pd-gloss">${s.gloss}</span>` : ''}</th>${want.map((k) => `<td>${skt(cell(k))}</td>`).join('')}</tr>`;
   }).join('');
-  const typed = spec.from ? `<span class="pd-typed" title="vidyut does not derive these stems correctly yet; the forms were typed and checked against Kāle">typed from Kāle § ${spec.from}</span>` : '';
+  const typed = spec.from && (spec.stems ?? []).some((s: any) => s.at) ? `<span class="pd-typed" title="vidyut does not derive these stems correctly yet; the forms were typed and checked against Kāle">typed from Kāle § ${spec.from}</span>` : '';
   const cap = spec.caption || typed ? `<caption>${spec.caption ?? ''}${typed}</caption>` : '';
   return `<div class="pd-wrap"><table class="pd pd-forms">${cap}<thead><tr><th></th>${want.map((k) => `<th scope="col"><span class="pd-en">${label(k)}</span></th>`).join('')}</tr></thead><tbody>${rows}</tbody></table></div>`;
 }
@@ -213,6 +213,17 @@ const chapters = fs.existsSync(SRC) ? fs.readdirSync(SRC).filter((f) => f.endsWi
     let spec: any;
     try { spec = parseYaml(y) ?? {}; } catch (e: any) { faults.push(`${at}: ${e.message.split('\n')[0]}`); return ''; }
     return '\n' + (kind === 'paradigm' ? paradigm(spec, at) : kind === 'forms' ? forms(spec, at) : grid(spec.gender ?? 'm')) + '\n';
+  });
+  /*
+    Sanskrit is written in Devanagari, and only in Devanagari: the reader's
+    script toggle turns it into whatever they read, and romanized Sanskrit
+    would stay romanized under every setting. So a romanized letter in a
+    chapter is a fault. Kāle's name is English, the one exception.
+  */
+  const IAST = /[āīūṛṝḷṅñṭḍṇśṣḥṃĀĪŪṚṜḶṄÑṬḌṆŚṢḤṂ]/;
+  m[2].split('\n').forEach((line, i) => {
+    const bare = line.replace(/Kāle/g, '');
+    if (IAST.test(bare)) faults.push(`${where}:${i + 1 + m[1].split('\n').length + 2}: romanized Sanskrit; write it in Devanagari — ${line.trim().slice(0, 60)}`);
   });
   for (const r of body.matchAll(/@ref\[(\d+)\]/g)) if (!sections.has(+r[1])) faults.push(`${where}: @ref[${r[1]}] names no Kāle section`);
   // a sūtra cited by number must exist: a typo would otherwise render as "not in this recension"
