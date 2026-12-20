@@ -1,0 +1,59 @@
+# Writing the grammar
+
+`content/grammar/<slug>.md` is Kāle's grammar rewritten, a chapter at a time:
+reordered by topic, its tables derived by vidyut, its examples drawn from the
+texts. Kāle's own book stays as he wrote it (`/grammar`), one click away.
+`bun scripts/build-grammar.ts` builds and checks the chapters; `bun run check`
+runs it.
+
+`consonant-stems.md` is the model. Read it before writing another.
+
+## The voice
+
+The model is the mathematical textbook at its best: Halmos, Spivak. Not their
+phrases; their habits.
+
+- **Say what is coming, then do it.** A chapter opens by naming the machinery
+  it needs and why. A section ends by saying what the next one is for, when
+  that is not obvious.
+- **Define once, exactly, and then use the word only in that sense.** A
+  definition is set off (`**Definition.**`), and the term defined is in
+  italics.
+- **Give the reason when there is one, and say so when there is none.**
+  "@sutra[1.4.17] calls the stem a पद, so it behaves as the end of a word" is
+  a reason. "No sound explains why the accusative singular is strong; the list
+  must be learned" is candour. Never invent a reason the grammar does not give
+  (that three consonants are "hard to say", that a vowel lengthens "to make up"
+  for a loss).
+- **Speak to the reader as a guide.** "We" for the work done together, "the
+  reader" for what they should do or may skip: "The reader should check each
+  row against the rules." No cheerleading, no "let's", no "simply".
+- **Anticipate the objection.** "The eight rules look like a great many, but
+  they are less than they seem." Then show why.
+- **Words before symbols, and no ornament.** No metaphor for grammar: stems do
+  not "grow", grades are not "gears". Every qualifier earns its place.
+
+## Sanskrit is Devanagari
+
+Every Sanskrit word, sound, name and title is written in Devanagari:
+क्, not k; the भ् of -भ्याम्, not the bh; रामायण 2.28.5, not *Rāmāyaṇa*;
+लक्ष्मण in a translation, not Lakṣmaṇa. The reader's script toggle turns it
+into whatever they read; romanized Sanskrit would stay romanized under every
+setting.
+
+No tag is needed. The page transliterates any run of Devanagari in the prose,
+in headings and in the rail. `@deva[…]` still works, but plain Devanagari is
+preferred.
+
+The build rejects a romanized letter (ā, ś, ṭ, …) anywhere in a chapter. Kāle's
+name is the one exception: it is English. The check cannot see plain-ASCII
+romanization ("the a", "bh"), so watch for that yourself.
+
+## The tables
+
+`paradigm`, `forms` and `grades` blocks are derived by vidyut-prakriya. A stem
+vidyut gets wrong may be typed (`forms:` on a paradigm, `at:` on a row of a
+`forms` block), with `from:` naming the Kāle section the forms were checked
+against; the page marks it typed. Log the engine's error in
+`content/vidyut-issues.yaml`, and derive the table again when a pin bump fixes
+it.

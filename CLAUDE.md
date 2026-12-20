@@ -116,6 +116,12 @@ string match — that is how a word in the reader lights its own cell. A typo
 unlights it silently rather than raising, so `bun run check` verifies them
 (`bun run systems` on its own).
 
+## The grammar, rewritten
+
+`content/grammar/<slug>.md` rewrites Kāle a chapter at a time. Read
+**`docs/GRAMMAR_AUTHORING.md`** first: the voice (Halmos, Spivak), and the rule
+that all Sanskrit is written in Devanagari, which the build enforces.
+
 ## Other surfaces
 
 - `/reader` — the graded reader (`src/routes/reader/+page.svelte`)
