@@ -41,8 +41,8 @@ stands in the genitive or the locative (@sutra[2.3.41]): जयतां श्�
 victors". When one group is set against another, the second is in the ablative
 (@sutra[2.3.42]); the काशिका's example is माथुराः पाटलिपुत्रकेभ्यः आढ्यतराः,
 "the people of मथुरा are richer than the people of पाटलिपुत्र". The syntax of
-the cases belongs to another chapter; here it is enough to recognise these
-three.
+the cases belongs to Kāle's part on syntax, not to this book; here it is
+enough to recognise these three.
 
 > न हि रामात् प्रियतरो ममास्ति भुवि कश् चन
 >
@@ -65,7 +65,7 @@ Since तर and तम begin with a consonant, the stem before them is a पद
 the middle stem of the chapter on consonant stems, with its last consonant
 treated as there: the stem, as Kāle puts it, that a word shows before the
 instrumental dual -भ्याम्. A stem in अ, इ or उ has only one form, and the suffix
-is simply added to it: लघु "light", लघुतर, लघुतम.
+is added to it unchanged: लघु "light", लघुतर, लघुतम.
 
 ```forms
 cells: [N.s]
@@ -98,7 +98,7 @@ law" has धर्मभुत्तर, with the aspiration thrown back as in �
 
 The words in तर and तम are adjectives in अ, and are declined like any other:
 the masculine and neuter in -तरः, -तरम्, the feminine in -तरा, as set out in the
-chapter on stems in अ and आ. उत्तर "upper, later" and उत्तम "highest" are the
+chapter on stems in अ, आ, इ and उ. उत्तर "upper, later" and उत्तम "highest" are the
 same suffixes after the preposition उद्, and अतितर, अतितम after अति.
 
 **The feminine.** A feminine adjective is compared on its masculine stem
@@ -282,7 +282,7 @@ eldest" and "younger, youngest" among brothers.
 
 Two notes on Kāle's list. He prints नेदियस् with a short इ, a misprint for
 नेदीयस्. And he gives ज्यायस्, ज्येष्ठ under विपुल "much" as well; the rules
-above give them only for प्रशस्य and वृद्ध, and vidyut derives
+above give them only for प्रशस्य and वृद्ध, and by them विपुल has
 विपुलीयस्.
 
 In Kāle: @ref[177], with its notes.

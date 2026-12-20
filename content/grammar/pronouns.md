@@ -6,9 +6,10 @@ kale: 132-140
 summary: The personal pronouns and their short forms, the demonstratives and अन्वादेश, यद् and किम्, the reflexives.
 ---
 
-The grammar gives the name सर्वनाम to a closed list of words, the list that
-begins with सर्व "all" (@sutra[1.1.27]). Kāle counts thirty-five of them
-(@ref[132]). Some are what English calls pronouns: तद् "he, that", इदम्
+**Definition.** A *सर्वनाम* is a word of a closed list, the list that begins
+with सर्व "all" (@sutra[1.1.27]).
+
+Kāle counts thirty-five of them (@ref[132]). Some are what English calls pronouns: तद् "he, that", इदम्
 "this", यद् "who", किम् "what?", अस्मद् "I". Others are adjectives, such as
 सर्व, अन्य "other" and पूर्व "former", and they are taken up in the chapter on
 words declined like pronouns. This chapter is about the pronouns proper.
@@ -81,13 +82,12 @@ masculine.
 
 The last row of each table is what the rules produce when a vocative ending is
 added, and the reader should not learn it. A pronoun is not used to address
-anyone, and Kāle gives the pronouns no vocative. The same holds for every table in this chapter.
+anyone, and Kāle gives the pronouns no vocative. The same holds for every
+table in this chapter.
 
-One fact of sandhi belongs to सः alone, and to एषः, which is made from it.
-Before a consonant the स् of the ending is dropped (@sutra[6.1.132]), and so
-there is no visarga: स गच्छतु, एष आयाति. Before अ the usual sandhi applies:
-सो ऽगच्छत्. The general rule for final स् is set out in the chapter on
-visarga sandhi (@ref[50]).
+One fact of sandhi belongs to सः alone, and to एषः, which is made from it:
+before a consonant there is no visarga (@sutra[6.1.132]), स गच्छतु. The
+rule, with its limits, is set out in the chapter on visarga sandhi.
 
 In Kāle: @ref[135] on तद्, with the note on the visarga of सः.
 
@@ -163,8 +163,7 @@ gloss: this
 ```
 
 The neuter has इदम्, इमे, इमानि in the nominative and accusative; the rest is
-the masculine. The engine gives इदानि for इमानि, and that cell is typed in the
-table below.
+the masculine.
 
 ### अदस् "that, yonder"
 
@@ -255,9 +254,9 @@ which says something more about him, has एन.
 सीता speaks of हनुमान्. The first mention is अस्य, from इदम्; the two that
 follow are एनम्.
 
-The engine does not make these forms, since whether a word repeats an earlier
-one is a fact about the sentence and not about the word; so they are given
-here as a table of text.
+Whether a word repeats an earlier one is a fact about the sentence, not about
+the word, and so these forms are set out in a table of their own rather than
+in the paradigms.
 
 In Kāle: @ref[137], and the note to @ref[135].
 
@@ -302,7 +301,8 @@ rules for their use.
 1. A short form cannot begin a sentence or a quarter of a verse
    (@sutra[8.1.17], @sutra[8.1.18]): मम गृहम् "my house", not मे गृहम्.
 2. It cannot stand before च, वा, ह, अह or एव, when the particle joins it
-   to something (@sutra[8.1.24]): तवैव कृत्यम् एतत् "this is your doing and no one else's", not ते एव.
+   to something (@sutra[8.1.24]): तवैव कृत्यम् एतत् "this is your doing and
+   no one else's", not ते एव.
    Where the particle joins other words, the short form may stand:
    हरो हरिश् च मे स्वामी "हर and हरि are my lords".
 3. It cannot follow a vocative directly (@sutra[8.1.72]): देव, अस्मान् पाहि

@@ -19,6 +19,9 @@ the vowel itself; the diphthongs need almost nothing new.
 
 ### Is it a नदी?
 
+The last chapter used the name नदी for a feminine in इ or उ before four of the
+endings; here is the definition itself.
+
 **Definition.** A *नदी* is a stem in long ई or long ऊ that names a female
 being or thing and is used only in the feminine (@sutra[1.4.3]): नदी "river",
 वधू "bride", लक्ष्मी "fortune". A stem whose vowel takes इय् or उव् before a
@@ -27,13 +30,14 @@ vowel ending (the next question) is not a नदी, with the single exception o
 four endings named below, it may be treated as one (@sutra[1.4.5],
 @sutra[1.4.6]).
 
-The name is a label and nothing more; it is not a claim about rivers. Being a नदी brings three things.
+The name is a label and nothing more; it is not a claim about rivers. Being a
+नदी brings three things.
 
 1. The vocative singular has a short vowel (@sutra[7.3.107]): नदि, वधु.
 2. The dative, ablative, genitive and locative singular take an आ before the
    ending (@sutra[7.3.112]), and the locative takes -आम् for -इ
    (@sutra[7.3.116]): नद्यै, नद्याः, नद्याः, नद्याम्. These four endings are
-   the ङित् ones, so called from their markers in पाणिनि's list: ङे, ङसि,
+   the ङित् ones, so called from their markers in पाणिनि's list: ङे, ङसिँ,
    ङस्, ङि.
 3. The genitive plural takes न् before -आम् (@sutra[7.1.54]): नदीनाम्.
 
@@ -284,7 +288,7 @@ stems:
   - { stem: नृ, gender: m, gloss: man }
 ```
 
-नृ "man" lengthens before -नाम् only optionally (@sutra[6.4.9]): नृणाम् or
+नृ "man" lengthens before -नाम् only optionally (@sutra[6.4.6]): नृणाम् or
 नॄणाम्.
 
 An agent noun makes its feminine with ई (@sutra[4.1.5]), and the result is a
@@ -313,8 +317,8 @@ kinship terms.
 क्रोष्टृ: in the strong cases always (@sutra[7.1.95]), and before the other
 vowel endings optionally (@sutra[7.1.97]). The genitive plural is
 क्रोष्टूनाम् alone: a वार्त्तिक gives the न् of -नाम् precedence over the
-borrowing. The vocative singular is the उ-stem's, क्रोष्टो. Every alternative in the table is one of
-these two stems, and the reader should name which.
+borrowing. The vocative singular is the उ-stem's, क्रोष्टो. Every alternative
+in the table is one of these two stems, and the reader should name which.
 
 ```paradigm
 stem: क्रोष्टु

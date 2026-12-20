@@ -11,8 +11,8 @@ declension. A vowel stem meets them with a vowel, and the chapter is about
 what happens at that meeting: the stem's vowel combines with the ending, is
 strengthened before it, or is dropped; and in a few cells the ending itself is
 replaced by another. None of this is irregular. Each change is made by a
-rule of पाणिनि, and the rules are few, so we give them as we go, and the reader who
-learns the four model stems राम, रमा, हरि and गुरु will find that the rest of
+rule of पाणिनि, and the rules are few, so we give them as we go, and the
+reader who learns the four model stems राम, रमा, हरि and गुरु will find that the rest of
 the chapter follows from them.
 
 The stems in अ come first, because they are the most numerous nouns in the
@@ -55,10 +55,9 @@ gender: m
 gloss: राम
 ```
 
-The न् of -इन and of -आनाम् becomes ण् after a र् or ष् in the same word, even
-across a vowel, a guttural, a labial, a semivowel or ह् (@sutra[8.4.2]):
-रामेण, रामाणाम्; but जनेन, जनानाम् from जन "person", where no र् precedes.
-This is the commonest place in the whole grammar where that rule is seen.
+The न् of -इन and of -आनाम् becomes ण् after a र् or ष् in the same word, by
+the rule set out in the chapter on consonant sandhi (@sutra[8.4.2]): रामेण,
+रामाणाम्; but जनेन, जनानाम् from जन "person", where no र् precedes.
 
 **The neuter.** The neuter differs from the masculine only in the
 nominative, accusative and vocative. The nominative and accusative singular
@@ -74,15 +73,11 @@ gender: n
 gloss: knowledge
 ```
 
-> विद्या ददाति विनयं विनयाद् याति पात्रताम् पात्रत्वात् धनम् आप्नोति धनाद् धर्मं ततः सुखम्
->
-> Learning gives modesty; from modesty one becomes worthy; from worthiness one
-> gains wealth; from wealth, right conduct; and from that, happiness. —
-> हितोपदेश, introduction 6
-
-The verse holds five अ-stems: the accusatives विनयम्, धनम् and धर्मम्, the
-ablatives विनयात्, पात्रत्वात् and धनात्, and the nominative सुखम्, a neuter.
-Its first word, विद्या, is a feminine in आ, the subject of the next section.
+The verse from the हितोपदेश quoted in the chapter on declension, विद्या
+ददाति विनयम्, is made almost wholly of अ-stems: the accusatives विनयम्,
+धनम्, धर्मम् and the neuter सुखम्, and the ablatives विनयात्, पात्रत्वात्
+and धनात्. Its first word, विद्या, is a feminine in आ, the subject of the
+next section.
 
 Some adjectives in अ, such as सर्व "all" and अन्य "other", are declined in
 part like pronouns: सर्वे, not सर्वाः, in the nominative plural masculine.
@@ -98,8 +93,8 @@ The masculines in आ are few, and are taken after it.
 
 ### The feminine
 
-The feminine suffix आ is called आप् (@sutra[4.1.4]), and the rules of this
-declension name it.
+The feminine suffix आ (@sutra[4.1.4]) and its variants are called आप्, and
+the rules of this declension refer to the stem by that name.
 
 - In the instrumental singular and in the genitive and locative dual, the आ
   becomes ए (@sutra[7.3.105]), and so अय् before the vowel: रमया, रमयोः.
@@ -161,7 +156,9 @@ locative (@sutra[1.4.6]); a नदी is not घि.
 
 Most of the forms below are made by the rules for घि. The feminine has the
 घि forms in those four cells, and beside them the नदी forms, which are those of
-a feminine in ई.
+a feminine in ई. The name नदी belongs chiefly to the feminines in ई and ऊ,
+and is defined in the next chapter; here it is enough that a नदी takes the
+forms shown below.
 
 ### The masculine: हरि and गुरु
 
@@ -286,7 +283,7 @@ gloss: master, husband
 सखि has, besides, a strong stem. Its strong endings, other than the vocative
 singular, take वृद्धि of the final vowel (@sutra[7.1.92], @sutra[7.2.115]):
 सखायौ, सखायम्. Its nominative singular is made from a stem सखन्
-(@sutra[7.1.93]), and so is सखा, as राजन् gives राजा.
+(@sutra[7.1.93]), which gives सखा as राजन् gives राजा.
 
 ```paradigm
 stem: सखि
@@ -343,8 +340,8 @@ stems:
   - { stem: औडुलोमि, gender: m, gloss: descendant of उडुलोमन्, at: { N.s: औडुलोमिः, N.d: औडुलोमी, N.p: उडुलोमाः, A.p: उडुलोमान्, I.p: उडुलोमैः } }
 ```
 
-Which patronymics behave so is a matter of lists: those of @sutra[2.4.62], @sutra[2.4.63],
-@sutra[2.4.65] and @sutra[2.4.66], to which Kāle refers.
+Which patronymics behave so is a matter of lists: those of @sutra[2.4.62],
+@sutra[2.4.63], @sutra[2.4.65] and @sutra[2.4.66], to which Kāle refers.
 
 In Kāle: @ref[74].
 

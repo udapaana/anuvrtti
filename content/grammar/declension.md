@@ -55,8 +55,8 @@ What gender does decide is the ending. In the nominative, accusative and
 vocative the neuter takes endings of its own (the section on the endings sets
 them out), and in some stem classes the masculine and feminine part company
 elsewhere too. And a feminine is often made from a masculine by a suffix: आ
-(@sutra[4.1.4]), as in प्रिय, प्रिया; or ई (@sutra[4.1.5]), as in कर्तृ,
-कर्त्री, and धीमत्, धीमती.
+(@sutra[4.1.4]), as in प्रिय, प्रिया; or ई, as in कर्तृ, कर्त्री
+(@sutra[4.1.5]), and धीमत्, धीमती (@sutra[4.1.6]).
 
 In Kāle: @ref[53].
 
@@ -157,9 +157,9 @@ and an initial श् or ङ् (@sutra[1.3.8]), as in शस् and ङे. But
 
 Two of the markers will be met again. The ट् of औट् closes the list सु … औट्,
 the first five endings, which in the masculine and feminine are the strong
-endings, सर्वनामस्थान (@sutra[1.1.43]). And the ङ् of ङे, ङसिँ, ङस्, ङि marks
-the four that certain stems treat apart: हरि has हरये, हरेः, with the इ
-raised (@sutra[7.3.111]), before them alone. The name सुप् is itself built
+endings, सर्वनामस्थान (@sutra[1.1.43]), defined below. And the ङ् of ङे,
+ङसिँ, ङस्, ङि marks the four that certain stems treat apart: हरि has हरये,
+हरेः, with गुण of the इ (@sutra[7.3.111]), before them alone. The name सुप् is itself built
 from the list, its first ending सु and the last marker प् (@sutra[1.1.71]),
 and so means all twenty-one.
 
@@ -204,6 +204,27 @@ The reader can find the endings of the table in each row: ज्ञान-म्
 (which sandhi makes ज्ञाने), ज्ञान-इ, with a न् inserted and the vowel before
 it lengthened (@sutra[7.1.72], @sutra[6.4.8]), ज्ञानानि; and मनः with no ending
 at all.
+
+**The three grades.** A stem may have more than one form, and when it does it
+chooses among them by the ending. The endings are classed for this purpose
+as follows, and every chapter on the stems uses the classes.
+
+**Definition.** The case endings fall into three classes.
+
+- The *strong* endings, सर्वनामस्थान (@sutra[1.1.43], @sutra[1.1.42]): in
+  the masculine and feminine, the nominative and vocative of all three
+  numbers, and the accusative singular and dual; in the neuter, the
+  nominative, accusative and vocative plural, and nothing else.
+- The *middle* endings, पद (@sutra[1.4.17]): those that begin with a
+  consonant (-भ्याम्, -भिः, -भ्यः, -सु), and in the neuter the endingless
+  nominative, accusative and vocative singular.
+- The *weak* endings, भ (@sutra[1.4.18]): all the rest. Each of them begins
+  with a vowel.
+
+Most vowel stems have one form, and the classes matter to them only in a few
+cells: सखायौ but सख्या, पितरौ but पित्रा. The consonant stems are where the
+classes do their full work, and the chapter on consonant stems shows them
+shaded in every table and gives the reasons behind them.
 
 **The endings in practice.** On a consonant stem the endings are seen as the
 table gives them, with only the sandhi of the final consonant (set out in the
@@ -332,7 +353,8 @@ Two things the reader must learn word by word. The feminine of an adjective is
 not always in आ: some take ई, as धीमती, कर्त्री, गच्छन्ती, and the chapters on
 the stems say which. And a small class of adjectives, सर्व "all", अन्य
 "other", पूर्व "prior" and their like, is declined as pronouns are, सर्वस्मै
-and not सर्वाय; they have a chapter of their own.
+and not सर्वाय; they are the subject of the chapter on words declined like
+pronouns.
 
 In Kāle: @ref[60].
 

@@ -98,10 +98,9 @@ stems:
   - { stem: अक्षि, gender: n, gloss: eye, at: { N.d: अक्षिणी, I.s: अक्ष्णा, I.p: अक्षिभिः, G.p: अक्ष्णाम्, L.s: अक्ष्णि/अक्षणि } }
 ```
 
-These tables are typed. vidyut puts the substitute before the consonant
-endings too (अस्थभिः, अस्थसु) and gives the genitive plural as अस्थानाम्;
-@sutra[7.1.75] takes the condition "before a vowel" from @sutra[7.1.73], and
-Kāle gives अस्थिभिः and अस्थ्नाम्.
+The condition "before a vowel" is not stated in @sutra[7.1.75]; the rule
+takes it from @sutra[7.1.73], and so the substitute never reaches the middle
+cases: अस्थिभिः, अस्थिषु, as Kāle gives them.
 
 In Kāle: @ref[126].
 
@@ -138,8 +137,8 @@ from: 128
 **Compounds of जरा.** निर्जर "a god", literally "free of old age", and अजर
 "ageless" end in -जर, जरा shortened. The substitute is allowed in them too,
 by the convention that a word altered in part is still the same word
-(एकदेशविकृतमनन्यवत्). Declined as अ-stems like राम, they take जरस् before the vowel endings;
-there they are declined like चन्द्रमस्.
+(एकदेशविकृतमनन्यवत्). Declined as अ-stems like राम, they take जरस् before
+the vowel endings; there they are declined like चन्द्रमस्.
 
 ```forms
 cells: [N.d, A.s, A.p, I.s, I.p, G.p, L.s]
@@ -158,18 +157,16 @@ before it, and not before -भिस्. The feminine जरा has no -ऐस�
 accusative are अजरम्, अजरे or अजरसी, अजराणि or अजरांसि; the rest as the
 masculine.
 
-vidyut gives जरा correctly except at the locative singular, where it gives
-जरसाम् for जरसि, and the genitive plural, where it omits जरसाम्. It does not
-give the forms in जरस् to निर्जर at all. Both tables are typed from Kāle.
-
 In Kāle: @ref[128].
 
 ## पाद, दन्त and their kind
 
 Sixteen nouns take a shorter stem, optionally, in every case from the
 accusative plural on (@sutra[6.1.63], and a वार्त्तिक for the last three).
-For a masculine or feminine these are the weak and the middle cases; for a
-neuter they are the same, and the accusative plural besides.
+For a masculine or feminine these are exactly the weak and the middle cases.
+For a neuter they are the same less the nominative and accusative singular
+and dual, which come before the accusative plural in the list, and with the
+accusative plural itself, which is strong.
 
 | noun | gender | meaning | substitute |
 |---|---|---|---|
@@ -234,10 +231,8 @@ The neuter accusative plural of हृद् is हृन्दि: the neuter t
 its strong cases (@sutra[7.1.72]), as जगन्ति does. Of the substitutes in
 -अन्, असानि, यकानि, उदानि and आसानि lengthen the अ as नामानि does.
 
-The rest are typed, for two reasons. vidyut does not apply @sutra[6.1.63] to
-a feminine in -आ (नासिका, निशा, पृतना) at all, and it does not know the
-वार्त्तिक that adds मांस, पृतना and सानु. And for दोस् it keeps the स्
-before a vowel (दोसा), where Kāle has दोषा.
+The rest are given as Kāle gives them, with every alternative. Kāle's दोस्
+has ष् before a vowel: दोषा.
 
 ```forms
 cells: [A.p, I.s, I.p, L.p]

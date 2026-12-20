@@ -119,8 +119,8 @@ they form a class of their own: the rules for them, below, are stated for
 
 ### एक and द्वि
 
-These two are declined like pronouns, and they are treated with the other
-pronominal words (@ref[154]). It is enough here to note the forms: एकः, एका,
+These two are declined like pronouns, and they are treated in the chapter on
+words declined like pronouns. It is enough here to note the forms: एकः, एका,
 एकम्; द्वौ (masculine), द्वे (feminine and neuter), द्वाभ्याम्, द्वयोः. द्वि
 takes the अ of the pronouns in every case (@sutra[7.2.102]), and so declines
 as if its stem were द्व. एक is singular, though it has a plural in the sense
@@ -177,9 +177,9 @@ and each is stated for the षट् numerals.
 2. The genitive plural takes न् (@sutra[7.1.55]), and the vowel before a
    stem-final न् is lengthened (@sutra[6.4.7]): पञ्चानाम्, दशानाम्. In षष्
    the न् of -नाम् becomes ण् after the ष्, and the ष् is assimilated to it:
-   षण्णाम्. Here the grammar names the reason exactly. A retroflex at the end
-   of a पद does not make a following dental retroflex (@sutra[8.4.42]), but
-   that rule excepts नाम्.
+   षण्णाम्. The reason is the one given in the chapter on consonant sandhi: a
+   retroflex at the end of a पद does not make a following dental retroflex
+   (@sutra[8.4.42]), but that rule excepts नाम्.
 3. Elsewhere the endings are added to the stem without its न्, as to any
    stem in -न् before a consonant: पञ्चभिः, पञ्चसु.
 
@@ -202,8 +202,8 @@ stems:
 
 The reader should check the table against the three rules: the first column
 shows rule 1, the fifth rule 2, and the rest rule 3. The locative षट्त्सु
-beside षट्सु is the त् that may come between ट् and स् (see the chapter on
-consonant stems, under विट्सु). Kāle's table prints अष्टन् as the nominative
+beside षट्सु is the त् that may be inserted after a final ड् before स्, by
+a rule of the chapter on consonant sandhi (@sutra[8.3.29]). Kāle's table prints अष्टन् as the nominative
 of अष्टन्, a slip for अष्टौ or अष्ट.
 
 > ईर्ष्यी घृणी त्व् असन्तुष्टः क्रोधनो नित्यशङ्कितः
@@ -224,7 +224,7 @@ From विंशति up the cardinals are nouns. विंशति and the o
 those in -शत्, are feminine; शत, सहस्र, अयुत and the rest are neuter, except
 कोटि, feminine, and लक्ष, neuter or feminine. Each is declined like any noun
 of its stem: विंशति, षष्टि and कोटि like the इ-stem मति, set out in the
-chapter on stems in इ and उ; त्रिंशत् and the others in -शत् like मरुत्, in
+chapter on stems in अ, आ, इ and उ; त्रिंशत् and the others in -शत् like मरुत्, in
 the feminine; शत and सहस्र like ज्ञान.
 
 ```forms
