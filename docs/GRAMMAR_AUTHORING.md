@@ -51,7 +51,10 @@ romanization ("the a", "bh"), so watch for that yourself.
 
 ## The tables
 
-`paradigm`, `forms` and `grades` blocks are derived by vidyut-prakriya. A stem
+`paradigm`, `forms` and `grades` blocks (nouns) and `conjugation` and
+`verbforms` blocks (verbs) are derived by vidyut-prakriya; the header of
+`scripts/build-grammar.ts` gives their syntax, and a root's spelling for the
+engine is in `static/data/dhatu-map.json`. A stem
 vidyut gets wrong may be typed (`forms:` on a paradigm, `at:` on a row of a
 `forms` block), with `from:` naming the Kāle section the forms were checked
 against; the page marks it typed. Log the engine's error in

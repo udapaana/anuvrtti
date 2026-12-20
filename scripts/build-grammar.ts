@@ -37,6 +37,26 @@
  * section it was checked against, and the page marks the table as typed. A
  * ```forms``` block compares several stems at a few chosen cells the same way.
  *
+ * Verbs have the same pair. A ```conjugation``` block is one root in one लकार,
+ * the three persons (प्रथम first) by the three numbers:
+ *
+ *   ```conjugation
+ *   root: लभ्               the headword, Devanagari
+ *   dhatu: { aupadeshika: 'qula\Ba~\z', gana: Bhvadi }
+ *                           as vidyut's dhātupāṭha spells it: look the root up
+ *                           in static/data/dhatu-map.json. Optional sanadi
+ *                           ([Ric], [san], [yaN], [yaNluk]) and prefixes ([pra])
+ *   lakara: लिट्            लट् लङ् लिट् लुट् लृट् लोट् विधिलिङ् आशीर्लिङ् लुङ् लृङ्
+ *   pada: A                 P | A; omitted, every form the root takes
+ *   prayoga: karmani        kartari (the default) | karmani | bhave
+ *   gloss: obtain
+ *   ```
+ *
+ * typed, where vidyut errs, with `forms:` (three rows of three) and `from:`.
+ * A ```verbforms``` block compares several such rows — different roots, or
+ * one root in different लकारs — at `cells: [3.s, 3.p, 1.s]` (person.number);
+ * a row may be typed with `at: {3.s: …}` and the block's `from:`.
+ *
  * The check: every claimed section exists, none is claimed twice, every table
  * derives in full. It reports how much of Kāle the rewrite covers.
  */
@@ -46,7 +66,7 @@ import { createRequire } from 'module';
 import { parse as parseYaml } from 'yaml';
 
 const ROOT = process.cwd();
-const SRC = path.join(ROOT, 'content/grammar');
+const SRC = process.env.GRAMMAR_SRC ?? path.join(ROOT, 'content/grammar');
 const OUT = path.join(ROOT, 'static/data/grammar.json');
 const KALE = path.join(ROOT, 'static/data/dukrnkarane.json');
 const WASM_DIR = path.join(ROOT, 'static/wasm/vidyut-prakriya/');
@@ -165,6 +185,103 @@ function forms(spec: any, where: string): string {
   return `<div class="pd-wrap"><table class="pd pd-forms">${cap}<thead><tr><th></th>${want.map((k) => `<th scope="col"><span class="pd-en">${label(k)}</span></th>`).join('')}</tr></thead><tbody>${rows}</tbody></table></div>`;
 }
 
+// ── verbs ──────────────────────────────────────────────────────────────────
+const PERSONS = [['3', 'Prathama', '3rd', 'प्रथमपुरुष'], ['2', 'Madhyama', '2nd', 'मध्यमपुरुष'], ['1', 'Uttama', '1st', 'उत्तमपुरुष']] as const;
+const LAKARA: Record<string, string> = {
+  'लट्': 'Lat', 'लङ्': 'Lan', 'लिट्': 'Lit', 'लुट्': 'Lut', 'लृट्': 'Lrt', 'लोट्': 'Lot',
+  'विधिलिङ्': 'VidhiLin', 'आशीर्लिङ्': 'AshirLin', 'लुङ्': 'Lun', 'लृङ्': 'Lrn',
+};
+const PADA: Record<string, string> = { P: 'Parasmaipada', A: 'Atmanepada' };
+const PADA_DEV: Record<string, string> = { P: 'परस्मैपद', A: 'आत्मनेपद' };
+const PRAYOGA: Record<string, string> = { kartari: 'Kartari', karmani: 'Karmani', bhave: 'Bhave' };
+
+/** a verb spec's own check: the root, the लकार, the pada, the voice */
+function verbSpec(spec: any, where: string): boolean {
+  let ok = true;
+  if (!spec.dhatu?.aupadeshika || !spec.dhatu?.gana) { faults.push(`${where}: dhatu wants aupadeshika and gana (SLP1, as vidyut's dhātupāṭha)`); ok = false; }
+  if (!LAKARA[spec.lakara]) { faults.push(`${where}: lakara "${spec.lakara}" is not one of ${Object.keys(LAKARA).join(' ')}`); ok = false; }
+  if (spec.pada !== undefined && !PADA[spec.pada]) { faults.push(`${where}: pada "${spec.pada}" is not P or A`); ok = false; }
+  if (spec.prayoga !== undefined && !PRAYOGA[spec.prayoga]) { faults.push(`${where}: prayoga "${spec.prayoga}" is not kartari, karmani or bhave`); ok = false; }
+  return ok;
+}
+
+function conj(spec: any, p: string, n: string): string[] {
+  const pur = PERSONS.find((x) => x[0] === p)![1], vac = NUMS.find((x) => x[0] === n)![1];
+  const d = spec.dhatu;
+  let out: string[] = [];
+  const log = console.log, info = console.info, dbg = console.debug;
+  console.log = console.info = console.debug = () => {};
+  try {
+    out = vidyut.deriveTinantas({
+      dhatu: { aupadeshika: d.aupadeshika, gana: d.gana, ...(d.antargana ? { antargana: d.antargana } : {}), sanadi: d.sanadi ?? [], prefixes: d.prefixes ?? [] },
+      lakara: LAKARA[spec.lakara], prayoga: PRAYOGA[spec.prayoga ?? 'kartari'], purusha: pur, vacana: vac,
+      pada: spec.pada ? PADA[spec.pada] : null, skip_at_agama: false,
+    }).map((x: any) => x.text);
+  } catch { /* none */ } finally { console.log = log; console.info = info; console.debug = dbg; }
+  if (spec.only) out = out.filter((f) => new RegExp(spec.only).test(f));
+  return tidy(out).map(deva);
+}
+
+/**
+ * one root in one लकार: rows the three persons (प्रथम first, as the grammarians
+ * order them), columns the three numbers. Typed `forms:` (three rows of three)
+ * with `from:` where the derivation is wrong, as for a paradigm.
+ */
+function conjugation(spec: any, where: string): string {
+  if (!verbSpec(spec, where)) return '';
+  let cells: string[][][];
+  if (spec.forms) {
+    if (!spec.from) faults.push(`${where}: typed forms need from: (the Kāle section they were checked against)`);
+    const rows: string[] = String(spec.forms).trim().split('\n');
+    if (rows.length !== 3) faults.push(`${where}: forms has ${rows.length} rows, not 3`);
+    cells = rows.map((r) => r.trim().split(/\s+/).map((x) => (x === '-' ? [] : x.split('/'))));
+  } else {
+    cells = PERSONS.map(([p]) => NUMS.map(([n]) => {
+      const f = conj(spec, p, n);
+      if (!f.length) faults.push(`${where}: vidyut gives no ${p}.${n}`);
+      return f;
+    }));
+  }
+  const head = `<tr><th></th>${NUMS.map(([, , en, sa]) => `<th scope="col"><span class="pd-en">${en}</span><span class="pd-sa">@deva[${sa}]</span></th>`).join('')}</tr>`;
+  const body = PERSONS.map(([, , en, sa], i) => `<tr><th scope="row"><span class="pd-en">${en}</span><span class="pd-sa">@deva[${sa}]</span></th>${
+    NUMS.map((_, j) => `<td>${skt(cells[i]?.[j] ?? [])}</td>`).join('')}</tr>`).join('');
+  const typed = spec.forms ? `<span class="pd-typed" title="the forms were typed and checked against Kāle">typed from Kāle § ${spec.from}</span>` : '';
+  const voice = spec.prayoga && spec.prayoga !== 'kartari' ? ` <span class="pd-g">${spec.prayoga === 'karmani' ? 'passive' : 'impersonal'}</span>` : '';
+  const cap = `<caption><span class="pd-stem">@deva[${spec.root}]</span> <span class="pd-g">@deva[${spec.lakara}]${spec.pada ? ` @deva[${PADA_DEV[spec.pada]}]` : ''}</span>${voice}${spec.gloss ? ` <span class="pd-gloss">${spec.gloss}</span>` : ''}${typed}</caption>`;
+  return `<div class="pd-wrap"><table class="pd pd-conj">${cap}<thead>${head}</thead><tbody>${body}</tbody></table></div>`;
+}
+
+/**
+ * several verbs at a few cells: `cells: [3.s, 3.p, 1.s]` (person.number),
+ * `rows:` a list of conjugation specs — different roots, or one root in
+ * different लकारs. A row may be typed with `at: {3.s: …}` and the block's `from:`.
+ */
+function verbforms(spec: any, where: string): string {
+  const want: string[] = spec.cells ?? ['3.s', '3.d', '3.p'];
+  const label = (k: string) => { const [p, n] = k.split('.'); return `${PERSONS.find((x) => x[0] === p)?.[2]} ${NUMS.find((x) => x[0] === n)?.[2]}`; };
+  const rows = (spec.rows ?? []).map((r: any, i: number) => {
+    const w = `${where} row ${i + 1}`;
+    if (!r.at && !verbSpec(r, w)) return '';
+    if (r.at && !spec.from) faults.push(`${w}: typed forms need from: on the block`);
+    const cell = (k: string) => {
+      const [p, n] = k.split('.');
+      if (r.at) {
+        const f = r.at[k];
+        if (f === undefined) faults.push(`${w}: no typed ${k} for ${r.root}`);
+        return String(f ?? '').split('/').filter(Boolean);
+      }
+      const f = conj(r, p, n);
+      if (!f.length) faults.push(`${w}: vidyut gives no ${k} for ${r.root}`);
+      return f;
+    };
+    const tag = [r.lakara, r.pada ? PADA_DEV[r.pada] : ''].filter(Boolean).map((x) => `@deva[${x}]`).join(' ');
+    return `<tr><th scope="row"><span class="pd-stem">@deva[${r.root}]</span> <span class="pd-g">${tag}</span>${r.gloss ? ` <span class="pd-gloss">${r.gloss}</span>` : ''}</th>${want.map((k) => `<td>${skt(cell(k))}</td>`).join('')}</tr>`;
+  }).join('');
+  const typed = spec.from && (spec.rows ?? []).some((r: any) => r.at) ? `<span class="pd-typed" title="the typed rows were checked against Kāle">typed from Kāle § ${spec.from}</span>` : '';
+  const cap = spec.caption || typed ? `<caption>${spec.caption ?? ''}${typed}</caption>` : '';
+  return `<div class="pd-wrap"><table class="pd pd-forms">${cap}<thead><tr><th></th>${want.map((k) => `<th scope="col"><span class="pd-en">${label(k)}</span></th>`).join('')}</tr></thead><tbody>${rows}</tbody></table></div>`;
+}
+
 /** the three grades, as a map of the table */
 function grid(g: string): string {
   const NAME = { s: 'strong', m: 'middle', w: 'weak' } as const;
@@ -207,12 +324,12 @@ const chapters = fs.existsSync(SRC) ? fs.readdirSync(SRC).filter((f) => f.endsWi
     else claimed.set(n, slug);
   }
   let blocks = 0;
-  const body = m[2].replace(/```(paradigm|forms|grades)\n([\s\S]*?)```/g, (_, kind: string, y: string) => {
+  const body = m[2].replace(/```(paradigm|forms|grades|conjugation|verbforms)\n([\s\S]*?)```/g, (_, kind: string, y: string) => {
     blocks++;
     const at = `${where} table ${blocks}`;
     let spec: any;
     try { spec = parseYaml(y) ?? {}; } catch (e: any) { faults.push(`${at}: ${e.message.split('\n')[0]}`); return ''; }
-    return '\n' + (kind === 'paradigm' ? paradigm(spec, at) : kind === 'forms' ? forms(spec, at) : grid(spec.gender ?? 'm')) + '\n';
+    return '\n' + (kind === 'paradigm' ? paradigm(spec, at) : kind === 'forms' ? forms(spec, at) : kind === 'conjugation' ? conjugation(spec, at) : kind === 'verbforms' ? verbforms(spec, at) : grid(spec.gender ?? 'm')) + '\n';
   });
   /*
     Sanskrit is written in Devanagari, and only in Devanagari: the reader's
