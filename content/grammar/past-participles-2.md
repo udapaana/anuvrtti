@@ -61,7 +61,7 @@ stems:
 ```
 
 शम् and दम् are marked with उ, and so may take इ before त्वा
-(@sutra[7.2.56]); a root with that option refuses इ in this participle
+(@sutra[7.2.56]); a root with that option does not take इ in this participle
 (@sutra[7.2.15]), and has शान्त and दान्त alone. शमित and दमित are the
 participles of the causals, beside शान्त and दान्त (@sutra[7.2.27]), as the
 chapter on the past participle in त and न explains.
@@ -89,7 +89,7 @@ stems:
 The two lists look alike, and nothing in the sound of a root tells which it
 belongs to: गम् loses its nasal and क्रम् keeps it. The reader must learn
 the roots of the second list, which are few; every other root in a nasal
-that rejects इ before the त lengthens.
+that does not take इ before the त lengthens.
 
 **Both at once.** @sutra[6.4.42]: खन्, जन् and सन् replace their nasal with
 आ, and so the vowel is lengthened and the nasal lost together.
@@ -114,7 +114,7 @@ becoming ष्ट; सिव् → स्यूत "sewn", दिव् → �
 before the ऊ becoming य्. In ज्वर्, त्वर्, स्रिव्, अव् and मव् the व् and the
 vowel next to it are replaced together by ऊ (@sutra[6.4.20]): त्वर् → तूर्ण
 "quick". After र् a final
-व् or छ् is simply dropped (@sutra[6.4.21]): तुर्व् → तूर्ण, मूर्छ् → मूर्त.
+व् or छ् is dropped (@sutra[6.4.21]): तुर्व् → तूर्ण, मूर्छ् → मूर्त.
 The न of तूर्ण is the one that follows र् (the chapter on the past participle
 in त and न); मूर्छ् is excepted from that rule (@sutra[8.2.57]), and keeps
 its त.
@@ -181,7 +181,7 @@ stems:
   - { stem: दा, gender: m, gloss: give, derive: { krdanta: { dhatu: { aupadeshika: 'qudA\Y', gana: Juhotyadi, sanadi: [], prefixes: [] }, krt: ktavatu } } }
 ```
 
-The stem in -वत् is declined exactly as the possessives in -मत् and -वत् of
+The stem in -वत् is declined as the possessives in -मत् and -वत् of
 the chapter on consonant stems: the strong stem in -वन्त्, the nominative
 singular masculine in -वान्, the feminine in -वती.
 
@@ -355,7 +355,7 @@ stems:
   - { stem: धाव्, gender: m, gloss: wash, derive: { krdanta: { dhatu: { aupadeshika: 'DAvu~^', gana: Bhvadi, sanadi: [], prefixes: [] }, krt: kta } } }
 ```
 
-**Forms given as they stand.** Some सूत्रs simply list the participle, often
+**Forms given as they stand.** Some सूत्रs list the participle, often
 for one sense only. @sutra[8.2.55] gives फुल्ल "blown" (of फल्), क्षीब
 "drunk", कृश "lean" and उल्लाघ "recovered", when no prefix precedes.
 @sutra[7.2.20] gives दृढ "firm" (of दृह्) in the sense of stout or strong,

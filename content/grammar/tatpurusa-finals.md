@@ -3,7 +3,7 @@ title: Changes at the end of a तत्पुरुष, and its gender
 part: Compounds
 order: 350
 kale: 238-245
-summary: The अ added to राजन्, अहन्, सखि, रात्रि and a dozen other words at the end of a तत्पुरुष; महा- and अष्टा- at its head; the negative compound, which refuses the change; and the gender a तत्पुरुष takes.
+summary: The अ added to राजन्, अहन्, सखि, रात्रि and a dozen other words at the end of a तत्पुरुष; महा- and अष्टा- at its head; the negative compound, which does not take the change; and the gender a तत्पुरुष takes.
 ---
 
 The chapters before this one say how a तत्पुरुष is formed and what it means.
@@ -19,8 +19,8 @@ exceptions. They are of three kinds.
 3. The gender of the compound is usually that of the last member, but not
    always.
 
-The first kind is the largest, and it rests on one piece of machinery, which
-we set up first. Each rule after it then names only a word and the
+The first kind is the largest, and it rests on one idea, which
+we set out first. Each rule after it then names only a word and the
 circumstances.
 
 ## The compound-final suffix
@@ -95,7 +95,7 @@ after an indeclinable, the last member is अह्न rather than अह
 → अत्यह्नः "lasting beyond a day". After संख्यात either is allowed:
 संख्याताह्नः or संख्याताहः.
 
-After a numeral the substitute is refused in a द्विगु that means a
+After a numeral the substitute is not made in a द्विगु that means a
 collection (@sutra[5.4.89]), and after उत्तम and एक (@sutra[5.4.90]); hence
 द्व्यहः, एकाहः, उत्तमाहः above. Where the द्विगु is made for a तद्धित
 sense, the अह्न returns: द्वयोः अह्नोः भवः, "lasting two days" →
@@ -183,7 +183,7 @@ it is met.
 
 A numeral at the end of a तत्पुरुष also takes अ. निर्गतानि त्रिंशतः, "more
 than thirty" → निस्त्रिंशानि (वर्षाणि); निस्त्रिंशः (खड्गः), "a sword more
-than thirty fingers long", and so "sword" simply.
+than thirty fingers long", and so a sword in general.
 
 In Kāle: @ref[239] d to f; @ref[240] on गो, उरस्, अनस् and the rest, नौ,
 खारी and अञ्जलि; @ref[241] on ब्रह्मन्.

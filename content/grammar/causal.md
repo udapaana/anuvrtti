@@ -6,7 +6,7 @@ kale: 599-612
 summary: The first of the derivative verbs — the affix णिच् and what it means, the base it makes, the augments प् and य्, the inserted nasal, and the roots whose causal is irregular.
 ---
 
-The chapter on the verb's machinery divided the roots into primitive and derivative, and
+The chapter on the verb's general rules divided the roots into primitive and derivative, and
 named four kinds of derivative verb: the causal, the desiderative, the
 frequentative and the denominative. This chapter and the three after it take
 them in turn. The causal comes first because it needs almost nothing new. Its
@@ -83,7 +83,7 @@ The last row is a tenth-class root, and its causal is the form shown. कॄ
 A penultimate अ that has taken वृद्धि by @sutra[7.2.116] is shortened again
 in a root that the धातुपाठ marks with the letter म्, a *मित्* root
 (@sutra[6.4.92]). So गम् gives गमयति, not गामयति. Which roots are मित् is a
-matter of the list, and no sound predicts it. Two groups are worth knowing:
+matter of the list, and no sound predicts it. Two groups are common:
 
 - the roots that end in अम्, with जन्, जॄ, रञ्ज् and a few others: गमयति,
   क्रमयति, रमयति, जनयति, जरयति. But कम् "love" and चम् "eat" are not मित्:
@@ -303,7 +303,7 @@ becomes of णिच्, and the answer depends on the affix that follows.
 - Before an affix that takes इ, the base keeps अय: बोधयिता,
   बोधयिष्यति, and in the आत्मनेपद benedictive बोधयिषीष्ट. The causal base
   has more than one syllable, so @sutra[7.2.10], which denies इ to certain
-  roots of one syllable, does not reach it.
+  roots of one syllable, does not apply to it.
 - Before an affix that has no इ, णिच् is dropped (@sutra[6.4.51]). The
   benedictive परस्मैपद begins with य, which never takes इ (@sutra[7.2.35]),
   and so it is बोध्यात्. The passive affix य is the same case: बोध्यते.
@@ -338,7 +338,7 @@ blessing (@sutra[7.1.35]).
 **The passive.** In the special tenses the passive is made from the root
 with णिच् dropped before य, as above: बोध्यते, अबोध्यत. In the futures, the
 conditional, the benedictive and the aorist, the passive may also take इ as
-the aorist passive does (@sutra[6.4.62]), and then णिच् goes: बोधिता beside
+the aorist passive does (@sutra[6.4.62]), and then णिच् is dropped: बोधिता beside
 बोधयिता, बोधिष्यते beside बोधयिष्यते. The third singular aorist is अबोधि
 alone.
 

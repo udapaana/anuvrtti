@@ -6,7 +6,7 @@ kale: 812-832
 summary: The uses of the instrumental and the dative — the करण and the सम्प्रदान they express, and the verbs and words that govern each.
 ---
 
-The chapter on the कारकs set out the machinery: a कारक is a part played in
+The chapter on the कारकs set out the idea: a कारक is a part played in
 an action, and a case ending expresses a कारक only when nothing else in the
 sentence has expressed it already (@sutra[2.3.1]). The nominative and the
 accusative were treated there. This chapter takes the next two cases. Each has
@@ -19,9 +19,9 @@ words that govern it, and the rare constructions last.
 One distinction made in the chapter on the कारकs runs through this whole
 chapter: a *कारकविभक्ति* expresses a कारक, and an *उपपदविभक्ति* is required
 by another word in the sentence, such as सह "with" or नमः "homage", and
-expresses no part in the action. When the two conflict, the कारकविभक्ति wins
-(उपपदविभक्तेः कारकविभक्तिर्बलीयसी). The section on नमः shows the rule at
-work again.
+expresses no part in the action. When the two conflict, the कारकविभक्ति prevails
+(उपपदविभक्तेः कारकविभक्तिर्बलीयसी). The section on नमः shows the rule
+again.
 
 The forms themselves are those of the chapters on declension; the table
 recalls them for a few stems that recur below.
@@ -215,7 +215,7 @@ In Kāle: @ref[819].
 
 ## Roots with a सम्प्रदान of their own
 
-@sutra[1.4.32] does not reach every person whom Sanskrit puts in the dative.
+@sutra[1.4.32] does not cover every person whom Sanskrit puts in the dative.
 The सूत्रs that follow it name the सम्प्रदान of particular roots one by one.
 In each case the person or thing named is called सम्प्रदान, and so takes the
 dative by @sutra[2.3.13]; nothing more is needed.
@@ -297,11 +297,11 @@ calls with which an oblation is given to the gods and to the fathers), अलम
 अग्नये स्वाहा, पितृभ्यः स्वधा, इन्द्राय वषट्, दैत्येभ्यो हरिः अलम् "हरि is a
 match for the demons".
 
-Here the definition of the opening section is put to work. नमस्करोति देवान्,
+Here the definition of the opening section applies. नमस्करोति देवान्,
 "he bows to the gods", has the accusative. नमः governs the dative, but in
 नमस्करोति it is joined to कृ, and the gods are the कर्म of the verb. The
 accusative is a कारकविभक्ति, the dative an उपपदविभक्ति, and the stronger
-wins. Where the sense is "bow to the gods in order to win them", with an
+prevails. Where the sense is "bow to the gods in order to win them", with an
 infinitive understood, the dative returns by @sutra[2.3.14]: नृसिंहाय
 नमस्कुर्मः.
 

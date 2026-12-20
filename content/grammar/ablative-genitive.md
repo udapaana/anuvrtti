@@ -6,7 +6,7 @@ kale: 833-863
 summary: The uses of the ablative and the genitive — the अपादान and the words that extend it, the ablative of cause and comparison, the genitive as the case of what is left over, and the verbs and words that govern each.
 ---
 
-The chapter on the कारकs set out how the grammar chooses a case: the speaker
+The chapter on the कारकs set out how a case is assigned: the speaker
 decides what part a noun plays in the action, the grammar names that part a
 कारक, and a rule gives the कारक its case. This chapter takes up the fifth case
 and the sixth. They are taken together because they divide a good deal of
@@ -29,7 +29,7 @@ village" is required by the coming; or it may be required by a single word
 in the sentence, as the ablative of ऋते क्रौर्यात् "without cruelty" is
 required by ऋते. The first is a कारकविभक्ति and the second an उपपदविभक्ति,
 in the terms of the chapter on the कारकs; where the two conflict, the
-कारकविभक्ति wins.
+कारकविभक्ति prevails.
 
 ## The अपादान
 
@@ -43,7 +43,7 @@ ablative (@sutra[2.3.28]).
 
 The second example shows what "fixed" means. The horse is running, and is not
 fixed in any ordinary sense; but in the act of falling it is the point the
-rider leaves, and that is all the definition asks. The motion may also be one
+rider leaves, and that satisfies the definition. The motion may also be one
 of thought: सदाचाराद् भ्रंशते "he falls away from good conduct". A वार्त्तिक
 extends the अपादान to the object of words of loathing, ceasing and
 neglecting, in each of which the mind turns away from the thing.
@@ -275,8 +275,8 @@ obligatory or allow it.
 ### The agent and the object of a कृत् noun
 
 With a noun made by a कृत् suffix, the agent and the object of the action are
-in the genitive (@sutra[2.3.65]). The verb would put them in the
-nominative and the accusative; the noun cannot, and so puts them in the
+in the genitive (@sutra[2.3.65]). With the verb they would be in the
+nominative and the accusative; with the noun they are in the
 genitive.
 
 - The agent: कृष्णस्य कृतिः "कृष्ण's deed"; तस्य कवेः क्रिया "that poet's

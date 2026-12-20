@@ -50,7 +50,7 @@ unvoiced sound. So in practice a final stop is voiced before a voiced sound,
 unvoiced before an unvoiced one, and either at a pause. The tables in the
 chapter on consonant stems give only the unvoiced form at a pause.
 
-What a final श्, ह्, च् or ज् becomes before these rules take over (विश् →
+What a final श्, ह्, च् or ज् becomes before these rules apply (विश् →
 विट्, वाच् → वाक्) is a matter of the stem, and is set out with the
 consonant stems. Nasals and semivowels are not झल्, and are untouched by all
 three rules.
@@ -60,7 +60,7 @@ In Kāle: @ref[34]; rule 2 is given among the vowel rules, at @ref[22].
 ## Place
 
 A dental, or स्, that meets a palatal or a retroflex takes its place. Two
-rules do the work, one for each place, and each has its exceptions.
+rules govern it, one for each place, and each has its exceptions.
 
 ### Palatals
 

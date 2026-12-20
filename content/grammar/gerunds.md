@@ -10,10 +10,10 @@ The gerund is the form in गत्वा "having gone", अनुभूय "hav
 It names an action completed by the subject of the main verb before that verb's
 own action: रामः गत्वा पश्यति "राम goes and sees", "having gone, राम sees". It
 takes no endings. This chapter is about its shape: what the gerund of a given
-root is. Where it is used, and how, is the business of the chapter on the
+root is. Where it is used, and how, is the subject of the chapter on the
 syntax of participles.
 
-The shape is decided by two pieces of machinery, both set up earlier. The
+The shape rests on two ideas, both given earlier. The
 first is the augment इ, with the classification of roots into सेट्, वेट् and
 अनिट् from the chapter on the general tenses. The second is the marker क्, which
 keeps the root's vowel from taking गुण. We begin with the one affix and its
@@ -112,7 +112,7 @@ takes इ (@sutra[7.4.40]); पा and गै take ई (@sutra[6.4.66]): पी�
 गीत्वा; अद् is replaced by जग्ध् (@sutra[2.4.36]); and the diphthong of त्रै
 becomes आ as in every form (@sutra[6.1.45]).
 
-The working rule fails in three places, and the reader should know them.
+The working rule has three exceptions, and the reader should know them.
 
 - **The न of the participle.** तीर्ण, पूर्ण, हीन, क्लिन्न have न for त by
   rules that speak only of the past participle (@sutra[8.2.42] and those that
@@ -204,18 +204,18 @@ the roots that always take इ, the tenth class and the derived roots.
 The augment changes the root's vowel. @sutra[1.2.18] न क्त्वा सेट् says that
 क्त्वा with इ is not कित्; the bar of @sutra[1.1.5] is lifted, and the vowel
 takes गुण as before any other आर्धधातुक affix: शी, शयित्वा; जागृ, जागरित्वा;
-दिव्, देवित्वा; नृत्, नर्तित्वा. Here the gerund and the past participle part
-company, for the participle in इत generally stays कित्: लिखित, but लेखित्वा
+दिव्, देवित्वा; नृत्, नर्तित्वा. Here the gerund and the past participle
+differ, for the participle in इत generally stays कित्: लिखित, but लेखित्वा
 or लिखित्वा.
 
-That is the rule. A handful of सूत्रs give it back the marker, wholly or at
+That is the rule. A few सूत्रs make it कित् again, wholly or at
 the speaker's choice.
 
 - **Always कित्.** मृड्, मृद्, गुध्, कुष्, क्लिश्, वद्, वस् (@sutra[1.2.7]),
   and रुद्, विद्, मुष्, ग्रह्, स्वप्, प्रच्छ् (@sutra[1.2.8]): मृडित्वा,
   मृदित्वा, गुधित्वा, कुषित्वा, उदित्वा, उषित्वा, रुदित्वा, विदित्वा,
   मुषित्वा, गृहीत्वा. The roots of the sixth class that begin with कुट्
-  come to the same thing by another road: @sutra[1.2.1] makes their affixes
+  have the same result by another rule: @sutra[1.2.1] makes their affixes
   ङित्, which bars गुण as कित् does (@ref[463]): कुटित्वा; and विज् "tremble" (@sutra[1.2.2]): विजित्वा.
 - **कित् at choice.** वञ्च्, लुञ्च् and ऋत् (@sutra[1.2.24]), and तृष्,
   मृष्, कृश् (@sutra[1.2.25]): तृषित्वा or तर्षित्वा, मृषित्वा or मर्षित्वा,
@@ -243,11 +243,11 @@ the speaker's choice.
 | द्युत् | shine | द्युतित्वा, द्योतित्वा | the general option |
 
 The reader may ask why ग्रह्, स्वप् and प्रच्छ् are named in @sutra[1.2.8]
-at all, since their vowel is अ and has no गुण to refuse. The answer is the
+at all, since their vowel is अ, which गुण leaves unchanged. The answer is the
 सम्प्रसारण: it too is a rule for कित् affixes (@sutra[6.1.15],
 @sutra[6.1.16]), and without @sutra[1.2.8] the form would be ग्रहीत्वा.
 
-In Kāle: @ref[746] on गुण and the roots that refuse it; @ref[750] on the
+In Kāle: @ref[746] on गुण and the roots that do not take it; @ref[750] on the
 general option.
 
 ### The nasal
@@ -378,7 +378,7 @@ The causal of आप् may keep it or drop it (@sutra[6.4.57]): प्राप
 **Desiderative and frequentative bases.** A desiderative base drops its
 final अ (@sutra[6.4.48]) and takes य: प्रबुबोधिष्य. A frequentative base
 drops its य after a consonant (@sutra[6.4.49]): बोबुध्य, प्रबोबुध्य. After
-a vowel only the अ goes: बोभूय, प्रबोभूय्य.
+a vowel only the अ is dropped: बोभूय, प्रबोभूय्य.
 
 In Kāle: @ref[758], @ref[759], @ref[760].
 

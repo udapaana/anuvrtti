@@ -90,7 +90,7 @@ language. It is passive (@sutra[3.4.70]): it agrees with the object, and the
 agent is in the instrumental (@sutra[2.3.18]). A noun governed by a कृदन्त
 would ordinarily stand in the genitive (@sutra[2.3.65]), but with the
 participle in त that genitive is forbidden (@sutra[2.3.69]); so the
-instrumental it is. तेन कार्यं कृतम् "the work was done by him", and so "he
+agent is in the instrumental. तेन कार्यं कृतम् "the work was done by him", and so "he
 did the work".
 
 > एवम् उक्त्वा तेन सर्वेषां कपोतानां बन्धनानि छिन्नानि

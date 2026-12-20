@@ -6,7 +6,7 @@ kale: 388-402
 summary: The four classes whose base ends in अ — the signs शप्, श्यन्, श and णिच्, the augment of the imperfect, and the roots that form their base irregularly.
 ---
 
-The chapter on the verb's machinery set out the endings of the four special
+The chapter on the verb's general rules set out the endings of the four special
 tenses and moods, the present, the imperfect, the imperative and the
 potential (@ref[387]), and divided the ten classes into two groups. This
 chapter takes the first group: the first, fourth, sixth and tenth classes. In
@@ -18,13 +18,13 @@ to decide but how its अ meets the ending, and two rules settle that.
 We first make the base in each of the four classes, then join it to the
 endings, then add the augment of the imperfect. The rest of the chapter is
 about roots that do not form their base by the general rule. These are many,
-but most of them are named in a handful of सूत्रs, and a few of them (गम्,
+but most of them are named in a few सूत्रs, and a few of them (गम्,
 स्था, दृश्, इष्) are among the commonest verbs in the language.
 
 ## The base in अ
 
 In the four special tenses a root does not take its ending directly. A sign
-of the class, the विकरण of the chapter on the verb's machinery, is added first, and the ending is added to the
+of the class, the विकरण of the chapter on the verb's general rules, is added first, and the ending is added to the
 result. In the first group the signs are these.
 
 | class | name | sign | added to the root | example |
@@ -257,7 +257,7 @@ has कीर्तयति.
 
 **A penultimate इ or उ before र् or व्.** It is lengthened when a consonant
 follows (@sutra[8.2.76], @sutra[8.2.77]). In the first class the गुण of शप्
-forestalls the rule; in the fourth the य of श्यन् brings it into play. So
+leaves no इ or उ for the rule; in the fourth the य of श्यन् supplies the consonant. So
 दिव्, fourth class, has दीव्यति, and सिव् "sew" सीव्यति. A few first-class
 roots have no short vowel to take गुण, and lengthen it instead: ऊर्दते from
 उर्द् "play", मूर्छति from मुर्छ् "faint".
@@ -367,7 +367,7 @@ rows:
 
 The substitute for सृ, धाव, is used of running; in other senses the root
 keeps सरति, and the table gives both. शद् takes the आत्मनेपद in the special
-tenses (@sutra[1.3.60]): शीयते. The last two rows are the work of a separate
+tenses (@sutra[1.3.60]): शीयते. The last two rows are made by a separate
 rule: गम्, यम् and इष् replace their final with छ् (@sutra[7.3.77]), and a
 short vowel before छ् takes the augment त्, which becomes च् (@sutra[6.1.73]),
 so गच्छति, यच्छति, इच्छति.

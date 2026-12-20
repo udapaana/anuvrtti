@@ -15,7 +15,7 @@ the ninth make their futures in the same way. What the chapter on the general
 tenses established therefore applies here without change: whether the root
 takes the augment इ, which roots substitute another form, and which keep their
 present base. This chapter adds two things to it, the endings of the three
-tenses and the handful of roots that treat the augment इ differently here
+tenses and the few roots whose augment इ follows a different rule here
 than elsewhere.
 
 Where the tenses are used is a matter for the chapter on the uses of the
@@ -70,7 +70,7 @@ the grammar's derivation, which runs through तास् as above.
 
 ### The root before तास्
 
-तास् is not marked with क् or ङ्, and so forbids nothing. The root therefore takes गुण of a final vowel or of a short
+तास् is not marked with क् or ङ्, and so does not prevent गुण. The root therefore takes गुण of a final vowel or of a short
 penultimate vowel (@sutra[7.3.84], @sutra[7.3.86]): नी → नेता, बुध् → बोद्धा.
 
 तास् begins with a consonant other than य्, so the augment इ is added to it
@@ -233,8 +233,8 @@ rows:
   द्रक्ष्यति.
 - An aspirate before त् makes the त् a voiced aspirate and itself loses its
   aspiration (@sutra[8.2.40]): लभ् → लब्धा, बन्ध् → बन्द्धा. Before स् it
-  becomes unvoiced, and a root that begins with ब्, द् or ग् throws its
-  aspiration back onto that consonant (@sutra[8.2.37]): भन्त्स्यति, and from
+  becomes unvoiced, and in a root that begins with ब्, द् or ग् the aspiration moves to
+  that consonant (@sutra[8.2.37]): भन्त्स्यति, and from
   दह् (whose ह् is घ्, @sutra[8.2.32]) धक्ष्यति. बन्द्धा may also be written
   बन्धा, with the द् dropped between two consonants of its class
   (@sutra[8.4.65]).
@@ -254,7 +254,7 @@ rows:
 In Kāle: @ref[480] on the स् that becomes त्; the rest is shown, without
 rules, in the table of @ref[487].
 
-## Roots that treat the augment differently
+## Roots with their own rule for the augment
 
 The roots of this section are सेट्, अनिट् or वेट् like any others, except
 before one of the two affixes. The grammar names each of them; there is no
@@ -295,7 +295,7 @@ aorist (@sutra[7.2.38]): वरिता or वरीता, स्तरिष�
 
 **A change of pada.** वृत्, वृध्, शृध् and स्यन्द्, which are आत्मनेपदी, may
 take the परस्मैपद endings before स्य (@sutra[1.3.92]), and when they do they
-reject इ (@sutra[7.2.59]): वर्तिष्यते or वर्त्स्यति. कॢप् does the same before
+do not take इ (@sutra[7.2.59]): वर्तिष्यते or वर्त्स्यति. कॢप् does the same before
 स्य, and also before तास् (@sutra[1.3.93], @sutra[7.2.60]): कल्पिता or
 कल्प्ता in the आत्मनेपद, कल्प्तास्मि in the परस्मैपद.
 

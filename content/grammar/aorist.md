@@ -13,7 +13,7 @@ must be known to take one or more of them. This chapter sets up what the
 seven share, then takes the two that have no sibilant: the first, in which
 the root takes the terminations with nothing between, and the second, in
 which it takes अ. Both are made with the terminations of the imperfect,
-which the chapter on the verb's machinery gave, and the reader who knows
+which the chapter on the verb's general rules gave, and the reader who knows
 those knows nearly everything needed here. What must be learned is which
 roots take each form, and that is the larger part of the chapter.
 
@@ -159,7 +159,7 @@ has no आत्मनेपद. Where these roots take the आत्मने�
 take the fourth form. Of स्था and the घु roots the final becomes इ
 (@sutra[1.2.17]): अस्थित, अदित, अधित. भू, where it takes the आत्मनेपद,
 takes the fifth form, and अधि-इ "study" the fourth: अध्यगीष्ट. The
-sibilant forms are the business of a later chapter.
+sibilant forms are the subject of a later chapter.
 
 ```verbforms
 caption: The same roots in the आत्मनेपद
@@ -180,7 +180,7 @@ on the roots; @ref[534] on भू; @ref[535] on गा for इ; @ref[536] on the
 
 In the second form च्लि is replaced by अङ्, and the root with this अ is
 conjugated exactly as the imperfect of a first-group verb, with the
-terminations of both padas as the chapter on the verb's machinery gave them.
+terminations of both padas as the chapter on the verb's general rules gave them.
 The अ is lost before अम्, अन् and अन्त (@sutra[6.1.97]) and lengthened
 before व and म (@sutra[7.3.101]), as the अ of भव is. So अगमत् is made as
 अभवत् is, with गम in place of भव.
@@ -310,7 +310,7 @@ for आस्थताम्.
 
 ## Which roots take the second form
 
-No sound decides which roots take अङ्. The grammar names them, partly one by
+Nothing in a root's sound shows whether it takes अङ्. The grammar names them, partly one by
 one and partly by groups of the धातुपाठ, and the lists must be learned. They
 fall into three classes.
 

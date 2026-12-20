@@ -65,7 +65,7 @@ ending, they replace the लकार.
 replaced by *शतृ* or *शानच्*. With their markers removed these are अत् and
 आन. The word they make is the *present participle*.
 
-Two facts follow at once from the markers, and they decide everything in this
+Two facts follow at once from the markers, and they determine everything in this
 chapter.
 
 1. **The pada.** By @sutra[1.4.100] आन is आत्मनेपद, like the तङ्
@@ -73,7 +73,7 @@ chapter.
    परस्मैपद (@sutra[1.4.99]). So a root takes the participle of its own pada.
    पठ् "read", a परस्मैपद root, has only पठत्; एध् "grow", an आत्मनेपद root,
    has only एधमान; पच् "cook", which takes both padas, has both पचत् and
-   पचमान. What decides a root's pada is the subject of the chapter on the two
+   पचमान. What determines a root's pada is the subject of the chapter on the two
    padas.
 2. **The base.** Both affixes are marked with श्, and so both are सार्वधातुक
    (@sutra[3.4.113]), as the chapter on the verb defines. Before a सार्वधातुक
@@ -348,7 +348,7 @@ them, and several are not replacements of लट् at all.
   weak stem विदुष्, is in the chapter on consonant stems.
 - **पवमान and यजमान.** पू "purify" and यज् "sacrifice" take a separate affix
   शानन् (@sutra[3.2.128]), which makes nouns: पवमान "the purifier", the wind,
-  and also one of the sacred fires; यजमान "the one who sacrifices", the patron
+  and also a sacred fire; यजमान "the one who sacrifices", the patron
   of a sacrifice. The form is the participle's, and nothing in it shows
   the difference.
 - **Habit, age and capacity.** A further affix, चानश्, makes words in आन from

@@ -61,7 +61,7 @@ stems:
 
 The reader should compare the instrumental and dative singulars of the three
 rows of गदापाणि. The feminine and the neuter differ from the masculine as मति
-and वारि differ from अग्नि, and for no other reason: the endings are chosen by
+and वारि differ from अग्नि, and for no other reason: the endings are determined by
 the gender the compound has in the sentence. The neuter has a second dative,
 गदापाणये: an adjective that is also used in the masculine may take the
 masculine forms in the neuter where the ending begins with a vowel and is not a

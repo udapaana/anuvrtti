@@ -7,7 +7,7 @@ summary: The compound whose first member stands in an oblique case to its second
 ---
 
 The chapter on the general rules of compounds explains how two words become
-one: the first loses its case ending, the two are joined, and the whole is
+one: the case ending of the first is dropped, the two are joined, and the whole is
 declined as a single noun. This chapter takes up the commonest kind of
 compound, in which the first word stands to the second as a noun in an oblique
 case stands to the word it depends on. राज्ञः पुरुषः "the king's man" becomes
@@ -71,7 +71,7 @@ the words it is *not* compounded with. The six sections that follow are
 therefore lists, and the lists are partial: some are open lists named by
 their first word (याजकादि, "याजक and the rest"), वार्त्तिकs add to others,
 and one rule says the compound is made "variously" (बहुलम्). The
-reader should learn the patterns and the commonest partners, not every name.
+reader should learn the patterns and the commonest of the words named, not all of them.
 
 In Kāle: @ref[200] for the definition, @ref[201] for the six kinds, @ref[203]
 for the six kinds of case तत्पुरुष.

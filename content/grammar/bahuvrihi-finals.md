@@ -335,7 +335,7 @@ The last example has a second form. When दृढ is taken in the neuter, द�
 भक्तिः यस्य, the compound is दृढभक्तिः; the प्रियादि list gives दृढाभक्तिः
 only when the feminine is meant.
 
-Four more rules withhold the masculine on account of the first member. It
+Four more rules keep the first member feminine. It
 stays feminine when it has क before its last vowel (@sutra[6.3.37]):
 पाचिकाभार्यः, रसिकाभार्यः. It stays when it is a name or an ordinal
 (@sutra[6.3.38]): दत्ताभार्यः, पञ्चमीभार्यः. It stays when it is a

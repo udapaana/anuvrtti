@@ -6,7 +6,7 @@ kale: 640-660
 summary: The denominative — the affixes क्यच्, काम्यच्, क्यङ्, क्यष्, णिङ्, णिच् and यक्, and the bare noun conjugated as a root — what each means, what it does to the stem, and how the verb so made is conjugated.
 ---
 
-The chapter on the verb's machinery named four kinds of derivative verb, and the last of
+The chapter on the verb's general rules named four kinds of derivative verb, and the last of
 them, the denominative, is a verb made from a noun. The causal, the
 desiderative and the frequentative each have one affix; the denominative has
 seven, and an eighth way of making a verb with no affix at all. They differ in
@@ -14,14 +14,14 @@ what they mean, in which nouns they take, and in their pada. What they share
 is small and can be said at once: each makes a root out of a noun, and the
 root is conjugated like a root of the first class.
 
-We set out the common machinery first. Then come the two affixes of wishing,
+We set out what they have in common first. Then come the two affixes of wishing,
 क्यच् and काम्यच्; then क्यङ्, the affix of behaving like something, with the
-bare noun used in the same sense; then the general tenses, which treat all the
-denominatives alike; and last the affixes that are confined to particular
+bare noun used in the same sense; then the general tenses, in which all the
+denominatives are made alike; and last the affixes that are confined to particular
 words. Kāle notes that these verbs are not much used outside the present
 (@ref[640]), and the tables keep mostly to it.
 
-## The common machinery
+## What they have in common
 
 The affixes are taught in @sutra[3.1.8]–@sutra[3.1.27], and every word that
 ends in one of them is a धातु (@sutra[3.1.32]). The table names them all.
@@ -404,7 +404,7 @@ rows:
 > husband with her and is honoured in the world of heaven. — हितोपदेश 3.30
 
 In Kāle: the four heads at @ref[640]; क्यच् at @ref[641]–@ref[647], its stem
-changes at @ref[642], स् and अस् at @ref[643], the nouns that refuse it at
+changes at @ref[642], स् and अस् at @ref[643], the nouns that do not take it at
 @ref[644], the pairs of @sutra[7.4.34] at @ref[645], and its other senses at
 @ref[646]; the general tenses at @ref[647]; काम्यच् at @ref[648] and
 @ref[649]; the bare noun at @ref[650] and @ref[651]; क्यङ् at @ref[652] and

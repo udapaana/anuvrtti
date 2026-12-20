@@ -15,7 +15,7 @@ Kāle counts thirty-five of them (@ref[132]). Some are what English calls pronou
 words declined like pronouns. This chapter is about the pronouns proper.
 
 They are declined in two ways. Every pronoun but two becomes a stem in अ, and
-is then declined as राम, ज्ञान and रमा are, except at a handful of places
+is then declined as राम, ज्ञान and रमा are, except in a few cells
 where it takes endings of its own. The two exceptions, अस्मद् "I" and युष्मद्
 "thou", have a declension that is like nothing else. We set up the special
 endings first, since everything up to the personal pronouns depends on them.
@@ -173,7 +173,7 @@ becomes स् (@sutra[7.2.106]). The neuter has अदः.
 
 Every other form is made in two steps. First the stem is declined as if it
 were अद, a pronoun in अ like त; then, in the last part of the grammar, two
-rules turn the result (@sutra[8.2.80], @sutra[8.2.81]). The द् becomes म्,
+rules change the result (@sutra[8.2.80], @sutra[8.2.81]). The द् becomes म्,
 and the vowel after it becomes उ, or ऊ if it was long; but an ए that marks the
 plural becomes ई. So अदम् becomes अमुम्, अदेन becomes अमुना, अदौ becomes
 अमू; and the plurals अदे, अदेभिः, अदेषाम् become अमी, अमीभिः, अमीषाम्.
@@ -282,7 +282,7 @@ gloss: thou, you
 ```
 
 The objection will be made that, with the stems changing in every row, the
-two tables are four times as much to learn as a noun. In fact the two run
+two tables are four times as much to learn as a noun. But the two run
 exactly parallel: wherever अस्मद् has म-, अस्म- or आव-, युष्मद् has त्व-,
 युष्म- or युव-. Three cells of the singular have forms of their own: अहम्, त्वम्
 (@sutra[7.2.94]); मह्यम्, तुभ्यम् (@sutra[7.2.95]); मम, तव (@sutra[7.2.96]).
@@ -295,7 +295,7 @@ Where a cell of these tables holds two forms, the first is a *short form*:
 मा, त्वा in the accusative singular; मे, ते in the dative and genitive
 singular; नौ, वाम् in the accusative, dative and genitive dual; नः, वः in
 the same cases of the plural (@sutra[8.1.20]–@sutra[8.1.23]). The short forms
-have no accent of their own, and lean on the word before them. Hence the
+have no accent of their own, and are said as part of the word before them. Hence the
 rules for their use.
 
 1. A short form cannot begin a sentence or a quarter of a verse
@@ -323,7 +323,7 @@ The fourth and fifth rules are not in the अष्टाध्यायी; the
 > I promise you: know that those two रक्षस् are as good as slain. —
 > रामायण [1.18.13](/reader/text/ramayana?part=1.18&section=1.18.13)
 
-अहम् begins the line, and so must be the full form; ते leans on it.
+अहम् begins the line, and so must be the full form; ते follows it, unaccented.
 
 ### भवत् "your honour"
 

@@ -12,7 +12,7 @@ the second class in one thing each. In the third class the root is doubled
 before the terminations, जुहोति from हु; in the seventh a न is put inside it,
 रुणद्धि from रुध्. Neither class adds anything after the root.
 
-Doubling is the larger subject, and it outlasts this chapter: the perfect,
+Doubling is the larger subject, and it is needed beyond this chapter: the perfect,
 the desiderative, the frequentative and the third form of the aorist all
 double the root, and they all begin from the rules given here. We therefore
 take reduplication first, by itself, and then the third class that uses it.
@@ -68,7 +68,7 @@ that follows.
 Six rules for one syllable look like a great many, but four of them say the
 same thing: the अभ्यास is made as plain as it can be. One consonant, not two;
 unaspirated, not aspirated; a palatal, not a guttural; a short vowel, not a
-long one. The grammar gives no reason for the preference, and none is
+long one. The grammar gives no reason for this, and none is
 offered here. Rules 2 and 6 are the two to watch.
 
 One root shape is not covered: a root of more than one syllable that begins
@@ -87,7 +87,7 @@ and ऋ; @ref[449] on ए, ऐ, ओ and औ.
 termination the root takes गुण, जुहो; before a weak one it does not, जुहु.
 
 **Three changes in the terminations.** The terminations are those of the
-chapter on the verb's machinery, as the second class uses them, with three changes that
+chapter on the verb's general rules, as the second class uses them, with three changes that
 belong to every अभ्यस्त.
 
 - The third plural of the present and the imperative loses its न्: -अति,
@@ -138,7 +138,7 @@ gloss: offer, sacrifice
 ```
 
 The forms in -तात् in the imperative are those of a blessing (@sutra[7.1.35]),
-described in the chapter on the verb's machinery. The reader should check each cell of
+described in the chapter on the verb's general rules. The reader should check each cell of
 the four tables against the division of the first section: गुण in जुहोति,
 अजुहोत्, जुहोतु and जुहवानि, and nowhere in the potential.
 
@@ -241,8 +241,8 @@ In Kāle: @ref[452].
 
 ## हा, मा and भी
 
-Four more roots change the आ or ई of the root in the weak forms. Of the
-grammar's rules three do most of the work, and we state them first.
+Four more roots change the आ or ई of the root in the weak forms. Three of the
+grammar's rules account for most of them, and we state them first.
 
 - Before a weak consonantal termination the आ of an अभ्यस्त becomes ई
   (@sutra[6.4.113]). The घु roots are excepted, which is why दा and धा lose

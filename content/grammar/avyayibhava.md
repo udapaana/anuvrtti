@@ -29,8 +29,8 @@ out: उपकृष्णम् means a nearness, and कृष्ण says to w
 from the rules, and every compound of the chapter has them.
 
 1. The compound is an indeclinable (@sutra[1.1.41]). It does not change for
-   case or number: उपकृष्णम् is the form whether the sentence wants "near
-   कृष्ण" as a place, a direction or a time. The next section gives the one
+   case or number: उपकृष्णम् is the form whether "near
+   कृष्ण" is meant as a place, a direction or a time. The next section gives the one
    qualification.
 2. It is neuter (@sutra[2.4.18]). Since it is not declined, this matters only
    for its stem, and the next section shows how.

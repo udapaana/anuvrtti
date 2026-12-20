@@ -26,7 +26,7 @@ Every rule of this chapter belongs to a section of the अष्टाध्य�
 संहितायाम्, "in संहिता" (@sutra[6.1.72]), and applies only there. If a speaker
 pauses between two words, nothing in this chapter happens to them.
 
-When must there be no pause? The grammarians' answer is a verse, which the
+Where there must be no pause the grammarians state in a verse, which the
 सिद्धान्तकौमुदी quotes:
 
 > संहितैकपदे नित्या नित्या धातूपसर्गयोः ।
@@ -43,7 +43,7 @@ in two pieces, but महताप्लुतः in one.
 Most of the rules below put a single sound in the place of two
 (@sutra[6.1.84]): अ and इ together become ए. The single sound counts as the
 end of the first word and as the beginning of the second (@sutra[6.1.85]), so
-that a rule which looks for either still finds it.
+that a rule that applies to either still applies.
 
 In Kāle: @ref[18].
 
@@ -95,7 +95,7 @@ the first grade is raised to the second. Rules 4 and 5 give the result one would
 get by treating ए as अ + इ, ओ as अ + उ, ऐ as आ + इ and औ as आ + उ, and applying
 rule 4 to the इ or उ: अय्, अव्, आय्, आव्. Rule 1 covers what rule 4 leaves out,
 a vowel before its own kind. Only rule 6 is new, and it is the one rule that
-asks where the word ends: within a word ए or ओ before अ follows rule 5, as in
+depends on where the word ends: within a word ए or ओ before अ follows rule 5, as in
 भो + अ + ति → भवति.
 
 The table puts the result in one place. Each row is the first vowel, each
@@ -165,8 +165,8 @@ before a vowel (@sutra[8.3.19]), and in the texts it nearly always is:
 
 The two vowels thus brought together are not joined again: हर एहि, not
 हरैहि. There is a reason. @sutra[8.3.19] stands in the last three quarters of
-the eighth book of the अष्टाध्यायी, whose rules do not exist in the eyes of
-the earlier ones (@sutra[8.2.1]); so for rules 1 to 3, which come earlier,
+the eighth book of the अष्टाध्यायी, whose rules count as not having applied
+for the earlier ones (@sutra[8.2.1]); so for rules 1 to 3, which come earlier,
 the य् is still there and the vowels have not met. The same holds when a visarga is dropped
 between vowels, as the chapter on visarga sandhi will show.
 

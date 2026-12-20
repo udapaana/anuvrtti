@@ -11,15 +11,15 @@ endings are those of every noun (@ref[57]). The nouns of this chapter break
 that pattern in one of three ways. Most of them exchange their stem for
 another in some of the cases. One of them, अप् "water", has no singular or
 dual. And a few nouns do not decline at all. We take them in that order,
-putting between the last two the suffixes -तः and -त्र, which do the work of
+putting between the last two the suffixes -तः and -त्र, which serve as
 a case ending without being one.
 
-The exchanged stems need one piece of machinery, and only one: a way of
+The exchanged stems need one further idea, and only one: a way of
 saying in which cases the second stem appears. The grammar gives it, as we
 shall see, by naming a class of endings, and the classes are the familiar
 ones.
 
-## Stems that borrow a second stem
+## Nouns with a substitute stem
 
 **Definition.** A *substitute stem* (आदेश) is a stem that the grammar puts in
 place of a noun's own stem before a stated class of endings. In the other
@@ -99,7 +99,7 @@ stems:
 ```
 
 The condition "before a vowel" is not stated in @sutra[7.1.75]; the rule
-takes it from @sutra[7.1.73], and so the substitute never reaches the middle
+takes it from @sutra[7.1.73], and so the substitute never appears in the middle
 cases: अस्थिभिः, अस्थिषु, as Kāle gives them.
 
 In Kāle: @ref[126].
@@ -205,7 +205,7 @@ grades: true
 > रामायण [2.40.16](/reader/text/ramayana?part=2.40&section=2.40.16)
 
 The others are shown at four cells. The accusative plural is the first case
-the rule reaches; the instrumental singular and plural and the locative plural
+the rule applies to; the instrumental singular and plural and the locative plural
 show the substitute before a vowel, before भ् and before स्.
 
 ```forms
@@ -286,7 +286,7 @@ In Kāle: @ref[127].
 ## The suffixes -तः and -त्र
 
 Two suffixes are added to a noun or pronoun to give the sense of a case.
-The grammar files them among the विभक्ति (@sutra[5.3.1]), which is why Kāle
+The grammar classes them among the विभक्ति (@sutra[5.3.1]), which is why Kāle
 calls them case suffixes; but a word formed with them does not decline. It
 is a तद्धित formation that takes no case endings, and so an indeclinable
 (@sutra[1.1.38]).
@@ -302,7 +302,7 @@ is a तद्धित formation that takes no case endings, and so an indeclin
 
 The two rules at @sutra[5.3.7] and @sutra[5.3.10] are restricted to pronouns
 and बहु (@sutra[5.3.2]); the pronominal adverbs that result are taken up in
-the chapter on words declined like pronouns. Neither suffix is held to its
+the chapter on words declined like pronouns. Neither suffix is restricted to its
 case: @sutra[5.3.14] allows them for the other cases too, as in the
 honorifics तत्रभवान् and ततोभवान् "his honour", where the suffix stands for a
 nominative.

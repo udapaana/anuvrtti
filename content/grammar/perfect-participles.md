@@ -7,8 +7,8 @@ summary: The participles of the perfect — वस् for the परस्मै
 ---
 
 The perfect has two participles of its own, one for each pada: चकृवस्
-"having done" in the परस्मैपद, चक्राण in the आत्मनेपद. Neither needs much new
-machinery. Both are added to the base of the perfect, and the chapters on the
+"having done" in the परस्मैपद, चक्राण in the आत्मनेपद. Neither needs much that
+is new. Both are added to the base of the perfect, and the chapters on the
 perfect have already said what that base is; the one question peculiar to the
 participle is whether वस् takes the augment इ, and the answer is a short rule.
 The participle in आन is then declined like any stem in अ. The participle in
@@ -27,9 +27,9 @@ perfect (@sutra[3.2.106], @sutra[3.2.107]). वस् is the परस्मै�
 
 Because they replace लिट्, they are treated as the perfect is: the root is
 reduplicated (@sutra[6.1.8]) and undergoes every change the perfect makes.
-And both affixes carry the marker क्, so neither allows गुण or वृद्धि of the
-root (@sutra[1.1.5]); an ending of the perfect that does this is what the
-chapter on the perfect calls *weak*. Any weak ending of the perfect would
+And both affixes carry the marker क्, so before neither does the root take गुण
+or वृद्धि (@sutra[1.1.5]); an ending of the perfect before which this is so is
+what the chapter on the perfect calls *weak*. Any weak ending of the perfect would
 show the base; Kāle takes the third person plural, -उः, which every reader
 knows. Hence the working rule.
 
@@ -40,7 +40,7 @@ The vowel of the root is therefore not strengthened, and a nasal before the
 root's last consonant is generally lost (@sutra[6.4.24]): अञ्ज् has आजिवस्.
 The perfect आनञ्ज keeps the ञ्, because after two consonants its endings
 are not weak (@sutra[1.2.5]); वस् is weak by its own marker, and so loses
-it. The न् of आनञ्ज goes too. It is the augment नुट्, which @sutra[7.4.71]
+it. The न् of आनञ्ज is lost too. It is the augment नुट्, which @sutra[7.4.71]
 gives only to a root with two consonants, and once the nasal has gone, अज्
 has one.
 
@@ -50,7 +50,7 @@ base, and @ref[675] (1) on roots beginning with अ.
 ## The augment इ before वस्
 
 Some participles in वस् have an इ before the affix and some do not. The rule
-turns on the shape of the base.
+depends on the shape of the base.
 
 **Rule.** वस् takes इ when the reduplicated base has one syllable, when the
 root ends in आ, and after घस् (@sutra[7.2.67]). Otherwise it is added bare.
@@ -144,7 +144,7 @@ stems, and give the reason for each.
 - **Middle** -वत्. The स् becomes द् (@sutra[8.2.72]), and is then treated as
   any final द्: तस्थिवद्भिः, तस्थिवत्सु.
 - **Weak** -उष्. The व् becomes उ (@sutra[6.4.131]), and the स् after it
-  becomes ष् (@sutra[8.3.59]). An इ before the affix disappears with the व्:
+  becomes ष् (@sutra[8.3.59]). An इ before the affix is lost with the व्:
   तस्थुषा, सेदुषा, जग्मुषा. The augment इ is given only to an affix that
   begins with a consonant other than य् (@sutra[7.2.35]), and उष् begins with
   a vowel. The base then meets a vowel,

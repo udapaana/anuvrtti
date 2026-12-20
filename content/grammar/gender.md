@@ -18,7 +18,7 @@ reliability.
 
 1. **By suffix.** A noun made from a root or from another noun takes, in most
    cases, a gender fixed by the suffix. Here the grammar itself sometimes
-   decides, and this is the most dependable of the three.
+   states the gender, and this is the most dependable of the three.
 2. **By ending.** A noun that ends in a given sound or syllable is usually of
    a given gender. These are rules of thumb, and their exceptions are many.
 3. **By meaning.** Words for certain things (gods, rivers, weapons, fruits)
@@ -38,7 +38,7 @@ rule, the reader should understand that there is none to cite.
 A noun's gender is seen only where its endings differ by gender, and that is
 not everywhere. A stem in अ shows it at once: घृतः is masculine, घृतम्
 neuter. A stem in इ or उ shows it in fewer cells: मणिः is the nominative of
-the masculine and of the feminine alike, and the two part company in the
+the masculine and of the feminine alike, and the two differ in the
 accusative plural (मणीन्, मणीः) and in the optional feminine forms of the
 dative and its neighbours (मण्यै beside मणये). The table shows four words that
 have two genders each, declined in both. The reader should find, for each
@@ -165,10 +165,10 @@ on the तद्धितान्त.
 
 ## Gender by ending
 
-These rules look at the sound or syllable a stem ends in, without regard to
+These rules turn on the sound or syllable a stem ends in, without regard to
 how it was made. They are the least reliable of the three kinds, and Kāle's
 lists of exceptions to them are longer than his lists of examples. They are
-worth knowing as a first guess and no more.
+useful as a first guess and no more.
 
 **Masculine** (@ref[346]):
 
@@ -191,8 +191,8 @@ numerals from विंशति "twenty" to the nineties, as the chapter on num
 gives them.
 
 The objection is obvious: the rules conflict. पत्र and मित्र end in -र after
-a consonant, and so the masculine rule claims them; they end in -त्र, and so
-the neuter rule claims them too. They are neuter, and Kāle lists them among
+a consonant, and so the masculine rule applies to them; they end in -त्र, and so
+the neuter rule applies to them too. They are neuter, and Kāle lists them among
 the exceptions to the masculine rule. The two-syllable rule for -मन् is
 contradicted by आत्मन् "self", which is masculine; Kāle names it among the
 masculines of the next section. And चन्द्रमस् "moon" (masculine) and

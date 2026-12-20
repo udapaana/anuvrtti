@@ -164,7 +164,7 @@ other two, and the मध्यम to the प्रथम:
 - त्वम् अहं रामश्च एतत् करिष्यामः "you, I and राम will do this", उत्तम;
 - त्वं रामश्च पाठशालां गच्छतम् "you and राम, go to school", मध्यम.
 
-This is not a separate rule. The grammar reaches it through एकशेष, the
+This is not a separate rule. It follows from एकशेष, the
 reduction of several words to the one that remains for them all. When a
 pronoun such as अस्मद् or युष्मद् is taken together with other words, the
 pronoun alone remains (@sutra[1.2.72]); and among the pronouns, by the
@@ -335,7 +335,7 @@ gender; @ref[793] on यत् and the omitted antecedent.
 
 The reader may pass over this section on a first reading.
 
-- An indeclinable may do the work of a verb, as असाम्प्रतम् "it is not
+- An indeclinable may stand for a verb, as असाम्प्रतम् "it is not
   fitting" does for न युज्यते. Its object is then put in the nominative,
   not the accusative: विषवृक्षोऽपि संवर्ध्य स्वयं छेत्तुम् असाम्प्रतम् "it is
   not fitting to cut down even a poison tree after rearing it oneself", with

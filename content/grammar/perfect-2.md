@@ -9,7 +9,7 @@ summary: Roots that lose a nasal or a vowel in the weak forms of the perfect, th
 The chapter on the perfect built the reduplicative perfect for the ordinary
 root, and said which roots take the periphrastic perfect instead.
 This chapter does two things with it. First it takes the roots whose perfect
-departs from the general rules, and sorts them by what goes wrong: a nasal or a
+departs from the general rules, and sorts them by how they depart: a nasal or a
 vowel lost, an ए where none was expected, a substitute root, a changed
 reduplication. Then it forms the periphrastic perfect, with the affix आम्
 and an auxiliary verb.
@@ -20,7 +20,7 @@ recall them.
 - **Strong and weak endings.** The three singular endings of the परस्मैपद,
   अ, थ, अ, are strong; every other ending of the perfect is weak. A weak
   ending is कित् after a root that does not end in a conjunct consonant
-  (@sutra[1.2.5]), and so it refuses the गुण of the root's vowel: बिभिदुः,
+  (@sutra[1.2.5]), and before it the root's vowel takes no गुण: बिभिदुः,
   not बिभेदुः.
 - **The ए of पेचुः.** A root with a short अ between two single consonants,
   whose first consonant is not changed in the reduplication, replaces the अ
@@ -28,8 +28,8 @@ recall them.
   and before थ when it takes इ (@sutra[6.4.121]): पच्, पेचुः, पेचिथ
   (@ref[500]).
 
-The first is what the roots of the next section exploit; the second is what
-the roots of the section after it obtain by name.
+The first accounts for the roots of the next section; the second is what
+the roots of the section after it are given by name.
 
 ## Roots that lose a sound in the weak forms
 
@@ -42,7 +42,7 @@ endings are not कित्. ननन्द, ननन्दुः keep the na
 
 Four roots are the exception. A वार्त्तिक on @sutra[1.2.6] makes the
 endings of लिट् optionally कित् after श्रन्थ् "loosen", ग्रन्थ् "string
-together", दम्भ् "deceive" and स्वञ्ज् "embrace", and the nasal then goes. With
+together", दम्भ् "deceive" and स्वञ्ज् "embrace", and the nasal is then lost. With
 it gone, the first three also take the ए of @ref[500]: श्रेथुः, ग्रेथुः, देभुः.
 For दम्भ् that is the ordinary rule at work, since देभुः is to दभ् what पेचुः
 is to पच्. For the other two it is not: श्र and ग्र are not single consonants,
@@ -82,7 +82,7 @@ reduplication: सस्वजे, not स्वेजे.
 
 The अ of गम् "go", हन् "kill", जन् "be born", खन् "dig" and घस् "eat" is lost
 before a weak ending that begins with a vowel (@sutra[6.4.98]). The strong
-forms are regular: जगाम, जघान, चखान. In the weak forms the root shrinks to two
+forms are regular: जगाम, जघान, चखान. In the weak forms the root is reduced to two
 consonants, which then meet as the rules of sandhi require.
 
 - हन् has घ् for its ह् after the reduplication, in every form
@@ -119,8 +119,8 @@ rows:
 > रामायण [1.17.8](/reader/text/ramayana?part=1.17&section=1.17.8)
 
 घस् is rare in the present; its perfect serves as the perfect of अद् "eat",
-and is shown with the substitutes below. The rule does not reach the second
-aorist, whose weak forms keep the अ (अगमत्); that is the business of the
+and is shown with the substitutes below. The rule does not apply to the second
+aorist, whose weak forms keep the अ (अगमत्); that is the subject of the
 chapter on the first and second forms of the aorist.
 
 In Kāle: @ref[509] on the nasal, @ref[510] on the vowel.
@@ -128,7 +128,7 @@ In Kāle: @ref[509] on the nasal, @ref[510] on the vowel.
 ## More roots that take ए
 
 The rule that gives पेचुः has three conditions: a short अ, single consonants on
-either side of it, and a first consonant that the reduplication leaves alone.
+either side of it, and a first consonant that the reduplication does not change.
 A root of the shape पत् meets all three. The roots of this section fail at
 least one, and the grammar names them so that they take the ए all the same.
 
@@ -252,7 +252,7 @@ rows:
 
 ऊर्णु "cover" begins with a vowel, and reduplicates its second syllable. Of
 र्णु the र् is not repeated, as the first of a cluster (@sutra[6.1.3]), and so
-ऊर्णुनाव, ऊर्णुनुवुः. Before इ its vowel may refuse गुण (@sutra[1.2.3]):
+ऊर्णुनाव, ऊर्णुनुवुः. Before इ its vowel may take no गुण (@sutra[1.2.3]):
 ऊर्णुनुविथ or ऊर्णुनविथ.
 
 ### The augment इ before थ
@@ -292,7 +292,7 @@ The word in आम् is indeclinable, and the auxiliary carries the person, the
 number and the pada. With कृ the pada is the root's own (@sutra[1.3.63]): an
 आत्मनेपद root has चक्रे, a परस्मैपद root चकार. भू and अस् are परस्मैपद
 roots, and take the परस्मैपद whatever the root before them. The perfect of
-अस् is आस, a form found only here; elsewhere अस् borrows बभूव.
+अस् is आस, a form found only here; elsewhere अस् has बभूव, the perfect of भू.
 
 The म् of आम् becomes अनुस्वार before the auxiliary, and that अनुस्वार may be
 written as the nasal of the next consonant: ईडांचक्रे or ईडाञ्चक्रे, the same

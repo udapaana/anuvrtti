@@ -8,11 +8,11 @@ summary: Wish to do — the root doubled, with स added; when the augment इ c
 
 The desiderative says that the agent wishes to do what the root names:
 पठति "he reads", पिपठिषति "he wishes to read". It is made by adding one
-affix to the root, and doubling the root before it. Three pieces of machinery
-from earlier chapters decide the form, and this chapter does little more than
+affix to the root, and doubling the root before it. Three matters
+from earlier chapters determine the form, and this chapter does little more than
 put them together: reduplication, as the chapter on the third and seventh
 classes sets it out; the augment इ, as the chapter on the general tenses sets
-it out; and गुण, which the augment brings with it and its absence takes away.
+it out; and गुण, which the root takes with the augment and not without it.
 Once the base is made, it is conjugated like a verb of the first group, in all
 ten लकारs. The irregular bases come last.
 
@@ -23,7 +23,7 @@ added, when the root names the object of a wish and the one who wishes is the
 one who will act (@sutra[3.1.7]). Its न् is a marker; what is added is स.
 
 A root with सन् is a धातु in its own right (@sutra[3.1.32]), as the chapter
-on the verb's machinery explains, and takes the terminations like any other.
+on the verb's general rules explains, and takes the terminations like any other.
 
 ```verbforms
 cells: [3.s]
@@ -148,7 +148,7 @@ not according to its kind: a सेट् root takes it, an अनिट् root
 exceptions are the rest of this section. They are many, and the reader should
 first learn the first two, which cover most of the common roots.
 
-1. **Roots in उ, ऊ, ऋ and ऌ, and ग्रह् and गुह्, refuse it**
+1. **Roots in उ, ऊ, ऋ and ऌ, and ग्रह् and गुह्, do not take it**
    (@sutra[7.2.12], which takes the roots in उक् from @sutra[7.2.11]). भू is
    सेट्, but बुभूषति; ग्रह् is सेट्, but जिघृक्षति.
 2. **Roots in long ॠ, and वृ, may take it** (@sutra[7.2.41]); and the इ may
@@ -199,8 +199,8 @@ rows:
 
 Last, a few roots take it in one pada and not in the other. गम् takes it in
 the परस्मैपद (@sutra[7.2.58]); क्रम् and स्नु take it wherever the pada is
-not आत्मनेपद (@sutra[7.2.36]). वृत्, वृध्, शृध् and स्यन्द् refuse it in the
-परस्मैपद (@sutra[7.2.59]), and so does क्लृप् (@sutra[7.2.60]); in the
+not आत्मनेपद (@sutra[7.2.36]). वृत्, वृध्, शृध् and स्यन्द् do not take it in the
+परस्मैपद (@sutra[7.2.59]), nor does क्लृप् (@sutra[7.2.60]); in the
 आत्मनेपद the first three take it, and स्यन्द् and क्लृप् may. Which pada
 these roots take in the desiderative is a matter for the section on the padas.
 
@@ -218,7 +218,7 @@ In Kāle: @ref[617], with the roots at @ref[484] and @ref[485].
 
 ## The root vowel
 
-The augment decides the vowel of the root, by one principle and three groups
+The augment determines the vowel of the root, by one principle and three groups
 of exceptions.
 
 **With इ, गुण; without it, none.** Before the affix with इ, as before any
@@ -226,7 +226,7 @@ of exceptions.
 (@sutra[7.3.84], @sutra[7.3.86]): दिदरिष्, बुबोधिष्, विवर्तिष्. Without the augment the affix
 begins with a consonant, and after a root that ends in इ, उ or ऋ, or ends in
 a consonant with one of these vowels just before it, such a सन् counts
-as कित् (@sutra[1.2.9], @sutra[1.2.10]); a कित् affix forbids गुण
+as कित् (@sutra[1.2.9], @sutra[1.2.10]), and before a कित् affix गुण is forbidden
 (@sutra[1.1.5]). So विवृत्स्, बुभुक्ष्, चिकीर्ष्.
 
 **Lengthening.** Before सन् without इ, a root ending in a vowel lengthens
@@ -426,7 +426,7 @@ sense it is common.
 > is dead. — हितोपदेश 3.32
 
 वृत्, वृध्, शृध्, स्यन्द् and क्लृप्, आत्मनेपदी in the primitive, may take
-the परस्मैपद in the desiderative (@sutra[1.3.92]), and then refuse the
+the परस्मैपद in the desiderative (@sutra[1.3.92]), and then do not take the
 augment, as the section on इ showed: विवृत्सति beside विवर्तिषते.
 
 In Kāle: @ref[620], with @ref[484].

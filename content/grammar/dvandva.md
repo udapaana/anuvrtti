@@ -9,15 +9,15 @@ summary: Compounds of words that would otherwise be joined by च — the two ki
 The first kind of compound we take up is the simplest to understand: its
 members are equals, and the compound means what they would mean if they stood
 side by side joined by च "and". The questions it raises are therefore not
-about meaning but about form. What number does the compound take? What gender?
-Which member stands first? And do any of the members change? This chapter
+about meaning but about form: what number and gender the compound takes,
+which member stands first, and whether any member changes. This chapter
 answers them in that order. It ends with एकशेष, which is not a compound at
 all, but which does the same work and is taught beside it.
 
 The compound itself is declined like its last member: a द्वन्द्व ending in
 -अ is declined as देव, one ending in -ऋ as कर्तृ, and so on, and the chapters
 on the stems apply without change. What is new here is how the number and
-gender are chosen, and that is decided by the rules below.
+gender are fixed, and that is the subject of the rules below.
 
 ## Definition and the two kinds
 
@@ -27,7 +27,7 @@ in the relation expressed by च (@sutra[2.2.29]).
 So रामः च कृष्णः च "राम and कृष्ण" becomes रामकृष्णौ, and पाणी च पादौ च
 "hands and feet" becomes पाणिपादम्. Each word of the compound would, out of
 it, be in the same case; in the compound only the last takes an ending, and
-that ending is chosen for the whole.
+that ending serves for the whole.
 
 The two examples differ in a way that matters. रामकृष्णौ is dual, because it
 names two people, each counted. पाणिपादम् is singular, although it names four
@@ -128,8 +128,8 @@ stems:
 सीता speaks of four limbs, and every word agreeing with them is neuter
 singular: समग्रयवम्, अच्छिद्रम्, वर्णवत्.
 
-When must a द्वन्द्व be a समाहार, and when may it be? The grammar answers
-with three lists.
+When a द्वन्द्व must be a समाहार, and when it may be, the grammar states
+in three lists.
 
 **Always a समाहार.** The द्वन्द्व of
 
@@ -193,7 +193,7 @@ fixed lists; @ref[195] on the added अ.
 
 In most compounds the उपसर्जन is placed first (@sutra[2.2.30]), as the
 chapter on the general rules explains. In a द्वन्द्व no member is subordinate,
-and so that rule decides nothing; the
+and so that rule fixes no order; the
 grammar supplies three others.
 
 1. A stem in short इ or उ, a घि (@sutra[1.4.7]), stands first
@@ -202,7 +202,7 @@ grammar supplies three others.
 2. A stem that begins with a vowel and ends in अ stands first
    (@sutra[2.2.33]). अश्व and इन्द्र both qualify, and as in rule 1 one of
    them stands first: इन्द्राश्वरथाः or अश्वरथेन्द्राः. When rules 1 and 2
-   both apply, rule 2 wins: इन्द्राग्नी, not अग्नीन्द्रौ.
+   both apply, rule 2 prevails: इन्द्राग्नी, not अग्नीन्द्रौ.
 3. The stem with fewer vowels stands first (@sutra[2.2.34]): शिवकेशवौ. Among
    stems of equal length, वार्त्तिकs put first the one with more short
    syllables (कुशकाशम्, ग्रीष्मवसन्तौ), the more honoured (तापसपर्वतौ), and

@@ -16,7 +16,7 @@ ordinary nouns, which Kāle sets out as an alphabetical list.
 
 Both forms are made in the way every कृत् form is made: an affix is added to
 the root, and the root is strengthened or not according to the markers the
-affix carries. We therefore need only two pieces of machinery, both set up
+affix carries. We therefore need only two ideas, both given
 earlier. The first is the reading of markers: ण् or ञ् on an affix brings वृद्धि
 of the root (@sutra[7.2.115], @sutra[7.2.116]), क् or ङ् forbids गुण
 (@sutra[1.1.5]), and an affix with neither brings गुण (@sutra[7.3.84],
@@ -40,7 +40,7 @@ needs to make it; any other cell would give the same form.
 णमुल् (@sutra[3.4.22]). Its ण्, उ and ल् are markers, and what is added is
 अम्.
 
-The marker ण् decides the shape of the root, exactly as it does before घञ् or
+The marker ण् decides the shape of the root, as it does before घञ् or
 ण्वुल्. A final vowel takes वृद्धि (@sutra[7.2.115]): नी → नायम्, भू → भावम्,
 कृ → कारम्. A penultimate अ takes वृद्धि (@sutra[7.2.116]): पच् → पाचम्,
 ग्रह् → ग्राहम्. Any other short penultimate vowel takes गुण (@sutra[7.3.86]):

@@ -1,5 +1,5 @@
 ---
-title: "Declension: the machinery"
+title: "Declension: the general rules"
 part: Nouns
 order: 210
 kale: 51-60
@@ -53,7 +53,7 @@ matter is not taken further here.
 
 What gender does decide is the ending. In the nominative, accusative and
 vocative the neuter takes endings of its own (the section on the endings sets
-them out), and in some stem classes the masculine and feminine part company
+them out), and in some stem classes the masculine and feminine differ
 elsewhere too. And a feminine is often made from a masculine by a suffix: आ
 (@sutra[4.1.4]), as in प्रिय, प्रिया; or ई, as in कर्तृ, कर्त्री
 (@sutra[4.1.5]), and धीमत्, धीमती (@sutra[4.1.6]).
@@ -158,7 +158,7 @@ and an initial श् or ङ् (@sutra[1.3.8]), as in शस् and ङे. But
 Two of the markers will be met again. The ट् of औट् closes the list सु … औट्,
 the first five endings, which in the masculine and feminine are the strong
 endings, सर्वनामस्थान (@sutra[1.1.43]), defined below. And the ङ् of ङे,
-ङसिँ, ङस्, ङि marks the four that certain stems treat apart: हरि has हरये,
+ङसिँ, ङस्, ङि marks the four before which certain stems take a form of their own: हरि has हरये,
 हरेः, with गुण of the इ (@sutra[7.3.111]), before them alone. The name सुप् is itself built
 from the list, its first ending सु and the last marker प् (@sutra[1.1.71]),
 and so means all twenty-one.
@@ -205,8 +205,8 @@ The reader can find the endings of the table in each row: ज्ञान-म्
 it lengthened (@sutra[7.1.72], @sutra[6.4.8]), ज्ञानानि; and मनः with no ending
 at all.
 
-**The three grades.** A stem may have more than one form, and when it does it
-chooses among them by the ending. The endings are classed for this purpose
+**The three grades.** A stem may have more than one form, and when it does the
+ending determines which it takes. The endings are classed for this purpose
 as follows, and every chapter on the stems uses the classes.
 
 **Definition.** The case endings fall into three classes.
@@ -223,7 +223,7 @@ as follows, and every chapter on the stems uses the classes.
 
 Most vowel stems have one form, and the classes matter to them only in a few
 cells: सखायौ but सख्या, पितरौ but पित्रा. The consonant stems are where the
-classes do their full work, and the chapter on consonant stems shows them
+classes matter most, and the chapter on consonant stems shows them
 shaded in every table and gives the reasons behind them.
 
 **The endings in practice.** On a consonant stem the endings are seen as the

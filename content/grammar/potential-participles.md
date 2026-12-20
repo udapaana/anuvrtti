@@ -30,7 +30,7 @@ every case. What the markers do is this.
 - **यत्.** Its त् governs only the accent, so the root is treated as before
   any affix of this kind: a final vowel or a light penultimate vowel takes
   गुण (@sutra[7.3.84], @sutra[7.3.86]). A final आ becomes ई, which then takes
-गुण (@sutra[6.4.65]).
+  गुण (@sutra[6.4.65]).
   भू → भव्य, दा → देय.
 - **क्यप्.** Its क् makes it कित्, and before a कित् affix गुण and वृद्धि are
   forbidden (@sutra[1.1.5]). The root keeps its weak vowel: स्तु → स्तुत्य, not

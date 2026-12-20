@@ -9,8 +9,8 @@ summary: Verse and prose; the quarter, the syllable and the मात्रा; 
 Kāle ends his grammar with an appendix on verse, and we follow him. Most of
 what a reader of Sanskrit meets, from the epics to the stories of the
 हितोपदेश, is in verse, and a verse is easier to read, and to correct, when
-its metre is known. This chapter sets up the machinery that every metre is
-described in: the line and its quarters, the syllable and the unit of time,
+its metre is known. This chapter gives the terms in which every metre is
+described: the line and its quarters, the syllable and the unit of time,
 the division of syllables into heavy and light, and the two systems of feet
 built on that division. With these in hand, the chapter on the metres can
 state each metre in a single line of symbols.
@@ -38,8 +38,8 @@ follows in verse:
 
 Prosody, छन्दस्, is the study of the laws of verse. Sanskrit verse is
 measured by *quantity*, the time a syllable takes to say, and not by accent
-(@ref[974]). Where an English line counts stresses, a Sanskrit line counts
-syllables, or units of time, and asks which are long.
+(@ref[974]). Where an English line is measured by its stresses, a Sanskrit line is
+measured by its syllables, or units of time, and by which of them are long.
 
 ## The quarter, the syllable and the मात्रा
 
@@ -166,7 +166,7 @@ therefore
 
 > – – ⏑ | – – ⏑ | ⏑ – ⏑ | – – , that is, त त ज ग ग,
 
-and the metre of that quarter, the इन्द्रवज्रा, is defined by just these five
+and the metre of that quarter, the इन्द्रवज्रा, is defined by these five
 letters. The chapter on the metres gives every metre in this form.
 
 ## The गणs of four मात्राs

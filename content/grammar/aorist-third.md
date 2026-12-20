@@ -11,14 +11,14 @@ root of the tenth class, and so it is far commoner than its place in the list
 suggests: अचीकरत् "he caused to be made", अजीजनत् "she bore", अचूचुरत् "he
 stole". Its endings are those of the second form, and contain nothing new.
 What is new is the base. The root is reduplicated, as in the third class and
-the perfect, and the अभ्यास is then altered by two further rules that look
-at the weight of the syllables around it.
+the perfect, and the अभ्यास is then altered by two further rules that depend on
+the weight of the syllables around it.
 
 We take the matter in this order. First the affix and the roots that take it;
 then the few primitive roots that take it, where the reduplication is plain;
 then the causal and the tenth class, which are the substance of the chapter.
 The rest of the chapter is exceptions: roots that begin with a vowel, roots
-whose अभ्यास keeps its अ, roots that keep a long vowel, and a handful of
+whose अभ्यास keeps its अ, roots that keep a long vowel, and a few
 irregular roots. The reader who has the six steps of the causal section can
 work out nearly every form of this aorist that occurs in a text.
 
@@ -38,7 +38,7 @@ the agent:
 
 By @sutra[3.1.49] it is optional after धे "suck" and श्वि "swell", which
 take other forms of the aorist as well. कम् "love" takes it in either of its
-two shapes. With the affix णिङ् (@sutra[3.1.30]), which it may take or leave
+two shapes. With the affix णिङ् (@sutra[3.1.30]), which is optional for it
 in the general tenses (@sutra[3.1.31]), it ends in णि and comes under
 @sutra[3.1.48]: अचीकमत. Without णिङ्, a वार्त्तिक on the same सूत्र gives
 it चङ् all the same: अचकमत.
@@ -110,7 +110,7 @@ A causal base and a tenth-class base both end in णि, the इ of भावि
 चोरि-, and are treated alike. The form is made in six steps. We give them in
 order, and then work three examples.
 
-1. **The इ goes.** The णि is dropped before चङ्, as before every आर्धधातुक
+1. **The इ is dropped.** The णि is dropped before चङ्, as before every आर्धधातुक
    affix without the augment इ (@sutra[6.4.51]). भावि- → भाव्, चेति- → चेत्,
    कारि- → कार्.
 2. **The penultimate vowel is shortened** (@sutra[7.4.1]). भाव् → भव्, चेत्
@@ -136,7 +136,7 @@ order, and then work three examples.
 The words light and heavy are used as the chapter on the alphabet defines
 them: a syllable is heavy if its vowel is long, or short and followed by a
 conjunct, and light otherwise. The condition of step 4 is on the syllable of the root after the
-अभ्यास, as step 2 has left it; step 5 asks besides that the अभ्यास itself be
+अभ्यास, as step 2 has left it; step 5 requires besides that the अभ्यास itself be
 light.
 
 Now the examples.
@@ -149,9 +149,9 @@ Now the examples.
   lengthened, बी-भव्; अबीभवत्.
 - स्खल् "stumble", causal स्खालि-: स्खाल्, स्खल्; doubled च-स्खल्; the
   next syllable ख is light, so चि-स्खल्; but चि itself stands before the
-  conjunct स्ख्, so it is heavy, and step 5 does nothing: अचिस्खलत्.
+  conjunct स्ख्, so it is heavy, and step 5 does not apply: अचिस्खलत्.
 
-And one where steps 4 and 5 do nothing: स्पन्द् "throb", causal स्पन्दि-,
+And one where steps 4 and 5 do not apply: स्पन्द् "throb", causal स्पन्दि-,
 doubled प-स्पन्द्. Its next syllable पन् is heavy, so the अ stays:
 अपस्पन्दत्.
 
@@ -182,7 +182,7 @@ gloss: steal
 The reader should derive each row of the next table by the six steps. The
 two forms of वृत्, of कॄत् "praise" and of पृथ् "throw" come from step 2:
 with अर् or ईर् kept, the next syllable is heavy, and steps 4 and 5 do
-nothing: अववर्तत्, अचिकीर्तत्, अपपर्थत्.
+not apply: अववर्तत्, अचिकीर्तत्, अपपर्थत्.
 
 ```verbforms
 cells: [3.s, 3.p, 1.s]
@@ -241,7 +241,7 @@ any other consonant the उ stays, and step 5 lengthens it: नु → अनू
 पू → अपीपवत्, भू → अबीभवत्, यु → अयीयवत्, रु → अरीरवत्, लू →
 अलीलवत्.
 
-Six roots may change the उ to इ or keep it, as they choose
+In six roots the उ may become इ or stay
 (@sutra[7.4.81]): स्रु, श्रु, द्रु, प्रु "go", प्लु "float" and च्यु "fall". So
 अशिश्रवत् or अशुश्रवत् from श्रु. In all six the अभ्यास stands before a
 conjunct, and so is not lengthened by step 5.
@@ -277,7 +277,7 @@ for the doubling (@sutra[1.1.59]), and so the second syllable ends in that
 has the causal base आदि-; its second syllable is दि; doubled, आ-दि-दि-; with
 the णि dropped, आदिद्; with the endings, आदिदत्. The augment is आ, which
 makes वृद्धि with the root's first vowel (औ from उ or ऊ). No vowel of the
-root follows this अभ्यास, and steps 4 and 5 do not touch it.
+root follows this अभ्यास, and steps 4 and 5 do not apply to it.
 
 - आप् "obtain": आपिपत्. ऊह् "reason": ऊहि-, ऊ-हि-हि-, with the ह् of
   the अभ्यास made ज् by the rules of the third class, औजिहत्.
@@ -357,13 +357,13 @@ Step 2 does not apply to शास् "govern", nor to any root that the धा�
 marks with ऋ (@sutra[7.4.2]); the roots in अ of the last section are the
 third kind it names. Among the roots marked with ऋ are याच् "ask", सेव्
 "serve", क्रीड् "play", खाद् "eat", राज् "shine" and नाथ् "beg". With the
-long vowel kept the next syllable is heavy, so steps 4 and 5 fail too, and
+long vowel kept the next syllable is heavy, so steps 4 and 5 do not apply either, and
 the अभ्यास is the plain one of the third class: अशशासत्, असिषेवत्,
 अचिक्रीडत्, अचखादत्.
 
 A few roots, among them भ्राज् and भास् "shine", भाष् "speak", दीप् "blaze",
 जीव् "live", मील् "close the eyes" and पीड् "press", may shorten or not
-(@sutra[7.4.3]). The short vowel brings steps 4 and 5 with it, so the two
+(@sutra[7.4.3]). With the short vowel steps 4 and 5 apply, so the two
 forms differ in both syllables: अदीदिपत् or अदिदीपत्, अपीपिडत् or अपिपीडत्.
 A वार्त्तिक extends the option to कण्, भण्, श्रण्, लुप् and a few others.
 

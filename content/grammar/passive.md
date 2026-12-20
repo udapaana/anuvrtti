@@ -6,10 +6,10 @@ kale: 589-598
 summary: The passive base in य, conjugated like a fourth-class आत्मनेपद verb; the passive of the general tenses, with its optional forms in -इ-; and the aorist in -इ.
 ---
 
-The chapter on the verb's machinery defined the three voices (@ref[380]): the
+The chapter on the verb's general rules defined the three voices (@ref[380]): the
 active, the passive and the impersonal. Everything since has been in the
 active. This chapter makes the passive, and the reader will find that it needs
-very little that is new. Three facts carry nearly all of it.
+very little that is new. Three facts account for nearly all of it.
 
 1. In the special tenses the root takes the affix यक् instead of its class
    sign (@sutra[3.1.67]). So every root, of whatever class, has one passive
@@ -41,7 +41,7 @@ The forms of this chapter serve three constructions (@ref[590]).
   पच्यते "the rice is cooking". @sutra[3.1.87] treats such an agent as if it
   were an object, and so the verb takes the passive form.
 
-The first two were met in the chapter on the verb's machinery; the third is
+The first two were met in the chapter on the verb's general rules; the third is
 a matter of syntax, and returns in the chapter on the two padas. For the forms
 the three are one, and we speak of them all as the passive.
 
@@ -55,7 +55,7 @@ the three are one, and we speak of them all as the passive.
 नय, भिनत्ति, बोध. The root is otherwise changed as before the परस्मैपद
 endings of the benedictive, which also begin with य् and are also marked with
 क्. The chapter on the benedictive gives those changes; we collect them here,
-since they decide the passive base of every root that is not plain.
+since they determine the passive base of every root that is not plain.
 
 1. A final इ or उ is lengthened (@sutra[7.4.25]): जि → जीय, चि → चीय, श्रु →
    श्रूय.
@@ -82,8 +82,8 @@ since they decide the passive base of every root that is not plain.
 
 The six rules look like a great deal, but most of them are old. The first
 three and the fifth were seen in the perfect and the benedictive, and the
-fourth is the rule for every affix marked with क्. The sixth is the one the
-passive uses most: it is why "it is given" is दीयते and not दायते.
+fourth is the rule for every affix marked with क्. The sixth is the one that applies most in the
+passive: it is why "it is given" is दीयते and not दायते.
 
 ```verbforms
 caption: The present passive, third person singular
@@ -153,9 +153,9 @@ rows:
 ```
 
 The likeness to the fourth class is close enough that the धातुपाठ itself
-cannot always keep them apart. जायते "is born", पूर्यते "is filled" and तप्यते
+does not always separate them. जायते "is born", पूर्यते "is filled" and तप्यते
 "is heated" look like passives, and are listed by the grammarians as
-आत्मनेपद verbs of the fourth class. The one difference the grammar sees is
+आत्मनेपद verbs of the fourth class. The one difference the grammar records is
 the accent: the passive stresses its य, the fourth class the root.
 
 > मरुस्थल्यां यथा वृष्टिः क्षुधार्ते भोजनं तथा ।
@@ -182,7 +182,7 @@ In Kāle: @ref[592].
 
 The reader may pass over this section on a first reading.
 
-A handful of roots make their passive base by a rule of their own.
+A few roots make their passive base by a rule of their own.
 
 - खन्, जन्, तन् and सन् may drop the न् and lengthen the अ (@sutra[6.4.43]):
   खायते or खन्यते, जायते or जन्यते.
@@ -241,8 +241,8 @@ rows:
 ```
 
 बुध् is परस्मैपद in the active (बोधति, बोधिता, बोधिष्यति). The rows are its
-आत्मनेपद, which the active never uses. The benedictive is worth a second
-look: बोधिषीष्ट has the स् and the augment इ of the आत्मनेपद benedictive, not
+आत्मनेपद, which the active never uses. The reader should look again at the
+benedictive: बोधिषीष्ट has the स् and the augment इ of the आत्मनेपद benedictive, not
 the bare य of the परस्मैपद.
 
 ```conjugation
@@ -322,14 +322,14 @@ rows:
   - { root: तुद्, dhatu: { aupadeshika: 'tu\da~^', gana: Tudadi }, lakara: लृट्, prayoga: karmani, gloss: strike }
 ```
 
-तुद् is in the table to show a root the rule does not reach: it ends in a
+तुद् is in the table to show a root the rule does not apply to: it ends in a
 consonant and is not one of the three, and has the ordinary form only.
 
-The rule does not touch the perfect, whose endings are not among the four
+The rule does not apply to the perfect, whose endings are not among the four
 affixes it names, nor the special tenses, which have यक्.
 
 In Kāle: @ref[596] (b). His footnote adds that नू and धू take वृद्धि here
-(नाविताहे, धाविताहे), though the chapter on the general tenses forbids it to
+(नाविताहे, धाविताहे), though the chapter on the general tenses denies it to
 them elsewhere (@ref[463]).
 
 ## The passive aorist

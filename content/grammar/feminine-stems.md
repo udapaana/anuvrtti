@@ -3,7 +3,7 @@ title: Feminine stems in आ and ई
 part: Derived nouns
 order: 410
 kale: 305-318
-summary: How a feminine stem is made from a masculine — the suffixes आ and ई, the conditions that choose between them, the augments आन् and आयन्, and the words that must be learned whole.
+summary: How a feminine stem is made from a masculine — the suffixes आ and ई, the conditions that determine which is taken, the augments आन् and आयन्, and the words that must be learned whole.
 ---
 
 The chapters on the noun took the feminine stem as given: रमा was declined,
@@ -47,7 +47,7 @@ three are one आ and one ई. The ङ् is of more use: it lets the grammar na
 ङी, and the आ-suffixes are named together as आप्. The chapter on stems in अ,
 आ, इ and उ declined रमा by rules that name आप्, and the chapter on stems in ई and
 ऊ explained that the nominative ending is dropped after ङी (@sutra[6.1.68]).
-That is all the declension needs to know. A stem in आप् is declined as रमा, a
+The declension needs nothing more. A stem in आप् is declined as रमा, a
 stem in ङी as नदी.
 
 **What happens to the stem before ई.** ई begins with a vowel, so the stem
@@ -59,7 +59,7 @@ changes as it would there.
 2. A consonant stem takes the form it has before the instrumental singular:
    राजन्, राज्ञा → राज्ञी; श्वन्, शुना → शुनी; विद्वस्, विदुषा → विदुषी;
    प्रत्यञ्च्, प्रतीचा → प्रतीची. Which consonant stems take ई at all is the
-   next chapter's business.
+   subject of the next chapter.
 3. The य of a तद्धित suffix that stands after a consonant, before the last
    vowel, is dropped (@sutra[6.4.150]): गार्ग्य + ई → गार्गी "a woman of the
    गर्ग family".
@@ -237,7 +237,7 @@ stems:
 next section explains.
 
 **Patronymics in यञ्, and the augment आयन्.** A stem made with यञ् takes ई
-(@sutra[4.1.16]), and its य goes by the third change of the first section:
+(@sutra[4.1.16]), and its य is dropped by the third change of the first section:
 गार्ग्य, गार्गी. Instead, the grammarians of the east add ष्फ, which gives
 -आयन-, and then ई (@sutra[4.1.17]): गार्ग्यायणी. For the stems of a list
 that begins with लोहित and ends with कत, this second form is the only one
@@ -264,7 +264,7 @@ In Kāle: @ref[308] (a), (b) and (e); @ref[309] on आयन्.
 
 ## ई by the meaning
 
-The rules of this section look at what the word means, not at how it was
+The rules of this section turn on what the word means, not on how it was
 made, and they are harder to apply for that reason: the same stem may take आ
 in one sense and ई in another.
 

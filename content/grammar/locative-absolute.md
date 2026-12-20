@@ -23,7 +23,7 @@ first part exists largely to make it intelligible.
 @sutra[1.4.45]): the thing in or on which the agent or the object is when the
 action takes place.
 
-The definition is careful to go through the agent or the object. A pot does
+The definition goes through the agent or the object. A pot does
 not cook; but the rice that is cooked is in the pot, and so the pot is the
 अधिकरण of the cooking. The locative is the case of the अधिकरण
 (@sutra[2.3.36]):
@@ -54,7 +54,7 @@ accusative, as the chapter on the कारकs explains.
 
 ### Words that take the locative by name
 
-A handful of words take the locative of the thing they concern, by a
+A few words take the locative of the thing they concern, by a
 वार्त्तिक or a सूत्र of their own.
 
 - A derivative in -इन् that has the sense of a past participle takes the
@@ -72,7 +72,7 @@ A handful of words take the locative of the thing they concern, by a
 When the thing sought by an action is joined inseparably to the thing the
 action falls on, the thing sought is put in the locative (the वार्त्तिक
 निमित्तात् कर्मयोगे): चर्मणि द्वीपिनं हन्ति, दन्तयोः हन्ति कुञ्जरम्, he
-kills the panther for its skin, the elephant for its tusks. The skin is part of the panther; that is the union the rule asks for. Where
+kills the panther for its skin, the elephant for its tusks. The skin is part of the panther; that is the union the rule means. Where
 there is no such union, the purpose is in the dative, as the chapter on the
 instrumental and the dative explains. The instrumental is sometimes found as well: वेतनेन धान्यं
 लुनाति, he reaps the grain for wages.
@@ -184,7 +184,7 @@ looking on", in the genitive. In neither is the noun the subject of जगाम
 
 The participle may be of any tense or voice. A present participle shows an
 action going on at the same time as the main one; a past participle, one
-already finished. That is why the absolute so often does the work of an
+already finished. That is why the absolute so often answers to an
 English pluperfect: दृष्टे सूर्ये, when the sun has been seen, that is, when
 the sun has risen. Translated into English, the absolute becomes a clause
 with "when", "while", "since", "if" or "although", whichever the sense

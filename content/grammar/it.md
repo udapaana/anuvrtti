@@ -11,7 +11,7 @@ imperfect, the imperative and the potential, each made on a present base that
 differs from class to class. The general tenses are made otherwise, and all
 the chapters that follow need two facts about them. The first is an augment
 इ, which some roots put before the affix and others do not; whether a given
-root does is the question every later chapter asks first. The second is the
+root does is the first question in every later chapter. The second is the
 shape of the root: in the general tenses there is no class sign, and the
 affixes are added to the root itself, which is sometimes kept as it is and
 sometimes replaced. This chapter settles both, once, so that the chapters on
@@ -20,7 +20,7 @@ known.
 
 ## The general tenses
 
-The chapter on the verb's machinery defined the two kinds of affix: an affix
+The chapter on the verb's general rules defined the two kinds of affix: an affix
 added to a root is सार्वधातुक if it is a personal ending (तिङ्) or carries
 the marker श् (@sutra[3.4.113]), and आर्धधातुक otherwise (@sutra[3.4.114]).
 The class signs of the special tenses (शप्, श्यन्, श्नु, and the rest) carry
@@ -94,7 +94,7 @@ sound meets the affix directly, and the rules of consonant sandhi apply:
 
 The kind of a root is a fact about the root, but it is not the last word.
 Particular tenses and derivatives have exceptions of their own: some roots
-refuse the augment before the -त of the past participle, and in the perfect
+do not take the augment before the -त of the past participle, and in the perfect
 most अनिट् roots take it all the same. Those exceptions belong to the
 chapters on each form. What follows is the general classification, which
 holds wherever no such exception is made.
@@ -194,7 +194,7 @@ rows:
   - { root: विद्, dhatu: { aupadeshika: 'vida~', gana: Adadi }, lakara: लुट्, gloss: "know (class 2)" }
 ```
 
-Here again the class decides. The verse says वसति and विद्यति, and so names
+Here again the class determines it. The verse says वसति and विद्यति, and so names
 वस् "dwell" of the first class and विद् "be" of the fourth: वस्ता, वेत्ता.
 वस् "wear" of the second class and विद् "know" of the second are not in the
 list, and are सेट्: वसिता, वेदिता.
@@ -322,7 +322,7 @@ In Kāle: @ref[460] on the tenth class; @ref[461] on the seven roots;
 ## Particular roots
 
 The reader may pass over this section on a first reading. Each rule in it
-concerns a handful of roots.
+concerns a few roots.
 
 **कुट् and its group.** A few roots of the sixth class, कुट् "be crooked",
 पुट्, कुच्, गुज्, छुर्, स्फुट्, त्रुट्, लुट्, स्फुर्, गुर्, नू, धू, कु and some

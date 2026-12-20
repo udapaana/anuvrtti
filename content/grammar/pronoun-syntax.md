@@ -14,8 +14,8 @@ on pronouns, and are not repeated here; Kāle, too, refers back to his chapter
 on their forms (@ref[881]). What remains are four habits: the
 person of भवत्, the senses of तद्, एक and अन्य in the plural, and तद् joined to
 another pronoun. The second part is about the cases that go with a comparison.
-The chapter on comparison named them; here we give the rule that decides each,
-and the constructions in which the case alone does the work of a comparative or
+The chapter on comparison named them; here we give the rule that determines each,
+and the constructions in which the case alone serves as a comparative or
 a superlative.
 
 The first part rests on the rules that give a pronoun its gender and a verb
@@ -125,7 +125,7 @@ stems:
 ```
 
 All three are declined as सर्वनाम, and so the masculine plural is in -ए. अपर
-is the one that wavers: it belongs to the group of पूर्व, which before जस्
+has two forms here: it belongs to the group of पूर्व, which before जस्
 is सर्वनाम only as an option (@sutra[1.1.34]), and so अपराः stands beside
 अपरे, as the chapter on words declined like pronouns sets out.
 

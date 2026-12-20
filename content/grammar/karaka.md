@@ -9,12 +9,12 @@ summary: How a noun is related to the verb, and which case each relation takes; 
 The chapters on declension made the cases; this chapter and the three after
 it say what the cases are for. Nearly all of that is governed by one idea, the
 *कारक*, and by one rule about it, which says when a कारक takes a case and when
-it does not. We set up both first. Then we take the nominative, which is
+it does not. We state both first. Then we take the nominative, which is
 short, and the accusative, which is long: its plain use as the object, the
 nouns of space, time and goal that it also marks, the places that the grammar
 makes objects, the words that govern it, the verbs that take two objects, and
-last the causal, whose sentence has two agents and must decide the case of
-one of them.
+last the causal, whose sentence has two agents, and the case of one of them
+must be settled.
 
 The genitive is mentioned here only to be set aside. It is not a कारक case,
 and the chapter on the ablative and the genitive explains what it does
@@ -51,9 +51,9 @@ next section shows. And a noun may be given the name of one कारक where i
 meaning suggests another: @sutra[1.4.46] makes the place of अधि-शी "lie on" a
 कर्म, so that it takes the accusative and not the locative. Within this
 section of the grammar a noun has one कारक name only (@sutra[1.4.1]), and when
-two rules claim it the later wins (@sutra[1.4.2]). @sutra[1.4.46] comes after
-@sutra[1.4.45], which would have made the place an अधिकरण, and so it prevails.
-Much of this chapter consists of rules of exactly that kind.
+two rules apply to it the later prevails (@sutra[1.4.2]). @sutra[1.4.46] comes after
+@sutra[1.4.45], which would have made the place an अधिकरण, and so it is the one that applies.
+Much of this chapter consists of rules of that kind.
 
 ### What the verb has said already
 
@@ -192,7 +192,7 @@ In Kāle: @ref[799] on space and time, @ref[800] on motion.
 
 A place where something is done is an अधिकरण, and takes the locative. Four
 rules make it a कर्म instead, with particular roots and prepositions, and by
-the principle of the first section the later name wins.
+the principle of the first section the later name prevails.
 
 - अधि with शी "lie", स्था "stand" and आस् "sit" (@sutra[1.4.46]): अधिशेते,
   अधितिष्ठति, अध्यास्ते वा वैकुण्ठं हरिः "हरि lies, stands or sits in
@@ -388,7 +388,7 @@ servant take, or make, a mat". So also, by a वार्त्तिक, with t
 
 **A causal of a causal.** The causal of a causal has the same form as the
 causal (@sutra[6.4.51]): गमयति. But its middle agent is not the agent of the
-root in the simple sense, and so @sutra[1.4.52] does not reach him: गमयति
+root in the simple sense, and so @sutra[1.4.52] does not apply to him: गमयति
 देवदत्तः यज्ञदत्तम् "देवदत्त sends यज्ञदत्त", and then गमयति देवदत्तेन
 यज्ञदत्तं विष्णुमित्रः "विष्णुमित्र has देवदत्त send यज्ञदत्त".
 

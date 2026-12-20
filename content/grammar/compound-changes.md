@@ -23,7 +23,7 @@ own words, or its own meanings, and none of them extends to a word it does not
 name. So the chapter is a set of lists, and it is arranged by the kind of
 change: sounds inserted; स for सह and समान; the lengthened vowel; ष् and ण्
 across the join. Last come the words that no rule explains at all, which the
-grammar accepts as they are used.
+grammar lists as they are used.
 
 The reader should learn the common words of each section (सदृश, सनाभि,
 विश्वामित्र, प्रावृष्, बृहस्पति, तस्कर, प्रवण) and know that the rest
@@ -43,7 +43,7 @@ that takes it. The म् then becomes अनुस्वार, or the nasal of
 class, by the ordinary rules of sandhi: सत्य + म् + कार → सत्यंकार, which may
 be written सत्यङ्कार.
 
-The chapter on compounds with indeclinables and verbal nouns met this म्
+The chapter on compounds with indeclinables and verbal nouns gave this म्
 before the suffix खच्,
 where it is always inserted (@sutra[6.3.67]): प्रियंवद. Here it is inserted
 before particular final members. @sutra[6.3.70] gives two: सत्य and अगद
@@ -339,7 +339,7 @@ The reader may pass over this section on a first reading.
 
 Some words cannot be made by any rule: a sound in them is lost, added or
 changed, and no सूत्र says so. @sutra[6.3.109] पृषोदरादीनि यथोपदिष्टम्
-accepts them as they are taught, that is, as the learned use them. The list is
+declares them correct as they are taught, that is, as the learned use them. The list is
 named after its first word, पृषोदर "the wind", literally "having a spotted
 belly", from पृषत् + उदर, in which the त् of पृषत् is lost with no rule to
 lose it. The list is open: any word whose form the rules do not account for is

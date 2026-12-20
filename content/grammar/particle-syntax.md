@@ -14,13 +14,13 @@ it may stand, and what it may mean there.
 
 Kāle remarks that the conjunctions have "not many syntactical
 peculiarities" (@ref[965]), and on the whole he is right; most of them are used in their
-plain sense, and a dictionary is enough. A handful are exceptions, and they
+plain sense, and a dictionary is enough. A few are exceptions, and they
 are among the commonest words in the language. We take first the case forms
 that serve as adverbs, since they are the one part of the subject with a
 construction of its own. Then च, which has more uses than any other
 conjunction, and with it तथा; then the three other words that may not begin
-a sentence, तु, हि and वा; then the conditional यदि and चेत्, which choose a
-mood. अथ and इति, which open and close what is said, come next, and the
+a sentence, तु, हि and वा; then the conditional यदि and चेत्, which govern the
+mood of their clause. अथ and इति, which open and close what is said, come next, and the
 interjections last.
 
 ## Case forms as adverbs
@@ -44,8 +44,7 @@ stems:
 ```
 
 The grammar has no सूत्र for this use. A word that qualifies the action
-stands in the neuter singular because the action has no gender and no number
-of its own; the later grammarians say that such a word is treated as the
+stands in the neuter singular; the later grammarians say that such a word is treated as the
 object of the verb, which accounts for the accusative but not for the
 instrumental. The usage must be learned from the texts.
 
@@ -289,7 +288,7 @@ In Kāle: @ref[970].
 
 **Direct speech.** The first use of इति is the one the reader needs on every
 page. It stands after words reported exactly as they were said or thought,
-and does the work of quotation marks: ब्राह्मणा ऊचुः कृतकृत्याः स्म इति "the
+and serves as quotation marks: ब्राह्मणा ऊचुः कृतकृत्याः स्म इति "the
 ब्राह्मणs said, 'We have done what we had to do.'" Sanskrit has no indirect
 speech. Where English writes "he said that he had come", Sanskrit gives the
 speaker's own words, "I have come", followed by इति, and the translator must

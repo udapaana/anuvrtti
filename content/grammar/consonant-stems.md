@@ -8,15 +8,15 @@ summary: Nouns whose stem ends in a consonant — what the final consonant becom
 
 The endings are those of every noun (@ref[57]); what is new in this chapter
 is the stem. A consonant stem meets the endings with no vowel between, and many
-such stems change shape from case to case. Both facts are governed by a small
-amount of machinery, and we set it up first: the three grades of the stem, and
+such stems change shape from case to case. Both facts rest on two
+ideas, which we set out first: the three grades of the stem, and
 what a consonant becomes at the end of a word. With these two in hand, nearly
 every form in the chapter can be worked out rather than memorized.
 
 ## The three grades
 
 The chapter on declension divides the case endings into three classes. The
-vowel stems needed them in only a few cells; here they decide nearly every
+vowel stems needed them in only a few cells; here they determine nearly every
 form, and we recall them.
 
 - The *strong* endings, सर्वनामस्थान (@sutra[1.1.43], @sutra[1.1.42]): in
@@ -37,14 +37,14 @@ gender: m
 gender: n
 ```
 
-A stem with more than one form chooses among them by this classification, and
+Which form a stem with more than one takes is fixed by this classification, and
 by nothing else. राजन् shows all three: राजानम् (strong), राजभिः (middle),
 राज्ञा (weak). Every table below is shaded by grade, so that the reader can see
 at a glance where a stem changes and where it does not.
 
 The definition looks arbitrary, and in one respect it is. No sound explains
 why the accusative singular should be strong and the accusative plural weak;
-that list must simply be learned. The other two classes, by contrast, are
+that list must be learned. The other two classes, by contrast, are
 defined by the shape of the ending, and that is no accident. @sutra[1.4.17]
 calls the stem before a middle ending a पद, a word, and so it behaves as if
 it stood at the end of a word. To know the middle stem, therefore, we must know
@@ -84,7 +84,7 @@ according to the following rules.
 
 The eight rules look like a great many, but they are less than they seem.
 Rules 1 and 2 apply to every stem that ends in a stop. Rules 3 to 6 say
-only what a particular consonant becomes before rule 2 takes over, and rules 7
+only what a particular consonant becomes before rule 2 applies, and rules 7
 and 8 deal with स् and र्, which are not stops. The table puts the outcome in
 one place.
 
@@ -100,14 +100,14 @@ one place.
 | स् after इ, उ | ः | र् | ः or ष् | हविः हविर्भिः हविःषु |
 | र् | ः | र् | र् | गीः गीर्भिः गीर्षु |
 
-Two refinements, which the tables below ignore. At the end of a sentence the
+Two refinements, which the tables below do not show. At the end of a sentence the
 voiced stop is allowed as well (वाग्, मरुद्); the tables give only the
 unvoiced. And before -सु a ट् may take a त्: विट्सु or विट्त्सु (§ 94 d).
 
 ### Stems with one form
 
-Most consonant stems have only one form, and for them the rules above are the
-whole story.
+Most consonant stems have only one form, and for them the rules above give
+every form.
 
 ```paradigm
 stem: मरुत्
@@ -169,7 +169,7 @@ In Kāle: @ref[87]–@ref[97]; the general rules are at @ref[91], the palatals a
 
 ## Stems in स् and र्
 
-These too have one form, and rules 7 and 8 do the work. Two facts must be
+These too have one form, and rules 7 and 8 give it. Two facts must be
 added.
 
 - A masculine or feminine in -अस् lengthens its अ in the nominative singular
@@ -354,7 +354,7 @@ In Kāle: @ref[115] on -मत्, -वत् and महत्; @ref[116] on the
 ## Stems with three forms
 
 Here the strong, middle and weak stems all differ, and the grades of the first
-section are seen at full strength.
+section are seen in full.
 
 ### Nouns in -अन्
 

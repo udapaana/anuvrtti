@@ -1,5 +1,5 @@
 ---
-title: "The verb: the machinery"
+title: "The verb: the general rules"
 part: Verbs
 order: 510
 kale: 378-387
@@ -10,7 +10,7 @@ A Sanskrit verb is a root with a termination, and often with something
 between them. The termination carries the person, the number and the pada;
 what lies between, if anything, depends on the class of the root and on the
 tense or mood. The chapters that follow take the classes and the tenses one at
-a time. This chapter sets up what they all assume: what a root is, the ten
+a time. This chapter sets out what they all assume: what a root is, the ten
 tenses and moods, the three voices, person and number, the two padas, the
 division of the tenses into special and general, the ten classes, and finally
 the terminations themselves, with two roots conjugated in full.
@@ -50,7 +50,7 @@ rows:
 
 The boundary between the two kinds is not quite the boundary between the
 classes. Nearly every root of the tenth class is formed with the causal affix,
-and so is really derivative; and a few roots of the other classes take an
+and so is derivative; and a few roots of the other classes take an
 affix of their own before the terminations, गुप् "protect" making गोपायति
 (@sutra[3.1.28]), कम् "love" making कामयते (@sutra[3.1.30]), and so on. Kāle counts all these as derivative.
 
@@ -88,7 +88,7 @@ classical language. विधिलिङ् and आशीर्लिङ् are
 whose forms differ; for that reason they are counted as two.
 
 The table gives the uses only in outline. When each tense is used, and how
-the three pasts differ in practice, is the business of the chapters on syntax.
+the three pasts differ in practice, is the subject of the chapters on syntax.
 Here is one root through all ten:
 
 ```verbforms
@@ -255,7 +255,7 @@ and of आशीर्लिङ् (@sutra[3.4.116]) are आर्धधात�
 affix is added, taken from its beginning (@sutra[1.4.13]). Before a
 termination, it is the form the verb takes there: भव in भवति.
 
-The definition of सार्वधातुक looks like a technicality, but it decides the
+The definition of सार्वधातुक looks like a technicality, but it determines the
 shape of every verb.
 
 **Definition.** The *विकरण* is the affix that a root takes, in the active,
@@ -284,10 +284,10 @@ take the special tenses class by class, and the general tenses together, for
 all roots at once. A root of the fourth class and a root of the first, which
 differ in every special tense, form their futures in the same way.
 
-**The augment इ.** One effect of the division is worth seeing now. An
+**The augment इ.** One effect of the division is needed now. An
 आर्धधातुक affix that begins with a consonant other than य् takes the augment
 इ before it (@sutra[7.2.35]); a सार्वधातुक one never does. That is the इ of
-भविष्यति and भविता, which the special tenses lack. Which roots refuse it is
+भविष्यति and भविता, which the special tenses lack. Which roots do not take it is
 the subject of the chapter on the general tenses and the augment इ.
 
 Kāle's account is simpler than पाणिनि's, and the reader should know where

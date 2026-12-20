@@ -12,7 +12,7 @@ conditional. This chapter says when each is used. The grammar's plan is the
 same as for the tenses. One सूत्र names a list of senses and gives them to
 the potential (@sutra[3.3.161]); the next gives the same list to the
 imperative (@sutra[3.3.162]); and a series of rules after them adds the
-particular clauses, particles and verbs that call for one mood or allow
+particular clauses, particles and verbs that require one mood or allow
 another. The list of senses is short and must be learned exactly, since
 nearly everything else in the chapter refers back to it. The particular
 rules are many, and most of them may be read once and consulted later.
@@ -107,7 +107,7 @@ please you". The question is the commonest of these.
 
 दशरथ greets the being that has risen from his sacrificial fire, sent by
 प्रजापति. The verse has two imperatives, and they show two of
-the persons at their usual work: अस्तु, of the प्रथम, wishes him well, and
+the persons in their usual uses: अस्तु, of the प्रथम, wishes him well, and
 करवाणि, of the उत्तम, asks what he wants.
 
 ### The passive imperative

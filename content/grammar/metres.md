@@ -9,7 +9,7 @@ summary: The metres a reader of the texts will meet — the श्लोक, the
 The chapter on the elements of prosody supplies everything this chapter uses:
 the light and heavy syllable, the eight गणs of three syllables, the division
 of metres into वृत्तs, counted by syllables, and जातिs, counted by मात्राs,
-the three kinds of वृत्त, and the यति. Here we apply that machinery to particular
+the three kinds of वृत्त, and the यति. Here we apply those terms to particular
 metres. The catalogue of the handbooks runs to hundreds of names, most of them
 written for the handbook and met nowhere else; we take only the metres a
 reader of the epics, the कथा literature and the court poems will meet, give
@@ -27,8 +27,8 @@ The chapter on the elements of prosody defined the heavy syllable (गुरु,
 marked –) and the light (लघु, ⏑), and the rule that the last syllable of a
 quarter counts as heavy or light as the metre requires, whatever its length
 (@ref[977]). One consequence of the definition is worth repeating, since most
-errors of scansion come from it. The rule looks only at what follows the
-vowel. A conjunct at the start of a syllable does nothing to that syllable; it
+errors of scansion come from it. The rule concerns only what follows the
+vowel. A conjunct at the start of a syllable does not make that syllable heavy; it
 makes the syllable *before* it heavy. In अस्त्युत्तरस्यां the first अ is heavy
 because स्त्य follows it, and the त्त of the third syllable is light because a
 single र follows. The line is read continuously, so a conjunct at the
@@ -142,7 +142,7 @@ common ones are these.
 | प्रमिताक्षरा | 12 | स ज स स | ⏑⏑– ⏑–⏑ ⏑⏑– ⏑⏑– | 5.7 |
 | स्रग्विणी | 12 | र र र र | –⏑– –⏑– –⏑– –⏑– | 6.6 |
 
-The table is less to learn than it looks, because the metres come in pairs
+The table is less to learn than it appears, because the metres come in pairs
 that differ in a single syllable. The इन्द्रवज्रा and the उपेन्द्रवज्रा differ
 only in the first, heavy in the one and light in the other; so do the
 इन्द्रवंशा and the वंशस्थ, which Kāle also calls वंशस्थविल. Each of the last
@@ -377,8 +377,8 @@ general name गाथा.
 ## Metres counted by मात्राs
 
 A जाति fixes the number of मात्राs in a quarter, a light syllable counting
-one and a heavy two, and leaves the syllables free to make it up as
-they will. Two families are common.
+one and a heavy two, and leaves free how the syllables make it
+up. Two families are common.
 
 ### The आर्या
 

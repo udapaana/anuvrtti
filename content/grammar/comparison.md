@@ -12,7 +12,7 @@ which follow only adjectives of quality. Nearly everything in this chapter
 follows from one fact already met in the chapter on consonant stems: a suffix
 beginning with a consonant makes the stem before it a पद, and a suffix beginning
 with a vowel makes it भ. तर begins with a consonant, ईयस् with a vowel; and so
-the two pairs treat the same word in two different ways. We set out the
+the same word takes two different forms before the two pairs. We set out the
 suffixes and what they mean first, then each pair in turn, and the irregular
 comparatives last.
 
@@ -129,7 +129,7 @@ These begin with a vowel, so the stem before them is भ (@sutra[1.4.18]), and a
 consonant after it (@sutra[6.4.155]). लघु → लघ् + ईयस् → लघीयस्, लघिष्ठ; महत् →
 मह् + ईयस् → महीयस्, महिष्ठ.
 
-Two further rules prepare the stem.
+Two further rules change the stem.
 
 - A light ऋ in a stem that begins with a consonant becomes र
   (@sutra[6.4.161]): कृश "thin" → क्रशीयस्, पृथु "broad" → प्रथीयस्.

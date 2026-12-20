@@ -11,8 +11,8 @@ visarga; before another word they become, according to what follows, a
 sibilant, ओ, र्, or nothing at all. No sandhi is met more often: every
 nominative singular in -अः, -इः or -उः, every genitive in -अः, every verb in
 -तः or -थः passes through these rules. The rules look many, but they turn on
-two questions only. Where did the visarga come from, स् or र्? And what vowel
-stands before it? We set up the two sources first, then take the sound that
+two questions only: whether the visarga came from स् or from र्, and what vowel
+stands before it. We set up the two sources first, then take the sound that
 follows: an unvoiced consonant, where the source does not matter, and a vowel or
 voiced consonant, where it does. The pronouns सः and एषः have a rule of their
 own, and the chapter closes with the rarer changes before क् and प्.
@@ -39,7 +39,7 @@ Thus रामस् → रामः "राम"; पितर् → पित
 भ्रातुः कन्यका "a brother's daughter".
 
 At a pause, then, the two sources cannot be told apart: रामः and पितः end in
-the same sound. They part company before a vowel or a voiced consonant, and
+the same sound. They are treated differently before a vowel or a voiced consonant, and
 there the reader must know which stood at the end. The words in र् are few,
 and can be listed: पुनर् "again", प्रातर् "early", अन्तर् "within", स्वर्
 "heaven", the vocative singular of nouns in ऋ (पितर्, मातर्, धातर्), the
@@ -114,7 +114,7 @@ allows both; the texts generally drop the य्.
 The gap left by the dropped य् is not closed: राम इति does not go on to
 become रामेति. The reason is the one given in the chapter on vowel sandhi for
 हर एहि: the loss of य् is taught in the last three quarters of the eighth
-book, whose rules do not exist in the eyes of the vowel sandhi rules of the
+book, whose rules count as not having applied for the vowel sandhi rules of the
 sixth (@sutra[8.2.1]).
 
 None of this touches a र्. प्रातर् + अत्र → प्रातरत्र "here in the

@@ -3,7 +3,7 @@ title: The second class
 part: Verbs
 order: 535
 kale: 417-442
-summary: The अदादि class, whose terminations are added to the root itself — the sandhi this sets going, and the irregular roots अद्, अस्, इ, ब्रू, शास्, हन् and their like.
+summary: The अदादि class, whose terminations are added to the root itself — the sandhi that follows from it, and the irregular roots अद्, अस्, इ, ब्रू, शास्, हन् and their like.
 ---
 
 In the first group a vowel stands between root and termination, and the
@@ -15,12 +15,12 @@ of the chapter. The root itself, not a class sign, takes the strong and weak
 forms; and every final consonant of a root meets every initial consonant of a
 termination, so the rules of sandhi work in nearly every form.
 
-We take the machinery first: the two grades of the base, and the sandhi at the
+We take the general rules first: the two grades of the base, and the sandhi at the
 join. Then the regular roots, those in vowels before those in consonants.
 Then the irregular roots, which in this class are many and common: अस् "be",
 ब्रू "speak", हन् "kill", इ "go", विद् "know".
 
-## The machinery
+## The general rules
 
 ### Strong and weak
 
@@ -31,7 +31,7 @@ third singular of the imperative, and the first person of the imperative in
 both padas. Before a strong termination the root's vowel takes गुण
 (@sutra[7.3.84]): इ + ति → एति. Before a weak one it does not.
 
-In the first group this division did no work, because the root was never
+In the first group this division had no effect, because the root was never
 next to a termination. Here it does: एति but इतः, द्वेष्टि but द्विष्टः.
 
 ### The terminations
@@ -164,7 +164,7 @@ In Kāle: @ref[420] on roots in आ; @ref[421] on वी, नु and जाग�
 
 ## Roots in consonants
 
-The table of द्विष् "hate" shows every rule of the machinery at once: गुण in
+The table of द्विष् "hate" shows every rule of the first section at once: गुण in
 the strong cells, rule 4 in द्वेक्षि, rule 5 in द्वेष्टि and द्विष्ठः, and
 the third plural -अन्ति added to the bare weak root.
 
@@ -235,7 +235,7 @@ In Kāle: @ref[421], the second half.
 
 ## The irregular roots
 
-Most of what follows is the machinery above with one rule more. The reader
+Most of what follows applies the rules above, with one rule more. The reader
 should take अस्, ब्रू, हन्, इ and विद् first: they are among the commonest
 verbs in the language. The rest may be learned as they are met.
 
@@ -322,7 +322,7 @@ comes below.
 
 ### हन् "kill"
 
-हन् has three weak bases, and the termination decides among them.
+हन् has three weak bases, and the termination determines which is used.
 
 - Before a weak termination in a consonant other than a nasal or a semivowel,
   the न् is dropped (@sutra[6.4.37]): हतः, हथ, हत.

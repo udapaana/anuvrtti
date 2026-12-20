@@ -33,8 +33,7 @@ again, or in a high degree"; पच् "cook" gives पापच्यते, �
 > रामायण [5.11.15](/reader/text/ramayana?part=5.11&section=5.11.15).
 > हनुमान् is thinking of सीता.
 
-The definition excludes three kinds of root, and each exclusion is worth
-seeing.
+The definition excludes three kinds of root.
 
 - A root that begins with a vowel: अस्, इ, ईक्ष् have no frequentative. A
   वार्त्तिक on the rule admits four nevertheless, अट् "wander", ऋ "go", अश्
@@ -181,7 +180,7 @@ as the next section shows.
 
 **नी.** वञ्च्, स्रंस्, ध्वंस्, भ्रंस्, कस्, पत्, पद् and स्कन्द् take नी
 (नीक्) after the अभ्यास (@sutra[7.4.84]): पनीपत्यते, पनीपद्यते. The nasal
-of the others goes by the rule of the previous section: वनीवच्यते,
+of the others is dropped by the rule of the previous section: वनीवच्यते,
 सनीस्रस्यते, चनीस्कद्यते.
 
 **री.** A root with a penultimate ऋ, whether its own or brought in by

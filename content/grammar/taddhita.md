@@ -566,8 +566,8 @@ stems:
 Kāle adds that none of these suffixes is added to a कर्मधारय compound (न
 कर्मधारयान्मत्वर्थीयः). The maxim in full adds a condition,
 बहुव्रीहिश्चेत्तदर्थप्रतिपत्तिकरः, "if a बहुव्रीहि conveys the sense": the
-possessive suffix is refused because a बहुव्रीहि already says what it would
-say.
+possessive suffix is not added, because a बहुव्रीहि already conveys its
+sense.
 
 In Kāle: @ref[341] on अ, आट, आल, आलु, इत, इन्, इक, इन, इल, उर, ऊल and ग्मिन्;
 @ref[343] on य, युस्, र, ल, व, वल, विन् and श.

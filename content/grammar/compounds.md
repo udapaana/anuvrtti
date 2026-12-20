@@ -120,8 +120,8 @@ stems:
 - विद्वस्: विद्वद्भिः, and so विद्वज्जन "a learned man" (Kāle's example).
 - भगवत्: भगवद्भिः, and so भगवद्गीता.
 
-The rule holds before a vowel as well, and here the compound parts company
-with the declension. Before the vowel endings वाच् stays वाच्: वाचा. But as a
+The rule holds before a vowel as well, and here the compound differs
+from the declension. Before the vowel endings वाच् stays वाच्: वाचा. But as a
 first member it is a पद before a vowel as much as before a consonant: वाच् +
 ईश gives वागीश "lord of speech", not वाचीश. In the same way राजन् + इन्द्र
 gives राजेन्द्र.

@@ -16,8 +16,8 @@ reader who learns the four model stems राम, रमा, हरि and ग�
 the chapter follows from them.
 
 The stems in अ come first, because they are the most numerous nouns in the
-language, and then the stems in आ. The stems in इ and उ need one piece of
-machinery, the class called घि, and we set it up when we reach them. सखि
+language, and then the stems in आ. The stems in इ and उ need one further
+term, the class called घि, and we define it when we reach them. सखि
 "friend" and पति "master", which stand outside that class, come after, and
 the patronymics, whose plural is made from another stem, close the chapter.
 
@@ -44,7 +44,7 @@ The rest is the meeting of vowels.
 - In the nominative plural and the accusative plural the two vowels make one
   long आ (@sutra[6.1.102]): रामाः. The accusative plural of a masculine then
   ends in न् (@sutra[6.1.103]): रामान्. In the accusative singular the stem's
-  अ absorbs the ending's (@sutra[6.1.107]): रामम्.
+  अ and the ending's make one अ (@sutra[6.1.107]): रामम्.
 - The genitive plural takes न् before -आम्, and the stem's vowel is lengthened
   before it (@sutra[7.1.54], @sutra[6.4.3]): रामाणाम्.
 - The vocative singular loses its ending (@sutra[6.1.69]): राम.
@@ -165,7 +165,7 @@ forms shown below.
 - The vowel takes गुण in the vocative singular (@sutra[7.3.108]), in the
   nominative plural (@sutra[7.3.109]), and before an ending marked with ङ्
   (@sutra[7.3.111]): हरे, हरयः, हरये. In the ablative and genitive singular the
-  गुण vowel absorbs the अ of the ending (@sutra[6.1.110]): हरेः, गुरोः.
+  गुण vowel stands for itself and the अ of the ending (@sutra[6.1.110]): हरेः, गुरोः.
 - The instrumental singular ending is -ना after a घि that is not feminine
   (@sutra[7.3.120]): हरिणा, गुरुणा.
 - The locative singular ending is -औ, and the stem's vowel becomes अ before it

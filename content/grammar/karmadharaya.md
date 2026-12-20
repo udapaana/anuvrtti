@@ -159,9 +159,9 @@ mountains", जरन्नैयायिकः "an old logician", पूर्
 grammarians", चरमराजः "the last king". By a वार्त्तिक, अपर before अर्ध becomes पश्च:
 पश्चार्धः "the hinder part".
 
-When two of these words are compounded with each other, the second सूत्र wins,
+When two of these words are compounded with each other, the second सूत्र applies,
 because of two rules in conflict the later prevails (@sutra[1.4.2]). So वीर
-comes first and एक second: वीरैकः. एकवीरः, which good authors use, is defended
+comes first and एक second: वीरैकः. एकवीरः, which good authors use, is accounted for
 by the बहुलम् of @sutra[2.1.57].
 
 In Kāle: @ref[222] (a)–(h) and @ref[225] (b), (d).
@@ -216,7 +216,7 @@ and the changes depend on the word that follows.
 | का, optionally | पुरुष | @sutra[6.3.106] | कापुरुषः or कुपुरुषः |
 | कव, optionally | उष्ण | @sutra[6.3.107] | कवोष्णम्, कोष्णम्, कदुष्णम् "lukewarm" |
 
-The last row gives three forms because three rules reach उष्ण: कव by
+The last row gives three forms because three rules apply to उष्ण: कव by
 @sutra[6.3.107], का in the sense "a little" by @sutra[6.3.105], and कत्
 before a vowel by @sutra[6.3.101]. The rules are for the तत्पुरुष only: in the
 बहुव्रीहि कूष्ट्रः "having bad camels" the कु stays.

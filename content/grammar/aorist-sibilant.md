@@ -11,8 +11,8 @@ describe, add the endings to the root directly, to the root with अ, or to a
 reduplicated base. The remaining four, which most roots take, all put a
 sibilant between the root and the ending. They differ in what stands next to
 that sibilant: nothing, the augment इ, the augment इ with a further स् before
-it, or a following अ. So one affix and a handful of rules about it do most of
-the work, and we set these out first. Then the four forms are taken one at a
+it, or a following अ. So one affix and a few rules about it account for most of
+the forms, and we set these out first. Then the four forms are taken one at a
 time, each with the roots that take it and the changes in the root's vowel.
 The irregular roots come last.
 
@@ -58,7 +58,7 @@ The स् appears as ष् after any vowel but अ and आ, after र्, and 
 
 ### Which form a root takes
 
-The choice is made in this order, and the first rule that applies decides.
+The choice is made in this order, and the first rule that applies determines the form.
 
 1. A root that takes the first, second or third form takes it, as the
    chapters on those forms say.
@@ -134,7 +134,7 @@ The final consonant of the root meets the स् by the rules of consonant
 sandhi, as the chapter on consonant sandhi gives them: च् and ज् become क्
 (अपाक्षीत्, अयौक्षीत्), श्, ष् and ह् become क् before स् (अद्राक्षीत्,
 अधाक्षीत्), and द् and ध् become त् (अभैत्सीत्, अरौत्सीत्). In the dual and
-plural of the second and third persons the स् falls out between two
+plural of the second and third persons the स् is lost between two
 consonants, so the ending meets the root itself: अपाक्ताम्, अरौद्धाम्,
 अदाग्धाम्.
 
@@ -156,7 +156,7 @@ rows:
 The reader should check the dual column against the rule for the loss of स्.
 वह् gives अवोढाम्, by the same sandhi as the participle ऊढ. वस् gives
 अवात्ताम्: its स् becomes त् before the स् of the affix (@sutra[7.4.49]),
-which then falls out.
+which is then lost.
 
 सृज् and दृश् insert अ after the ऋ before a consonant, as the chapter on
 the futures explains (@sutra[6.1.58]), and कृष्, मृश्, स्पृश् and तृप्, दृप् may do so
@@ -184,8 +184,8 @@ Here there is no वृद्धि. A root ending in इ, ई, उ or ऊ takes
 any आर्धधातुक affix: नी → अनेष्ट, च्यु → अच्योष्ट. Every other root keeps its
 vowel. The grammar gives the reason: before the आत्मनेपद endings the स् is
 कित् after a root ending in a consonant whose vowel is इ, उ, ऋ or ऌ
-(@sutra[1.2.11]), and after a root ending in ऋ (@sutra[1.2.12]), and a कित्
-affix forbids गुण (@sutra[1.1.5]). A root with the vowel अ has nothing to
+(@sutra[1.2.11]), and after a root ending in ऋ (@sutra[1.2.12]), and before a कित्
+affix गुण is forbidden (@sutra[1.1.5]). A root with the vowel अ has nothing to
 strengthen: पच् → अपक्त.
 
 ```conjugation
@@ -228,7 +228,7 @@ sibilant, and न् again before ध्: अमन्ध्वम्.
 
 ### Which roots take it
 
-All अनिट् roots not claimed by another form, and the वेट् roots in their
+All अनिट् roots that take no other form, and the वेट् roots in their
 अनिट् forms. Besides these, a few roots that are otherwise सेट् take the
 fourth form in the आत्मनेपद only:
 
@@ -315,7 +315,7 @@ The vowel takes गुण, as before any आर्धधातुक affix begin
 
 ### Which roots take it
 
-Every root not claimed by an earlier rule; in effect, every सेट् root, and
+Every root to which no earlier rule applies; in effect, every सेट् root, and
 the वेट् roots in their सेट् forms: गुह्, अगूहीत् beside अघुक्षत्; गाह्,
 अगाहिष्ट beside अगाढ. Four roots that are अनिट् or वेट् elsewhere take इ before
 the aorist's स्, and so the fifth form: स्तु, सु and धू in the परस्मैपद

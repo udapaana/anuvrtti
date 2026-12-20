@@ -10,8 +10,8 @@ The pronouns of the last chapter have endings of their own in a few cases:
 तस्मै beside रामाय, तेषाम् beside रामाणाम्. These endings are not peculiar to
 the pronouns. They belong to the whole list of सर्वनाम, some thirty-five
 words headed by सर्व "all", and every word on it takes them. This chapter has
-two halves. The first sets out that declension and its list: who is on it, who is on it only in certain
-senses, and who loses it in a compound. The second takes the words that are
+two halves. The first sets out that declension and its list: which words are on it, which are on it only in certain
+senses, and which lose it in a compound. The second takes the words that are
 made from pronouns — "someone", "so much", "each other", "my", "there" —
 which are mostly declined as ordinary nouns, or not declined at all.
 

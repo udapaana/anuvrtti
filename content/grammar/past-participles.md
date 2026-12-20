@@ -13,7 +13,7 @@ is what the affix does to the root. Four questions must be asked of every
 root, and they are the four sections that follow: whether the root's vowel
 changes, whether the root changes in some other way before a weak affix,
 whether the augment इ comes between root and affix, and whether the affix
-itself appears as न. The answers rest on machinery already set up: the
+itself appears as न. The answers rest on rules already given: the
 weak (कित्) affix, सम्प्रसारण and the lost nasal from the chapters on the
 perfect and the benedictive, and the classes सेट्, अनिट् and वेट् from the
 chapter on the general tenses. What is new is a set of rules that hold for
@@ -102,7 +102,7 @@ In Kāle: @ref[681].
 
 ## सम्प्रसारण and the lost nasal
 
-Two rules from the chapters on the perfect and the benedictive act before any
+Two rules from the chapters on the perfect and the benedictive apply before any
 कित् affix, and so before this one.
 
 **सम्प्रसारण.** The roots of the two lists, वच्, स्वप् and यज् with its group
@@ -185,7 +185,7 @@ exceptions of its own in both directions, and these are what this section is
 for. The reader should take the classification of the chapter on the general
 tenses as the starting point and apply the following rules on top of it.
 
-### Where a सेट् root refuses इ
+### Where a सेट् root does not take इ
 
 1. **Roots ending in उ, ऊ, ऋ, ॠ, and श्रि.** Before a कित् affix the root
    श्रि and the roots that end in one of these vowels take no इ
@@ -225,7 +225,7 @@ stems:
 
 ### Where a root takes इ
 
-Every सेट् root not caught by those four rules takes इ: शङ्क् → शङ्कित, प्रथ्
+Every सेट् root to which none of those four rules applies takes इ: शङ्क् → शङ्कित, प्रथ्
 → प्रथित, कम्प् → कम्पित, मुष् → मुषित. जागृ and दरिद्रा take it, the
 first with गुण, the second losing its आ before इ as it does elsewhere:
 जागरित, दरिद्रित. शी takes इ and, as we saw, गुण: शयित.
@@ -237,7 +237,7 @@ syllable. What it loses before the इ is fixed by rules already met:
   निष्ठा (@sutra[6.4.52]): कथ् → कथित, बुध् causal बोधि → बोधित;
 - a desiderative loses its final अ (@sutra[6.4.48]): चिकीर्ष → चिकीर्षित;
 - an आत्मनेपद frequentative loses its य after a consonant (@sutra[6.4.49]):
-  बोबुध्य → बोबुधित; after a vowel only the अ goes, बोभूय → बोभूयित.
+  बोबुध्य → बोबुधित; after a vowel only the अ is dropped, बोभूय → बोभूयित.
 
 Two अनिट् roots take इ in this participle and in the gerund in त्वा
 (@sutra[7.2.52]): वस् "dwell" → उषित, क्षुध् "be hungry" → क्षुधित.
@@ -294,11 +294,11 @@ stems:
 > Gentle, self-controlled and calm, and firm in his devotion to राम. —
 > रामायण [2.95.23](/reader/text/ramayana?part=2.95&section=2.95.23)
 
-A few roots take or refuse इ by the sense. हृष् takes it optionally when it is
+A few roots take इ or not according to the sense. हृष् takes it optionally when it is
 said of the hair standing on end or means "be astonished" (@sutra[7.2.29]):
 हृष्टानि or हृषितानि लोमानि. अञ्च् takes it in the sense "honour"
 (@sutra[7.2.53]): अञ्चित, but otherwise it has none (for the form, see the
-last section). धृष् and शस् refuse it in the
+last section). धृष् and शस् take none in the
 sense "bold, rude" (@sutra[7.2.19]): धृष्ट "impudent", विशस्त "ill-mannered";
 but धर्षित "overpowered".
 
@@ -441,7 +441,7 @@ The reader may pass over this section on a first reading.
 
 - दु and गु "sound indistinctly" take न and lengthen their vowel, दून, गून,
   by a वार्त्तिक on @sutra[8.2.44]; @ref[691].
-- अञ्च् "go", where it refuses इ, takes न except in an ablative sense
+- अञ्च् "go", where it takes no इ, takes न except in an ablative sense
   (@sutra[8.2.48]): the commentators' example is समक्नौ शकुनेः पादौ "the
   bird's feet drawn together". Kāle prints अक्त, and समक्त in the same
   example; @ref[687].
@@ -451,4 +451,4 @@ The reader may pass over this section on a first reading.
 - स्फूर्ज् "thunder" has स्फूर्ण; @ref[692].
 - तृष्, स्वर्, फल्, भिद्, मूर्च्छ्, स्फुर्च्छ्, क्ष्विद् and others take इ
   optionally when the participle is impersonal or inceptive, and न where they
-  refuse it: क्ष्विण्ण; @ref[686].
+  do not take it: क्ष्विण्ण; @ref[686].

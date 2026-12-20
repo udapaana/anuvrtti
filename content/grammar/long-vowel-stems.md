@@ -12,7 +12,7 @@ ending as it is: ई, ऊ, ऋ, or a diphthong. Something must happen to it, and
 whole chapter is an account of what. For ई and ऊ two questions settle nearly
 every form: whether the stem is a नदी, and whether its vowel becomes a
 semivowel or takes one after it. We answer them first, and then decline the
-stems in ई and ऊ. The ऋ-stems need a third piece of machinery, the grades of
+stems in ई and ऊ. The ऋ-stems need a third idea, the grades of
 the vowel itself; the diphthongs need almost nothing new.
 
 ## Two questions about a stem in ई or ऊ
@@ -62,7 +62,7 @@ The second way belongs to nouns that are bare roots (धी "thought", श्र
 "splendour", भी "fear", भू "earth"), and to भ्रू "brow", which @sutra[6.4.77]
 names. Everything else takes the first.
 
-Three smaller facts complete the machinery.
+Three smaller facts complete the account.
 
 - The nominative singular ending स् stays: धीः, वधूः, लक्ष्मीः. It is dropped
   only after the feminine suffix ई (@sutra[6.1.68]), which is why नदी, देवी
@@ -181,8 +181,8 @@ In Kāle: @ref[77] on the root nouns, @ref[79] on स्त्री.
 
 ## Compounds of root nouns
 
-When a root noun in ई or ऊ ends a compound, the second rule gives way to the
-first: the vowel becomes य् or व् (@sutra[6.4.82], @sutra[6.4.83]).
+When a root noun in ई or ऊ ends a compound, the first rule applies in place of the
+second: the vowel becomes य् or व् (@sutra[6.4.82], @sutra[6.4.83]).
 ग्रामणी "village-headman" has ग्रामण्यौ, not ग्रामणियौ. Three conditions
 limit this.
 
@@ -313,11 +313,11 @@ kinship terms.
 
 ### क्रोष्टु
 
-क्रोष्टु "jackal" is a stem in उ that borrows the forms of the agent noun
+क्रोष्टु "jackal" is a stem in उ that takes the forms of the agent noun
 क्रोष्टृ: in the strong cases always (@sutra[7.1.95]), and before the other
 vowel endings optionally (@sutra[7.1.97]). The genitive plural is
 क्रोष्टूनाम् alone: a वार्त्तिक gives the न् of -नाम् precedence over the
-borrowing. The vocative singular is the उ-stem's, क्रोष्टो. Every alternative
+substitution. The vocative singular is the उ-stem's, क्रोष्टो. Every alternative
 in the table is one of these two stems, and the reader should name which.
 
 ```paradigm

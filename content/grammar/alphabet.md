@@ -163,10 +163,10 @@ families: the अ-sounds, the इ-sounds, the उ-sounds, the ऋ-sounds and the
 ऌ-sounds. The commentators add that ऋ and ऌ count as सवर्ण of each other,
 though their places differ.
 
-The definition earns its place at once. The first rule of vowel sandhi
+The definition is used at once. The first rule of vowel sandhi
 (@sutra[6.1.101]) says that a simple vowel and a following सवर्ण vowel
 make the long vowel: दैत्य + अरिः → दैत्यारिः, श्री + ईशः → श्रीशः. The
-rule does not need to list the pairs; सवर्ण does that.
+rule does not list the pairs; the definition of सवर्ण supplies them.
 
 ### How the grammar names a set of sounds
 
@@ -259,7 +259,7 @@ strong cases are defined in the chapter on declension.)
 One caution. The *grades of the vowel* defined here are not the *grades of
 the stem* (strong, middle, weak) of the chapter on declension. Those are
 classes of case endings; these are steps of a single vowel. The two meet
-only in that a strong ending often calls for गुण or वृद्धि.
+only in that a strong ending is often accompanied by गुण or वृद्धि.
 
 ## Writing it down
 
@@ -375,7 +375,7 @@ needed for classical prose.
   (अनुदात्त), or *falling* (स्वरित), the last a mixture of the two
   (@sutra[1.2.29]–@sutra[1.2.31]). Vedic texts mark the low with a line
   below and the falling with a stroke above, and leave the raised unmarked.
-  Classical Sanskrit ignores the accent. With length, nasality and accent
+  Classical texts do not mark the accent. With length, nasality and accent
   together, an अ has eighteen varieties; @ref[3].
 - **ळ and ळ्ह**, which Vedic texts write for ड and ढ between vowels: ईळे for
   ईडे; @ref[4].

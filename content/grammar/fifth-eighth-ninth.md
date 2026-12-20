@@ -12,7 +12,7 @@ classes, the second, third, fifth, seventh, eighth and ninth, make up the
 *second group*, and in them the base does change, according to the ending
 that follows. Kāle calls these "changeable bases".
 
-The change is governed by one piece of machinery, and we set it up first: the
+The change rests on one distinction, which we give first: the
 division of the endings into strong and weak. It serves the whole group. We
 then apply it to the three classes in which it is seen most plainly, the
 fifth, eighth and ninth, where a sign added to the root takes one form before a
@@ -78,7 +78,7 @@ before its last consonant, take गुण (@sutra[7.3.84]): सुनु + त�
 Before a weak termination they do not: सुनुतः.
 
 The list looks arbitrary, but here the grammar gives the reason, and the
-reason makes it easy to hold. The endings that replace a लकार are of two
+reason makes it easy to learn. The endings that replace a लकार are of two
 kinds. The three singulars तिप्, सिप्, मिप् carry the marker प्; every other
 ending of the special tenses lacks it, and @sutra[1.2.4] makes an ending
 without प् behave as ङित्. Before a ङित् ending गुण is forbidden
@@ -198,7 +198,7 @@ rows:
 > रामायण [2.24.3](/reader/text/ramayana?part=2.24&section=2.24.3)
 
 The imperfect takes the augment as in the first group; अश् makes आश्नुत, as
-the chapter on the verb's machinery explains for roots beginning with a vowel.
+the chapter on the verb's general rules explains for roots beginning with a vowel.
 
 In Kāle: @ref[406] on नु and उ, @ref[407] on the weak उ, @ref[409] for the
 paradigms of सु, साध्, अश् and तन्.

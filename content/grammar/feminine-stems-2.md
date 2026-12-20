@@ -32,7 +32,7 @@ allowed where the chapter on stems in अ, आ, इ and उ allows them.
 
 An adjective in उ that names a quality may take ई (@sutra[4.1.44]): मृद्वी
 or मृदुः "soft", पट्वी or पटुः "clever". The उ becomes व् before it, by the
-rule for vowels before a vowel. A वार्त्तिक on the rule refuses ई when a
+rule for vowels before a vowel. A वार्त्तिक on the rule forbids ई when a
 conjunct consonant stands before the उ, and to खरु: so पाण्डुः "pale", never
 पाण्ड्वी. A noun in उ is not a quality, and takes nothing: आखुः "a female
 mouse".
@@ -148,7 +148,7 @@ stems:
 > विश्वामित्र's fair story. —
 > रामायण [1.44.3](/reader/text/ramayana?part=1.44&section=1.44.3)
 
-A वार्त्तिक on the rule refuses both the ई and the र् when the -वन् follows a
+A वार्त्तिक on the rule forbids both the ई and the र् when the -वन् follows a
 root that ends in a voiced consonant. Kāle gives अवावा "a thief" and
 राजयुध्वा "who fights kings", from युध्.
 
@@ -208,7 +208,7 @@ A compound whose last member is a स्वाङ्ग, standing subordinate to
 compound as a whole, takes आ or ई (@sutra[4.1.54]), provided no conjunct
 consonant stands before its final vowel: सुकेशा or सुकेशी "with fine hair",
 चन्द्रमुखा or चन्द्रमुखी "moon-faced", सुस्तना or सुस्तनी. With a conjunct
-before the vowel the rule fails, and the compound has आ alone: सुगुल्फा "with
+before the vowel the rule does not apply, and the compound has आ alone: सुगुल्फा "with
 fine ankles". A building has no limbs, and so सुमुखा शाला "a hall with a fine
 front" has आ alone.
 
@@ -278,11 +278,11 @@ army of three divisions".
 
 A तद्धित suffix added to a द्विगु is often dropped (@sutra[4.1.88]):
 पञ्चाश्व "bought for five horses", पञ्चभिः अश्वैः क्रीत, has lost the suffix
-that means "bought with". Such a द्विगु refuses ई when its last member is not a measure, and also for
+that means "bought with". Such a द्विगु does not take ई when its last member is not a measure, and also for
 the measures विस्त, आचित and कम्बल्य (@sutra[4.1.22]): पञ्चाश्वा,
 द्विविस्ता स्थाली "a pot that cooks two विस्तs", द्व्याचिता, द्विकम्बल्या.
 Another measure takes ई: द्विकाण्डी रज्जुः "a rope two काण्डs long". But
-काण्ड refuses it when a field is meant (@sutra[4.1.23]): द्विकाण्डा
+काण्ड does not take it when a field is meant (@sutra[4.1.23]): द्विकाण्डा
 क्षेत्रभक्तिः "a plot two काण्डs long". And पुरुष as a measure may take
 either (@sutra[4.1.24]): द्विपुरुषा or द्विपुरुषी परिखा "a ditch two men
 deep".

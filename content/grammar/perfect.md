@@ -7,7 +7,7 @@ summary: The perfect (लिट्) — which roots reduplicate and which take t
 ---
 
 The perfect, लिट्, is the tense of the past not witnessed by the speaker
-(@sutra[3.2.115]); what that means in use is the business of the chapter on
+(@sutra[3.2.115]); what that means in use is the subject of the chapter on
 the uses of the tenses. Here we are concerned with its form. Most roots make it by
 reduplication and one set of endings, peculiar to this tense; the rest make it
 with an auxiliary. We first sort the roots between the two, then recall the
@@ -182,7 +182,7 @@ the perfect the matter is simpler, because of one rule.
 
 @sutra[7.2.13] names eight roots that take no इ in the perfect: कृ, सृ, भृ,
 वृ, स्तु, द्रु, स्रु, श्रु. By the grammar's reading it is a restriction:
-these eight and no others refuse it. Every other root takes इ before these
+these eight and no others lack it. Every other root takes इ before these
 seven endings, अनिट् roots included. पच् is अनिट् (पक्ता), and still makes
 पेचिव, पेचिम, पेचिषे.
 
@@ -197,9 +197,9 @@ The second singular थ has a rule of its own.
    निनयिथ, ददाथ or ददिथ, पपक्थ or पेचिथ.
 4. An अनिट् root of any other shape takes इ: मुमोचिथ, चिच्छेदिथ.
 
-The reason for rules 2 and 3 is the grammar's own, and it is worth knowing.
+The reason for rules 2 and 3 is the grammar's own.
 @sutra[7.2.61] and @sutra[7.2.62] forbid इ before थ for a root that ends in a
-vowel, or has अ, and refuses इ in the periphrastic future. @sutra[7.2.63]
+vowel, or has अ, and does not take इ in the periphrastic future. @sutra[7.2.63]
 then says that in भारद्वाज's opinion the prohibition holds only for roots in
 ऋ; and the grammar records both opinions, so for the others it is optional.
 

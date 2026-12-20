@@ -10,7 +10,7 @@ The benedictive (आशीर्लिङ्) is the last of the general tenses,
 one of the simplest. It is लिङ्, the same लकार as the potential, used for a blessing or a
 wish (@sutra[3.3.173]): भूयात् "may he be", जीयात् "may he conquer". What
 sets it apart from the potential is that its endings are आर्धधातुक
-(@sutra[3.4.116]), as the chapter on the verb's machinery has said. So
+(@sutra[3.4.116]), as the chapter on the verb's general rules has said. So
 there is no class sign, and the endings are added to the root itself: a verb
 of the fourth class and a verb of the ninth make their benedictives alike.
 
@@ -46,7 +46,7 @@ chapter on classes 5, 8 and 9. Only three cells need a word.
 
 - In the third and second persons singular of the परस्मैपद the word would end
   in a cluster, यास्त् and यास्स्; a word may end in only one consonant, and
-  the स् goes (@sutra[8.2.29], @sutra[8.2.23]): यात्, याः.
+  the स् is dropped (@sutra[8.2.29], @sutra[8.2.23]): यात्, याः.
 - In the आत्मनेपद the य् of सीय् is lost before a consonant other than य्
   (@sutra[6.1.66]), and the स् becomes ष् after ई (@sutra[8.3.59]), turning
   the following त् or थ् into ट् or ठ् (@sutra[8.4.41]): सीय् + स्त → सीष्ट.
@@ -103,7 +103,7 @@ gloss: gather
 > रामायण [1.20.8](/reader/text/ramayana?part=1.20&section=1.20.8)
 
 The root is left alone, but not unchanged, because a weak affix that begins
-with य् has rules of its own. They are also the rules that act before the passive
+with य् has rules of its own. They are also the rules that apply before the passive
 affix य, and the chapter on the passive, which comes next, will use them
 again; the base of the passive and the base of the परस्मैपद benedictive are
 nearly always the same (क्रियते, क्रियात्; उच्यते,
@@ -156,7 +156,7 @@ In Kāle: @ref[580] on the weak endings and the absence of इ; @ref[581] and
 
 ### सम्प्रसारण, and the nasal
 
-Two more rules that act before a weak affix apply here, since यासुट् is
+Two more rules that apply before a weak affix apply here, since यासुट् is
 कित्.
 
 **सम्प्रसारण.** The roots that take सम्प्रसारण before a कित् affix, which the
@@ -200,7 +200,7 @@ list of nineteen roots that drop it (अञ्च्, रञ्ज्, सञ्
 
 ### A final आ becomes ए
 
-Here the benedictive parts company with the passive. दा, धा, मा, स्था, गा,
+Here the benedictive and the passive differ. दा, धा, मा, स्था, गा,
 पा "drink", हा "abandon" and सो change their final vowel to ए before a कित्
 लिङ् (@sutra[6.4.67]). दा and धा here include every root the grammar counts as
 one of them (the घु roots, @sutra[1.1.20]), such as दो "cut" and धे "suck";

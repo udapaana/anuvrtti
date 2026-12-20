@@ -215,7 +215,7 @@ In Kāle: @ref[284], with @ref[192] and @ref[196] for the द्वन्द्�
 
 After सु and अति in the sense of praise, and after किम् in the sense of
 blame, no समासान्त is added (@sutra[5.4.69], @sutra[5.4.70]). The suffixes
-that this withholds are mostly those of the chapter on changes at the end of a
+so excluded are mostly those of the chapter on changes at the end of a
 तत्पुरुष, such as the अ of राजन् and गो.
 
 - सुराजा "a good king", अतिराजा "a supreme king", अतिगौः "an excellent

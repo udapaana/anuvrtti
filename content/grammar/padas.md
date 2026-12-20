@@ -6,13 +6,13 @@ kale: 661-664
 summary: Why a root takes परस्मैपद or आत्मनेपद — the meaning of the choice, the causal, the exchange of action — and the roots that change pada with a preposition or a sense.
 ---
 
-The chapter on the verb's machinery gave the rule that decides the pada of a
+The chapter on the verb's general rules gave the rule that determines the pada of a
 plain root, and it is short. A root marked in the धातुपाठ with ङ् or with an
 unaccented vowel takes the आत्मनेपद (@sutra[1.3.12]); one marked with ञ् or
 with a circumflexed vowel takes either (@sutra[1.3.72]); every other takes
 the परस्मैपद (@sutra[1.3.78]). This chapter is about everything that rule
 leaves open: what the choice means when a root may take either pada, how the
-causal chooses, and the long list of roots whose pada is changed by a preposition
+causal's pada is fixed, and the long list of roots whose pada is changed by a preposition
 or by a particular sense.
 
 That list is long because पाणिनि made it long. The सूत्रs from
@@ -73,7 +73,7 @@ The causal ends in णिच्, and @sutra[1.3.74] puts it under the rule of th
 last section: the आत्मनेपद when the fruit goes to the agent, the परस्मैपद
 otherwise. कारयति is "he has something done" for another; कारयते, "he has
 something done for himself". The chapter on the causal gave this rule; here
-are its exceptions. They pull in two directions.
+are its exceptions. They are of two kinds.
 
 **Towards the आत्मनेपद.** When the object of the simple verb becomes the
 agent of the causal, the causal takes the आत्मनेपद (@sutra[1.3.67]).

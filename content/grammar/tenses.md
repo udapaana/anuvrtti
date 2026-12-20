@@ -17,7 +17,7 @@ verb of remembering. The first step is short and must be learned well; the
 second is a list, and most of it may be read once and consulted later.
 
 Three of the six tenses, लङ्, लिट् and लुट्, are defined by a distinction the
-English tenses do not make, and we set it up first.
+English tenses do not make, and we define it first.
 
 ## Time in the grammar
 
@@ -37,8 +37,8 @@ chapter on the verb gave in outline, can be stated in full.
 | लृट् | second future | the future, in general | @sutra[3.3.13] |
 | लुट् | first future | the future, अनद्यतन | @sutra[3.3.15] |
 
-The table has a pattern, and it is worth seeing. In each half the general
-tense comes first and the narrower ones are carved out of it: लुङ् covers the
+The table has a pattern. In each half the general
+tense comes first and the narrower ones are taken out of it: लुङ् covers the
 whole past, लङ् takes from it what is not of today, and लिट् takes from that
 what the speaker did not see. In the future, लृट् covers the whole of it and
 लुट् takes what is not of today. So the aorist stands to the imperfect as the
@@ -98,7 +98,7 @@ In Kāle: @ref[918], @ref[919], and @ref[936] on the near future.
 
 ## The present with particles
 
-A handful of particles, and two kinds of sentence, let the present stand for
+A few particles, and two kinds of sentence, let the present stand for
 another tense. The first is by far the most common.
 
 **स्म.** A present followed by स्म is a past (@sutra[3.2.118]). It is the
@@ -180,8 +180,8 @@ one passage, with no difference of meaning.
 > रामायण [1.1.27–28](/reader/text/ramayana?part=1.1&section=1.1.27)
 
 नारद tells the story to वाल्मीकि of events long past and unseen by either:
-the perfect जगाम is exactly right. But the imperfect न्यवसन्, of the same
-time, in the verse before, is just as natural.
+the perfect जगाम is the tense the rule gives. But the imperfect न्यवसन्, of the same
+time, in the verse before, is equally natural.
 
 ### The imperfect
 
@@ -222,8 +222,8 @@ rained today". Kāle compares the English perfect, "it has rained".
 The aorist is also required where the imperfect would otherwise be used, if
 the action is continuous or close in time (@sutra[3.3.135]): यावज्जीवम् अन्नम्
 अदात् "he gave food as long as he lived"; येयं पौर्णमासी अतिक्रान्ता तस्याम्
-अग्नीन् आधित सोमेन अयष्ट "on the full-moon day just past he laid the fires
-and offered the सोम". Here *close* means that no other day of the same kind
+अग्नीन् आधित सोमेन अयष्ट
+"on the full-moon day just past he laid the fires and offered the सोम". Here *close* means that no other day of the same kind
 lies between: no full-moon day between this one and today.
 
 In Kāle: @ref[925], @ref[926] and @ref[927] on the imperfect; @ref[929] on the
@@ -272,8 +272,8 @@ the aorist's above.
 
 - When the action is continuous or close in time (@sutra[3.3.135]):
   यावज्जीवम् अन्नं दास्यति "he will give food as long as he lives", not
-  दाता; येयम् अमावास्या आगामिनी तस्याम् अग्नीन् आधास्यते "on the coming
-  new-moon day he will lay the fires", not आधाता.
+  दाता; येयम् अमावास्या आगामिनी तस्याम् अग्नीन् आधास्यते
+  "on the coming new-moon day he will lay the fires", not आधाता.
 - When a limit is set and the time meant lies on the near side of it, marked
   by अवर (@sutra[3.3.136]): यो ऽयम् अध्वा गन्तव्य आ पाटलिपुत्रात् तस्य यद्
   अवरं कौशाम्ब्याः तत्र सक्तून् पास्यामः "on the part of the road to
