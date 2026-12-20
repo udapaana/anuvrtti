@@ -24,6 +24,12 @@
 # A case is fixed when every `want` form comes back and none of the wrong
 # ones (in `got`, not in `want`) does.
 #
+# A tiṅanta case gives `dhatu` (exactly as deriveTinantas takes it, sanadi
+# and prefixes included), `lakara`, and `prayoga` and `pada` where they
+# matter, in vidyut's own names (Lat, Karmani, Parasmaipada); its cells are
+# person.number (3.s … 1.p). A final द् beside त् is one form and is shown
+# once, as त्.
+#
 # `reported` is the upstream issue's or pull request's URL once there is one.
 # `upstream` says where the fix stands: fixed on upstream main after our pin
 # (bump VIDYUT_REV to get it), or proposed from our fork.
@@ -1899,17 +1905,37 @@ issues:
 
 - id: vrasc
   kind: wrong
-  title: व्रश्च् keeps its श् before a consonant, and its क्त्वा is not always सेट्
+  title: व्रश्च् keeps its श् before a consonant, takes no संप्रसारण before a कित् or ङित् affix, and its क्त्वा is not always सेट्
   rule: "8.2.29 स्कोः संयोगाद्योरन्ते च drops the स् (श् is 8.4.40's, asiddha), then 8.2.36 व्रश्चभ्रस्ज… makes च् ष्: व्रष्टुम्; 7.2.55 जॄव्रश्च्योः क्त्वि: व्रश्चित्वा only; the क्त is वृक्ण (6.1.16 ग्रहिज्या… संप्रसारण, 8.2.45 ओदितश्च)"
   note: >
     व्रश्क्तुम्, व्रश्क्त्वा and व्रश्क्न are malformed in themselves; the
-    क्त also misses its संप्रसारण.
+    क्त also misses its संप्रसारण. The tiṅantas show both faults: व्रश्चति
+    and व्रश्च्यते for वृश्चति (श, ङिद्वत् by 1.2.4) and वृश्च्यते (यक्, कित्),
+    Kāle §§ 398, 594, where the engine does make the संप्रसारण of प्रच्छ्,
+    भ्रस्ज्, व्यच्, व्यध् before श; and वव्रश्क्थ for वव्रष्ठ (§ 508).
   kale: 776
   workaround:
     - content/grammar/gerund-am.md (व्रष्टुम् typed)
     - content/grammar/gerunds.md (व्रश्चित्वा typed)
+    - content/grammar/first-group.md (वृश्चति typed, from 398)
+    - content/grammar/perfect.md (वव्रष्ठ typed, from 508)
+    - content/grammar/passive.md (वृश्च्य- in prose only)
   reported: null
   cases:
+    - dhatu: { aupadeshika: 'o~vraScU~', gana: Tudadi, sanadi: [], prefixes: [] }
+      lakara: Lat
+      cells:
+        3.s: { got: [व्रश्चति], want: [वृश्चति] }
+        3.p: { got: [व्रश्चन्ति], want: [वृश्चन्ति] }
+    - dhatu: { aupadeshika: 'o~vraScU~', gana: Tudadi, sanadi: [], prefixes: [] }
+      lakara: Lat
+      prayoga: Karmani
+      cells:
+        3.s: { got: [व्रश्च्यते], want: [वृश्च्यते] }
+    - dhatu: { aupadeshika: 'o~vraScU~', gana: Tudadi, sanadi: [], prefixes: [] }
+      lakara: Lit
+      cells:
+        2.s: { got: [वव्रश्चिथ, वव्रश्क्थ], want: [वव्रश्चिथ, वव्रष्ठ] }
     - input: { krdanta: { dhatu: { aupadeshika: 'o~vraScU~', gana: Tudadi, sanadi: [], prefixes: [] }, krt: tumun } }
       gender: m
       cells:
@@ -2044,3 +2070,589 @@ issues:
       gender: m
       cells:
         N.s: { got: [अञ्चितः, अचितः, अन्ङ्क्नः, अन्ङ्क्तः, अङ्क्नः, अङ्क्तः], want: [अञ्चितः, अक्नः, अक्तः] }
+
+- id: pracch-samprasarana
+  kind: wrong
+  title: प्रच्छ् takes no संप्रसारण before सन् and यक्
+  rule: "1.2.8 रुदविदमुषग्रहिस्वपिप्रच्छः संश्च makes सन् कित् after प्रच्छ्, इट् and all; 6.1.16 ग्रहिज्या… ङिति च then gives the संप्रसारण before it and before the कित् यक्: पिपृच्छिषति, पृच्छ्यते"
+  note: >
+    The engine does it before श (पृच्छति), and for ग्रह् before सन्
+    (जिघृक्षति), but not here.
+  kale: 618
+  workaround:
+    - content/grammar/desiderative.md (पिपृच्छिषति typed, from 618)
+  reported: null
+  cases:
+    - dhatu: { aupadeshika: 'praCa~', gana: Tudadi, sanadi: [san], prefixes: [] }
+      lakara: Lat
+      pada: Parasmaipada
+      cells:
+        3.s: { got: [पिप्रच्छिषति], want: [पिपृच्छिषति] }
+    - dhatu: { aupadeshika: 'praCa~', gana: Tudadi, sanadi: [], prefixes: [] }
+      lakara: Lat
+      prayoga: Karmani
+      cells:
+        3.s: { got: [प्रच्छ्यते], want: [पृच्छ्यते] }
+
+- id: curadi-optional-nic
+  kind: wrong
+  title: चिन्त् (चुरादि) also conjugates without णिच्
+  rule: 3.1.25 सत्यापपाश…चुरादिभ्यो णिच् makes णिच् obligatory after the चुरादि; the gaṇasūtra आधृषाद्वा makes it optional only for the roots from युज् to धृष्, and चिति स्मृत्याम् is not among them
+  note: >
+    चिन्तति, चिन्तन्ति, चिन्तामि beside चिन्तयति; चुर् and युज् come out
+    right. Kāle does not count चिन्त् among the roots of both the first and
+    the tenth class (§ 402).
+  kale: 402
+  workaround:
+    - content/grammar/first-group.md (the row dropped from the tenth-class table; चिन्तयति in prose)
+  reported: null
+  cases:
+    - dhatu: { aupadeshika: 'citi~', gana: Curadi, sanadi: [], prefixes: [] }
+      lakara: Lat
+      pada: Parasmaipada
+      cells:
+        3.s: { got: [चिन्तति, चिन्तयति], want: [चिन्तयति] }
+
+- id: radh-it
+  kind: wrong
+  title: रध् keeps its nasal before इट् outside लिट्, and is not वेट्
+  rule: 7.1.61 रधिजभोरचि adds the nasal before a vowel; 7.1.62 नेट्यलिटि रधेः denies it before इट् except in लिट्; 7.2.45 रधादिभ्यश्च makes इट् optional
+  kale: 487
+  workaround:
+    - content/grammar/futures.md (रधितास्मि, रद्धास्मि; रधिष्यामि, रत्स्यामि typed, from 487)
+  reported: null
+  cases:
+    - dhatu: { aupadeshika: 'raDa~', gana: Divadi, sanadi: [], prefixes: [] }
+      lakara: Lut
+      cells:
+        3.s: { got: [रन्धिता], want: [रधिता, रद्धा] }
+    - dhatu: { aupadeshika: 'raDa~', gana: Divadi, sanadi: [], prefixes: [] }
+      lakara: Lrt
+      cells:
+        3.s: { got: [रन्धिष्यति], want: [रधिष्यति, रत्स्यति] }
+
+- id: srantha-lit-kit
+  kind: wrong
+  title: श्रन्थ्, ग्रन्थ्, दम्भ् drop their nasal in the लिट् dual and plural but not in the singular
+  rule: the वार्त्तिक श्रन्थिग्रन्थिदम्भिस्वञ्जीनामिति वक्तव्यम् on 1.2.6 इन्धिभवतिभ्यां च makes लिट् optionally कित् after these roots; 1.2.6 covers the पित् endings too (बभूव), so the singular may drop the nasal (6.4.24) and take ए (6.4.120)
+  note: >
+    Kāle § 509: श्रेथ/शश्रन्थ, श्रेथिथ/शश्रन्थिथ, ग्रेथ/जग्रन्थ, देभ/ददम्भ.
+    This turns on reading the वार्त्तिक as extending 1.2.6, not 1.2.5 (non-पित्
+    endings only), which is how the engine reads it. Kāle and the Kāśikā's
+    बभूव support the first; it is less certain than the entries around it.
+  kale: 509
+  workaround:
+    - content/grammar/perfect-2.md (the श्रन्थ् conjugation and the ग्रन्थ्, दम्भ् rows typed, from 509)
+  reported: null
+  cases:
+    - dhatu: { aupadeshika: 'SranTa~', gana: Kryadi, sanadi: [], prefixes: [] }
+      lakara: Lit
+      cells:
+        3.s: { got: [शश्रन्थ], want: [श्रेथ, शश्रन्थ] }
+        2.s: { got: [शश्रन्थिथ], want: [श्रेथिथ, शश्रन्थिथ] }
+    - dhatu: { aupadeshika: 'granTa~', gana: Kryadi, sanadi: [], prefixes: [] }
+      lakara: Lit
+      cells:
+        3.s: { got: [जग्रन्थ], want: [ग्रेथ, जग्रन्थ] }
+    - dhatu: { aupadeshika: 'danBu~', gana: Svadi, sanadi: [], prefixes: [] }
+      lakara: Lit
+      cells:
+        3.s: { got: [ददम्भ], want: [देभ, ददम्भ] }
+
+- id: cin-passive-option
+  kind: wrong
+  title: the passive and impersonal लुङ् of दीप्, जन्, बुध् keep the active's -इष्ट beside चिण्
+  rule: 3.1.66 चिण् भावकर्मणोः makes चिण् obligatory in the passive and impersonal; the option of 3.1.61 दीपजनबुधपूरितायिप्यायिभ्योऽन्यतरस्याम् is for the active (3.1.60 चिण् ते पदः, कर्तरि)
+  note: >
+    अबोधि only, Kāle § 598. Other roots come out right (अकारि).
+  kale: 598
+  workaround:
+    - content/grammar/passive.md (the बुध् table typed, from 598)
+  reported: null
+  cases:
+    - dhatu: { aupadeshika: 'buDa~', gana: Bhvadi, sanadi: [], prefixes: [] }
+      lakara: Lun
+      prayoga: Karmani
+      cells:
+        3.s: { got: [अबोधि, अबोधिष्ट], want: [अबोधि] }
+    - dhatu: { aupadeshika: 'dIpI~\', gana: Divadi, sanadi: [], prefixes: [] }
+      lakara: Lun
+      prayoga: Karmani
+      cells:
+        3.s: { got: [अदीपि, अदीपिष्ट], want: [अदीपि] }
+    - dhatu: { aupadeshika: 'janI~\', gana: Divadi, sanadi: [], prefixes: [] }
+      lakara: Lun
+      prayoga: Bhave
+      cells:
+        3.s: { got: [अजनि, अजनिष्ट], want: [अजनि] }
+
+- id: cang-ang-passive
+  kind: wrong
+  title: the passive लुङ् of श्रि, ख्या, वच्, अस् takes the active's चङ् or अङ्
+  rule: "3.1.48 णिश्रिद्रुस्रुभ्यः कर्तरि चङ् and 3.1.52 अस्यतिवक्तिख्यातिभ्योऽङ् (कर्तरि continuing) are for the active; the passive keeps सिच्, with 6.4.62's optional चिण्वदिट् after a vowel: अश्रायिषि/अश्रयिषि, अख्यासि/अख्यायिषि, अवक्षि, आसिषि"
+  note: >
+    Only the cells outside चिण् go wrong: the 3.s is अश्रायि, अख्यायि,
+    अवाचि, as it should be, but the 1.s is the active's अशिश्रिये, अख्ये,
+    अवोचे, आस्थे. Kāle § 597 b gives अश्रायिषि, अख्यासि.
+  kale: 597
+  workaround:
+    - content/grammar/passive.md (not tabled)
+  reported: null
+  cases:
+    - dhatu: { aupadeshika: 'SriY', gana: Bhvadi, sanadi: [], prefixes: [] }
+      lakara: Lun
+      prayoga: Karmani
+      cells:
+        1.s: { got: [अशिश्रिये], want: [अश्रायिषि, अश्रयिषि] }
+    - dhatu: { aupadeshika: 'KyA\', gana: Adadi, sanadi: [], prefixes: [] }
+      lakara: Lun
+      prayoga: Karmani
+      cells:
+        1.s: { got: [अख्ये], want: [अख्यासि, अख्यायिषि] }
+    - dhatu: { aupadeshika: 'va\ca~', gana: Adadi, sanadi: [], prefixes: [] }
+      lakara: Lun
+      prayoga: Karmani
+      cells:
+        1.s: { got: [अवोचे], want: [अवक्षि] }
+    - dhatu: { aupadeshika: 'asu~', gana: Divadi, sanadi: [], prefixes: [] }
+      lakara: Lun
+      prayoga: Karmani
+      cells:
+        1.s: { got: [आस्थे], want: [आसिषि] }
+
+- id: han-ashirlin-passive
+  kind: wrong
+  title: the passive आशीर्लिङ् of हन् has वधिषीय but not घानिषीय
+  rule: 6.4.62 स्यसिच्सीयुट्तासिषु भावकर्मणोरुपदेशेऽज्झनग्रहदृशां वा चिण्वदिट् च names हन्, and the चिण्वद्भाव stands beside the वध of 2.4.42 हनो वध लिङि
+  note: >
+    Kāle § 596 b: घानिषीय, वधिषीय. The engine has the चिण्वदिट् of हन्
+    elsewhere (घानिष्यते, अघानि) and for vowel roots in this लकार (चायिषीय).
+    Less certain than the entries around it: it turns on 2.4.42 not
+    pre-empting 6.4.62.
+  kale: 596
+  workaround:
+    - content/grammar/passive.md (not tabled; घानिषीय in prose)
+  reported: null
+  cases:
+    - dhatu: { aupadeshika: 'ha\na~', gana: Adadi, sanadi: [], prefixes: [] }
+      lakara: AshirLin
+      prayoga: Karmani
+      cells:
+        1.s: { got: [वधिषीय], want: [घानिषीय, वधिषीय] }
+
+- id: aja-vi-yak
+  kind: wrong
+  title: अज् keeps itself beside वी before यक्
+  rule: 2.4.56 अजेर्व्यघञपोः substitutes वी before an ārdhadhātuka affix; the वार्त्तिक वलादावार्धधातुके वेष्यते makes it optional only before one beginning with a वल्, and यक् begins with य
+  note: >
+    वीयते only (Kāle § 593 e). The लुट् अजिता/वेता/वायिता, before a वलादि
+    affix, is right.
+  kale: 593
+  workaround:
+    - content/grammar/passive.md (not tabled; वीयते in prose)
+  reported: null
+  cases:
+    - dhatu: { aupadeshika: 'aja~', gana: Bhvadi, sanadi: [], prefixes: [] }
+      lakara: Lat
+      prayoga: Karmani
+      cells:
+        3.s: { got: [अज्यते, वीयते], want: [वीयते] }
+
+- id: ve-nic-yuk
+  kind: wrong
+  title: the causal of वे takes प् instead of य्
+  rule: "7.3.37 शाच्छासाह्वाव्यावेपां युक् — वे, become वा by 6.1.45, takes युक्, not the पुक् of 7.3.36: वाययति"
+  kale: 606
+  workaround:
+    - content/grammar/causal.md (वाययति typed, one row of the य् table, from 606)
+  reported: null
+  cases:
+    - dhatu: { aupadeshika: 've\Y', gana: Bhvadi, sanadi: [Ric], prefixes: [] }
+      lakara: Lat
+      pada: Parasmaipada
+      cells:
+        3.s: { got: [वापयति], want: [वाययति] }
+
+- id: daridra-nic
+  kind: wrong
+  title: the causal of दरिद्रा keeps its आ and takes पुक्
+  rule: "the वार्त्तिक दरिद्रातेरार्धधातुके लोपो वक्तव्यः (on 6.4.114) drops the आ before any ārdhadhātuka affix, णिच् included: दरिद्रयति"
+  kale: 609
+  workaround:
+    - content/grammar/causal.md (दरिद्रयति typed, from 609)
+  reported: null
+  cases:
+    - dhatu: { aupadeshika: 'daridrA', gana: Adadi, sanadi: [Ric], prefixes: [] }
+      lakara: Lat
+      pada: Parasmaipada
+      cells:
+        3.s: { got: [दरिद्रापयति], want: [दरिद्रयति] }
+
+- id: aya-nic-optional
+  kind: wrong
+  title: before णिच्, and for विच्छ् before यक्, the आय or ईयङ् of 3.1.28–29 is not optional
+  rule: 3.1.31 आयादय आर्धधातुके वा — णिच् and यक् are ārdhadhātuka, so the causal and passive are made with and without आय (ईयङ् for ऋत्)
+  note: >
+    The engine gives one form for each, never the same one: गोपाययति,
+    धूपाययति, पनाययति, ऋत्'s अर्तयति (with), but विच्छयति, विच्छ्यते, अविच्छि
+    (without). Kāle § 608 gives both causals, § 594 and § 597 d both
+    passives. पण् (पणाययति/पाणयति) and the passive of गुप् (गुप्यते/गोपाय्यते)
+    come out right. A report of पन् giving पानयति alone came from the
+    aupadeshika pana~ for pana~\.
+  kale: 608
+  workaround:
+    - content/grammar/causal.md (the गुप्, धूप्, विच्छ्, ऋत् rows typed, from 608)
+    - content/grammar/passive.md (विच्छ्'s passive not tabled)
+  reported: null
+  cases:
+    - dhatu: { aupadeshika: 'gupU~', gana: Bhvadi, sanadi: [Ric], prefixes: [] }
+      lakara: Lat
+      pada: Parasmaipada
+      cells:
+        3.s: { got: [गोपाययति], want: [गोपाययति, गोपयति] }
+    - dhatu: { aupadeshika: 'DUpa~', gana: Bhvadi, sanadi: [Ric], prefixes: [] }
+      lakara: Lat
+      pada: Parasmaipada
+      cells:
+        3.s: { got: [धूपाययति], want: [धूपाययति, धूपयति] }
+    - dhatu: { aupadeshika: 'pana~\', gana: Bhvadi, sanadi: [Ric], prefixes: [] }
+      lakara: Lat
+      pada: Parasmaipada
+      cells:
+        3.s: { got: [पनाययति], want: [पनाययति, पानयति] }
+    - dhatu: { aupadeshika: 'ftI~', gana: Bhvadi, sanadi: [Ric], prefixes: [] }
+      lakara: Lat
+      pada: Parasmaipada
+      cells:
+        3.s: { got: [अर्तयति], want: [अर्तयति, ऋतीययति] }
+    - dhatu: { aupadeshika: 'vicCa~', gana: Tudadi, sanadi: [Ric], prefixes: [] }
+      lakara: Lat
+      pada: Parasmaipada
+      cells:
+        3.s: { got: [विच्छयति], want: [विच्छयति, विच्छाययति] }
+    - dhatu: { aupadeshika: 'vicCa~', gana: Tudadi, sanadi: [], prefixes: [] }
+      lakara: Lat
+      prayoga: Karmani
+      cells:
+        3.s: { got: [विच्छ्यते], want: [विच्छ्यते, विच्छाय्यते] }
+    - dhatu: { aupadeshika: 'vicCa~', gana: Tudadi, sanadi: [], prefixes: [] }
+      lakara: Lun
+      prayoga: Karmani
+      cells:
+        3.s: { got: [अविच्छि], want: [अविच्छि, अविच्छायि] }
+
+- id: dhu-pri-nuk
+  kind: wrong
+  title: the causals of धू and प्री have the regular forms beside the नुक् ones
+  rule: "the वार्त्तिक धूञ्प्रीञोर्नुग्वक्तव्यः (on 7.3.37) gives नुक्: धूनयति, प्रीणयति"
+  note: >
+    Kāle § 610 and the Siddhānta-kaumudī give the नुक् forms alone; the
+    engine adds धावयति, प्राययति. Doubtful: if the वार्त्तिक is read as an
+    option, the engine is right.
+  kale: 610
+  workaround:
+    - content/grammar/causal.md (only: keeps the नुक् forms)
+  reported: null
+  cases:
+    - dhatu: { aupadeshika: 'DUY', gana: Svadi, sanadi: [Ric], prefixes: [] }
+      lakara: Lat
+      pada: Parasmaipada
+      cells:
+        3.s: { got: [धूनयति, धावयति], want: [धूनयति] }
+    - dhatu: { aupadeshika: 'prI\Y', gana: Kryadi, sanadi: [Ric], prefixes: [] }
+      lakara: Lat
+      pada: Parasmaipada
+      cells:
+        3.s: { got: [प्रीणयति, प्राययति], want: [प्रीणयति] }
+
+- id: urnu-cang
+  kind: wrong
+  title: the causal aorist of ऊर्णु turns its reduplicated उ into इ
+  rule: "7.4.80 ओः पुयण्ज्यपरे needs a labial, a semivowel or ज् followed by अ after the abhyāsa; नु is followed by न्, so the उ stays and 7.4.94 दीर्घो लघोः lengthens it: और्णूनवत्"
+  kale: 556
+  workaround:
+    - content/grammar/aorist-third.md (the row typed, from 556)
+  reported: null
+  cases:
+    - dhatu: { aupadeshika: 'UrRuY', gana: Adadi, sanadi: [Ric], prefixes: [] }
+      lakara: Lun
+      pada: Parasmaipada
+      cells:
+        3.s: { got: [और्णीनवत्], want: [और्णूनवत्] }
+
+- id: pratha-cang
+  kind: wrong
+  title: the causal aorist of the first-class प्रथ् has इ in the abhyāsa, not अ
+  rule: 7.4.95 अत् स्मृदॄत्वरप्रथम्रदस्तॄस्पशाम् — अपप्रथत्
+  note: >
+    The tenth-class praTa~ comes out right (अपप्रथत्), so the rule seems to
+    be keyed to that one entry.
+  kale: 552
+  workaround:
+    - content/grammar/aorist-third.md (not shown; the table uses स्पश् and the others)
+  reported: null
+  cases:
+    - dhatu: { aupadeshika: 'praTa~\', gana: Bhvadi, sanadi: [Ric], prefixes: [] }
+      lakara: Lun
+      pada: Parasmaipada
+      cells:
+        3.s: { got: [अपिप्रथत्], want: [अपप्रथत्] }
+
+- id: kanadi-hrasva
+  kind: wrong
+  title: the optional unshortened चङ् of the काण्यादि is missing for ह्वे, हेठ्, रण् and the sixth-class लुप्
+  rule: the वार्त्तिक काण्यादीनां वेति वक्तव्यम् (on 7.4.3) makes the shortening of 7.4.1 णौ चङ्युपधाया ह्रस्वः optional for कण् and the rest
+  note: >
+    The engine applies it to कण्, भण्, श्रण्, the fourth-class लुप् and the
+    ninth-class हेठ्, but not to these. Kāle §§ 551, 553: अजूहवत्/अजुहावत्,
+    अजीहिठत्/अजिहेठत्, अरीरणत्/अरराणत्. लुट् (only अलूलुटत्) may belong
+    here too.
+  kale: 553
+  workaround:
+    - content/grammar/aorist-third.md (derived; अजुहावत् named in prose as the rarer form)
+  reported: null
+  cases:
+    - dhatu: { aupadeshika: 'hve\Y', gana: Bhvadi, sanadi: [Ric], prefixes: [] }
+      lakara: Lun
+      pada: Parasmaipada
+      cells:
+        3.s: { got: [अजूहवत्], want: [अजूहवत्, अजुहावत्] }
+    - dhatu: { aupadeshika: 'heWa~\', gana: Bhvadi, sanadi: [Ric], prefixes: [] }
+      lakara: Lun
+      pada: Parasmaipada
+      cells:
+        3.s: { got: [अजीहिठत्], want: [अजीहिठत्, अजिहेठत्] }
+    - dhatu: { aupadeshika: 'raRa~', gana: Bhvadi, sanadi: [Ric], prefixes: [] }
+      lakara: Lun
+      pada: Parasmaipada
+      cells:
+        3.s: { got: [अरीरणत्], want: [अरीरणत्, अरराणत्] }
+    - dhatu: { aupadeshika: 'lu\px~^', gana: Tudadi, sanadi: [Ric], prefixes: [] }
+      lakara: Lun
+      pada: Parasmaipada
+      cells:
+        3.s: { got: [अलूलुपत्], want: [अलूलुपत्, अलुलोपत्] }
+
+- id: anj-sic-it
+  kind: wrong
+  title: अञ्ज् has an अनिट् aorist beside the सेट् one
+  rule: 7.2.71 अञ्जेः सिचि — इट् is obligatory before सिच्, whatever the root's वेट् status elsewhere
+  note: >
+    आङ्क्षीत्, आङ्क्ताम्, आङ्क्षम् beside आञ्जीत्, आञ्जिष्टाम्, आञ्जिषम्.
+    Kāle §§ 565(3), 574 give the सेट् forms only (printing भञ्ज् there for अञ्ज्).
+  kale: 574
+  workaround:
+    - content/grammar/aorist-sibilant.md (typed)
+  reported: null
+  cases:
+    - dhatu: { aupadeshika: 'aYjU~', gana: Rudhadi, sanadi: [], prefixes: [] }
+      lakara: Lun
+      cells:
+        3.s: { got: [आञ्जीत्, आङ्क्षीत्], want: [आञ्जीत्] }
+        1.s: { got: [आञ्जिषम्, आङ्क्षम्], want: [आञ्जिषम्] }
+
+- id: nis-kus-vet
+  kind: wrong
+  title: कुष् after निर् is always सेट्
+  rule: 7.2.46 निरः कुषः makes इट् optional; without it the aorist takes क्स (3.1.45 शल इगुपधादनिटः क्सः)
+  kale: 563
+  workaround:
+    - content/grammar/aorist-sibilant.md (निरकुक्षत् in prose)
+  reported: null
+  cases:
+    - dhatu: { aupadeshika: 'kuza~', gana: Kryadi, sanadi: [], prefixes: [nis] }
+      lakara: Lut
+      cells:
+        3.s: { got: [निष्कोषिता], want: [निष्कोषिता, निष्कोष्टा] }
+    - dhatu: { aupadeshika: 'kuza~', gana: Kryadi, sanadi: [], prefixes: [nis] }
+      lakara: Lun
+      cells:
+        1.s: { got: [निरकोषिषम्], want: [निरकोषिषम्, निरकुक्षम्] }
+
+- id: sam-drs-atmanepada
+  kind: wrong
+  title: दृश् after सम् has no आत्मनेपद
+  rule: the वार्त्तिक दृशेश्चेति वक्तव्यम् on 1.3.29 समो गम्यृच्छि… adds दृश् to the intransitive roots that take आत्मनेपद after सम्
+  note: >
+    Asked for the आत्मनेपद, the engine gives nothing; for सम् + गम् it gives
+    संगच्छते, so 1.3.29 is there and the वार्त्तिक is not. Kāle § 567:
+    समदृक्षि.
+  kale: 567
+  workaround:
+    - content/grammar/aorist-sibilant.md (not shown)
+  reported: null
+  cases:
+    - dhatu: { aupadeshika: 'df\Si~r', gana: Bhvadi, sanadi: [], prefixes: [sam] }
+      lakara: Lun
+      pada: Atmanepada
+      cells:
+        1.s: { got: [], want: [समदृक्षि] }
+    - dhatu: { aupadeshika: 'df\Si~r', gana: Bhvadi, sanadi: [], prefixes: [sam] }
+      lakara: Lat
+      pada: Atmanepada
+      cells:
+        3.s: { got: [], want: [सम्पश्यते] }
+
+- id: karmavyatihara
+  kind: feature
+  title: no way to ask for the reciprocal आत्मनेपद of 1.3.14 (व्यतिहे, व्यतिस्ते)
+  rule: 1.3.14 कर्तरि कर्मव्यतिहारे gives आत्मनेपद where the action is reciprocal; with अस् after वि + अति, 7.4.52 ह एति makes the 1.s व्यतिहे
+  note: >
+    The condition is a sense the API cannot state, so वि + अति + अस् is
+    व्यत्यस्ति, right outside that sense, and asked for the आत्मनेपद gives
+    nothing. Kāle § 424 and its footnote (Bhaṭṭi 2.35): व्यतिहे स्वहे स्महे,
+    से साथे ध्वे, स्ते साते सते.
+  kale: 424
+  workaround:
+    - content/grammar/second-class.md (inline in prose, not tabled)
+  reported: null
+  cases:
+    - dhatu: { aupadeshika: 'asa~', gana: Adadi, sanadi: [], prefixes: [vi, ati] }
+      lakara: Lat
+      pada: Atmanepada
+      cells:
+        3.s: { got: [], want: [व्यतिस्ते] }
+        1.s: { got: [], want: [व्यतिहे] }
+
+- id: sphur-san-abhyasa
+  kind: wrong
+  title: the causal desiderative of स्फुर् with आ reduplicates with इ
+  rule: "1.1.59 द्विर्वचनेऽचि — the आ of 6.1.54 चिस्फुरोर्णौ, made before the vowel-initial णि, counts as the original उ for doubling; 7.4.80 ओः पुयण्ज्यपरे does not apply before स्: पुस्फारयिषति"
+  note: >
+    The other form, पुस्फोरयिषति, is right. Kāle § 621.
+  kale: 621
+  workaround:
+    - content/grammar/desiderative.md (पुस्फारयिषति typed inline in prose)
+  reported: null
+  cases:
+    - dhatu: { aupadeshika: 'sPura~', gana: Tudadi, sanadi: [Ric, san], prefixes: [] }
+      lakara: Lat
+      pada: Parasmaipada
+      cells:
+        3.s: { got: [पिस्फारयिषति, पुस्फोरयिषति], want: [पुस्फारयिषति, पुस्फोरयिषति] }
+
+- id: snu-san-it
+  kind: wrong
+  title: the परस्मैपद desiderative of स्नु takes no इट्
+  rule: 7.2.36 स्नुक्रमोरनात्मनेपदनिमित्ते gives इट् where no आत्मनेपद is in question, over the denial of 7.2.12 सनि ग्रहगुहोश्च to an उगन्त
+  note: >
+    The engine applies 7.2.36 to क्रम् before सन् (चिक्रमिषति beside the
+    आत्मनेपद चिक्रंसते) but not to स्नु. Kāle § 617(5) says स्नु takes इ in
+    the परस्मैपद, but prints no form; सुस्नविषति is the form that rule makes.
+  kale: 617
+  workaround:
+    - content/grammar/desiderative.md (not tabled)
+  reported: null
+  cases:
+    - dhatu: { aupadeshika: 'zRu', gana: Adadi, sanadi: [san], prefixes: [] }
+      lakara: Lat
+      pada: Parasmaipada
+      cells:
+        3.s: { got: [सुस्नूषति], want: [सुस्नविषति] }
+
+- id: causal-parasmaipada
+  kind: wrong
+  title: causals that 1.3.86 and 1.3.87 make परस्मैपदी also take the आत्मनेपद
+  rule: "1.3.86 बुधयुधनशजनेङ्प्रुद्रुस्रुभ्यो णेः and 1.3.87 निगरणचलनार्थेभ्यश्च give परस्मैपद after the causal, over 1.3.74 णिचश्च: बोधयति, चालयति, कम्पयति, आशयति, निगारयति"
+  note: >
+    Kāle § 661 d, § 663. The engine has 1.3.86 for the fourth-class बुध्, युध्,
+    नश्, जन्, द्रु (बोधयति alone), but not for the first-class बुध्, and
+    1.3.87 not at all. भुज् (भोजयति, the Kāśikā's example) is left out
+    here, since it means 'protect' as well as 'eat'. 1.3.88
+    अणावकर्मकाच्चित्तवत्कर्तृकात् gives शाययति, आसयति alone where the agent
+    of the plain root is sentient (गोपी कृष्णं शाययति, § 661 c), a condition
+    the API cannot state.
+  kale: 661
+  workaround:
+    - content/grammar/padas.md (the परस्मैपद forms typed)
+  reported: null
+  cases:
+    - dhatu: { aupadeshika: 'buDa~', gana: Bhvadi, sanadi: [Ric], prefixes: [] }
+      lakara: Lat
+      cells:
+        3.s: { got: [बोधयते, बोधयति], want: [बोधयति] }
+    - dhatu: { aupadeshika: 'cala~', gana: Bhvadi, sanadi: [Ric], prefixes: [] }
+      lakara: Lat
+      cells:
+        3.s: { got: [चालयते, चालयति], want: [चालयति] }
+    - dhatu: { aupadeshika: 'kapi~\', gana: Bhvadi, sanadi: [Ric], prefixes: [] }
+      lakara: Lat
+      cells:
+        3.s: { got: [कम्पयते, कम्पयति], want: [कम्पयति] }
+    - dhatu: { aupadeshika: 'aSa~', gana: Kryadi, sanadi: [Ric], prefixes: [] }
+      lakara: Lat
+      cells:
+        3.s: { got: [आशयते, आशयति], want: [आशयति] }
+    - dhatu: { aupadeshika: 'gF', gana: Tudadi, sanadi: [Ric], prefixes: [ni] }
+      lakara: Lat
+      cells:
+        3.s: { got: [निगालयते, निगारयते, निगालयति, निगारयति], want: [निगारयति, निगालयति] }
+
+- id: caya-yanluk-ki
+  kind: wrong
+  title: चाय् keeps itself in the यङ्लुक्, where it should become की
+  rule: 6.1.21 चायः की, which stands after the लुक् of यङ् by 1.1.62 प्रत्ययलोपे प्रत्ययलक्षणम्; it is no अङ्ग rule, so 1.1.63 न लुमताङ्गस्य does not block it
+  note: >
+    The engine makes the की in the यङ् (चेकीयते) but not in the यङ्लुक्
+    (चाचायीति, चाचाति). Kāle § 639 gives चेकेति (and चेकीयति, which looks
+    corrupt).
+  kale: 639
+  workaround:
+    - content/grammar/frequentative.md (left out of the tables; चेकेति in prose)
+  reported: null
+  cases:
+    - dhatu: { aupadeshika: 'cAyf~^', gana: Bhvadi, sanadi: [yaNluk], prefixes: [] }
+      lakara: Lat
+      cells:
+        3.s: { got: [चाचायीति, चाचाति], want: [चेकेति] }
+
+- id: namadhatu-general
+  kind: wrong
+  title: क्यच्, काम्यच् and क्यङ् derive nothing after an ordinary noun
+  rule: "3.1.8 सुप आत्मनः क्यच्, 3.1.9 काम्यच्च, 3.1.11 कर्तुः क्यङ् सलोपश्च, with 7.4.33 क्यचि च, 7.4.25 अकृत्सार्वधातुकयोर्दीर्घः: पुत्रीयति, कवीयति, गव्यति, पुत्रकाम्यति, कृष्णायते, यशायते/यशस्यते"
+  note: >
+    Only the special cases come out: नमस् + क्यच् (3.1.19, नमस्यति) and
+    शब्द + क्यङ् (3.1.17, शब्दायते). The general sense of each affix gives
+    [] for पुत्र, कवि, कर्तृ, गो, राजन्, वाच्, कृष्ण, यशस्. Kāle §§ 642, 648,
+    653.
+  kale: 642
+  workaround:
+    - content/grammar/denominatives.md (every क्यच्, काम्यच्, क्यङ् table typed)
+  reported: null
+  cases:
+    - dhatu: { pratipadika: { basic: putra }, sanadi: [kyac], prefixes: [] }
+      lakara: Lat
+      cells:
+        3.s: { got: [], want: [पुत्रीयति] }
+    - dhatu: { pratipadika: { basic: kavi }, sanadi: [kyac], prefixes: [] }
+      lakara: Lat
+      cells:
+        3.s: { got: [], want: [कवीयति] }
+    - dhatu: { pratipadika: { basic: go }, sanadi: [kyac], prefixes: [] }
+      lakara: Lat
+      cells:
+        3.s: { got: [], want: [गव्यति] }
+    - dhatu: { pratipadika: { basic: putra }, sanadi: [kAmyac], prefixes: [] }
+      lakara: Lat
+      cells:
+        3.s: { got: [], want: [पुत्रकाम्यति] }
+    - dhatu: { pratipadika: { basic: kfzRa }, sanadi: [kyaN], prefixes: [] }
+      lakara: Lat
+      cells:
+        3.s: { got: [], want: [कृष्णायते] }
+    - dhatu: { pratipadika: { basic: yaSas }, sanadi: [kyaN], prefixes: [] }
+      lakara: Lat
+      cells:
+        3.s: { got: [], want: [यशायते, यशस्यते] }
+
+- id: namadhatu-missing-sanadi
+  kind: feature
+  title: no क्यष् and no आचार-क्विप् among the sanādi, and asking for one traps
+  rule: 3.1.13 लोहितादिडाज्भ्यः क्यष् (लोहितायति/लोहितायते, 1.3.90); the वार्त्तिक on 3.1.11 सर्वप्रातिपदिकेभ्य आचारे क्विब्वा वक्तव्यः (कवयति, राजानति, पितरति)
+  note: >
+    The wasm enum has no kyaz and no kvip; either panics with "unknown
+    variant" and traps the module, so no case is rerun here. Kāle §§ 651, 656.
+  kale: 656
+  workaround:
+    - content/grammar/denominatives.md (typed)
+  reported: null
