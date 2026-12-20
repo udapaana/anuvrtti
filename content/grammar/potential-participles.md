@@ -17,12 +17,11 @@ stand, and last the declension, which is that of any stem in अ.
 
 ## Three affixes that leave य
 
-All five affixes are कृत्य (@sutra[3.1.95]), and all five share one sense.
-A कृत् affix in general denotes the agent (@sutra[3.4.67]); a कृत्य is an
-exception, and denotes the object when the verb is transitive and the action
-itself when it is not (@sutra[3.4.70]). So कार्यम् is "what is to be done",
-and with an intransitive verb the participle is impersonal: भवितव्यम् "it must
-be". Kāle's "fit to be, ought to be, must be" is the range of this one sense.
+All five affixes are कृत्य (@sutra[3.1.95]), and all five share the one
+sense the chapter on future and potential participles gave them: the object
+of the action, or the action itself (@sutra[3.4.70]). So कार्यम् is "what is
+to be done". Kāle's "fit to be, ought to be, must be" is the range of this one
+sense.
 
 The three affixes in य are spelled यत्, क्यप् and ण्यत्. The त् and the प् at
 the end, the क् and the ण् at the front, are markers; what is left is य in
@@ -30,7 +29,8 @@ every case. What the markers do is this.
 
 - **यत्.** Its त् governs only the accent, so the root is treated as before
   any affix of this kind: a final vowel or a light penultimate vowel takes
-  गुण (@sutra[7.3.84], @sutra[7.3.86]). A final आ becomes ए (@sutra[6.4.65]).
+  गुण (@sutra[7.3.84], @sutra[7.3.86]). A final आ becomes ई, which then takes
+गुण (@sutra[6.4.65]).
   भू → भव्य, दा → देय.
 - **क्यप्.** Its क् makes it कित्, and before a कित् affix गुण and वृद्धि are
   forbidden (@sutra[1.1.5]). The root keeps its weak vowel: स्तु → स्तुत्य, not
@@ -299,13 +299,13 @@ are grouped here by the affix.
 - आनाय्य, a fire brought from the household fire (@sutra[3.1.127]), otherwise
   आनेय; प्रणाय्य "not loved, indifferent" (@sutra[3.1.128]), otherwise
   प्रणेय; @ref[739].
-- माय्य "a measure", सान्नाय्य "an oblation", निकाय्य "a dwelling", धाय्या "a
+- पाय्य "a measure" (from मा), सान्नाय्य "an oblation", निकाय्य "a dwelling", धाय्या "a
   verse for kindling the fire" (@sutra[3.1.129]); कुण्डपाय्य and संचाय्य, names
   of sacrifices (@sutra[3.1.130]); परिचाय्य, उपचाय्य and समूह्य, places for the
   sacred fire (@sutra[3.1.131]); चित्य and अग्निचित्या (@sutra[3.1.132]);
   @ref[740].
 
-**In the active sense.** Six participles may denote the agent instead of the
+**In the active sense.** Seven participles may denote the agent instead of the
 object (@sutra[3.4.68]): भव्य "who is to be", गेय "a singer", प्रवचनीय "an
 expounder", उपस्थानीय "an attendant", जन्य, आप्लाव्य, आपात्य. The सूत्र
 reads आप्लाव्य and आपात्य; Kāle gives प्लाव्य and पात्य; @ref[741].

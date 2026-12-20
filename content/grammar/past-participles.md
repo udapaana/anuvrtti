@@ -364,11 +364,6 @@ stems:
 The form with न is an ordinary participle, used as any other: उद्विग्न
 "agitated", मग्न "sunk", जीर्ण "worn out", दीन "wretched".
 
-> जरया पुरुषो जीर्णः किं हि कृत्वा प्रभावयेत्
->
-> A man worn out by age, what can he do to make himself strong? —
-> रामायण [2.98.22](/reader/text/ramayana?part=2.98&section=2.98.22)
-
 **Exceptions to the four rules.** ध्यै, ख्या, पॄ, मूर्च्छ् and मद् keep त
 (@sutra[8.2.57]): ध्यात, ख्यात, पूर्त, मूर्त, मत्त. व्ये and ह्वे do not end
 in आ once they have taken सम्प्रसारण, and keep it too: वीत, हूत. भिद् has

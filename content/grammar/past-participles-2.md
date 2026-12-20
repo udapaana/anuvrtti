@@ -16,10 +16,10 @@ from the participle in त by one more affix. Fourth, the senses of the
 participle in त other than the passive past. The roots whose participle must
 be learned one by one come last.
 
-पाणिनि names the two affixes together: क्त and क्तवतु are called निष्ठा
-(@sutra[1.1.26]), and they are used of the past (@sutra[3.2.102]). Every rule
-below that speaks of the निष्ठा speaks of both, and so every stem change in
-this chapter holds for -तवत् as well: गत, गतवत्; दत्त, दत्तवत्.
+The two affixes, क्त and क्तवतु, are together the निष्ठा, as the chapter on
+the past participle in त and न defined it (@sutra[1.1.26]). Every rule below
+that speaks of the निष्ठा speaks of both, and so every stem change in this
+chapter holds for -तवत् as well: गत, गतवत्; दत्त, दत्तवत्.
 
 ## Declension
 
@@ -53,16 +53,18 @@ its vowel. The nasal stays, and becomes न् before the त.
 ```forms
 cells: [N.s]
 stems:
-  - { stem: शम्, gender: m, gloss: be calm, derive: { krdanta: { dhatu: { aupadeshika: 'Samu~', gana: Divadi, sanadi: [], prefixes: [] }, krt: kta } } }
-  - { stem: दम्, gender: m, gloss: tame, derive: { krdanta: { dhatu: { aupadeshika: 'damu~', gana: Divadi, sanadi: [], prefixes: [] }, krt: kta } } }
+  - { stem: शम्, gender: m, gloss: be calm, only: '^SAn', derive: { krdanta: { dhatu: { aupadeshika: 'Samu~', gana: Divadi, sanadi: [], prefixes: [] }, krt: kta } } }
+  - { stem: दम्, gender: m, gloss: tame, only: '^dAn', derive: { krdanta: { dhatu: { aupadeshika: 'damu~', gana: Divadi, sanadi: [], prefixes: [] }, krt: kta } } }
   - { stem: क्रम्, gender: m, gloss: step, derive: { krdanta: { dhatu: { aupadeshika: 'kramu~', gana: Bhvadi, sanadi: [], prefixes: [] }, krt: kta } } }
   - { stem: भ्रम्, gender: m, gloss: wander, derive: { krdanta: { dhatu: { aupadeshika: 'Bramu~', gana: Bhvadi, sanadi: [], prefixes: [] }, krt: kta } } }
   - { stem: क्लम्, gender: m, gloss: be weary, derive: { krdanta: { dhatu: { aupadeshika: 'klamu~', gana: Divadi, sanadi: [], prefixes: [] }, krt: kta } } }
 ```
 
-शम् and दम् take इ optionally, and so have two participles; the form with इ
-is untouched by the rule, since its त no longer follows the nasal. The
-chapter on the past participle in त and न lists such roots.
+शम् and दम् are marked with उ, and so may take इ before त्वा
+(@sutra[7.2.56]); a root with that option refuses इ in this participle
+(@sutra[7.2.15]), and has शान्त and दान्त alone. शमित and दमित are the
+participles of the causals, beside शान्त and दान्त (@sutra[7.2.27]), as the
+chapter on the past participle in त and न explains.
 
 **The nasal is lost.** @sutra[6.4.37]: before the same affixes the nasal
 itself is dropped, in three kinds of root: the roots in a nasal that never
@@ -127,8 +129,9 @@ stems:
   - { stem: मूर्छ्, gender: m, gloss: faint, derive: { krdanta: { dhatu: { aupadeshika: 'murCA~', gana: Bhvadi, sanadi: [], prefixes: [] }, krt: kta } } }
 ```
 
-दिव् has two participles: द्यूत of gambling, द्यून otherwise (@sutra[8.2.49]).
-त्वर् also has त्वरित, with इ.
+दिव् has द्यूत only of gambling, and द्यून otherwise (@sutra[8.2.49]), as
+the chapter on the past participle in त and न noted. त्वर् also has त्वरित,
+with इ (@sutra[7.2.28]).
 
 In Kāle: @ref[698].
 

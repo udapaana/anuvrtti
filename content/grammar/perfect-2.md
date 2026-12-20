@@ -121,7 +121,7 @@ rows:
 घस् is rare in the present; its perfect serves as the perfect of अद् "eat",
 and is shown with the substitutes below. The rule does not reach the second
 aorist, whose weak forms keep the अ (अगमत्); that is the business of the
-chapter on the aorist.
+chapter on the first and second forms of the aorist.
 
 In Kāle: @ref[509] on the nasal, @ref[510] on the vowel.
 

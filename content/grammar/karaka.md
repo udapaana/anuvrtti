@@ -80,8 +80,11 @@ are.
 
 ### Case from the verb, case from a word
 
-A case required by a कारक is a *कारकविभक्ति*. A case required by a word in
-the sentence, an indeclinable for instance, is an *उपपदविभक्ति*: नमः "homage"
+**Definition.** A case required by a कारक is a *कारकविभक्ति*. A case
+required by a word in the sentence, an indeclinable for instance, is an
+*उपपदविभक्ति*.
+
+नमः "homage"
 takes the dative (@sutra[2.3.16]), मुनये नमः "homage to the sage". When the
 two meet, the grammarians hold, the कारक case is the stronger (उपपदविभक्तेः
 कारकविभक्तिर्बलीयसी). In मुनित्रयं नमस्कृत्य "having paid homage to the three

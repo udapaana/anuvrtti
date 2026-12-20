@@ -113,12 +113,13 @@ refer to the same thing. A word *agrees* with another when it takes from it
 some of its gender, number, case and person.
 
 The verb agrees with its subject in person and number, and the grammar says
-why. The ending of a verb expresses a कारक: in the active the agent, in the
-passive the object (@sutra[3.4.69]). Its number is then fixed as any number
-is, by how many the agents are (@sutra[1.4.22], @sutra[1.4.21]); and its
-person by the word that names them: the middle person when that word is युष्मद्
-"thou" (@sutra[1.4.105]), the first person, उत्तम, when it is अस्मद् "I"
-(@sutra[1.4.107]), and the third, प्रथम, otherwise (@sutra[1.4.108]). So
+why. The ending of a verb stands for the agent in the active and for the
+object in the passive (@sutra[3.4.69]), as the chapter on the verb set out.
+Its number is then fixed as any number is, by how many the agents are
+(@sutra[1.4.22], @sutra[1.4.21]); and its person by the word that names them:
+the मध्यम person when that word is युष्मद् "thou" (@sutra[1.4.105]), the
+उत्तम when it is अस्मद् "I" (@sutra[1.4.107]), and the प्रथम otherwise
+(@sutra[1.4.108]). So
 अहं गच्छामि "I go", ब्राह्मणौ गच्छतः "two ब्राह्मणs go", आसीत् राजा नलो
 नाम "there was a king named नल". In the passive the same rules apply, with
 the object in place of the agent: the verb agrees with what is done, as the
@@ -157,19 +158,19 @@ verb is sometimes found agreeing with the nearest subject alone: अहश्च
 twilights, and धर्म too know a man's conduct", with जानाति singular after
 धर्मः.
 
-When the subjects differ in person, the first person is preferred to the
-second and third, and the second to the third:
+When the subjects differ in person, the उत्तम person is preferred to the
+other two, and the मध्यम to the प्रथम:
 
-- त्वम् अहं रामश्च एतत् करिष्यामः "you, I and राम will do this", first person;
-- त्वं रामश्च पाठशालां गच्छतम् "you and राम, go to school", second person.
+- त्वम् अहं रामश्च एतत् करिष्यामः "you, I and राम will do this", उत्तम;
+- त्वं रामश्च पाठशालां गच्छतम् "you and राम, go to school", मध्यम.
 
 This is not a separate rule. The grammar reaches it through एकशेष, the
 reduction of several words to the one that remains for them all. When a
 pronoun such as अस्मद् or युष्मद् is taken together with other words, the
 pronoun alone remains (@sutra[1.2.72]); and among the pronouns, by the
 commentators' rule, the later in the list remains, which puts अस्मद् after
-युष्मद्. So त्वम् अहं रामश्च is in effect वयम्, and takes the first person by
-@sutra[1.4.107]; त्वं रामश्च is in effect युवाम्, and takes the second.
+युष्मद्. So त्वम् अहं रामश्च is in effect वयम्, and takes the उत्तम person by
+@sutra[1.4.107]; त्वं रामश्च is in effect युवाम्, and takes the मध्यम.
 
 ### Subjects joined by "or"
 

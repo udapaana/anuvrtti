@@ -3,7 +3,7 @@ title: The syntax of pronouns and comparison
 part: Syntax
 order: 860
 kale: 881-890
-summary: How भवत् takes the third person, the senses of तद् alone and repeated, एके and अन्ये for "some, others", तद् beside अहम् and त्वम्; and the cases that go with the comparative and the superlative.
+summary: How भवत् takes the प्रथम person, the senses of तद् alone and repeated, एके and अन्ये for "some, others", तद् beside अहम् and त्वम्; and the cases that go with the comparative and the superlative.
 ---
 
 This chapter has two parts. The first is about pronouns in the sentence, and
@@ -23,33 +23,33 @@ its person, and we begin there.
 
 ## Person and gender
 
-A pronoun of the third person takes the gender and number of the noun it
+A pronoun other than अस्मद् and युष्मद् takes the gender and number of the noun it
 stands for: स वृक्षः, सा लता, तत् फलम्. अस्मद् and युष्मद् take none. As the
 chapter on pronouns showed, one set of forms serves for man, woman and thing,
 and the gender of the speaker or of the person addressed shows only in the
 words that agree with them: अहं गतः "I (a man) went", अहं गता "I (a woman)
 went".
 
-The person of the verb is decided by the subject, and by three rules.
+The person of the verb is decided by its subject, by the three rules that
+the chapter on the verb gave and the chapter on agreement applied. We recall
+them, numbered, since this chapter refers to them by number.
 
-1. The verb is of the second person (मध्यम) when its subject is युष्मद्
+1. The verb is in the मध्यम person when its subject is युष्मद्
    (@sutra[1.4.105]), even when युष्मद् is not expressed but only understood:
    गच्छ "go (thou)".
-2. It is of the first person (उत्तम) when its subject is अस्मद्
-   (@sutra[1.4.107]).
-3. In every other case it is of the third person (प्रथम) (@sutra[1.4.108]).
+2. It is in the उत्तम person when its subject is अस्मद् (@sutra[1.4.107]).
+3. In every other case it is in the प्रथम person (@sutra[1.4.108]).
 
 Everything in the next two sections follows from these three rules.
 
 ### भवत्
 
-**Definition.** *भवत्* "your honour" is the courteous word for the person
-addressed. It is used where English says "you", and it is declined as set out
-in the chapter on pronouns.
+भवत् "your honour", whose forms the chapter on pronouns gave, is the
+courteous word for the person addressed. It is used where English says "you".
 
-In sense, then, भवत् is of the second person. But it is not युष्मद्, and the
-first rule names युष्मद् and nothing else; so by the third rule the verb that
-goes with भवत् is of the third person. Kāle's examples (@ref[883]):
+In sense, then, भवत् belongs with the मध्यम person. But it is not युष्मद्, and
+the first rule names युष्मद् and nothing else; so by the third rule the verb
+that goes with भवत् is in the प्रथम person. Kāle's examples (@ref[883]):
 भवान् अत्र प्रष्टव्यः "you ought to be asked about this"; भवान् अपि तत्र गच्छतु
 "you may go there too". The reader should notice that गच्छतु is the form of
 "let him go", not of "go".
@@ -59,7 +59,7 @@ Respect is shown further by putting अत्र "here" or तत्र "there" 
 with the feminines अत्रभवती and तत्रभवती. Kāle's examples: अत्रभवान् काश्यपः
 "the venerable काश्यप" (who is present); इदम् आसनम् अलङ्करोतु अत्रभवान् "may
 your honour grace this seat"; तत्रभवती इरावती "the lady इरावती" (who is not
-present). The verb is of the third person still, and with अत्रभवत् it may be
+present). The verb is in the प्रथम person still, and with अत्रभवत् it may be
 addressed to the very man meant.
 
 > सो ऽयम् अत्रभवान् एवम् आह । दीयताम् अस्मै प्रत्ययप्रतिवचनम् ।
@@ -139,14 +139,14 @@ untranslated, or rendered by "so" at the head of the clause. Kāle's examples
 tell of the race of the रघु", and ते वयं दमयन्त्यर्थे चरामः पृथिवीम् इमाम्
 "so we roam this earth for the sake of दमयन्ती".
 
-The verb agrees with अस्मद् or युष्मद्, not with तद्: वक्ष्ये and चरामः are of
-the first person, as the second rule requires. The first rule goes further:
-युष्मद् may be left out altogether, and the verb is still of the second
+The verb agrees with अस्मद् or युष्मद्, not with तद्: वक्ष्ये and चरामः are in
+the उत्तम person, as the second rule requires. The first rule goes further:
+युष्मद् may be left out altogether, and the verb is still in the मध्यम
 person. In सा क्षिप्रम् आतिष्ठ रथं गजं वा "mount quickly a chariot or an
 elephant", सा stands for सा त्वम्, and only the imperative आतिष्ठ shows it. In
 the same way यद् is joined to अस्मद्: तथा विनाकृतः पुत्रैः यो ऽहम् इच्छामि
 जीवितुम् "I, who wish to live though bereft of my sons in that way", with the
-verb in the first person. And तद् is joined to इदम्: सो ऽयं पुत्रः तव "this is
+verb in the उत्तम person. And तद् is joined to इदम्: सो ऽयं पुत्रः तव "this is
 that son of thine".
 
 > ते वयं भवता रक्ष्या भवद्विषयवासिनः
@@ -172,7 +172,8 @@ and Kāle's further uses.
 अर्जुन". पाणिनि states this ablative in one case only, where one group is set
 apart from another (@sutra[2.3.42]); for the rest Kāle gives usage, not a rule.
 The same ablative goes with words that have a comparative sense without the
-suffix, such as अधिक "more", हीन "less", and अन्य "other" (@ref[863]).
+suffix, such as हीन "less" (@ref[863]); अधिक "more" takes other cases too, as
+the chapter on the ablative and the genitive sets out.
 
 Sometimes the comparative takes the instrumental instead: प्राणैः प्रियतरः
 "dearer than life". No rule of पाणिनि prescribes it; Kāle records it as found.

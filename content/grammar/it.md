@@ -7,7 +7,7 @@ summary: Which roots take the augment इ before the affixes of the general tens
 ---
 
 The chapters before this one built the special tenses: the present, the
-imperfect, the imperative and the potential, each made on a present stem that
+imperfect, the imperative and the potential, each made on a present base that
 differs from class to class. The general tenses are made otherwise, and all
 the chapters that follow need two facts about them. The first is an augment
 इ, which some roots put before the affix and others do not; whether a given
@@ -20,14 +20,13 @@ known.
 
 ## The general tenses
 
-**Definition.** An affix added to a root is *सार्वधातुक* if it is a
-personal ending (तिङ्) or carries the marker श् (@sutra[3.4.113]), and
-*आर्धधातुक* otherwise (@sutra[3.4.114]).
-
-The class signs of the special tenses (शप्, श्यन्, श्नु, and the rest) all
-carry श्, and so do the endings that follow them; that is what makes those
-tenses special, and what lets the class sign stand between root and ending.
-In the *general tenses* an आर्धधातुक affix comes directly after the root:
+The chapter on the verb's machinery defined the two kinds of affix: an affix
+added to a root is सार्वधातुक if it is a personal ending (तिङ्) or carries
+the marker श् (@sutra[3.4.113]), and आर्धधातुक otherwise (@sutra[3.4.114]).
+The class signs of the special tenses (शप्, श्यन्, श्नु, and the rest) carry
+श्, and the endings after them are तिङ्; that is what makes those tenses
+special, and what lets the class sign stand between root and ending. In the
+general tenses an आर्धधातुक affix comes directly after the root:
 
 - the first or periphrastic future (लुट्), with the affix -तास्: दा-ता
   "he will give";
@@ -250,11 +249,11 @@ In Kāle: @ref[458] d, where the वेट् roots are given in six couplets.
 
 ## The root in the general tenses
 
-The affix of a general tense is added to the root, not to a present stem:
+The affix of a general tense is added to the root, not to a present base:
 भू, भविता, not भवविता. The vowel of the root takes गुण or वृद्धि before it
 by the ordinary rules, and the later chapters give those cases tense by
 tense. A few roots, however, change their shape here, or keep a part of the
-present stem, and they are best collected in one place.
+present base, and they are best collected in one place.
 
 ### Roots that keep a present base
 

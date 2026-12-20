@@ -23,7 +23,7 @@ added, when the root names the object of a wish and the one who wishes is the
 one who will act (@sutra[3.1.7]). Its न् is a marker; what is added is स.
 
 A root with सन् is a धातु in its own right (@sutra[3.1.32]), as the chapter
-on the verb explains, and takes the terminations like any other.
+on the verb's machinery explains, and takes the terminations like any other.
 
 ```verbforms
 cells: [3.s]
@@ -98,7 +98,7 @@ rows:
 
 **Roots that begin with a vowel.** A root that begins with a vowel doubles
 not its first syllable but its second (@sutra[6.1.2]), which the chapter on
-the third class mentioned and set aside; the desiderative is where it
+the third and seventh classes mentioned and set aside; the desiderative is where it
 matters. The affix counts: in अट् + इष the second syllable is टि, and so
 अटिटिष्. When the second syllable begins with a cluster whose first member
 is न्, द् or र्, that member is not doubled (@sutra[6.1.3]): उन्द् →
@@ -351,9 +351,9 @@ of their own.
 
 - **The perfect** is periphrastic: आम् is added to a root that ends in an
   affix (@sutra[3.1.35]), and the perfect of कृ, भू or अस् follows, as the
-  chapter on the periphrastic perfect explains. बुबोधिषांचकार.
+  chapter on particular roots and the periphrastic perfect explains. बुबोधिषांचकार.
 - **The aorist** is the form with इ, which Kāle calls the fifth variety and
-  the chapter on the sibilant aorists describes: अबुबोधिषीत्, आत्मनेपद
+  the chapter on the sibilant forms of the aorist describes: अबुबोधिषीत्, आत्मनेपद
   अबुबोधिषिष्ट.
 - **The benedictive** adds the परस्मैपद endings without इ, since they begin
   with य्: बुबोधिष्यात्. The आत्मनेपद endings begin with स् and take it:

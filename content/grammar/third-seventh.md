@@ -23,19 +23,12 @@ class comes last, and is the simpler of the two.
 
 ## Strong and weak terminations
 
-Both classes depend on the division of the terminations that the chapter on
-the second class sets out, and we recall it. The terminations marked with प्
-in the list of the chapter on the verb (तिप्, सिप्, मिप्), and those that
-take आ in the उत्तम person of the imperative (@sutra[3.4.92]), are the
-*strong* terminations. All the others are *weak*: a सार्वधातुक affix not
-marked with प् counts as marked with ङ् (@sutra[1.2.4]), and before such an
-affix the root vowel takes no गुण (@sutra[1.1.5]).
-
-In the special tenses of the परस्मैपद, then, the strong terminations are the
-three singulars of the present and of the imperfect, the प्रथम singular of
-the imperative, and the उत्तम person of the imperative throughout. In the
-आत्मनेपद only the उत्तम person of the imperative is strong. The potential is
-weak everywhere, since its या is marked with ङ् (@sutra[3.4.103]).
+Both classes depend on the division of the terminations into strong and weak
+that the chapter on classes 5, 8 and 9 sets out, and we recall only its
+result. In the परस्मैपद the strong terminations are the three singulars of the
+present and of the imperfect, the third singular of the imperative, and the
+first person of the imperative throughout; in the आत्मनेपद, only the first
+person of the imperative. The potential is weak everywhere.
 
 Before a strong termination the root takes गुण (@sutra[7.3.84]); before a
 weak one it stays as it is. Everything in this chapter turns on the
@@ -94,13 +87,13 @@ and ऋ; @ref[449] on ए, ऐ, ओ and औ.
 termination the root takes गुण, जुहो; before a weak one it does not, जुहु.
 
 **Three changes in the terminations.** The terminations are those of the
-chapter on the verb, as the second class uses them, with three changes that
+chapter on the verb's machinery, as the second class uses them, with three changes that
 belong to every अभ्यस्त.
 
-- The प्रथम plural of the present and the imperative loses its न्: -अति,
+- The third plural of the present and the imperative loses its न्: -अति,
   -अतु, not -अन्ति, -अन्तु (@sutra[7.1.4]). In the आत्मनेपद it is -अते,
   -अताम्, as in the second class (@sutra[7.1.5]).
-- The प्रथम plural of the imperfect परस्मैपद is -उः (@sutra[3.4.109]).
+- The third plural of the imperfect परस्मैपद is -उः (@sutra[3.4.109]).
   Before it a final इ, उ or ऋ takes गुण, though the ending is weak
   (@sutra[7.3.83]): अजुहवुः, अबिभयुः, अबिभरुः. A final आ is lost before it
   (@sutra[6.1.96]): अददुः, अदधुः.
@@ -113,7 +106,7 @@ vowel of the base. The उ of जुहु becomes व् (@sutra[6.4.87]): ज�
 two consonants it becomes इय् (@sutra[6.4.77]): जिह्रियति.
 
 हु "offer, sacrifice" shows all of this, and has one form of its own: the
-imperative मध्यम singular is जुहुधि, not जुहुहि, since हु takes -धि for -हि
+imperative second singular is जुहुधि, not जुहुहि, since हु takes -धि for -हि
 (@sutra[6.4.101]).
 
 ```conjugation
@@ -145,7 +138,7 @@ gloss: offer, sacrifice
 ```
 
 The forms in -तात् in the imperative are those of a blessing (@sutra[7.1.35]),
-described in the chapter on the verb. The reader should check each cell of
+described in the chapter on the verb's machinery. The reader should check each cell of
 the four tables against the division of the first section: गुण in जुहोति,
 अजुहोत्, जुहोतु and जुहवानि, and nowhere in the potential.
 
@@ -183,7 +176,7 @@ rows:
 > of envy? Of whom, when his anger is roused in battle, are even the gods
 > afraid? — रामायण [1.1.4](/reader/text/ramayana?part=1.1&section=1.1.4)
 
-बिभ्यति is the प्रथम plural: the न् of -अन्ति is lost, and the ई of बिभी
+बिभ्यति is the third plural: the न् of -अन्ति is lost, and the ई of बिभी
 becomes य् before the vowel. The verb of fearing takes the genitive here,
 कस्य, for the one feared.
 
@@ -200,7 +193,7 @@ share their irregularities. The grammar calls the two together घु
 2. When दध्, so reduced, comes before त्, थ्, स् or ध्व्, its first द् takes
    the aspiration that the ध् loses (@sutra[8.2.38]): धत्तः, धत्थ, धत्से,
    धद्ध्वे. दा has no aspirate to move, and has दत्तः, दत्थ, दत्से.
-3. The imperative मध्यम singular परस्मैपद is देहि, धेहि: the root takes ए
+3. The imperative second singular परस्मैपद is देहि, धेहि: the root takes ए
    before -हि and the अभ्यास is dropped (@sutra[6.4.119]).
 
 The strong forms are regular: ददाति, दधाति, ददानि.
@@ -262,7 +255,7 @@ grammar's rules three do most of the work, and we state them first.
 **हा "go" and मा "measure".** Both take the आत्मनेपद. Their अभ्यास is जि-,
 मि-, by the third rule; their weak base is जिही, मिमी before a consonant and
 जिह्, मिम् before a vowel, by the first two. Every termination is weak
-except in the उत्तम person of the imperative, whose endings begin with आ:
+except in the first person of the imperative, whose endings begin with आ:
 मिमै, मिमावहै.
 
 ```conjugation
@@ -286,7 +279,7 @@ rows:
 regular ज-. Before a weak consonantal termination it has ई by the first rule,
 or इ (@sutra[6.4.116]): जहीतः or जहितः. Before a termination in य्, which is
 to say in the potential, the आ is lost altogether (@sutra[6.4.118]): जह्यात्.
-The imperative मध्यम singular has, beside जहीहि and जहिहि, a third form
+The imperative second singular has, beside जहीहि and जहिहि, a third form
 जहाहि (@sutra[6.4.117]).
 
 ```conjugation
@@ -358,11 +351,11 @@ rows:
 
 The imperfect of ऋ begins with ऐ, since the augment is आ before a vowel:
 ऐयः, ऐयृताम्, ऐयरुः. In पृ, पॄ, भृ and ऋ the imperfect singular of the
-मध्यम and प्रथम persons ends in विसर्ग, since both endings are lost after the
+second and third persons ends in विसर्ग, since both endings are lost after the
 र् of the strong base: अपिपः, अबिभः, ऐयः.
 
 Kāle's tables carry a few misprints, which the tables here correct: the
-present मध्यम plural of ह्री is जिह्रीथ, not जिह्रीत; the imperfect मध्यम dual
+present second plural of ह्री is जिह्रीथ, not जिह्रीत; the imperfect second dual
 of पॄ is अपिपूर्तम्, not अपिपूर्ताम्.
 
 In Kāle: @ref[451] on निज्, विज्, विष्; @ref[450] on ऋ, पृ, पॄ and भृ; the
@@ -379,7 +372,7 @@ is न, with its vowel: रुध् → रुणध्, युज् → य�
 the अ is lost (@sutra[6.4.111]), and the base is रुन्ध्, युञ्ज्.
 
 The न् of the weak base is a nasal before a consonant, and is written by the
-rules of the chapter on consonant सन्धि: अनुस्वार (@sutra[8.3.24]), and then,
+rules of the chapter on consonant sandhi: अनुस्वार (@sutra[8.3.24]), and then,
 before a stop, the nasal of the stop's row (@sutra[8.4.58]). So युञ्ज्,
 रुन्ध्, भिन्द्, but हिंस्, पिंष्, तृंह्, where a sibilant or ह् follows. After
 र् or ऋ the strong न becomes ण (@sutra[8.4.2]): रुणद्धि, तृणेढि.
@@ -389,10 +382,10 @@ before a stop, the nasal of the stop's row (@sutra[8.4.58]). So युञ्ज�
 इन्ध् "kindle" इनधै. In the weak forms the result looks like the root itself:
 अञ्ज्मः, इन्धे.
 
-The terminations are those of the second class, and the प्रथम plural keeps
+The terminations are those of the second class, and the third plural keeps
 its न्, since a seventh-class base is not an अभ्यस्त: रुन्धन्ति, अरुन्धन्.
-The work is in the सन्धि where a root's final consonant meets a consonantal
-termination, and that is the सन्धि of the second class, which the chapter on
+The work is in the sandhi where a root's final consonant meets a consonantal
+termination, and that is the sandhi of the second class, which the chapter on
 it sets out: ज् and च् become क् (@sutra[8.2.30]), युनक्ति; त् and थ् after
 an aspirate become ध् (@sutra[8.2.40]), रुणद्धि; and -धि replaces -हि after a
 consonant (@sutra[6.4.101]), रुन्द्धि, युङ्ग्धि.
@@ -427,10 +420,10 @@ gloss: obstruct
 
 In the imperfect singular the endings त् and स् are lost after the
 consonant (@sutra[6.1.68]), as in the second class. Before the lost स् of the
-मध्यम person a final द् may become विसर्ग (@sutra[8.2.75]): अरुणः beside
+second person a final द् may become विसर्ग (@sutra[8.2.75]): अरुणः beside
 अरुणत्. A final स् becomes त् before the lost त् (@sutra[8.2.73]), and may
 become विसर्ग before the lost स् (@sutra[8.2.74]): हिंस् makes अहिनत् in the
-प्रथम, and अहिनः or अहिनत् in the मध्यम.
+third person, and अहिनः or अहिनत् in the second.
 
 ```conjugation
 root: युज्
@@ -495,6 +488,6 @@ rows:
 ```
 
 Kāle prints the imperative आत्मनेपद of रुध् with रुन्द्धाताम्, रुन्द्धताम्
-in the प्रथम dual and plural, for रुन्धाताम्, रुन्धताम्, and the imperative
-मध्यम dual of इन्ध् as इन्धाताम्, for इन्धाथाम्. Both are misprints: the
+in the third dual and plural, for रुन्धाताम्, रुन्धताम्, and the imperative
+second dual of इन्ध् as इन्धाताम्, for इन्धाथाम्. Both are misprints: the
 endings begin with a vowel, and there is nothing for the ध् to meet.

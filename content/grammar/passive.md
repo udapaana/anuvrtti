@@ -188,7 +188,7 @@ A handful of roots make their passive base by a rule of their own.
   खायते or खन्यते, जायते or जन्यते.
 - शी "lie down" makes शय्य (@sutra[7.4.22]): शय्यते. श्वि "swell" is of the
   group of यज्, and makes शूय: शूयते.
-- ऊह् shortens its vowel after a prefix (@sutra[7.4.23]): समुह्यते.
+- ऊह् shortens its vowel after a preposition (@sutra[7.4.23]): समुह्यते.
 - दीधी and वेवी drop their final vowel before य (@sutra[7.4.53]): दीध्यते.
   दरिद्रा drops its आ: दरिद्र्यते.
 - Some roots are replaced by others outside the special tenses of the active,
@@ -396,7 +396,7 @@ reason, and the reader should learn the commonest.
   आचामि, अकामि, अवामि.
 - रध्, जभ् and रभ् insert a nasal, and so their अ is no longer the
   penultimate (@sutra[7.1.61], @sutra[7.1.63]): अरन्धि, अजम्भि, अरम्भि. लभ्
-  does the same optionally without a prefix (@sutra[7.1.64], @sutra[7.1.69]),
+  does the same optionally without a preposition (@sutra[7.1.64], @sutra[7.1.69]),
   and always with one: अलम्भि or अलाभि, but प्रालम्भि.
 - भञ्ज् may drop its nasal (@sutra[6.4.33]): अभञ्जि or अभाजि.
 - मृज् takes वृद्धि (@sutra[7.2.114]): अमार्जि. गुह् lengthens its vowel
@@ -422,7 +422,7 @@ rows:
 
 **The other persons.** Only the third person singular has चिण्. The other
 eight forms are those of the active आत्मनेपद aorist, made as the chapter on
-the sibilant aorist makes it: with स्, with इष्, or with स (Kāle's fourth,
+the sibilant forms of the aorist makes it: with स्, with इष्, or with स (Kāle's fourth,
 fifth and seventh forms): कृ → अकृषि, पच् → अपक्षि, दिश् → अदिक्षि.
 A root that in the active makes another kind of aorist, which only the
 परस्मैपद uses, takes one of these three in the passive by the general rules:

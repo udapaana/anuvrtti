@@ -25,8 +25,8 @@ English tenses do not make, and we set it up first.
 current day; otherwise it is *अनद्यतन*. An action is *परोक्ष*, "out of
 sight", when the speaker did not witness it.
 
-With these two words पाणिनि's assignment of the six tenses can be stated in
-full.
+With these two words पाणिनि's assignment of the six tenses, which the
+chapter on the verb gave in outline, can be stated in full.
 
 | लकार | Kāle's name | the time | सूत्र |
 |---|---|---|---|
@@ -203,7 +203,7 @@ speaker (@sutra[3.2.115]). It is the tense of narrative about the distant
 past, and the commonest past tense of the epic: तां ताटकाख्यां निजघान रामः
 "राम killed her whose name was ताटका".
 
-It follows that the perfect is not used in the first person, since a speaker
+It follows that the perfect is not used in the उत्तम person, since a speaker
 witnesses his own acts. There are two exceptions, and both depend on the
 definition. A speaker may use it of what he did while out of his mind, and so
 did not witness: बहु जगद पुरस्तात् तस्य मत्ता किलाहम् "I prattled much

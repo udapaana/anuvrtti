@@ -144,7 +144,7 @@ Either past participle may be joined to अस् or भू in any tense, and th
 of the whole moves with the auxiliary: गतो ऽस्मि or गतवान् अस्मि "I have
 gone"; गतो ऽभवम् or गतवान् आसम् "I had gone"; संप्राप्तः कीर्तिम् अतुलां
 भविष्यसि "you will have won matchless fame". Here संप्राप्तः governs an
-accusative as a verb would; the participle is active, as the second use
+accusative as a verb would; the participle is active, as the first use
 above allows.
 
 In Kāle: @ref[896] on the participle for a verb; @ref[897] on the
@@ -217,7 +217,7 @@ The gerund in त्वा and य (@sutra[3.4.21]) is used under two conditions
 both are in the सूत्र: its agent is the agent of the main verb, and its action
 comes before. इत्य् उक्त्वा विरराम "having said this, he stopped". Where the
 agents differ, Sanskrit uses an absolute construction instead, as the chapter
-on the locative explains.
+on the locative and the absolute constructions explains.
 
 Several gerunds may precede one finite verb, each action before the next,
 and a sentence of this shape is usually best put into English as a string of

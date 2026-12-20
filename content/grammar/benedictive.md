@@ -10,7 +10,7 @@ The benedictive (आशीर्लिङ्) is the last of the general tenses,
 one of the simplest. It is लिङ्, the same लकार as the potential, used for a blessing or a
 wish (@sutra[3.3.173]): भूयात् "may he be", जीयात् "may he conquer". What
 sets it apart from the potential is that its endings are आर्धधातुक
-(@sutra[3.4.116]), as the chapter on the machinery of the verb has said. So
+(@sutra[3.4.116]), as the chapter on the verb's machinery has said. So
 there is no class sign, and the endings are added to the root itself: a verb
 of the fourth class and a verb of the ninth make their benedictives alike.
 
@@ -74,11 +74,10 @@ In Kāle: @ref[579] gives the endings.
 
 ## The परस्मैपद
 
-**Definition.** The augment यासुट् of the benedictive is *कित्*
-(@sutra[3.4.104]).
-
-An affix marked with क् is weak: before it the root takes neither गुण nor
-वृद्धि (@sutra[1.1.5]). So the root keeps its own vowel: भू → भूयात्, बुध् →
+The augment यासुट् of the benedictive is कित्, marked with क्
+(@sutra[3.4.104]), and before an affix so marked the root takes neither गुण
+nor वृद्धि (@sutra[1.1.5]). That is what we mean in this chapter by a weak
+affix, as the earlier chapters meant it of the weak terminations. So the root keeps its own vowel: भू → भूयात्, बुध् →
 बुध्यात्, against बोधिष्यति in the future.
 
 ```conjugation
@@ -104,10 +103,10 @@ gloss: gather
 > रामायण [1.20.8](/reader/text/ramayana?part=1.20&section=1.20.8)
 
 The root is left alone, but not unchanged, because a weak affix that begins
-with य् has rules of its own. They are the rules that act before the passive
-affix य, and the reader who has met them in the chapter on the passive will
-find them here unchanged; the base of the passive and the base of the
-परस्मैपद benedictive are nearly always the same (क्रियते, क्रियात्; उच्यते,
+with य् has rules of its own. They are also the rules that act before the passive
+affix य, and the chapter on the passive, which comes next, will use them
+again; the base of the passive and the base of the परस्मैपद benedictive are
+nearly always the same (क्रियते, क्रियात्; उच्यते,
 उच्यात्). The one large exception, ए for आ, is taken up at the end of
 this part.
 
@@ -349,10 +348,10 @@ The reader may pass over this section on a first reading.
   अ of वध is dropped before the ending (@sutra[6.4.48]): वध्यात्; with आ in the
   आत्मनेपद, आवधिषीष्ट; @ref[587].
 - इ "go", which Kāle quotes as ई, lengthens its vowel by the first rule of the
-  परस्मैपद, ईयात्; but after a prefix it stays short (@sutra[7.4.24]):
+  परस्मैपद, ईयात्; but after a preposition it stays short (@sutra[7.4.24]):
   समियात्. The आत्मनेपद एषीष्ट, which Kāle gives beside them, is regular;
   @ref[588].
-- ऊह् "reason" shortens its ऊ after a prefix before a weak affix beginning
+- ऊह् "reason" shortens its ऊ after a preposition before a weak affix beginning
   with य् (@sutra[7.4.23]): Kāle gives समुह्यात्, beside the passive
   समुह्यते; @ref[588].
 

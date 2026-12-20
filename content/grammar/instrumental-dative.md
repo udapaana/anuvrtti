@@ -16,14 +16,12 @@ of uses that belong to no कारक, where a particular word in the sentence
 requires the case. We take the primary sense of each case first, then the
 words that govern it, and the rare constructions last.
 
-One distinction runs through the whole chapter, and we state it now.
-
-**Definition.** A case that expresses a कारक is a *कारकविभक्ति*. A case
-that is required by another word in the sentence, such as सह "with" or नमः
-"homage", and expresses no part in the action, is an *उपपदविभक्ति*.
-
-When the two conflict, the कारकविभक्ति wins (a वार्त्तिक: उपपदविभक्तेः
-कारकविभक्तिर्बलीयसी). The section on नमः shows the rule at work.
+One distinction made in the chapter on the कारकs runs through this whole
+chapter: a *कारकविभक्ति* expresses a कारक, and an *उपपदविभक्ति* is required
+by another word in the sentence, such as सह "with" or नमः "homage", and
+expresses no part in the action. When the two conflict, the कारकविभक्ति wins
+(उपपदविभक्तेः कारकविभक्तिर्बलीयसी). The section on नमः shows the rule at
+work again.
 
 The forms themselves are those of the chapters on declension; the table
 recalls them for a few stems that recur below.
@@ -335,10 +333,8 @@ dative, though a dog is.
 
 **Verbs of motion.** The place to which one goes may stand in the dative as
 well as the accusative, provided the motion is bodily and the goal is not a
-road (@sutra[2.3.12], गत्यर्थकर्मणि द्वितीयाचतुर्थ्यौ चेष्टायामनध्वनि): ग्रामं
-गच्छति or ग्रामाय गच्छति, "he goes to the village". But मनसा हरिं व्रजति, "he
-goes to हरि in his mind", is not bodily motion, and पन्थानं गच्छति, "he goes
-along the road", has a road for its goal; both take the accusative only.
+road (@sutra[2.3.12]): ग्रामं गच्छति or ग्रामाय गच्छति. The chapter on the
+कारकs gave the rule and its limits.
 
 In Kāle: @ref[830] on telling and sending; @ref[831] on मन्; @ref[832] on
 motion.

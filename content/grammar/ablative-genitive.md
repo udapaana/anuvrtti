@@ -27,9 +27,9 @@ One distinction runs through both halves. A case may be required by the
 noun's part in the action, as the ablative of ग्रामाद् आयाति "comes from the
 village" is required by the coming; or it may be required by a single word
 in the sentence, as the ablative of ऋते क्रौर्यात् "without cruelty" is
-required by ऋते. The tradition calls the first a कारक case (कारकविभक्ति) and
-the second a case of the accompanying word (उपपदविभक्ति). Where the two
-conflict, the कारक case wins.
+required by ऋते. The first is a कारकविभक्ति and the second an उपपदविभक्ति,
+in the terms of the chapter on the कारकs; where the two conflict, the
+कारकविभक्ति wins.
 
 ## The अपादान
 
@@ -86,7 +86,7 @@ ablative follows only because the name has been given.
 > च कुक्कुरो व्याघ्राद् बिभेति ।
 >
 > "Mouse, become a cat." ... "You are afraid of the dog: become a dog
-> yourself." And the dog was afraid of the tiger. — हितोपदेश 4, the story
+> yourself." And the dog was afraid of the tiger. — हितोपदेश 4, the prose
 > after verse 15
 
 > लोभात् क्रोधः प्रभवति लोभात् कामः प्रजायते
@@ -227,13 +227,14 @@ The same ablative gives the reason in an argument: पर्वतो वह्�
 "the hill has fire on it, because of the smoke". The शास्त्रs give their
 reasons in this form; Kāle quotes one from the ब्रह्मसूत्र (@ref[843]).
 
-**Comparison.** When one of two things is set apart from the other, the
-thing it is set apart from is in the ablative (@sutra[2.3.42]). This is the
-ablative with a comparative, and with every word of comparative sense:
+**Comparison.** When one group is set apart from another, the group it is
+set apart from is in the ablative (@sutra[2.3.42]). Usage gives the same
+ablative to a comparative, and to every word of comparative sense:
 भक्तिमार्गाज् ज्ञानमार्गः श्रेयान् "the path of knowledge is better than the
 path of devotion"; अणोर् अप्य् अणीयान् "smaller even than an atom"; अयम् अस्माद् बलेन
 हीनः "this man is weaker than that one". The chapter on comparison gave the
-forms; this is their construction.
+forms; the chapter on the syntax of pronouns and comparison returns to their
+cases.
 
 > मतिर् एव बलाद् गरीयसी
 >
@@ -430,7 +431,8 @@ The group from which one is singled out is in the genitive, or in the
 locative (@sutra[2.3.41]): नृणां ब्राह्मणः श्रेष्ठः "the ब्राह्मण is the best
 of men". This is the construction of the superlative, and of every word of
 superlative sense, as the ablative was of the comparative. The locative is
-taken up in the next chapter.
+taken up in the next chapter, and the superlative again in the chapter on the
+syntax of pronouns and comparison.
 
 > वाक्यं वाक्यविदां श्रेष्ठः प्रत्युवाच महीपतिम्
 >

@@ -223,7 +223,7 @@ Which pada a root takes is decided by the markers it carries in the
 Two further facts complete the picture. The passive and the impersonal are
 always आत्मनेपद (@sutra[1.3.13]), whatever the root takes in the active; so
 भक्ष्यते and गम्यताम् above. And many roots change pada after a particular
-prefix or in a particular sense: स्था "stand" is परस्मैपद, तिष्ठति, but with
+preposition or in a particular sense: स्था "stand" is परस्मैपद, तिष्ठति, but with
 सम् it is आत्मनेपद, संतिष्ठते (@sutra[1.3.22]). Those changes are listed in the chapter on the
 two padas.
 
@@ -256,13 +256,16 @@ affix is added, taken from its beginning (@sutra[1.4.13]). Before a
 termination, it is the form the verb takes there: भव in भवति.
 
 The definition of सार्वधातुक looks like a technicality, but it decides the
-shape of every verb. Before a सार्वधातुक termination in the active the root
-takes an affix, the *विकरण*, and it is this affix that differs from class to
-class: शप् for the first class (@sutra[3.1.68]), श्यन् for the fourth
-(@sutra[3.1.69]), and so on. In the passive the affix is यक् (@sutra[3.1.67]),
-whatever the class.
+shape of every verb.
 
-Now look at which लकारs this affects.
+**Definition.** The *विकरण* is the affix that a root takes, in the active,
+between itself and a सार्वधातुक termination: शप् for the first class
+(@sutra[3.1.68]), श्यन् for the fourth (@sutra[3.1.69]), and so on.
+
+It is this affix that differs from class to class. In the passive its place
+is taken by यक् (@sutra[3.1.67]), whatever the class.
+
+The reader should now see which लकारs this affects.
 
 - In लट्, लङ्, लोट् and विधिलिङ् nothing else comes between root and
   termination, the termination is सार्वधातुक, and the root takes its class

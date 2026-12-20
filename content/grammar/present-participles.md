@@ -25,8 +25,8 @@ with a meaning of their own.
 From कृ "do" come कार "doing", कर्तृ "doer", करण "instrument", कुर्वत्
 "doing", करिष्यत् "about to do", चकृवस् "having done", कृत्वा "having done"
 and कर्तुम् "to do". The first six are stems, declined like any other stem of
-their shape; the last two are indeclinable. Kāle calls the कृदन्तs *primary*
-derivatives, as against the *secondary* derivatives made with a तद्धित.
+their shape; the last two are indeclinable. These are Kāle's *primary*
+derivatives, as the chapter on secondary derivatives noted.
 
 **Definition.** The *उणादि* affixes are the कृत् affixes taught not in the
 अष्टाध्यायी itself but in a separate list, the उणादिसूत्रs. They are named
@@ -144,11 +144,6 @@ In every row the nominative plural is the third person plural with -अः for
 -अन्ति (@sutra[7.1.4]), जुह्वति; and its participle has no न् in the strong
 cases either (@sutra[7.1.78]), जुह्वतः. The genitive singular shows the weak
 stem, which is the participle itself: भवतः, कुर्वतः.
-
-> पितुर् हि वचनं कुर्वन् न कश् चिन् नाम हीयते
->
-> For no one who does his father's word is the worse for it. —
-> रामायण [2.18.31](/reader/text/ramayana?part=2.18&section=2.18.31)
 
 > कुर्वन्न् अपि व्यलीकानि यः प्रियः प्रिय एव सः
 >

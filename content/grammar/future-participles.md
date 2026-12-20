@@ -30,8 +30,8 @@ future (@sutra[3.3.14]).
 
 Since the affix स्य of the second future (@sutra[3.1.33]) still stands
 between the root and the participle's affix, the stem ends in -स्यत् in the
-परस्मैपद and in -स्यमान in the आत्मनेपद. The म् of -मान is the augment मुक्,
-which शानच् takes after a stem in अ (@sutra[7.2.82]); the न् becomes ण् after
+परस्मैपद and in -स्यमान in the आत्मनेपद. The म् of -मान is the augment म्
+that शानच् takes after a stem in अ (@sutra[7.2.82]), as in the present; the न् becomes ण् after
 the ष् of -ष्य (@sutra[8.4.2]).
 
 Everything else about the stem is already known from the second future: whether
@@ -92,7 +92,7 @@ syllable, and @sutra[7.2.10] withholds the augment only from roots of one
 syllable, so the augment stands: पिपठिषिष्यति, पिपठिषिष्यत्.
 
 **Declension.** The stem in -स्यत् is declined as the present participle in
--अत्, which the chapter on consonant stems sets out: masculine nominative
+-अत्, which the chapter on present participles sets out: masculine nominative
 करिष्यन्, accusative करिष्यन्तम्, instrumental करिष्यता. Like the participle of
 the sixth class it may take the nasal in the feminine or not (@sutra[7.1.80]):
 करिष्यन्ती or करिष्यती. The stem in -स्यमान is declined as देव, and its
@@ -160,7 +160,7 @@ stems:
 ```
 
 In Kāle: @ref[711]. He names also the rare एलिम, which a वार्त्तिक on
-@sutra[3.1.96] adds: पचेलिम "fit to be cooked", भिदेलिम "fit to be split".
+@sutra[3.1.96] adds; the next chapter gives it.
 
 ## तव्य and अनीय
 

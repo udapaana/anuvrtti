@@ -8,7 +8,7 @@ summary: The perfect (लिट्) — which roots reduplicate and which take t
 
 The perfect, लिट्, is the tense of the past not witnessed by the speaker
 (@sutra[3.2.115]); what that means in use is the business of the chapter on
-the tenses. Here we are concerned with its form. Most roots make it by
+the uses of the tenses. Here we are concerned with its form. Most roots make it by
 reduplication and one set of endings, peculiar to this tense; the rest make it
 with an auxiliary. We first sort the roots between the two, then recall the
 rules of reduplication, then give the endings and the one division that
@@ -30,10 +30,10 @@ Which a root takes is decided by its shape.
 
 - A root of one syllable that begins with a consonant, or with अ, आ, or a
   short इ, उ or ऋ, takes the reduplicative perfect: बभूव, चकार, आर, इयेष.
-- A root that begins with any other vowel which is long, by nature or by
-  position, takes the periphrastic perfect (@sutra[3.1.36]): ईक्ष्, ईह्,
-  उञ्छ्. "Long by position" means followed by two consonants, as the ई of
-  ईक्ष् is by क्ष्.
+- A root that begins with a vowel other than अ or आ, and whose first
+  syllable is heavy, takes the periphrastic perfect (@sutra[3.1.36]):
+  ईक्ष्, ईह्, उञ्छ्. "Heavy" is meant as the chapter on the alphabet defines
+  it: a long vowel, or a short one before a conjunct, as the उ of उञ्छ् is.
 - So does every root of more than one syllable, and every derived root: the
   causal, the tenth class, the desiderative, the denominative
   (@sutra[3.1.35]): चोरयामास, कारयाञ्चकार.
@@ -72,7 +72,7 @@ take which; @ref[491] on the roots that take both.
 ## Reduplication
 
 The root is doubled before the endings of the perfect (@sutra[6.1.8]), by the
-rules that make the present stem of the third class. The chapter on the third
+rules that make the present base of the third class. The chapter on the third
 and seventh classes sets them out; we recall them in brief.
 
 1. The first syllable is doubled, and of its consonants only the first
@@ -337,7 +337,7 @@ In Kāle: @ref[496] on initial इ and उ; @ref[497] on final इ and उ;
 ## A penultimate अ: पेचुः
 
 A root with अ between two single consonants, whose first consonant is not
-changed by reduplication, has a weak stem of a shape of its own. Before a weak
+changed by reduplication, has a weak base of a shape of its own. Before a weak
 ending the reduplicative syllable is dropped and the अ becomes ए
 (@sutra[6.4.120]): पच् → पेचुः, पेचिव; शक् → शेकुः. The same happens before
 थ when थ takes इ (@sutra[6.4.121]): पेचिथ, beside पपक्थ.
@@ -391,10 +391,9 @@ In Kāle: @ref[500].
 
 ## सम्प्रसारण
 
-**Definition.** *सम्प्रसारण* is the replacement of a semivowel by the
-corresponding vowel: य् by इ, व् by उ, र् by ऋ, ल् by ऌ (@sutra[1.1.45]).
-When it happens, the vowel that followed the semivowel is lost into the new
-one (@sutra[6.1.108]): वच् → उ-च्, not उअच्.
+सम्प्रसारण, as the chapter on the first group defined it, is the replacement
+of a semivowel by its vowel, with the vowel that followed it lost into the
+new one (@sutra[1.1.45], @sutra[6.1.108]): वच् → उ-च्, not उअच्.
 
 Two lists of roots take सम्प्रसारण in the perfect.
 
@@ -483,7 +482,7 @@ In Kāle: @ref[502] gives the lists, @ref[503] the reduplicative syllable,
 
 ## The वेट् roots
 
-A *वेट्* root, as the chapter on the general tenses defines it, takes इ or
+A वेट् root, as the chapter on the general tenses defines it, takes इ or
 not. Two groups are meant: the roots marked with ऊ in the list of roots
 (@sutra[7.2.44]), such as गुह्, मृज्, अञ्ज्, क्लिद्, and the roots of the
 group of रध् (@sutra[7.2.45]): रध्, नश्, तृप्, दृप्, द्रुह्, मुह्, स्नुह्,

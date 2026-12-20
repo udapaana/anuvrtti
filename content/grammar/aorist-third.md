@@ -133,9 +133,9 @@ order, and then work three examples.
    अभ्यास becomes long, unless a conjunct follows it.
 6. **The augment and the endings** are added as in the previous section.
 
-The words *light* and *heavy* are used here exactly as in verse: a syllable is
-heavy if its vowel is long, or short and followed by a conjunct, and light
-otherwise. The condition of step 4 is on the syllable of the root after the
+The words light and heavy are used as the chapter on the alphabet defines
+them: a syllable is heavy if its vowel is long, or short and followed by a
+conjunct, and light otherwise. The condition of step 4 is on the syllable of the root after the
 अभ्यास, as step 2 has left it; step 5 asks besides that the अभ्यास itself be
 light.
 

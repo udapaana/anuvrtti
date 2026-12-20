@@ -360,7 +360,7 @@ are marked इर् in the धातुपाठ, and for such roots अङ् 
 "weep", रुध् "obstruct", स्कन्द्, दृश्. @sutra[3.1.58] adds a few more by
 name, among them जॄ "grow old", स्तम्भ् "prop", म्रुच्, म्लुच्, ग्रुच्,
 ग्लुच् "go", and श्वि. The alternative is the fourth form for an अनिट् root
-and the fifth for a सेट् one, as the chapter on the augment इ would lead one
+and the fifth for a सेट् one, as the chapter on the general tenses and the augment इ would lead one
 to expect.
 
 ```verbforms

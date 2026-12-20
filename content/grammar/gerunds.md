@@ -322,8 +322,8 @@ Every change that a root undergoes before a कित् affix it undergoes befo
   कॄ, अवकीर्य; पॄ, आपूर्य. The same lengthening gives दिव्, प्रदीव्य.
 - **The nasal is lost** (@sutra[6.4.24]): बन्ध्, निबध्य.
 - **A final diphthong becomes आ** (@sutra[6.1.45]): दे, आदाय; त्रै,
-  परित्राय. And मि, मी (of the ninth class) and दी take आ before य
-  (@sutra[6.1.50]): अनुमाय, उपदाय; ली may (@sutra[6.1.51]): विलाय or विलीय.
+  परित्राय. And मि (of the fifth class), मी (of the ninth) and दी take आ
+  before य (@sutra[6.1.50]): अनुमाय, उपदाय; ली may (@sutra[6.1.51]): विलाय or विलीय.
 
 One change does not carry over. The ई that दा, धा, मा, स्था, गा, पा, हा
 and सो take before a consonant (@sutra[6.4.66]) is not taken before य

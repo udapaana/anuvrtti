@@ -6,7 +6,7 @@ kale: 640-660
 summary: The denominative — the affixes क्यच्, काम्यच्, क्यङ्, क्यष्, णिङ्, णिच् and यक्, and the bare noun conjugated as a root — what each means, what it does to the stem, and how the verb so made is conjugated.
 ---
 
-The chapter on the verb named four kinds of derivative verb, and the last of
+The chapter on the verb's machinery named four kinds of derivative verb, and the last of
 them, the denominative, is a verb made from a noun. The causal, the
 desiderative and the frequentative each have one affix; the denominative has
 seven, and an eighth way of making a verb with no affix at all. They differ in
@@ -183,7 +183,7 @@ rows:
   - { root: पाचिका, lakara: लट्, gloss: cook, at: { 3.s: पाचिकायते, 3.p: पाचिकायन्ते, 1.s: पाचिकाये } }
 ```
 
-The 1st singular has no अ before its ending, because the ए of the
+The first person singular has no अ before its ending, because the ए of the
 आत्मनेपद replaces the अ of the base (@sutra[6.1.97]): कृष्णाये, as भवे beside
 भवते.
 
@@ -247,7 +247,7 @@ class.
 
 - A final इ, उ or ऋ takes गुण before the अ (@sutra[7.3.84]): कवि → कवयति
   "plays the poet", वि "bird" → वयति, पितृ → पितरति "acts the father".
-- A final अ and the अ of the class make one अ (@sutra[6.1.97]); in the 1st
+- A final अ and the अ of the class make one अ (@sutra[6.1.97]); in the first
   person it is lengthened (@sutra[7.3.101]). अ, a name of विष्णु, gives अति
   "acts like विष्णु", अमि; कृष्ण gives कृष्णति, कृष्णामि. Kāle prints
   कृष्णाति, but by the rule just cited the two अ make a short one.
@@ -333,7 +333,7 @@ and the words of the tenth class. उपवीणयति "plays the lute to", 
 "strokes the hair", त्वचयति "skins", वर्णयति "describes", अवचूर्णयति
 "sprinkles with powder". The same सूत्र gives सत्याप, and a वार्त्तिक adds
 अर्थ and वेद with the same आप: सत्यापयति "declares true", अर्थापयति,
-वेदापयति.
+वेदापयति (@ref[658]).
 
 Several of these words stand in the धातुपाठ among the roots of the tenth
 class, and their forms are the forms of that class.

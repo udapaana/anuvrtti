@@ -3,7 +3,7 @@ title: The two padas
 part: Verbs
 order: 650
 kale: 661-664
-summary: Why a root takes परस्मैपद or आत्मनेपद — the meaning of the choice, the causal, the exchange of action — and the roots that change pada with a preverb or a sense.
+summary: Why a root takes परस्मैपद or आत्मनेपद — the meaning of the choice, the causal, the exchange of action — and the roots that change pada with a preposition or a sense.
 ---
 
 The chapter on the verb's machinery gave the rule that decides the pada of a
@@ -12,7 +12,7 @@ unaccented vowel takes the आत्मनेपद (@sutra[1.3.12]); one marked
 with a circumflexed vowel takes either (@sutra[1.3.72]); every other takes
 the परस्मैपद (@sutra[1.3.78]). This chapter is about everything that rule
 leaves open: what the choice means when a root may take either pada, how the
-causal chooses, and the long list of roots whose pada is changed by a preverb
+causal chooses, and the long list of roots whose pada is changed by a preposition
 or by a particular sense.
 
 That list is long because पाणिनि made it long. The सूत्रs from
@@ -142,7 +142,7 @@ the eight roots.
 what belongs to another, or two agents doing the same thing to each other.
 
 A verb that expresses it takes the आत्मनेपद (@sutra[1.3.14]), and the
-preverbs वि and अति together usually mark it: ब्राह्मणः सस्यानि व्यतिलुनीते
+prepositions वि and अति together usually mark it: ब्राह्मणः सस्यानि व्यतिलुनीते
 "the ब्राह्मण reaps the corn", which is the work of another class;
 संप्रहरन्ते राजानः "the kings trade blows". The chapter on the second class
 gave व्यतिस्ते from अस्.
@@ -158,16 +158,16 @@ optional; here such a word removes it.
 
 In Kāle: @ref[662].
 
-## Roots that change pada with a preverb
+## Roots that change pada with a preposition
 
 The rest of the chapter is a list, and it cannot be derived from anything
 above: each entry is a सूत्र or a वार्त्तिक about one root. Kāle gives it
 alphabetically, root by root. We group it instead by what decides the pada,
-which is either the preverb alone or the preverb together with a sense.
+which is either the preposition alone or the preposition together with a sense.
 
-### The preverb alone: आत्मनेपद
+### The preposition alone: आत्मनेपद
 
-After these preverbs a root that takes the परस्मैपद, or either pada, takes
+After these prepositions a root that takes the परस्मैपद, or either pada, takes
 the आत्मनेपद.
 
 - विश् with नि (@sutra[1.3.17]): निविशते "settles", and so with अभि-नि.
@@ -184,7 +184,7 @@ the आत्मनेपद.
 
 ```verbforms
 cells: [3.s, 3.p, 1.s]
-caption: The plain root, and the same root after a preverb
+caption: The plain root, and the same root after a preposition
 rows:
   - { root: विश्, dhatu: { aupadeshika: 'vi\Sa~', gana: Tudadi }, lakara: लट्, gloss: enter }
   - { root: विश्, dhatu: { aupadeshika: 'vi\Sa~', gana: Tudadi, prefixes: [ni] }, lakara: लट्, gloss: "with नि: settle" }
@@ -194,19 +194,19 @@ rows:
   - { root: क्री, dhatu: { aupadeshika: 'qukrI\Y', gana: Kryadi, prefixes: [vi] }, lakara: लट्, gloss: "with वि: sell" }
 ```
 
-The first row has no preverb and the परस्मैपद alone; the second, the
+The first row has no preposition and the परस्मैपद alone; the second, the
 आत्मनेपद alone. स्था alone takes the परस्मैपद, तिष्ठति, and क्री, a root
-with ञ्, takes either; after the preverbs both are fixed.
+with ञ्, takes either; after the prepositions both are fixed.
 
-Each rule belongs to its root, not to the preverb. सम् fixes the pada of
+Each rule belongs to its root, not to the preposition. सम् fixes the pada of
 स्था, but सम्-गम् has a rule of its own, and takes the आत्मनेपद only when intransitive (@sutra[1.3.29]), सखीभिः
 संगच्छते "she meets her friends", but ग्रामं संगच्छति "he goes to the
 village".
 
-### The preverb alone: परस्मैपद
+### The preposition alone: परस्मैपद
 
 These run the other way. Each root takes the आत्मनेपद or either pada alone,
-and the परस्मैपद after the preverb.
+and the परस्मैपद after the preposition.
 
 - कृ with अनु or परा (@sutra[1.3.79]): अनुकरोति "imitates".
 - क्षिप् with अभि, प्रति or अति (@sutra[1.3.80]): प्रतिक्षिपति.
@@ -218,7 +218,7 @@ and the परस्मैपद after the preverb.
 
 ```verbforms
 cells: [3.s, 3.p, 1.s]
-caption: Roots that become परस्मैपद after a preverb
+caption: Roots that become परस्मैपद after a preposition
 rows:
   - { root: रम्, dhatu: { aupadeshika: 'ra\ma~\', gana: Bhvadi }, lakara: लट्, gloss: delight in }
   - { root: रम्, dhatu: { aupadeshika: 'ra\ma~\', gana: Bhvadi, prefixes: [vi] }, lakara: लट्, gloss: "with वि: cease" }
@@ -229,12 +229,12 @@ rows:
 
 ## Roots that change pada with a sense
 
-In this group the preverb is not enough: the root takes the आत्मनेपद only in
+In this group the preposition is not enough: the root takes the आत्मनेपद only in
 a stated sense, or only when it is intransitive, or only when its object is a
 part of the agent's own body. We take the commonest roots, and leave the
 rest to a list at the end.
 
-**स्था.** Besides the four preverbs above, स्था takes the आत्मनेपद:
+**स्था.** Besides the four prepositions above, स्था takes the आत्मनेपद:
 
 - alone, when it means "disclose one's mind to" or "defer to as judge"
   (@sutra[1.3.23]): गोपी कृष्णाय तिष्ठते "the cowherd woman shows कृष्ण
@@ -260,7 +260,7 @@ with अप when it means "deny" (@sutra[1.3.44]): शतम् अपजान�
 rite] by means of the ghee"; with सम् or प्रति,
 except in the sense of remembering with longing (@sutra[1.3.46]): शतं
 प्रतिजानीते "he acknowledges a hundred", but मातुः संजानाति "he thinks
-longingly of his mother"; and with no preverb at all, when the fruit goes to
+longingly of his mother"; and with no preposition at all, when the fruit goes to
 the agent (@sutra[1.3.76]): गां जानीते.
 
 > सुग्रीवः स्थापितो राज्ये सहितः सर्ववानरैः
@@ -274,10 +274,6 @@ the agent (@sutra[1.3.76]): गां जानीते.
 "protect" (@sutra[1.3.66]): ओदनं भुङ्क्ते "he eats rice", दुःखशतानि
 भुङ्क्ते "he suffers a hundred sorrows", but महीं भुनक्ति "he protects the
 earth".
-
-> काको ऽपि जीवति चिराय बलिं च भुङ्क्ते
->
-> A crow too lives long, and eats the offering. — हितोपदेश 2.43
 
 > नैतच् चित्रं यद् अयम् उदधिश्यामसीमां धरित्रीम्
 > एकः कृत्स्नां नगरपरिघप्रांशुबाहुर् भुनक्ति
@@ -298,7 +294,7 @@ his mouth". The exception lapses when the mouth is another's: पतङ्गस
 > does not pick it up by itself; it waits for a man's effort. — हितोपदेश,
 > introduction 35
 
-**युज्.** With प्र or उप, or by a वार्त्तिक with any preverb that begins or
+**युज्.** With प्र or उप, or by a वार्त्तिक with any preposition that begins or
 ends in a vowel, युज् takes the आत्मनेपद, except of sacrificial vessels
 (@sutra[1.3.64]): प्रयुङ्क्ते, उपयुङ्क्ते, नियुङ्क्ते; but यज्ञपात्राणि
 प्रयुनक्ति "he sets out the sacrificial vessels".
@@ -337,11 +333,11 @@ the boy", कर्मकरान् उपनयते "he hires labourers". W
 (@sutra[1.3.37]): क्रोधं विनयते "he subdues his anger", but गुरोः क्रोधं
 विनयति "he appeases his teacher's anger".
 
-**क्रम्.** Without a preverb the root takes either pada (@sutra[1.3.43]),
+**क्रम्.** Without a preposition the root takes either pada (@sutra[1.3.43]),
 and the आत्मनेपद in the senses
 of unchecked movement, energy and growth (@sutra[1.3.38]): ऋचि क्रमते बुद्धिः
 "his mind moves freely in the ऋग्वेद". In those senses it keeps the आत्मनेपद
-after उप and परा but no other preverb (@sutra[1.3.39]): पराक्रमते, but
+after उप and परा but no other preposition (@sutra[1.3.39]): पराक्रमते, but
 संक्रामति. It takes it also with आ of a heavenly body rising
 (@sutra[1.3.40]), आक्रमते सूर्यः; with वि of a graceful step
 (@sutra[1.3.41]); and with प्र and उप in the sense "begin" (@sutra[1.3.42]),
@@ -394,7 +390,7 @@ mispronouncing the word".
 The reader may pass over this section on a first reading. Each root is
 in Kāle's list with an example.
 
-- अस् "throw" and ऊह् take either pada after any preverb: निरस्यति or
+- अस् "throw" and ऊह् take either pada after any preposition: निरस्यति or
   निरस्यते, अपोहति or अपोहते.
 - ऋ, ऋच्छ्, प्रच्छ्, स्वृ, श्रु and विद् with सम्, when intransitive
   (@sutra[1.3.29]): समारन्त, संपृच्छते, संशृणुते. सम्-विद् may also add र्

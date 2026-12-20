@@ -6,7 +6,7 @@ kale: 599-612
 summary: The first of the derivative verbs — the affix णिच् and what it means, the base it makes, the augments प् and य्, the inserted nasal, and the roots whose causal is irregular.
 ---
 
-The chapter on the verb divided the roots into primitive and derivative, and
+The chapter on the verb's machinery divided the roots into primitive and derivative, and
 named four kinds of derivative verb: the causal, the desiderative, the
 frequentative and the denominative. This chapter and the three after it take
 them in turn. The causal comes first because it needs almost nothing new. Its
@@ -113,7 +113,7 @@ rows:
 > understanding, and so he is called the गुरु. —
 > रामायण [2.103.3](/reader/text/ramayana?part=2.103&section=2.103.3)
 
-A few मित् roots may lengthen after all, when no prefix stands before them:
+A few मित् roots may lengthen after all, when no preposition stands before them:
 वम्, नम्, वन्, ज्वल्, ह्वल्, ह्मल्. So नमयति or नामयति, but प्रणमयति only.
 
 ```verbforms
@@ -167,7 +167,7 @@ rows:
 in the sense "kill, satisfy, sharpen" are मित्, and so shorten their आ
 before the प्, by @sutra[6.4.92] again: क्षपयति, श्रपयति, संज्ञपयति "slays
 (a victim)". ज्ञा "know" is not मित्: ज्ञापयति "makes known". ग्लै "be
-weary" and स्ना "bathe" shorten or not, when no prefix stands before them:
+weary" and स्ना "bathe" shorten or not, when no preposition stands before them:
 ग्लपयति or ग्लापयति, स्नपयति or स्नापयति, but उपस्नापयति only.
 
 ```verbforms
@@ -206,8 +206,7 @@ rows:
   - { root: पा, dhatu: { aupadeshika: 'pA\', gana: Bhvadi, sanadi: [Ric] }, lakara: लट्, pada: P, gloss: make drink }
 ```
 
-Two roots take other consonants. पा "protect" takes ल्, by a rule outside
-the सूत्रs: पालयति "protects", which has lost the sense of a causal. वा
+Two roots take other consonants. पा "protect" takes ल्, by a वार्त्तिक: पालयति "protects", which has lost the sense of a causal. वा
 "blow", in the sense "fan, shake", takes ज् (@sutra[7.3.38]): वाजयति.
 
 ```verbforms
@@ -262,8 +261,7 @@ rows:
 
 **A final vowel dropped.** दीधी "shine" and वेवी "go" drop their final ई
 before य or इ (@sutra[7.4.53]), and so before णिच्: दीधयति, वेवयति.
-दरिद्रा "be poor" drops its आ before any affix of the general tenses, by a
-rule outside the सूत्रs, and so has दरिद्रयति, not दरिद्रापयति.
+दरिद्रा "be poor" drops its आ before any affix of the general tenses, by a वार्त्तिक, and so has दरिद्रयति, not दरिद्रापयति.
 
 ```verbforms
 cells: [3.s, 3.p, 1.s]
@@ -416,7 +414,7 @@ rows:
   चययति.
 - स्फाय् "swell": व् for य् (@sutra[7.3.41]), स्फावयति.
 - शद् "fall": शातयति "fells", but शादयति "makes go" (@sutra[7.3.42]).
-- प्री "please" and धू "shake": a न् is added, by a rule outside the सूत्रs:
+- प्री "please" and धू "shake": a न् is added, by a वार्त्तिक:
   प्रीणयति, धूनयति.
 
 **Rarer still.**
@@ -428,7 +426,7 @@ rows:
 - ली "cling" and ला: in the sense "melt fat", लीनयति or लालयति
   (@sutra[7.3.39]); otherwise विलापयति or विलाययति.
 - रञ्ज् "dye": रञ्जयति, which also means "please"; but रजयति "hunts deer",
-  by a rule outside the सूत्रs.
+  by a वार्त्तिक.
 - क्नूय् and क्ष्माय्, which Kāle lists here, are covered by
   @sutra[7.3.36], as the section on प् showed: क्नोपयति, क्ष्मापयति. Kāle
   prints क्ष्माययति.

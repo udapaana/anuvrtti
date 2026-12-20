@@ -24,7 +24,7 @@ but most of them are named in a handful of सूत्रs, and a few of them (
 ## The base in अ
 
 In the four special tenses a root does not take its ending directly. A sign
-of the class, the विकरण, is added first, and the ending is added to the
+of the class, the विकरण of the chapter on the verb's machinery, is added first, and the ending is added to the
 result. In the first group the signs are these.
 
 | class | name | sign | added to the root | example |
@@ -157,14 +157,13 @@ gloss: see
 > [6.104.20](/reader/text/ramayana?part=6.104&section=6.104.20), of लक्ष्मण
 > after सीता has spoken.
 
-**The preverb.** The augment belongs to the base: the सूत्र that gives it
-stands under the heading अङ्गस्य (@sutra[6.4.1]), and a preverb is no part of
-the base. So when a root has a preverb the augment comes between them: प्र +
-हृ → प्राहरत्, अनु + भू → अन्वभवत्, उप + आ + गम् → उपागच्छत्. The preverb
-then joins the augmented form by the usual sandhi.
+**The preposition.** As the chapter on indeclinables showed, the augment
+belongs to the base, and a preposition is no part of the base; so the augment
+comes between them, and the preposition joins the augmented form by the usual
+sandhi: प्र + हृ → प्राहरत्, अनु + भू → अन्वभवत्, उप + आ + गम् → उपागच्छत्.
 
 ```verbforms
-caption: Initial vowels and preverbs
+caption: Initial vowels and prepositions
 cells: [3.s, 3.p, 1.s]
 rows:
   - { root: उक्ष्, dhatu: { aupadeshika: 'ukza~', gana: Bhvadi }, lakara: लङ्, gloss: sprinkle }
@@ -423,13 +422,20 @@ may take श्यन् in place of their own sign (@sutra[3.1.70]): भ्र�
 **Roots that take the fifth-class sign.** धिन्व् "please" and कृण्व् "hurt"
 are conjugated as if of the fifth class (@sutra[3.1.80]): धिनोति, कृणोति. अक्ष्
 "pervade" may be (@sutra[3.1.75]), and so may तक्ष् "pare" when it means "make
-thin" (@sutra[3.1.76]): अक्षति or अक्ष्णोति. The chapter on the fifth class
-explains the forms.
+thin" (@sutra[3.1.76]): अक्षति or अक्ष्णोति. The chapter on classes 5, 8 and 9 explains the forms.
 
 In Kāle: @ref[395], where the first-class roots are listed with Kāle's notes
 on each.
 
 ## Irregular bases: the fourth class
+
+One root here, and four in the sixth class, need a term that the later
+chapters use constantly.
+
+**Definition.** *सम्प्रसारण* is the replacement of a semivowel by the
+corresponding vowel: य् by इ, व् by उ, र् by ऋ, ल् by ऌ (@sutra[1.1.45]).
+When it happens, the vowel that followed the semivowel is lost into the new
+one (@sutra[6.1.108]): व्यध् → विध्, not विअध्.
 
 - शम् "be calm" and seven more (तम्, दम्, श्रम्, भ्रम्, क्षम्, क्लम्, मद्)
   lengthen their vowel before श्यन् (@sutra[7.3.74]): शाम्यति, श्राम्यति,
@@ -444,7 +450,7 @@ on each.
   क् or ङ् (@sutra[6.4.24]): भ्रश्यति, रज्यति.
 - मिद् "be unctuous" takes गुण in spite of the sign (@sutra[7.3.82]):
   मेद्यति.
-- यस् "strive" may take शप् as well, unless it has a preverb
+- यस् "strive" may take शप् as well, unless it has a preposition
   (@sutra[3.1.71]); with सम् it may still (@sutra[3.1.72]). So यस्यति or
   यसति, संयस्यति or संयसति, but प्रयस्यति only.
 

@@ -247,8 +247,8 @@ In Kāle: @ref[776].
 
 ## The कृत् affixes
 
-A *कृत्* affix is any affix added to a root that is not a personal ending
-(@sutra[3.1.93]). The participles, the gerunds and the infinitive are made by
+A कृत् affix, as the chapter on secondary derivatives defined it, is any
+affix added to a root that is not a personal ending (@sutra[3.1.93]). The participles, the gerunds and the infinitive are made by
 कृत् affixes, and so is a great part of the ordinary vocabulary: कर्ता
 "doer", पाक "cooking", कृति "deed", भोजन "food". Kāle closes his account of
 the verb with a list of nearly all the common affixes of this second kind,

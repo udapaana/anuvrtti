@@ -25,17 +25,11 @@ Then the irregular roots, which in this class are many and common: अस् "be
 ### Strong and weak
 
 The chapter on classes 5, 8 and 9 divides the terminations of the four special
-tenses into strong and weak, and we recall the division. The *strong*
-terminations are the three singulars of the present and the imperfect, the
+tenses into strong and weak, and gives the reason: the strong ones are those
+marked with प्, the three singulars of the present and the imperfect, the
 third singular of the imperative, and the first person of the imperative in
-all three numbers and both padas. All the others are *weak*.
-
-Before a strong termination the root's vowel takes गुण (@sutra[7.3.84]): इ
-+ ति → एति. Before a weak one it does not. The reason is formal.
-@sutra[1.2.4] treats every special termination that is not marked with प्
-as marked with ङ्, and @sutra[1.1.5] forbids गुण before an affix so marked.
-The strong terminations are exactly the ones marked with प् (the singulars
-तिप्, सिप्, मिप्, and the first person of the imperative by @sutra[3.4.92]).
+both padas. Before a strong termination the root's vowel takes गुण
+(@sutra[7.3.84]): इ + ति → एति. Before a weak one it does not.
 
 In the first group this division did no work, because the root was never
 next to a termination. Here it does: एति but इतः, द्वेष्टि but द्विष्टः.
@@ -92,7 +86,7 @@ the join of root and termination, and the tables below can be checked against
 it cell by cell.
 
 In Kāle: @ref[417] on -धि; @ref[418] on the lost -स् and -त्; @ref[419] on
-the class; the sandhi rules at @ref[416], in the chapter before.
+the class; the sandhi rules at @ref[416].
 
 ## Roots in vowels
 

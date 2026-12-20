@@ -14,7 +14,7 @@ itself, with no class sign, so that a verb of the fourth class and a verb of
 the ninth make their futures in the same way. What the chapter on the general
 tenses established therefore applies here without change: whether the root
 takes the augment इ, which roots substitute another form, and which keep their
-present stem. This chapter adds two things to it, the endings of the three
+present base. This chapter adds two things to it, the endings of the three
 tenses and the handful of roots that treat the augment इ differently here
 than elsewhere.
 
@@ -34,8 +34,8 @@ ending.
 
 - In the third person the endings are replaced by डा, रौ, रस्
   (@sutra[2.4.85]), in both padas. डा has the marker ड्, and before such an
-  ending the last vowel of the stem, with what follows it, is dropped
-  (@sutra[6.4.143], extended by a वार्त्तिक to a stem that is not भ): दा-तास् + डा → दाता. Before रौ and रस् the स् of तास्
+  ending the last vowel of the base, with what follows it, is dropped
+  (@sutra[6.4.143], extended by a वार्त्तिक to a base that is not भ): दा-तास् + डा → दाता. Before रौ and रस् the स् of तास्
   is dropped (@sutra[7.4.51]): दातारौ, दातारः.
 - Before an ending that begins with स् the स् of तास् is dropped
   (@sutra[7.4.50]): दातासि, दातासे.
@@ -70,7 +70,7 @@ the grammar's derivation, which runs through तास् as above.
 
 ### The root before तास्
 
-तास् is strong. The root therefore takes गुण of a final vowel or of a short
+तास् is not marked with क् or ङ्, and so forbids nothing. The root therefore takes गुण of a final vowel or of a short
 penultimate vowel (@sutra[7.3.84], @sutra[7.3.86]): नी → नेता, बुध् → बोद्धा.
 
 तास् begins with a consonant other than य्, so the augment इ is added to it
@@ -103,7 +103,7 @@ rows:
 > रामायण [6.31.56](/reader/text/ramayana?part=6.31&section=6.31.56)
 
 **A penultimate ऋ.** An अनिट् root with ऋ before its last consonant may change
-it to र before a strong affix beginning with a consonant other than a nasal or
+it to र before an affix not marked with क् that begins with a consonant other than a nasal or
 a semivowel (@sutra[6.1.59]): सृप् → सर्प्ता or स्रप्ता, तृप् → तर्प्ता or
 त्रप्ता. For सृज् and दृश् the change is obligatory (@sutra[6.1.58]), as the
 chapter on the general tenses has said: स्रष्टा, द्रष्टा.
@@ -118,10 +118,10 @@ In Kāle: @ref[468] gives the endings, @ref[469] the augment इ, @ref[470] the
 *conditional* is formed in the same way with the endings of the imperfect, and
 with the augment अ before the root (@sutra[6.4.71]).
 
-स्य ends in अ, and the endings meet it as they meet the stem of a verb of the
+स्य ends in अ, and the endings meet it as they meet the base of a verb of the
 first class, which the chapter on that group sets out: the अ is lengthened
 before म् and व् (शक्ष्यामि, शक्ष्यावः), and is lost before an ending that
-begins with अ (शक्ष्यन्ति). The second future is thus the present of a stem in
+begins with अ (शक्ष्यन्ति). The second future is thus the present of a base in
 -स्य, and the conditional its imperfect. A root that begins with a vowel takes
 आ instead of अ, and the two vowels combine as in the imperfect
 (@sutra[6.4.72]): ईक्ष् → ऐक्षिष्यत, अद् → आत्स्यत्.
@@ -162,8 +162,8 @@ Kāle's tables print शक्ष्मामः for शक्ष्यामः
 
 ### The root before स्य
 
-What was said of the root before तास् holds before स्य as well. स्य is strong,
-so the root takes गुण; it begins with a consonant other than य्, so the
+What was said of the root before तास् holds before स्य as well. स्य is no more marked
+than तास्, so the root takes गुण; it begins with a consonant other than य्, so the
 augment इ is added according as the root is सेट्, अनिट् or वेट्. One root in
 the three tenses shows how closely they run together.
 
@@ -392,7 +392,7 @@ outside the perfect (@sutra[7.1.62]): so रधिता or रद्धा, र
 - Roots in ए, ऐ, ओ are treated as ending in आ, and मि, मी, दी take आ, ली
   optionally, as the chapter on the general tenses explains: दाता from दो,
   मास्यति, लेष्यति or लास्यति; @ref[487].
-- गुप्, धूप्, विच्छ्, कम् and ऋत् may keep their present stem: गोपायिता beside
+- गुप्, धूप्, विच्छ्, कम् and ऋत् may keep their present base: गोपायिता beside
   गोपिता and गोप्ता; कामयिता beside कमिता; @ref[487].
 - The roots of the sixth class that take no गुण (कुट् and its group) keep
   their vowel here too: कुटिता, and from धू of that class धुविता; @ref[487].
@@ -400,5 +400,6 @@ outside the perfect (@sutra[7.1.62]): so रधिता or रद्धा, र
 - स्वृ is वेट् before तास् (स्वरिता or स्वर्ता) but सेट् before स्य
   (स्वरिष्यति), by the rule for roots in ऋ above; @ref[487].
 - The rest of @ref[486] puts ई for the आ of दा, धा, मा, स्था, पा, हा and सो
-  before a weak ending that begins with a consonant (@sutra[6.4.66]). That
-  concerns other tenses, not these, whose affixes are strong.
+  before an affix marked with क् or ङ् that begins with a consonant
+  (@sutra[6.4.66]). That concerns other tenses, not these, whose affixes are
+  not so marked.

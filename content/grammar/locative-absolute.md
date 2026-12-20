@@ -32,7 +32,7 @@ not cook; but the rice that is cooked is in the pot, and so the pot is the
 - गिरिगर्भे स्वपिति, he sleeps in a mountain cave (the agent is in it);
 - कर्णे कथयति, he tells it into the ear.
 
-The कौमुदी, commenting on the same सूत्र, distinguishes three kinds of
+The सिद्धान्तकौमुदी, commenting on the same सूत्र, distinguishes three kinds of
 support, and the distinction is worth having because the third is where most
 of the chapter's later uses belong. A support may be one of contact: कटे
 आस्ते, he sits on the mat. It may pervade the thing it holds: तिलेषु तैलम्,
@@ -50,7 +50,7 @@ one case.
 The locative names the time of an action as readily as its place: तस्मिन्
 काले, at that time; दिनान्ते, at the close of day. A point of time is in the
 locative; a stretch of time through which the action lasts is in the
-accusative, as the chapter on the accusative explains.
+accusative, as the chapter on the कारकs explains.
 
 ### Words that take the locative by name
 
@@ -74,7 +74,7 @@ action falls on, the thing sought is put in the locative (the वार्त्
 निमित्तात् कर्मयोगे): चर्मणि द्वीपिनं हन्ति, दन्तयोः हन्ति कुञ्जरम्, he
 kills the panther for its skin, the elephant for its tusks. The skin is part of the panther; that is the union the rule asks for. Where
 there is no such union, the purpose is in the dative, as the chapter on the
-dative explains. The instrumental is sometimes found as well: वेतनेन धान्यं
+instrumental and the dative explains. The instrumental is sometimes found as well: वेतनेन धान्यं
 लुनाति, he reaps the grain for wages.
 
 In Kāle: @ref[864].
@@ -99,7 +99,8 @@ other case is the genitive.
    the genitive or the locative (@sutra[2.3.41]): नृणां ब्राह्मणः श्रेष्ठः or
    नृषु ब्राह्मणः श्रेष्ठः, among men the ब्राह्मण is best. The reader should
    keep this apart from the comparison of two separate groups, where the
-   ablative is used (@sutra[2.3.42]), as the chapter on the ablative explains.
+   ablative is used (@sutra[2.3.42]), as the chapter on the ablative and the
+   genitive explains.
 4. With प्रसित and उत्सुक (intent on, eager for), the locative or the
    instrumental (@sutra[2.3.44]): हरौ उत्सुकः or हरिणा उत्सुकः.
 5. With the name of a नक्षत्र used for the time it marks, the locative or the
@@ -112,11 +113,11 @@ Two more uses complete the list. उप in the sense "more than" and अधि i
 sense "lord of" are कर्मप्रवचनीयs (@sutra[1.4.87], @sutra[1.4.97]), and they
 take the locative (@sutra[2.3.9]): उप परार्धे हरेः गुणाः, the virtues of हरि
 exceed a परार्ध; अधि भुवि रामः, राम is lord over the earth. In their other
-senses they take the accusative, as the chapter on the accusative explains.
+senses they take the accusative, as the chapter on the कारकs explains.
 And the words for "far" and "near", दूर, अन्तिक, समीप and the like, which the
-chapter on the ablative gives in the accusative, instrumental and ablative
+chapter on the ablative and the genitive gives in the accusative, instrumental and ablative
 (@sutra[2.3.35]), may stand in the locative too: ग्रामस्य दूरे, far from the
-village; तस्याः समीपे, near her. The कौमुदी takes this locative from the च
+village; तस्याः समीपे, near her. The सिद्धान्तकौमुदी takes this locative from the च
 of @sutra[2.3.36].
 
 In Kāle: @ref[865] to @ref[867], and @ref[869] to @ref[873]; साधु and

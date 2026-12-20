@@ -3,13 +3,13 @@ title: Classes 5, 8 and 9
 part: Verbs
 order: 530
 kale: 403-416
-summary: The second group of classes, whose present stem changes with the ending — strong and weak terminations, the signs नु, उ and ना, कृ, and the particular roots of the ninth class.
+summary: The second group of classes, whose present base changes with the ending — strong and weak terminations, the signs नु, उ and ना, कृ, and the particular roots of the ninth class.
 ---
 
 The four special tenses (लट्, लङ्, लोट्, विधिलिङ्) of the first group are
-made on a stem in अ that never changes: भवति, भवतः, भवन्ति. The remaining six
+made on a base in अ that never changes: भवति, भवतः, भवन्ति. The remaining six
 classes, the second, third, fifth, seventh, eighth and ninth, make up the
-*second group*, and in them the stem does change, according to the ending
+*second group*, and in them the base does change, according to the ending
 that follows. Kāle calls these "changeable bases".
 
 The change is governed by one piece of machinery, and we set it up first: the
@@ -26,12 +26,12 @@ The endings of the second group are those of the first group, with three
 differences.
 
 - In the imperative, the second person singular परस्मैपद has the ending
-  हि. In the first group the stem stands alone there (भव); here हि is added
+  हि. In the first group the base stands alone there (भव); here हि is added
   (साध्नुहि), and lost only under the rules given below.
 - The परस्मैपद potential is formed with या (the augment यासुट्,
   @sutra[3.4.103]) in place of the first group's ए: सुनुयात्, beside भवेत्.
 - In the आत्मनेपद, the endings that begin with आ keep it. In the first
-  group the stem's अ turned that आ into ए (भवेते); the rule that does so
+  group the base's अ turned that आ into ए (भवेते); the rule that does so
   applies only after अ (@sutra[7.2.81]), so here we have सुन्वाते. For the same
   reason the third person plural is अते, not अन्ते (@sutra[7.1.5]):
   सुन्वते, beside भवन्ते.
@@ -73,7 +73,7 @@ third person singular of the imperative, and the three first persons of the
 imperative; in the आत्मनेपद, the three first persons of the imperative. Every
 other termination of the special tenses is *weak*.
 
-Before a strong termination the final vowel of the stem, and a short vowel
+Before a strong termination the final vowel of the base, and a short vowel
 before its last consonant, take गुण (@sutra[7.3.84]): सुनु + ति → सुनोति.
 Before a weak termination they do not: सुनुतः.
 
@@ -97,7 +97,7 @@ without प् behave as ङित्. Before a ङित् ending गुण is
 
 The words are those of declension, where a noun's strong cases take its fuller
 stem, and the parallel is close: a fixed list of endings before which the stem
-takes its fuller form. But the lists are different, and the one must not be
+or base takes its fuller form. But the lists are different, and the one must not be
 carried over to the other.
 
 In Kāle: the terminations at @ref[403], the strong and weak at @ref[404],
@@ -117,7 +117,7 @@ is कृ, and it has a section of its own below.
 The root itself does not take गुण before नु: श्नु is a सार्वधातुक affix
 (@sutra[3.4.113]) without the marker प्, hence ङित् (@sutra[1.2.4]), and so
 सु stays सु. Only the उ of the sign is affected. Before a strong ending it
-takes गुण, and the stem is -नो (before a vowel, -नव्); before a weak ending
+takes गुण, and the base is -नो (before a vowel, -नव्); before a weak ending
 it is -नु, and three rules govern what the उ then becomes.
 
 1. Before व् and म् it may be dropped, unless two consonants precede it
@@ -149,7 +149,7 @@ gloss: press out
 ```
 
 The other three special tenses are built in the same way. The table gives
-the cells in which the strong and weak stems can be told apart.
+the cells in which the strong and weak bases can be told apart.
 
 ```verbforms
 cells: [3.s, 3.p, 2.s, 1.s, 1.d]
@@ -405,24 +405,18 @@ classes.
 
 ## The sandhi of the second group
 
-The reader may pass over this section until the chapters on the second class
-and on the third and seventh classes, which use it. In those classes the
-endings are added straight to a root that ends in a consonant, or to a
-reduplicated root, and the meeting of the two needs rules that the fifth,
-eighth and ninth classes, whose sign always stands between, do not. Kāle
-gathers them here. Most are the rules of consonant sandhi already met; what
-is particular is listed below.
-
-| | rule | example |
-|---|---|---|
-| 1 | A root's final उ takes वृद्धि before a strong ending that begins with a consonant (@sutra[7.3.89]). | नु + मि → नौमि |
-| 2 | A root's final इ, उ, long or short, becomes इय्, उव् before a weak ending that begins with a vowel (@sutra[6.4.77]). | नु + अन्ति → नुवन्ति |
-| 3 | A root's final ह् becomes ढ् before a consonant other than a nasal or semivowel, and at the end of a word (@sutra[8.2.31]); in a root beginning with द्, घ् (@sutra[8.2.32]). | लिह् + ति → लेढि; दुह् + ति → दोग्धि |
-| 4 | त् and थ् of an ending become ध् after a voiced aspirate (@sutra[8.2.40]). | दुह् + ति → दोग्धि; रुध् → रुणद्धि |
-| 5 | ढ् and ष् become क् before स् (@sutra[8.2.41]). | द्विष् + सि → द्वेक्षि; लिह् + सि → लेक्षि |
-| 6 | न् and म् before a consonant become the nasal of its class, and अनुस्वार before a sibilant or ह् (@sutra[8.3.24]). | हन् + सि → हंसि |
-| 7 | A root's final इ, ई, with no conjunct before it, becomes य् before a weak ending that begins with a vowel, when the stem has more than one syllable (@sutra[6.4.82]). | बिभी + अति → बिभ्यति |
-| 8 | A root's final द् may become विसर्ग in the imperfect second singular (@sutra[8.2.75]); a root's final स् becomes त् before the ending त् (@sutra[8.2.73]), and optionally before स् (@sutra[8.2.74]). | अवेः or अवेत्; अशात्, अशाः or अशात् |
-| 9 | A conjunct whose first member is स् or क् loses it at the end of a word, or before a consonant other than a nasal or semivowel (@sutra[8.2.29]). | चक्ष् + ते → चष्टे |
+In the second, third and seventh classes the endings are added straight to a
+root that ends in a consonant, or to a reduplicated root, and the meeting of
+the two needs rules that the fifth, eighth and ninth classes, whose sign
+always stands between, do not. Kāle gathers them here, at the head of the
+second group. Most are the rules of consonant sandhi already met, applied at
+the join of root and ending: वृद्धि of a root's final उ before a strong
+consonant (नौमि), इय् and उव् before a weak vowel (नुवन्ति), the ढ् or घ् of a
+final ह् (लेढि, दोग्धि), ध् for the त् or थ् of an ending after an aspirate
+(रुणद्धि), क् before स् (द्वेक्षि), the loss of the first of a cluster in स्
+or क् (चष्टे). They are set out, with their सूत्रs, in the chapter on the
+second class, where they are first needed; the few that concern only the
+reduplicated root and the imperfect of the seventh class (बिभ्यति; अरुणः,
+अहिनत्) are given in the chapter on the third and seventh classes.
 
 In Kāle: @ref[416].

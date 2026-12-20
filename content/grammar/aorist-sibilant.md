@@ -22,10 +22,13 @@ first and second forms and are assumed here.
 
 ## The affix स्
 
-**Definition.** The aorist (लुङ्) puts an affix च्लि between the root and the
-ending (@sutra[3.1.43]). Unless a later rule replaces it, च्लि becomes सिच्,
-whose sound is स् (@sutra[3.1.44]). The forms made with this स् are the
-*sibilant forms* of the aorist.
+The aorist puts the affix च्लि between the root and the ending
+(@sutra[3.1.43]), as the chapter on the first and second forms defined it.
+Unless a later rule replaces it, च्लि becomes सिच्, whose sound is स्
+(@sutra[3.1.44]).
+
+**Definition.** The forms of the aorist made with this स् are its *sibilant
+forms*.
 
 Kāle numbers the seven forms in the order of his chapter, and we keep his
 numbers, so that the reader can move between the two books. The four sibilant
