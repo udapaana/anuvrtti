@@ -13,8 +13,8 @@ runs it.
 The model is the mathematical textbook at its best: Halmos, Spivak. Not their
 phrases; their habits.
 
-- **Say what is coming, then do it.** A chapter opens by naming the machinery
-  it needs and why. A section ends by saying what the next one is for, when
+- **Say what is coming, then do it.** A chapter opens by naming the rules and
+  ideas it needs and why. A section ends by saying what the next one is for, when
   that is not obvious.
 - **Define once, exactly, and then use the word only in that sense.** A
   definition is set off (`**Definition.**`), and the term defined is in
@@ -31,7 +31,20 @@ phrases; their habits.
 - **Anticipate the objection.** "The eight rules look like a great many, but
   they are less than they seem." Then show why.
 - **Words before symbols, and no ornament.** No metaphor for grammar: stems do
-  not "grow", grades are not "gears". Every qualifier earns its place.
+  not "grow", grades are not "gears", a rule is not "machinery" or "a piece we
+  set up first", and the later of two rules does not "win" (it prevails, or
+  applies). Every qualifier earns its place.
+- **The grammar has no mind.** A rule applies or does not; it does not "look
+  for" a sound and "find" it, a वार्त्तिक does not "refuse" a suffix, a stem does
+  not "borrow" forms. Say what happens: "a rule that applies to either still
+  applies", "a वार्त्तिक forbids ई", "the stem takes the forms of". A person may
+  look and find (the reader, पाणिनि, the commentators); a text may state, name
+  and list.
+
+`bun scripts/check-grammar-voice.ts` flags both, reading only the prose. A
+figure fails the build; a sentence that gives the grammar a mind is listed for
+a reader to judge, since "the reader may find" is right and "the rule finds" is
+not. When a review turns up a new kind of oddity, add it to the script.
 
 ## Sanskrit is Devanagari
 
