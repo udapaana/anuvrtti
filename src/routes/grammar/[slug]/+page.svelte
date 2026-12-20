@@ -6,7 +6,7 @@
     is linked from it and back.
   */
   import RuleBody from '../RuleBody.svelte';
-  import Mixed from '../Mixed.svelte';
+  import Mixed from '$lib/components/Mixed.svelte';
   import Shell from '$lib/components/ui/Shell.svelte';
   import Shelf from '$lib/components/ui/Shelf.svelte';
   import Spine from '$lib/components/ui/Spine.svelte';
@@ -75,7 +75,7 @@
 {#snippet spine()}
   <Spine
     title="the grammar, rewritten"
-    items={book.chapters.map((c) => ({ id: c.slug, label: c.title, sub: c.part, href: `/grammar/${c.slug}` }))}
+    items={book.chapters.map((c) => ({ id: c.slug, label: c.title, mixed: true, sub: c.part, href: `/grammar/${c.slug}` }))}
     activeId={ch.slug}
   />
   <a class="original" href="/grammar">Kāle's book, as he wrote it →</a>

@@ -17,6 +17,11 @@ export type SpineItem = {
   label: string;
   /** Source script of `label`, when it is Sanskrit. */
   script?: Script;
+  /**
+   * The label is English with Devanagari in it ("Stems in अ and आ"): the
+   * Devanagari follows the script toggle, the English stays as it is.
+   */
+  mixed?: boolean;
   /** The gloss under it. */
   sub?: string;
   /** A count shown beside the gloss. */

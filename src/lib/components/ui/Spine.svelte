@@ -6,6 +6,7 @@
     dukṛṇkaraṇe) — the single biggest dedupe in the cleanup.
   */
   import Sanskrit from '$lib/components/Sanskrit.svelte';
+  import Mixed from '$lib/components/Mixed.svelte';
   import type { SpineItem } from './types';
 
   let {
@@ -39,14 +40,14 @@
     {#if item.href}
       <a class="item" class:on class:done={item.done} href={item.href}>
         <span class="name">
-          {#if item.script}<Sanskrit text={item.label} source={item.script} />{:else}{item.label}{/if}
+          {#if item.script}<Sanskrit text={item.label} source={item.script} />{:else if item.mixed}<Mixed text={item.label} />{:else}{item.label}{/if}
         </span>
         {#if meta(item)}<span class="meta">{meta(item)}</span>{/if}
       </a>
     {:else}
       <button class="item" class:on class:done={item.done} onclick={() => onpick?.(item.id)}>
         <span class="name">
-          {#if item.script}<Sanskrit text={item.label} source={item.script} />{:else}{item.label}{/if}
+          {#if item.script}<Sanskrit text={item.label} source={item.script} />{:else if item.mixed}<Mixed text={item.label} />{:else}{item.label}{/if}
         </span>
         {#if meta(item)}<span class="meta">{meta(item)}</span>{/if}
       </button>
@@ -103,8 +104,11 @@
     color: var(--accent-ok);
   }
 
+  /* The serif, as the reader sets every name: a Sanskrit label renders through
+     <Sanskrit>, which sets its own face, so this is the face of an English one
+     ("Vowel sandhi"). Devanagari in it falls through to the Devanagari face. */
   .name {
-    font-family: var(--font-deva);
+    font-family: var(--font-prose);
     font-size: 15px;
     color: inherit;
   }
@@ -155,6 +159,11 @@
       padding: 11px 18px;
       gap: 2px;
       width: 100%;
+    }
+    /* the eyebrow lines up with the names under it, not with the sheet's edge */
+    :global(nav.spine.sheeted) > .label {
+      display: block;
+      padding: 6px 21px 4px;
     }
     :global(nav.spine.sheeted) .item-extra {
       padding-left: 21px;
