@@ -6,6 +6,7 @@
     is linked from it and back.
   */
   import RuleBody from '../RuleBody.svelte';
+  import Mixed from '../Mixed.svelte';
   import Shell from '$lib/components/ui/Shell.svelte';
   import Shelf from '$lib/components/ui/Shelf.svelte';
   import Spine from '$lib/components/ui/Spine.svelte';
@@ -84,7 +85,7 @@
   <span class="label">on this page</span>
   <nav class="toc">
     {#each ch.sections as s (s.id)}
-      <button class:on={s.id === here} onclick={() => go(s.id)}>{s.title}</button>
+      <button class:on={s.id === here} onclick={() => go(s.id)}><Mixed text={s.title} /></button>
     {/each}
   </nav>
   <div class="block">
@@ -119,7 +120,7 @@
 
   {#each ch.sections as s (s.id)}
     <section class="gsec" id={s.id}>
-      <h2>{s.title}</h2>
+      <h2><Mixed text={s.title} /></h2>
       <RuleBody text={s.body} knownSutraIds={book.knownSutraIds} fid={s.id} refHref={kaleHref} />
     </section>
   {/each}
