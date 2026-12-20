@@ -1,7 +1,7 @@
 ---
 title: Consonant stems
 part: Nouns
-order: 30
+order: 230
 kale: 87-125
 summary: Nouns whose stem ends in a consonant — what the final consonant becomes, and the stems that change shape from case to case.
 ---
