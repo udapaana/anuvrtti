@@ -28,7 +28,7 @@
  * trusted: the thirty hand-written entries are a fixture, and this script fails
  * if it cannot reproduce every one of them.
  *
- *   → static/data/dhatu-map.json   { "गम्": ["ga\\mx~", "Bhvadi"], … }
+ *   → static/data/dhatu-map.json   { "गम्": [["ga\\mx~", "Bhvadi"]], "कुट्": [["kuwa~", "Tudadi", "Kutadi"], …], … }
  *
  * The TSV is vendored to data/dhatupatha.tsv rather than fetched at build time:
  * a build should not depend on GitHub being up, and the file changes when we
@@ -97,6 +97,14 @@ function bareRoot(aup: string): string {
   let s = aup;
   s = s.replace(/[\\^]/g, ''); // udātta / svarita marks — on the vowel, not letters
   /*
+    An initial इत् vowel. ओँव्रश्चूँ (`o~vraScU~`) is व्रश्च्, उँबुन्दिँर् is बुन्द्:
+    the nasalised vowel before the root is इत् by 1.3.2, like the final one.
+    Without this the search for the final इत् vowel found the initial one
+    first and erased the whole entry, so व्रश्च्, हा, विज्, प्याय् and their kind
+    were missing from the map. टु may precede it (`wuo~sPUrjA~`).
+  */
+  s = s.replace(new RegExp(`^(wu)?[${VOW}]~`), '');
+  /*
     The इत् vowel and everything after it.
 
     `~` marks the preceding vowel as anunāsika, and an anunāsika vowel in an
@@ -141,11 +149,37 @@ function bareRoot(aup: string): string {
 
     The vowel guard keeps a cluster intact, so `pra\Ca~` is untouched.
   */
-  if (!aup.includes('~')) {
+  if (!aup.replace(new RegExp(`^(wu)?[${VOW}]~`), '').includes('~')) {
     const last = s[s.length - 1];
     if (CONS.includes(last) && VOW.includes(s[s.length - 2] ?? '')) s = s.slice(0, -1);
   }
   return s;
+}
+
+/**
+ * The root as a grammar cites it, from the bare root.
+ *
+ * The dhātupāṭha writes every nasal before a consonant as न्, and छ alone; a
+ * grammar writes the forms the rules make of them. So:
+ *  - न् before a stop becomes the nasal of its class (8.4.58 अनुस्वारस्य ययि
+ *    परसवर्णः, after 8.3.24): दन्भ् is दम्भ्, स्वन्ज् is स्वञ्ज्;
+ *  - न् before a sibilant or ह becomes anusvāra (8.3.24 नश्चापदान्तस्य झलि):
+ *    दन्श् is दंश्, भ्रन्श् is भ्रंश्;
+ *  - स् before a palatal becomes श् (8.4.40 स्तोः श्चुना श्चुः): व्रस्च् is
+ *    व्रश्च्;
+ *  - छ after a vowel takes the augment त्, which becomes च् (6.1.73 छे च,
+ *    6.1.75 दीर्घात्; 8.4.40): प्रछ् is प्रच्छ्, म्लेछ् is म्लेच्छ्.
+ */
+const CLASS_NASAL: Record<string, string> = {
+  k: 'N', K: 'N', g: 'N', G: 'N', c: 'Y', C: 'Y', j: 'Y', J: 'Y',
+  w: 'R', W: 'R', q: 'R', Q: 'R', p: 'm', P: 'm', b: 'm', B: 'm',
+  S: 'M', z: 'M', s: 'M', h: 'M',
+};
+function cite(bare: string): string {
+  return bare
+    .replace(/n(?=[kKgGcCjJwWqQpPbBSzsh])/g, (_, i) => CLASS_NASAL[bare[i + 1]])
+    .replace(/s(?=[cC])/g, 'S')
+    .replace(new RegExp(`([${VOW}])C`, 'g'), '$1cC');
 }
 
 const rows = fs.readFileSync(SRC, 'utf-8').trim().split('\n').slice(1);
@@ -164,18 +198,38 @@ const rows = fs.readFileSync(SRC, 'utf-8').trim().split('\n').slice(1);
   the corpus actually uses and comparing. A list makes that check the arbiter
   instead of leaving it to whichever line came first.
 */
-const map: Record<string, [string, string][]> = {};
+/*
+  An entry is [aupadeśika, गण] or, inside an अन्तर्गण, [aupadeśika, गण,
+  अन्तर्गण]. vidyut decides the अन्तर्गण by the root's number in its गण
+  (maybe_find_antargana in vidyut-prakriya/src/dhatupatha.rs, at VIDYUT_REV),
+  and a caller that builds a Dhatu itself must pass it, or कुट् conjugates
+  without 1.2.1 and घट् without its short causal vowel. These are its ranges.
+*/
+const ANTARGANA: [string, number, number, string][] = [
+  ['Bhvadi', 867, 932, 'Ghatadi'],
+  ['Tudadi', 93, 137, 'Kutadi'],
+  ['Curadi', 192, 236, 'Akusmiya'],
+  ['Curadi', 279, 337, 'Asvadiya'],
+  ['Curadi', 338, 388, 'Adhrshiya'],
+];
+type Entry = [string, string] | [string, string, string];
+const map: Record<string, Entry[]> = {};
 let skipped = 0;
 for (const line of rows) {
   const [code, aup] = line.split('\t');
   if (!code || !aup) continue;
   const gana = GANA_BY_CODE[code.slice(0, 2)];
   if (!gana) { skipped++; continue; }
-  const dev = toDeva(bareRoot(aup)) ;
+  const num = +code.slice(3);
+  const ag = ANTARGANA.find(([g, lo, hi]) => g === gana && num >= lo && num <= hi)?.[3];
+  const entry: Entry = ag ? [aup, gana, ag] : [aup, gana];
+  const dev = toDeva(cite(bareRoot(aup)));
   if (!dev) { skipped++; continue; }
   // First entry wins: the Dhātupāṭha lists homonyms across gaṇas (भू is 01.0001
   // and also 10.xxx), and the earlier gaṇa is the one a reader means by भू.
-  (map[dev] ??= []).push([aup, gana]);
+  (map[dev] ??= []).push(entry);
+  // कृप् is cited कॢप्: 8.2.18 कृपो रो लः makes its र् a ल् in every form.
+  if (dev === 'कृप्') (map['कॢप्'] ??= []).push(entry);
   /*
     An इदित् root also answers to its nasalised name. 7.1.58 इदितो नुम् धातोः
     inserts a nasal before the last consonant of a root whose इत् vowel is इ, so
@@ -192,8 +246,8 @@ for (const line of rows) {
     if (m) {
       const NASAL: Record<string, string> = { k: 'N', K: 'N', g: 'N', G: 'N', c: 'Y', C: 'Y', j: 'Y', J: 'Y',
         w: 'R', W: 'R', q: 'R', Q: 'R', t: 'n', T: 'n', d: 'n', D: 'n', p: 'm', P: 'm', b: 'm', B: 'm' };
-      const nasal = toDeva(m[1] + NASAL[m[2]] + m[2]);
-      if (nasal && nasal !== dev) (map[nasal] ??= []).push([aup, gana]);
+      const nasal = toDeva(cite(m[1] + NASAL[m[2]] + m[2]));
+      if (nasal && nasal !== dev) (map[nasal] ??= []).push(entry);
     }
   }
 }
@@ -207,7 +261,11 @@ for (const line of rows) {
 const FIXTURE: Record<string, [string, string]> = {
   'भू': ['BU', 'Bhvadi'], 'वस्': ['vasa~', 'Bhvadi'], 'पठ्': ['paWa~', 'Bhvadi'],
   'पच्': ['qupaca~^', 'Bhvadi'], 'रक्ष्': ['rakza~', 'Bhvadi'], 'वद्': ['vada~', 'Bhvadi'],
-  'क्रुध्': ['kruDa~', 'Divadi'], 'तुष्': ['tuza~', 'Divadi'], 'रुच्': ['ruca~\\', 'Bhvadi']
+  'क्रुध्': ['kruDa~', 'Divadi'], 'तुष्': ['tuza~', 'Divadi'], 'रुच्': ['ruca~\\', 'Bhvadi'],
+  // roots the map once lost: an initial इत् vowel, a cited nasal, छ, ॡ
+  'व्रश्च्': ['o~vraScU~', 'Tudadi'], 'हा': ['o~hA\\k', 'Juhotyadi'], 'प्याय्': ['o~pyAyI~\\', 'Bhvadi'],
+  'दम्भ्': ['danBu~', 'Svadi'], 'स्वञ्ज्': ['zva\\nja~\\', 'Bhvadi'], 'दंश्': ['da\\nSa~', 'Bhvadi'],
+  'प्रच्छ्': ['pra\\Ca~', 'Tudadi'], 'कॢप्': ['kfpU~\\', 'Bhvadi']
 };
 
 /*

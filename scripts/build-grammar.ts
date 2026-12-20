@@ -44,8 +44,10 @@
  *   root: लभ्               the headword, Devanagari
  *   dhatu: { aupadeshika: 'qula\Ba~\z', gana: Bhvadi }
  *                           as vidyut's dhātupāṭha spells it: look the root up
- *                           in static/data/dhatu-map.json. Optional sanadi
- *                           ([Ric], [san], [yaN], [yaNluk]) and prefixes ([pra])
+ *                           in static/data/dhatu-map.json, and copy its
+ *                           antargana (Kutadi, Ghatadi, …) when the entry has
+ *                           one. Optional sanadi ([Ric], [san], [yaN],
+ *                           [yaNluk]) and prefixes ([pra])
  *   lakara: लिट्            लट् लङ् लिट् लुट् लृट् लोट् विधिलिङ् आशीर्लिङ् लुङ् लृङ्
  *   pada: A                 P | A; omitted, every form the root takes
  *   prayoga: karmani        kartari (the default) | karmani | bhave

@@ -54,7 +54,10 @@ romanization ("the a", "bh"), so watch for that yourself.
 `paradigm`, `forms` and `grades` blocks (nouns) and `conjugation` and
 `verbforms` blocks (verbs) are derived by vidyut-prakriya; the header of
 `scripts/build-grammar.ts` gives their syntax, and a root's spelling for the
-engine is in `static/data/dhatu-map.json`. A stem
+engine is in `static/data/dhatu-map.json`. Copy it from there, never from
+memory: a guessed spelling (`o~vraScU~` for `o~vrascU~`) derives a different
+root, and its forms look like the engine's errors. An entry with a third
+member is in an अन्तर्गण, which the dhatu must carry as `antargana`. A stem
 vidyut gets wrong may be typed (`forms:` on a paradigm, `at:` on a row of a
 `forms` block), with `from:` naming the Kāle section the forms were checked
 against; the page marks it typed. Log the engine's error in
