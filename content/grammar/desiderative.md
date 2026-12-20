@@ -264,7 +264,7 @@ rows:
   - { root: मुष्, dhatu: { aupadeshika: 'muza~', gana: Kryadi, sanadi: [san] }, lakara: लट्, gloss: steal }
   - { root: ग्रह्, dhatu: { aupadeshika: 'graha~^', gana: Kryadi, sanadi: [san] }, lakara: लट्, pada: P, gloss: seize }
   - { root: स्वप्, dhatu: { aupadeshika: 'Yizva\pa~', gana: Adadi, sanadi: [san] }, lakara: लट्, gloss: sleep }
-  - { root: प्रच्छ्, lakara: लट्, at: { 3.s: पिपृच्छिषति }, gloss: ask }
+  - { root: प्रच्छ्, dhatu: { aupadeshika: 'pra\Ca~', gana: Tudadi, sanadi: [san] }, lakara: लट्, gloss: ask }
 ```
 
 **गुण optional with इ.** A root that begins with a consonant, has a short इ

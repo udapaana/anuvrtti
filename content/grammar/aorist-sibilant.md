@@ -330,6 +330,7 @@ rows:
   - { root: सु, dhatu: { aupadeshika: 'zu\Y', gana: Svadi }, lakara: लुङ्, pada: P, gloss: press out }
   - { root: धू, dhatu: { aupadeshika: 'DUY', gana: Svadi }, lakara: लुङ्, pada: P, gloss: shake }
   - { root: धू, dhatu: { aupadeshika: 'DUY', gana: Svadi }, lakara: लुङ्, pada: A }
+  - { root: अञ्ज्, dhatu: { aupadeshika: 'anjU~', gana: Rudhadi }, lakara: लुङ्, gloss: anoint }
 ```
 
 The आत्मनेपद rows show the difference: स्तु is अनिट् there and takes the

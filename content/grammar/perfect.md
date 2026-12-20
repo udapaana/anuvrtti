@@ -91,7 +91,7 @@ and seventh classes sets them out; we recall them in brief.
 cells: [3.s]
 rows:
   - { root: पत्, dhatu: { aupadeshika: 'patx~', gana: Bhvadi }, lakara: लिट्, gloss: fall }
-  - { root: प्रच्छ्, dhatu: { aupadeshika: 'praCa~', gana: Tudadi }, lakara: लिट्, gloss: ask }
+  - { root: प्रच्छ्, dhatu: { aupadeshika: 'pra\Ca~', gana: Tudadi }, lakara: लिट्, gloss: ask }
   - { root: स्पृश्, dhatu: { aupadeshika: 'spf\Sa~', gana: Tudadi }, lakara: लिट्, gloss: touch }
   - { root: स्था, dhatu: { aupadeshika: 'zWA\', gana: Bhvadi }, lakara: लिट्, gloss: stand }
   - { root: छिद्, dhatu: { aupadeshika: 'Ci\di~^r', gana: Rudhadi }, lakara: लिट्, pada: P, gloss: cut }
@@ -452,8 +452,8 @@ its semivowel too: पप्रच्छ, पप्रच्छुः; वव्
 ```verbforms
 cells: [3.s, 3.p]
 rows:
-  - { root: प्रच्छ्, dhatu: { aupadeshika: 'praCa~', gana: Tudadi }, lakara: लिट्, gloss: ask }
-  - { root: व्रश्च्, dhatu: { aupadeshika: 'o~vraScU~', gana: Tudadi }, lakara: लिट्, gloss: cut }
+  - { root: प्रच्छ्, dhatu: { aupadeshika: 'pra\Ca~', gana: Tudadi }, lakara: लिट्, gloss: ask }
+  - { root: व्रश्च्, dhatu: { aupadeshika: 'o~vrascU~', gana: Tudadi }, lakara: लिट्, gloss: cut }
   - { root: भ्रस्ज्, dhatu: { aupadeshika: 'Bra\sja~^', gana: Tudadi }, lakara: लिट्, pada: P, gloss: fry }
 ```
 
@@ -502,7 +502,7 @@ rows:
   - { root: स्वृ, dhatu: { aupadeshika: 'svf', gana: Bhvadi }, lakara: लिट्, gloss: sound }
   - { root: धू, dhatu: { aupadeshika: 'DUY', gana: Svadi }, lakara: लिट्, pada: P, gloss: shake }
   - { root: तञ्च्, dhatu: { aupadeshika: 'tancU~', gana: Rudhadi }, lakara: लिट्, gloss: contract }
-  - { root: व्रश्च्, lakara: लिट्, gloss: cut, at: { 2.s: वव्रश्चिथ/वव्रष्ठ, 1.d: वव्रश्चिव/वव्रश्च्व, 1.p: वव्रश्चिम/वव्रश्च्म } }
+  - { root: व्रश्च्, dhatu: { aupadeshika: 'o~vrascU~', gana: Tudadi }, lakara: लिट्, gloss: cut }
   - { root: मृज्, dhatu: { aupadeshika: 'mfjU~', gana: Adadi }, lakara: लिट्, gloss: wipe }
   - { root: सिध्, dhatu: { aupadeshika: 'ziDU~', gana: Bhvadi }, lakara: लिट्, gloss: go }
   - { root: नश्, dhatu: { aupadeshika: 'Ra\Sa~', gana: Divadi }, lakara: लिट्, gloss: perish }

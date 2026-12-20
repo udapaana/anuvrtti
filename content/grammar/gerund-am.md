@@ -188,7 +188,7 @@ stems:
   - { stem: वृ, gender: m, gloss: choose, derive: { krdanta: { dhatu: { aupadeshika: 'vfY', gana: Svadi, sanadi: [], prefixes: [] }, krt: tumun } } }
   - { stem: गुह्, gender: m, gloss: cover, derive: { krdanta: { dhatu: { aupadeshika: 'guhU~^', gana: Bhvadi, sanadi: [], prefixes: [] }, krt: tumun } } }
   - { stem: सह्, gender: m, gloss: bear, derive: { krdanta: { dhatu: { aupadeshika: 'zaha~\', gana: Bhvadi, sanadi: [], prefixes: [] }, krt: tumun } } }
-  - { stem: व्रश्च्, gender: m, gloss: cut, at: { N.s: व्रश्चितुम्/व्रष्टुम् } }
+  - { stem: व्रश्च्, gender: m, gloss: cut, derive: { krdanta: { dhatu: { aupadeshika: 'o~vrascU~', gana: Tudadi, sanadi: [], prefixes: [] }, krt: tumun } } }
 ```
 
 व्रश्च् is marked with ऊ, and so takes the augment or not (@sutra[7.2.44]), as

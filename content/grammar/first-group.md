@@ -492,7 +492,7 @@ rows:
   - { root: इष्, dhatu: { aupadeshika: 'izu~', gana: Tudadi }, lakara: लट्, gloss: wish }
   - { root: प्रच्छ्, dhatu: { aupadeshika: 'pra\Ca~', gana: Tudadi }, lakara: लट्, gloss: ask }
   - { root: भ्रस्ज्, dhatu: { aupadeshika: 'Bra\sja~^', gana: Tudadi }, lakara: लट्, pada: P, gloss: fry }
-  - { root: व्रश्च्, gloss: cut, lakara: लट्, at: { 3.s: वृश्चति, 3.p: वृश्चन्ति, 1.s: वृश्चामि } }
+  - { root: व्रश्च्, dhatu: { aupadeshika: 'o~vrascU~', gana: Tudadi }, lakara: लट्, gloss: cut }
   - { root: मस्ज्, dhatu: { aupadeshika: 'wuma\sjo~', gana: Tudadi }, lakara: लट्, gloss: bathe }
   - { root: मुच्, dhatu: { aupadeshika: 'mu\cx~^', gana: Tudadi }, lakara: लट्, pada: P, gloss: release }
   - { root: लिप्, dhatu: { aupadeshika: 'li\pa~^', gana: Tudadi }, lakara: लट्, pada: P, gloss: smear }
