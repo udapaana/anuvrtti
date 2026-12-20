@@ -116,7 +116,7 @@ The four quarters, syllable by syllable:
 
 The fifth, sixth and seventh syllables, in bold, follow the rule in every
 quarter: light, heavy, then heavy in the odd quarters and light in the even.
-The first four syllables are free, and so is the eighth. Note the द of
+The first four syllables are free, and so is the eighth. The reader should notice the द of
 निषाद: its vowel is short, but the प्र that begins the next word makes it
 heavy.
 
@@ -405,15 +405,15 @@ half; the उद्गीति is the आर्या with its halves in the re
 >
 > प्रच्छायसुलभनिद्रा दिवसाः परिणामरमणीयाः
 >
-> Days when bathing in the water is pleasant, when the forest wind is
-> fragrant from its touch with the पाटल flowers, when sleep comes easily in
-> the deep shade, and the evening is lovely. — अभिज्ञानशाकुन्तल 1.3
+> Days when bathing in the water is pleasant, when the forest winds are
+> sweet from the पाटल flowers, when sleep comes easily in the deep shade, and
+> when the evening is lovely. — अभिज्ञानशाकुन्तल 1.3
 
 This is the song from the शाकुन्तल that the chapter on the elements of
 prosody divided into गणs of four मात्राs. Here we count the मात्राs of each
 quarter:
 
-स1 भ1 ग1 स1 लि1 ला2 व1 गा2 हाः2 = 12
+सु1 भ1 ग1 स1 लि1 ला2 व1 गा2 हाः2 = 12
 
 पा2 ट1 ल1 सं2 स2 र्ग1 सु1 र1 भि1 व1 न1 वा2 ताः2 = 18
 

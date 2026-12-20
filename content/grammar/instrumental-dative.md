@@ -109,7 +109,7 @@ The cause, motive or purpose of an action is put in the instrumental
 merit", तेन अपराधेन दण्ड्यो ऽसि "you are to be punished for that offence",
 अध्ययनेन वसति "he lives here for the sake of study".
 
-The objection is plain: why is the cause not simply a करण? The
+The objection is plain: why is the cause not a करण? The
 सिद्धान्तकौमुदी answers it. A करण belongs only to an action, and must
 itself take part in the action; a हेतु may be a substance or a quality, and
 need do nothing. Merit does not act in the seeing of हरि, and so it is a हेतु.

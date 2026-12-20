@@ -256,13 +256,14 @@ talking thus), but the locative remains the ordinary construction there.
 ### Two restrictions and one refinement
 
 The absolute is used only when its noun is not the subject or the object of
-the main verb. Where it is the same, the participle simply agrees with the
+the main verb. Where it is the same, the participle agrees with the
 subject or object in its own case: अयोध्यां निवृत्तः रामः राज्यम् अकरोत्,
 राम, having returned to अयोध्या, ruled; not निवृत्ते रामे स राज्यम् अकरोत्.
 So too आगतेभ्यः विप्रेभ्यः दक्षिणाम् अयच्छत्, he gave a fee to the
-ब्राह्मणs who had come; not आगतेषु विप्रेषु तेभ्यः. English students, who
-are used to the nominative absolute, tend to overuse the construction, and
-this is the check on it.
+ब्राह्मणs who had come; not आगतेषु विप्रेषु तेभ्यः. English has an
+absolute of its own, in the nominative, and Kāle renders it by the locative
+absolute; the restriction is what keeps that rendering from being used too
+widely.
 
 Compounded with मात्र, or followed by एव, the locative absolute means "no
 sooner than", "as soon as": तस्मिन् संहितमात्रे एव, the moment the arrow was fitted;
