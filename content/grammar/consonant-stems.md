@@ -1,7 +1,7 @@
 ---
 title: Consonant stems
 part: Nouns
-order: 30
+order: 230
 kale: 87-125
 summary: Nouns whose stem ends in a consonant — what the final consonant becomes, and the stems that change shape from case to case.
 ---
@@ -15,7 +15,9 @@ every form in the chapter can be worked out rather than memorized.
 
 ## The three grades
 
-**Definition.** The case endings fall into three classes.
+The chapter on declension divides the case endings into three classes. The
+vowel stems needed them in only a few cells; here they decide nearly every
+form, and we recall them.
 
 - The *strong* endings, सर्वनामस्थान (@sutra[1.1.43], @sutra[1.1.42]): in
   the masculine and feminine, the nominative and vocative of all three
