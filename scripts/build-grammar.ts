@@ -292,7 +292,7 @@ function grid(g: string): string {
 
 // ── the chapters ───────────────────────────────────────────────────────────
 const kale = JSON.parse(fs.readFileSync(KALE, 'utf-8'));
-const sections = new Set<number>(kale.rules.filter((r: any) => r.kind === 'rule').map((r: any) => r.n));
+const sections = new Set<number>(kale.rules.filter((r: any) => r.kind === 'rule' || r.kind === 'appendix').map((r: any) => r.n));
 // every sūtra of the Aṣṭādhyāyī, by packed id (61101); Kāle's own list holds only those he cites
 const knownSutras = new Set<string>(Object.keys(JSON.parse(fs.readFileSync(path.join(ROOT, 'static/data/sutrartha_english.json'), 'utf-8'))));
 const cited = new Set<string>();
