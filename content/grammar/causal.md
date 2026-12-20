@@ -95,12 +95,12 @@ matter of the list, and no sound predicts it. Two groups are worth knowing:
 
 ```verbforms
 cells: [3.s, 3.p, 1.s]
-caption: मित् roots, and three that are not
+caption: मित् roots, and two that are not
 rows:
   - { root: गम्, dhatu: { aupadeshika: 'ga\mx~', gana: Bhvadi, sanadi: [Ric] }, lakara: लट्, pada: P, gloss: make go }
   - { root: जन्, dhatu: { aupadeshika: 'janI~\', gana: Divadi, sanadi: [Ric] }, lakara: लट्, gloss: beget }
   - { root: जॄ, dhatu: { aupadeshika: 'jFz', gana: Divadi, sanadi: [Ric] }, lakara: लट्, pada: P, gloss: make old }
-  - { root: घट्, dhatu: { aupadeshika: 'Gawa~\', gana: Bhvadi, antargana: Ghatadi, sanadi: [Ric] }, lakara: लट्, pada: P, gloss: join, bring about }
+  - { root: घट्, dhatu: { aupadeshika: 'Gawa~\', gana: Bhvadi, antargana: Ghatadi, sanadi: [Ric] }, lakara: लट्, pada: P, gloss: "join, bring about" }
   - { root: व्यथ्, dhatu: { aupadeshika: 'vyaTa~\', gana: Bhvadi, antargana: Ghatadi, sanadi: [Ric] }, lakara: लट्, pada: P, gloss: pain }
   - { root: कम्, dhatu: { aupadeshika: 'kamu~\', gana: Bhvadi, sanadi: [Ric] }, lakara: लट्, pada: A, gloss: desire }
   - { root: चम्, dhatu: { aupadeshika: 'camu~', gana: Bhvadi, sanadi: [Ric] }, lakara: लट्, pada: P, gloss: make eat }
@@ -138,9 +138,10 @@ A root that ends in आ takes the augment प् between the root and णिच�
 with a final ए, ऐ or ओ changes it to आ before an affix like णिच्
 (@sutra[6.1.45]), and so belongs here too: धे → धापयति, गै → गापयति.
 
-The same sūtra names five roots that do not end in आ: ऋ "go", ह्री "be
-ashamed", व्ली, री, and क्नूय्, with क्ष्माय्. These take प् after the गुण
-of their vowel: अर्पयति, ह्रेपयति.
+The same सूत्र names six roots that do not end in आ: ऋ "go", ह्री "be
+ashamed", व्ली and री "go", क्नूय् "sound" and क्ष्माय् "tremble". These
+take प् after the गुण of their vowel, अर्पयति, ह्रेपयति; क्नूय् and
+क्ष्माय् lose their य् before it, क्नोपयति, क्ष्मापयति.
 
 Six more change their vowel to आ first, and then take प्: क्री "buy", जि
 "conquer" and the इ of अधि-इ "study" (@sutra[6.1.48]), and मि "throw", मी
@@ -206,14 +207,14 @@ rows:
 ```
 
 Two roots take other consonants. पा "protect" takes ल्, by a rule outside
-the sūtras: पालयति "protects", which has lost the sense of a causal. वा
+the सूत्रs: पालयति "protects", which has lost the sense of a causal. वा
 "blow", in the sense "fan, shake", takes ज् (@sutra[7.3.38]): वाजयति.
 
 ```verbforms
 cells: [3.s, 3.p, 1.s]
 rows:
   - { root: पा, dhatu: { aupadeshika: 'pA\', gana: Adadi, sanadi: [Ric] }, lakara: लट्, pada: P, gloss: protect }
-  - { root: वा, dhatu: { aupadeshika: 'vA\', gana: Adadi, sanadi: [Ric] }, lakara: लट्, pada: P, gloss: fan, shake, only: 'vAj' }
+  - { root: वा, dhatu: { aupadeshika: 'vA\', gana: Adadi, sanadi: [Ric] }, lakara: लट्, pada: P, gloss: "fan, shake", only: 'vAj' }
 ```
 
 > भरतः पालयेद् राज्यं शुश्रूषेच् च पितुर् यथा
@@ -262,7 +263,7 @@ rows:
 **A final vowel dropped.** दीधी "shine" and वेवी "go" drop their final ई
 before य or इ (@sutra[7.4.53]), and so before णिच्: दीधयति, वेवयति.
 दरिद्रा "be poor" drops its आ before any affix of the general tenses, by a
-rule outside the sūtras, and so has दरिद्रयति, not दरिद्रापयति.
+rule outside the सूत्रs, and so has दरिद्रयति, not दरिद्रापयति.
 
 ```verbforms
 cells: [3.s, 3.p, 1.s]
@@ -334,7 +335,7 @@ rows:
 
 The imperative third singular has a second form, बोधयतात्, which Kāle does
 not print; it is the form in तात् that every verb may take in the sense of a
-blessing.
+blessing (@sutra[7.1.35]).
 
 **The passive.** In the special tenses the passive is made from the root
 with णिच् dropped before य, as above: बोध्यते, अबोध्यत. In the futures, the
@@ -366,7 +367,7 @@ mood and voice; the causal aorist is at @ref[548]–@ref[556].
 
 The reader may pass over this section on a first reading. Each root in it
 forms its causal base in a way the rules above do not predict, and each has a
-sūtra of its own. The commonest come first.
+सूत्र of its own. The commonest come first.
 
 ```verbforms
 cells: [3.s]
@@ -377,7 +378,7 @@ rows:
   - { root: इ, dhatu: { aupadeshika: 'i\R', gana: Adadi, sanadi: [Ric], prefixes: [prati] }, lakara: लट्, pada: P, gloss: "with प्रति: convince" }
   - { root: रुह्, dhatu: { aupadeshika: 'ru\ha~', gana: Bhvadi, sanadi: [Ric] }, lakara: लट्, pada: P, gloss: "raise, plant" }
   - { root: सिध्, dhatu: { aupadeshika: 'zi\Du~', gana: Divadi, sanadi: [Ric] }, lakara: लट्, pada: P, gloss: accomplish }
-  - { root: भी, dhatu: { aupadeshika: 'YiBI\', gana: Juhotyadi, sanadi: [Ric] }, lakara: लट्, pada: P, gloss: frighten (with) }
+  - { root: भी, dhatu: { aupadeshika: 'YiBI\', gana: Juhotyadi, sanadi: [Ric] }, lakara: लट्, pada: P, gloss: "frighten (with)" }
   - { root: भी, dhatu: { aupadeshika: 'YiBI\', gana: Juhotyadi, sanadi: [Ric] }, lakara: लट्, pada: A, gloss: inspire fear }
   - { root: दुष्, dhatu: { aupadeshika: 'du\za~', gana: Divadi, sanadi: [Ric] }, lakara: लट्, pada: P, gloss: corrupt }
   - { root: गुह्, dhatu: { aupadeshika: 'guhU~^', gana: Bhvadi, sanadi: [Ric] }, lakara: लट्, pada: P, gloss: conceal }
@@ -387,7 +388,7 @@ rows:
   - { root: चि, dhatu: { aupadeshika: 'ci\Y', gana: Svadi, sanadi: [Ric] }, lakara: लट्, pada: P, gloss: make collect }
   - { root: स्फुर्, dhatu: { aupadeshika: 'sPura~', gana: Tudadi, sanadi: [Ric] }, lakara: लट्, pada: P, gloss: make throb }
   - { root: स्फाय्, dhatu: { aupadeshika: 'sPAyI~\', gana: Bhvadi, sanadi: [Ric] }, lakara: लट्, pada: P, gloss: swell }
-  - { root: शद्, dhatu: { aupadeshika: 'Sa\dx~', gana: Bhvadi, sanadi: [Ric] }, lakara: लट्, pada: P, gloss: fell; make go }
+  - { root: शद्, dhatu: { aupadeshika: 'Sa\dx~', gana: Bhvadi, sanadi: [Ric] }, lakara: लट्, pada: P, gloss: "fell; make go" }
   - { root: प्री, dhatu: { aupadeshika: 'prI\Y', gana: Kryadi, sanadi: [Ric] }, lakara: लट्, pada: P, gloss: please, only: 'Rayati' }
   - { root: धू, dhatu: { aupadeshika: 'DUY', gana: Svadi, sanadi: [Ric] }, lakara: लट्, pada: P, gloss: shake, only: 'nayati' }
 ```
@@ -415,7 +416,7 @@ rows:
   चययति.
 - स्फाय् "swell": व् for य् (@sutra[7.3.41]), स्फावयति.
 - शद् "fall": शातयति "fells", but शादयति "makes go" (@sutra[7.3.42]).
-- प्री "please" and धू "shake": a न् is added, by a rule outside the sūtras:
+- प्री "please" and धू "shake": a न् is added, by a rule outside the सूत्रs:
   प्रीणयति, धूनयति.
 
 **Rarer still.**
@@ -427,9 +428,10 @@ rows:
 - ली "cling" and ला: in the sense "melt fat", लीनयति or लालयति
   (@sutra[7.3.39]); otherwise विलापयति or विलाययति.
 - रञ्ज् "dye": रञ्जयति, which also means "please"; but रजयति "hunts deer",
-  by a rule outside the sūtras.
-- क्नूय् "sound": क्नोपयति, and क्ष्माय् "tremble", which @sutra[7.3.36]
-  names among the roots that take प्, क्ष्मापयति. Kāle prints क्ष्माययति.
+  by a rule outside the सूत्रs.
+- क्नूय् and क्ष्माय्, which Kāle lists here, are covered by
+  @sutra[7.3.36], as the section on प् showed: क्नोपयति, क्ष्मापयति. Kāle
+  prints क्ष्माययति.
 - वा "blow": वापयति "makes blow", beside वाजयति "shakes" (@sutra[7.3.38]).
 
 In Kāle: @ref[610], the full list.

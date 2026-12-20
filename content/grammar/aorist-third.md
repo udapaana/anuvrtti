@@ -44,9 +44,8 @@ in the general tenses (@sutra[3.1.31]), it ends in णि and comes under
 it चङ् all the same: अचकमत.
 
 The condition "when it stands for the agent" matters. The passive aorist of a
-causal is made otherwise, and the chapter on the passive takes it up; a
-reduplicated form is always active in meaning, or आत्मनेपद with an active
-sense.
+causal is made otherwise (अकारि "was caused to be made"), and the chapter on
+the passive takes it up.
 
 **The endings.** चङ् is अ, and the endings are added to it exactly as in the
 second form of the aorist, or in the imperfect of the first class: -अम्,
@@ -56,9 +55,7 @@ second form of the aorist, or in the imperfect of the first class: -अम्,
 past tense.
 
 चङ् carries the marker ङ्, and so it causes neither गुण nor वृद्धि of the
-root (@sutra[1.1.5]). Its marker च् is there to be named: @sutra[6.1.11]
-says that before चङ् the root is reduplicated, and the remaining rules of the
-chapter refer to it the same way.
+root (@sutra[1.1.5]). Before it the root is reduplicated (@sutra[6.1.11]).
 
 In Kāle: @ref[545] on the endings; @ref[546] on the roots.
 
@@ -118,37 +115,38 @@ order, and then work three examples.
    कारि- → कार्.
 2. **The penultimate vowel is shortened** (@sutra[7.4.1]). भाव् → भव्, चेत्
    → चित्, कार् → कर्. ए and ऐ shorten to इ, ओ and औ to उ (@sutra[1.1.48]):
-   चोर् → चुर्. A penultimate ॠ, which the causal has made ईर्, may become ऋ
-   instead (@sutra[7.4.7]); and since ऋ is the root's own vowel, a
-   penultimate ऋ that the causal has made अर् may be restored in the same way.
-   So वर्त्- (from वृत्) gives वर्त् or वृत्, कीर्त्- gives कीर्त् or कृत्.
-3. **The root is reduplicated** (@sutra[6.1.11]) by the rules of the third
-   class. The अभ्यास is copied from the root as it was before its vowel was
-   strengthened, for a vowel's substitute does not count before an affix that
-   begins with a vowel, where doubling is concerned (@sutra[1.1.59]). So भू
-   gives बु-, कृ gives च-, नी gives नि-, चित् gives चि-.
+   चोर् → चुर्. Where the root has a penultimate ऋ or ॠ, which the causal has
+   made अर् or ईर्, ऋ may stand in its place (@sutra[7.4.7]). So वर्त्-
+   (from वृत्) gives वर्त् or वृत्, कीर्त्- (from कॄत्) gives कीर्त् or कृत्.
+3. **The base is reduplicated** (@sutra[6.1.11]) by the rules of the third
+   class, as step 2 has left it: कर् → चकर्, चित् → चिचित्, चुर् → चुचुर्.
+   A root in उ or ऊ is the one exception: its अभ्यास has the root's उ, not
+   the अ of the base. नु, causal नावि-, gives नव्, then नुनव्; भू gives
+   बुभव्. The section after next takes this up.
 4. **If the syllable after the अभ्यास is light, the अभ्यास is treated as in
    the desiderative** (@sutra[7.4.93]). Two rules of the desiderative then
    apply to it. Its अ becomes इ (@sutra[7.4.79]); and its उ becomes इ when the
    next consonant is a labial, a semivowel or ज्, with अ or आ after it
    (@sutra[7.4.80]).
 5. **A light अभ्यास is lengthened** (@sutra[7.4.94]), under the same
-   condition as step 4. That is, its short vowel becomes long unless a
-   conjunct follows.
+   condition as step 4. That is, where step 4 applies, the vowel of the
+   अभ्यास becomes long, unless a conjunct follows it.
 6. **The augment and the endings** are added as in the previous section.
 
 The words *light* and *heavy* are used here exactly as in verse: a syllable is
 heavy if its vowel is long, or short and followed by a conjunct, and light
-otherwise. The condition in steps 4 and 5 is on the syllable of the root
-after the अभ्यास, as step 2 has left it.
+otherwise. The condition of step 4 is on the syllable of the root after the
+अभ्यास, as step 2 has left it; step 5 asks besides that the अभ्यास itself be
+light.
 
 Now the examples.
 
+- कृ, causal कारि-: कार्, कर्; doubled च-कर्; the next syllable क is light,
+  so the अ becomes इ, चि-कर्; चि is light, so it is lengthened, ची-कर्;
+  अचीकरत्.
 - भू, causal भावि-: भाव्, भव्; doubled बु-भव्; the next syllable भ is light,
-  so the उ, before the labial भ् with अ after it, becomes इ: बि-भव्;
+  and the उ, before the labial भ् with अ after it, becomes इ: बि-भव्;
   lengthened, बी-भव्; अबीभवत्.
-- कृ, causal कारि-: कार्, कर्; doubled च-कर्; क is light, so the अ becomes
-  इ, चि-कर्, then ई: अचीकरत्.
 - स्खल् "stumble", causal स्खालि-: स्खाल्, स्खल्; doubled च-स्खल्; the
   next syllable ख is light, so चि-स्खल्; but चि itself stands before the
   conjunct स्ख्, so it is heavy, and step 5 does nothing: अचिस्खलत्.
@@ -182,9 +180,9 @@ gloss: steal
 ```
 
 The reader should derive each row of the next table by the six steps. The
-two forms of वृत्, of कृत् "praise" and of पृथ् come from step 2: with अर्
-or ईर् kept, the next syllable is heavy and the अभ्यास keeps its अ (or इ)
-short.
+two forms of वृत्, of कॄत् "praise" and of पृथ् "throw" come from step 2:
+with अर् or ईर् kept, the next syllable is heavy, and steps 4 and 5 do
+nothing: अववर्तत्, अचिकीर्तत्, अपपर्थत्.
 
 ```verbforms
 cells: [3.s, 3.p, 1.s]
@@ -227,30 +225,26 @@ The उ stays by step 4, since च् is neither a labial nor a semivowel nor �
 > manhood: the first became the mother of many jewels, the second bore a
 > heroic son. — रघुवंश 8.28
 
-Kāle reaches the same forms by a shorter route. He drops the अय of the
-present base, shortens the vowel, and doubles what is left, so that भावय
-gives भव्, then बभव्, बिभव्, बीभव्. For roots that end in a consonant the
-two routes agree at every step. For roots that end in a vowel his route gives
-the wrong अभ्यास (बभव् for बुभव्), and he must correct it with the separate
-rule for roots in उ that the next section takes up.
+Kāle states step 1 on the present base: the अय of भावय is dropped, leaving
+भाव्.
 
 In Kāle: @ref[548].
 
 ## The अभ्यास of roots in उ
 
-Step 3 copies the अभ्यास from the root, so a root in उ or ऊ has उ in its
-अभ्यास, and step 4 changes it to इ only before a labial, a semivowel or ज्
-followed by अ. Before any other consonant it stays, and step 5 lengthens it:
-नु → अनूनवत्, but पू → अपीपवत्, भू → अबीभवत्, यु → अयीयवत्, रु →
-अरीरवत्, लू → अलीलवत्.
+A root in उ or ऊ keeps its उ in the अभ्यास (step 3), and step 4 changes it
+to इ only before a labial, a semivowel or ज् followed by अ (@sutra[7.4.80]).
+That सूत्र speaks of an उ in the अभ्यास, and the forms show one; how the
+अभ्यास comes to have the root's उ rather than the अ of the base is a point
+we do not pursue here. Before
+any other consonant the उ stays, and step 5 lengthens it: नु → अनूनवत्, but
+पू → अपीपवत्, भू → अबीभवत्, यु → अयीयवत्, रु → अरीरवत्, लू →
+अलीलवत्.
 
-Six roots may keep the इ before a semivowel or not, as they choose
+Six roots may change the उ to इ or keep it, as they choose
 (@sutra[7.4.81]): स्रु, श्रु, द्रु, प्रु "go", प्लु "float" and च्यु "fall". So
-अशिश्रवत् or अशुश्रवत् from श्रु. Here the next consonant is the व् of the
-causal; the अभ्यास stands before a conjunct in none of these roots, but the
-syllable after it is light and the condition of step 4 is met, so the
-lengthening of step 5 is blocked only where a conjunct follows, as in
-अचिच्यवत्.
+अशिश्रवत् or अशुश्रवत् from श्रु. In all six the अभ्यास stands before a
+conjunct, and so is not lengthened by step 5.
 
 ```verbforms
 cells: [3.s, 3.p, 1.s]
@@ -276,18 +270,21 @@ In Kāle: @ref[550], and (a) on the six roots.
 
 ## Roots that begin with a vowel
 
-A root that begins with a vowel cannot double its first syllable, for it has
-no consonant to double. It doubles its second instead (@sutra[6.1.2]): the
-consonant after the vowel, with the vowel of चङ्'s base after it, which by
-step 4 is इ. The augment is आ, which makes वृद्धि with the root's first vowel.
+A root that begins with a vowel doubles its second syllable, not its first
+(@sutra[6.1.2]). The इ of the णि, though step 1 drops it, counts as present
+for the doubling (@sutra[1.1.59]), and so the second syllable ends in that
+इ. अद् "eat"
+has the causal base आदि-; its second syllable is दि; doubled, आ-दि-दि-; with
+the णि dropped, आदिद्; with the endings, आदिदत्. The augment is आ, which
+makes वृद्धि with the root's first vowel (औ from उ or ऊ). No vowel of the
+root follows this अभ्यास, and steps 4 and 5 do not touch it.
 
-- अद् "eat": अद्-इद्, आदिदत्. आप् "obtain": आपिपत्. ऊह् "reason":
-  ऊह्-इह्, with the अभ्यास ह् made ज् by the rules of the third class,
-  औजिहत्.
+- आप् "obtain": आपिपत्. ऊह् "reason": ऊहि-, ऊ-हि-हि-, with the ह् of
+  the अभ्यास made ज् by the rules of the third class, औजिहत्.
 - If the root ends in a conjunct that begins with न्, द् or र्, that first
   consonant is not doubled (@sutra[6.1.3]); only the rest is. उन्द् "wet":
-  उन्द्-इद्, औन्दिदत्. अर्ह् "deserve": अर्-जिह्, आर्जिहत्. अर्ज्
-  "earn": आर्जिजत्.
+  उन्दि-, उन्-दि-दि-, औन्दिदत्. अर्ह् "deserve": अर्-जि-हि-, आर्जिहत्.
+  अर्ज् "earn": आर्जिजत्.
 
 ```verbforms
 cells: [3.s, 3.p, 1.s]
@@ -314,10 +311,12 @@ step 4 does not apply, and the अभ्यास keeps its अ: कथ् → �
 अररचत्, स्पृह् → अपस्पृहत्. Step 2 is blocked by the same loss
 (@sutra[7.4.2]), so सूच् keeps its long vowel: असुसूचत्.
 
-The roots that begin with a vowel are no exception. अङ्क "mark", अङ्ग
-"move", अन्ध "be blind", अंस "divide" and अर्थ "ask", all of this kind,
-double their second consonant with अ, not इ: आञ्चकत्, आञ्जगत्, आन्दधत्,
-आंससत्, आर्तथत; so does ऊन "lessen", औननत्.
+Roots of this kind that begin with a vowel have अ, not इ, in the अभ्यास
+of the last section. अङ्क "mark" loses its अ before the णि, but for
+doubling the lost vowel counts as present (@sutra[1.1.59]), so the second
+syllable is क, not कि: आञ्चकत्. So also अङ्ग "move", अन्ध "be blind", अंस
+"divide", अर्थ "ask" (आत्मनेपद) and ऊन "lessen": आञ्जगत्, आन्दधत्,
+आंससत्, आर्तथत, औननत्.
 
 Seven more roots keep the अ though they lose no vowel (@sutra[7.4.95]):
 स्मृ "remember", दॄ "fear", त्वर् "hurry", प्रथ् "spread", म्रद् "crush",
@@ -359,8 +358,8 @@ marks with ऋ (@sutra[7.4.2]); the roots in अ of the last section are the
 third kind it names. Among the roots marked with ऋ are याच् "ask", सेव्
 "serve", क्रीड् "play", खाद् "eat", राज् "shine" and नाथ् "beg". With the
 long vowel kept the next syllable is heavy, so steps 4 and 5 fail too, and
-the अभ्यास is the plain one of the third class: अशशासत्, अयायाचत् is not
-formed but अययाचत्, असिषेवत्, अचिक्रीडत्, अचखादत्.
+the अभ्यास is the plain one of the third class: अशशासत्, असिषेवत्,
+अचिक्रीडत्, अचखादत्.
 
 A few roots, among them भ्राज् and भास् "shine", भाष् "speak", दीप् "blaze",
 जीव् "live", मील् "close the eyes" and पीड् "press", may shorten or not
@@ -412,13 +411,17 @@ made from the new vowel: अजूहवत्, असूषुपत्, अश
 - स्था "stand" has इ in its अभ्यास (@sutra[7.4.5]): अतिष्ठिपत्.
 - घ्रा "smell" may have it or not (@sutra[7.4.6]): अजिघ्रिपत् or
   अजिघ्रपत्.
-- अधि-इ "study" may put गा for इ (as in the conditional), whence अध्यजीगपत्
-  beside अध्यापिपत्; in the sense "remember", अध्यजीगमत्.
+- अधि-इ "study" has the causal base अध्यापि- (अध्यापयति "teaches"), which
+  doubles its second syllable as a root beginning with a vowel does:
+  अध्यापिपत्. It may also put गा for इ, as in the conditional:
+  अध्यजीगपत्. अधि-इ "remember" makes अध्यजीगमत्.
 - द्युत् "shine" takes सम्प्रसारण in the अभ्यास (@sutra[7.4.67]), as in its
-  perfect दिद्युते: अदिद्युतत्.
-- ईर्ष्य् "envy", a root of more than one syllable, doubles its last
-  consonant: ऐर्षिष्यत्.
-- ऊर्णु "cover" doubles its second syllable, नु: और्णूनवत्.
+  perfect दिद्युते: अदिद्युतत्. Kāle prints अदुद्युतत्, which is the form
+  without it.
+- ईर्ष्य् "envy" doubles its third syllable, by a वार्त्तिक on
+  @sutra[6.1.2]: ऐर्षिष्यत्.
+- ऊर्णु "cover" doubles its second syllable, नु. Step 4 leaves the उ, since
+  न् is not a labial, and step 5 lengthens it: और्णूनवत्.
 
 ```verbforms
 cells: [3.s, 3.p, 1.s]
@@ -439,8 +442,8 @@ rows:
 ```
 
 **Rarer forms.** Kāle gives besides: ह्वे also अजुहावत्, with the long
-vowel kept; चकास् "shine", अचचकासत् or अचीचकासत्; स्फुर् "throb",
-अपुस्फुरत्.
+vowel kept; ईर्ष्य् also ऐर्ष्ययत्; चकास् "shine", अचचकासत् or
+अचीचकासत्; स्फुर् "throb", अपुस्फुरत्.
 
 In Kāle: @ref[553] on सम्प्रसारण; @ref[556] on the irregular roots, with the
 paradigms of कृ, त्रप् and चुर्.
