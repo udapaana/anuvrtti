@@ -21,7 +21,12 @@ books are copyrighted, and no passage of theirs is to be reproduced.
   give.
 - **Speak as a guide.** "We" for work done together, "the reader" for what
   they should do or may skip: "The reader should check each row." No
-  cheerleading, no "let's", no exclamation marks.
+  cheerleading, no "let's".
+- **Feeling, rarely.** The writer may show delight, surprise or admiration
+  ("this is the most beautiful fact in the subject"), but only where the
+  material earns it, and seldom: a few times in a book, not once a page.
+  Spent everywhere, it is worth nothing; held back, it tells the reader
+  that this place matters. The rest is level and plain.
 - **Anticipate the objection.** "These look like a great many rules, but
   they are fewer than they seem." Then show why.
 - **Words before symbols.** Say a thing in a sentence before you put it in
