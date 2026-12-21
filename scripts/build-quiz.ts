@@ -126,6 +126,22 @@ const LAK_KEY: Record<string, string> = {
  * whose spelling could not be confirmed are omitted rather than guessed;
  * they surface in the build's "root not in the dhātu table" count.
  */
+/*
+  A root's गण, as this file carries it, may name its अन्तर्गण after a colon:
+  'Curadi:Akusmiya'. The engine needs the अन्तर्गण to conjugate such a root
+  (घटादि roots shorten their causative vowel, कुटादि roots take no गुण), and
+  dhatu-map.json holds it as an entry's third member. A dhātupāṭha can list one
+  spelling twice in a गण, inside an अन्तर्गण and outside it, so the pair is
+  one candidate string, not a lookup: the two entries stay two candidates.
+  dhatu() builds the engine's input from it; bareGana() drops it where only the
+  class is wanted.
+*/
+function dhatu(aup: string, g: string, sanadi: string[] = [], prefixes: string[] = []) {
+  const [gana, antargana] = g.split(':');
+  return { aupadeshika: aup, gana, ...(antargana ? { antargana } : {}), sanadi, prefixes };
+}
+const bareGana = (g: string) => g.split(':')[0];
+
 const DHATU: Record<string, [string, string]> = {
   'भू': ['BU', 'Bhvadi'], 'वस्': ['vasa~', 'Bhvadi'], 'पठ्': ['paWa~', 'Bhvadi'],
   'पच्': ['qupaca~^', 'Bhvadi'], 'रक्ष्': ['rakza~', 'Bhvadi'], 'वद्': ['vada~', 'Bhvadi'],
@@ -1156,7 +1172,7 @@ async function main() {
           for (const pada of [null, 'Parasmaipada', 'Atmanepada']) {
             try {
               const res = v.deriveTinantas({
-                dhatu: { aupadeshika: aup, gana, sanadi: [], prefixes: pre ? [pre] : [] },
+                dhatu: dhatu(aup, gana, [], pre ? [pre] : []),
                 lakara: lak, prayoga: 'Kartari', purusha: pu, vacana: vc, pada,
                 skip_at_agama: false
               });
@@ -1198,7 +1214,7 @@ async function main() {
         for (const vc of VACANAS) {
           try {
             const res = v.deriveTinantas({
-              dhatu: { aupadeshika: aup, gana, sanadi: [], prefixes: [] },
+              dhatu: dhatu(aup, gana),
               lakara: lak, prayoga: 'Kartari', purusha: pu, vacana: vc, pada,
               skip_at_agama: false
             });
@@ -1215,7 +1231,11 @@ async function main() {
   const DHATU_MAP: Record<string, [string, string][]> = fs.existsSync(
     path.join(process.cwd(), 'static/data/dhatu-map.json')
   )
-    ? JSON.parse(fs.readFileSync(path.join(process.cwd(), 'static/data/dhatu-map.json'), 'utf-8'))
+    ? Object.fromEntries(
+        Object.entries(
+          JSON.parse(fs.readFileSync(path.join(process.cwd(), 'static/data/dhatu-map.json'), 'utf-8')) as Record<string, string[][]>
+        ).map(([root, cs]) => [root, cs.map(([aup, gana, antar]) => [aup, antar ? `${gana}:${antar}` : gana] as [string, string])])
+      )
     : {};
 
   /*
@@ -1264,11 +1284,7 @@ async function main() {
             let res: any[] = [];
             try {
               res = v.deriveTinantas({
-                dhatu: {
-                  aupadeshika: aup, gana,
-                  sanadi: mode === 'Ric' || mode === 'san' ? [mode] : [],
-                  prefixes: pre ? [pre] : []
-                },
+                dhatu: dhatu(aup, gana, mode === 'Ric' || mode === 'san' ? [mode] : [], pre ? [pre] : []),
                 lakara: lakKey, prayoga: mode === 'Karmani' ? 'Karmani' : 'Kartari',
                 purusha: pu, vacana: vc, pada,
                 skip_at_agama: false
@@ -1422,12 +1438,9 @@ async function main() {
         for (const vc of VACANAS) {
           try {
             const res = v.deriveTinantas({
-              dhatu: {
-                aupadeshika: spec[0], gana: spec[1], sanadi: [],
-                // The preverb the corpus's forms needed. Without it the grid
-                // beside अधीते would be इ's — एति, इतः, यन्ति — a different verb.
-                prefixes: rootPre ? [rootPre] : []
-              },
+              // The preverb the corpus's forms needed. Without it the grid
+              // beside अधीते would be इ's — एति, इतः, यन्ति — a different verb.
+              dhatu: dhatu(spec[0], spec[1], [], rootPre ? [rootPre] : []),
               lakara: LAK_KEY[lak], prayoga: 'Kartari', purusha: pu, vacana: vc, pada: null,
               skip_at_agama: false
             });
@@ -1442,8 +1455,8 @@ async function main() {
         linga: null,
         // Verbs group by गण — the class that decides how the stem is formed,
         // and the axis every dhātupāṭha is arranged on.
-        group: spec[1],
-        groupDev: GANA_DEV[spec[1]] ?? spec[1],
+        group: bareGana(spec[1]),
+        groupDev: GANA_DEV[bareGana(spec[1])] ?? bareGana(spec[1]),
         pinned: { 'लकार': lak },
         forms: distinct.size,
         filled: Object.keys(grid).length,
@@ -1507,7 +1520,7 @@ async function main() {
   };
   const ganaIndex: Record<string, [string, string?]> = {};
   for (const [root, spec] of Object.entries(DHATU)) {
-    const gana = GANA_BARE[spec[1]];
+    const gana = GANA_BARE[bareGana(spec[1])];
     if (!gana) continue;
     const vik = VIKARANA_OF[gana];
     ganaIndex[root] = vik ? [gana, vik] : [gana];
@@ -1519,7 +1532,7 @@ async function main() {
   // candidates disagree on गण is left out rather than guessed.
   for (const [root, cands] of Object.entries(DHATU_MAP)) {
     if (ganaIndex[root]) continue;
-    const ganas = new Set(cands.map((c) => GANA_BARE[c[1]]).filter(Boolean));
+    const ganas = new Set(cands.map((c) => GANA_BARE[bareGana(c[1])]).filter(Boolean));
     if (ganas.size !== 1) continue;
     const gana = [...ganas][0];
     const vik = VIKARANA_OF[gana];
@@ -1535,7 +1548,7 @@ async function main() {
   // the form in the first place.
   for (const [root, resolved] of resolvedRoot) {
     if (ganaIndex[root]) continue;
-    const gana = GANA_BARE[resolved[1]];
+    const gana = GANA_BARE[bareGana(resolved[1])];
     if (!gana) continue;
     const vik = VIKARANA_OF[gana];
     ganaIndex[root] = vik ? [gana, vik] : [gana];
@@ -1654,7 +1667,7 @@ async function main() {
           for (const vc of VACANAS) {
             try {
               const res = v.deriveTinantas({
-                dhatu: { aupadeshika: spec[0], gana: spec[1], sanadi: [], prefixes: [] },
+                dhatu: dhatu(spec[0], spec[1]),
                 lakara: LAK_KEY[lak], prayoga: 'Kartari', purusha: pu, vacana: vc, pada,
                 skip_at_agama: false
               });
@@ -1821,7 +1834,7 @@ async function main() {
       let out: string[] = [];
       try {
         const res = v.deriveKrdantas({
-          dhatu: { aupadeshika: aup, gana, sanadi: [], prefixes: pre ? [pre] : [] }, krt
+          dhatu: dhatu(aup, gana, [], pre ? [pre] : []), krt
         });
         out = [...new Set(res.map((p: any) => p.text))] as string[];
       } catch { /* this root does not take this affix */ }
@@ -1995,7 +2008,7 @@ async function main() {
   */
   for (const [k, spec] of krtSpec) {
     if (['ktvA', 'tumun', 'Ramul'].includes(spec.krt)) continue;   // indeclinable: no table
-    const pratipadika = { krdanta: { dhatu: { aupadeshika: spec.aup, gana: spec.gana, sanadi: [], prefixes: spec.pre ? [spec.pre] : [] }, krt: spec.krt } };
+    const pratipadika = { krdanta: { dhatu: dhatu(spec.aup, spec.gana, [], spec.pre ? [spec.pre] : []), krt: spec.krt } };
     const [root, affix] = k.split('|');
     for (const [lgEn, lgDev] of Object.entries(LINGA_DEV)) {
       const flat: Record<string, string> = {};
@@ -2131,7 +2144,7 @@ async function main() {
         for (const [aup, gana] of dh) for (const pre of pres) for (const krt of RESCUE_KRT)
           // the lemma IS the root (कृ for कर्तव्यम्): a kṛdanta table, root + affix;
           // otherwise the lemma is the stem (दातृ, दिश्) and its table is its own
-          cands.push([rt === lem ? `${rt}+${KRT_NAME[krt] ?? krt}${pre ? '·pre=' + pre : ''}` : lemma, { krdanta: { dhatu: { aupadeshika: aup, gana, sanadi: [], prefixes: pre ? [pre] : [] }, krt } }]);
+          cands.push([rt === lem ? `${rt}+${KRT_NAME[krt] ?? krt}${pre ? '·pre=' + pre : ''}` : lemma, { krdanta: { dhatu: dhatu(aup, gana, [], pre ? [pre] : []), krt } }]);
       }
       /*
         The word's own derivation, from its tags. A taddhita or compound whose
@@ -2189,9 +2202,9 @@ async function main() {
           for (const pres of preSets)
             // plain, and causative (तारिताः is तॄ + णिच् + क्त)
             for (const sanadi of [[], ['Ric']]) {
-              cands.push([`${rt}+${sanadi.length ? 'णिच्+' : ''}${KRT_NAME[krt] ?? krt}${pres.length ? '·pre=' + pres.join('+') : ''}`, { krdanta: { dhatu: { aupadeshika: aup, gana, sanadi, prefixes: pres }, krt } }]);
+              cands.push([`${rt}+${sanadi.length ? 'णिच्+' : ''}${KRT_NAME[krt] ?? krt}${pres.length ? '·pre=' + pres.join('+') : ''}`, { krdanta: { dhatu: dhatu(aup, gana, sanadi, pres), krt } }]);
               // the passive participle in -यमान (नीयमान): शानच् of the कर्मणि लट्
-              if (krt === 'SAnac') cands.push([`${rt}+${sanadi.length ? 'णिच्+' : ''}कर्मणि+शानच्${pres.length ? '·pre=' + pres.join('+') : ''}`, { krdanta: { dhatu: { aupadeshika: aup, gana, sanadi, prefixes: pres }, krt, lakara: 'Lat', prayoga: 'Karmani' } }]);
+              if (krt === 'SAnac') cands.push([`${rt}+${sanadi.length ? 'णिच्+' : ''}कर्मणि+शानच्${pres.length ? '·pre=' + pres.join('+') : ''}`, { krdanta: { dhatu: dhatu(aup, gana, sanadi, pres), krt, lakara: 'Lat', prayoga: 'Karmani' } }]);
             }
           /*
             An upapada compound (वेदवित्, सत्यवादी, ग्रामवासी): vidyut's upapada
@@ -2202,7 +2215,7 @@ async function main() {
           if (ups.length) {
             let kst = '';
             try {
-              const nom = v.deriveSubantas({ pratipadika: { krdanta: { dhatu: { aupadeshika: aup, gana, sanadi: [], prefixes: [] }, krt } }, linga: 'Pum', vibhakti: 'Prathama', vacana: 'Eka' })[0]?.text ?? '';
+              const nom = v.deriveSubantas({ pratipadika: { krdanta: { dhatu: dhatu(aup, gana), krt } }, linga: 'Pum', vibhakti: 'Prathama', vacana: 'Eka' })[0]?.text ?? '';
               kst = krt === 'kvip' || krt === 'kvin' ? (toSlp1(rt) ?? '') : /I$/.test(nom) ? nom.slice(0, -1) + 'in' : '';
             } catch { /* no kṛt stem */ }
             if (kst) for (const up of ups) cands.push([`${toDeva(up)}+${rt}+${KRT_NAME[krt] ?? krt}`, { basic: up + kst }]);
@@ -2496,7 +2509,7 @@ async function main() {
             let res: any[] = [];
             try {
               res = v.deriveTinantas({
-                dhatu: { aupadeshika: aup, gana, sanadi: [], prefixes: [] },
+                dhatu: dhatu(aup, gana),
                 lakara: lakKey, prayoga: 'Kartari', purusha: pu, vacana: vc, pada,
                 skip_at_agama: false
               });
@@ -2627,7 +2640,7 @@ async function main() {
     if (found.mode === 'san') out['सनादि'] = 'सन्';
     if (found.mode === 'Karmani') out['प्रयोग'] = 'कर्मणि';
     if (found.mode) derivedStem[found.mode]++;
-    if (GANA_BARE[found.gana]) out['गण'] = GANA_BARE[found.gana];
+    if (GANA_BARE[bareGana(found.gana)]) out['गण'] = GANA_BARE[bareGana(found.gana)];
     if (Object.keys(out).length) { tinIndex[`${lemma}|${form}`] = out; rescued++; }
   }
 
