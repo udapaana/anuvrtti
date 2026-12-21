@@ -45,17 +45,9 @@
   स्त्रीलिङ्ग:
     kale: 114
     note: the penultimate इ is lengthened before a consonantal ending, and the final becomes visarga in the nominative singular (8.3.58 for ःषु / ष्षु)
-    base: { basic: ASiz }
-    cells:
-      प्रथमा|एकवचन: आशीः
-      सम्बोधन|एकवचन: आशीः
-      तृतीया|द्विवचन: आशीर्भ्याम्
-      चतुर्थी|द्विवचन: आशीर्भ्याम्
-      पञ्चमी|द्विवचन: आशीर्भ्याम्
-      तृतीया|बहुवचन: आशीर्भिः
-      चतुर्थी|बहुवचन: आशीर्भ्यः
-      पञ्चमी|बहुवचन: आशीर्भ्यः
-      सप्तमी|बहुवचन: आशीःषु / आशीष्षु
+    # derived from आङ् + शासुँ (इच्छायाम्) + क्विप्, 6.4.34 giving इ (vidyut-issues:
+    # bare-root-nouns); the bare stem ASiz gives आशिट्
+    base: { krdanta: { dhatu: { aupadeshika: 'SAsu~\', gana: Adadi, sanadi: [], prefixes: [AN] }, krt: kvip } }
 
 # §135 gives एतद्'s enclitic doublets beside the full forms (एतम्-एनम्,
 # एतेन-एनेन, एतयोः-एनयोः), used when the thing is mentioned again (अन्वादेश).
@@ -107,22 +99,13 @@
   स्त्रीलिङ्ग:
     kale: 97
     note: before a consonantal ending and in the nominative singular दुह् becomes धुक्/धुग्
-    base: { basic: kAmaduh }
-    cells: &kamaduh
-      प्रथमा|एकवचन: कामधुक् / कामधुग्
-      सम्बोधन|एकवचन: कामधुक् / कामधुग्
-      तृतीया|द्विवचन: कामधुग्भ्याम्
-      चतुर्थी|द्विवचन: कामधुग्भ्याम्
-      पञ्चमी|द्विवचन: कामधुग्भ्याम्
-      तृतीया|बहुवचन: कामधुग्भिः
-      चतुर्थी|बहुवचन: कामधुग्भ्यः
-      पञ्चमी|बहुवचन: कामधुग्भ्यः
-      सप्तमी|बहुवचन: कामधुक्षु
+    # derived from काम + दुह् + क्विप् (vidyut-issues: bare-root-nouns); the bare
+    # stem kAmaduh has no root to bring 8.2.32 and 8.2.37, and gives कामदुट्
+    base: &kamaduh { krdanta: { dhatu: { aupadeshika: 'du\ha~^', gana: Adadi, sanadi: [], prefixes: [] }, krt: kvip, upapada: { stem: kAma, linga: Pum, vibhakti: Dvitiya, vacana: Eka } } }
   पुंलिङ्ग:
     kale: 97
     note: before a consonantal ending and in the nominative singular दुह् becomes धुक्/धुग्
-    base: { basic: kAmaduh }
-    cells: *kamaduh
+    base: *kamaduh
 
 # §42 (ṣatva, 8.3.59): the स् of -उस् is retroflex before a vowel — दीर्घायुषौ.
 दीर्घायुस्:
