@@ -2849,13 +2849,16 @@
         </div>
       {/if}
 
-      {#if railReading}
-        <!-- Sentence scope, on its own surface. The line word for word used to
+      {#if railReading && !textMode}
+        <!-- The graded reader's only: a text's verse is already on the page,
+             glossed or not as the reader chose, and its words listed again
+             here said nothing more.
+             Sentence scope, on its own surface. The line word for word used to
              be nested INSIDE the word block, which made a property of the
              sentence look like a property of the word — and made it vanish
              whenever nothing was selected. -->
         <div class="ev reading">
-          <span class="ev-label quiet">{textMode ? (railReading.kind === 'verse' ? 'the verse' : 'the section') : 'the reading'} · {railReading.id}</span>
+          <span class="ev-label quiet">the reading · {railReading.id}</span>
 
           {#if runRows.length}
             <div class="run">
