@@ -14,6 +14,8 @@
   import InlineMarkup from '$lib/components/InlineMarkup.svelte';
   import SystemCard from '$lib/components/SystemCard.svelte';
   import { lookupTerm, citesFor } from '$lib/jargon';
+  import { loadGrammarIndex, chaptersFor } from '$lib/grammarChapters';
+  import Mixed from '$lib/components/Mixed.svelte';
   import { scrollHint } from '$lib/actions/scrollHint';
   import { loadReaderProgress, saveReaderProgress, loadTextRead, saveTextRead } from '$lib/progress';
   import { systemForTerm, systemsForTerm } from '$lib/systems';
@@ -1009,6 +1011,13 @@
   const termInfo = $derived(openTerm ? lookupTerm(openTerm) : null);
   const termCites = $derived(openTerm ? citesFor(openTerm) : null);
   /*
+    The grammar, rewritten, beside Kāle: the chapters that treat the open tag,
+    and those that treat the word as a whole (every tag it carries).
+  */
+  let grammarIndex = $state<Awaited<ReturnType<typeof loadGrammarIndex>>>(null);
+  onMount(() => { loadGrammarIndex().then((ix) => (grammarIndex = ix)); });
+  const termChapters = $derived(openTerm ? chaptersFor(grammarIndex, [openTerm]) : []);
+  /*
     What the author wrote about THIS tag on THIS word — "शी is आत्मनेपदी, the
     ending is ते, not ति". 4,582 such notes were authored and none was shown:
     the tag opened only the glossary's general entry. The word's note comes
@@ -1051,6 +1060,11 @@
     as defaults instead of passing them off as something the corpus states.
   */
   const selImplied = $derived(impliedTerms(selTermNames));
+  /* number is shared by nouns and verbs, and Kāle first treats it under the
+     noun; a verb's एकवचन would send it to the declension. The case or the
+     लकार already leads to the word's own chapter. */
+  const NUMBERS = new Set(['एकवचन', 'द्विवचन', 'बहुवचन']);
+  const wordChapters = $derived(chaptersFor(grammarIndex, selTermNames.filter((t) => !NUMBERS.has(t)), true));
 
   // Tapping "also in …" pins the other system, for a tag the word's own tags
   // cannot settle or when you want to see the shared axis from the other side.
@@ -2620,7 +2634,7 @@
                 No glossary note yet for <Sanskrit text={openTerm} source="devanagari" />.
               </div>
             {/if}
-            {#if termInfo?.sutraRef || termCites?.kale?.length}
+            {#if termInfo?.sutraRef || termCites?.kale?.length || termChapters.length}
               <!--
                 Where to read more, one book a line: Kāle's grammar, which
                 explains the term in prose (on this site, /grammar), then
@@ -2628,6 +2642,14 @@
                 what a link opens before opening it.
               -->
               <dl class="readmore">
+                {#if termChapters.length}
+                  <dt>grammar</dt>
+                  <dd>
+                    {#each termChapters as c (c.slug)}
+                      <a class="chap" href={`/grammar/${c.slug}`}><span class="cite-t"><Mixed text={c.title} /></span></a>
+                    {/each}
+                  </dd>
+                {/if}
                 {#if termCites?.kale?.length}
                   <dt>Kāle</dt>
                   <dd>
@@ -2788,6 +2810,18 @@
               lit={[selParadigm.row, selParadigm.col]}
             />
           {/if}
+        </div>
+      {/if}
+
+      {#if selWord && wordChapters.length}
+        <!-- Where the grammar explains this word: the chapters of its tags. -->
+        <div class="ev">
+          <div class="ev-head"><span class="ev-label">in the grammar</span></div>
+          <ul class="chapters">
+            {#each wordChapters as c (c.slug)}
+              <li><a href={`/grammar/${c.slug}`}><Mixed text={c.title} /></a></li>
+            {/each}
+          </ul>
         </div>
       {/if}
 
@@ -4171,6 +4205,29 @@
   }
   .readmore a.sutra {
     display: inline;
+  }
+  /* a chapter has no number column: its title is the whole citation */
+  .readmore a.chap {
+    display: block;
+  }
+  .chapters {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .chapters a {
+    font-family: var(--font-prose);
+    font-size: 14px;
+    line-height: 1.35;
+    color: var(--ink-2);
+    text-decoration: none;
+  }
+  .chapters a:hover {
+    color: var(--accent-ref);
+    text-decoration: underline;
   }
   .readmore a:hover .cite-t,
   .readmore a.sutra:hover .cite-n {
