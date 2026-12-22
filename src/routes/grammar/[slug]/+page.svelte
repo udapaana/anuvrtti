@@ -12,12 +12,16 @@
   import Spine from '$lib/components/ui/Spine.svelte';
   import SheetButton from '$lib/components/ui/SheetButton.svelte';
   import { isNarrow } from '$lib/stores/viewport';
+  import { page } from '$app/stores';
+  import { backFrom } from '$lib/grammarChapters';
   import type { Book, Chapter } from './+page';
 
   let { data }: { data: { book: Book; chapter: Chapter } } = $props();
   let book = $derived(data.book);
   let ch = $derived(data.chapter);
   const kaleHref = (n: string) => `/grammar?s=${n}`;
+  /* back to the line in the reader or a text whose side pane linked here */
+  const backTo = $derived(backFrom($page.url.searchParams.get('from')));
 
   /** "87–125", or "87–96, 108" for a chapter that covers scattered sections */
   function spans(ns: number[]): string {
@@ -109,6 +113,7 @@
 <Shelf left={shelfLeft} />
 
 <Shell {spine} {rail} sheets bind:spineOpen bind:railOpen spineWidth="220px">
+  {#if backTo}<a class="backto" href={backTo.href}>← back to {backTo.label}</a>{/if}
   <header class="ch-head">
     <span class="ch-kicker">{ch.part} · rewritten from Kāle § {spans(ch.kale)}</span>
     <h1>{ch.title}</h1>
@@ -225,5 +230,24 @@
   }
   .key.g-w {
     background: color-mix(in srgb, var(--accent-ref) 10%, transparent);
+  }
+  /* as on Kāle's pages: the way back stays under the shelf while you read */
+  .backto {
+    position: sticky;
+    top: calc(var(--sticky-rail) + 8px);
+    z-index: 5;
+    display: block;
+    width: fit-content;
+    margin-bottom: 12px;
+    padding: 4px 10px;
+    border: 1px solid var(--rule-2);
+    border-radius: 999px;
+    background: var(--paper, #fff);
+    font: 400 12px/1.4 var(--font-mono);
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .backto:hover {
+    border-color: var(--accent);
   }
 </style>

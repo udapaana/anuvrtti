@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { backFrom } from '$lib/grammarChapters';
   import { goto, replaceState } from '$app/navigation';
   import { page } from '$app/stores';
   import { tick } from 'svelte';
@@ -90,13 +91,7 @@
   */
   const fromParam = () => { try { return new URL(location.href).searchParams.get('from'); } catch { return null; } };
   const withS = (n: number) => { const f = fromParam(); return `?s=${n}` + (f && f.startsWith('/reader') ? `&from=${encodeURIComponent(f)}` : ''); };
-  const backTo = $derived.by(() => {
-    const f = $page.url.searchParams.get('from') ?? '';
-    if (!f.startsWith('/reader')) return null;
-    const q = new URL(f, 'http://x').searchParams;
-    const t = /^\/reader\/text\/([^?]+)/.exec(f)?.[1];
-    return { href: f, label: t ? `${t} ${q.get('section') ?? ''}`.trim() : `the reader${q.get('reading') ? ', ' + q.get('reading') : ''}` };
-  });
+  const backTo = $derived(backFrom($page.url.searchParams.get('from')));
   function open(n: number) {
     // within this chapter: scroll there; elsewhere: load that chapter
     if (siblings.some((r) => r.n === n)) {

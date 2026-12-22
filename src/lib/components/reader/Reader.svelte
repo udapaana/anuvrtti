@@ -13,8 +13,8 @@
   import Chip from '$lib/components/ui/Chip.svelte';
   import InlineMarkup from '$lib/components/InlineMarkup.svelte';
   import SystemCard from '$lib/components/SystemCard.svelte';
-  import { lookupTerm, citesFor } from '$lib/jargon';
-  import { loadGrammarIndex, chaptersFor } from '$lib/grammarChapters';
+  import { lookupTerm } from '$lib/jargon';
+  import { loadGrammarIndex, chaptersFor, chapterOfKale } from '$lib/grammarChapters';
   import Mixed from '$lib/components/Mixed.svelte';
   import { scrollHint } from '$lib/actions/scrollHint';
   import { loadReaderProgress, saveReaderProgress, loadTextRead, saveTextRead } from '$lib/progress';
@@ -1009,10 +1009,10 @@
   let openTerm = $state<string | null>(null);
   $effect(() => { sel; openTerm = null; });
   const termInfo = $derived(openTerm ? lookupTerm(openTerm) : null);
-  const termCites = $derived(openTerm ? citesFor(openTerm) : null);
   /*
-    The grammar, rewritten, beside Kāle: the chapters that treat the open tag,
-    and those that treat the word as a whole (every tag it carries).
+    The grammar, rewritten: the chapters that treat the open tag, and those
+    that treat the word as a whole (every tag it carries). Kāle is reached
+    through them; each chapter names the sections it rewrites.
   */
   let grammarIndex = $state<Awaited<ReturnType<typeof loadGrammarIndex>>>(null);
   onMount(() => { loadGrammarIndex().then((ix) => (grammarIndex = ix)); });
@@ -1738,7 +1738,6 @@
     if (textMode && text && tMeta) return `/reader/text/${text.id}?part=${enc(tMeta.parts[partIdx]?.id ?? '')}&section=${enc(id)}${w}`;
     return `/reader?reading=${enc(id)}${w}`;
   }
-  const grammarHref = (n: string | number) => `/grammar?s=${n}&from=${enc(hereHref())}`;
   /** The word a link names in its line, selected once the line is open. */
   function pickFromUrl(id: string) {
     const q = $appPage.url.searchParams;
@@ -2634,27 +2633,18 @@
                 No glossary note yet for <Sanskrit text={openTerm} source="devanagari" />.
               </div>
             {/if}
-            {#if termInfo?.sutraRef || termCites?.kale?.length || termChapters.length}
+            {#if termInfo?.sutraRef || termChapters.length}
               <!--
-                Where to read more, one book a line: Kāle's grammar, which
-                explains the term in prose (on this site, /grammar), then
-                Pāṇini's rule. Each names its section, so the reader knows
-                what a link opens before opening it.
+                Where to read more, one book a line: the grammar's chapters,
+                which explain the term in prose and cite Kāle, then Pāṇini's
+                rule. Each names what it opens before it is opened.
               -->
               <dl class="readmore">
                 {#if termChapters.length}
                   <dt>grammar</dt>
                   <dd>
                     {#each termChapters as c (c.slug)}
-                      <a class="chap" href={`/grammar/${c.slug}`}><span class="cite-t"><Mixed text={c.title} /></span></a>
-                    {/each}
-                  </dd>
-                {/if}
-                {#if termCites?.kale?.length}
-                  <dt>Kāle</dt>
-                  <dd>
-                    {#each termCites.kale as c}
-                      <a href={grammarHref(c.s)} title={c.why ?? ''}><span class="cite-n"><span class="sec">§</span>{c.s}</span><span class="cite-t"><InlineMarkup text={c.title ?? ''} /></span></a>
+                      <a class="chap" href={`/grammar/${c.slug}?from=${enc(hereHref())}`}><span class="cite-t"><Mixed text={c.title} /></span></a>
                     {/each}
                   </dd>
                 {/if}
@@ -2788,9 +2778,11 @@
                   source="devanagari"
                 /> ({selParadigm.kind}){:else}{selParadigm.kind}{/if}
               {#if selParadigm.source}
-                <!-- a table vidyut cannot derive, built from the grammar's rule -->
-                · <a class="ev-cite" href={grammarHref(selParadigm.source.replace(/\D/g, ''))}
-                  title="constructed from this section of Kāle's grammar">{selParadigm.source}</a>
+                <!-- a table vidyut cannot derive, built from the grammar's rule;
+                     the link is to the chapter that gives the rule -->
+                {@const ch = chapterOfKale(grammarIndex, selParadigm.source.replace(/\D/g, ''))}
+                {#if ch}· <a class="ev-cite" href={`/grammar/${ch.slug}?from=${enc(hereHref())}`}
+                  title={`built from ${selParadigm.source}, as this chapter gives it`}><Mixed text={ch.title} /></a>{/if}
               {/if}
             </span>
             <button
@@ -2819,7 +2811,7 @@
           <div class="ev-head"><span class="ev-label">in the grammar</span></div>
           <ul class="chapters">
             {#each wordChapters as c (c.slug)}
-              <li><a href={`/grammar/${c.slug}`}><Mixed text={c.title} /></a></li>
+              <li><a href={`/grammar/${c.slug}?from=${enc(hereHref())}`}><Mixed text={c.title} /></a></li>
             {/each}
           </ul>
         </div>
@@ -4197,11 +4189,6 @@
     font-family: var(--font-mono);
     font-size: 12px;
     color: var(--accent-ref);
-  }
-  .cite-n .sec {
-    font-family: var(--font-prose);
-    font-size: 13px;
-    margin-right: 2px;
   }
   .readmore a.sutra {
     display: inline;

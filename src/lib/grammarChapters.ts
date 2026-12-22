@@ -46,3 +46,22 @@ export function chaptersFor(index: Index | null, tags: string[], first = false):
     }
   return out;
 }
+
+/** The chapter that rewrites one Kāle section, if any. */
+export function chapterOfKale(index: Index | null, s: string | number): GrammarChapter | null {
+  const slug = index?.byKale[String(s)];
+  const c = slug ? index!.chapters.find((x) => x.slug === slug) : undefined;
+  return c ? { slug: c.slug, title: c.title } : null;
+}
+
+/**
+ * The way back to the line in the reader or a text that linked here: a link
+ * from the side pane carries `from`, the reader's own address for that line
+ * and word. Anything not under /reader is ignored.
+ */
+export function backFrom(from: string | null): { href: string; label: string } | null {
+  if (!from?.startsWith('/reader')) return null;
+  const q = new URL(from, 'http://x').searchParams;
+  const t = /^\/reader\/text\/([^?]+)/.exec(from)?.[1];
+  return { href: from, label: t ? `${t} ${q.get('section') ?? ''}`.trim() : `the reader${q.get('reading') ? ', ' + q.get('reading') : ''}` };
+}
