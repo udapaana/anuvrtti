@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { onMount, onDestroy, untrack } from 'svelte';
+  import { onMount, onDestroy, untrack, tick } from 'svelte';
   import { dataUrl } from '$lib/dataUrl';
   import { goto } from '$app/navigation';
   import Sanskrit from '$lib/components/Sanskrit.svelte';
@@ -1388,8 +1388,40 @@
       padaccheda = textMode ? localStorage.getItem(T_PADACCHEDA_KEY) === '1' : localStorage.getItem(PADACCHEDA_KEY) !== '0';
     } catch { /* private mode: the default width is fine */ }
   });
+  /*
+    Keep the reader's place through a change that reflows the text.
+
+    Widening the rail narrows the column, and the gloss modes add or remove a
+    line under every word: either moves every line below the top of the page,
+    and the line being read went with them — down a little, or a screen and
+    more off the top. So the word the reader is on (the selected one, if it is
+    on screen, else the first word below the shelf) is measured before the
+    change and put back at the same height after it. Measured twice, since a
+    gloss can lay out a frame late.
+  */
+  async function keepPlace(change: () => void) {
+    const onScreen = (el: Element | null) => {
+      const r = el?.getBoundingClientRect();
+      return r && r.bottom > ANCHOR && r.top < window.innerHeight ? el : null;
+    };
+    const anchor =
+      onScreen(document.querySelector('.tokens .token.sel')) ??
+      [...document.querySelectorAll('.tokens .token')].find((t) => t.getBoundingClientRect().top >= ANCHOR) ??
+      null;
+    const y0 = anchor?.getBoundingClientRect().top;
+    change();
+    if (!anchor || y0 === undefined) return;
+    await tick();
+    const restore = () => {
+      if (!anchor.isConnected) return;
+      const dy = anchor.getBoundingClientRect().top - y0;
+      if (Math.abs(dy) > 1) window.scrollBy({ top: dy, behavior: 'instant' });
+    };
+    requestAnimationFrame(() => { restore(); setTimeout(() => requestAnimationFrame(restore), 150); });
+  }
+
   function toggleRailWidth() {
-    railWide = !railWide;
+    keepPlace(() => (railWide = !railWide));
     try {
       localStorage.setItem(RAIL_WIDE_KEY, railWide ? '1' : '0');
     } catch { /* nothing to persist to; the session still widens */ }
@@ -2144,7 +2176,7 @@
       { id: 'gloss', label: 'glossed' }
     ]}
     value={mode}
-    onchange={(id) => (mode = id as Mode)}
+    onchange={(id) => keepPlace(() => (mode = id as Mode))}
     ariaLabel="gloss mode"
   />
   <!-- A jump inside the corpus you are already reading is not a search, so it
