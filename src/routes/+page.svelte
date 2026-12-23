@@ -8,6 +8,8 @@
   import { pickResumeTarget, type ResumeTarget } from '$lib/learning/resume';
   import { displayScript } from '$lib/stores/preferences';
   import { transliterate } from '$lib/transliteration';
+  import { loadReaderProgress, type ReaderProgress } from '$lib/progress';
+  import { wordBank } from '$lib/stores/wordBank';
   import { onMount } from 'svelte';
 
   /*
@@ -28,6 +30,15 @@
     pathProgress = p.pathProgress;
   });
 
+  /*
+    The one thing to do next. A first visit is told where to start; a later one
+    is told where it stopped, and how many kept words are due. Until this device
+    has been asked, neither shows, so a returning reader never sees "start here".
+  */
+  let place: ReaderProgress | null = $state(null);
+  let asked = $state(false);
+  let due = $state(0);
+
   let resume: ResumeTarget | null = $state(null);
   let allPaths: PathMeta[] = $state([]);
 
@@ -46,6 +57,9 @@
   let stat = $state({ readings: 0, lessons: 0, cells: 0, rules: 0, sutras: SUTRA_COUNT });
 
   onMount(async () => {
+    place = loadReaderProgress();
+    due = wordBank.getDue().length;
+    asked = true;
     try {
       allPaths = await loadPathIndex();
       if (hasProgress) resume = pickResumeTarget(allPaths, currentPathId, pathProgress);
@@ -146,6 +160,24 @@
     </p>
   </header>
 
+  <section class="next">
+    {#if asked && place?.at}
+      <a class="go" href="/reader">
+        <span class="go-what">Continue{place.n ? ` · reading ${place.n}` : ''}</span>
+        {#if place.line}<span class="go-line"><Sanskrit text={place.line} source="devanagari" /></span>{/if}
+      </a>
+      {#if due}
+        <a class="aside" href="/review">{due} {due === 1 ? 'word' : 'words'} to review →</a>
+      {/if}
+    {:else if asked}
+      <a class="go" href="/reader">
+        <span class="go-what">New to Sanskrit? Start here</span>
+        <span class="go-line">Seven short sentences, with a new ending in each.</span>
+      </a>
+      <a class="aside" href="/workbook?lesson=0">or learn the letters and sounds first →</a>
+    {/if}
+  </section>
+
   <nav class="doors">
     {#each doors as door (door.href)}
       <a class="door" href={door.href}>
@@ -237,6 +269,43 @@
     font-size: 16px;
     line-height: 1.55;
     color: var(--muted);
+  }
+
+  /* What to do next: the page's one button. It holds its height before the
+     device has been asked, so the doors below do not jump. */
+  .next {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px 24px;
+    min-height: 74px;
+  }
+  .go {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 14px 20px;
+    background: var(--accent);
+    color: var(--paper);
+    text-decoration: none;
+  }
+  .go:hover {
+    background: var(--ink);
+  }
+  .go-what {
+    font-size: 18px;
+    font-weight: 600;
+  }
+  .go-line {
+    font-size: 15px;
+  }
+  .aside {
+    font-size: 15px;
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .aside:hover {
+    text-decoration: underline;
   }
 
   /* The doors. One hairline grid, no cards, no radii — the counts are what

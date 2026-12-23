@@ -67,6 +67,9 @@
         const first = flat.findIndex((l) => l.part === wantVol);
         if (first >= 0) lessonIdx = first;
       }
+      // ?lesson=N opens a lesson by its number in volume 1 (0 is the sounds)
+      const wantLesson = $page.url.searchParams.get('lesson');
+      if (wantLesson !== null && /^\d+$/.test(wantLesson)) lessonIdx = Math.min(Number(wantLesson), flat.length - 1);
       ready = true;
     } catch (e) {
       error = String((e as Error).message || e);
