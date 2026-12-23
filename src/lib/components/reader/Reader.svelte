@@ -1208,29 +1208,6 @@
     return hit.map((t: any) => ({ ...t, on: t.ti === markTi }));
   });
 
-  // The word-for-word run of the line in the rail.
-  const runRows = $derived.by(() => {
-    // Keyed on the RAIL's reading, not on the selection. The run is the line
-    // read word for word — sentence scope, not word scope — so it belongs to
-    // the reading block and survives having no word selected. Nested under the
-    // word, it disappeared the moment you deselected the thing it was about.
-    const r = railReading;
-    if (!r) return [];
-    const s = sel?.id === r.id ? sel : null;
-    // one row per word-bearing TOKEN — a form used twice is two rows, each
-    // selecting its own position, rather than one row standing for both
-    return tokensOf(r)
-      .filter((t: any) => t.isWord)
-      .map((t: any) => ({
-        ti: t.ti,
-        on: t.ti === s?.ti,
-        // a sandhi word under padaccheda: its padas, each its own chip (as the
-        // text page's "in this word"), not one string joined by pluses
-        padas: (padaccheda && t.split?.length ? t.split : [t.text]) as string[],
-        gloss: t.gloss ?? ''
-      }));
-  });
-
   // The paradigm the selected word belongs to — its declension or conjugation
   // table, shown in the rail below the quiz with the word's own cell lit. Null
   // for words outside the four classes we hold a table for (the rail then shows
@@ -2468,7 +2445,7 @@
     Three regions now, and the order never changes:
 
       pinned head    the word — form, meaning, tags. Never scrolls, never folds.
-      evidence       how it is formed → its paradigm → the reading it sits in,
+      evidence       how it is formed → its paradigm → the reading's explanation,
                      always in that order, word scope before sentence scope.
       pinned foot    the drill, and how far you have got.
 
@@ -2849,45 +2826,26 @@
         </div>
       {/if}
 
-      {#if railReading && !textMode}
-        <!-- The graded reader's only: a text's verse is already on the page,
-             glossed or not as the reader chose, and its words listed again
-             here said nothing more.
-             Sentence scope, on its own surface. The line word for word used to
-             be nested INSIDE the word block, which made a property of the
-             sentence look like a property of the word — and made it vanish
-             whenever nothing was selected. -->
+      {#if !textMode && (railReading?.vyakhya || railReading?.vyakhya_en)}
+        <!-- The reading's explanation, in the graded reader only. It is about
+             the whole sentence, so it is outside the word's sections and stays
+             when no word is selected. A reading without one has no section. -->
         <div class="ev reading">
           <span class="ev-label quiet">the reading · {railReading.id}</span>
-
-          {#if runRows.length}
-            <div class="run">
-              {#each runRows as g (g.ti)}
-                <button class="run-row" class:on={g.on} onclick={() => selectToken(railReading.id, g.ti)}>
-                  <span class="run-form">{#each g.padas as p}<span class="run-pada" class:split={g.padas.length > 1}><Sanskrit text={p} source="devanagari" /></span>{/each}</span>
-                  <span class="run-gloss"><Sanskrit text={g.gloss} source="devanagari" /></span>
-                </button>
-              {/each}
-            </div>
-          {/if}
-
-          {#if railReading.vyakhya || railReading.vyakhya_en}
-            <div class="vyakhya">
-              {#if railReading.vyakhya}
-                <span class="vyakhya-dev"><Sanskrit text={railReading.vyakhya} source="devanagari" /></span>
-              {/if}
-              {#if railReading.vyakhya_en}
-                <!-- the explanations are written with **bold** and *italic*; 94 of
-                     them showed the asterisks -->
-                <p class="vyakhya-en">
-                  {#each emphasis(railReading.vyakhya_en.trim()) as part}
-                    {#if part.b}<strong><Sanskrit text={part.t} source="devanagari" /></strong>{:else if part.i}<em><Sanskrit text={part.t} source="devanagari" /></em>{:else}<Sanskrit text={part.t} source="devanagari" />{/if}
-                  {/each}
-                </p>
-              {/if}
-            </div>
-          {/if}
-
+          <div class="vyakhya">
+            {#if railReading.vyakhya}
+              <span class="vyakhya-dev"><Sanskrit text={railReading.vyakhya} source="devanagari" /></span>
+            {/if}
+            {#if railReading.vyakhya_en}
+              <!-- the explanations are written with **bold** and *italic*; 94 of
+                   them showed the asterisks -->
+              <p class="vyakhya-en">
+                {#each emphasis(railReading.vyakhya_en.trim()) as part}
+                  {#if part.b}<strong><Sanskrit text={part.t} source="devanagari" /></strong>{:else if part.i}<em><Sanskrit text={part.t} source="devanagari" /></em>{:else}<Sanskrit text={part.t} source="devanagari" />{/if}
+                {/each}
+              </p>
+            {/if}
+          </div>
         </div>
       {/if}
 
@@ -3011,9 +2969,9 @@
             <!-- interlinear sentence. Paradigm readings (देव, फल, नदी, भू) are
                  filtered out of the column upstream — their tables show in the
                  rail now — so every card here is a sentence. -->
-            <!-- A token is the word and nothing else. Nothing sits beneath it,
-                 so no gloss can set the column width and pull the line apart;
-                 word-for-word glossing is the rail's job now. -->
+            <!-- In the graded reader a token is the word alone; its gloss is in
+                 the side pane when it is selected. A text in glossed mode sets
+                 each gloss under its word. -->
             <div class="tokens" class:il={interlinear} class:mkd={marked}>
               {#if !padaccheda && row.written}
                 {#each row.written as w}
@@ -3819,8 +3777,6 @@
     display: flex;
     flex-direction: column;
     gap: 5px;
-    border-top: 1px solid var(--rule-2);
-    padding-top: 11px;
   }
   .vyakhya-dev {
     font-family: var(--font-deva);
@@ -3834,12 +3790,7 @@
     font-style: italic;
   }
 
-  /* the line, word for word */
-  .run {
-    display: flex;
-    flex-direction: column;
-    gap: 3px;
-  }
+  /* the word a quiz card asked about, shown after the answer */
   .run-row {
     display: grid;
     grid-template-columns: 5.5rem minmax(0, 1fr);
@@ -3865,13 +3816,6 @@
   }
   .run-row.on .run-form {
     color: var(--accent);
-  }
-  /* a sandhi word's padas, each a chip like the text page's "in this word" */
-  .run-form { display: flex; flex-wrap: wrap; gap: 4px; }
-  .run-pada.split {
-    border: 1px solid var(--rule-2);
-    padding: 0 6px;
-    line-height: 1.5;
   }
   .run-gloss {
     font-size: 13px;
