@@ -509,6 +509,10 @@ let the build put the edition's sandhi back.
 The exceptions are the sandhi chapter's own display syntax (क + ख → ग) and the
 Vedic text, whose sandhi is not the classical joiner's.
 
+The reader opens a line split into its padas. A passage whose lesson is the
+joined text itself carries `joined: true`: it opens joined, and its own button
+splits it (ex186, ex193).
+
 ## Examples by example — written low, attested high
 
 The aim is a complete reference **by example**. Repetition is fine; a

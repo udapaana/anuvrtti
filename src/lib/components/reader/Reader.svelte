@@ -110,6 +110,18 @@
     padaccheda = !padaccheda;
     try { localStorage.setItem(textMode ? T_PADACCHEDA_KEY : PADACCHEDA_KEY, padaccheda ? '1' : '0'); } catch { /* session only */ }
   }
+  /*
+    A reading about reading joined words (`joined: true` in its file) opens
+    joined whatever the setting; its own button splits it, for the visit.
+  */
+  let cutOpen = $state<Set<string>>(new Set());
+  const isCut = (row: any) => (row.joined ? cutOpen.has(row.id) : padaccheda);
+  function toggleCut(row: any) {
+    if (!row.joined) return togglePadaccheda();
+    const next = new Set(cutOpen);
+    if (next.has(row.id)) next.delete(row.id); else next.add(row.id);
+    cutOpen = next;
+  }
   const hasJoin = (row: any) => !!row.written?.some((g: any) => g.from.length > 1);
   function toggleReveal(id: string) {
     const next = new Set(revealed);
@@ -119,11 +131,12 @@
   /* a modernized translation's original, shown on request, per section */
   let originalShown = $state<Set<string>>(new Set());
   /*
-    A whole text in glossed mode reads interlinear: each word's meaning under
-    it, the same gloss the pane shows. The translation then waits behind the
-    eye in the verse's corner, as it does in recall.
+    Glossed mode reads interlinear: each word's meaning under it, the same
+    gloss the pane shows. In a whole text the translation then waits behind
+    the eye in the verse's corner, as it does in recall; a graded reading
+    shows it as well.
   */
-  const interlinear = $derived(textMode && mode === 'gloss');
+  const interlinear = $derived(mode === 'gloss');
   const marked = $derived(mode === 'marked');
   /*
     How wide a word's column should be for its gloss, in ems of the gloss's
@@ -711,6 +724,9 @@
       keyed on the word index either: see `sel`, which holds a token index.
     */
     let cursor = 0;
+    /* past the arrow of a sandhi lesson (सः अपि → सोऽपि) stands the joined
+       result, which is the lesson: it is never split again */
+    let afterArrow = false;
     const out = String(r.sentence ?? '')
       .replace(/॥/g, ' ॥ ')
       .replace(/।/g, ' । ')
@@ -722,6 +738,8 @@
         // and a token like "क्रुध्यति," would otherwise miss its gloss and
         // render bare — the failure is silent, so it must be handled here.
         const clean = anusvara(tx.replace(/[।॥,;—"“”?!]/g, '').trim());
+        if (tx === '→') afterArrow = true;
+        else if (/^[।॥]$/.test(tx)) afterArrow = false;
         let wi = -1;
         if (clean) {
           for (let k = cursor; k < wordsRaw.length; k++) {
@@ -738,7 +756,7 @@
         // to bare Devanagari and reveal on hover — so the reader can try to recall.
         const focal = wi >= 0 && (wordsRaw[wi].notes || []).some((nt: any) => nt.cite);
         // padaccheda: the pre-sandhi split (देवोऽत्र → देवः + अत्र), when authored.
-        const split = wi >= 0 ? (wordsRaw[wi].split ?? null) : null;
+        const split = wi >= 0 && !afterArrow ? (wordsRaw[wi].split ?? null) : null;
         // a compound's inner member (written with a trailing hyphen) takes no mark
         const mark = wi >= 0 && !tx.trim().endsWith('-') ? markOf(wordsRaw[wi]) : null;
         return { ti, text: tx, wi, gloss: wi >= 0 ? wordsRaw[wi].gloss || '' : '', isWord: wi >= 0, focal, split, mark };
@@ -846,6 +864,7 @@
     return {
       ex: true,
       written,
+      joined: !!written && !!r.joined,
       id,
       chId: r.chapter,
       indexLabel: r.label ?? String(n).padStart(2, '0'),
@@ -2951,10 +2970,10 @@
               <span class="ex-teaches"><Sanskrit text={row.teaches} source="devanagari" /></span>
               {#if hasJoin(row)}
                 <!-- a word, cut at its join: whole when off, in two when on -->
-                <button class="tr-ctl tr-cut" aria-pressed={padaccheda} onclick={togglePadaccheda}
-                  title={padaccheda ? 'padaccheda: join the words again' : 'padaccheda: split the words at their sandhi'}
-                  aria-label={padaccheda ? 'join the words (padaccheda off)' : 'split the words at their sandhi (padaccheda)'}>
-                  <svg width="18" height="12" viewBox="0 0 18 12" aria-hidden="true">{#if padaccheda}<rect x="1" y="4" width="6" height="4" rx="1" fill="none" stroke="currentColor" stroke-width="1.3"/><rect x="11" y="4" width="6" height="4" rx="1" fill="none" stroke="currentColor" stroke-width="1.3"/>{:else}<rect x="1" y="4" width="16" height="4" rx="1" fill="none" stroke="currentColor" stroke-width="1.3"/>{/if}<path d="M9 1v10" stroke="currentColor" stroke-width="1.1" stroke-dasharray="1.6 1.4"/></svg>
+                <button class="tr-ctl tr-cut" aria-pressed={isCut(row)} onclick={() => toggleCut(row)}
+                  title={isCut(row) ? 'padaccheda: join the words again' : 'padaccheda: split the words at their sandhi'}
+                  aria-label={isCut(row) ? 'join the words (padaccheda off)' : 'split the words at their sandhi (padaccheda)'}>
+                  <svg width="18" height="12" viewBox="0 0 18 12" aria-hidden="true">{#if isCut(row)}<rect x="1" y="4" width="6" height="4" rx="1" fill="none" stroke="currentColor" stroke-width="1.3"/><rect x="11" y="4" width="6" height="4" rx="1" fill="none" stroke="currentColor" stroke-width="1.3"/>{:else}<rect x="1" y="4" width="16" height="4" rx="1" fill="none" stroke="currentColor" stroke-width="1.3"/>{/if}<path d="M9 1v10" stroke="currentColor" stroke-width="1.1" stroke-dasharray="1.6 1.4"/></svg>
                 </button>
               {/if}
               {#if row.translation && !row.translationWith && !(!textMode && mode === 'gloss')}
@@ -2969,11 +2988,11 @@
             <!-- interlinear sentence. Paradigm readings (देव, फल, नदी, भू) are
                  filtered out of the column upstream — their tables show in the
                  rail now — so every card here is a sentence. -->
-            <!-- In the graded reader a token is the word alone; its gloss is in
-                 the side pane when it is selected. A text in glossed mode sets
-                 each gloss under its word. -->
-            <div class="tokens" class:il={interlinear} class:mkd={marked}>
-              {#if !padaccheda && row.written}
+            <!-- A token is the word alone; its gloss is in
+                 the side pane when it is selected. Glossed mode sets each gloss
+                 under its word. -->
+            <div class="tokens" class:il={interlinear} class:graded={!textMode} class:mkd={marked}>
+              {#if !isCut(row) && row.written}
                 {#each row.written as w}
                   {#if w.br}
                     <span class="line-br" aria-hidden="true"></span>
@@ -2992,9 +3011,9 @@
                     >{#if marked}<span class="mk" aria-hidden="true" title={MARK_TITLE(w.mark)}>{#if w.mark?.k === 'case'}{#each Array(w.mark.n) as _}<i class="dot"></i>{/each}{:else if w.mark?.k === 'voc'}<i class="ring"></i>{:else if w.mark?.k === 'verb'}<i class="bar"></i>{/if}</span>{/if}
                       <!-- a word written as several padas stays as written when
                            selected: the head names its padas -->
-                      <Sanskrit text={w.text} source="devanagari" />{#if interlinear}<span class="ilg">{w.gloss || ' '}</span>{/if}</span>
+                      <Sanskrit text={w.text} source="devanagari" />{#if interlinear}<span class="ilg"><Mixed text={w.gloss || ' '} /></span>{/if}</span>
                   {:else}
-                    <span class="token punct"><Sanskrit text={w.text} source="devanagari" /></span>
+                    <span class="token punct" class:danda={/^[।॥\d०-९]+$/.test(w.text)}><Sanskrit text={w.text} source="devanagari" /></span>
                   {/if}
                 {/each}
               {:else}
@@ -3014,20 +3033,21 @@
                     onmouseleave={leaveWord}
                     onclick={() => selectToken(row.id, tok.ti)}
                   >{#if marked}<span class="mk" aria-hidden="true" title={MARK_TITLE(tok.mark)}>{#if tok.mark?.k === 'case'}{#each Array(tok.mark.n) as _}<i class="dot"></i>{/each}{:else if tok.mark?.k === 'voc'}<i class="ring"></i>{:else if tok.mark?.k === 'verb'}<i class="bar"></i>{/if}</span>{/if}
-                    {#if padaccheda && tok.split}
-                      {#each tok.split as part, pi}
+                    {#if isCut(row) && tok.split}
+                      <!-- one run, or a column of glosses would stack the parts -->
+                      <span>{#each tok.split as part, pi}
                         {#if pi > 0}<span class="split-plus">+</span>{/if}<Sanskrit
                           text={part}
                           source="devanagari"
                         />
-                      {/each}
+                      {/each}</span>
                     {:else}
                       <Sanskrit text={tok.text} source="devanagari" />
                     {/if}
-                    {#if interlinear}<span class="ilg">{tok.gloss || ' '}</span>{/if}
+                    {#if interlinear}<span class="ilg"><Mixed text={tok.gloss || ' '} /></span>{/if}
                   </span>
                 {:else}
-                  <span class="token punct"><Sanskrit text={tok.text} source="devanagari" /></span>
+                  <span class="token punct" class:danda={/^[।॥\d०-९]+$/.test(tok.text)}><Sanskrit text={tok.text} source="devanagari" /></span>
                 {/if}
               {/each}
               {/if}
@@ -3373,13 +3393,18 @@
     min-width: calc(var(--gw, 0) * 12.5px * var(--read-scale, 1));
   }
   /* a daṇḍa takes no room of its own, so it never wraps to a line alone */
-  .tokens.il .token.punct {
+  .tokens.il .token.danda {
     width: 0;
     min-width: 0;
     overflow: visible;
     /* cancel the column gap entirely, then set the mark a little off the word */
     margin-left: -20px;
     transform: translateX(7px);
+  }
+  /* in the graded reader's prose a word follows it: leave the mark its space.
+     A verse line fills the phone, and any width there would wrap the mark. */
+  .tokens.il.graded .token.danda {
+    margin-right: 14px;
   }
   .ilg {
     font-family: var(--font-serif, Georgia, serif);
