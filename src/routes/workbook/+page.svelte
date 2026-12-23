@@ -266,6 +266,8 @@
   // Paradigm tables come in three layouts (moods / stems / standard). Every
   // Sanskrit cell is IAST in the source, rendered through <Sanskrit source="iast">.
   function processParadigm(s: any): Block {
+    // a cell per mood or stem; a table of one is written as a bare string
+    const cellsOf = (x: any): string[] => (Array.isArray(x) ? x : x ? [x] : []);
     const base: any = { kind: 'paradigm', kicker: 'paradigm', label: s.label || '', hasGroups: false, groups: [], corner: '' };
 
     if (s.layout === 'moods' && Array.isArray(s.moods)) {
@@ -278,8 +280,8 @@
         label: it.person || '',
         labelSource: 'english' as Script,
         cells: s.moods.flatMap((_m: string, mi: number) => [
-          { lines: [{ text: (it.singular_iast || [])[mi] || '—', source: 'iast' as Script }] },
-          { lines: [{ text: (it.plural_iast || [])[mi] || '—', source: 'iast' as Script }] }
+          { lines: [{ text: cellsOf(it.singular_iast)[mi] || '—', source: 'iast' as Script }] },
+          { lines: [{ text: cellsOf(it.plural_iast)[mi] || '—', source: 'iast' as Script }] }
         ])
       }));
       return {
@@ -303,8 +305,8 @@
         } else {
           cells = s.stems.map((_: string, si: number) => {
             const lines: any[] = [
-              { text: (it.singular_iast || [])[si] || '—', source: 'iast' as Script, muted: false },
-              { text: (it.plural_iast || [])[si] || '—', source: 'iast' as Script, muted: true }
+              { text: cellsOf(it.singular_iast)[si] || '—', source: 'iast' as Script, muted: false },
+              { text: cellsOf(it.plural_iast)[si] || '—', source: 'iast' as Script, muted: true }
             ];
             if (Array.isArray(it.singular_telugu)) lines.push({ text: it.singular_telugu[si] || '', source: 'telugu' as Script, faint: true });
             if (Array.isArray(it.plural_telugu)) lines.push({ text: it.plural_telugu[si] || '', source: 'telugu' as Script, faint: true });
@@ -1066,6 +1068,12 @@
     .vocab-tag,
     .sandhi-pattern {
       display: none;
+    }
+    /* the example above what it says: side by side, the English left it a
+       column one letter wide */
+    .sandhi-row {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 3px;
     }
   }
 
