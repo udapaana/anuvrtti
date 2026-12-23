@@ -40,8 +40,9 @@
     <h2>బాలబోధిని · Bālabodhini</h2>
     <span class="label">primary source for the reading track</span>
     <p>
-      A digitisation of the first volume of the Telugu-medium Sanskrit primer
-      <em>బాలబోధిని — ప్రథమ భాగము</em> (<em>Bālabodhini, Part One</em>) by Kāśī Kṛṣṇācārya.
+      A digitisation of the first two parts of the Telugu-medium Sanskrit primer
+      <em>బాలబోధిని</em> (<em>Bālabodhini</em>) by Kāśī Kṛṣṇācārya: lessons 1–38 are Part One,
+      39–78 Part Two.
     </p>
 
     <dl>
@@ -49,13 +50,13 @@
       <dd>కాశీ కృష్ణాచార్య · Kāśī Kṛṣṇācārya</dd>
 
       <dt>published</dt>
-      <dd>1956</dd>
+      <dd>1956 (Part Two)</dd>
 
       <dt>language</dt>
       <dd>Telugu, with Sanskrit in Telugu script</dd>
 
       <dt>pages</dt>
-      <dd>124</dd>
+      <dd>124 (Part Two)</dd>
 
       <dt>copyright</dt>
       <dd>out of copyright — public domain</dd>
@@ -65,6 +66,7 @@
 
       <dt>source</dt>
       <dd>
+        Part Two:
         <a
           href="https://archive.org/details/in.ernet.dli.2015.371072"
           target="_blank"
@@ -72,6 +74,7 @@
         >
           archive.org/details/in.ernet.dli.2015.371072
         </a>
+        (catalogued there as Part One)
       </dd>
     </dl>
 
