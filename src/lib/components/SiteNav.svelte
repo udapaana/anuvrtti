@@ -5,6 +5,8 @@
     lessonLanguage,
     authoringMode,
     textSize,
+    termNames,
+    type TermNames,
     type TextSize
   } from '$lib/stores/preferences';
   import Sanskrit from '$lib/components/Sanskrit.svelte';
@@ -137,6 +139,17 @@
             value={$lessonLanguage}
             onchange={(id) => lessonLanguage.set(id as 'english' | 'telugu')}
             ariaLabel="gloss language"
+          />
+
+          <span class="label">grammar terms</span>
+          <Segmented
+            options={[
+              { id: 'both', label: 'both', title: 'each term with its English name' },
+              { id: 'sanskrit', label: 'Sanskrit', title: 'the Sanskrit terms alone' }
+            ]}
+            value={$termNames}
+            onchange={(id) => termNames.set(id as TermNames)}
+            ariaLabel="grammar terms"
           />
 
           <span class="label">text size</span>

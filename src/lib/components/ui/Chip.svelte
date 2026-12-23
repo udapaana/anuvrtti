@@ -10,6 +10,7 @@
   */
   let {
     label,
+    en = '',
     tone = 'quiet',
     script = undefined,
     title = undefined,
@@ -17,6 +18,8 @@
     derived = false
   }: {
     label: string;
+    /** The tag's plain English name, printed small beside it. */
+    en?: string;
     /** 'quiet' is the default; 'on' marks the selected one; 'ok' marks done. */
     tone?: 'quiet' | 'on' | 'ok' | 'ref';
     /** Source script, when the label is Sanskrit — it then follows the toggle. */
@@ -38,7 +41,7 @@
 </script>
 
 <span class="chip {tone}" class:deva={!!script} class:dotted={dot} class:derived {title}>
-  {#if script}<Sanskrit text={label} source={script} />{:else}{label}{/if}
+  {#if script}<Sanskrit text={label} source={script} />{:else}{label}{/if}{#if en}<span class="en">{en}</span>{/if}
   {#if dot}<span class="dot" aria-hidden="true"></span>{/if}
 </span>
 
@@ -54,6 +57,13 @@
     color: var(--muted);
     white-space: nowrap;
   }
+  .en {
+    margin-left: 5px;
+    font-family: var(--font-serif, Georgia, serif);
+    font-style: italic;
+    color: var(--quiet);
+  }
+  .chip.on .en { color: inherit; }
   .chip.deva {
     font-family: var(--font-deva);
     font-size: 12px;

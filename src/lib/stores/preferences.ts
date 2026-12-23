@@ -166,3 +166,26 @@ function createAuthoringStore() {
 }
 
 export const authoringMode = createAuthoringStore();
+
+/**
+ * Whether a grammatical tag carries its English name beside it (src/lib/usage/
+ * english.ts). On until turned off: a beginner needs the English, and a reader
+ * who no longer does can say so once.
+ */
+export type TermNames = "both" | "sanskrit";
+const TERM_NAMES_KEY = "anuvrtti-term-names";
+
+function createTermNamesStore() {
+  let initial: TermNames = "both";
+  if (browser && localStorage.getItem(TERM_NAMES_KEY) === "sanskrit") initial = "sanskrit";
+  const { subscribe, set } = writable<TermNames>(initial);
+  return {
+    subscribe,
+    set: (value: TermNames) => {
+      if (browser) localStorage.setItem(TERM_NAMES_KEY, value);
+      set(value);
+    },
+  };
+}
+
+export const termNames = createTermNamesStore();

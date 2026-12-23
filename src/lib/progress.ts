@@ -34,14 +34,16 @@ function write(key: string, value: unknown) {
   }
 }
 
-export type ReaderProgress = { at: string | null; read: string[] };
+/** `n` and `line` are the place's number and its opening words, so the home
+ *  page can name it without fetching the corpus. */
+export type ReaderProgress = { at: string | null; read: string[]; n?: number; line?: string };
 
 export function loadReaderProgress(): ReaderProgress {
   const p = read<ReaderProgress>(READER_KEY);
-  return { at: p?.at ?? null, read: Array.isArray(p?.read) ? p!.read : [] };
+  return { at: p?.at ?? null, read: Array.isArray(p?.read) ? p!.read : [], n: p?.n, line: p?.line };
 }
-export function saveReaderProgress(at: string | null, readIds: Iterable<string>) {
-  write(READER_KEY, { at, read: [...readIds] });
+export function saveReaderProgress(at: string | null, readIds: Iterable<string>, place: { n?: number; line?: string } = {}) {
+  write(READER_KEY, { at, read: [...readIds], ...place });
 }
 
 export function loadTextRead(id: string): Set<string> {

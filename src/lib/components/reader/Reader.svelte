@@ -18,10 +18,10 @@
   import Mixed from '$lib/components/Mixed.svelte';
   import { scrollHint } from '$lib/actions/scrollHint';
   import { loadReaderProgress, saveReaderProgress, loadTextRead, saveTextRead } from '$lib/progress';
-  import { systemForTerm, systemsForTerm } from '$lib/systems';
+  import { SYSTEMS, systemForTerm, systemsForTerm } from '$lib/systems';
   import { KARAKA, VIBHAKTI, impliedTerms } from '$lib/usage/schema';
   import { wordBank } from '$lib/stores/wordBank';
-  import { displayScript, authoringMode, romanAside } from '$lib/stores/preferences';
+  import { displayScript, authoringMode, romanAside, termNames } from '$lib/stores/preferences';
   import { transliterate } from '$lib/transliteration';
   import { isNarrow } from '$lib/stores/viewport';
   import { editModal } from '$lib/stores/editModal';
@@ -35,7 +35,8 @@
   } from '$lib/reader/textAsReadings';
 
   import { paradigmIndex, resolve as resolveParadigm, PARADIGM_READING_IDS } from '$lib/reader/wordParadigm';
-  import { questionsFor, drawQuestion, type Question } from '$lib/reader/quiz';
+  import { questionsFor, drawQuestion, type Question, type Stage } from '$lib/reader/quiz';
+  import { englishOf } from '$lib/usage/english';
   import { decompose } from '$lib/reader/wordDecomp';
   import { deaccent } from '$lib/usage/normalize';
   // Graded reader: a chapter spine (left), interlinear gloss reading with
@@ -312,7 +313,8 @@
     const at = hereId;
     const read = seen;
     if (textMode || !loaded || !at) return;
-    saveReaderProgress(at, read);
+    const r = sequence.find((x) => x.id === at);
+    saveReaderProgress(at, read, { n: r?.position, line: String(r?.sentence ?? '').split('।')[0].trim().slice(0, 60) });
   });
   async function loadText(id: string) {
     const gone = RETIRED[id];
@@ -1260,6 +1262,11 @@
     is right in one axis and wrong in the other is a different mistake from a
     guess, and says so.
   */
+  /** A tag with its English beside it, unless the reader has turned that off. */
+  const enName = (t: string) => ($termNames === 'both' ? englishOf(t) : '');
+  const named = (t: string) => (enName(t) ? `${t} (${enName(t)})` : t);
+  /** Questions whose options are tags; the rest offer forms, glosses or splits. */
+  const tagOpts = (q: Question) => !!q.sanskritOpts && q.kind !== 'produce' && q.kind !== 'split';
   const verdict = $derived.by(() => {
     const q = activeQuiz;
     if (!q || pick === null) return null;
@@ -1293,8 +1300,8 @@
     }
 
     return pick === q.ans
-      ? { text: '\u2713 ' + q.ans, tone: 'ok' }
-      : { text: '\u2717 you said ' + pick + ' \u00b7 it is ' + q.ans, tone: 'miss' };
+      ? { text: '\u2713 ' + (tagOpts(q) ? named(q.ans ?? '') : q.ans), tone: 'ok' }
+      : { text: '\u2717 you said ' + (tagOpts(q) ? named(pick) : pick) + ' \u00b7 it is ' + (tagOpts(q) ? named(q.ans ?? '') : q.ans), tone: 'miss' };
   });
 
   // The reasoning behind the answer, not just right/wrong. A verdict names the
@@ -1312,13 +1319,34 @@
     const vibhakti = termNames.find((t) => (VIBHAKTI as readonly string[]).includes(t));
     const cites = (w.cites ?? []) as { cite: string; role: string }[];
     const chain = karaka && vibhakti ? `${karaka} \u2192 ${vibhakti}` : null;
-    // Prefer the s\u016btra whose role actually names the case or role in play.
-    const gov =
-      cites.find((c) => (vibhakti && c.role?.includes(vibhakti)) || (karaka && c.role?.includes(karaka))) ??
-      cites[0] ??
-      null;
-    if (!chain && !gov) return null;
-    return { chain, cite: gov?.cite ?? null };
+    /*
+      The reason must be the reason for THIS question. It used to fall back on
+      the word's first s\u016btra, so a wrong class of root was answered with the
+      rule for the present tense.
+    */
+    if (q.kind === 'sutra') return { chain: null, note: cites.find((c) => c.cite === q.ans)?.role ?? '', cite: q.ans ?? null };
+    if (['meaning', 'find-meaning', 'relation', 'split'].includes(q.kind)) return null;
+    const aboutCase = ['vibhakti', 'karaka', 'find-karaka', 'cell-sup'].includes(q.kind);
+    const ans = q.ans ?? '';
+    const gov = cites.find((c) => aboutCase
+      ? (vibhakti && c.role?.includes(vibhakti)) || (karaka && c.role?.includes(karaka))
+      : ans && c.role?.includes(ans)) ?? null;
+    // what the word's own note says of the answer, where it says more than its name
+    const en = String((w.terms ?? []).find((t: any) => t.term === ans)?.en ?? '');
+    let note = en.length > (englishOf(ans).length || ans.length) + 2 ? en : '';
+    // an adjective has its gender, number and case from its noun
+    if (!note && ['linga', 'vacana', 'vibhakti'].includes(q.kind)) {
+      const word = list.find((x) => x.id === w.id)?.words?.[w.wi];
+      const to = (word?.rel ?? []).find((r: any) => r.kind === '\u0935\u093f\u0936\u0947\u0937\u0923')?.to;
+      const noun = to != null ? wordAt(w.id, to) : null;
+      if (noun) note = `it agrees with ${noun.form}`;
+    }
+    // else what the systems book says of the tag, past its name: "third — he, she, it"
+    if (!note && ['vacana', 'purusha', 'lakara', 'prayoga', 'pada'].includes(q.kind))
+      note = SYSTEMS.flatMap((x) => x.groups).flatMap((g) => g.items).find((it) => it.t === ans && it.en.includes(' — '))?.en ?? '';
+    const why = aboutCase && chain ? `${named(karaka!)} \u2192 ${named(vibhakti!)}` : null;
+    if (!why && !gov && !note) return null;
+    return { chain: why, note, cite: gov?.cite ?? null };
   });
 
   /** Cards answered wrongly (or revealed), by `id:wi`. They come back sooner. */
@@ -1494,6 +1522,9 @@
     return cards;
   });
 
+  /** Cards not yet answered this visit: what "left" counts down. */
+  const unasked = $derived(deckCards.filter((c) => !checked.has(c.id + ':' + c.wi)).length);
+
   // What the page is showing right now — the readings in the current slice, and
   // every form printed in them. The deck tests RECALL of words scrolled past, so
   // a word still on screen is not a fair card, and a form sitting anywhere on the
@@ -1528,12 +1559,34 @@
     Order of preference: a card previously missed, then one never answered,
     then anything. Never the card just shown, and never the word being read.
   */
+  function stageOf(): Stage | null {
+    if (textMode) return null;
+    const ids = new Set(deckCards.map((c) => c.id));
+    const met = new Set<string>();
+    const glosses = new Set<string>();
+    let tier = 0;
+    for (const r of list) {
+      if (!ids.has(r.id)) continue;
+      tier = Math.max(tier, Number(r.segment ?? 0));
+      for (const w of r.words ?? []) {
+        if (w.gloss) glosses.add(String(w.gloss).trim());
+        for (const n of w.notes ?? []) if (n.term) met.add(n.term);
+        for (const v of Object.values(w.derived ?? {})) met.add(String(v));
+      }
+    }
+    return { tier, met, glosses: [...glosses] };
+  }
   function drawFromDeck() {
     const here = selWord ? selWord.id + ':' + selWord.wi : '';
     const last = deckQuiz ? deckQuiz.id + ':' + deckQuiz.wi : '';
     const key = (c: { id: string; wi: number }) => c.id + ':' + c.wi;
-    const deck = deckCards.filter((c) => key(c) !== here && key(c) !== last);
+    // not the word being read, nor the card just shown — unless nothing else is
+    // left, when another question on the same word beats a dead button
+    let deck = deckCards.filter((c) => key(c) !== here && key(c) !== last);
+    if (!deck.length) deck = deckCards.filter((c) => key(c) !== last);
+    if (!deck.length) deck = deckCards;
     if (!deck.length) return;
+    const stage = stageOf();
 
     // Prefer a card whose reading is OFF the current page: its line, gloss and
     // neighbours are not in view, so the question is recall. Fall back to the
@@ -1559,7 +1612,7 @@
       const r = list.find((x) => x.id === card.id);
       const w = r?.words?.[card.wi];
       if (!w) continue;
-      const q = drawQuestion(questionsFor(w, card.wi, r, usage, glossPool));
+      const q = drawQuestion(questionsFor(w, card.wi, r, usage, glossPool, stage));
       if (!q) continue;
       if (q.ui === 'produce' && q.ans && visibleForms.has(normForm(q.ans))) {
         leaked ??= { ...card, q };
@@ -2345,7 +2398,7 @@
           <div class="options">
             {#each q.opts ?? [] as o}
               <button class="opt" onclick={() => pickOption(o)}>
-                {#if q.sanskritOpts}<Sanskrit text={o} source="devanagari" />{:else}{o}{/if}
+                {#if q.sanskritOpts}<Sanskrit text={o} source="devanagari" />{#if tagOpts(q) && enName(o)}<span class="opt-en">{enName(o)}</span>{/if}{:else}{o}{/if}
               </button>
             {/each}
           </div>
@@ -2394,6 +2447,9 @@
             {#if quizWhy.chain}
               <span class="why-chain"><Sanskrit text={quizWhy.chain} source="devanagari" /></span>
             {/if}
+            {#if quizWhy.note}
+              <span class="why-note"><Mixed text={quizWhy.note} /></span>
+            {/if}
             {#if quizWhy.cite}
               <!-- सूत्र is a Sanskrit word, so the label follows the toggle like
                    any other — printed raw it stayed Devanagari on an IAST page -->
@@ -2415,10 +2471,10 @@
       <!-- The takeover keeps a footer of its own, in the same place the rail's
            is, so "quiz another" lands where "quiz me" was pressed. -->
       <div class="tk-foot">
-        <button class="quizme foot" onclick={drawFromDeck} disabled={deckCards.length <= 1}>
+        <button class="quizme foot" onclick={drawFromDeck} disabled={!deckCards.length}>
           quiz another →
         </button>
-        <span class="foot-counts">{Math.max(deckCards.length - 1, 0)} left</span>
+        <span class="foot-counts">{unasked} left</span>
       </div>
     </div>
   {/if}
@@ -2596,6 +2652,7 @@
               >
                 <Chip
                   label={t.term}
+                  en={enName(t.term)}
                   script="devanagari"
                   tone={openTerm === t.term ? 'on' : 'quiet'}
                   dot={newHere.includes(t.term)}
@@ -2613,6 +2670,7 @@
               >
                 <Chip
                   label={t.term}
+                  en={enName(t.term)}
                   script="devanagari"
                   tone={openTerm === t.term ? 'on' : 'quiet'}
                   derived
@@ -3521,6 +3579,12 @@
     font-size: 12px;
     color: var(--muted);
   }
+  .why-note {
+    font-family: var(--font-serif, Georgia, serif);
+    font-style: italic;
+    font-size: 14px;
+    color: var(--muted);
+  }
   .why-chain {
     font-family: var(--font-deva);
     font-size: 13px;
@@ -4062,6 +4126,12 @@
     display: flex;
     flex-direction: column;
     gap: 7px;
+  }
+  .opt-en {
+    margin-left: 8px;
+    font-style: italic;
+    font-size: 0.85em;
+    color: var(--quiet);
   }
   .opt {
     font-family: var(--font-deva);

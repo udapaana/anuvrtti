@@ -16,6 +16,8 @@
 import { SYSTEMS } from '../src/lib/systems';
 import { KNOWN_VALUES } from '../src/lib/usage/schema';
 
+import { ENGLISH } from '../src/lib/usage/english';
+
 const problems: string[] = [];
 let items = 0;
 
@@ -36,6 +38,11 @@ for (const sys of SYSTEMS) {
   }
   if (!sys.shape?.trim()) problems.push(`${sys.id}: no shape sentence`);
   if (!sys.groups.length) problems.push(`${sys.id}: no axes`);
+}
+
+// the English names beside the tags join by the same exact match
+for (const t of Object.keys(ENGLISH)) {
+  if (!KNOWN_VALUES.has(t)) problems.push(`english.ts: "${t}" is not a value in src/lib/usage/schema.ts`);
 }
 
 if (problems.length) {

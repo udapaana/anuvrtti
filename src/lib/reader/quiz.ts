@@ -31,6 +31,8 @@ import {
   SARVANAMA_SUBTYPE, SANKHYA_SUBTYPE, STRI_PRATYAYA, SANDHI
 } from '$lib/usage/schema';
 
+import { englishOf } from '$lib/usage/english';
+
 export type QuizUI = 'choice' | 'cell' | 'token' | 'produce';
 
 export interface Question {
@@ -98,30 +100,72 @@ function clauseOf(sentence: string, form: string): string {
   return clauses.find((c) => c.includes(form)) ?? String(sentence ?? '');
 }
 
+/**
+ * Where each kind of question is taught, as a tier of the graded reader. A
+ * question is asked only once the reader has come that far: before this, two
+ * words into the first reading, the quiz could ask for the गण of गच्छति or the
+ * number of a sūtra. Meaning is taught by the first word, so it has no entry.
+ *
+ * The tiers are read off content/readings: the role and its case open the
+ * course (10), gender comes with फल and नदी (20), number with नरौ (30), person
+ * and tense with गच्छामि and अगच्छत् (40), and so on. Move a lesson and move its
+ * line here.
+ */
+export const TAUGHT_AT: Record<string, number> = {
+  vibhakti: 10, karaka: 10, 'find-karaka': 10,
+  linga: 20,
+  vacana: 30,
+  purusha: 40, lakara: 40, relation: 40,
+  upasarga: 50,
+  pada: 60,
+  sandhi: 80, split: 80,
+  // ex264 takes one stem through its cases, ex154 one verb through its table
+  'cell-sup': 90, 'cell-tin': 90, produce: 90,
+  prayoga: 90, vikarana: 90,
+  samasa: 130,
+  avyaya: 140, sense: 140,
+  krt: 160,
+  sarvanama: 170,
+  sankhya: 191,
+  taddhita: 200, artha: 200, stri: 200,
+  gana: 210, sanadi: 210,
+  // the sūtras themselves, from the chapter on the grammar's own terms
+  sutra: 220
+};
+
+/** How far a reader of the graded course has come: the highest tier read, and
+ *  every tag met on the way. Absent in a whole text, which is no course. */
+export interface Stage { tier: number; met: Set<string>; glosses: string[] }
+
+/** A gloss without its article, asides and alternatives: "(is) a boy", "the boy,
+ *  masculine like नर" and "a boy" are one answer, not three. */
+const sense = (g: string) =>
+  g.replace(/\([^)]*\)/g, '').split(/[,;—]/)[0].trim().toLowerCase().replace(/^(a|an|the) /, '');
+
 /** Every dimension a word may carry, with the closed set its distractors come from. */
 const DIMENSIONS: { key: string; pool: string[]; label: string; kind: string }[] = [
-  { key: 'विभक्ति', pool: VIBHAKTI, label: 'विभक्ति', kind: 'vibhakti' },
-  { key: 'वचन', pool: VACANA, label: 'वचन', kind: 'vacana' },
-  { key: 'लिङ्ग', pool: LINGA, label: 'लिङ्ग', kind: 'linga' },
-  { key: 'कारक', pool: KARAKA, label: 'कारक role', kind: 'karaka' },
-  { key: 'लकार', pool: LAKARA, label: 'लकार', kind: 'lakara' },
-  { key: 'पुरुष', pool: PURUSHA, label: 'पुरुष', kind: 'purusha' },
-  { key: 'पद', pool: PADA, label: 'पद', kind: 'pada' },
-  { key: 'गण', pool: GANA, label: 'गण', kind: 'gana' },
-  { key: 'विकरण', pool: VIKARANA, label: 'विकरण', kind: 'vikarana' },
-  { key: 'उपसर्ग', pool: UPASARGA, label: 'उपसर्ग', kind: 'upasarga' },
-  { key: 'सनादि', pool: SANADI, label: 'सनादि affix', kind: 'sanadi' },
-  { key: 'प्रयोग', pool: PRAYOGA, label: 'प्रयोग', kind: 'prayoga' },
-  { key: 'समास', pool: SAMASA, label: 'समास', kind: 'samasa' },
-  { key: 'कृत्', pool: [...KRT_DECLINING, ...KRT_INDECLINABLE], label: 'कृत् suffix', kind: 'krt' },
-  { key: 'तद्धित', pool: TADDHITA_SUFFIX, label: 'तद्धित suffix', kind: 'taddhita' },
-  { key: 'अर्थ', pool: TADDHITA_ARTHA, label: 'तद्धित अर्थ', kind: 'artha' },
-  { key: 'सम्बन्धार्थ', pool: SENSE_ROLE, label: 'sense-role', kind: 'sense' },
-  { key: 'अव्यय-भेद', pool: AVYAYA_SUBTYPES, label: 'अव्यय type', kind: 'avyaya' },
-  { key: 'सर्वनाम-भेद', pool: SARVANAMA_SUBTYPE, label: 'सर्वनाम type', kind: 'sarvanama' },
-  { key: 'संख्या-भेद', pool: SANKHYA_SUBTYPE, label: 'संख्या type', kind: 'sankhya' },
-  { key: 'स्त्रीप्रत्यय', pool: STRI_PRATYAYA, label: 'स्त्रीप्रत्यय', kind: 'stri' },
-  { key: 'सन्धि', pool: SANDHI, label: 'सन्धि', kind: 'sandhi' }
+  { key: 'विभक्ति', pool: VIBHAKTI, label: 'case (विभक्ति)', kind: 'vibhakti' },
+  { key: 'वचन', pool: VACANA, label: 'number (वचन)', kind: 'vacana' },
+  { key: 'लिङ्ग', pool: LINGA, label: 'gender (लिङ्ग)', kind: 'linga' },
+  { key: 'कारक', pool: KARAKA, label: 'role (कारक)', kind: 'karaka' },
+  { key: 'लकार', pool: LAKARA, label: 'tense or mood (लकार)', kind: 'lakara' },
+  { key: 'पुरुष', pool: PURUSHA, label: 'person (पुरुष)', kind: 'purusha' },
+  { key: 'पद', pool: PADA, label: 'set of endings (पद)', kind: 'pada' },
+  { key: 'गण', pool: GANA, label: 'class of root (गण)', kind: 'gana' },
+  { key: 'विकरण', pool: VIKARANA, label: 'stem-marker (विकरण)', kind: 'vikarana' },
+  { key: 'उपसर्ग', pool: UPASARGA, label: 'preverb (उपसर्ग)', kind: 'upasarga' },
+  { key: 'सनादि', pool: SANADI, label: 'affix that makes a new root (सनादि)', kind: 'sanadi' },
+  { key: 'प्रयोग', pool: PRAYOGA, label: 'voice (प्रयोग)', kind: 'prayoga' },
+  { key: 'समास', pool: SAMASA, label: 'kind of compound (समास)', kind: 'samasa' },
+  { key: 'कृत्', pool: [...KRT_DECLINING, ...KRT_INDECLINABLE], label: 'suffix on the root (कृत्)', kind: 'krt' },
+  { key: 'तद्धित', pool: TADDHITA_SUFFIX, label: 'suffix on the noun (तद्धित)', kind: 'taddhita' },
+  { key: 'अर्थ', pool: TADDHITA_ARTHA, label: 'sense of the suffix (तद्धित)', kind: 'artha' },
+  { key: 'सम्बन्धार्थ', pool: SENSE_ROLE, label: 'sense of the case', kind: 'sense' },
+  { key: 'अव्यय-भेद', pool: AVYAYA_SUBTYPES, label: 'kind of indeclinable (अव्यय)', kind: 'avyaya' },
+  { key: 'सर्वनाम-भेद', pool: SARVANAMA_SUBTYPE, label: 'kind of pronoun (सर्वनाम)', kind: 'sarvanama' },
+  { key: 'संख्या-भेद', pool: SANKHYA_SUBTYPE, label: 'kind of numeral (संख्या)', kind: 'sankhya' },
+  { key: 'स्त्रीप्रत्यय', pool: STRI_PRATYAYA, label: 'feminine suffix (स्त्रीप्रत्यय)', kind: 'stri' },
+  { key: 'सन्धि', pool: SANDHI, label: 'change at the join (सन्धि)', kind: 'sandhi' }
 ];
 
 /**
@@ -136,10 +180,13 @@ export function questionsFor(
   wi: number,
   reading: any,
   usage: UsageData | null,
-  glossPool: string[] = []
+  glossPool: string[] = [],
+  stage: Stage | null = null
 ): Question[] {
   if (!word) return [];
-  const out: Question[] = [];
+  const all: Question[] = [];
+  const out = { push: (q: Question) => { if (taught(q.kind)) all.push(q); } };
+  const taught = (kind: string) => !stage || stage.tier >= (TAUGHT_AT[kind] ?? 0);
   const form = String(word.form ?? '');
   const sentence = String(reading?.sentence ?? '');
   const clause = clauseOf(sentence, form);
@@ -154,7 +201,8 @@ export function questionsFor(
   for (const dim of DIMENSIONS) {
     const ans = valueOf(dim);
     if (!ans || !dim.pool.includes(ans)) continue;
-    const distract = others(ans, dim.pool, 3);
+    // in the course, the wrong answers too are tags the reader has met
+    const distract = others(ans, stage ? dim.pool.filter((v) => stage.met.has(v)) : dim.pool, 3);
     if (distract.length < 2) continue;
     out.push({
       ui: 'choice',
@@ -259,11 +307,16 @@ export function questionsFor(
   // a reader can answer before any grammar has been learned.
   const gloss = String(word.gloss ?? '').trim();
   if (gloss) {
+    const other = (g: string) => !!g && sense(g) !== sense(gloss);
     const near = words
-      .filter((w: any, k: number) => k !== wi && w.gloss && String(w.gloss).trim() !== gloss)
-      .map((w: any) => String(w.gloss).trim());
-    const distract = [...new Set([...others('', near, 2), ...others(gloss, glossPool, 3)])]
-      .filter((g) => g && g !== gloss)
+      .filter((w: any, k: number) => k !== wi && w.gloss)
+      .map((w: any) => String(w.gloss).trim())
+      .filter(other);
+    // from what has been read, once there is enough of it to choose from
+    const read = (stage?.glosses ?? []).filter(other);
+    const far = read.length >= 6 ? read : glossPool.filter(other);
+    const distract = [...new Set([...others('', near, 2), ...others('', far, 5)])]
+      .filter((g, i, all) => all.findIndex((x) => sense(x) === sense(g)) === i)
       .slice(0, 3);
     if (distract.length >= 2) {
       out.push({
@@ -277,7 +330,9 @@ export function questionsFor(
       });
     }
     // …and the reverse, answered by tapping the word in the line
-    if (words.filter((w: any) => w.form).length >= 3) {
+    // (one word only may have that meaning, or a right tap is marked wrong)
+    const same = words.filter((w: any) => String(w.gloss ?? '').trim() === gloss).length;
+    if (same === 1 && words.filter((w: any) => w.form).length >= 3) {
       out.push({
         ui: 'token',
         kind: 'find-meaning',
@@ -292,11 +347,13 @@ export function questionsFor(
   // The answer is another word in the sentence, so the sentence is the answer
   // space. You find the agent by looking at the clause, not by recalling a label.
   const karaka = valueOf({ key: 'कारक', pool: KARAKA });
-  if (karaka && words.filter((w: any) => w.form).length >= 3) {
+  const roleOf = (w: any) =>
+    (w.notes ?? []).map((n: any) => n.term).find((t: string) => KARAKA.includes(t)) ?? w.derived?.['कारक'];
+  if (karaka && words.filter((w: any) => roleOf(w) === karaka).length === 1 && words.filter((w: any) => w.form).length >= 3) {
     out.push({
       ui: 'token',
       kind: 'find-karaka',
-      prompt: `Which word is the ${karaka}?`,
+      prompt: `Which word is the ${englishOf(karaka)} (${karaka})?`,
       context: '',
       ansWi: wi
     });
@@ -365,7 +422,7 @@ export function questionsFor(
     }
   }
 
-  return out;
+  return all;
 }
 
 /** Fisher–Yates. The answer must not sit in the same slot twice running. */

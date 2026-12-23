@@ -513,6 +513,14 @@ The reader opens a line split into its padas. A passage whose lesson is the
 joined text itself carries `joined: true`: it opens joined, and its own button
 splits it (ex186, ex193).
 
+## The quiz asks what has been taught
+
+`TAUGHT_AT` in `src/lib/reader/quiz.ts` gives the tier at which each kind of
+question begins: role and case at 10, gender at 20, number at 30, and so on. Its
+wrong answers are drawn from tags already met. If a lesson that introduces a
+topic moves, move its line there too. A tag's English name, shown beside it, is
+in `src/lib/usage/english.ts`.
+
 ## Examples by example — written low, attested high
 
 The aim is a complete reference **by example**. Repetition is fine; a
