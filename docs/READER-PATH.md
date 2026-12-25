@@ -31,12 +31,12 @@ Two more follow it, each longer, and each already retold in the reader:
 
 ## The path
 
-90 readings we have and 31 to be written, in ten stages. A stage ends when
-its passages can be read, not when a date comes.
+89 readings we had and 41 written for it, in ten stages. A stage ends when its
+passages can be read, not when a date comes.
 
-By the last stage a reader has met **96%** of the words of the crab's tale, counted
-as they occur. The remainder are a name (ब्रह्मदत्त), camphor (कर्पूर), heat (ऊष्मन्)
-and पुरुष; the tale's own glosses will do for them.
+By the last stage a reader has met 109 of the 111 words of the crab's tale. The
+two left are a name (ब्रह्मदत्त) and camphor (कर्पूर); the tale's own glosses will do
+for them.
 
 One story runs through the new readings: **Devadatta**, a boy of the village, his
 mother, and his friend **Yajñadatta**. The names are the ones the grammarians
@@ -157,45 +157,46 @@ Commands, wishes, promises, and इति at the end of what is said.
 | 71 | rd004 | धनात् धर्मम् ततः सुखम् — its fourth |
 | 72 | rd005 | सुतप्तम् अपि पानीयम् शमयति एव पावकम् — even hot water puts out fire |
 
-### 7. Words built from words
+### 7. Compounds
 
 Compounds, by kind, then in use.
 
 | | reading | what it is for |
 |--:|---|---|
-| 73 | ex145 | राजपुरुषः आगच्छति — the king's man, राजपुरुषः |
-| 74 | ex143 | कृष्णश्रितः बालः — gone to Kṛṣṇa |
-| 75 | ex050 | महापुरुषः — a great man, महापुरुषः |
-| 76 | ex147 | अब्राह्मणः अयम् — not a brahmin |
-| 77 | ex038 | द्वन्द्वः — रामकृष्णौ — Rāma and Kṛṣṇa |
-| 78 | ex039 | बहुव्रीहिः — पीताम्बरः — he of the yellow robe |
-| 79 | ex040 | अव्ययीभावः — उपकृष्णम् — near Kṛṣṇa |
-| 80 | ex191 | राजपुरुषः सभाम् आगच्छति, वदति च — रामकृष्णौ … — one arrival, all four kinds |
-| 81 | **new** | Things in the house: the box, the pot, what stands by the pond. *Brings:* पात्र, मध्य, स्थ, वापी, पुटिका, निधा, अत्र |
-| 82 | **new** | The snake in the hollow of the tree. *Brings:* कोटर, अभ्यन्तर, वृक्ष, सर्प, उपरि |
-| 83 | ex243 | वने एकः तपस्वी अवसत् — the lost boy and the ascetic |
-| 84 | rd060 | अयम् निजः परः वा इति गणना लघुचेतसाम् — one's own and a stranger: a verse with a बहुव्रीहि |
+| 73 | ex145 | the king's man |
+| 74 | ex143 | gone to Kṛṣṇa |
+| 75 | ex050 | a great man |
+| 76 | ex147 | not a brahmin |
+| 77 | ex038 | Rāma and Kṛṣṇa |
+| 78 | ex039 | he of the yellow robe |
+| 79 | ex040 | near Kṛṣṇa |
+| 80 | ex191 | an arrival, with every kind of compound |
+| 81 | ex556 (new) | a box in a pot |
+| 82 | ex557 (new) | a snake in the hollow of a tree |
+| 83 | ex243 | the lost boy and the ascetic |
+| 84 | rd060 | one's own and a stranger, a verse |
 
-### 8. Other shapes of noun
+### 8. Other nouns
 
 Only the nouns that stories need. The full tables are a step away.
 
 | | reading | what it is for |
 |--:|---|---|
-| 85 | ex029 | अग्निः ज्वलति — fire, अग्निः |
-| 86 | ex030 | नरः अग्नये घृतम् यच्छति — to the fire |
-| 87 | ex048 | गुरुः पाठम् कथयति — teacher, गुरुः |
-| 88 | ex049 | सः गुरवे फलम् यच्छति — to the teacher |
-| 89 | ex043 | पिता गृहम् आगच्छति — father, पिता |
-| 90 | ex044 | सः पितरम् पश्यति — father as object |
-| 91 | **new** | By his mother, from his mother: मात्रा, मातुः. *Brings:* मातृ, वचन, निश्चय, पाणि, उभ, वत्स |
-| 92 | ex066 | राजा गच्छति — king, राजा |
-| 93 | ex068 | राज्ञः पुत्रः — the king's, राज्ञः |
-| 94 | ex137 | भगवान् वदति — the Blessed One |
-| 95 | ex139 | दण्डी गच्छति — the man with a staff, दण्डी |
-| 96 | **new** | Alone, by one alone: एकाकी, एकाकिना. *Brings:* एकाकिन्, चेतस्, निज, पार्श्व |
-| 97 | ex184 | ग्रामे भगवान् वदति — the strong and weak shapes in one passage |
-| 98 | rd061 | मातृवत् परदारेषु परद्रव्येषु लोष्ट्रवत् — another's wealth is as a clod of earth: a verse |
+| 85 | ex029 | fire |
+| 86 | ex030 | to the fire |
+| 87 | ex048 | a teacher |
+| 88 | ex049 | to the teacher |
+| 89 | ex043 | father |
+| 90 | ex044 | father, as object |
+| 91 | ex558 (new) | at his mother's word |
+| 92 | ex066 | a king |
+| 93 | ex068 | the king's |
+| 94 | ex137 | the Blessed One |
+| 95 | ex139 | a man with a staff |
+| 96 | ex559 (new) | alone |
+| 97 | ex184 | the Blessed One speaks |
+| 98 | ex560 (new) | a crab is carried home |
+| 99 | rd061 | as on a clod of earth, a verse |
 
 ### 9. Done by whom
 
@@ -203,48 +204,53 @@ The passive, and what must be done.
 
 | | reading | what it is for |
 |--:|---|---|
-| 99 | ex150 | रामेण ग्रामः गम्यते — the village is gone to by Rāma |
-| 100 | ex153 | बालः पचति, ओदनः पच्यते — he cooks; it is cooked |
-| 101 | ex197 | बालः ओदनम् पचति — one event told both ways |
-| 102 | ex239 | आचार्येण कथा कथ्यते — a story is told, and heard |
-| 103 | ex114 | मया कार्यम् कर्तव्यम् — to be done, कर्तव्यम् |
-| 104 | ex113 | धनम् ब्राह्मणाय देयम् — to be given, देयम् |
-| 105 | **new** | "A companion should be found; one should not go alone". *Brings:* कार्य, सहाय, गन्तव्य, एकाकिन्, अनुष्ठा |
-| 106 | ex247 | राज्ञा प्रजाः रक्षणीयाः — the duties of a king |
-| 107 | ex129 | गुरुः शिष्यम् ग्रामम् गमयति — the teacher makes him go: the causative |
-| 108 | **new** | Protected by a friend: रक्षितः, हतः, भक्षितः. *Brings:* रक्ष्, हन्, भक्ष्, प्राण, व्यापादन |
-| 109 | ex058 | सूर्ये उदिते कमलम् विकसति — when the sun has risen |
-| 110 | ex242 | सूर्ये उदिते कमलानि विकसन्ति — sunrise, clouds and peacocks |
-| 111 | rd044 | उद्यमेन हि सिध्यन्ति कार्याणि न मनोरथैः — deeds succeed by effort: a verse |
+| 100 | ex150 | the village is gone to |
+| 101 | ex153 | he cooks; it is cooked |
+| 102 | ex197 | one event, told both ways |
+| 103 | ex239 | a story is told |
+| 104 | ex114 | what I must do |
+| 105 | ex113 | what must be given |
+| 106 | ex247 | the duties of a king |
+| 107 | ex561 (new) | one should not go alone |
+| 108 | ex562 (new) | saved by a friend |
+| 109 | ex563 (new) | a guard no one expected |
+| 110 | ex129 | the teacher makes him go |
+| 111 | ex058 | when the sun has risen |
+| 112 | ex242 | clouds and peacocks |
+| 113 | rd044 | deeds succeed by effort, a verse |
 
 ### 10. How a story is told
 
-The storyteller's own words: अथ, अत्रान्तरे, स आह; and the perfect, met but not drilled.
+The storyteller's own words, अथ, अत्रान्तरे, स आह; then the past of old tales, लिट्.
 
 | | reading | what it is for |
 |--:|---|---|
-| 112 | ex027 | सः तत् चकार — he did, चकार |
-| 113 | ex285 | पुरा अयोध्यायाम् दशरथः नाम राजा उवास — long ago in Ayodhyā |
-| 114 | **new** | Now, meanwhile, at that: अथ, अत्रान्तरे, अथवा. *Brings:* अथ, अन्तर, समीप, सकाश |
-| 115 | **new** | He said, she said: आह, अब्रवीत्, उवाच, अभिहितम्. *Brings:* ब्रू, अभिधा, चिन्त्, वच् |
-| 116 | ex253 | कस्मिंश्चित् वने क्रूरः सिंहः अवसत् — the lion and the rabbit, told briefly |
-| 117 | **new** | Yajñadatta trusts his teacher's word, and is glad. *Brings:* श्रद्धा, पूरित, प्रसन्न, वचन, अनुष्ठा |
-| 118 | **new** | A hot day, a sleep under a tree, a waking. *Brings:* ग्रीष्म, संतप्, प्रस्वप्, प्रबुध्, आसद्, अत्र |
-| 119 | ex238 | एकदा भिक्षुः नृपम् धनम् अयाचत — the beggar and the king |
-| 120 | **new** | Out of greed: why a crow lost its food. *Brings:* लौल्य, अति, भक्ष्, अपहृ |
-| 121 | **new** | Devadatta must travel alone. His teacher says, "Hear a story". *Brings:* एकाकिन्, सहाय, प्रयोजन, प्रस्था, निश्चय |
+| 114 | ex564 (new) | meanwhile |
+| 115 | ex565 (new) | he said, he thought |
+| 116 | ex253 | the lion and the hare, in brief |
+| 117 | ex566 (new) | a mind full of trust |
+| 118 | ex567 (new) | a hot day |
+| 119 | ex573 (new) | crows, and where they drink |
+| 120 | ex568 (new) | out of greed |
+| 121 | ex574 (new) | the hand in the pot |
+| 122 | ex572 (new) | the crow and the snake |
+| 123 | ex238 | the beggar and the king |
+| 124 | ex027 | he did, long ago |
+| 125 | ex569 (new) | the walk to the forest, as an old story |
+| 126 | ex285 | long ago in Ayodhyā |
+| 127 | ex570 (new) | a king and a hero |
+| 128 | ex575 (new) | two pots of water |
+| 129 | ex576 (new) | two companions and a lion, joined |
+| 130 | ex571 (new) | the way to the tale |
 
-**Then the tale itself.**
+**Then the tale itself**, opened from the last page of the path.
 
 ## Rules for the path
 
-1. **A word that matters comes back.** Every word of the goal tale is met in at
-   least four readings of the path, names and the four words above excepted.
-   The table shows where a new reading brings a word or repeats it; the other
-   returns are placed in writing. This is the costliest rule: today the kept
-   readings meet it for only 14 of the tale's 111 words. The new readings must
-   supply some 340 more meetings, about eleven each. That is heavy for 31, so
-   expect ten or fifteen more than the table lists. A script will count.
+1. **A word that matters comes back.** The aim is that every word of the goal tale
+   be met in four readings of the path. 80 of the 111 are, and most of the others
+   in two or three. `bun run path` prints the count and fails if a word is met
+   nowhere; `bun run path --tale` lists those that fall short.
 2. **Few new words at once.** In a new reading, no more than one
    word in five is new. Where a reading
    teaches a new form, its words are old.
@@ -266,29 +272,50 @@ Nothing is deleted, and every link still works.
 | 66 short tales and passages | "more to read", offered beside the stage whose forms they use |
 | 101 attested lines and verses | gathered by the book they come from, as the way into that book |
 
-## After the crab
+## After the crab: the road to the epics
 
-The path teaches one tale well. It is not a preparation for everything, and the
-numbers say so. A reader who knows only the path knows:
+The path teaches one tale well, and the tale is a beginning. The end in view is to
+read the **Rāmāyaṇa**, the **Mahābhārata** and the **Bhāgavata**. The path must
+continue to them, by the same method: list the missing words of the next passage,
+bring them in new readings, then read it.
 
-| text | share of its words |
-|---|---|
-| the crab | 96% |
-| the lion and the rabbit | 55% |
-| Pañcatantra, whole | 52% |
-| the mongoose | 49% |
-| Kaṭha Upaniṣad | 45% |
-| Rāmāyaṇa, condensed | 45% |
-| Nītiśataka | 36% |
+Here is how much of each text's running words the path has taught, and how much
+would be known after more words, chosen for the three together:
 
-So each later text needs a short road of its own, made in the same way: list its
-missing words, bring them back in new readings, then read it. The mongoose and
-the lion come next, since they share the crab's prose. After them the reader
-chooses a direction: more tales, the epic, or the verses.
+| text | after the path | 400 words more | 800 | 1200 |
+|---|---|---|---|---|
+| the crab | 98% | | | |
+| Rāmāyaṇa, condensed | 47% | 71% | 79% | 84% |
+| Mahābhārata, condensed | 43% | 70% | 78% | 83% |
+| Bhāgavata, condensed | 36% | 58% | 67% | 73% |
+| Rāmāyaṇa, whole | 43% | 65% | 73% | 77% |
+| Bhāgavata, whole | 35% | 55% | 63% | 68% |
 
-Before any text the site shows how many of its words the reader has met, and
-offers the ones still missing. The Amarakośa can enter here: a reader who knows
-सर्प learns its other names when a text needs them.
+So the order is Rāmāyaṇa, Mahābhārata, Bhāgavata. The first is the plainest. The
+second shares most of its words and its verse. The third is the hardest: it has 174
+members of compounds in a thousand words where the condensed Rāmāyaṇa has 103, and
+a vocabulary of its own.
+
+Three things stand between the crab and an epic, and each wants a stage:
+
+1. **The words all three share.** 408 words come in each of the condensed texts
+   three times or more: तथा, यथा, अर्थ, लोक, भ्रातृ, कर्मन्, वै, सुत, देव, मनस्, राज्य.
+   They are taught first, and they serve everywhere.
+2. **The past in लिट्, and words in -अत् and -मान.** उवाच, ददर्श, जगाम, बभूव, चकार
+   and a score more carry the narrative. Stage 10 has made the beginning.
+3. **The śloka.** Its words stand in any order, a sentence may run through two
+   lines, and one person has many names: रामः is राघवः, and सीता is वैदेही.
+
+Then the condensed Rāmāyaṇa itself, an episode at a time. A few readings before each
+episode bring its words, in Devadatta's village or in a prose retelling; then the
+verses are read as they stand. The same is done for the Mahābhārata and the
+Bhāgavata, each with fewer readings of ours and more of the text. Nobody need know
+every word to read: by about nine words in ten the
+glosses fill the gaps, and the rest is learned from the text.
+
+The mongoose and the lion remain good reading beside this road, for anyone who
+prefers prose. The Amarakośa can enter here: a reader who knows सर्प learns its other
+names when a text needs them.
 
 ## The explanations
 
@@ -321,20 +348,18 @@ A sample, from stage 3:
 
 ## Order of work
 
-Stages 1 to 6 are written. The man and the tiger (ex257), once in stage 4, is left
-to the reference: it takes one noun through its cases, which stage 1 has done. The order is in `content/path.yaml`, and `bun run path`
-holds it to the rules (`--list` shows the new words of each reading). Still to
-come among the checks: the four returns, once there is a last stage to count to.
+The ten stages are written, and the tale opens from the last. The man and the
+tiger (ex257), once in stage 4, is left to the reference: it takes one noun through
+its cases, which stage 1 has done. The order is in `content/path.yaml`, and `bun
+run path` holds it to the rules (`--list` shows the new words of each reading).
 
-1. `content/path.yaml` and the path in the reader, with the kept readings only.
-2. The new readings, stage by stage, each stage with its explanations. Stages 1
-   to 3 first, to be read and judged before the rest.
-3. The tale, opened from the last stage.
-4. The reference and "more to read" shelves.
+Still to do, in this order:
+
+1. The reference and "more to read" shelves.
+2. The road to the epics, below.
 
 ## How the figures were made
 
 Shares count running words whose dictionary form the reader has met. A verb with
 a preverb counts as met when its root is, and the Pañcatantra's analysis is
-partly by machine, so take them as good to a few points. The path's 96% assumes
-that each new reading brings the words listed against it.
+partly by machine, so take them as good to a few points.
