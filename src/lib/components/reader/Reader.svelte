@@ -129,6 +129,40 @@
     if (next.has(id)) next.delete(id); else next.add(id);
     revealed = next;
   }
+  /*
+    The first readings carry their explanation on the page, under the line; it
+    used to be only in the pane, where a newcomer had to find it.
+
+    Tiers 10 to 45 are the course's introduction: the roles, gender, number,
+    person, and the first past, each told in a few plain sentences that lead
+    from one line to the next. From tier 50, where each verb's special case
+    begins, the explanations are longer and argue from sūtras by number, so
+    there they stay in the pane.
+
+    They stand open in every mode, recall too. An explanation does say what
+    words mean, but these are the lines where the words are first met, and there
+    is nothing yet to recall; the translation still waits for the eye. While a
+    question is open they are hidden, in place, since they could answer it.
+
+    Each closes by itself and stays closed on this device. Only what is below
+    the line moves, so the line being read keeps its place.
+  */
+  const EXPLAINED_THROUGH = 45;
+  const EXPLAIN_CLOSED_KEY = 'anuvrtti-explain-closed';
+  let explainClosed = $state<Set<string>>(new Set());
+  onMount(() => {
+    try {
+      const saved = JSON.parse(localStorage.getItem(EXPLAIN_CLOSED_KEY) ?? '[]');
+      if (Array.isArray(saved)) explainClosed = new Set(saved);
+    } catch { /* unreadable: all open */ }
+  });
+  const isExplained = (r: any) => !textMode && !!r?.vyakhya_en && Number(r.segment ?? Infinity) <= EXPLAINED_THROUGH;
+  function toggleExplain(id: string) {
+    const next = new Set(explainClosed);
+    if (next.has(id)) next.delete(id); else next.add(id);
+    explainClosed = next;
+    try { localStorage.setItem(EXPLAIN_CLOSED_KEY, JSON.stringify([...next])); } catch { /* session only */ }
+  }
   /* a modernized translation's original, shown on request, per section */
   let originalShown = $state<Set<string>>(new Set());
   /*
@@ -879,6 +913,7 @@
       translationWith: (r as any).translationWith || '',
       translationSpeaker: (r as any).translationSpeaker || '',
       translationNote: (r as any).translationNote || '',
+      explained: isExplained(r),
       vyakhya: r.vyakhya || '',
       vyakhya_en: (r.vyakhya_en || '').trim()
     };
@@ -902,6 +937,7 @@
     const id = sel?.id ?? focusedId ?? slice[0]?.id;
     return list.find((r) => r.id === id) ?? slice[0] ?? null;
   });
+  const explainedOnPage = $derived(isExplained(railReading) && !explainClosed.has(railReading?.id ?? ''));
 
   /*
     Two INDEPENDENT things can be open in the rail at once, so both are read
@@ -2506,6 +2542,12 @@
             {/if}
 {/snippet}
 
+{#snippet explanation(text: string)}
+  {#each emphasis(text.trim()) as part}
+    {#if part.b}<strong><Sanskrit text={part.t} source="devanagari" /></strong>{:else if part.i}<em><Sanskrit text={part.t} source="devanagari" /></em>{:else}<Sanskrit text={part.t} source="devanagari" />{/if}
+  {/each}
+{/snippet}
+
 {#snippet rail()}
   <!--
     The rail is a PANEL, not a scroll of blocks.
@@ -2903,23 +2945,22 @@
         </div>
       {/if}
 
-      {#if !textMode && (railReading?.vyakhya || railReading?.vyakhya_en)}
+      {#if !textMode && railReading && (railReading.vyakhya || (railReading.vyakhya_en && !explainedOnPage))}
         <!-- The reading's explanation, in the graded reader only. It is about
              the whole sentence, so it is outside the word's sections and stays
-             when no word is selected. A reading without one has no section. -->
+             when no word is selected. A reading without one has no section.
+             English already open under the line is not repeated here. -->
         <div class="ev reading">
           <span class="ev-label quiet">the reading · {railReading.id}</span>
           <div class="vyakhya">
             {#if railReading.vyakhya}
               <span class="vyakhya-dev"><Sanskrit text={railReading.vyakhya} source="devanagari" /></span>
             {/if}
-            {#if railReading.vyakhya_en}
+            {#if railReading.vyakhya_en && !explainedOnPage}
               <!-- the explanations are written with **bold** and *italic*; 94 of
                    them showed the asterisks -->
               <p class="vyakhya-en">
-                {#each emphasis(railReading.vyakhya_en.trim()) as part}
-                  {#if part.b}<strong><Sanskrit text={part.t} source="devanagari" /></strong>{:else if part.i}<em><Sanskrit text={part.t} source="devanagari" /></em>{:else}<Sanskrit text={part.t} source="devanagari" />{/if}
-                {/each}
+                {@render explanation(railReading.vyakhya_en)}
               </p>
             {/if}
           </div>
@@ -3018,6 +3059,7 @@
             class:grouped={row.grouped}
             class:runstart={row.runStart}
             class:runend={row.runEnd}
+            class:explained={row.explained}
             class:verse={row.verse}
             role="presentation"
             onmouseenter={() => enterReading(row.id)}
@@ -3141,6 +3183,15 @@
                   </div>
                 {/if}
               {/if}
+            {/if}
+
+            {#if row.explained}
+              {@const open = !explainClosed.has(row.id)}
+              <div class="explain" class:veiled={!!activeQuiz && !verdict}>
+                <button class="tr-ctl explain-ctl" aria-expanded={open} onclick={() => toggleExplain(row.id)}
+                  aria-label={open ? 'hide the explanation' : 'show the explanation'}>explanation {open ? '−' : '+'}</button>
+                {#if open}<p class="vyakhya-en">{@render explanation(row.vyakhya_en)}</p>{/if}
+              </div>
             {/if}
           </article>
         {/if}
@@ -3329,6 +3380,31 @@
   }
   .ex.grouped:not(.runend) {
     margin-bottom: -18px;
+  }
+  /* each line and its explanation are one thing, so they need air between them */
+  .ex.explained:not(.runend) {
+    margin-bottom: 0;
+  }
+  /* the control stands above the text it opens, and so never moves itself */
+  .explain {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    padding-bottom: 6px;
+  }
+  .explain.veiled {
+    visibility: hidden;
+  }
+  .explain .explain-ctl {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: var(--quiet);
+  }
+  .explain .vyakhya-en {
+    max-width: 62ch;
+    font-size: calc(16px * var(--read-scale, 1));
+    line-height: 1.55;
   }
 
   .ex-head {

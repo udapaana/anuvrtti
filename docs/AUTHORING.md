@@ -513,6 +513,13 @@ The reader opens a line split into its padas. A passage whose lesson is the
 joined text itself carries `joined: true`: it opens joined, and its own button
 splits it (ex186, ex193).
 
+## The first explanations stand on the page
+
+Through tier 45 (`EXPLAINED_THROUGH` in `Reader.svelte`) a reading's
+`vyakhya_en` is open under its line, not only in the pane. Write those for
+someone who has read nothing but the lines above: a few plain sentences, no
+sūtra numbers, no term that has not been met.
+
 ## The quiz asks what has been taught
 
 `TAUGHT_AT` in `src/lib/reader/quiz.ts` gives the tier at which each kind of
