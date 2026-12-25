@@ -1,7 +1,7 @@
 #!/usr/bin/env bun
 /**
- * check-grammar-voice.ts — flags the sentences of content/grammar/ that break
- * the voice of docs/GRAMMAR_AUTHORING.md.
+ * check-grammar-voice.ts — flags the sentences of content/grammar/, and of the
+ * explanations on the reader's path (content/path.yaml), that break the voice of docs/GRAMMAR_AUTHORING.md.
  *
  * Two faults recur, and neither is caught by reading for sense, because the
  * sentence says something true:
@@ -76,8 +76,13 @@ function prose(md: string): string[] {
 
 type Flag = { file: string; line: number; kind: 'figure' | 'agency'; why: string; text: string };
 const flags: Flag[] = [];
-for (const f of fs.readdirSync(DIR).filter((f) => f.endsWith('.md')).sort()) {
-  const src = fs.readFileSync(path.join(DIR, f), 'utf-8');
+const corpus = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'static/data/readings.json'), 'utf-8')).sequence as any[];
+const sources: [string, string][] = [
+  ...fs.readdirSync(DIR).filter((f) => f.endsWith('.md')).sort().map((f): [string, string] => [f, fs.readFileSync(path.join(DIR, f), 'utf-8')]),
+  // one sentence to a line, so that a flag names the sentence
+  ...corpus.filter((r) => r.stage).map((r): [string, string] => [r.id, String(r.vyakhya_en ?? '').trim().replace(/([.?!:;]"?) +/g, '$1\n')])
+];
+for (const [f, src] of sources) {
   const orig = src.replace(/^---[\s\S]*?\n---\n/, (m) => m).split('\n');
   const offset = src.split('\n').length - prose(src).length;
   prose(src).forEach((line, i) => {
@@ -95,5 +100,5 @@ const figs = flags.filter((x) => x.kind === 'figure');
 const agency = flags.filter((x) => x.kind === 'agency');
 for (const x of agency) console.log(`  ? ${x.file}:${x.line}  [${x.why}]  ${x.text.slice(0, 120)}`);
 for (const x of figs) console.log(`  ✗ ${x.file}:${x.line}  ${x.why}  ${x.text.slice(0, 120)}`);
-console.log(`grammar voice: ${figs.length} figure(s), ${agency.length} sentence(s) giving the grammar a mind, to review`);
+console.log(`voice (grammar and path): ${figs.length} figure(s), ${agency.length} sentence(s) giving the grammar a mind, to review`);
 if (figs.length) process.exit(1);

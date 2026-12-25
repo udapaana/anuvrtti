@@ -2,7 +2,7 @@
  * Holds content/path.yaml to the rules of docs/READER-PATH.md:
  *
  *   - every reading on the path has an English explanation, with no sūtra
- *     numbers in it;
+ *     numbers in it and no romanized Sanskrit;
  *   - in a reading of a dozen words or more, no more than one word in five is
  *     new. A reading older than the path may be excused by `dense: true`;
  *   - every kind of question a stage unlocks is one the quiz knows.
@@ -36,6 +36,7 @@ for (const [i, s] of stages.entries()) {
     const en = String(r.vyakhya_en ?? '').trim();
     if (!en) bad.push(`${e.id}: no English explanation`);
     if (/\d\.\d+\.\d+/.test(en)) bad.push(`${e.id}: a sūtra number in the explanation`);
+    if (/[āīūṛṝḷṃṁḥṅñṭḍṇśṣ]/i.test(en)) bad.push(`${e.id}: romanized Sanskrit in the explanation; write it in Devanagari`);
     const words = r.words ?? [];
     const fresh = [...new Set<string>(words.map((w: any) => w.lemma).filter((l: string) => l && !met.has(l)))];
     const share = words.length ? fresh.length / words.length : 0;

@@ -292,22 +292,21 @@ offers the ones still missing. The Amarakośa can enter here: a reader who knows
 
 ## The explanations
 
-Written after the order is agreed, for the path only, and in one voice.
+The voice is the grammar's. Read *The voice* and *Sanskrit is Devanagari* in
+**`docs/GRAMMAR_AUTHORING.md`**; both hold here, and `bun run check` reads the
+path's explanations with the same script. Only the setting differs:
 
-- Two to four sentences. What is new; where to see it; no more.
-- Only terms already taught, each with its English the first time.
+- Three to five sentences: what is new, and where to see it.
+- Only terms already taught. Each is defined once, where the reader first needs
+  it; the case names are defined in stage 1.
 - No sūtra numbers. They stay in the side pane, under "how it is formed".
 - They stand open under every reading of the path.
 
-A sample of a new reading, from stage 3, with its explanation:
+A sample, from stage 3:
 
-> देवदत्तः वनम् गतः। सः तत्र वृक्षस्य समीपे सुप्तः। ततः यज्ञदत्तः आगतः।
+> ग्रीष्मे देवदत्तः एकाकी वनम् गतः। सः वृक्षस्य समीपे स्थितः। ततः सः तत्र सुप्तः। …
 >
-> *Devadatta went to the forest. There he slept near a tree. Then Yajñadatta came.*
->
-> You know this walk already; only the verbs have changed. गतः is "gone", सुप्तः
-> "asleep", आगतः "come". Each ends like देवदत्तः, because each describes him.
-> Stories tell most of their past in this way.
+> This is the walk we had before, with other words for the past: गतः "gone", स्थितः "stopped", सुप्तः "asleep", आगतः "come". Each describes the one who acts, and agrees with him. The last sentence is of the other kind. दृष्टः is "seen"; it describes देवदत्त, who was seen, and यज्ञदत्त, who saw him, is in the तृतीया.
 
 ## What must change in the site
 

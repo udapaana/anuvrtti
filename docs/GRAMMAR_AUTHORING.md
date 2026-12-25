@@ -6,6 +6,8 @@ texts. Kāle's own book stays as he wrote it (`/grammar`), one click away.
 `bun scripts/build-grammar.ts` builds and checks the chapters; `bun run check`
 runs it.
 
+The explanations on the reader's path (`docs/READER-PATH.md`) use this voice too.
+
 `consonant-stems.md` is the model. Read it before writing another.
 
 ## The voice
