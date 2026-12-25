@@ -64,6 +64,8 @@
 
   let chapters = $state<Chapter[]>([]);
   let sequence = $state<Reading[]>([]);
+  /** The passage the path leads to (content/path.yaml, `tale`). */
+  let tale = $state<{ text: string; part: string; from: string; title: string; note: string } | null>(null);
   let stages = $state<{ title: string; note: string; teaches: string[] }[]>([]);
   let usage = $state<any>(null); // usage.json — carries per-word paradigms
   // whole texts (scripts/build-texts.ts): the shelf beside the chapters
@@ -448,6 +450,7 @@
         the data.
       */
       stages = data.path ?? [];
+      tale = data.tale ?? null;
       chapters = [...stages.map((s, i) => ({ id: `path-${i + 1}`, title: s.title, stage: i + 1, readings: [] })), ...(data.chapters ?? [])];
       sequence = (data.sequence ?? []).map((r: any) => (r.stage ? { ...r, chapter: `path-${r.stage}` } : r));
       // usage.json carries the per-word paradigms (all cells, from vidyut) that
@@ -545,6 +548,7 @@
     text with no excerpt chapter of its own (the Vetāla) still needs a way in,
     so it gets a source entry too — just one that opens the text directly.
   */
+  const lastOnPath = $derived(sequence.findLast((r) => r.stage)?.id);
   const pathChapters = $derived(chapters.filter((c) => c.stage));
   // a chapter all of whose readings are on the path has nothing left to open
   const gradedChapters = $derived(chapters.filter((c) => !c.attested && !c.stage && firstIdx[c.id] !== undefined));
@@ -3234,6 +3238,15 @@
         {/if}
       {/each}
 
+      {#if tale && stages.length && list[endIdx - 1]?.id === lastOnPath}
+        <aside class="tale">
+          <span class="tale-k">the end of the path</span>
+          <h2><Sanskrit text={tale.title} source="devanagari" /></h2>
+          <p><Sanskrit text={tale.note} source="devanagari" /></p>
+          <a href={`/texts/${tale.text}?part=${encodeURIComponent(tale.part)}&section=${encodeURIComponent(tale.from)}`}>read the tale →</a>
+        </aside>
+      {/if}
+
       {#if totalPages > 1}
         {@const chId = bounds[clampedPage]?.chapter ?? null}
         {@const ct = chapterTitle(chId)}
@@ -3727,6 +3740,12 @@
   .verdict :global(span) {
     font-family: inherit;
   }
+
+  .tale { margin: 2.5rem 0 1rem; padding: 1.4rem 1.5rem; background: var(--sunken); border-left: 2px solid var(--accent); }
+  .tale-k { font-family: var(--font-mono); font-size: 0.7rem; color: var(--quiet); }
+  .tale h2 { margin: 0.35rem 0 0.4rem; font-size: 1.35rem; font-weight: 400; }
+  .tale a { color: var(--accent); }
+  .tale p { margin: 0 0 0.9rem; max-width: 34rem; line-height: 1.55; }
 
   .pager {
     display: flex;

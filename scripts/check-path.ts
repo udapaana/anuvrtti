@@ -7,6 +7,10 @@
  *     new. A reading older than the path may be excused by `dense: true`;
  *   - every kind of question a stage unlocks is one the quiz knows.
  *
+ *   - every word of the tale the path leads to is met before it, except those
+ *     `tale.new` admits to. How many are met four times is printed; `--tale`
+ *     lists the rest.
+ *
  * That the ids exist and are listed once is the build's own check.
  * `--list` prints the share of new words in each reading.
  */
@@ -15,7 +19,8 @@ import * as path from 'node:path';
 import { parse } from 'yaml';
 
 const ROOT = process.cwd();
-const stages = parse(fs.readFileSync(path.join(ROOT, 'content/path.yaml'), 'utf-8')).stages as any[];
+const file = parse(fs.readFileSync(path.join(ROOT, 'content/path.yaml'), 'utf-8'));
+const stages = file.stages as any[];
 const corpus = JSON.parse(fs.readFileSync(path.join(ROOT, 'static/data/readings.json'), 'utf-8')).sequence as any[];
 const byId = new Map(corpus.map((r) => [r.id, r]));
 const quiz = fs.readFileSync(path.join(ROOT, 'src/lib/reader/quiz.ts'), 'utf-8');
@@ -46,9 +51,54 @@ for (const [i, s] of stages.entries()) {
     fresh.forEach((l) => met.add(l));
   }
 }
+
+// ---- the tale: how many readings of the path meet each of its words ----
+// The texts name a verb with its preverb (प्रस्था), the readings name the root
+// and note the preverb; and the texts take a compound apart, where a reading
+// keeps it whole. So a verb is met with the same preverb, and a member in any
+// compound that begins or ends with it.
+const PREVERB: Record<string, string[]> = {
+  प्र: ['प्र'], आङ्: ['आ'], सम्: ['सं', 'सम्'], नि: ['नि'], निस्: ['निस्', 'निर्', 'निः'], अप: ['अप'], वि: ['वि', 'व्य'],
+  अभि: ['अभि'], अनु: ['अनु', 'अन्व'], प्रति: ['प्रति'], उप: ['उप'], उद्: ['उद्', 'उत्']
+};
+const vowelSign: Record<string, string> = { 'ि': 'इ', 'ी': 'ई' };
+// the texts and the readings sometimes file one word under two headwords
+const ALIAS: Record<string, string> = { एनद्: 'एतद्', शीघ्र: 'शीघ्रम्', मृत: 'मृ' };
+const meets = (w: any, lemma: string): boolean => {
+  if (w.lemma === lemma || w.lemma === (ALIAS[lemma] ?? lemma)) return true;
+  if (!w.lemma) return false;
+  if (lemma === 'चित्') return w.lemma === 'किम्' && /[चिञ्श्]चित्$/.test(w.form);
+  const terms = (w.notes ?? []).map((n: any) => n.term ?? n.cite);
+  if (['तत्पुरुष', 'कर्मधारय', 'बहुव्रीहि', 'समास'].some((t) => terms.includes(t)))
+    return lemma.length > 1 && (w.lemma.startsWith(lemma) || w.lemma.endsWith(lemma));
+  for (const t of terms) for (const p of PREVERB[t] ?? []) {
+    if (!lemma.startsWith(p)) continue;
+    const rest = lemma.slice(p.length);
+    if (rest === w.lemma || rest.replace(/^ष्ठा/, 'स्था') === w.lemma || (vowelSign[rest[0]] ?? '') + rest.slice(1) === w.lemma) return true;
+  }
+  return false;
+};
+let returns = '';
+if (file.tale) {
+  const { text, part, from, to } = file.tale;
+  const sections = JSON.parse(fs.readFileSync(path.join(ROOT, `static/data/texts/${text}/${part}.json`), 'utf-8')).sections as any[];
+  const a = sections.findIndex((s) => s.id === from), b = sections.findIndex((s) => s.id === to);
+  if (a < 0 || b < a) bad.push(`tale: no sections ${from} to ${to} in ${text} ${part}`);
+  const goal = new Set<string>(sections.slice(a, b + 1).flatMap((s) => s.words.flatMap((w: any) => w.padas.map((p: any) => p.lemma))).filter(Boolean));
+  const on = stages.flatMap((s) => s.readings.map((e: any) => byId.get(e.id))).filter(Boolean);
+  const times = [...goal].map((l) => [l, on.filter((r) => (r.words ?? []).some((w: any) => meets(w, l))).length] as const);
+  const admitted = new Set<string>(file.tale.new ?? []);
+  for (const [l, n] of times) {
+    if (!n && !admitted.has(l)) bad.push(`tale: ${l} is met nowhere on the path`);
+    if (n && admitted.has(l)) bad.push(`tale: ${l} is listed as new, but the path has it`);
+  }
+  returns = `; the tale's ${goal.size} words: ${goal.size - times.filter(([, n]) => !n).length} met, ${times.filter(([, n]) => n >= 4).length} four times or more`;
+  if (process.argv.includes('--tale')) for (const [l, n] of times.filter(([, n]) => n < 4).sort((x, y) => x[1] - y[1])) console.log(`${n}  ${l}`);
+}
+
 if (bad.length) {
   console.error(`✗ the path: ${bad.length} fault(s)`);
   for (const b of bad) console.error('  ' + b);
   process.exit(1);
 }
-console.log(`✓ the path: ${stages.length} stages, ${count} readings, ${met.size} words`);
+console.log(`✓ the path: ${stages.length} stages, ${count} readings, ${met.size} words${returns}`);
