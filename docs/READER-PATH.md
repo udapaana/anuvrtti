@@ -107,12 +107,10 @@ The small words that hold sentences together.
 | 35 | ex089 | सा नदीम् गच्छति — she, सा |
 | 36 | ex046 | नरः तस्मै फलम् यच्छति — to him, तस्मै |
 | 37 | ex047 | यः पठति सः जानाति — who … he, यः … सः |
-| 38 | **new** | A certain man in a certain town: कश्चित्, कस्मिंश्चित्, and नाम. *Brings:* किम्, चित्, नाम, नामन्, अधिष्ठान, वस्, स्म |
-| 39 | **new** | What is it? This is a crab: एषः, अयम्, एनम्. *Brings:* कर्कट, एतद्, इदम्, एनद्, वापी |
-| 40 | ex257 | एकः नरः वने अवसत् — a man and a tiger, one noun through its cases |
-| 41 | **new** | While … so long, यावत् … तावत्. *Brings:* यावत्, तावत्, तत्र, एव |
-| 42 | **new** | That, because, therefore: यत्, यतः, तत्, तेन. *Brings:* यत्, तत्, यतस्, तेन |
-| 43 | ex244 | एकदा एकः काकः तृषितः अभवत् — the thirsty crow, a first whole fable; it stood in stage 3 until its 23 new words were counted |
+| 38 | ex546 (new) | A certain man in a certain town: कश्चित्, कस्मिंश्चित्, and नाम. *Brings:* किम्, चित्, नाम, नामन्, अधिष्ठान, वस्, स्म |
+| 39 | ex547 (new) | What is it? This is a crab: एषः, अयम्, एनम्. *Brings:* कर्कट, एतद्, इदम्, एनद्, वापी |
+| 40 | ex548 (new) | While … so long, यावत् … तावत्. *Brings:* यावत्, तावत्, तत्र, एव |
+| 41 | ex549 (new) | That, because, therefore: यत्, यतः, तत्, तेन. *Brings:* यत्, तत्, यतस्, तेन |
 
 ### 5. Words joined
 
@@ -120,21 +118,21 @@ Sandhi, a few joins at a time, each used at once in a passage the reader has alr
 
 | | reading | what it is for |
 |--:|---|---|
-| 44 | ex023 | दधि इन्द्रः → दधीन्द्रः — two like vowels |
-| 45 | ex024 | न इह → नेह — अ + इ |
-| 46 | ex025 | तव एव → तवैव — अ + ए |
-| 47 | ex026 | सुधी उपास्यः → सुध्युपास्यः — इ before a vowel |
-| 48 | ex155 | सः अपि गच्छति → सोऽपि गच्छति — सोऽपि |
-| 49 | ex156 | नमः ते → नमस्ते — नमस्ते |
-| 50 | ex160 | रामः च लक्ष्मणः च → रामश्च लक्ष्मणश्च — रामश्च |
-| 51 | ex159 | पुनः गच्छति → पुनर्गच्छति — पुनर्गच्छति |
-| 52 | ex186 | रामः च लक्ष्मणः च गुरुणा सह वनम् … — two princes in the forest, joined |
-| 53 | ex034 | वाक् अत्र → वाग् अत्र — वाग् अत्र |
-| 54 | ex035 | तत् च → तच्च — तच्च |
-| 55 | ex158 | एतत् हि → एतद्धि — तद्धि |
-| 56 | ex036 | फलम् पतति → फलं पतति — फलं पतति |
-| 57 | **new** | The walk to the forest once more, now joined; nothing else is new. *Brings:* वृक्ष, सर्प, मृत, शीघ्र |
-| 58 | ex193 | रामेण सह मुनिः गच्छति — a walk with a sage, joined |
+| 42 | ex023 | दधि इन्द्रः → दधीन्द्रः — two like vowels |
+| 43 | ex024 | न इह → नेह — अ + इ |
+| 44 | ex025 | तव एव → तवैव — अ + ए |
+| 45 | ex026 | सुधी उपास्यः → सुध्युपास्यः — इ before a vowel |
+| 46 | ex155 | सः अपि गच्छति → सोऽपि गच्छति — सोऽपि |
+| 47 | ex156 | नमः ते → नमस्ते — नमस्ते |
+| 48 | ex160 | रामः च लक्ष्मणः च → रामश्च लक्ष्मणश्च — रामश्च |
+| 49 | ex159 | पुनः गच्छति → पुनर्गच्छति — पुनर्गच्छति |
+| 50 | ex186 | रामः च लक्ष्मणः च गुरुणा सह वनम् … — two princes in the forest, joined |
+| 51 | ex034 | वाक् अत्र → वाग् अत्र — वाग् अत्र |
+| 52 | ex035 | तत् च → तच्च — तच्च |
+| 53 | ex158 | एतत् हि → एतद्धि — तद्धि |
+| 54 | ex036 | फलम् पतति → फलं पतति — फलं पतति |
+| 55 | ex550 (new) | The walk to the forest once more, now joined; nothing else is new. *Brings:* वृक्ष, सर्प, मृत, शीघ्र |
+| 56 | ex193 | रामेण सह मुनिः गच्छति — a walk with a sage, joined |
 
 ### 6. Speech
 
@@ -142,15 +140,17 @@ Commands, wishes, promises, and इति at the end of what is said.
 
 | | reading | what it is for |
 |--:|---|---|
-| 59 | ex041 | सः ग्रामम् गच्छतु — let him go, गच्छतु |
-| 60 | ex042 | सः ग्रामम् गच्छेत् — he should go, गच्छेत् |
-| 61 | ex028 | सः श्वः तत् करिष्यति — he will do, करिष्यति |
-| 62 | ex188 | गुरुः शिष्यम् वदति — ग्रामम् गच्छ, तत्र … — three moods in one talk |
-| 63 | ex250 | पिता पुत्रम् अवदत् — हे पुत्र, शृणु — calling: O son, O father |
-| 64 | **new** | "Do not fear," says his mother; "the road is safe". *Brings:* भी, मा, भोस्, अम्बा, निरुपद्रव, ब्रू, वत्स |
-| 65 | **new** | "I must go on an errand": reasons with -वशात् and प्रयोजन. *Brings:* प्रयोजन, वश, कार्य, व्रज्, अवश्यम् |
-| 66 | **new** | "Look for a companion": he looks, and finds none. *Brings:* अन्विष्, सहाय, द्वितीय, व्रज् |
-| 67 | **new** | What each will do tomorrow: गमिष्यामि, भविष्यति, करिष्यति. *Brings:* श्वस्, गम्, भू, कृ, यदि |
+| 57 | ex041 | सः ग्रामम् गच्छतु — let him go, गच्छतु |
+| 58 | ex042 | सः ग्रामम् गच्छेत् — he should go, गच्छेत् |
+| 59 | ex028 | सः श्वः तत् करिष्यति — he will do, करिष्यति |
+| 60 | ex188 | गुरुः शिष्यम् वदति — ग्रामम् गच्छ, तत्र … — three moods in one talk |
+| 61 | ex250 | पिता पुत्रम् अवदत् — हे पुत्र, शृणु — calling: O son, O father |
+| 62 | ex551 (new) | "Do not fear," says his mother; "the road is safe". *Brings:* भी, मा, भोस्, अम्बा, निरुपद्रव, ब्रू, वत्स |
+| 63 | ex552 (new) | "I must go on an errand": reasons with -वशात् and प्रयोजन. *Brings:* प्रयोजन, वश, कार्य, व्रज्, अवश्यम् |
+| 64 | ex553 (new) | "Look for a companion": he looks, and finds none. *Brings:* अन्विष्, सहाय, द्वितीय, व्रज् |
+| 65 | ex554 (new) | What each will do tomorrow: गमिष्यामि, भविष्यति, करिष्यति. *Brings:* श्वस्, गम्, भू, कृ, यदि |
+| 66 | ex555 (new) | Little water in the pond, and how it is reached. *Brings:* अल्प, उपरि, शनैस्, बुद्धि |
+| 67 | ex244 | एकदा एकः काकः तृषितः अभवत् — the thirsty crow, a first whole fable; stages 4 to 6 bring most of its words |
 | 68 | rd001 | विद्या ददाति विनयम् — a first line from a real book: विद्या ददाति विनयम् |
 | 69 | rd002 | विनयात् याति पात्रताम् — its second quarter |
 | 70 | rd003 | पात्रत्वात् धनम् आप्नोति — its third |
@@ -321,7 +321,8 @@ A sample, from stage 3:
 
 ## Order of work
 
-Stages 1 to 3 are written. The order is in `content/path.yaml`, and `bun run path`
+Stages 1 to 6 are written. The man and the tiger (ex257), once in stage 4, is left
+to the reference: it takes one noun through its cases, which stage 1 has done. The order is in `content/path.yaml`, and `bun run path`
 holds it to the rules (`--list` shows the new words of each reading). Still to
 come among the checks: the four returns, once there is a last stage to count to.
 
