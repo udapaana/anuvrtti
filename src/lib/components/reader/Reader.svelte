@@ -60,10 +60,11 @@
   const PAGE = textMode ? Infinity : 20;
 
   type Reading = any;
-  type Chapter = { id: string; title: string; attested?: boolean; textId?: string; readings: Reading[] };
+  type Chapter = { id: string; title: string; attested?: boolean; textId?: string; stage?: number; readings: Reading[] };
 
   let chapters = $state<Chapter[]>([]);
   let sequence = $state<Reading[]>([]);
+  let stages = $state<{ title: string; note: string; teaches: string[] }[]>([]);
   let usage = $state<any>(null); // usage.json — carries per-word paradigms
   // whole texts (scripts/build-texts.ts): the shelf beside the chapters
   let texts = $state<{ id: string; title: string; title_en: string; sections: number }[]>([]);
@@ -133,7 +134,8 @@
     The first readings carry their explanation on the page, under the line; it
     used to be only in the pane, where a newcomer had to find it.
 
-    Tiers 10 to 45 are the course's introduction: the roles, gender, number,
+    Every reading of the path is explained so. Off it, only the first: tiers 10
+    to 45 are the course's introduction: the roles, gender, number,
     person, and the first past, each told in a few plain sentences that lead
     from one line to the next. From tier 50, where each verb's special case
     begins, the explanations are longer and argue from sūtras by number, so
@@ -156,7 +158,7 @@
       if (Array.isArray(saved)) explainClosed = new Set(saved);
     } catch { /* unreadable: all open */ }
   });
-  const isExplained = (r: any) => !textMode && !!r?.vyakhya_en && Number(r.segment ?? Infinity) <= EXPLAINED_THROUGH;
+  const isExplained = (r: any) => !textMode && !!r?.vyakhya_en && (!!r.stage || Number(r.segment ?? Infinity) <= EXPLAINED_THROUGH);
   function toggleExplain(id: string) {
     const next = new Set(explainClosed);
     if (next.has(id)) next.delete(id); else next.add(id);
@@ -439,8 +441,15 @@
       const res = await fetch(dataUrl('/data/readings.json'));
       if (!res.ok) throw new Error('could not load readings (' + res.status + ')');
       const data = await res.json();
-      chapters = data.chapters ?? [];
-      sequence = data.sequence ?? [];
+      /*
+        The path (content/path.yaml) opens the reader. A stage is a chapter to
+        everything on this page: it has a heading, a place in the list at the
+        left, and pages of its own. The reading's first chapter is kept only in
+        the data.
+      */
+      stages = data.path ?? [];
+      chapters = [...stages.map((s, i) => ({ id: `path-${i + 1}`, title: s.title, stage: i + 1, readings: [] })), ...(data.chapters ?? [])];
+      sequence = (data.sequence ?? []).map((r: any) => (r.stage ? { ...r, chapter: `path-${r.stage}` } : r));
       // usage.json carries the per-word paradigms (all cells, from vidyut) that
       // the rail's table needs. Best-effort: no table if it fails to load.
       try { usage = await (await fetch(dataUrl('/data/usage.json'))).json(); } catch { usage = null; }
@@ -519,7 +528,7 @@
   }
   const titles = $derived.by(() => {
     const m: Record<string, { dev: string; en: string }> = {};
-    chapters.forEach((c) => (m[c.id] = splitTitle(c.title)));
+    chapters.forEach((c) => (m[c.id] = c.stage ? { dev: c.title, en: stages[c.stage - 1]?.note ?? '' } : splitTitle(c.title)));
     return m;
   });
 
@@ -536,7 +545,9 @@
     text with no excerpt chapter of its own (the Vetāla) still needs a way in,
     so it gets a source entry too — just one that opens the text directly.
   */
-  const gradedChapters = $derived(chapters.filter((c) => !c.attested));
+  const pathChapters = $derived(chapters.filter((c) => c.stage));
+  // a chapter all of whose readings are on the path has nothing left to open
+  const gradedChapters = $derived(chapters.filter((c) => !c.attested && !c.stage && firstIdx[c.id] !== undefined));
   const sourceChapters = $derived(chapters.filter((c) => c.attested));
   const sourceItems = $derived.by(() => {
     const fromChapters = sourceChapters.map((c) => {
@@ -656,7 +667,9 @@
     // costs seven screens of scrolling. Mark each run of shorts sharing a tier
     // so they can be bound into a single visual block; the consolidation
     // passage that follows keeps its own card, since it is a different thing.
-    const runKey = (r: any) => (r.length === 'short' ? `${r.chapter}:${Math.floor((r.segment ?? 0) / 10)}` : null);
+    // The path is not bound so: each of its readings has its own purpose above
+    // it and its own explanation below.
+    const runKey = (r: any) => (r.length === 'short' && !r.stage ? `${r.chapter}:${Math.floor((r.segment ?? 0) / 10)}` : null);
     // A page is thrashing when its chapters change hands more often than they
     // hold: more runs than distinct chapters + 1.
     const distinct = new Set(slice.map((r: any) => r.chapter)).size;
@@ -878,8 +891,9 @@
       the reader has not met sandhi, and sees the padas.
     */
     const SANDHI_TIER = 80;
+    const SANDHI_STAGE = 5; // the path's own (docs/READER-PATH.md)
     const written =
-      r.samhita && Number(r.segment ?? 0) >= SANDHI_TIER
+      r.samhita && (r.stage ? r.stage >= SANDHI_STAGE : Number(r.segment ?? 0) >= SANDHI_TIER)
         ? r.samhita.map((g: any) => {
             const parts = g.from.map((i: number) => tokens[i]).filter(Boolean);
             const word = parts.find((t: any) => t.isWord);
@@ -905,7 +919,7 @@
       chId: r.chapter,
       indexLabel: r.label ?? String(n).padStart(2, '0'),
       verse: r.kind === 'verse',
-      teaches: r.teaches || '',
+      teaches: r.aim || r.teaches || '',
       tokens,
       words,
       translation: r.translation || '',
@@ -1600,17 +1614,20 @@
     const ids = new Set(deckCards.map((c) => c.id));
     const met = new Set<string>();
     const glosses = new Set<string>();
+    const kinds = new Set<string>();
     let tier = 0;
     for (const r of list) {
       if (!ids.has(r.id)) continue;
-      tier = Math.max(tier, Number(r.segment ?? 0));
+      // on the path, the stage says what is fair to ask; off it, the tier
+      if (r.stage) stages.slice(0, r.stage).forEach((s) => s.teaches.forEach((k) => kinds.add(k)));
+      else tier = Math.max(tier, Number(r.segment ?? 0));
       for (const w of r.words ?? []) {
         if (w.gloss) glosses.add(String(w.gloss).trim());
         for (const n of w.notes ?? []) if (n.term) met.add(n.term);
         for (const v of Object.values(w.derived ?? {})) met.add(String(v));
       }
     }
-    return { tier, met, glosses: [...glosses] };
+    return { tier, kinds, met, glosses: [...glosses] };
   }
   function drawFromDeck() {
     const here = selWord ? selWord.id + ':' + selWord.wi : '';
@@ -2341,8 +2358,27 @@
       </form>
     </div>
   {/if}
+  {#if pathChapters.length}
+    <Spine
+      title="the path"
+      items={pathChapters.map((c) => {
+        const p = chapterRead[c.id];
+        return {
+          id: c.id, label: c.title, script: 'latin' as const,
+          progress: p && p.read ? `${p.read}/${p.total}` : undefined,
+          done: !!p && p.read === p.total
+        };
+      })}
+      activeId={focusedChapter}
+      onpick={(id) => {
+        jumpToChapter(id);
+        spineOpen = false;
+      }}
+    />
+  {/if}
+  <div class="shelf" class:sources-shelf={pathChapters.length > 0}>
   <Spine
-    title={narrow ? null : 'chapters'}
+    title={pathChapters.length ? 'more, by topic' : narrow ? null : 'chapters'}
     items={gradedChapters.map((c) => {
       const t = titles[c.id] ?? { dev: c.id, en: '' };
       const p = chapterRead[c.id];
@@ -2358,6 +2394,7 @@
       spineOpen = false;
     }}
   />
+  </div>
   {#if sourceItems.length}
     <!-- Sources: verses picked from a real text, and, where one exists, the
          whole text itself — one entry each, not a chapter plus a separate
@@ -3044,7 +3081,7 @@
           </div>
         {:else if row.head}
           <div data-ch-id={row.chId} class="ch-head">
-            <span class="label">chapter</span>
+            <span class="label">{row.chId.startsWith('path-') ? `the path · ${row.chId.slice(5)}` : 'chapter'}</span>
             <span class="ch-dev"><Sanskrit text={row.dev} source="devanagari" /></span>
             <span class="ch-en"><Sanskrit text={row.en} source="devanagari" /></span>
             <SaveControls kind="chapter" id={row.chId} downloads={[{ label: 'chapter', filename: `${row.chId}.html`,
@@ -3264,8 +3301,12 @@
     margin-top: 18px;
     padding-top: 12px;
     border-top: 1px solid var(--rule);
+  }
+  .shelf,
+  .sources-shelf {
     display: flex;
     flex-direction: column;
+    gap: 14px;
   }
   .status {
     font-family: var(--font-mono);

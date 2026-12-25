@@ -1,0 +1,61 @@
+# The path through the graded reader: which readings, in what order.
+#
+# docs/READER-PATH.md says why. `segment` in a reading's own file is still its
+# difficulty; the order a newcomer meets readings in is this file's alone. The
+# build puts these readings first, in this order, under their stage's name, and
+# every other reading after them as before.
+#
+#   dense    excuses a reading older than the path from the rule below.
+#   for      what the reading adds, in a few plain words. Shown above the line.
+#   teaches  the quiz questions the stage makes fair (kinds in
+#            src/lib/reader/quiz.ts). Meaning may be asked from the first word.
+#
+# scripts/check-path.ts holds a new reading to one new word in five.
+stages:
+  - title: Who does what
+    note: One sentence at a time. The ending tells the part.
+    teaches: [karaka, find-karaka, vibhakti, linga]
+    readings:
+      - { id: ex001, for: the one who acts }
+      - { id: ex002, for: where he goes }
+      - { id: ex003, for: by what means }
+      - { id: ex004, for: from where }
+      - { id: ex005, for: to whom }
+      - { id: ex006, for: in what place }
+      - { id: ex007, for: whose }
+      - { id: ex008, for: a neuter noun }
+      - { id: ex009, for: "the same noun, now the one who acts" }
+      - { id: ex010, for: a feminine noun }
+      - { id: ex182, for: every part in one passage }
+      - { id: ex536, for: "Devadatta's story begins" }
+
+  - title: How many, and who
+    note: One, two, many; he, you, I.
+    teaches: [vacana, purusha]
+    readings:
+      - { id: ex011, for: two }
+      - { id: ex012, for: many }
+      - { id: ex014, for: I }
+      - { id: ex015, for: you }
+      - { id: ex537, for: two boys meet on the road }
+      - { id: ex538, for: his mother asks a question }
+      - { id: ex032, for: with someone }
+      - { id: ex539, for: a companion }
+
+  - title: What happened
+    note: The past, told as stories tell it.
+    teaches: [lakara, krt, upasarga, relation]
+    readings:
+      - { id: ex016, for: he went }
+      - { id: ex187, for: today and yesterday, dense: true }
+      - { id: ex540, for: a walk in summer }
+      - { id: ex074, for: gone }
+      - { id: ex075, for: made by someone }
+      - { id: ex541, for: "the same walk, told again" }
+      - { id: ex542, for: a snake on the road }
+      - { id: ex078, for: having gone }
+      - { id: ex543, for: one act after another }
+      - { id: ex544, for: "having taken, having come" }
+      - { id: ex076, for: while going }
+      - { id: ex077, for: in order to go }
+      - { id: ex545, for: the day told over }

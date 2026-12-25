@@ -1,0 +1,53 @@
+/**
+ * Holds content/path.yaml to the rules of docs/READER-PATH.md:
+ *
+ *   - every reading on the path has an English explanation, with no sūtra
+ *     numbers in it;
+ *   - in a reading of a dozen words or more, no more than one word in five is
+ *     new. A reading older than the path may be excused by `dense: true`;
+ *   - every kind of question a stage unlocks is one the quiz knows.
+ *
+ * That the ids exist and are listed once is the build's own check.
+ * `--list` prints the share of new words in each reading.
+ */
+import * as fs from 'node:fs';
+import * as path from 'node:path';
+import { parse } from 'yaml';
+
+const ROOT = process.cwd();
+const stages = parse(fs.readFileSync(path.join(ROOT, 'content/path.yaml'), 'utf-8')).stages as any[];
+const corpus = JSON.parse(fs.readFileSync(path.join(ROOT, 'static/data/readings.json'), 'utf-8')).sequence as any[];
+const byId = new Map(corpus.map((r) => [r.id, r]));
+const quiz = fs.readFileSync(path.join(ROOT, 'src/lib/reader/quiz.ts'), 'utf-8');
+const table = quiz.slice(quiz.indexOf('TAUGHT_AT'), quiz.indexOf('};', quiz.indexOf('TAUGHT_AT')));
+const list = process.argv.includes('--list');
+
+const bad: string[] = [];
+const met = new Set<string>();
+let count = 0;
+for (const [i, s] of stages.entries()) {
+  for (const k of s.teaches ?? [])
+    if (!new RegExp(`['"]?${k}['"]?\\s*:`).test(table)) bad.push(`stage ${i + 1}: "${k}" is not a kind of question`);
+  for (const e of s.readings) {
+    count++;
+    const r = byId.get(e.id);
+    if (!r) { bad.push(`${e.id}: not in readings.json — run bun run build:readings`); continue; }
+    if (!e.for) bad.push(`${e.id}: no "for" line`);
+    const en = String(r.vyakhya_en ?? '').trim();
+    if (!en) bad.push(`${e.id}: no English explanation`);
+    if (/\d\.\d+\.\d+/.test(en)) bad.push(`${e.id}: a sūtra number in the explanation`);
+    const words = r.words ?? [];
+    const fresh = [...new Set<string>(words.map((w: any) => w.lemma).filter((l: string) => l && !met.has(l)))];
+    const share = words.length ? fresh.length / words.length : 0;
+    if (list) console.log(`${i + 1}  ${e.id}  ${String(fresh.length).padStart(3)} new of ${String(words.length).padStart(3)}  ${fresh.join(' ')}`);
+    if (words.length >= 12 && share > 0.2 && !e.dense)
+      bad.push(`${e.id}: ${fresh.length} new words of ${words.length} — more than one in five (${fresh.join(' ')})`);
+    fresh.forEach((l) => met.add(l));
+  }
+}
+if (bad.length) {
+  console.error(`✗ the path: ${bad.length} fault(s)`);
+  for (const b of bad) console.error('  ' + b);
+  process.exit(1);
+}
+console.log(`✓ the path: ${stages.length} stages, ${count} readings, ${met.size} words`);

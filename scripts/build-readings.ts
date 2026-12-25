@@ -23,7 +23,14 @@ import {
 
 const READINGS_DIR = path.join(process.cwd(), 'content/readings');
 const SYLLABUS = path.join(READINGS_DIR, '_syllabus.yaml');
+const PATH_FILE = path.join(process.cwd(), 'content/path.yaml');
 const OUTPUT = path.join(process.cwd(), 'static/data/readings.json');
+
+type PathStage = { title: string; note: string; teaches: string[]; readings: { id: string; for: string }[] };
+function pathStages(): PathStage[] {
+  if (!fs.existsSync(PATH_FILE)) return [];
+  return (parseYaml(fs.readFileSync(PATH_FILE, 'utf-8')) as any)?.stages ?? [];
+}
 
 /** Chapter ids in syllabus order — the intended pedagogical sequence. */
 function syllabusOrder(): string[] {
@@ -1132,7 +1139,25 @@ function main() {
       a.chapter.localeCompare(b.chapter) ||
       a.firstId.localeCompare(b.firstId)
   );
-  const sequence = units.flatMap((u) => u.items);
+  const graded = units.flatMap((u) => u.items);
+
+  // The path (content/path.yaml) comes first, in its own order: each of its
+  // readings carries its stage and the few words said of it there. Everything
+  // else follows as it always has.
+  const stages = pathStages();
+  const byId = new Map(graded.map((r) => [r.id, r]));
+  const onPath: any[] = [];
+  stages.forEach((s, i) => {
+    for (const e of s.readings) {
+      const r = byId.get(e.id);
+      if (!r) throw new Error(`content/path.yaml: no reading ${e.id}`);
+      if (r.stage) throw new Error(`content/path.yaml: ${e.id} is listed twice`);
+      r.stage = i + 1;
+      r.aim = e.for;
+      onPath.push(r);
+    }
+  });
+  const sequence = [...onPath, ...graded.filter((r) => !r.stage)];
 
   // Gloss-coverage check. The reader matches each sentence token against the
   // `words` table by exact form; a miss renders the token bare with no gloss
@@ -1182,7 +1207,7 @@ function main() {
   // is recomputed on every build so it can never drift from the authored order.
   sequence.forEach((r, i) => (r.position = i + 1));
 
-  fs.writeFileSync(OUTPUT, JSON.stringify({ chapters, sequence }, null, 2));
+  fs.writeFileSync(OUTPUT, JSON.stringify({ chapters, path: stages.map(({ title, note, teaches }) => ({ title, note, teaches })), sequence }, null, 2));
   if (agreedLinga) console.log(`  ${agreedLinga} लिङ्ग taken from the noun a विशेषण agrees with`);
   if (agreedVacana) console.log(`  ${agreedVacana} वचन taken from the noun a विशेषण agrees with`);
   if (agreedSubject) console.log(`  ${agreedSubject} प्रथमा कारक taken from the verb the word agrees with (${impliedWins} clause(s) with अस्ति understood)`);

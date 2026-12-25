@@ -70,6 +70,13 @@ the home page's doors. The threshold must not download three corpora to print
 three integers, so `bun run build:stats` reduces them at build time (it runs
 inside `npm run build`). `bun run check` fails when it goes stale.
 
+## The path
+
+`content/path.yaml` is the order a newcomer reads in: stages, each a list of
+reading ids, shown first in `/reader`. `docs/READER-PATH.md` says what the
+stages are for and how their explanations are written. `segment` is still a
+reading's difficulty. `bun run path` holds a stage to one new word in five.
+
 ## Whole texts
 
 `content/texts/<id>/` holds `text.yaml` (the text, verbatim) and

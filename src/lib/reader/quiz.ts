@@ -133,9 +133,10 @@ export const TAUGHT_AT: Record<string, number> = {
   sutra: 220
 };
 
-/** How far a reader of the graded course has come: the highest tier read, and
- *  every tag met on the way. Absent in a whole text, which is no course. */
-export interface Stage { tier: number; met: Set<string>; glosses: string[] }
+/** How far a reader of the graded course has come: the highest tier read, the
+ *  kinds of question the path has taught (content/path.yaml), and every tag met
+ *  on the way. Absent in a whole text, which is no course. */
+export interface Stage { tier: number; kinds: Set<string>; met: Set<string>; glosses: string[] }
 
 /** A gloss without its article, asides and alternatives: "(is) a boy", "the boy,
  *  masculine like नर" and "a boy" are one answer, not three. */
@@ -186,7 +187,7 @@ export function questionsFor(
   if (!word) return [];
   const all: Question[] = [];
   const out = { push: (q: Question) => { if (taught(q.kind)) all.push(q); } };
-  const taught = (kind: string) => !stage || stage.tier >= (TAUGHT_AT[kind] ?? 0);
+  const taught = (kind: string) => !stage || stage.kinds.has(kind) || stage.tier >= (TAUGHT_AT[kind] ?? 0);
   const form = String(word.form ?? '');
   const sentence = String(reading?.sentence ?? '');
   const clause = clauseOf(sentence, form);

@@ -29,6 +29,7 @@
     "complete": "bun scripts/check-complete.ts",
     "lint": "bun scripts/check-complete.ts --lint",
     "systems": "bun scripts/check-systems.ts",
+    "path": "bun scripts/check-path.ts",
     "build:commentary-index": "bun scripts/generate-commentary-index.ts",
     "build:data": "bun run build:paths && bun run build:jargon && bun run build:dhatu-map && bun run build:quiz && bun run build:balabodhini && bun run build:dukrnkarane && bun run build:grammar && bun run build:commentary-index && bun run build:sutras && bun run build:sutra-refs && bun run build:stats && bun run build:texts && bun run build:usage-texts && bun run build:kale-examples",
     "build:dhatu-map": "bun scripts/build-dhatu-map.ts",

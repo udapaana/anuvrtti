@@ -206,6 +206,12 @@ if (lintCount > 0) {
 // 7. the systems book — HARD. static/data/systems.toml is hand-edited, and a
 // mistyped tag there breaks the join to the schema silently: the cell just never
 // lights, which reads as a thin corpus rather than a wrong book.
+const onPath = await run(['bun', 'scripts/check-path.ts']);
+if (lastExit !== 0) {
+  problems.push('the path (content/path.yaml):\n' + onPath.trim());
+  console.log('  ✗ the path');
+} else console.log('  ' + onPath.trim());
+
 const sys = await run(['bun', 'scripts/check-systems.ts']);
 const sysN = sys.match(/(\d+) systems error/);
 if (sysN) {

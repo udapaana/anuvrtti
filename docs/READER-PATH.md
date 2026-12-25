@@ -59,10 +59,10 @@ One sentence at a time. The ending tells the role.
 | 8 | ex008 | बालः फलम् पश्यति — a neuter noun as object |
 | 9 | ex009 | फलम् वृक्षात् पतति — the same form as doer |
 | 10 | ex010 | नरः नद्याम् मत्स्यम् पश्यति — a feminine noun |
-| 11 | **new** | The story opens: Devadatta, a boy, lives in a village with his mother. *Brings:* देवदत्त, मातृ, गृह, वन |
-| 12 | ex182 | नरः ग्रामे वसति — every role in one passage |
+| 11 | ex182 | नरः ग्रामे वसति — every role in one passage |
+| 12 | ex536 (new) | The story opens: Devadatta, a boy, lives in a village with his mother. *Brings:* देवदत्त, मातृ, गृह, वन |
 
-### 2. How many, and who speaks
+### 2. How many, and who
 
 Number and person; still in the present.
 
@@ -72,10 +72,10 @@ Number and person; still in the present.
 | 14 | ex012 | नराः ग्रामम् गच्छन्ति — many |
 | 15 | ex014 | अहम् ग्रामम् गच्छामि — I |
 | 16 | ex015 | त्वम् ग्रामम् गच्छसि — you |
-| 17 | **new** | Devadatta meets Yajñadatta on the road; each asks where the other is going. *Brings:* यज्ञदत्त, मार्ग, कुत्र, अपि |
-| 18 | **new** | His mother asks how he can go alone. *Brings:* अम्बा, कथम्, एकाकिन्, न |
+| 17 | ex537 (new) | Devadatta meets Yajñadatta on the road; each asks where the other is going. *Brings:* यज्ञदत्त, मार्ग, कुत्र, अपि |
+| 18 | ex538 (new) | His mother asks how he can go alone. *Brings:* अम्बा, कथम्, एकाकिन्, न |
 | 19 | ex032 | पुत्रेण सह पिता आगच्छति — "with" |
-| 20 | **new** | The two go together: each is now the other's companion. *Brings:* सहाय, द्वितीय, सह |
+| 20 | ex539 (new) | The two go together: each is now the other's companion. *Brings:* सहाय, द्वितीय, सह |
 
 ### 3. What happened
 
@@ -85,18 +85,17 @@ The past, first as अगच्छत् and at once as गतः, since real st
 |--:|---|---|
 | 21 | ex016 | बालः ग्रामम् अगच्छत् — he went, अगच्छत् |
 | 22 | ex187 | रामः वदति — अहम् ग्रामम् गच्छामि — going today and yesterday |
-| 23 | ex074 | ग्रामम् गतः नरः — he is gone, गतः |
-| 24 | ex075 | नरेण कटः कृतः — done by him, कृतः |
-| 25 | **new** | The walk to the forest, told in अगच्छत्. *Brings:* वृक्ष, ग्रीष्म, जल |
-| 26 | **new** | The same walk told again in गतः, आगतः, स्थितः, सुप्तः. *Brings:* गम्, स्था, स्वप्, आगम् |
-| 27 | **new** | A snake is seen on the road and is found to be dead. *Brings:* सर्प, मृत, मार्ग, समीप |
+| 23 | ex540 (new) | The walk to the forest, told in अगच्छत्. *Brings:* वृक्ष, ग्रीष्म, जल |
+| 24 | ex074 | ग्रामम् गतः नरः — he is gone, गतः |
+| 25 | ex075 | नरेण कटः कृतः — done by him, कृतः |
+| 26 | ex541 (new) | The same walk told again in गतः, आगतः, स्थितः, सुप्तः. *Brings:* गम्, स्था, स्वप्, आगम् |
+| 27 | ex542 (new) | A snake is seen on the road and is found to be dead. *Brings:* सर्प, मृत, मार्ग, समीप |
 | 28 | ex078 | नरः ग्रामम् गत्वा ओदनम् खादति — having gone, गत्वा |
-| 29 | **new** | Having seen, having heard, having taken: three acts in one sentence. *Brings:* दृश्, श्रु, ग्रह्, ज्ञा |
-| 30 | **new** | The same with a preverb: आदाय, निर्गत्य, आगत्य. *Brings:* आदा, निर्गम्, शीघ्र |
+| 29 | ex543 (new) | Having seen, having heard, having taken: three acts in one sentence. *Brings:* दृश्, श्रु, ग्रह्, वचन |
+| 30 | ex544 (new) | The same with a preverb: आदाय, निर्गत्य, आगत्य. *Brings:* आदा, निर्गम्, शीघ्र |
 | 31 | ex076 | गच्छन् नरः सर्पम् पश्यति — while going, गच्छन् |
 | 32 | ex077 | नरः ग्रामम् गन्तुम् इच्छति — in order to go, गन्तुम् |
-| 33 | **new** | Devadatta comes home and tells his mother the day, in all four. *Brings:* अथ, गृह, दृश्, एकाकिन् |
-| 34 | ex244 | एकदा एकः काकः तृषितः अभवत् — the thirsty crow, a first whole fable |
+| 33 | ex545 (new) | Devadatta comes home and tells his mother the day, in all four. *Brings:* अथ, गृह, दृश्, एकाकिन् |
 
 ### 4. This, that, and who
 
@@ -104,15 +103,16 @@ The small words that hold sentences together.
 
 | | reading | what it is for |
 |--:|---|---|
-| 35 | ex045 | सः ग्रामम् गच्छति — he, सः |
-| 36 | ex089 | सा नदीम् गच्छति — she, सा |
-| 37 | ex046 | नरः तस्मै फलम् यच्छति — to him, तस्मै |
-| 38 | ex047 | यः पठति सः जानाति — who … he, यः … सः |
-| 39 | **new** | A certain man in a certain town: कश्चित्, कस्मिंश्चित्, and नाम. *Brings:* किम्, चित्, नाम, नामन्, अधिष्ठान, वस्, स्म |
-| 40 | **new** | What is it? This is a crab: एषः, अयम्, एनम्. *Brings:* कर्कट, एतद्, इदम्, एनद्, वापी |
-| 41 | ex257 | एकः नरः वने अवसत् — a man and a tiger, one noun through its cases |
-| 42 | **new** | While … so long, यावत् … तावत्. *Brings:* यावत्, तावत्, तत्र, एव |
-| 43 | **new** | That, because, therefore: यत्, यतः, तत्, तेन. *Brings:* यत्, तत्, यतस्, तेन |
+| 34 | ex045 | सः ग्रामम् गच्छति — he, सः |
+| 35 | ex089 | सा नदीम् गच्छति — she, सा |
+| 36 | ex046 | नरः तस्मै फलम् यच्छति — to him, तस्मै |
+| 37 | ex047 | यः पठति सः जानाति — who … he, यः … सः |
+| 38 | **new** | A certain man in a certain town: कश्चित्, कस्मिंश्चित्, and नाम. *Brings:* किम्, चित्, नाम, नामन्, अधिष्ठान, वस्, स्म |
+| 39 | **new** | What is it? This is a crab: एषः, अयम्, एनम्. *Brings:* कर्कट, एतद्, इदम्, एनद्, वापी |
+| 40 | ex257 | एकः नरः वने अवसत् — a man and a tiger, one noun through its cases |
+| 41 | **new** | While … so long, यावत् … तावत्. *Brings:* यावत्, तावत्, तत्र, एव |
+| 42 | **new** | That, because, therefore: यत्, यतः, तत्, तेन. *Brings:* यत्, तत्, यतस्, तेन |
+| 43 | ex244 | एकदा एकः काकः तृषितः अभवत् — the thirsty crow, a first whole fable; it stood in stage 3 until its 23 new words were counted |
 
 ### 5. Words joined
 
@@ -321,6 +321,10 @@ A sample of a new reading, from stage 3, with its explanation:
 - **Two checks in `bun run check`:** the four returns, and the one new word in five.
 
 ## Order of work
+
+Stages 1 to 3 are written. The order is in `content/path.yaml`, and `bun run path`
+holds it to the rules (`--list` shows the new words of each reading). Still to
+come among the checks: the four returns, once there is a last stage to count to.
 
 1. `content/path.yaml` and the path in the reader, with the kept readings only.
 2. The new readings, stage by stage, each stage with its explanations. Stages 1
