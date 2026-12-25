@@ -3,6 +3,9 @@
 What to write next, and the road from graded readings to whole texts. Edit this
 file as work lands; it is the backlog a new session reads first.
 
+**Proposed, not yet agreed:** `docs/READER-PATH.md` picks a path of about 120
+readings out of the corpus, ending in one complete Pañcatantra tale.
+
 ## Where the corpus stands (Nov 2026)
 
 508 readings, 7,726 annotated words. 803 paradigm cells carried, 18 owed
