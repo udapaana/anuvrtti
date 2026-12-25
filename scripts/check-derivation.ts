@@ -170,8 +170,15 @@ for (const r of R.sequence ?? []) {
       }
     }
 
+    /*
+      The verb index holds one cell for a form, and two kinds of word share its
+      spelling without being in it: a participle (हतः "killed", and हतः "the two
+      kill"), and a passive (अन्विष्यताम् "let him be sought", and the active dual).
+      Each is judged only by an entry of its own kind.
+    */
     const t = TIN[lemma + '|' + form];
-    if (t) {
+    const otherKind = terms.has('कृदन्त') || (terms.has('कर्मणि') && t?.['प्रयोग'] !== 'कर्मणि');
+    if (t && !otherKind) {
       for (const [dim, pool] of [['लकार', LAK], ['पुरुष', PUR], ['वचन', VAC], ['पद', PADA]] as [string, string[]][]) {
         const said = [...terms].find((x) => pool.includes(x));
         if (!said || !t[dim]) continue;
