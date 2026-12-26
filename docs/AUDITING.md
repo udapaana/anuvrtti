@@ -68,4 +68,5 @@ well over a hundred errors in them.
 
 | Date | What | Read | Errors accepted | Sample error rate |
 |---|---|---|---|---|
-| Dec 2026 | sūtra paths | 44 paths | well over 100 | not yet sampled |
+| Dec 2026 | sūtra paths | 44 paths | well over 100 | 3 of 77 steps taught something false (6 paths) |
+| Dec 2026 | readings on the path | 184 readings | 266 by rule, about 300 singly | 3 of 24 readings, 3 of 705 word lines, taught something false |

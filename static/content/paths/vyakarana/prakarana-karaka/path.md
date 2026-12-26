@@ -24,7 +24,7 @@ Rules 1.4.23 to 1.4.55 define six kinds of participant in an action, called @dev
 
 | @term[kāraka]     | Semantic Role  | Primary Case           |
 | ----------------- | -------------- | ---------------------- |
-| @term[kartṛ]      | Agent          | @term[prathamā] (nom.) |
+| @term[kartṛ]      | Agent          | @term[tṛtīyā] (inst.); @term[prathamā] (nom.) when the verb expresses the agent |
 | @term[karman]     | Patient/Object | @term[dvitīyā] (acc.)  |
 | @term[karaṇa]     | Instrument     | @term[tṛtīyā] (inst.)  |
 | @term[sampradāna] | Recipient      | @term[caturthī] (dat.) |
@@ -66,7 +66,7 @@ This is the core definition. @term[apādāna] is the SOURCE from which something
 @deva[ग्रामाद् आगच्छति] "comes FROM the village"
 @deva[वृक्षात् पत्रं पतति] "a leaf falls FROM the tree"
 
-The village and tree are "fixed" — they don't move. The coming/falling entity separates from them.
+The village and the tree are "fixed" because the separation is reckoned from them. The thing itself may be moving: @deva[रथात् पतितः] "fallen from a chariot".
 
 ---
 
@@ -285,7 +285,7 @@ This is the chief definition. karman is what the agent most wishes to reach by t
 
 @sutra[1.4.50]
 
-@deva[विषं खादति] "eats poison" (unintentionally)
+@deva[विषं खादति] "eats poison" (which one does not want)
 
 Even if not desired, if something undergoes the action the same way, it's @term[karman].
 
@@ -383,7 +383,7 @@ A kāraka is not a case. Rules in 2.3 say which case expresses it:
 
 | @term[kāraka]     | Default Case    | But also...               |
 | ----------------- | --------------- | ------------------------- |
-| @term[kartṛ]      | @term[prathamā] | @term[tṛtīyā] (passive)   |
+| @term[kartṛ]      | @term[tṛtīyā] (@ref[2.3.18]) | @term[prathamā], when the verb expresses the agent (@ref[2.3.46]) |
 | @term[karman]     | @term[dvitīyā]  | @term[prathamā] (passive) |
 | @term[karaṇa]     | @term[tṛtīyā]   |                           |
 | @term[sampradāna] | @term[caturthī] |                           |
@@ -409,7 +409,7 @@ The kārakas in each:
 - @deva[बाणेन] = @term[karaṇa] (instrument) → @term[tṛtīyā]
 - @deva[रावणः] = @term[karman] (patient in passive) → @term[prathamā]
 
-The case of each noun follows from its kāraka.
+The case of each noun depends on its kāraka, and on whether the verb already expresses that kāraka. @deva[गच्छति] expresses the agent, and so @deva[रामः] is in the first case. @deva[हतः] expresses the object, and so @deva[रावणः] is in the first case, and the agent @deva[रामेण] in the third.
 
 ---
 

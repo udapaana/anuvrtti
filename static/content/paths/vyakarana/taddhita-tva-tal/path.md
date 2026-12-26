@@ -23,7 +23,7 @@ prerequisites = ["introduction"]
 | @deva[गुरु]   | heavy   | @deva[गुरुत्वम्]   | @deva[गुरुता]   | heaviness        |
 | @deva[लघु]    | light   | @deva[लघुत्वम्]    | @deva[लघुता]    | lightness        |
 | @deva[मनुष्य] | human   | @deva[मनुष्यत्वम्] | @deva[मनुष्यता] | humanity         |
-| @deva[देव]    | god     | @deva[देवत्वम्]    | @deva[देवता]    | divinity         |
+| @deva[देव]    | god     | @deva[देवत्वम्]    | @deva[देवता] (more often "a deity", @ref[5.4.27])    | divinity         |
 | @deva[एक]     | one     | @deva[एकत्वम्]     | @deva[एकता]     | oneness, unity   |
 | @deva[बहु]    | many    | @deva[बहुत्वम्]    | @deva[बहुता]    | plurality        |
 | @deva[सत्य]   | true    | @deva[सत्यत्वम्]   | @deva[सत्यता]   | truth            |

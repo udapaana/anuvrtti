@@ -53,9 +53,9 @@ In the @deva[परस्मैपद] the ending takes the augment @deva[या
 | Function         | Sanskrit    | Meaning          | Example                                      |
 | ---------------- | ----------- | ---------------- | -------------------------------------------- |
 | @deva[विधि]      | command     | "should do"      | @deva[कटं कुर्यात्] "he should make the mat" |
-| @deva[निमन्त्रण] | invitation  | "please do"      | @deva[इह भवान् भुञ्जीत] "you may dine here"  |
+| @deva[निमन्त्रण] | invitation  | "please do"      | @deva[इह भवान् भुञ्जीत] "please dine here"  |
 | @deva[आमन्त्रण]  | permission  | "you may"        | @deva[गच्छेत्] "he may go"                   |
-| @deva[अधीष्ट]    | polite wish | "kindly do"      | @deva[पठेत्] "he should study"               |
+| @deva[अधीष्ट]    | respectful request | "kindly do"      | @deva[माणवकं भवानुपनयेत] "kindly initiate the boy" |
 | @deva[सम्प्रश्न] | question    | "should one...?" | @deva[किं कुर्यात्] "what should he do?"     |
 | @deva[प्रार्थना] | request | "I ask to..." | @deva[भवति मे प्रार्थना व्याकरणमधीयीय] "it is my request that I may study grammar" |
 
@@ -135,7 +135,7 @@ Short @deva[अ] replaces @deva[इ] of @deva[आत्मनेपद] 1st sing
 
 **Key Terms:** @deva[लिङ्], @deva[सलोप], @deva[अनन्त्य]
 
-In @deva[सार्वधातुक] @deva[लिङ्] (@deva[विधिलिङ्]), non-final @deva[स्] (from @deva[यासुट्]) is elided.
+In @deva[सार्वधातुक] @deva[लिङ्] (@deva[विधिलिङ्]), non-final @deva[स्] (from @deva[यासुट्], @deva[सीयुट्] or @deva[सुट्]) is elided.
 
 @deva[यासुट्] = @deva[यास्]. The @deva[स्] is non-final, so it drops:
 

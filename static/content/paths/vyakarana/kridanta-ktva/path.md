@@ -110,11 +110,11 @@ In the form without @deva[इट्] the vowel before the nasal becomes long, by
 
 ## concept - With Prefixes: ल्यप् Replaces क्त्वा
 
-When the root has a prefix (@deva[उपसर्ग]), @deva[क्त्वा] is replaced by @deva[ल्यप्] (= @deva[य]):
+When the root is compounded with a prefix (@deva[उपसर्ग]) or another indeclinable, but not with @deva[नञ्], @deva[क्त्वा] is replaced by @deva[ल्यप्] (= @deva[य]), by @ref[7.1.37]:
 
 | Without prefix                 | With prefix                                                     |
 | ------------------------------ | --------------------------------------------------------------- |
-| @deva[कृत्वा] "having done"    | @deva[प्रकृत्य] "having done forth"                             |
+| @deva[कृत्वा] "having done"    | @deva[प्रकृत्य] "having begun"                             |
 | @deva[गत्वा] "having gone"     | @deva[प्रगत्य] / @deva[आगत्य] "having gone forth / having come" |
 | @deva[भुक्त्वा] "having eaten" | @deva[उपभुज्य] "having enjoyed"                                 |
 | @deva[दृष्ट्वा] "having seen" | @deva[सन्दृश्य] "having seen" |

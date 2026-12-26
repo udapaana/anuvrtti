@@ -6,7 +6,7 @@ titleSanskrit = "इकारोकारान्तम्"
 label = "इकारोकारान्तम्"
 track = "grammar"
 category = "subanta"
-description = "Decline @deva[इ]/[@deva[उ]-stems (@deva[अग्नि], @deva[गुरु]). Important patterns with @term[guṇa] and @term[yaṇ] changes."
+description = "Decline @deva[इ]/@deva[उ]-stems (@deva[अग्नि], @deva[गुरु]). Important patterns with @term[guṇa] and @term[yaṇ] changes."
 difficulty = "intermediate"
 estimatedTime = "3 hours"
 prerequisites = ["subanta-pratipadika"]
@@ -50,9 +50,9 @@ The two run side by side: @deva[अग्नये] and @deva[गुरवे] (
 
 **Key Terms:** @deva[घि], @deva[गुण]
 
-For the @deva[इ] and @deva[उ] of stems called @deva[घि], @deva[गुण] substitutes before @deva[ङित्] (Dative, Ablative, Genitive singular) and related endings.
+For the @deva[इ] and @deva[उ] of stems called @deva[घि], @deva[गुण] is substituted before the @deva[ङित्] endings of the dative, ablative and genitive singular.
 
-@deva[घि] stems are short @deva[इ]- and @deva[उ]-stems (not @deva[ई] or @deva[ऊ]):
+@deva[घि] stems are short @deva[इ]- and @deva[उ]-stems (not @deva[ई] or @deva[ऊ]), except @deva[सखि], and @deva[पति] when it stands alone:
 
 | Stem         | Case      | @deva[गुण]          | Form          |
 | ------------ | --------- | ------------------- | ------------- |
