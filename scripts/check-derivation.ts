@@ -59,6 +59,16 @@ import * as path from 'path';
  */
 const BASELINE = 0;
 
+/** The stems Monier-Williams lists as adjectives, whether or not also as nouns. */
+const MW_ADJ = new Set(
+  fs
+    .readFileSync(path.join(process.cwd(), 'data/mw-linga.tsv'), 'utf8')
+    .split('\n')
+    .map((l) => l.split('\t'))
+    .filter((c) => (c[2] ?? '').split(',').includes('adj'))
+    .map((c) => c[0])
+);
+
 const R = JSON.parse(fs.readFileSync('static/data/readings.json', 'utf-8'));
 /*
   usage.json's `cells`, not quiz-cells.json.
@@ -91,7 +101,7 @@ const CELLS: Record<string, string> = U.cells ?? {};
   A collision between two lemmas sharing a form only ever lengthens that list,
   which makes the check quieter rather than wronger.
 */
-const RAW: Record<string, { vibhaktis?: string[]; anyVibhaktis?: string[]; cells?: [string, string][] }> =
+const RAW: Record<string, { linga?: string | null; vibhaktis?: string[]; anyVibhaktis?: string[]; cells?: [string, string][] }> =
   fs.existsSync('static/data/quiz-cells.json')
     ? JSON.parse(fs.readFileSync('static/data/quiz-cells.json', 'utf-8'))
     : {};
@@ -143,7 +153,17 @@ for (const r of R.sequence ?? []) {
       if (VIB.includes(row)) {
         const raw = RAW[form];
         const said = [...terms].find((t) => VIB.includes(t));
-        if (said) {
+        /*
+          A stem that is also an adjective (Monier-Williams) may stand in a
+          gender its table is not in: the name ध्रुवः settled ध्रुव masculine,
+          and the neuter ध्रुवम्, "firm", said of स्थानम्, could only be
+          द्वितीया there. Its case, like its number below, cannot be judged
+          from that table. A noun's still is.
+        */
+        const saidGender = [...terms].find((t) => /लिङ्ग$/.test(t));
+        const adjectiveElsewhere =
+          MW_ADJ.has(lemma) && !!saidGender && !!raw?.linga && saidGender !== raw.linga;
+        if (said && !adjectiveElsewhere) {
           checked++;
           // a variable-gender stem may be in any gender here (see build-quiz)
           const possible = (raw?.anyVibhaktis ?? raw?.vibhaktis)?.includes(said) ?? false;
