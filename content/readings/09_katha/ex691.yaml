@@ -1,8 +1,8 @@
 - id: ex691
   kind: graded
   segment: 300
-  sentence: "मार्गे ध्रुवः अचिन्तयत् — मया यत् प्रार्थितम्, तत् व्यर्थम् प्रार्थितम्। यस्य आयुः गतम्, तस्य चिकित्सा व्यर्था। तथा मम याचनम् अपि। हरिः जगदात्मा दुष्प्रसादनः च। तपसा तम् प्रसाद्य अहम् किम् अयाचे? सः भवम् छिनत्ति, अतः सः भवच्छिद् उच्यते। अहम् तु भवच्छिदम् भवम् एव अयाचे इति।"
-  translation: "Dhruva thought on the road, \"What I asked for, I asked for in vain. When a man's life is gone, medicine is in vain for him. So too was my asking. Hari is the self of the world, and he is hard to please. By austerity I pleased him, and then what did I ask for? He cuts off becoming, and so he is called the cutter of becoming. And of the cutter of becoming I asked for becoming.\""
+  sentence: "मार्गे ध्रुवः अचिन्तयत् — मया यत् प्रार्थितम्, तत् व्यर्थम्। यस्य आयुः गतम्, तस्य चिकित्सा व्यर्था। तथा मया प्रार्थितम् अपि व्यर्थम्। हरिः जगदात्मा दुष्प्रसादनः च। तपसा तम् प्रसाद्य अहम् किम् अयाचे? सः भवम् छिनत्ति, अतः सः भवच्छिद् उच्यते। अहम् तु भवच्छिदम् भवम् एव अयाचे इति।"
+  translation: "Dhruva thought on the road, \"What I asked for is in vain. When a man's life is gone, medicine is in vain for him. So too what I asked for is in vain. Hari is the self of the world, and he is hard to please. By austerity I pleased him, and then what did I ask for? He cuts off becoming, and so he is called the cutter of becoming. And of the cutter of becoming I asked for becoming.\""
   teaches: "medicine for a dead man: व्यर्थम्, \"in vain\""
   words:
   - form: मार्गे
@@ -101,36 +101,17 @@
     - term: नपुंसकलिङ्ग
       en: "neuter"
   - form: व्यर्थम्
-    lemma: व्यर्थम्
+    lemma: व्यर्थ
     gloss: "in vain"
     notes:
-    - term: अव्यय
-      en: "\"in vain\""
-    - term: क्रियाविशेषण
-      en: "it tells how the thing was done"
-  - form: प्रार्थितम्
-    lemma: अर्थ्
-    gloss: "asked for"
-    notes:
-    - term: कृदन्त
-      en: "made from a root"
-    - term: प्र
-      en: "the preverb प्र, \"forth\""
-    - term: क्त
-      en: "past"
-    - term: कर्मणि
-      en: "it describes the one it is done to"
     - term: कर्मन्
-      en: "the object"
+      en: "it says what the object is"
     - term: प्रथमा
       en: "nominative"
     - term: एकवचन
       en: "singular"
     - term: नपुंसकलिङ्ग
       en: "neuter"
-    rel:
-    - kind: विशेषण
-      to: 6
   - form: यस्य
     lemma: यद्
     gloss: "whose"
@@ -175,7 +156,7 @@
       en: "neuter"
     rel:
     - kind: विशेषण
-      to: 10
+      to: 9
   - form: तस्य
     lemma: तद्
     gloss: "his"
@@ -220,24 +201,32 @@
     notes:
     - term: अव्यय
       en: "\"in that way\""
-  - form: मम
+  - form: मया
     lemma: अस्मद्
-    gloss: "my"
+    gloss: "by me"
     notes:
     - term: सर्वनाम
       en: "pronoun"
-    - term: सम्बन्ध
-      en: "belongs to the noun after it"
-    - term: षष्ठी
-      en: "genitive"
-    - term: एकवचन
-      en: "singular"
-  - form: याचनम्
-    lemma: याचन
-    gloss: "asking"
-    notes:
     - term: कर्तृ
       en: "the doer"
+    - term: तृतीया
+      en: "instrumental"
+    - term: एकवचन
+      en: "singular"
+  - form: प्रार्थितम्
+    lemma: अर्थ्
+    gloss: "what was asked for"
+    notes:
+    - term: कृदन्त
+      en: "made from a root"
+    - term: प्र
+      en: "the preverb प्र, \"forth\""
+    - term: क्त
+      en: "past"
+    - term: कर्मणि
+      en: "it describes the one it is done to"
+    - term: कर्मन्
+      en: "the object"
     - term: प्रथमा
       en: "nominative"
     - term: एकवचन
@@ -250,6 +239,18 @@
     notes:
     - term: अव्यय
       en: "\"also\""
+  - form: व्यर्थम्
+    lemma: व्यर्थ
+    gloss: "in vain"
+    notes:
+    - term: कर्मन्
+      en: "it says what the object is"
+    - term: प्रथमा
+      en: "nominative"
+    - term: एकवचन
+      en: "singular"
+    - term: नपुंसकलिङ्ग
+      en: "neuter"
   - form: हरिः
     lemma: हरि
     gloss: "Hari"
