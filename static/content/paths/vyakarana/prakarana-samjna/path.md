@@ -126,7 +126,7 @@ An anunāsika sound is spoken through the mouth and the nose together. It may be
 
 **Key Terms:** tulya, āsya, prayatna, savarṇa
 
-@deva[तुल्यास्यप्रयत्नम् सवर्णम्] — Sounds with the same place of articulation (@term[āsyaprayatna]) are @term[savarṇa].
+@deva[तुल्यास्यप्रयत्नम् सवर्णम्] — Sounds made in the same place in the mouth and with the same effort are @term[savarṇa].
 
 @sutra[1.1.9]
 
@@ -186,7 +186,7 @@ The next definitions are of groups of roots, affixes and words.
 
 **Key Terms:** ghu
 
-@deva[दाधा घु अदाप्] — The roots @deva[दा] and @deva[धा] (except @deva[दाप्]) are called @term[ghu].
+@deva[दाधा घु अदाप्] — The roots of the form @deva[दा] and @deva[धा], except @deva[दाप्] and @deva[दैप्], are called ghu.
 
 @sutra[1.1.20]
 
@@ -196,9 +196,9 @@ Rules that apply to @deva[दा] and @deva[धा] alike use this name, for exa
 
 ## 1.1.22 - @deva[तरप्तमपौ घः]
 
-**Key Terms:** gh, tarap, tamap
+**Key Terms:** gha, tarap, tamap
 
-@deva[तरप् तमप् घः] — The suffixes @deva[तरप्] and @deva[तमप्] are called @term[gh].
+@deva[तरप् तमप् घः] — The suffixes @deva[तरप्] and @deva[तमप्] are called gha.
 
 @sutra[1.1.22]
 
@@ -210,15 +210,15 @@ The comparative and superlative affixes, @deva[तर] and @deva[तम], are ca
 
 **Key Terms:** saṅkhyā
 
-@deva[बहुगणवतुडति संख्या] — @deva[बहु], words with @deva[गण], words with @deva[वतुप्], and @deva[डति] words are called @term[saṅkhyā].
+@deva[बहुगणवतुडति संख्या] — The words @deva[बहु] and @deva[गण], and words ending in the affixes @deva[वतुप्] and @deva[डति], are called saṅkhyā.
 
 @sutra[1.1.23]
 
-@term[saṅkhyā] (numerals and quantity words) includes:
-- @deva[बहु] ("many")
-- Words like @deva[पञ्चगण] ("fivefold")
-- Words with the @deva[वतुप्] suffix
-- Certain pronoun forms
+Besides the ordinary numerals, saṅkhyā includes:
+- @deva[बहु] "many"
+- @deva[गण], when it means a number, as in @deva[गणकृत्वः] "many times"
+- words in @deva[वतुप्], such as @deva[तावत्] "so many"
+- words in @deva[डति], such as @deva[कति] "how many"
 
 ---
 
@@ -249,7 +249,7 @@ Other rules then refer to both by the one name.
 The @term[sarvanāman] class includes pronouns and pronominal adjectives:
 - @deva[सर्व] ("all"), @deva[विश्व] ("every"), @deva[उभ] ("both")
 - @deva[तद्], @deva[एतद्], @deva[इदम्], @deva[अदस्] (demonstratives)
-- @deva[यद्], @deva[किम्] (interrogative/relative)
+- @deva[यद्] (relative), @deva[किम्] (interrogative)
 
 These words have some endings of their own: @deva[सर्वस्मै] "for all", where @deva[देव] has @deva[देवाय] (@ref[7.1.14]).
 
@@ -265,11 +265,11 @@ Rules 1.1.37–41 define indeclinables.
 
 **Key Terms:** avyaya, nipāta, svara
 
-@deva[स्वरादिनिपातम् अव्ययम्] — @deva[स्वर्] and following items in the @term[nipāta] list are @term[avyaya].
+@deva[स्वरादिनिपातम् अव्ययम्] — The words of the list that begins with @deva[स्वर्], and the nipāta, are avyaya.
 
 @sutra[1.1.37]
 
-@term[avyaya] ("indeclinable") words don't take case endings:
+avyaya ("indeclinable") words do not change for case. Their case endings are dropped (@ref[2.4.82]):
 - @deva[स्वर्] ("heaven")
 - Particles like @deva[च], @deva[वा], @deva[ह]
 - Adverbs and conjunctions
@@ -310,11 +310,11 @@ The next terms name operations.
 
 **Key Terms:** vibhāṣā
 
-@deva[न वा इति विभाषा] — [When a rule uses] @deva[न] ("not") or @deva[वा] ("or"), it indicates @term[vibhāṣā].
+@deva[न वा इति विभाषा] — The senses "not" (@deva[न]) and "or" (@deva[वा]) together are called vibhāṣā.
 
 @sutra[1.1.44]
 
-vibhāṣā means that a rule is optional. Where a rule has @deva[वा], both forms are correct, the changed and the unchanged.
+Where a rule has the word @deva[विभाषा], the operation is optional, and both forms are correct. By @ref[6.1.30], @deva[विभाषा श्वेः], the perfect of @deva[श्वि] is @deva[शुशाव] or @deva[शिश्वाय].
 
 ---
 

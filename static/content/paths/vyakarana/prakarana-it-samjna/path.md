@@ -120,7 +120,9 @@ The marker @deva[ष्] says how the feminine is made. By @ref[4.1.41] it is in
 This is why @deva[ण्वुल्] has no @deva[ण्] when it is pronounced. (Its @deva[वु] is replaced by @deva[अक], as in @deva[कारक].) Two of these markers cause @deva[वृद्धि]:
 
 - @deva[णित्], marked with @deva[ण्]: @deva[ण्वुल्] after @deva[कृ] gives @deva[कारक], by @ref[7.2.115]
-- @deva[ञित्], marked with @deva[ञ्]: @deva[घञ्] after @deva[पच्] gives @deva[पाक], by @ref[7.2.116]
+- @deva[ञित्], marked with @deva[ञ्]: @deva[ञ्य] after @deva[शण्डिक] gives @deva[शाण्डिक्य], by @ref[7.2.117]
+
+A final @deva[ञ्], as in @deva[घञ्], is a marker by @ref[1.3.3], and has the same effect: @deva[पच्] gives @deva[पाक], by @ref[7.2.116].
 
 ---
 
@@ -188,7 +190,7 @@ Some of the markers, and what each does:
 
 | Marker | Effect |
 |-------------|----------|
-| @deva[क्], @deva[ङ्] (@deva[कित्], @deva[ङित्]) | No @deva[गुण] or @deva[वृद्धि] (@ref[1.1.5]) |
+| @deva[क्], @deva[ङ्] (@deva[कित्], @deva[ङित्]) | No @deva[गुण] or @deva[वृद्धि] of इ, उ, ऋ, ऌ (@ref[1.1.5]). But a @deva[तद्धित] with @deva[क्] causes @deva[वृद्धि] of the first vowel (@ref[7.2.118]) |
 | @deva[ञ्], @deva[ण्] (@deva[ञित्], @deva[णित्]) | @deva[वृद्धि] (@ref[7.2.115], @ref[7.2.116]) |
 | @deva[ञ्] on a root | @deva[आत्मनेपद] when the result is for the agent (@ref[1.3.72]) |
 | @deva[श्] (@deva[शित्]) | The affix is @deva[सार्वधातुक] (@ref[3.4.113]) |

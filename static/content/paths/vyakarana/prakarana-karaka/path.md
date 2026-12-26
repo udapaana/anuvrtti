@@ -119,7 +119,7 @@ The cow wishes to reach the village, and is kept from it.
 
 **Key Terms:** jan, kartṛ, prakṛti, apādāna
 
-@deva[जनिकर्तुः प्रकृतिः] — The material cause (@deva[प्रकृति]) of what is born is @term[apādāna].
+@deva[जनिकर्तुः प्रकृतिः] — The cause (@deva[प्रकृति]) of what is born is @term[apādāna].
 
 @sutra[1.4.30]
 
@@ -170,14 +170,14 @@ The experiencer of pleasure is @term[sampradāna].
 
 **Key Terms:** ślāgh, hnuṅ, sthā, śap, sampradāna
 
-@deva[श्लाघह्नुङ्स्थाशपां ज्ञीप्स्यमानः] — For "boast/conceal/promise/curse," the one intended to know is @term[sampradāna].
+@deva[श्लाघह्नुङ्स्थाशपां ज्ञीप्स्यमानः] — With @deva[श्लाघ्] "praise", @deva[ह्नु] "hide", @deva[स्था] "stand, so as to show one's mind" and @deva[शप्] "swear", the one whom the agent wishes to know of it is sampradāna.
 
 @sutra[1.4.34]
 
-- @deva[तस्मै श्लाघते] "boasts TO him"
-- @deva[तस्मै शपते] "curses/swears TO him"
+- @deva[तस्मै श्लाघते] "praises him, and wishes him to know it"
+- @deva[तस्मै शपते] "swears to him"
 
-The one to whom something is said is sampradāna.
+The one whom the agent wishes to know of the act is sampradāna.
 
 ---
 
@@ -223,13 +223,13 @@ The axe and the eyes are here the chief means.
 
 **Key Terms:** div, karaṇa, karman
 
-@deva[दिवः कर्म च] — For @deva[दिव्] "play," [the stake] is also @term[karman].
+@deva[दिवः कर्म च] — With @deva[दिव्] "play", the chief means is called karman as well as karaṇa.
 
 @sutra[1.4.43]
 
-@deva[अक्षैर् दीव्यति] "plays WITH dice"
+@deva[अक्षैर् दीव्यति] or @deva[अक्षान् दीव्यति] "plays with dice"
 
-Dice can be @term[karaṇa] (instrumental) OR @term[karman] (accusative) — both are valid.
+The dice are the chief means. As karaṇa they are in the third case, and as karman in the second.
 
 ---
 
@@ -303,7 +303,7 @@ This catches secondary objects in double-accusative constructions:
 
 @deva[गां दोग्धि पयः] "milks the cow [of] milk"
 
-Both "cow" and "milk" are @term[karman] — the milk is @term[akathita] (not expressed by any other role).
+Both are karman. The milk is what the agent most desires, and is karman by @ref[1.4.49]. The cow is akathita, not named as any other kāraka, and is karman by this rule.
 
 ---
 
@@ -311,7 +311,7 @@ Both "cow" and "milk" are @term[karman] — the milk is @term[akathita] (not exp
 
 **Key Terms:** ṇi, kartṛ, karman
 
-@deva[गतिबुद्धिप्रत्यवसानार्थशब्दकर्माकर्मकाणाम् अणि कर्ता सः णौ] — For verbs of motion/cognition/eating/speaking/intransitives, the non-causative agent becomes @term[karman] in the causative.
+@deva[गतिबुद्धिप्रत्यवसानार्थशब्दकर्माकर्मकाणाम् अणि कर्ता सः णौ] — For verbs of motion, knowing and eating, verbs whose object is speech, and verbs without an object, the agent of the simple verb becomes karman in the causative.
 
 @sutra[1.4.52]
 
@@ -319,7 +319,7 @@ With a causative of certain verbs, the original agent becomes the object:
 
 @deva[देवदत्तः गच्छति] → @deva[देवदत्तं गमयति] "makes Devadatta go"
 
-The rule names the verbs: those of motion, knowing and eating, those whose object is speech, and those without an object. There Devadatta, the agent of the simple verb, is karman.
+So Devadatta, the agent of "goes", is karman of "makes go".
 
 ---
 
@@ -360,7 +360,7 @@ In a causative there are two agents:
 
 @deva[यज्ञदत्तः देवदत्तेन ओदनं पाचयति] "Yajñadatta has Devadatta cook rice"
 
-Yajñadatta is hetu, the one who prompts. Devadatta still does the cooking, but is not independent. For @deva[पच्] is not among the verbs named in @ref[1.4.52], and with it the one prompted is ordinarily in the third case: @deva[देवदत्तेन पाचयति].
+Yajñadatta is hetu, the one who prompts. Devadatta is still independent in the cooking, and so is still kartṛ by @ref[1.4.54]. @deva[पच्] is not among the verbs named in @ref[1.4.52], and so he does not become karman. He is an agent whom the verb does not express, and is in the third case by @ref[2.3.18].
 
 ---
 

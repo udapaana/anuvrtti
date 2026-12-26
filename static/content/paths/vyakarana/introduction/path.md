@@ -83,8 +83,8 @@ This is the middle grade. When a rule prescribes @deva[गुण], one of these 
 
 | Root               | Form                   | What happened  |
 | ------------------ | ---------------------- | -------------- |
-| @deva[ऋ] "to go"   | @deva[अर्ति] "he goes" | ऋ → अर् (guṇa) |
-| @deva[इ] "to go"   | @deva[एति] "he comes"  | इ → ए (guṇa)   |
+| @deva[भृ] "to bear" | @deva[भरति] "he bears" | ऋ → अर् (guṇa) |
+| @deva[इ] "to go"   | @deva[एति] "he goes"  | इ → ए (guṇa)   |
 | @deva[उख्] "to go" | @deva[ओखति] "he goes"  | उ → ओ (guṇa)   |
 
 The @deva[गुण] of @deva[ऋ] is @deva[अ] followed by @deva[र्], by @ref[1.1.51].
@@ -154,7 +154,7 @@ The abbreviation stands for all the sounds from the first to the marker. The mar
 
 **Key Terms:** pratyAhAra, Adir, antyena, it
 
-@deva[आदिरन्त्येन सहेता] — A beginning sound, combined with a final @deva[इत्] (marker), denotes all sounds between them.
+@deva[आदिरन्त्येन सहेता] — A beginning sound, combined with a final @deva[इत्] (marker), denotes itself and all the sounds between them.
 
 **Examples:**
 
@@ -164,7 +164,7 @@ The abbreviation stands for all the sounds from the first to the marker. The mar
 | @deva[हल्] | @deva[ह] | @deva[ल्]  | All consonants                     |
 | @deva[इक्] | @deva[इ] | @deva[क्]  | इ उ ऋ ऌ (the "replaceable" vowels) |
 | @deva[यण्] | @deva[य] | @deva[ण्]  | The semivowels: य व र ल            |
-| @deva[अण्] | @deva[अ] | @deva[ण्]  | अ इ उ (short simple vowels)        |
+| @deva[अण्] | @deva[अ] | @deva[ण्]  | अ इ उ (as far as the ण् of the first sūtra) |
 
 So @deva[इक्] in @ref[1.1.3] runs from @deva[इ] in the first sūtra to the marker @deva[क्] in the second: @deva[इ], @deva[उ], @deva[ऋ], @deva[ऌ].
 

@@ -174,7 +174,7 @@ But @deva[तिष्ठति] (without these preverbs) is @term[parasmaipada]
 
 **Key Terms:** sam, gam, ṛcch, pracch, svṛ, ṛ, śru, vid
 
-@deva[समः गम् ऋच्छि प्रच्छि स्वरति अर्ति श्रु विदिभ्यः] — After @deva[सम्], these roots take [ātmanepada].
+@deva[समः गम् ऋच्छि प्रच्छि स्वरति अर्ति श्रु विदिभ्यः] — After @deva[सम्], these roots take [ātmanepada] when they have no object.
 
 @sutra[1.3.29]
 
@@ -196,13 +196,13 @@ Some rules prescribe ātmanepada only in certain meanings.
 
 **Key Terms:** kṛ, gandhana, sevana
 
-@deva[गन्धनावक्षेपणसेवनसाहसिक्यप्रतियत्नप्रकथनोपयोगेषु कृञः] — @deva[कृ] takes [ātmanepada] in meanings of smearing, throwing away, serving, boldness, effort, narrating, and using.
+@deva[गन्धनावक्षेपणसेवनसाहसिक्यप्रतियत्नप्रकथनोपयोगेषु कृञः] — @deva[कृ] takes [ātmanepada] in the senses of informing against someone, threatening, serving, acting rashly, giving a thing a new quality, reciting, and spending on a good purpose.
 
 @sutra[1.3.32]
 
 @deva[कृ] "do, make" takes ātmanepada in these senses:
 - @deva[गन्धनम्] — informing against another, so as to harm: @deva[उत्कुरुते] "informs against"
-- @deva[अवक्षेपणम्] — overpowering: @deva[श्येनो वर्तिकाम् उदाकुरुते] "the hawk overpowers the quail"
+- @deva[अवक्षेपणम्] — threatening: @deva[श्येनो वर्तिकाम् उदाकुरुते] "the hawk threatens the quail"
 - @deva[सेवनम्] — serving: @deva[गणकान् उपकुरुते] "serves the astrologers"
 - @deva[प्रकथनम्] — reciting: @deva[गाथाः प्रकुरुते] "recites verses"
 - @deva[उपयोगः] — spending on a good purpose: @deva[शतं प्रकुरुते] "spends a hundred"
@@ -250,7 +250,7 @@ In its ordinary sense, when the result is for another, it is @deva[करोत�
 - @deva[सुस्मूर्षते] "wishes to remember" (desid. of @deva[स्मृ])
 - @deva[दिदृक्षते] "wishes to see" (desid. of @deva[दृश्])
 
-The desideratives of these roots take only ātmanepada.
+The desideratives of these roots take ātmanepada whether or not the result is for the agent. There are exceptions: @deva[ज्ञा] after @deva[अनु], as in @deva[पुत्रम् अनुजिज्ञासति] (@ref[1.3.58]), and @deva[श्रु] after @deva[प्रति] and @deva[आ] (@ref[1.3.59]).
 
 ---
 
@@ -325,7 +325,7 @@ The rules from 1.3.12 to 1.3.93 have this order:
 | 2 | Root marking | 1.3.12: @term[anudātta]/@term[ṅit] roots |
 | 3 | Preverb+Root | 1.3.17–42: specific compounds |
 | 4 | Meaning-specific | 1.3.32, 1.3.44: same root, different voice by meaning |
-| 5 | Derived roots | @ref[1.3.57]: the desiderative takes ātmanepada. @ref[1.3.86]: some causatives take parasmaipada |
+| 5 | Derived roots | @ref[1.3.57]: the desideratives of four roots take ātmanepada. Others follow the simple root (@ref[1.3.62]). @ref[1.3.86]: some causatives take parasmaipada |
 | 6 | Semantic principle | 1.3.72: benefit to agent |
 | 7 | Default | 1.3.78: @term[parasmaipada] |
 
@@ -349,7 +349,7 @@ The rules give three classes of roots:
 
 ---
 
-## concept - Four Derivations
+## concept - Three Derivations
 
 The choice of endings in each:
 

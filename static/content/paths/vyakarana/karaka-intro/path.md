@@ -44,7 +44,7 @@ The six are these. Each is treated below.
 | @deva[अपादान]    | Source     | Fixed point of departure | 5th                     | @deva[वृक्षात् पतति]  |
 | @deva[अधिकरण]    | Locus      | Container of the action  | 7th                     | @deva[कटे आस्ते]      |
 
-There are seven cases and only six kārakas. The sixth case (@deva[षष्ठी], genitive) does not express a kāraka. It expresses relations such as possession, which are not part of the action (2.3.50).
+There are seven cases and only six kārakas. The sixth case (@deva[षष्ठी], genitive) has no kāraka of its own. By @ref[2.3.50] it expresses the remaining relations, such as possession, which are not part of the action. With a @deva[कृत्] affix it may also express the agent or the object (@ref[2.3.65]).
 
 ---
 
@@ -92,9 +92,9 @@ The object is what the action aims at — the thing most affected or most desire
 - @deva[ग्रामं गच्छति] "he goes to the village" — the village is the goal
 - @deva[कटं करोति] "he makes a mat" — the mat is what comes into being
 
-Several things may be affected by one action. The @deva[कर्म] is the one **most** desired:
+Several things may take part in one action. The @deva[कर्म] is the one **most** desired:
 
-- @deva[देवदत्तं शतं दण्डयति] "he fines Devadatta a hundred" — Devadatta is the primary object (most directly affected)
+- @deva[पयसा ओदनं भुङ्क्ते] "he eats rice with milk" — the rice is what he most wants to eat, and so it is @deva[कर्म]. The milk is not.
 
 ---
 
@@ -106,7 +106,7 @@ Several things may be affected by one action. The @deva[कर्म] is the one
 
 @sutra[1.4.42]
 
-The instrument is the chief tool or means — the thing without which the action couldn't happen:
+The instrument is the chief means, the thing that the speaker regards as helping the action most:
 
 - @deva[दात्रेण लुनाति] "he cuts with a sickle" — the sickle is the chief means
 - @deva[परशुना छिनत्ति] "he chops with an axe" — the axe is the means
@@ -147,10 +147,10 @@ The source is the fixed reference point that something moves away from:
 - @deva[वृक्षात् पत्रं पतति] "a leaf falls from the tree" — the tree is fixed
 - @deva[पर्वतादवरोहति] "he descends from the mountain" — the mountain stays
 
-@deva[ध्रुव] means "fixed". The thing left is regarded as fixed, and the other as moving from it. The rule is used of things that do not move in space as well:
+@deva[ध्रुव] means "fixed". The thing left is regarded as fixed, and the other as moving from it. Other rules give the name @deva[अपादान] where nothing moves in space:
 
-- @deva[आचार्यात् अधीते] "he studies from the teacher" — knowledge departs from the teacher
-- @deva[चोरात् बिभेति] "he fears the thief" — fear originates from the thief (@ref[1.4.25])
+- @deva[आचार्यात् अधीते] "he studies with the teacher" — the teacher from whom one learns in regular study is @deva[अपादान] (@ref[1.4.29])
+- @deva[चोरात् बिभेति] "he fears the thief" — the cause of fear is @deva[अपादान] (@ref[1.4.25])
 
 ---
 
@@ -169,11 +169,11 @@ The locus is where or when the action happens — the spatial, temporal, or abst
 - @deva[मासे गच्छति] "he goes in a month" — temporal locus
 - @deva[मोक्षे इच्छा] "desire for liberation" — abstract locus
 
-Three sub-types of @deva[अधिकरण]:
+Grammarians divide @deva[अधिकरण] into three kinds:
 
-1. @deva[औपश्लेषिक] — contact ("on the mat")
-2. @deva[वैषयिक] — containing ("in the pot")
-3. @deva[अभिव्यापक] — pervading ("in every direction")
+1. @deva[औपश्लेषिक] — contact: @deva[कटे आस्ते] "he sits on the mat", @deva[स्थाल्यां पचति] "he cooks in the pot"
+2. @deva[वैषयिक] — the sphere of concern: @deva[मोक्षे इच्छा] "desire for liberation"
+3. @deva[अभिव्यापक] — pervading: @deva[तिलेषु तैलम्] "oil in sesame seeds"
 
 ---
 
@@ -291,10 +291,10 @@ The six and their cases:
 | @deva[कर्ता]     | @ref[1.4.54]    | —            | 1st  | Active voice               |
 | @deva[कर्ता]     | @ref[1.4.54]    | @ref[2.3.18] | 3rd  | Passive voice              |
 | @deva[कर्म]      | @ref[1.4.49]    | @ref[2.3.2]  | 2nd  | When not expressed by verb |
-| @deva[करण]       | @ref[1.4.42]    | @ref[2.3.18] | 3rd  | Always                     |
-| @deva[सम्प्रदान] | @ref[1.4.32]    | @ref[2.3.13] | 4th  | Always                     |
-| @deva[अपादान]    | @ref[1.4.24]    | @ref[2.3.28] | 5th  | Always                     |
-| @deva[अधिकरण]    | @ref[1.4.45]    | @ref[2.3.36] | 7th  | Always                     |
+| @deva[करण]       | @ref[1.4.42]    | @ref[2.3.18] | 3rd  | When not already expressed                      |
+| @deva[सम्प्रदान] | @ref[1.4.32]    | @ref[2.3.13] | 4th  | When not already expressed                      |
+| @deva[अपादान]    | @ref[1.4.24]    | @ref[2.3.28] | 5th  | When not already expressed                      |
+| @deva[अधिकरण]    | @ref[1.4.45]    | @ref[2.3.36] | 7th  | When not already expressed                      |
 | — (relation)     | —               | @ref[2.3.50] | 6th  | Not a kāraka               |
 
 The 1st case (@deva[प्रथमा]) has no specific kāraka assignment — it's the default when no other case applies (@ref[2.3.46]).
