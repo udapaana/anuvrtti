@@ -283,6 +283,18 @@ const PURUSHA_SET = new Set(['प्रथमपुरुष', 'मध्यम�
  */
 const PADA_SET = new Set(['परस्मैपद', 'आत्मनेपद']);
 const GANA_SET = new Set(['भ्वादि', 'अदादि', 'जुहोत्यादि', 'दिवादि', 'स्वादि', 'तुदादि', 'रुधादि', 'तनादि', 'क्र्यादि', 'चुरादि']);
+/*
+  Several roots can share a spelling, and the form says which is meant. The
+  dhātu table, keyed by the spelling alone, can hold only one of them.
+*/
+const GANA_BY_FORM: [root: string, form: RegExp, gana: string[]][] = [
+  ['दा', /यच्छ/, ['भ्वादि', 'शप्']],          // दाण्, 7.3.78; डुदाञ् gives ददाति
+  ['इष्', /प्रेष/, ['दिवादि', 'श्यन्']],         // इष गतौ, "send"; इषु इच्छायाम् gives इच्छति
+  ['विद्', /विद्य(ते|न्ते|ेत)/, ['दिवादि', 'श्यन्']], // विद सत्तायाम्, "there is"; विद ज्ञाने gives वेत्ति
+  ['युज्', /यु(क्त|ज्य|ञ्ज|ङ्क्)|योक्/, ['रुधादि', 'श्नम्']], // युजिर् योगे
+  ['मुच्', /./, ['तुदादि', 'श']],             // मुचॢ मोक्षणे: मुञ्चति
+  ['त्रै', /त्राहि/, ['भ्वादि']]                 // an irregular form, without the शप् of त्रायते
+];
 const LINGA_SET = new Set(['पुंलिङ्ग', 'स्त्रीलिङ्ग', 'नपुंसकलिङ्ग']);
 
 /*
@@ -352,7 +364,9 @@ function derivedFeaturesRaw(word: any, governed: Set<number> = new Set(), wi = -
   // गण and विकरण are fixed properties of the root, keyed on the lemma. A verb
   // whose root is in the dhātu table gets both without the author writing them;
   // अदादि/जुहोत्यादि have a गण but no शप्-like विकरण, so the tuple may be length 1.
-  const gana = GANAS[deaccent(word.lemma)];
+  const formKey = deaccent(String(word.form ?? ''));
+  const rootKey = deaccent(word.lemma);
+  const gana = GANA_BY_FORM.find(([root, form]) => root === rootKey && form.test(formKey))?.[2] ?? GANAS[rootKey];
   /*
     A causative, desiderative or passive is not conjugated in its root's class:
     every णिच् stem takes शप् (धारयति, whatever धृ's own गण), सन् stems likewise,
@@ -571,7 +585,8 @@ function derivedFeaturesRaw(word: any, governed: Set<number> = new Set(), wi = -
     if (voice && !bhaveRisk) out['प्रयोग'] = voice;
   }
 
-  const tad = [...terms].find((t) => TADDHITA_ARTHA[t]);
+  // The affix दा (सदा) and the root दा (ददाति) are the same word in a note; a verb has the root.
+  const tad = isTin ? undefined : [...terms].find((t) => TADDHITA_ARTHA[t]);
   if (tad && ![...terms].some((t) => ARTHA_SET.has(t))) out['अर्थ'] = TADDHITA_ARTHA[tad];
 
   const avBheda = AVYAYA_BHEDA[lemma];
