@@ -37,7 +37,7 @@
   import { paradigmIndex, resolve as resolveParadigm, PARADIGM_READING_IDS } from '$lib/reader/wordParadigm';
   import { questionsFor, drawQuestion, type Question, type Stage } from '$lib/reader/quiz';
   import { englishOf } from '$lib/usage/english';
-  import { decompose } from '$lib/reader/wordDecomp';
+  import { decompose, vigrahaOf, COMPOUND } from '$lib/reader/wordDecomp';
   import { deaccent } from '$lib/usage/normalize';
   // Graded reader: a chapter spine (left), interlinear gloss reading with
   // word-identity tags (centre), and a scroll-synced sūtra derivation rail
@@ -1288,6 +1288,11 @@
     const termNames = [...(selWord.terms ?? []).map((t: any) => t.term), ...Object.values(selWord.derived ?? {})];
     return resolveParadigm(paradigms, selWord.lemma ?? '', selWord.form ?? '', termNames as string[]);
   });
+
+  /** A compound's विग्रह, shown under its meaning. */
+  const selVigraha = $derived(
+    selWord && !textMode && (selWord.terms ?? []).some((t: any) => COMPOUND.test(t.term)) ? vigrahaOf(selWord.notes ?? []) : null
+  );
 
   // For a word that is NOT in a grid — a compound, a derivative, a plain sandhi
   // join — the exhibit below the quiz is a decomposition, not a table: the
@@ -2671,6 +2676,9 @@
             <span class="wh-stem">← <Sanskrit text={selWord.lemma} source="devanagari" /></span>
           {/if}
         </div>
+        {#if selVigraha && !(narrow && railDetent === 0)}
+          <p class="wh-vigraha"><Sanskrit text={selVigraha.parts} source="devanagari" />{#if selVigraha.en}<span class="wh-vigraha-en">{selVigraha.en}</span>{/if}</p>
+        {/if}
         <!--
           The pada-pāṭha's ऽ is not the classical avagraha. In सोऽपि it marks an
           elided अ; in a Vedic pada (ऋषि॑ऽभिः) it marks where the stem meets an
@@ -3868,6 +3876,21 @@
     font-family: var(--font-prose);
     font-size: 15px;
     color: var(--ink);
+  }
+  /* how a compound comes apart */
+  .wh-vigraha {
+    margin: 2px 0 0;
+    font-family: var(--font-deva);
+    font-size: 15px;
+    line-height: 1.5;
+    color: var(--ink);
+  }
+  .wh-vigraha-en {
+    margin-left: 8px;
+    font-family: var(--font-prose);
+    font-size: 13.5px;
+    font-style: italic;
+    color: var(--quiet);
   }
   .wh-stem {
     font-family: var(--font-deva);

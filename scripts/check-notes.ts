@@ -7,11 +7,15 @@
  * द्रष्टुम्" where nobody saw anything. Every automatic check passed, for each
  * note was good Sanskrit grammar about some other sentence. This one looks for
  * notes that point at a second word, and asks whether it is there.
+ *
+ * It also asks that every compound on the path say how it comes apart: the reader
+ * shows its विग्रह under the meaning (src/lib/reader/wordDecomp.ts).
  */
 import * as fs from 'fs';
+import { vigrahaOf, COMPOUND } from '../src/lib/reader/wordDecomp';
 
 type Note = { term?: string; en?: string };
-type Reading = { id: string; sentence: string; words: { form: string; lemma?: string; notes?: Note[] }[] };
+type Reading = { id: string; stage?: number; sentence: string; words: { form: string; lemma?: string; notes?: Note[] }[] };
 const readings: Reading[] = JSON.parse(fs.readFileSync('static/data/readings.json', 'utf8')).sequence;
 
 const DEVA = '([\\u0900-\\u097f]+)';
@@ -32,5 +36,14 @@ for (const r of readings) {
     console.log(`✗ ${r.id} ${w.form}: "${n.en}" — ${m[1]} is not in the sentence`);
   }
 }
-if (bad) { console.log(`${bad} note(s) speak of a word that is not there`); process.exit(1); }
-console.log(`notes: ${readings.length} readings, none points at a word its sentence lacks`);
+let apart = 0, whole = 0;
+for (const r of readings) for (const w of r.words) {
+  if (!(w.notes ?? []).some((n) => COMPOUND.test(n.term ?? ''))) continue;
+  const v = vigrahaOf(w.notes ?? []);
+  if (process.argv.includes('--vigraha')) console.log(r.id, w.form, '|', v?.parts ?? '✗', '|', v?.en ?? '');
+  if (v) apart++;
+  else if (r.stage) { bad++; console.log(`✗ ${r.id} ${w.form}: a compound with no विग्रह`); }
+  else whole++;
+}
+if (bad) { console.log(`${bad} fault(s) in the notes`); process.exit(1); }
+console.log(`notes: ${readings.length} readings, none points at a word its sentence lacks; ${apart} compounds with a विग्रह, ${whole} off the path without`);

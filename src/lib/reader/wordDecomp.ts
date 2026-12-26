@@ -20,7 +20,7 @@
  */
 
 export interface Decomp {
-  kind: 'विग्रह' | 'सन्धि' | 'प्रत्यय'; // compound analysis · sandhi split · affix chain
+  kind: 'सन्धि' | 'प्रत्यय'; // sandhi split · affix chain
   label: string; // the human tag shown before the strip
   parts: string; // the decomposition itself, in Devanagari
 }
@@ -33,19 +33,29 @@ interface Note {
   role?: string;
 }
 
-/** The analysis half of a विग्रह note: everything after "विग्रह:" up to the
- *  first — or ; (which begin the English gloss or a sandhi aside). */
-function vigrahaOf(notes: Note[]): string | null {
+/** The kinds of compound. A word tagged with one of them has a विग्रह. */
+export const COMPOUND = /^(?:समास|द्वन्द्व|बहुव्रीहि|अव्ययीभाव|कर्मधारय|द्विगु|नञ्|(?:\S+-)?तत्पुरुष)$/;
+
+const DEVA_WORD = '[\\u0900-\\u0963\\u0970-\\u097f]+';
+// two words or more of Sanskrit at the head of a note, after "compound — " or the
+// like, and ending there: "प्रति + दिन" and "राजन् qualifies it" are not a विग्रह
+const LEADING = new RegExp(`^(?:[a-z -]+(?: —|:) )?(${DEVA_WORD}(?: ${DEVA_WORD})+)(?=$|[:,;“"]| —| "| \\()`, 'i');
+
+/**
+ * How a compound comes apart: the विग्रह, and its English where a note gives one.
+ * Notes write it in two ways, "विग्रह: राज्ञः पुरुषः — "the king's man"" and, on the
+ * tag that names the kind, "महत् बलम् यस्य: whose strength is great". Null where
+ * neither is found, so that nothing is shown sooner than something mangled.
+ */
+export function vigrahaOf(notes: Note[]): { parts: string; en: string } | null {
+  for (const n of notes) for (const t of [n.text ?? '', n.en ?? '']) {
+    const m = t.match(/विग्रह[:：]\s*([^—\-;]+)(?:— "([^"]+)")?/);
+    if (m && m[1].trim()) return { parts: m[1].trim(), en: (m[2] ?? '').replace(/[.,]$/, '') };
+  }
   for (const n of notes) {
-    const t = n.text ?? '';
-    const m = t.match(/विग्रह[:：]\s*([^—\-;]+)/);
-    if (m) {
-      const parts = m[1].trim();
-      // A true compound analysis has two members (a space); a one-word "विग्रह"
-      // that is really a sandhi split (सः + अपि) is caught by the सन्धि path
-      // instead, so require the समास signal: the word is tagged समास/its type.
-      if (parts) return parts;
-    }
+    if (!COMPOUND.test(n.term ?? '')) continue;
+    const m = (n.en ?? '').match(LEADING);
+    if (m) return { parts: m[1], en: (n.en ?? '').slice(m[0].length).match(/^: "?([^"]+)"?$/)?.[1] ?? '' };
   }
   return null;
 }
@@ -88,20 +98,16 @@ function sandhiSplitOf(notes: Note[]): string | null {
 
 /**
  * Decide the one decomposition strip for a word, or null. Priority follows what
- * the word IS: a compound shows its विग्रह; a derivative its affix chain; a
+ * the word IS: a derivative shows its affix chain; a compound's विग्रह stands
+ * under its meaning (vigrahaOf); a
  * plain joined word its सन्धि split. A सुबन्त/तिङन्त that is none of these gets
  * no strip — its paradigm grid is the exhibit instead.
  */
 export function decompose(terms: string[], notes: Note[]): Decomp | null {
   const has = (t: string) => terms.includes(t);
-  const isCompound = has('समास') || has('तत्पुरुष') || has('बहुव्रीहि') || has('द्वन्द्व') || has('अव्ययीभाव') || has('कर्मधारय') || has('द्विगु');
   const isDerived = has('कृदन्त') || has('तद्धित') || has('तृच्') || has('त्व') || has('मतुप्') || has('क्त्वा') || has('घञ्') || has('ल्युट्') || has('क्तिन्') || has('शतृ') || has('क्त');
   const isSandhi = has('सन्धि');
 
-  if (isCompound) {
-    const v = vigrahaOf(notes);
-    if (v) return { kind: 'विग्रह', label: 'विग्रह', parts: v };
-  }
   if (isDerived) {
     const c = affixChainOf(notes);
     if (c) return { kind: 'प्रत्यय', label: 'from', parts: c };
