@@ -73,4 +73,4 @@ well over a hundred errors in them.
 | Dec 2026 | the participles stage | 10 readings, before release | 21 | not sampled; the second reader read every line |
 | Dec 2026 | the लिट् stage | 9 readings and 28 accounts of forms, before release | about 35 | not sampled; the second reader read every line |
 | Dec 2026 | first meetings on the path (`content/patterns.yaml`) | 75 notes, before release | about 45 | 11 of 75 false or too broad, 13 with the wrong chapter; every note read |
-| Dec 2026 | the stage on longer compounds | 9 readings, 3 accounts of forms and 2 notes on patterns, before release | 16 on the readings; the accounts and notes were not second-read | not sampled; the second reader read every line of the readings |
+| Dec 2026 | the stage on longer compounds | 9 readings, 3 accounts of forms and 2 notes on patterns, before release | 24, over two readings | not sampled; the second reader read every line |
