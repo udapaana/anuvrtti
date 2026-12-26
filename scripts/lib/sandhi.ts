@@ -31,7 +31,7 @@ const ENGINE = mod.Sandhi.init();
 
 export type Written = { text: string; from: number[] };
 /** What the build knows about the pada at a token: enough to find its final sound. */
-export type PadaInfo = { lemma?: string; vocative?: boolean } | null;
+export type PadaInfo = { lemma?: string; vocative?: boolean; dual?: boolean } | null;
 
 const PUNCT = /[।॥,;—"“”?!:()]/g;
 const VOWEL = /^[aAiIuUfFxXeEoO]/;
@@ -92,13 +92,15 @@ export function samhitaOf(sentence: string, padaAt: (clean: string, ti: number) 
   const out: { slp: string; trail: string; from: number[]; punct?: string }[] = [];
   let open = false;   // can the last written token still join the next?
   let lastPada = '';  // the pada most recently written, as authored
+  let lastDual = false;
   raw.forEach((tx, ti) => {
     const clean = tx.replace(PUNCT, '').trim();
     const trail = tx.slice(tx.replace(/[।॥,;—"“”?!:()]+$/, '').length);
     if (!clean) { out.push({ slp: '', trail: tx, from: [ti], punct: tx }); open = false; return; }
     // a token written with display syntax (→, +) is not Sanskrit to join
     if (/[→+=]/.test(clean)) { out.push({ slp: '', trail: '', from: [ti], punct: tx }); open = false; return; }
-    const cur = underlying(tr(clean, 'devanagari', 'slp1'), padaAt(clean, ti));
+    const info = padaAt(clean, ti);
+    const cur = underlying(tr(clean, 'devanagari', 'slp1'), info);
     const last = out[out.length - 1];
     /*
       6.1.132 एतत्तदोः सुलोपोऽकोरनञ्समासे हलि: सः and एषः lose their ending
@@ -109,7 +111,15 @@ export function samhitaOf(sentence: string, padaAt: (clean: string, ti: number) 
     if (open && last && lastPada && /^(सः|एषः)$/.test(lastPada) && !VOWEL.test(cur)) {
       last.slp = last.slp.replace(/s$/, '');
       out.push({ slp: cur, trail, from: [ti] });
-      lastPada = clean; open = !trail; return;
+      lastPada = clean; lastDual = !!info?.dual; open = !trail; return;
+    }
+    /*
+      1.1.11 ईदूदेद् द्विवचनं प्रगृह्यम्, 6.1.125: a dual in ई, ऊ or ए does not
+      join a vowel — मित्रे अवदताम्, मुनी अपृच्छत्. Nor does अमी (1.1.12).
+    */
+    if (open && last && VOWEL.test(cur) && ((lastDual && /[IUe]$/.test(last.slp)) || lastPada === 'अमी')) {
+      out.push({ slp: cur, trail, from: [ti] });
+      lastPada = clean; lastDual = !!info?.dual; open = !trail; return;
     }
     if (open && last) {
       const j = join(last.slp, cur);
@@ -120,10 +130,10 @@ export function samhitaOf(sentence: string, padaAt: (clean: string, ti: number) 
       out.push({ slp: cur, trail, from: [ti] });
     }
     open = !trail;   // punctuation is a pause: no sandhi across it
-    lastPada = clean;
+    lastPada = clean; lastDual = !!info?.dual;
   });
   return out.map((o) =>
     o.punct !== undefined
       ? { text: o.punct, from: o.from }
-      : { text: tr(pausal(o.slp), 'slp1', 'devanagari').replace(/'/g, 'ऽ') + o.trail, from: o.from });
+      : { text: tr(pausal(o.slp), 'slp1', 'devanagari').replace(/'/g, 'ऽ').replace(/~/g, 'ँ') + o.trail, from: o.from });
 }

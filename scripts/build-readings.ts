@@ -762,29 +762,6 @@ function main() {
     const ws = r.words ?? [];
 
     /*
-      The saṃhitā — the sentence as Sanskrit is written, with its sandhi.
-      Readings are authored as padas; this joins them with vidyut-sandhi (see
-      scripts/lib/sandhi.ts) and keeps, for each written word, the pada tokens
-      it came from. Kept only where it differs from the padas. Vedic text is
-      left alone: its accents and its sandhi are not the classical joiner's.
-    */
-    delete r.samhita;
-    // …nor a sandhi chapter display (वाक् अत्र → वाग् अत्र): joining it would
-    // apply the very rule it shows, and print वागत्र → वागत्र.
-    if (r.sentence && !/rigveda/.test(r.chapter ?? '') && !/[→=+]/.test(String(r.sentence))) {
-      const anus = (x: string) => x.replace(/ं$/, 'म्');
-      let cursor = 0;
-      const sam = samhitaOf(String(r.sentence), (clean) => {
-        let w: any = null;
-        for (let k = cursor; k < ws.length; k++) if (anus(ws[k].form) === anus(clean)) { w = ws[k]; cursor = k + 1; break; }
-        w ??= ws.find((x: any) => anus(x.form) === anus(clean));
-        return w ? { lemma: w.lemma, vocative: (w.notes ?? []).some((n: any) => n.term === 'सम्बोधन') } : null;
-      });
-      const padas = String(r.sentence).replace(/॥/g, ' ॥ ').replace(/।/g, ' । ').split(/\s+/).filter(Boolean);
-      if (sam.map((x) => x.text).join(' ') !== padas.join(' ')) { r.samhita = sam; samhitaBuilt++; }
-    }
-
-    /*
       Which words a कर्मप्रवचनीय puts in a case. The edge runs FROM the particle
       TO the word it governs, so the governed word cannot see it on itself —
       it has to be collected from the reading first.
@@ -1158,6 +1135,34 @@ function main() {
     }
   });
   const sequence = [...onPath, ...graded.filter((r) => !r.stage)];
+
+  /*
+    The saṃhitā — the sentence as Sanskrit is written, with its sandhi.
+    Readings are authored as padas; this joins them with vidyut-sandhi (see
+    scripts/lib/sandhi.ts) and keeps, for each written word, the pada tokens
+    it came from. Kept only where it differs from the padas. Vedic text is
+    left alone: its accents and its sandhi are not the classical joiner's.
+    Done last, once every word has its वचन: a dual in ई, ऊ or ए does not join.
+  */
+  for (const r of sequence) {
+    const ws: any[] = r.words ?? [];
+    delete r.samhita;
+    // …nor a sandhi chapter display (वाक् अत्र → वाग् अत्र): joining it would
+    // apply the very rule it shows, and print वागत्र → वागत्र.
+    if (r.sentence && !/rigveda/.test(r.chapter ?? '') && !/[→=+]/.test(String(r.sentence))) {
+      const anus = (x: string) => x.replace(/ं$/, 'म्');
+      let cursor = 0;
+      const sam = samhitaOf(String(r.sentence), (clean) => {
+        let w: any = null;
+        for (let k = cursor; k < ws.length; k++) if (anus(ws[k].form) === anus(clean)) { w = ws[k]; cursor = k + 1; break; }
+        w ??= ws.find((x: any) => anus(x.form) === anus(clean));
+        return w ? { lemma: w.lemma, vocative: (w.notes ?? []).some((n: any) => n.term === 'सम्बोधन'),
+          dual: w.derived?.['वचन'] === 'द्विवचन' || (w.notes ?? []).some((n: any) => n.term === 'द्विवचन') } : null;
+      });
+      const padas = String(r.sentence).replace(/॥/g, ' ॥ ').replace(/।/g, ' । ').split(/\s+/).filter(Boolean);
+      if (sam.map((x) => x.text).join(' ') !== padas.join(' ')) { r.samhita = sam; samhitaBuilt++; }
+    }
+  }
 
   // Gloss-coverage check. The reader matches each sentence token against the
   // `words` table by exact form; a miss renders the token bare with no gloss

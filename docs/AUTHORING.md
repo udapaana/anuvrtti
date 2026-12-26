@@ -506,6 +506,10 @@ So a sandhi is never wrong by typo, and padaccheda never lacks a split.
 it. Attested text goes in as padas too: transcribe the edition's words, and
 let the build put the edition's sandhi back.
 
+A dual in ई, ऊ or ए does not join a vowel (1.1.11): मित्रे अवदताम्. The build knows a
+dual by its वचन, so a singular that vidyut may take for one (कृतवती) needs एकवचन
+written in its notes.
+
 The exceptions are the sandhi chapter's own display syntax (क + ख → ग) and the
 Vedic text, whose sandhi is not the classical joiner's.
 
