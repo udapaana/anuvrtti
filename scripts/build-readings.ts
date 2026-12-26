@@ -1249,7 +1249,9 @@ function main() {
   // verb has its गण yet, so only the second can judge the file
   if (unlined.length && Object.keys(GANAS).length) throw new Error(`content/patterns.yaml:\n  ${unlined.join('\n  ')}`);
 
-  fs.writeFileSync(OUTPUT, JSON.stringify({ chapters, path: stages.map(({ title, note, teaches, tale: t }) => ({ title, note, teaches, ...(t && { tale: { text: t.text, part: t.part, from: t.from, title: t.title, note: t.note } }) })), sequence }, null, 2));
+  // Written without indentation: Cloudflare Pages takes no file over 25 MiB, and
+  // the spaces were nearly half of this one (scripts/check-size.ts).
+  fs.writeFileSync(OUTPUT, JSON.stringify({ chapters, path: stages.map(({ title, note, teaches, tale: t }) => ({ title, note, teaches, ...(t && { tale: { text: t.text, part: t.part, from: t.from, title: t.title, note: t.note } }) })), sequence }));
   if (agreedLinga) console.log(`  ${agreedLinga} लिङ्ग taken from the noun a विशेषण agrees with`);
   if (agreedVacana) console.log(`  ${agreedVacana} वचन taken from the noun a विशेषण agrees with`);
   if (agreedSubject) console.log(`  ${agreedSubject} प्रथमा कारक taken from the verb the word agrees with (${impliedWins} clause(s) with अस्ति understood)`);
