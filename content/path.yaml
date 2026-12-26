@@ -191,14 +191,85 @@ stages:
       - { id: ex575, for: "two pots of water" }
       - { id: ex576, for: "two companions and a lion, joined" }
       - { id: ex571, for: "the way to the tale" }
+    # shown after the stage's last page, and opened from there
+    tale:
+      text: pancatantra
+      part: "5.14"
+      from: "5.96+3"
+      to: "5.96+20"
+      title: "The brahmin and the crab"
+      note: "A tale of the Pañcatantra, as its author wrote it. A young man must travel alone, and his mother gives him a companion."
+      new: [ब्रह्मदत्त, कर्पूर] # met for the first time in the tale: a name, and camphor
 
-# What the path was for: shown after the last stage, and opened from there.
-tale:
-  text: pancatantra
-  part: "5.14"
-  from: "5.96+3"
-  to: "5.96+20"
-  title: "The brahmin and the crab"
-  note: "A tale of the Pañcatantra, as its author wrote it. A young man must travel alone, and his mother gives him a companion."
-  # met for the first time in the tale itself: a name, and camphor
-  new: [ब्रह्मदत्त, कर्पूर]
+  - title: Words of the epics
+    note: "What the Rāmāyaṇa and the Mahābhārata say on every page."
+    teaches: []
+    readings:
+      - { id: ex577, for: "as a mother, so a king" }
+      - { id: ex578, for: "for the sake of water" }
+      - { id: ex579, for: "a polite request" }
+      - { id: ex580, for: "Devadatta's dog" }
+      - { id: ex581, for: "the gods, and how to reach them" }
+      - { id: ex582, for: "going, seeing, waiting" }
+
+  - title: The verse
+    note: "The śloka, and how to read one."
+    teaches: []
+    readings:
+      - { id: ex583, for: "one person, several names" }
+      - { id: ex584, for: "a story in prose" }
+      - { id: rd112, for: "half a verse" }
+      - { id: rd113, for: "the same story in a verse" }
+      - { id: rd114, for: "a thought in a verse" }
+      - { id: rd115, for: "you are our father, you are our mother" }
+
+  - title: "Rāma's exile"
+    note: "The story, and then the poem."
+    teaches: []
+    readings:
+      - { id: ex585, for: "a king and his four sons" }
+      - { id: ex586, for: "two boons" }
+      - { id: ex587, for: "what Kaikeyī asked" }
+      - { id: ex588, for: "Rāma is called" }
+      - { id: ex589, for: "Rāma asks why" }
+      - { id: ex590, for: "Kaikeyī answers" }
+      - { id: ex602, for: "words that praise and blame" }
+      - { id: ex591, for: "the promise" }
+      - { id: ex592, for: "no greater duty" }
+    # counted by its running words
+    tale:
+      text: ramayana-condensed
+      part: "2"
+      from: "2.16.1"
+      to: "2.16.55"
+      title: "Kaikeyī tells Rāma"
+      note: "From the second book of the Rāmāyaṇa, in Vālmīki's verses. A king has promised two boons, and his son must pay for them."
+      met: 80 # the least share of its words, in percent, that the path must have taught
+
+  - title: The sons of Pāṇḍu
+    note: "The Mahābhārata: who they are, and how the story ends."
+    teaches: []
+    readings:
+      - { id: ex593, for: "five brothers" }
+      - { id: ex594, for: "their other names" }
+      - { id: ex595, for: "the pond in the forest" }
+      - { id: ex596, for: "the last journey" }
+
+  - title: The dog
+    note: "Whom may one leave, and whom not?"
+    teaches: []
+    readings:
+      - { id: ex601, for: "names of a god and of a king" }
+      - { id: ex597, for: "a chariot comes" }
+      - { id: ex598, for: "devoted to me" }
+      - { id: ex599, for: "the dead and the living" }
+      - { id: ex600, for: "before the verses" }
+    # as above
+    tale:
+      text: mahabharata-condensed
+      part: "mahaprasthanika"
+      from: "mahAprasthAnika-17-3-1"
+      to: "mahAprasthAnika-17-3-25"
+      title: "Yudhiṣṭhira, Indra and the dog"
+      note: "From the seventeenth book of the Mahābhārata, in its own verses. The gate of heaven is open, on one condition."
+      met: 80

@@ -7,9 +7,9 @@
  *     new. A reading older than the path may be excused by `dense: true`;
  *   - every kind of question a stage unlocks is one the quiz knows.
  *
- *   - every word of the tale the path leads to is met before it, except those
- *     `tale.new` admits to. How many are met four times is printed; `--tale`
- *     lists the rest.
+ *   - the passage a stage leads to (`tale`) has been prepared: every word met
+ *     but those `new` admits to, or, in a long passage, `met` percent of its
+ *     running words. `--tale` lists the words met fewer than four times.
  *
  * That the ids exist and are listed once is the build's own check.
  * `--list` prints the share of new words in each reading.
@@ -78,22 +78,36 @@ const meets = (w: any, lemma: string): boolean => {
   }
   return false;
 };
-let returns = '';
-if (file.tale) {
-  const { text, part, from, to } = file.tale;
+// `new` names the few words a short tale may bring (every other must be met);
+// a long passage in verse gives `met` instead, the least share of its running
+// words, in percent, that the path must have taught.
+const lines: string[] = [];
+const on: any[] = [];
+for (const st of stages) {
+  on.push(...st.readings.map((e: any) => byId.get(e.id)).filter(Boolean));
+  if (!st.tale) continue;
+  const { text, part, from, to, title } = st.tale;
   const sections = JSON.parse(fs.readFileSync(path.join(ROOT, `static/data/texts/${text}/${part}.json`), 'utf-8')).sections as any[];
   const a = sections.findIndex((s) => s.id === from), b = sections.findIndex((s) => s.id === to);
-  if (a < 0 || b < a) bad.push(`tale: no sections ${from} to ${to} in ${text} ${part}`);
-  const goal = new Set<string>(sections.slice(a, b + 1).flatMap((s) => s.words.flatMap((w: any) => w.padas.map((p: any) => p.lemma))).filter(Boolean));
-  const on = stages.flatMap((s) => s.readings.map((e: any) => byId.get(e.id))).filter(Boolean);
-  const times = [...goal].map((l) => [l, on.filter((r) => (r.words ?? []).some((w: any) => meets(w, l))).length] as const);
-  const admitted = new Set<string>(file.tale.new ?? []);
-  for (const [l, n] of times) {
-    if (!n && !admitted.has(l)) bad.push(`tale: ${l} is met nowhere on the path`);
-    if (n && admitted.has(l)) bad.push(`tale: ${l} is listed as new, but the path has it`);
+  if (a < 0 || b < a) { bad.push(`${title}: no sections ${from} to ${to} in ${text} ${part}`); continue; }
+  const running = sections.slice(a, b + 1).flatMap((s) => s.words.flatMap((w: any) => w.padas.map((p: any) => p.lemma))).filter(Boolean) as string[];
+  const times = new Map([...new Set(running)].map((l) => [l, on.filter((r) => (r.words ?? []).some((w: any) => meets(w, l))).length]));
+  const share = Math.floor((running.filter((l) => times.get(l)).length / running.length) * 100);
+  if (st.tale.met !== undefined) {
+    if (share < st.tale.met) bad.push(`${title}: the path has taught ${share}% of its words; content/path.yaml asks ${st.tale.met}%`);
+  } else {
+    const admitted = new Set<string>(st.tale.new ?? []);
+    for (const [l, n] of times) {
+      if (!n && !admitted.has(l)) bad.push(`${title}: ${l} is met nowhere on the path`);
+      if (n && admitted.has(l)) bad.push(`${title}: ${l} is listed as new, but the path has it`);
+    }
   }
-  returns = `; the tale's ${goal.size} words: ${goal.size - times.filter(([, n]) => !n).length} met, ${times.filter(([, n]) => n >= 4).length} four times or more`;
-  if (process.argv.includes('--tale')) for (const [l, n] of times.filter(([, n]) => n < 4).sort((x, y) => x[1] - y[1])) console.log(`${n}  ${l}`);
+  const all = [...times];
+  lines.push(`    ${title}: ${share}% of its ${running.length} words met; of ${all.length} different words, ${all.filter(([, n]) => n).length} met, ${all.filter(([, n]) => n >= 4).length} four times or more`);
+  if (process.argv.includes('--tale')) {
+    console.log(`${title}`);
+    for (const k of [0, 1, 2, 3]) console.log(`  ${k}: ${all.filter(([, n]) => n === k).map(([l]) => l).join(' ')}`);
+  }
 }
 
 if (bad.length) {
@@ -101,4 +115,5 @@ if (bad.length) {
   for (const b of bad) console.error('  ' + b);
   process.exit(1);
 }
-console.log(`✓ the path: ${stages.length} stages, ${count} readings, ${met.size} words${returns}`);
+console.log(`✓ the path: ${stages.length} stages, ${count} readings, ${met.size} words`);
+for (const l of lines) console.log(l);

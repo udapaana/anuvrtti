@@ -26,13 +26,9 @@ const SYLLABUS = path.join(READINGS_DIR, '_syllabus.yaml');
 const PATH_FILE = path.join(process.cwd(), 'content/path.yaml');
 const OUTPUT = path.join(process.cwd(), 'static/data/readings.json');
 
-type PathStage = { title: string; note: string; teaches: string[]; readings: { id: string; for: string }[] };
-/** The whole-text passage the path leads to, shown after its last stage. */
-function pathTale(): Record<string, string> | null {
-  if (!fs.existsSync(PATH_FILE)) return null;
-  const t = (parseYaml(fs.readFileSync(PATH_FILE, 'utf-8')) as any)?.tale;
-  return t ? { text: t.text, part: t.part, from: t.from, title: t.title, note: t.note } : null;
-}
+/** `tale` is the passage of a whole text that a stage leads to, offered after its last page. */
+type PathTale = { text: string; part: string; from: string; title: string; note: string };
+type PathStage = { title: string; note: string; teaches: string[]; readings: { id: string; for: string }[]; tale?: PathTale };
 function pathStages(): PathStage[] {
   if (!fs.existsSync(PATH_FILE)) return [];
   return (parseYaml(fs.readFileSync(PATH_FILE, 'utf-8')) as any)?.stages ?? [];
@@ -1213,7 +1209,7 @@ function main() {
   // is recomputed on every build so it can never drift from the authored order.
   sequence.forEach((r, i) => (r.position = i + 1));
 
-  fs.writeFileSync(OUTPUT, JSON.stringify({ chapters, path: stages.map(({ title, note, teaches }) => ({ title, note, teaches })), tale: pathTale(), sequence }, null, 2));
+  fs.writeFileSync(OUTPUT, JSON.stringify({ chapters, path: stages.map(({ title, note, teaches, tale: t }) => ({ title, note, teaches, ...(t && { tale: { text: t.text, part: t.part, from: t.from, title: t.title, note: t.note } }) })), sequence }, null, 2));
   if (agreedLinga) console.log(`  ${agreedLinga} लिङ्ग taken from the noun a विशेषण agrees with`);
   if (agreedVacana) console.log(`  ${agreedVacana} वचन taken from the noun a विशेषण agrees with`);
   if (agreedSubject) console.log(`  ${agreedSubject} प्रथमा कारक taken from the verb the word agrees with (${impliedWins} clause(s) with अस्ति understood)`);

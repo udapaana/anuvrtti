@@ -64,9 +64,8 @@
 
   let chapters = $state<Chapter[]>([]);
   let sequence = $state<Reading[]>([]);
-  /** The passage the path leads to (content/path.yaml, `tale`). */
-  let tale = $state<{ text: string; part: string; from: string; title: string; note: string } | null>(null);
-  let stages = $state<{ title: string; note: string; teaches: string[] }[]>([]);
+  /** `tale`: the passage of a whole text a stage leads to (content/path.yaml). */
+  let stages = $state<{ title: string; note: string; teaches: string[]; tale?: { text: string; part: string; from: string; title: string; note: string } }[]>([]);
   let usage = $state<any>(null); // usage.json — carries per-word paradigms
   // whole texts (scripts/build-texts.ts): the shelf beside the chapters
   let texts = $state<{ id: string; title: string; title_en: string; sections: number }[]>([]);
@@ -450,7 +449,6 @@
         the data.
       */
       stages = data.path ?? [];
-      tale = data.tale ?? null;
       chapters = [...stages.map((s, i) => ({ id: `path-${i + 1}`, title: s.title, stage: i + 1, readings: [] })), ...(data.chapters ?? [])];
       sequence = (data.sequence ?? []).map((r: any) => (r.stage ? { ...r, chapter: `path-${r.stage}` } : r));
       // usage.json carries the per-word paradigms (all cells, from vidyut) that
@@ -548,7 +546,6 @@
     text with no excerpt chapter of its own (the Vetāla) still needs a way in,
     so it gets a source entry too — just one that opens the text directly.
   */
-  const lastOnPath = $derived(sequence.findLast((r) => r.stage)?.id);
   const pathChapters = $derived(chapters.filter((c) => c.stage));
   // a chapter all of whose readings are on the path has nothing left to open
   const gradedChapters = $derived(chapters.filter((c) => !c.attested && !c.stage && firstIdx[c.id] !== undefined));
@@ -632,6 +629,11 @@
   const clampedPage = $derived(Math.max(0, Math.min(page, totalPages - 1)));
   const startIdx = $derived(bounds[clampedPage]?.start ?? 0);
   const endIdx = $derived(bounds[clampedPage]?.end ?? list.length);
+  /** the stage whose last reading closes this page, if any */
+  const endsStage = $derived.by(() => {
+    const last = textMode ? null : list[endIdx - 1];
+    return last?.stage && list[endIdx]?.stage !== last.stage ? last.stage : 0;
+  });
   const slice = $derived(list.slice(startIdx, endIdx));
 
   const focused = $derived.by(() => {
@@ -3238,12 +3240,13 @@
         {/if}
       {/each}
 
-      {#if tale && stages.length && list[endIdx - 1]?.id === lastOnPath}
+      {#if endsStage && stages[endsStage - 1]?.tale}
+        {@const tale = stages[endsStage - 1].tale!}
         <aside class="tale">
-          <span class="tale-k">the end of the path</span>
+          <span class="tale-k">from the book itself</span>
           <h2><Sanskrit text={tale.title} source="devanagari" /></h2>
           <p><Sanskrit text={tale.note} source="devanagari" /></p>
-          <a href={`/texts/${tale.text}?part=${encodeURIComponent(tale.part)}&section=${encodeURIComponent(tale.from)}`}>read the tale →</a>
+          <a href={`/texts/${tale.text}?part=${encodeURIComponent(tale.part)}&section=${encodeURIComponent(tale.from)}`}>read it →</a>
         </aside>
       {/if}
 

@@ -25,16 +25,16 @@ Two more follow it, each longer, and each already retold in the reader:
 
 | tale | length | what is new |
 |---|---|---|
-| the crab (5.96+3–20) | 182 words | the end of this path |
+| the crab (5.96+3–20) | 182 words | the end of stage 10 |
 | the mongoose (5.17+3–5.20+8) | 219 words | three verses, longer compounds |
 | the lion and the rabbit (1.237+3–1.258+21) | 970 words | long talk, argument, fourteen verses |
 
 ## The path
 
-89 readings we had and 41 written for it, in ten stages. A stage ends when its
+89 readings we had and 71 written for it, in fifteen stages. A stage ends when its
 passages can be read, not when a date comes.
 
-By the last stage a reader has met 109 of the 111 words of the crab's tale. The
+By stage 10 a reader has met 109 of the 111 words of the crab's tale. The
 two left are a name (ब्रह्मदत्त) and camphor (कर्पूर); the tale's own glosses will do
 for them.
 
@@ -243,7 +243,76 @@ The storyteller's own words, अथ, अत्रान्तरे, स आह;
 | 129 | ex576 (new) | two companions and a lion, joined |
 | 130 | ex571 (new) | the way to the tale |
 
-**Then the tale itself**, opened from the last page of the path.
+**Then the tale itself**, opened from the last page of the stage.
+
+### 11. Words of the epics
+
+The words both epics use on every page, told in the village: *as … so*, *for the sake of*, grief and the heart, the gods. Then the words in -अत् and -मान, "going", "waiting", which stage 3 only touched.
+
+| | reading | what it is for |
+|--:|---|---|
+| 131 | ex577 (new) | as a mother, so a king |
+| 132 | ex578 (new) | for the sake of water |
+| 133 | ex579 (new) | a polite request |
+| 134 | ex580 (new) | Devadatta's dog |
+| 135 | ex581 (new) | the gods, and how to reach them |
+| 136 | ex582 (new) | going, seeing, waiting |
+
+### 12. The verse
+
+One person has many names, and the words of a verse stand in any order. A story is told in prose and then read in its own śloka, so that only the verse is new.
+
+| | reading | what it is for |
+|--:|---|---|
+| 137 | ex583 (new) | one person, several names |
+| 138 | ex584 (new) | a story in prose |
+| 139 | rd112 (new) | half a verse |
+| 140 | rd113 (new) | the same story in a verse |
+| 141 | rd114 (new) | a thought in a verse |
+| 142 | rd115 (new) | you are our father, you are our mother |
+
+### 13. Rāma's exile
+
+The two boons and the exile, in prose, up to the point where the poem takes over.
+
+| | reading | what it is for |
+|--:|---|---|
+| 143 | ex585 (new) | a king and his four sons |
+| 144 | ex586 (new) | two boons |
+| 145 | ex587 (new) | what Kaikeyī asked |
+| 146 | ex588 (new) | Rāma is called |
+| 147 | ex589 (new) | Rāma asks why |
+| 148 | ex590 (new) | Kaikeyī answers |
+| 149 | ex602 (new) | words that praise and blame |
+| 150 | ex591 (new) | the promise |
+| 151 | ex592 (new) | no greater duty |
+
+**Then the verses**: Rāmāyaṇa 2.16.1–55, condensed, Kaikeyī tells Rāma. 412 words, of which the path has taught 82%.
+
+### 14. The sons of Pāṇḍu
+
+Who the five brothers are, by all their names, and how they come to the last road.
+
+| | reading | what it is for |
+|--:|---|---|
+| 152 | ex593 (new) | five brothers |
+| 153 | ex594 (new) | their other names |
+| 154 | ex595 (new) | the pond in the forest |
+| 155 | ex596 (new) | the last journey |
+
+### 15. The dog
+
+The argument at the gate of heaven, in prose. How it ends is left to the verses.
+
+| | reading | what it is for |
+|--:|---|---|
+| 156 | ex601 (new) | names of a god and of a king |
+| 157 | ex597 (new) | a chariot comes |
+| 158 | ex598 (new) | devoted to me |
+| 159 | ex599 (new) | the dead and the living |
+| 160 | ex600 (new) | before the verses |
+
+**Then the verses**: Mahābhārata 17.3.1–25, condensed, Yudhiṣṭhira, Indra and the dog. 280 words, of which the path has taught 81%.
 
 ## Rules for the path
 
@@ -258,7 +327,10 @@ The storyteller's own words, अथ, अत्रान्तरे, स आह;
    reader already knows. So only the form is new.
 4. **Real lines early.** Attested lines enter at stage 6, one quarter-verse at a
    time, and close each stage that can bear one.
-5. **Not in the crab's way.** The new readings use its words but do not tell its
+5. **A long passage in verse is prepared, not exhausted.** Its `met` in
+   `content/path.yaml` is the least share of its running words the path must have
+   taught, now 80 in a hundred; the glosses give the rest.
+6. **Not in the crab's way.** The new readings use its words but do not tell its
    story.
 
 ## What happens to the rest
@@ -296,7 +368,12 @@ second shares most of its words and its verse. The third is the hardest: it has 
 members of compounds in a thousand words where the condensed Rāmāyaṇa has 103, and
 a vocabulary of its own.
 
-Three things stand between the crab and an epic, and each wants a stage:
+Those figures were taken after stage 10. Stages 11 to 15 teach 160 words more, chosen
+for two episodes, and bring the condensed Rāmāyaṇa to 57%, the condensed Mahābhārata
+to 55% and the condensed Bhāgavata to 43%.
+
+Three things stand between the crab and an epic. Stages 11 and 12 make a beginning on
+each:
 
 1. **The words all three share.** 408 words come in each of the condensed texts
    three times or more: तथा, यथा, अर्थ, लोक, भ्रातृ, कर्मन्, वै, सुत, देव, मनस्, राज्य.
@@ -348,7 +425,8 @@ A sample, from stage 3:
 
 ## Order of work
 
-The ten stages are written, and the tale opens from the last. The man and the
+The fifteen stages are written. The crab opens from stage 10, the Rāmāyaṇa from
+stage 13 and the Mahābhārata from stage 15. The man and the
 tiger (ex257), once in stage 4, is left to the reference: it takes one noun through
 its cases, which stage 1 has done. The order is in `content/path.yaml`, and `bun
 run path` holds it to the rules (`--list` shows the new words of each reading).
@@ -356,7 +434,9 @@ run path` holds it to the rules (`--list` shows the new words of each reading).
 Still to do, in this order:
 
 1. The reference and "more to read" shelves.
-2. The road to the epics, below.
+2. More episodes of the two epics, each with its few readings, until a new one
+   needs none.
+3. The Bhāgavata, by the same method.
 
 ## How the figures were made
 
