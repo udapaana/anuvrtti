@@ -189,6 +189,16 @@ export function resolve(
   if (!r || r.row < 0 || r.col < 0 || VEDIC.test(form)) return r;
   const bare = sp(form).replace(/ऽ/g, '').replace(/ं$/, 'म्');
   if (sameForm(r.grid.rows[r.row].cells[r.col], bare)) return r;
+  /*
+    After मा a past form loses its augment (6.4.74 न माङ्योगे): मा भैषीः, where
+    the table has अभैषीः. It is the same cell, so the word is written in it
+    beside the full form. (आट् before a vowel is left alone: ऐक्षिष्ट hides it.)
+  */
+  const cell = r.grid.rows[r.row].cells[r.col];
+  if ((terms.includes('लुङ्') || terms.includes('लङ्')) && sameForm(cell, 'अ' + bare)) {
+    r.grid.rows[r.row].cells[r.col] = `${form} / ${cell}`;
+    return r;
+  }
   // a kṛdanta the corpus did not tag as one: its root+affix table, if one holds it
   if (!terms.includes('कृदन्त') && r.kind === 'declension') {
     const k = resolveAny(data, lemma, form, [...terms, 'कृदन्त']);
