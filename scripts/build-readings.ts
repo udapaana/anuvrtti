@@ -1144,8 +1144,7 @@ function main() {
   const graded = units.flatMap((u) => u.items);
 
   // The path (content/path.yaml) comes first, in its own order: each of its
-  // readings carries its stage and the few words said of it there. Everything
-  // else follows as it always has.
+  // readings carries its stage. Everything else follows as it always has.
   const stages = pathStages();
   const byId = new Map(graded.map((r) => [r.id, r]));
   const onPath: any[] = [];
@@ -1155,7 +1154,6 @@ function main() {
       if (!r) throw new Error(`content/path.yaml: no reading ${e.id}`);
       if (r.stage) throw new Error(`content/path.yaml: ${e.id} is listed twice`);
       r.stage = i + 1;
-      r.aim = e.for;
       onPath.push(r);
     }
   });

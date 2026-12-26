@@ -673,8 +673,8 @@
     // costs seven screens of scrolling. Mark each run of shorts sharing a tier
     // so they can be bound into a single visual block; the consolidation
     // passage that follows keeps its own card, since it is a different thing.
-    // The path is not bound so: each of its readings has its own purpose above
-    // it and its own explanation below.
+    // The path is not bound so: each of its readings has its own explanation
+    // below it.
     const runKey = (r: any) => (r.length === 'short' && !r.stage ? `${r.chapter}:${Math.floor((r.segment ?? 0) / 10)}` : null);
     // A page is thrashing when its chapters change hands more often than they
     // hold: more runs than distinct chapters + 1.
@@ -925,7 +925,6 @@
       chId: r.chapter,
       indexLabel: r.label ?? String(n).padStart(2, '0'),
       verse: r.kind === 'verse',
-      teaches: r.aim || r.teaches || '',
       tokens,
       words,
       translation: r.translation || '',
@@ -3110,7 +3109,6 @@
           >
             <div class="ex-head">
               <span class="ex-index">{row.indexLabel}</span>
-              <span class="ex-teaches"><Sanskrit text={row.teaches} source="devanagari" /></span>
               {#if hasJoin(row)}
                 <!-- a word, cut at its join: whole when off, in two when on -->
                 <button class="tr-ctl tr-cut" aria-pressed={isCut(row)} onclick={() => toggleCut(row)}
@@ -3472,9 +3470,6 @@
     font-size: 11px;
     color: var(--faint);
   }
-  .ex-teaches {
-    color: var(--quiet);
-  }
 
   .tokens {
     display: flex;
@@ -3557,7 +3552,7 @@
     margin: -10px -8px -10px 0;
   }
   /* the corner's first control pushes the pair to the right edge */
-  .ex-teaches + .tr-ctl {
+  .ex-index + .tr-ctl {
     margin-left: auto;
   }
   /* padaccheda changes every line, so its on state is plain to see */
@@ -3697,7 +3692,6 @@
   .ch-en,
   .gloss,
   .run-gloss,
-  .ex-teaches,
   .cite-role,
   .question,
   .verdict {
@@ -3737,7 +3731,6 @@
   .ch-en :global(span),
   .gloss :global(span),
   .run-gloss :global(span),
-  .ex-teaches :global(span),
   .cite-role :global(span),
   .question :global(span),
   .verdict :global(span) {
