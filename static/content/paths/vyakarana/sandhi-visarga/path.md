@@ -58,7 +58,7 @@ At the end of a word @deva[स्] is replaced by @deva[रु]. So is the @deva
 
 @deva[रु] is not itself heard. The rules that follow replace it by something else.
 
-Why @deva[रु], and not simply @deva[र्]? There are words whose @deva[र्] is original, such as @deva[पुनर्] "again". The rules for @deva[ओ] below apply to @deva[रु] only, and the @deva[उ] keeps the two apart: @deva[रामस्] + @deva[अत्र] is @deva[रामोऽत्र], but @deva[पुनर्] + @deva[अत्र] is @deva[पुनरत्र]. The @deva[उ] is an @deva[इत्], and is dropped.
+The substitute is called @deva[रु], and not @deva[र्], for a reason. There are words whose @deva[र्] is original, such as @deva[पुनर्] "again". The rules for @deva[ओ] below apply to @deva[रु] only, and the @deva[उ] keeps the two apart: @deva[रामस्] + @deva[अत्र] is @deva[रामोऽत्र], but @deva[पुनर्] + @deva[अत्र] is @deva[पुनरत्र]. The @deva[उ] is an @deva[इत्], and is dropped.
 
 | Underlying Form | After @ref[8.2.66]            | Next Step           |
 | --------------- | ----------------------------- | ------------------- |

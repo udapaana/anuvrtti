@@ -5,8 +5,7 @@ samāsa, prakaraṇa, prakriyā — are a guided walk through real sūtras, not 
 paraphrase of them. This is the reference for writing or editing one: where
 the files live, the exact markup the renderer understands, and the voice.
 
-The voice section exists because the existing paths don't have one
-consistently. `docs/MARKUP_SUPPORT.md` describes a markup system from an
+`docs/MARKUP_SUPPORT.md` describes a markup system from an
 earlier, non-SvelteKit version of this site (`assets/js/script.js`,
 `RULE_EXTRACTION_SCHEMA.md` — none of that exists here) — don't use it. The
 syntax below is read directly out of the current renderers
@@ -29,11 +28,17 @@ and the per-path fetch in `src/lib/content/index.ts` read these files at
 runtime. Editing `path.md` and reloading is the whole authoring loop, aside
 from `paths-index.json` when frontmatter changes.
 
-**There is no automated check for the writing itself.** `bun run check`
-gates the reading corpus's annotation completeness; nothing gates a path's
-prose. This doc is the gate — a reviewer reading it against the standard
-below, because a linter cannot tell "meet five roots" from "here are five
-roots."
+Two checks read a path, and `bun run check` runs both.
+`scripts/check-path-rules.ts` compares each heading that quotes a sūtra with
+`static/data/sutras.json`, and fails when they differ or when a number cited is
+not a sūtra. `scripts/check-grammar-voice.ts` fails on the figures it knows.
+
+**Neither can tell whether the grammar is right.** When these paths were read
+through against the commentaries, many of them taught something false: a rule
+cited for work it does not do, a rule said to prescribe the opposite of what it
+does, an example that nobody wrote. So for every step, open the sūtra at
+`/ref/<id>`, read its commentary, and take the example from there. Do not write a
+rule or an example from memory.
 
 ## Frontmatter
 
@@ -149,7 +154,7 @@ follows — not filler options nobody would pick.
 
 ## The voice
 
-Read **`docs/VOICE.md`** first. No check reads the paths, so the writer must.
+Read **`docs/VOICE.md`** first.
 
 The commonest fault here is the second in that document: the subject of the
 sentence is a rule, a sound or a root, and the verb is a person's. These are not
@@ -162,10 +167,9 @@ faults:
 - **A fact of history.** "Sanskrit and English share a common ancestor" is true as
   written.
 
-The existing paths still have the faults, for example "meet five roots", verbs
-that "grow from seeds", and vowel grades as "gears". `introduction/path.md` also
-opens in a chatty manner, "Welcome to Pāṇinian Grammar" and "Let's begin". When
-you revise a path, mend both together, or it will sound like two documents.
+The paths once had other faults too: "meet five roots", verbs that "grow from
+seeds", vowel grades as "gears", and a chatty manner, "Let's begin". Do not bring
+them back.
 
 ## What's actually in ādhāraḥ right now
 

@@ -109,7 +109,7 @@ Like Class 2, @deva[शप्] is deleted. But @deva[श्लु] (unlike @deva
 - @deva[भी] → @deva[बिभी] + @deva[ति] → @deva[बिभेति] "he fears"
 - @deva[दा] → @deva[ददा] + @deva[ति] → @deva[ददाति] "he gives"
 
-The reduplication follows specific rules about which consonant and vowel to copy. This is the same mechanism used in the perfect tense (@deva[लिट्]).
+The rules that say which consonant and which vowel are copied are those of the perfect tense (@deva[लिट्]).
 
 ---
 
@@ -224,7 +224,7 @@ Two verbs of this class are met constantly: @deva[ज्ञा] "to know" and @d
 
 ---
 
-## @ref[3.1.25] - चुरादिभ्यो णिच् — Class 10 (चुरादि)
+## @ref[3.1.25] - ...चुरादिभ्यो णिच् — Class 10 (चुरादि)
 
 **Key Terms:** @deva[णिच्], @deva[चुरादि]
 

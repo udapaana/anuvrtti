@@ -73,7 +73,7 @@ Before @deva[लिट्] a root is reduplicated, if it has not been already:
 
 **Key Terms:** @deva[एकाच्], @deva[द्वे], @deva[प्रथम]
 
-For the first portion containing a single vowel, there are two — the first syllable is reduplicated. This @deva[अधिकार] (governing rule) establishes the basic reduplication mechanism through @ref[6.1.12].
+The first part of the root that contains a single vowel is said twice. This is an @deva[अधिकार], a heading, and holds as far as @ref[6.1.12].
 
 The "first portion" = the initial consonant(s) + first vowel of the root.
 

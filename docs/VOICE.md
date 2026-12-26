@@ -111,11 +111,10 @@ of stages and passages, are English, and there Sanskrit names are romanized.
 
 ## The check
 
-`bun scripts/check-grammar-voice.ts` reads the grammar and every explanation, and
-`bun run check` runs it. A figure on its list fails the build. A sentence that
+`bun scripts/check-grammar-voice.ts` reads the grammar, every explanation and the
+sūtra paths, and `bun run check` runs it. A figure on its list fails the build. A sentence that
 seems to give the grammar a mind is only listed, because "the reader may find" is
 right and "the rule finds" is not, and a person must judge.
 
-It does not read the sūtra paths or the interface, and it knows only the figures
-that someone has already caught. When you catch a new one, add it to the script.
+It does not read the interface, and it knows only the figures that someone has already caught. When you catch a new one, add it to the script.
 It cannot tell whether a sentence is true.

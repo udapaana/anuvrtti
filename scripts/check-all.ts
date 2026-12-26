@@ -255,6 +255,16 @@ if (lastExit !== 0) {
   console.log('  · ' + voice.trim().split('\n').pop());
 }
 
+// 8d. a sūtra path must quote the sūtras that exist — HARD: several steps once
+// carried an invented rule under a true number.
+const pathRules = await run(['bun', 'scripts/check-path-rules.ts']);
+if (lastExit !== 0) {
+  problems.push('sūtra paths:\n' + pathRules.trim());
+  console.log('  ✗ ' + pathRules.trim().split('\n').pop());
+} else {
+  console.log('  ✓ ' + pathRules.trim().split('\n').pop());
+}
+
 /*
   The three staleness gates that stood here are gone.
 

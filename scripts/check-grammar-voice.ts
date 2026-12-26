@@ -1,7 +1,8 @@
 #!/usr/bin/env bun
 /**
- * check-grammar-voice.ts — flags the sentences of content/grammar/, and of the
- * reader's explanations, on the path and off it, that break the voice of docs/VOICE.md.
+ * check-grammar-voice.ts — flags the sentences of content/grammar/, of the
+ * reader's explanations, on the path and off it, and of the sūtra paths, that
+ * break the voice of docs/VOICE.md.
  *
  * Two faults recur, and neither is caught by reading for sense, because the
  * sentence says something true:
@@ -81,7 +82,20 @@ function prose(md: string): string[] {
 type Flag = { file: string; line: number; kind: 'figure' | 'agency'; why: string; text: string };
 const flags: Flag[] = [];
 const corpus = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'static/data/readings.json'), 'utf-8')).sequence as any[];
+const PATHS = path.join(process.cwd(), 'static/content/paths/vyakarana');
+// a sūtra path: of its frontmatter only the description is prose; the tags and
+// the Key Terms lines go, and the lines stay where they are
+const pathProse = (md: string) => {
+  let front = false;
+  return md.split('\n').map((l) => {
+    if (l === '+++') { front = !front; return ''; }
+    if (front) return l.match(/^description = "(.*)"$/)?.[1] ?? '';
+    if (/^\*\*Key Terms|^@(?:sutra|prakriya)/.test(l)) return '';
+    return l.replace(/@\w+\[([^\]]*)\](?:\{([^}]*)\})?/g, (_, a, b) => b || a);
+  }).join('\n');
+};
 const sources: [string, string][] = [
+  ...fs.readdirSync(PATHS).sort().map((d): [string, string] => [`paths/${d}`, pathProse(fs.readFileSync(path.join(PATHS, d, 'path.md'), 'utf-8'))]),
   ...fs.readdirSync(DIR).filter((f) => f.endsWith('.md')).sort().map((f): [string, string] => [f, fs.readFileSync(path.join(DIR, f), 'utf-8')]),
   // one sentence to a line, so that a flag names the sentence
   ...corpus.filter((r) => r.vyakhya_en).map((r): [string, string] => [r.id, String(r.vyakhya_en ?? '').trim().replace(/([.?!:;]"?) +/g, '$1\n')])
@@ -104,5 +118,5 @@ const figs = flags.filter((x) => x.kind === 'figure');
 const agency = flags.filter((x) => x.kind === 'agency');
 for (const x of agency) console.log(`  ? ${x.file}:${x.line}  [${x.why}]  ${x.text.slice(0, 120)}`);
 for (const x of figs) console.log(`  ✗ ${x.file}:${x.line}  ${x.why}  ${x.text.slice(0, 120)}`);
-console.log(`voice (grammar and explanations): ${figs.length} figure(s), ${agency.length} sentence(s) giving the grammar a mind, to review`);
+console.log(`voice (grammar, explanations and sūtra paths): ${figs.length} figure(s), ${agency.length} sentence(s) giving the grammar a mind, to review`);
 if (figs.length) process.exit(1);

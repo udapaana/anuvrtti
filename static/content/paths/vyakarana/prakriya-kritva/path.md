@@ -97,7 +97,7 @@ The @deva[क्] is gone, but the affix is still @deva[कित्], and the @
 
 @deva[ह्रस्वस्य पिति कृति तुक्] — Before a @deva[कृत्] affix marked with @deva[प्], a root in a short vowel takes the augment @deva[तुक्] (= @deva[त्]).
 
-@deva[क्त्वा] is not marked with @deva[प्], and the rule does not apply to it. @deva[कृ] and @deva[त्वा] are simply joined:
+@deva[क्त्वा] is not marked with @deva[प्], and the rule does not apply to it. @deva[कृ] and @deva[त्वा] are joined without change:
 
 > @deva[कृ] + @deva[त्वा] → @deva[कृत्वा]
 

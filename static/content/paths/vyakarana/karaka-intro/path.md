@@ -109,7 +109,7 @@ Several things may be affected by one action. The @deva[कर्म] is the one
 The instrument is the chief tool or means — the thing without which the action couldn't happen:
 
 - @deva[दात्रेण लुनाति] "he cuts with a sickle" — the sickle is the chief means
-- @deva[परशुना छिनत्ति] "he chops with an axe" — the axe does the work
+- @deva[परशुना छिनत्ति] "he chops with an axe" — the axe is the means
 - @deva[चक्षुषा पश्यति] "he sees with his eyes" — eyes are the instrument of seeing
 
 @deva[साधकतम] means "most instrumental", and only the chief means is @deva[करण]. If one cuts grass with a sickle, holding it with the hand, and the sickle is regarded as the chief means, it is the sickle that is @deva[करण].

@@ -103,10 +103,10 @@ files go to a `claude/wip-translate-<id>` branch as they land
 
 ## Working on the sūtra path
 
-Read **`docs/PATH_AUTHORING.md` first**, especially the voice section — the
-existing paths anthropomorphize grammar ("meet five roots") and lean on
-decorative metaphor (verbs "grow from seeds," vowel grades as "gears") in a
-way nothing else on this site does, and there is no automated check for it.
+Read **`docs/PATH_AUTHORING.md` first**. Check every rule and example against the
+sūtra's commentary: the paths once taught many false ones, and `bun run check`
+tests only that a quoted sūtra is quoted rightly (`scripts/check-path-rules.ts`)
+and that the prose has none of the figures it knows.
 Edit `static/content/paths/vyakarana/<folder>/path.md` directly; ignore
 `docs/MARKUP_SUPPORT.md`, which documents a markup system from before this
 was a SvelteKit app.
