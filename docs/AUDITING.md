@@ -39,3 +39,33 @@ screeners". Every audit is logged there — method, findings, every correction.
 - Never let a reviewer see the answer it is checking (the blind sample, the
   double keying of scan text in `ramayana-condensed`).
 - Record the measured rate, not an impression.
+
+## Everything else we write
+
+The tiers above are for the analysis of a whole text. Readings and their
+explanations, grammar chapters and sūtra paths are checked in five steps:
+
+1. **The writer checks each statement against its source.** A rule is read in the
+   Kāśikā (`static/data/kashika.json`), a quoted line in `data/sources/`, a
+   meaning in the dictionary. Nothing is written from memory.
+2. **The automatic checks pass**: `bun run check`.
+3. **A second reader reads every line**, for grammar, for sense, and for whether
+   the Sanskrit is natural. The reader is told what kinds of error to expect, but
+   not what anyone has found. The reader reports, and edits nothing.
+4. **The writer tests each objection against the source** before accepting it. The
+   second reader is sometimes wrong too.
+5. **A random sample is read once more** by someone who has seen none of this. Its
+   error rate is written in the log below.
+
+Work is not deployed until step 4 is done. A person who knows Sanskrit should
+still read the stories, since none of these steps is that person.
+
+The second reading is not a formality. The 45 sūtra paths passed every automatic
+check and one careful reading by their reviser. Four second readers then found
+well over a hundred errors in them.
+
+### Log
+
+| Date | What | Read | Errors accepted | Sample error rate |
+|---|---|---|---|---|
+| Dec 2026 | sūtra paths | 44 paths | well over 100 | not yet sampled |

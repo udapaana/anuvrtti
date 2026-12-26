@@ -23,6 +23,12 @@ Read **`docs/VOICE.md`** before writing any English for the site: plain sentence
 no figures, no cheering, nothing that gives the grammar a mind, and every
 statement checked against its sentence.
 
+## Quality
+
+Nothing we write is deployed on its writer's word. Read *Everything else we
+write* in **`docs/AUDITING.md`**: each statement is checked against its source, a
+second reader reads every line, and a random sample is measured and logged.
+
 ## Working on the graded reader
 
 Read **`docs/AUTHORING.md` first**, and **`docs/AUTHORING-PLAN.md`** for what
