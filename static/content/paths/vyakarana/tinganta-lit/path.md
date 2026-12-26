@@ -111,6 +111,7 @@ Of the consonants of the reduplicate, only the **first** is retained; the rest a
 
 - @deva[स्मृ] → @deva[स्म-स्मृ] → @deva[स-स्मृ] → @deva[सस्मार]
 - @deva[त्यज्] → @deva[त्य-त्यज्] → @deva[त-त्यज्] → @deva[तत्याज]
+
 Of a cluster only the first consonant is left. But when @deva[श्], @deva[ष्] or @deva[स्] stands before a hard stop, the stop is left, by @ref[7.4.61]: @deva[स्था] → @deva[थ]-@deva[स्था] → @deva[त]-@deva[स्था] → @deva[तस्थौ].
 
 ---

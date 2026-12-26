@@ -22,7 +22,7 @@ The rules are placed as follows:
 |--------|--------------|-------|
 | @term[saṃhitā] | @ref[6.1.72] | Close proximity — where sandhi applies |
 | @term[ac] + @term[ac] | @ref[6.1.77]–@ref[6.1.111] | Vowel meeting vowel |
-| @term[hal] + @term[hal] | @ref[8.4.40]–@ref[8.4.68] | Consonant meeting consonant |
+| @term[hal] + @term[hal] | @ref[8.4.40]–@ref[8.4.65] | Consonant meeting consonant |
 | @term[visarga] | @ref[8.3.15]–@ref[8.3.48] | Final @deva[-स्]/@deva[-र्] changes |
 
 This path treats the vowels, in 6.1.
@@ -234,7 +234,7 @@ Most meetings of two vowels fall under these five.
 
 Say what results, and then look at the answer:
 
-1. @deva[वने + अत्र] → ? (Rule: @ref[6.1.87])
+1. @deva[वने] + @deva[अत्र] → ? (Rule: @ref[6.1.109])
 2. @deva[कवि + इव] → ? (Rule: @ref[6.1.101])
 3. @deva[मधु + आसीत्] → ? (Rule: @ref[6.1.77])
 4. @deva[तस्य + एव] → ? (Rule: @ref[6.1.88])

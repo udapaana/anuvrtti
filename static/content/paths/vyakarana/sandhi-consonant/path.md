@@ -30,9 +30,9 @@ To follow these rules, you need to know Panini's sound-groups:
 
 - @deva[झल्] = all non-nasal stops and @deva[श ष स ह] (the "obstruents")
 - @deva[जश्] = the five voiced unaspirated stops: @deva[ज ब ग ड द]
-- @deva[चर्] = the five voiceless unaspirated stops: @deva[च ट त क प]
+- @deva[चर्] = the five voiceless unaspirated stops @deva[च ट त क प], and the sibilants @deva[श ष स]
 - @deva[खर्] = all voiceless consonants (stops + sibilants)
-- @deva[झश्] = all voiced non-nasal consonants
+- @deva[झश्] = the voiced stops, aspirated and unaspirated: @deva[झ भ घ ढ ध ज ब ग ड द]
 
 We begin with the consonant at the end of a word.
 
@@ -62,7 +62,7 @@ Each stop becomes the one of its own class:
 | ------------------------------- | ------------------------------- | --------------------- |
 | @deva[वाच्] (speech)            | @deva[वाग्]                     | @deva[च्] → @deva[ग्] |
 | @deva[अग्निचित्] (fire-builder) | @deva[अग्निचिद्]                | @deva[त्] → @deva[द्] |
-| @deva[सम्राज्] (emperor)        | @deva[सम्राट्] → @deva[सम्राड्] | @deva[ट्] → @deva[ड्] |
+| @deva[सम्राज्] (emperor) | @deva[सम्राष्] → @deva[सम्राड्] | @deva[ष्] → @deva[ड्] (the @deva[ष्] is by @ref[8.2.36]) |
 | @deva[ककुभ्] (direction)        | @deva[ककुब्]                    | @deva[भ्] → @deva[ब्] |
 
 Before a pause the voiced stop may again become voiceless, by @ref[8.4.56]. So @deva[सत्] and @deva[सद्] are both correct at the end of a sentence, and texts usually write @deva[सत्].
@@ -94,9 +94,9 @@ The mapping:
 | Underlying form        | After this rule             | Context                 |
 | ---------------------- | --------------------------- | ----------------------- |
 | @deva[वाच्]            | @deva[वाक्] → @deva[वाग्]   | "speech" at word-end    |
-| @deva[त्यज्]           | @deva[त्यक्] → @deva[त्यग्] | "abandoner" at word-end |
+| @deva[त्यज्] | @deva[त्यग्] | "abandoner" at word-end |
 | @deva[पच्] + @deva[ता] | @deva[पक्ता]                | "cook" + agent suffix   |
-| @deva[यज्] + @deva[ति] | @deva[यक्ति] → @deva[इष्टि] | (further changes apply) |
+| @deva[भुज्] + @deva[ति] | @deva[भुग्] + @deva[ति] → @deva[भुक्ति] | "enjoyment" (@deva[ग्] → @deva[क्] by @ref[8.4.55]) |
 
 Take @deva[वाच्] "speech". At the end of a word it is @deva[वाक्] by this rule, and @deva[वाग्] by @ref[8.2.39]. Before a voiceless consonant we have @deva[वाक्पतिः] "lord of speech", and before a voiced one @deva[वाग्दानम्] "the giving of one's word".
 
@@ -116,12 +116,12 @@ The rule is of use chiefly inside words, where @ref[8.2.39] does not apply: @dev
 
 | Before      | + After      | = Result         | Change                                 |
 | ----------- | ------------ | ---------------- | -------------------------------------- |
-| @deva[वाक्] | @deva[दानम्] | @deva[वाग्दानम्] | @deva[क्] → @deva[ग्] before @deva[द्] |
-| @deva[तत्]  | @deva[ददाति] | @deva[तद्ददाति]  | @deva[त्] → @deva[द्] before @deva[द्] |
-| @deva[चित्] | @deva[भानु]  | @deva[चिद्भानु]  | @deva[त्] → @deva[द्] before @deva[भ्] |
-| @deva[सत्]  | @deva[गुरुः] | @deva[सद्गुरुः]  | @deva[त्] → @deva[द्] before @deva[ग्] |
+| @deva[युध्] | @deva[ध] (from @deva[त]) | @deva[युद्ध] | @deva[ध्] → @deva[द्] before @deva[ध्] |
+| @deva[लभ्] | @deva[ध] (from @deva[त]) | @deva[लब्ध] | @deva[भ्] → @deva[ब्] before @deva[ध्] |
+| @deva[दुघ्] | @deva[ध] (from @deva[त]) | @deva[दुग्ध] | @deva[घ्] → @deva[ग्] before @deva[ध्] |
+| @deva[बुध्] | @deva[धि] (from @deva[ति]) | @deva[बुद्धि] | @deva[ध्] → @deva[द्] before @deva[ध्] |
 
-In @deva[सद्गुरुः] "the true teacher", @deva[सत्] + @deva[गुरुः], the @deva[त्] has become @deva[द्] before @deva[ग्].
+In these the @deva[त्] of the affix has first become @deva[ध्] by @ref[8.2.40]. In @deva[सद्गुरुः] and @deva[वाग्दानम्] the first member is a @deva[पद], and its stop is already voiced by @ref[8.2.39].
 
 This rule makes a stop voiced before a voiced one. The next, @ref[8.4.55], makes it voiceless before a voiceless one.
 
@@ -141,10 +141,10 @@ So @deva[छिद्] + @deva[ता] is @deva[छेत्ता] "one who cut
 
 | Before      | + After   | = Result                       | Change                                     |
 | ----------- | --------- | ------------------------------ | ------------------------------------------ |
-| @deva[लभ्]  | @deva[ता] | @deva[लब्धा] → @deva[लप्ता]... | complex: see below                         |
-| @deva[भेद्] | @deva[ता] | @deva[भेत्ता]                  | @deva[द्] stays @deva[त्] before @deva[त्] |
-| @deva[युध्] | @deva[ति] | ... @deva[युत्] ...            | @deva[ध्] → @deva[त्] before @deva[ति]     |
-| @deva[दुघ्] | @deva[ति] | @deva[दुक्ति] → @deva[दोग्धि]  | (with further rules)                       |
+| @deva[लभ्] | @deva[स्यते] | @deva[लप्स्यते] | @deva[भ्] → @deva[प्] before @deva[स्] |
+| @deva[भेद्] | @deva[ता] | @deva[भेत्ता] | @deva[द्] → @deva[त्] before @deva[त्] |
+| @deva[युयुध्] | @deva[सु] | @deva[युयुत्सु] | @deva[ध्] → @deva[त्] before @deva[स्] |
+| @deva[धोघ्] | @deva[स्यति] | @deva[धोक्ष्यति] | @deva[घ्] → @deva[क्] before @deva[स्], and @deva[स्] → @deva[ष्] by @ref[8.3.59] |
 
 @deva[षट्पदः] "six-footed" is a bee. The word for six is @deva[षष्], which becomes @deva[षड्] at the end of a word by @ref[8.2.39], and @deva[षट्] before @deva[प्] by this rule.
 
@@ -174,7 +174,7 @@ A dental beside a palatal becomes the palatal that corresponds to it:
 | @deva[ध्] | @deva[झ्]         |
 | @deva[न्] | @deva[ञ्]         |
 
-The order does not matter. The dental may come before the palatal or after it, and in either case it is the dental that changes: @deva[यज्] + @deva[न] is @deva[यज्ञ] "sacrifice".
+The order does not matter. The dental may come before the palatal or after it, and in either case it is the dental that changes: @deva[यज्] + @deva[न] is @deva[यज्ञ] "sacrifice". But after @deva[श्] a dental stop or @deva[न्] does not change, by @ref[8.4.44]: @deva[प्रश्न] "question".
 
 **Examples:**
 
@@ -182,7 +182,7 @@ The order does not matter. The dental may come before the palatal or after it, a
 | ------------ | ------------ | --------------- | ---------------------------------------- |
 | @deva[सत्]   | @deva[चित्]  | @deva[सच्चित्]  | @deva[त्] → @deva[च्] before @deva[च्]   |
 | @deva[तत्]   | @deva[जयम्]  | @deva[तज्जयम्]  | @deva[त्] → @deva[ज्] before @deva[ज्]   |
-| @deva[तत्]   | @deva[शिवम्] | @deva[तच्छिवम्] | @deva[त्] → @deva[च्], @deva[श्] doubles |
+| @deva[तत्] | @deva[शिवम्] | @deva[तच्छिवम्] | @deva[त्] → @deva[च्], and @deva[श्] → @deva[छ्] by @ref[8.4.63] |
 | @deva[रामस्] | @deva[च]     | @deva[रामश्च]   | @deva[स्] → @deva[श्] before @deva[च्]   |
 
 In @deva[सच्चिदानन्दः], "being, consciousness, bliss", the @deva[त्] of @deva[सत्] has become @deva[च्] before @deva[चित्].
@@ -233,7 +233,7 @@ In both rules it is the dental that changes.
 
 **Key Terms:** @deva[यर्], @deva[अनुनासिक], @deva[वा]
 
-@deva[यरोऽनुनासिकेऽनुनासिको वा] -- For a @deva[यर्] letter (stops and semivowels) at word-end, there is optionally a nasal substitute when a nasal follows.
+@deva[यरोऽनुनासिकेऽनुनासिको वा] -- For a @deva[यर्] letter (any consonant but @deva[ह्]) at word-end, there is optionally a nasal substitute when a nasal follows.
 
 A final stop before a nasal may become the nasal of its own class. Both forms are correct.
 
@@ -256,7 +256,7 @@ The nasal substitute matches the place of the original stop:
 | @deva[एतत्] | @deva[नाम]     | @deva[एतद्नाम]       | @deva[एतन्नाम]    |
 | @deva[षट्]  | @deva[मासाः]   | @deva[षड्मासाः]      | @deva[षण्मासाः]   |
 
-The nasal form is the more usual: @deva[तन्मात्रम्] "that alone", @deva[षण्मासाः] "six months".
+The nasal form is the more usual: @deva[षण्मासाः] "six months". Before an affix that begins with a nasal it is always used: @deva[तन्मात्रम्] "that alone".
 
 In the Śivasaṅkalpa hymn we have @deva[तन्मे मनः शिवसङ्कल्पमस्तु], "may that mind of mine be of good resolve", where @deva[तत्] + @deva[मे] is @deva[तन्मे].
 
@@ -266,7 +266,7 @@ In the Śivasaṅkalpa hymn we have @deva[तन्मे मनः शिवस
 
 **Key Terms:** @deva[अट्], @deva[ण], @deva[न]
 
-@deva[अट्कुप्वाङ्नुम्व्यवायेऽपि] -- @deva[ण्] substitutes for @deva[न्] when @deva[र्] or @deva[ष्] precedes, even with intervening @deva[अट्] (vowels, @deva[ह्], @deva[य्], @deva[व्]), gutturals (@deva[कु]), labials (@deva[पु]), @deva[आङ्], or @deva[नुम्].
+@deva[अट्कुप्वाङ्नुम्व्यवायेऽपि] -- @deva[ण्] substitutes for @deva[न्] when @deva[र्] or @deva[ष्] precedes, even with intervening @deva[अट्] (vowels, @deva[ह्], @deva[य्], @deva[व्], @deva[र्]), gutturals (@deva[कु]), labials (@deva[पु]), @deva[आङ्], or @deva[नुम्].
 
 When @deva[र्], @deva[ष्] or @deva[ऋ] comes earlier in a word, a following @deva[न्] becomes @deva[ण्]. Vowels, semivowels other than @deva[ल्], gutturals and labials may stand between.
 
@@ -276,10 +276,10 @@ A dental, a palatal, a retroflex, @deva[ल्], @deva[श्] or @deva[स्] 
 
 | Word             | Analysis                                                                  | Why @deva[ण्]                                            |
 | ---------------- | ------------------------------------------------------------------------- | -------------------------------------------------------- |
-| @deva[ब्राह्मणः] | @deva[र्] ... @deva[अ] ... @deva[म्] ... @deva[अ] ... @deva[न] → @deva[ण] | @deva[र्] triggers, vowels and @deva[म्] are transparent |
+| @deva[ब्राह्मणः] | @deva[र्] ... आ ... @deva[ह्] ... @deva[म्] ... अ ... @deva[न] → @deva[ण] | vowels, @deva[ह्] and @deva[म्] may stand between |
 | @deva[करणम्]     | @deva[र्] ... @deva[अ] ... @deva[न] → @deva[ण]                            | @deva[र्] triggers, vowel is transparent                 |
 | @deva[नारायणः]   | @deva[र्] ... @deva[आ] ... @deva[य्] ... @deva[अ] ... @deva[न] → @deva[ण] | @deva[य्] is transparent                                 |
-| @deva[रामानुजः]  | No @deva[ण]                                                               | No @deva[न्] in the word                                 |
+| @deva[रामानुजः] | No @deva[ण] | @deva[र्] is in @deva[राम] and @deva[न्] in @deva[अनुज], two members of a compound |
 | @deva[कर्तनम्]   | No @deva[ण]                                                               | @deva[त्] intervenes (blocks retroflexion)               |
 
 This is why many words have @deva[ण]: @deva[कारण], @deva[भूषण], @deva[रामायण]. In each there is an @deva[र्] or @deva[ष्] before it.
@@ -341,13 +341,13 @@ This is @deva[षष्] + @deva[मासाः].
 
 Step 1: @deva[षष्] at word-end
 
-- By @ref[8.2.39], @deva[ष्] → @deva[ट्] (retroflex class final)
-- Result: @deva[षट्]
+- By @ref[8.2.39], @deva[ष्] → @deva[ड्]
+- Result: @deva[षड्]
 
-Step 2: @deva[षट्] + @deva[मासाः]
+Step 2: @deva[षड्] + @deva[मासाः]
 
-- @deva[ट्] before nasal @deva[म्]
-- By @ref[8.4.45] (optional nasalization), @deva[ट्] → @deva[ण्]
+- @deva[ड्] stands before the nasal @deva[म्]
+- By @ref[8.4.45] (optional nasalization), @deva[ड्] → @deva[ण्]
 - Result: @deva[षण्मासाः]
 
 All these rules belong to the last three pādas of the @deva[अष्टाध्यायी], where rules are applied in the order in which they stand.

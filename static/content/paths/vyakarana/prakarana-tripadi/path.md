@@ -33,7 +33,7 @@ The correct form is @deva[राजभ्याम्]. The @deva[न्] has be
 
 **Key Terms:** pūrvatra, asiddha
 
-@deva[पूर्वत्रा असिद्धम्] — [What follows] is treated as not accomplished with respect to what precedes.
+@deva[पूर्वत्र असिद्धम्] — [What follows] is treated as not accomplished with respect to what precedes.
 
 @sutra[8.2.1]
 
@@ -250,7 +250,7 @@ A dental, a palatal, a retroflex or @deva[ल्] prevents it: @deva[रथे�
 
 **Key Terms:** stu, ścu
 
-@deva[स्तोः श्चुना श्चुः] — @deva[स्]//@deva[त्]-class becomes @deva[श्]//@deva[च्]-class before @deva[श्]//@deva[च्]-class.
+@deva[स्तोः श्चुना श्चुः] — @deva[स्] and the @deva[त्]-class become @deva[श्] and the @deva[च्]-class beside @deva[श्] or the @deva[च्]-class, before it or after it.
 
 @sutra[8.4.40]
 
@@ -263,7 +263,7 @@ A dental, a palatal, a retroflex or @deva[ल्] prevents it: @deva[रथे�
 
 **Key Terms:** ṣṭu
 
-@deva[ष्टुना ष्टुः] — [@deva[स्]//@deva[त्]-class becomes] @deva[ष्]//@deva[ट्]-class before @deva[ष्]//@deva[ट्]-class.
+@deva[ष्टुना ष्टुः] — @deva[स्] and the @deva[त्]-class become @deva[ष्] and the @deva[ट्]-class beside @deva[ष्] or the @deva[ट्]-class, before it or after it.
 
 @sutra[8.4.41]
 

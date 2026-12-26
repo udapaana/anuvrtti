@@ -56,13 +56,13 @@ Here is the complete declension of @deva[देव] "god" (masculine a-stem):
 - The dual forms for Dat./Abl./Ins. are all @deva[देवाभ्याम्] — one form for three cases
 - Genitive and Locative dual share @deva[देवयोः]
 - Dative and Ablative plural share @deva[देवेभ्यः]
-- The stem @deva[अ] changes to @deva[ए], @deva[ऐ], or @deva[ओ] before certain endings
+- The stem @deva[अ] becomes @deva[आ] or @deva[ए] before certain endings, or joins with the ending as @deva[ऐ] or @deva[औ]
 
 The rules follow, beginning with the nominative.
 
 ---
 
-## 6.1.102 - Nominative Singular: देवः
+## 6.1.102 - Nominative and Accusative Plural: देवाः, देवान्
 
 **Key Terms:** @deva[प्रथमा], @deva[पूर्वसवर्ण], @deva[दीर्घ]
 
@@ -172,6 +172,7 @@ Without the rule we should have \*@deva[देवेभिः], which is in fact
 - @deva[नरैः] "by the men"
 - @deva[फलैः] "by the fruits" (neuter — same form!)
 - @deva[अश्वैः] "by the horses"
+
 ---
 ## 7.3.104 - Genitive/Locative Dual: देवयोः
 
@@ -231,6 +232,7 @@ A @deva[भ्] or a @deva[स्] is a @deva[झल्] consonant. So the rule 
 1. **Start:** @deva[देव] + @deva[ङि]
 2. **The @deva[ङ्] is a marker:** @deva[देव] + @deva[इ]
 3. **@deva[अ] + @deva[इ] → @deva[ए]:** @deva[देवे]
+
 **More examples:**
 
 - @deva[वने] "in the forest"

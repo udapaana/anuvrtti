@@ -81,7 +81,7 @@ The negative particle @deva[नञ्] compounds with a case-inflected word to f
 | @deva[ज्ञानम्]   | @deva[अज्ञानम्]   | non-knowledge   |
 | @deva[हिंसा]     | @deva[अहिंसा]     | non-violence    |
 
-Before a vowel, @deva[नञ्] → @deva[अन्]: @deva[अनर्थः] "meaningless," @deva[अनाचारः] "misconduct."
+Before a vowel, @deva[नञ्] → @deva[अन्]: @deva[अनर्थः] "harm, misfortune," @deva[अनाचारः] "misconduct."
 
 ---
 
@@ -127,7 +127,7 @@ When words stand in a relation expressible by "and" (@deva[च]), they form a @d
 
 **@deva[समाहार] examples:**
 
-- @deva[अहोरात्रम्] "day-and-night" (as a unit, neuter singular)
+- @deva[शिरोग्रीवम्] "head and neck" (as a unit, neuter singular)
 - @deva[पाणिपादम्] "hands-and-feet" (collective)
 
 ---
@@ -157,23 +157,25 @@ An adjective optionally compounds with its substantive — this is @deva[कर�
 | Compound          | Members                   | Meaning      |
 | ----------------- | ------------------------- | ------------ |
 | @deva[नीलोत्पलम्] | @deva[नील] + @deva[उत्पल] | blue lotus   |
-| @deva[महाराजः]    | @deva[महा] + @deva[राज]   | great king   |
-| @deva[प्रियसखा]   | @deva[प्रिय] + @deva[सखा] | dear friend  |
+| @deva[महाराजः] | @deva[महत्] + @deva[राजन्] | great king |
+| @deva[प्रियसखः] | @deva[प्रिय] + @deva[सखि] | dear friend |
 | @deva[परमेश्वरः]  | @deva[परम] + @deva[ईश्वर] | supreme lord |
 
 ---
 
 ## @ref[2.1.61] - सन्महत्परमोत्तमोत्कृष्टाः पूज्यमानैः
 
-**Key Terms:** @deva[सत्], @deva[महत्], @deva[द्विगु]
+**Key Terms:** @deva[सत्], @deva[महत्], @deva[परम]
 
-Words like @deva[सत्], @deva[महत्], @deva[परम] compound with honorific nouns. Related: @deva[द्विगु] — compounds with a numeral as first member:
+Words like @deva[सत्], @deva[महत्] and @deva[परम] are compounded with a noun for what is honoured: @deva[महापुरुषः], @deva[परमपुरुषः].
+
+Another kind of @deva[तत्पुरुष] has a numeral first. When it names a group it is called @deva[द्विगु], by @ref[2.1.52]:
 
 | @deva[द्विगु] compound | Meaning            |
 | -------------------- | ------------------ |
 | @deva[पञ्चगवम्]      | group of five cows |
 | @deva[त्रिलोकी]      | the three worlds   |
-| @deva[सप्तर्षयः]     | the seven seers    |
+| @deva[पञ्चपूली] | a group of five bundles |
 | @deva[चतुर्युगम्]    | the four ages      |
 
 ---
@@ -204,7 +206,7 @@ In a @deva[बहुव्रीहि] the first member keeps its own accent. T
 In reading, ask these questions in order:
 
 1. Does the compound mean "X **and** Y"? → @deva[द्वन्द्व]
-2. Is the first member an indeclinable? → @deva[अव्ययीभाव]
+2. Is the first member an indeclinable, and the whole an adverb? → @deva[अव्ययीभाव]
 3. Does the compound describe something **outside** its members ("one who has...")? → @deva[बहुव्रीहि]
 4. Is the second member primary? → @deva[तत्पुरुष] (or @deva[कर्मधारय] if appositional)
 
@@ -216,5 +218,5 @@ In reading, ask these questions in order:
 | @deva[लम्बकर्णः] | @deva[बहुव्रीहि] | "long-eared one" — describes an external entity  |
 | @deva[सीतारामौ]  | @deva[द्वन्द्व]  | "Sītā and Rāma"                                  |
 | @deva[यथाविधि]   | @deva[अव्ययीभाव] | "according to rule" — @deva[यथा] is indeclinable |
-| @deva[घनश्यामः]  | @deva[कर्मधारय]  | "cloud-dark one" — adjective + noun              |
+| @deva[घनश्यामः] | @deva[कर्मधारय] | "dark as a cloud" — the thing compared, then the quality (@ref[2.1.55]) |
 | @deva[चक्रपाणिः] | @deva[बहुव्रीहि] | "disc-handed" — refers to Viṣṇu                  |

@@ -39,7 +39,7 @@ In stems that end in a consonant (@deva[हलन्त]) the last consonant mee
 | Dat. Sg.  | @deva[मनसे]            |
 | Nom. Pl.  | @deva[मनांसि]          |
 
-**3. Stop-final stems (@deva[वाच्], @deva[दिश्], @deva[विद्]):**
+**3. Stop-final stems (@deva[वाच्], @deva[भिषज्], @deva[विद्]):**
 
 | Case      | @deva[वाच्] (speech, f.) |
 | --------- | ------------------------ |
@@ -48,7 +48,7 @@ In stems that end in a consonant (@deva[हलन्त]) the last consonant mee
 | Inst. Sg. | @deva[वाचा]              |
 | Nom. Pl.  | @deva[वाचः]              |
 
-**Key concept:** Consonant stems show **strong/weak alternation**. In strong cases (Nom., Voc., Acc. Sg. of masculine), the stem may lengthen its vowel or add @deva[नुम्]. In weak cases, the bare stem appears.
+**Strong and weak cases:** In the strong cases the stem may lengthen its vowel or add @deva[नुम्]. These are, in the masculine and feminine, the nominative and vocative in all numbers and the accusative singular and dual, and in the neuter the nominative and accusative plural. In the weak cases the bare stem appears.
 
 ---
 
@@ -60,7 +60,7 @@ When a word ends in a consonant cluster (@deva[संयोग]), the last conso
 
 The rule is needed in the nominative singular:
 
-- @deva[भगवन्त्] + @deva[स्] → @deva[भगवान्] (cluster @deva[न्त्स्] → only @deva[न्] remains after simplification)
+- @deva[भगवन्त्] + @deva[स्] → @deva[भगवान्] (@deva[स्] is dropped by @ref[6.1.68], and then the @deva[त्] of @deva[न्त्] by this rule)
 - @deva[गोमन्त्] + @deva[स्] → @deva[गोमान्]
 - @deva[कृतवन्त्] + @deva[स्] → @deva[कृतवान्]
 
@@ -75,8 +75,8 @@ A guttural (@deva[क्], @deva[ख्], @deva[ग्], @deva[घ्]) substitu
 | Stem          | Word-end      | Before vowel  | Explanation                       |
 | ------------- | ------------- | ------------- | --------------------------------- |
 | @deva[वाच्]   | @deva[वाक्]   | @deva[वाचा]   | @deva[च्] → @deva[क्] at word-end |
-| @deva[त्विष्] | @deva[ट्विट्] | @deva[त्विषा] | @deva[ष्] → @deva[ट्] at word-end |
-| @deva[दृश्]   | @deva[दृक्]   | @deva[दृशा]   | @deva[श्] → @deva[क्] at word-end |
+| @deva[भिषज्] | @deva[भिषक्] | @deva[भिषजा] | ज् → ग् → क् at word-end |
+| @deva[स्रज्] | @deva[स्रक्] | @deva[स्रजा] | ज् → ग् → क् at word-end |
 | @deva[पच्]    | @deva[पक्]    | @deva[पचा]    | @deva[च्] → @deva[क्] at word-end |
 
 Before vowel-initial endings, the original consonant appears unchanged.
@@ -120,7 +120,7 @@ So the stem @deva[राजन्] has three shapes: @deva[राजान्], 
 
 The @deva[न्] at the end of a nominal stem is elided when the word is a @deva[पद] (complete word-form):
 
-- @deva[राजन्] → @deva[राजा] (Nom., @deva[न्] drops before @deva[स्])
+- @deva[राजन्] → @deva[राजा] (Nom.; @deva[स्] is dropped first by @ref[6.1.68], and then @deva[न्] at the end of the word)
 - @deva[राजन्] + @deva[भ्याम्] → @deva[राजभ्याम्] (@deva[न्] drops before @deva[भ्])
 - @deva[राजन्] + @deva[भिः] → @deva[राजभिः]
 
@@ -137,9 +137,9 @@ But @deva[न्] is retained before vowel-initial endings:
 
 Before a voiceless consonant (@deva[खर्]), a voiced stop (@deva[झल्]) is replaced by its voiceless unaspirated counterpart (@deva[चर्]):
 
-- @deva[विद्] + @deva[ता] → @deva[वित्ता] (= @deva[विद् + ता], @deva[द्] → @deva[त्])
+- @deva[वेद्] + @deva[ता] → @deva[वेत्ता] "one who knows" (@deva[द्] → @deva[त्])
 - @deva[भेद्] + @deva[ता] → @deva[भेत्ता]
-- @deva[युज्] + @deva[ते] → @deva[युक्ते]
+- @deva[युज्] + @deva[त] → @deva[युक्त] (@deva[ज्] → @deva[ग्] by @ref[8.2.30], then @deva[ग्] → @deva[क्])
 
 It applies to every stem in a stop.
 
@@ -151,7 +151,7 @@ It applies to every stem in a stop.
 
 Stems formed with the @deva[क्विन्] affix show guttural substitution at word-end:
 
-- @deva[वाच्] → @deva[वाक्] (Nom. Sg.)
+- @deva[दिश्] → @deva[दिक्] (Nom. Sg.)
 - @deva[दृश्] → @deva[दृक्] (Nom. Sg.)
 
 ---

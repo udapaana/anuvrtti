@@ -62,7 +62,7 @@ For the @deva[इ] and @deva[उ] of stems called @deva[घि], @deva[गुण
 | @deva[गुरु]  | Abl./Gen. | @deva[उ] → @deva[ओ] | @deva[गुरोः]  |
 | @deva[वायु]  | Dat.      | @deva[उ] → @deva[ओ] | @deva[वायवे]  |
 
-The @deva[ए] / @deva[ओ] then undergoes @deva[अयादेश] before vowel-initial endings (e.g., @deva[ए] → @deva[अय्] before @deva[ए]).
+In the dative @deva[ए] then becomes @deva[अय्] and @deva[ओ] becomes @deva[अव्], by @ref[6.1.78]: @deva[अग्नये], @deva[गुरवे]. In the ablative and genitive the @deva[अ] of @deva[अस्] is absorbed instead, by @ref[6.1.110]: @deva[अग्नेः], @deva[गुरोः].
 
 ---
 
@@ -86,11 +86,11 @@ The augment @deva[नुम्] is added to a **neuter** stem ending in @deva[�
 This is specific to **neuter** @deva[इ]- and @deva[उ]-stems:
 
 - @deva[वारि] (water, n.) + @deva[इ] (Loc.) → @deva[वारिणि] "in water"
-- @deva[वारि] + @deva[आ] (Inst.) → @deva[वारिणा] "by water"
+- @deva[वारि] + @deva[ए] (Dat.) → @deva[वारिणे] "for water"
 - @deva[मधु] (honey, n.) + @deva[इ] (Loc.) → @deva[मधुनि] "in honey"
-- @deva[मधु] + @deva[आ] (Inst.) → @deva[मधुना] "by honey"
+- @deva[मधु] + @deva[ए] (Dat.) → @deva[मधुने] "for honey"
 
-A masculine stem of this kind has @deva[ना] in the instrumental singular by another rule, @ref[7.3.120]: @deva[अग्निना].
+In the instrumental singular a masculine or neuter stem of this kind has @deva[ना] by another rule, @ref[7.3.120]: @deva[अग्निना], @deva[वारिणा], @deva[मधुना].
 
 ---
 
@@ -104,8 +104,8 @@ Before a vowel of another kind, @deva[इ], @deva[उ], @deva[ऋ] and @deva[ऌ
 | -------------------- | ------------------------------------------ | --------------- |
 | @deva[इ] → @deva[य्] | @deva[अग्नि] + @deva[ओः] → @deva[अग्न्योः] | Gen./Loc. Du.   |
 | @deva[उ] → @deva[व्] | @deva[गुरु] + @deva[ओः] → @deva[गुर्वोः]   | Gen./Loc. Du.   |
-| @deva[इ] → @deva[य्] | @deva[दधि] + @deva[अत्र] → @deva[दध्यत्र]  | compound sandhi |
-| @deva[उ] → @deva[व्] | @deva[मधु] + @deva[अत्र] → @deva[मध्वत्र]  | compound sandhi |
+| @deva[इ] → @deva[य्] | @deva[दधि] + @deva[अत्र] → @deva[दध्यत्र] | between two words |
+| @deva[उ] → @deva[व्] | @deva[मधु] + @deva[अत्र] → @deva[मध्वत्र] | between two words |
 
 ---
 
@@ -127,10 +127,11 @@ The substitute @deva[अन्] (@deva[अनङ्]) replaces the finals of fou
 
 **Key Terms:** @deva[अच्], @deva[इयङ्], @deva[उवङ्]
 
-Before vowel-initial endings, @deva[इ] becomes @deva[इय्] and @deva[उ] becomes @deva[उव्] in certain stems (specifically @deva[श्नु]-class roots, monosyllabic stems, and @deva[भ्रू]):
+Before an ending that begins with a vowel, @deva[इ] becomes @deva[इय्] and @deva[उ] becomes @deva[उव्]. This is done in stems that end in the verbal affix @deva[श्नु], in roots that end in @deva[इ] or @deva[उ] (long or short), and in @deva[भ्रू]:
 
 - @deva[भ्रू] (eyebrow) → @deva[भ्रुवः] (Gen. Sg.)
-- @deva[स्त्री] (woman) → special declension with @deva[इय्] in some forms
+- @deva[श्री] (fortune) → @deva[श्रियौ] (Nom. Du.)
+- @deva[स्त्री] (woman) has @deva[इय्] by a rule of its own, @ref[6.4.79]: @deva[स्त्रियौ]
 
 ---
 
@@ -138,7 +139,7 @@ Before vowel-initial endings, @deva[इ] becomes @deva[इय्] and @deva[उ]
 
 **Key Terms:** @deva[उगित्], @deva[सर्वनामस्थान], @deva[नुम्]
 
-Stems with indicatory @deva[उ], @deva[ऋ], @deva[ऌ] and @deva[अञ्च्]-type stems get @deva[नुम्] augment in strong cases. This applies to participial stems like @deva[भवत्]:
+Stems with indicatory @deva[उ], @deva[ऋ] or @deva[ऌ], and stems in @deva[अञ्च्], take the augment @deva[नुम्] in the strong cases. So @deva[भवत्] "you", and stems with the affix @deva[ईयस्]:
 
 - @deva[भवान्], @deva[भवन्तौ], @deva[भवन्तः]
 - @deva[श्रेयान्], @deva[श्रेयांसौ], @deva[श्रेयांसः]

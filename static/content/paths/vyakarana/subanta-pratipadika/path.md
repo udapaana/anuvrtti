@@ -50,9 +50,9 @@ Add a secondary suffix to an existing noun, and you derive a new noun:
 
 | Base noun                 | Suffix       | Stem             | Meaning                 |
 | ------------------------- | ------------ | ---------------- | ----------------------- |
-| @deva[राम]                | @deva[अण्]   | @deva[रामायण]    | "relating to Rama"      |
+| @deva[शिव] | @deva[अण्] | @deva[शैव] | "relating to Śiva" |
 | @deva[विद्या] "knowledge" | @deva[मतुप्] | @deva[विद्यावत्] | "one who has knowledge" |
-| @deva[पुत्र] "son"        | @deva[ठक्]   | @deva[पौत्रिक]   | "relating to a son"     |
+| @deva[दधि] "curds" | @deva[ठक्] | @deva[दाधिक] | "prepared in curds" |
 
 **3. @deva[समास] — Compound Stems**
 
@@ -68,7 +68,7 @@ Combine two or more words into one stem:
 
 Many stems are not derived from anything else that the grammar names:
 
-@deva[देव] "god," @deva[वन] "forest," @deva[कन्या] "girl," @deva[अग्नि] "fire," @deva[गुरु] "teacher," @deva[नदी] "river," @deva[मधु] "honey"
+@deva[देव] "god", @deva[वन] "forest", @deva[अग्नि] "fire", @deva[गुरु] "teacher", @deva[पितृ] "father", @deva[मधु] "honey"
 
 All four kinds are @deva[प्रातिपदिक]. Two sūtras define the term.
 
@@ -95,7 +95,7 @@ There are three conditions, and all must hold:
 | @deva[देव]   | god     | Meaningful, not a root, not an affix |
 | @deva[राजन्] | king    | Meaningful, not a root, not an affix |
 | @deva[वन]    | forest  | Meaningful, not a root, not an affix |
-| @deva[कन्या] | girl    | Meaningful, not a root, not an affix |
+| @deva[मधु] | honey | Meaningful, not a root, not an affix |
 | @deva[अग्नि] | fire    | Meaningful, not a root, not an affix |
 | @deva[गुरु]  | teacher | Meaningful, not a root, not an affix |
 | @deva[पितृ]  | father  | Meaningful, not a root, not an affix |
@@ -134,7 +134,7 @@ The word @deva[च], "and", adds these to the stems of @ref[1.2.45]. A @deva[क
 
 | Base               | + Suffix     | = Stem        | Meaning              |
 | ------------------ | ------------ | ------------- | -------------------- |
-| @deva[राम]         | @deva[अण्]   | @deva[रामायण] | "relating to Rama"   |
+| @deva[शिव] | @deva[अण्] | @deva[शैव] | "relating to Śiva" |
 | @deva[दक्ष]        | @deva[अण्]   | @deva[दाक्ष]  | "relating to Daksha" |
 | @deva[धन] "wealth" | @deva[मतुप्] | @deva[धनवत्]  | "wealthy"            |
 
@@ -146,7 +146,7 @@ The word @deva[च], "and", adds these to the stems of @ref[1.2.45]. A @deva[क
 | @deva[पीत] + @deva[अम्बर]   | @deva[पीताम्बर]  | "yellow-robed"     |
 | @deva[बहु] + @deva[व्रीहि]  | @deva[बहुव्रीहि] | "having much rice" |
 
-So @deva[कर्तृ], @deva[रामायण] and @deva[राजपुरुष] are @deva[प्रातिपदिक], and take the case endings.
+So @deva[कर्तृ], @deva[शैव] and @deva[राजपुरुष] are @deva[प्रातिपदिक], and take the case endings.
 
 ---
 
@@ -170,7 +170,7 @@ Each case has three numbers: singular (@deva[एकवचन]), dual (@deva[द�
 
 ---
 
-## 4.1.2 - स्वौजसमौट्छष्टाभ्याम्भिस्ङेभ्याम्भ्यस्ङसिभ्याम्भ्यस्ङसोसाम्ङ्योस्सुप्
+## 4.1.2 - स्वौजसमौट्छष्टाभ्याम्भिस्ङेभ्याम्भ्यस्ङसिभ्याम्भ्यस्ङसोसाङ्ङ्योस्सुप्
 
 **Key Terms:** @deva[सुप्], @deva[विभक्ति], @deva[प्रत्यय]
 
@@ -194,8 +194,8 @@ Many of these endings contain @deva[इत्] letters (markers) that are delete
 
 | Ending     | Marker    | Real form  | Purpose of marker                            |
 | ---------- | --------- | ---------- | -------------------------------------------- |
-| @deva[जस्] | @deva[ज्] | @deva[अस्] | @deva[ज्] triggers special neuter rules      |
-| @deva[औट्] | @deva[ट्] | @deva[औ]   | @deva[ट्] prevents certain sandhi operations |
+| @deva[जस्] | @deva[ज्] | @deva[अस्] | @deva[ज्] keeps @deva[जस्] apart from @deva[शस्], so that a rule may name it alone |
+| @deva[औट्] | @deva[ट्] | @deva[औ] | @deva[ट्] forms the abbreviation @deva[सुट्], the first five endings |
 | @deva[शस्] | @deva[श्] | @deva[अस्] | @deva[श्] triggers special rules             |
 | @deva[टा]  | @deva[ट्] | @deva[आ]   | @deva[ट्] marks this as a replacement target |
 
@@ -259,9 +259,9 @@ A @deva[पद] is a **word**, a thing that can be used in a sentence. A stem or
 
 ## 1.4.103 - सुपः
 
-**Key Terms:** @deva[सुप्], @deva[विभक्ति]
+**Key Terms:** @deva[सुप्], @deva[एकवचन], @deva[द्विवचन], @deva[बहुवचन], @deva[विभक्ति]
 
-The @deva[सुप्] endings are called @deva[विभक्ति].
+In each set of three @deva[सुप्] endings the first is called @deva[एकवचन], the second @deva[द्विवचन] and the third @deva[बहुवचन]: @deva[सु] is singular, @deva[औ] dual, @deva[जस्] plural. By the next rule, @ref[1.4.104], each set of three is called @deva[विभक्ति].
 
 @deva[विभक्ति] means "division". The endings divide the parts that nouns play in a sentence:
 
@@ -277,7 +277,7 @@ The @deva[सुप्] endings are called @deva[विभक्ति].
 
 **Why there is a term:** other rules need to speak of all these endings at once.
 
-The verb endings, @deva[तिङ्], are also called @deva[विभक्ति] by @ref[1.4.104]. Of a noun the word always means @deva[सुप्].
+The verb endings, @deva[तिङ्], are called @deva[विभक्ति] by the same rule. Of a noun the word always means @deva[सुप्].
 
 ---
 
@@ -291,7 +291,7 @@ The changes that a stem undergoes before an ending depend on its last sound. Gra
 | ----------- | ---------------------------------------- | ------------------ | --------------- |
 | @deva[अ]    | @deva[देव], @deva[वन], @deva[बाल]        | masc., neut.       | @deva[अ]-stems  |
 | @deva[आ]    | @deva[कन्या], @deva[बाला], @deva[विद्या] | fem.               | @deva[आ]-stems  |
-| @deva[इ]    | @deva[अग्नि], @deva[कवि], @deva[मति]     | masc., fem.        | @deva[इ]-stems  |
+| @deva[इ] | @deva[अग्नि], @deva[मति], @deva[वारि] | masc., fem., neut. | @deva[इ]-stems |
 | @deva[ई]    | @deva[नदी], @deva[देवी], @deva[लक्ष्मी]  | fem.               | @deva[ई]-stems  |
 | @deva[उ]    | @deva[गुरु], @deva[शिशु], @deva[मधु]     | masc., fem., neut. | @deva[उ]-stems  |
 | @deva[ऊ]    | @deva[भू], @deva[वधू], @deva[चमू]        | fem.               | @deva[ऊ]-stems  |
@@ -305,7 +305,7 @@ The changes that a stem undergoes before an ending depend on its last sound. Gra
 | @deva[स्]   | @deva[मनस्], @deva[तपस्]    | Neuter @deva[अस्]-stems                    |
 | @deva[त्]   | @deva[मरुत्], @deva[भगवत्]  | Includes @deva[वत्]/@deva[मत्] possessives |
 | @deva[द्]   | @deva[विपद्], @deva[सम्पद्] | Fewer in number                            |
-| @deva[श्]   | @deva[दिश्], @deva[विश्]    | Direction words                            |
+| @deva[श्] | @deva[दिश्] "direction", @deva[विश्] "people" | Few in number |
 
 **Why this classification matters:**
 

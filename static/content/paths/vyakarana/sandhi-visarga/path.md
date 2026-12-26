@@ -40,7 +40,7 @@ There are two steps:
 
 | What Follows                    | Result               | Example             |
 | ------------------------------- | -------------------- | ------------------- |
-| Voiceless stop or pause         | @deva[ः] (visarga)   | @deva[रामः तिष्ठति] |
+| Voiceless guttural or labial, or pause | ः (@deva[विसर्ग]) | @deva[रामः करोति] |
 | Voiced consonant or @deva[अ], after @deva[अ] | @deva[ओ] | @deva[रामो गच्छति] |
 | Voiced sound after @deva[आ] | dropped | @deva[देवा गच्छन्ति] |
 | Voiced sound after other vowels | @deva[र्] | @deva[मुनिरागच्छति] |
@@ -52,7 +52,7 @@ The rules below follow this order.
 
 ## 8.2.66 - Final स् Becomes रु
 
-**Key Terms:** @deva[सस्], @deva[रु], @deva[ससजुष्], @deva[पदान्त]
+**Key Terms:** @deva[स्], @deva[रु], @deva[ससजुष्], @deva[पदान्त]
 
 At the end of a word @deva[स्] is replaced by @deva[रु]. So is the @deva[ष्] of @deva[सजुष्] "companion".
 
@@ -73,7 +73,7 @@ The substitute is called @deva[रु], and not @deva[र्], for a reason. The
 
 **Key Terms:** @deva[खर्], @deva[अवसान], @deva[विसर्जनीय]
 
-@deva[खरवसानयोर्विसर्जनीयः] — For the @deva[र्] that arose from @deva[रु], visarga (@deva[ः]) substitutes when what follows is a voiceless consonant (@deva[खर्]) or a pause (@deva[अवसान]).
+@deva[खरवसानयोर्विसर्जनीयः] — For a @deva[र्] at the end of a word, whether it comes from @deva[रु] or is original, visarga (@deva[ः]) is substituted before a voiceless consonant (@deva[खर्]) or a pause (@deva[अवसान]).
 
 Before a voiceless consonant, and before a pause, @deva[र्] becomes @deva[ः].
 
@@ -81,7 +81,7 @@ Before @deva[च], @deva[ट], @deva[त] and their aspirates, and before the si
 
 | Input                          | Following Sound      | Result               |
 | ------------------------------ | -------------------- | -------------------- |
-| @deva[रामस्] + @deva[तिष्ठति]  | @deva[त] (voiceless) | @deva[रामः तिष्ठति]  |
+| @deva[रामस्] + @deva[खादति] | @deva[ख] (voiceless) | @deva[रामः खादति] |
 | @deva[नरस्] + @deva[करोति]     | @deva[क] (voiceless) | @deva[नरः करोति]     |
 | @deva[वायुस्] + @deva[प्रवहति] | @deva[प] (voiceless) | @deva[वायुः प्रवहति] |
 | @deva[रामस्] + (pause)         | sentence-end         | @deva[रामः]          |
@@ -236,7 +236,7 @@ Before a vowel @deva[म्] remains: @deva[फलम् अस्ति], writt
 
 **Key Terms:** @deva[अनुस्वार], @deva[यय्], @deva[परसवर्ण]
 
-@deva[अनुस्वारस्य ययि परसवर्णः] — Before any consonant but a sibilant or @deva[ह्], @deva[अनुस्वार] is replaced by the nasal of that consonant's class.
+@deva[अनुस्वारस्य ययि परसवर्णः] — Before a stop, @deva[अनुस्वार] is replaced by the nasal of that stop's class. Before @deva[य्], @deva[ल्] and @deva[व्] it is replaced by a nasal @deva[य्], @deva[ल्] or @deva[व्].
 
 There are five classes of stops, and so five nasals:
 
@@ -289,13 +289,13 @@ The changes in one table:
 | Context                                | Rule              | Result                            | Example                           |
 | -------------------------------------- | ----------------- | --------------------------------- | --------------------------------- |
 | @deva[स्] at word-end                  | @ref[8.2.66]      | → @deva[रु] (intermediate)        | @deva[रामस्] → @deva[रामर्]       |
-| @deva[र्] before voiceless / pause     | @ref[8.3.15]      | → @deva[ः]                        | @deva[रामः तिष्ठति]               |
+| @deva[र्] before voiceless / pause | @ref[8.3.15] | → ः | @deva[रामः करोति] |
 | @deva[अ] + @deva[रु] before @deva[अ] or a voiced consonant | @ref[6.1.113], @ref[6.1.114] | → @deva[ओ] | @deva[रामो गच्छति] |
 | @deva[अ] + @deva[रु] before another vowel | @ref[8.3.17], @ref[8.3.19] | → usually dropped | @deva[राम इह] |
 | @deva[आ] + @deva[रु] before a voiced sound | @ref[8.3.17], @ref[8.3.22] | → dropped | @deva[देवा गच्छन्ति] |
 | Other vowel + @deva[रु] before a voiced sound | (no further rule) | → @deva[र्] | @deva[मुनिर्गच्छति] |
-| @deva[ः] before @deva[च/छ]             | @ref[8.3.34]      | → @deva[श्]                       | @deva[नरश्चरति]                   |
-| @deva[ः] before @deva[ट/ठ]             | @ref[8.3.34]      | → @deva[ष्]                       | @deva[नरष्टीकते]                  |
+| ः before @deva[च]/@deva[छ] | @ref[8.3.34], @ref[8.4.40] | → @deva[श्] | @deva[नरश्चरति] |
+| ः before @deva[ट]/@deva[ठ] | @ref[8.3.34], @ref[8.4.41] | → @deva[ष्] | @deva[नरष्टीकते] |
 | @deva[ः] before @deva[त/थ]             | @ref[8.3.34]      | → @deva[स्]                       | @deva[नमस्ते]                     |
 | @deva[ः] before @deva[श/ष/स]           | @ref[8.3.36]      | → optionally stays or assimilates | @deva[नरः शेते] / @deva[नरश्शेते] |
 | @deva[म्] before consonant             | @ref[8.3.23]      | → @deva[ं]                        | @deva[वनं गच्छति]                 |

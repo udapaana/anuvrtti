@@ -34,7 +34,7 @@ Stems ending in @deva[आ] form the largest class of @term[strīliṅga] (femini
 | Case      | @deva[देव] (m.) | @deva[सेना] (f.) | Key difference               |
 | --------- | --------------- | ---------------- | ---------------------------- |
 | Nom. Sg.  | @deva[देवः]     | @deva[सेना]      | no @deva[विसर्ग]             |
-| Inst. Sg. | @deva[देवेन]    | @deva[सेनया]     | @deva[-एन] vs. @deva[-या]    |
+| Inst. Sg. | @deva[देवेन] | @deva[सेनया] | -एन vs. -अया |
 | Dat. Sg.  | @deva[देवाय]    | @deva[सेनायै]    | @deva[-आय] vs. @deva[-आयै]   |
 | Abl. Sg.  | @deva[देवात्]   | @deva[सेनायाः]   | @deva[-आत्] vs. @deva[-आयाः] |
 | Gen. Sg.  | @deva[देवस्य]   | @deva[सेनायाः]   | @deva[-स्य] vs. @deva[-आयाः] |
@@ -48,7 +48,7 @@ Stems ending in @deva[आ] form the largest class of @term[strīliṅga] (femini
 
 Before the case-ending @deva[ओस्] (Gen./Loc. dual) and before @deva[आ] of the Instrumental singular, @deva[ए] substitutes for the final @deva[आ] of the feminine stem.
 
-This produces the characteristic @deva[-या] and @deva[-योः] forms:
+These are the forms in -@deva[अया] and -@deva[अयोः]:
 
 - @deva[सेना] + @deva[आ] (Inst.) → @deva[सेने] + @deva[आ] → @deva[सेनया], by @ref[6.1.78]
 - @deva[सेना] + @deva[ओस्] (Gen./Loc. Du.) → @deva[सेने] + @deva[ओस्] → @deva[सेनयोः]
@@ -66,6 +66,7 @@ In Vocative singular, @deva[ए] substitutes for the final @deva[आ]:
 - @deva[हे सेने] "O army!"
 - @deva[हे विद्ये] "O knowledge!"
 - @deva[हे कन्ये] "O maiden!"
+
 The ending itself is dropped, by @ref[6.1.69].
 
 ---
@@ -121,7 +122,7 @@ Before @deva[आम्], the ending of the genitive plural, the augment @deva[�
 
 ## concept - The Nominative and Accusative Plural
 
-The endings are @deva[अस्] in both. @deva[आ] + @deva[अस्] is @deva[आस्] by @ref[6.1.101], and the @deva[स्] becomes @deva[विसर्ग]:
+The endings are @deva[अस्] in both. @deva[आ] + @deva[अस्] is @deva[आस्], in the nominative by @ref[6.1.101] and in the accusative by @ref[6.1.102]. The @deva[स्] becomes @deva[विसर्ग]:
 
 - @deva[सेनाः] "the armies"
 - @deva[विद्याः] "the knowledges"
@@ -148,6 +149,6 @@ The endings are @deva[अस्] in both. @deva[आ] + @deva[अस्] is @deva
 
 Most adjectives also form feminines in @deva[-आ]:
 
-- @deva[सुन्दरा] "beautiful (f.)" from @deva[सुन्दर]
+- @deva[शोभना] "beautiful (f.)" from @deva[शोभन]
 - @deva[बाला] "young (f.)" from @deva[बाल]
 - @deva[प्रिया] "beloved (f.)" from @deva[प्रिय]

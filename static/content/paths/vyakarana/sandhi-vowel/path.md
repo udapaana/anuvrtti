@@ -249,17 +249,17 @@ But in @deva[सः] + @deva[अहम्], "that am I", the @deva[ः] first be
 
 **Key Terms:** @deva[इक्], @deva[असवर्ण], @deva[ह्रस्व], @deva[शाकल्य]
 
-@deva[इकोऽसवर्णे शाकल्यस्य हृस्वश्च] — According to the teacher Shakalya, an @pratyahara[ik] vowel before a dissimilar vowel may optionally remain as a short vowel (with hiatus), instead of becoming a semivowel by @ref[6.1.77].
+@deva[इकोऽसवर्णे शाकल्यस्य ह्रस्वश्च] — According to the teacher Shakalya, an @pratyahara[ik] vowel before a dissimilar vowel may optionally remain as a short vowel (with hiatus), instead of becoming a semivowel by @ref[6.1.77].
 
 The vowels may also be left apart, and a long one is then shortened.
 
 | Standard (@ref[6.1.77])                   | Shakalya option | Meaning                            |
 | ----------------------------------------- | --------------- | ---------------------------------- |
 | @deva[दधि] + @deva[अत्र] = @deva[दध्यत्र] | @deva[दधि अत्र] | "yogurt here"                      |
-| @deva[मधु] + @deva[अरिः] = @deva[मध्वरिः] | @deva[मधु अरिः] | "honey-enemy (bee)"                |
+| @deva[मधु] + @deva[अत्र] = @deva[मध्वत्र] | @deva[मधु अत्र] | "honey here" |
 | @deva[नदी] + @deva[अत्र] = @deva[नद्यत्र] | @deva[नदि अत्र] | "river here" (@deva[ई] → @deva[इ]) |
 
-This is found chiefly in the Veda. Classical prose and verse use the semivowel.
+This is found chiefly in the Veda. Classical prose and verse use the semivowel, and inside a compound it is the only form.
 
 @deva[शाकल्य] was a grammarian before @deva[पाणिनि], and a recension of the @deva[ऋग्वेद] bears his name. The @deva[अष्टाध्यायी] records the opinions of several such teachers.
 
@@ -331,7 +331,7 @@ When two vowels meet, apply the first matching rule:
 | @deva[प्रगृह्य] (dual @deva[ई/ऊ/ए]) | Any vowel                        | @ref[1.1.11]  | No change              | @deva[हरी एतौ]                                  |
 | @deva[अक्] (simple)                 | Savarna                          | @ref[6.1.101] | Long vowel             | @deva[न] + @deva[अपि] = @deva[नापि]             |
 | @deva[अ/आ]                          | @pratyahara[ik] (@deva[इ/उ/ऋ/ऌ]) | @ref[6.1.87]  | Guna                   | @deva[देव] + @deva[इन्द्रः] = @deva[देवेन्द्रः] |
-| @deva[अ/आ]                          | @deva[एच्] (diphthong)           | @ref[6.1.88]  | Vrddhi                 | @deva[सद] + @deva[एव] = @deva[सदैव]             |
+| @deva[अ/आ]                          | @deva[एच्] (diphthong)           | @ref[6.1.88]  | Vrddhi                 | @deva[सदा] + @deva[एव] = @deva[सदैव]             |
 | Word-final @deva[ए/ओ]               | Short @deva[अ]                   | @ref[6.1.109] | Purva-rupa (ऽ)         | @deva[सो] + @deva[अपि] = @deva[सोऽपि]           |
 | @pratyahara[ik] (@deva[इ/उ/ऋ/ऌ])    | Dissimilar vowel                 | @ref[6.1.77]  | Semivowel              | @deva[इति] + @deva[अपि] = @deva[इत्यपि]         |
 | @deva[एच्] (diphthong)              | Any vowel                        | @ref[6.1.78]  | @deva[अय्/आय्/अव्/आव्] | @deva[ने] + @deva[अनम्] = @deva[नयनम्]          |
