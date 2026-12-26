@@ -51,7 +51,7 @@ The case relation is understood but not overtly expressed in the compound.
 
 **Key Terms:** @deva[तत्पुरुष]
 
-From this heading as far as 2.2.23 the compounds are called @deva[तत्पुरुष]. In a @deva[तत्पुरुष] the **second** member is the chief one, and the first qualifies it.
+From this heading as far as @ref[2.2.22] the compounds are called @deva[तत्पुरुष]. In a @deva[तत्पुरुष] the **second** member is the chief one, and the first qualifies it.
 
 **Sub-types by case relation:**
 
