@@ -31,7 +31,7 @@ Two more follow it, each longer, and each already retold in the reader:
 
 ## The path
 
-89 readings we had and 71 written for it, in fifteen stages. A stage ends when its
+89 readings we had and 95 written for it, in nineteen stages. A stage ends when its
 passages can be read, not when a date comes.
 
 By stage 10 a reader has met 109 of the 111 words of the crab's tale. The
@@ -287,32 +287,94 @@ The two boons and the exile, in prose, up to the point where the poem takes over
 | 150 | ex591 (new) | the promise |
 | 151 | ex592 (new) | no greater duty |
 
-**Then the verses**: Rāmāyaṇa 2.16.1–55, condensed, Kaikeyī tells Rāma. 412 words, of which the path has taught 82%.
+**Then the verses**: Rāmāyaṇa 2.16.1–55, condensed, Kaikeyī tells Rāma. 412 words, of which the path has taught 83%.
 
-### 14. The sons of Pāṇḍu
+### 14. Sītā follows
 
-Who the five brothers are, by all their names, and how they come to the last road.
+Rāma tells his wife that she must stay. The words of husband and wife, of virtue and fault, and of a road with thorns; then the argument in prose.
 
 | | reading | what it is for |
 |--:|---|---|
-| 152 | ex593 (new) | five brothers |
-| 153 | ex594 (new) | their other names |
-| 154 | ex595 (new) | the pond in the forest |
-| 155 | ex596 (new) | the last journey |
+| 152 | ex603 (new) | Rāma tells Sītā |
+| 153 | ex604 (new) | words for husband and wife |
+| 154 | ex605 (new) | a road with thorns |
+| 155 | ex606 (new) | the evils of the forest |
+| 156 | ex607 (new) | a wife who followed Death |
+| 157 | ex625 (new) | always the same |
+| 158 | ex608 (new) | what heaven is |
 
-### 15. The dog
+**Then the verses**: Rāmāyaṇa 2.24.1 to 2.27.32, condensed, Sītā answers Rāma. 387 words, 80% taught.
+
+### 15. Bharata
+
+Bharata comes home to a kingdom he does not want, and goes to the forest to give it back.
+
+| | reading | what it is for |
+|--:|---|---|
+| 159 | ex609 (new) | Bharata comes home |
+| 160 | ex610 (new) | two brothers in the forest |
+| 161 | ex611 (new) | Bharata asks |
+| 162 | ex612 (new) | a promise is a debt |
+
+**Then the verses**: Rāmāyaṇa 2.97.1 to 2.99.16, condensed, Bharata begs Rāma to return. 272 words, 81% taught.
+
+### 16. The sandals
+
+A vow, a refusal and a pair of sandals. The conditional use of the विधिलिङ्, and the dual in -ए.
+
+| | reading | what it is for |
+|--:|---|---|
+| 163 | ex626 (new) | a teacher asks |
+| 164 | ex613 (new) | a harsh vow |
+| 165 | ex614 (new) | what cannot be |
+| 166 | ex615 (new) | two sandals |
+| 167 | ex616 (new) | fourteen years |
+
+**Then the verses**: Rāmāyaṇa 2.103.8 to 2.104.22+4, condensed, Rāma gives his sandals. 224 words, 82% taught.
+
+### 17. The sons of Pāṇḍu
+
+Who the five brothers are, by all their names, and how they come to the last road; then why each one falls.
+
+| | reading | what it is for |
+|--:|---|---|
+| 168 | ex593 (new) | five brothers |
+| 169 | ex594 (new) | their other names |
+| 170 | ex617 (new) | names of the brothers and their wife |
+| 171 | ex618 (new) | small faults |
+| 172 | ex595 (new) | the pond in the forest |
+| 173 | ex596 (new) | the last journey |
+| 174 | ex619 (new) | why each one falls |
+
+**Then the verses**: Mahābhārata 17.2.1–26, condensed, the falls on the way. 268 words, 83% taught.
+
+### 18. The dog
 
 The argument at the gate of heaven, in prose. How it ends is left to the verses.
 
 | | reading | what it is for |
 |--:|---|---|
-| 156 | ex601 (new) | names of a god and of a king |
-| 157 | ex597 (new) | a chariot comes |
-| 158 | ex598 (new) | devoted to me |
-| 159 | ex599 (new) | the dead and the living |
-| 160 | ex600 (new) | before the verses |
+| 175 | ex601 (new) | names of a god and of a king |
+| 176 | ex597 (new) | a chariot comes |
+| 177 | ex598 (new) | devoted to me |
+| 178 | ex599 (new) | the dead and the living |
+| 179 | ex600 (new) | before the verses |
 
-**Then the verses**: Mahābhārata 17.3.1–25, condensed, Yudhiṣṭhira, Indra and the dog. 280 words, of which the path has taught 81%.
+**Then the verses**: Mahābhārata 17.3.1–25, condensed, Yudhiṣṭhira, Indra and the dog. 280 words, 85% taught.
+
+### 19. Heaven
+
+Who the dog was; then the dark road, the voices, and what Yudhiṣṭhira chooses.
+
+| | reading | what it is for |
+|--:|---|---|
+| 180 | ex620 (new) | an enemy on a throne |
+| 181 | ex621 (new) | a dark road |
+| 182 | ex622 (new) | voices |
+| 183 | ex623 (new) | the choice |
+| 184 | ex624 (new) | before the verses |
+
+**Then the verses**: Mahābhārata 18.1.4 to 18.2.52, condensed, Yudhiṣṭhira in heaven. 343 words, 83% taught.
 
 ## Rules for the path
 
@@ -368,9 +430,9 @@ second shares most of its words and its verse. The third is the hardest: it has 
 members of compounds in a thousand words where the condensed Rāmāyaṇa has 103, and
 a vocabulary of its own.
 
-Those figures were taken after stage 10. Stages 11 to 15 teach 160 words more, chosen
-for two episodes, and bring the condensed Rāmāyaṇa to 57%, the condensed Mahābhārata
-to 55% and the condensed Bhāgavata to 43%.
+Those figures were taken after stage 10. Stages 11 to 19 teach 330 words more, chosen
+for seven episodes, and bring the condensed Rāmāyaṇa to 64%, the condensed
+Mahābhārata to 62% and the condensed Bhāgavata to 49%.
 
 Three things stand between the crab and an epic. Stages 11 and 12 make a beginning on
 each:
@@ -425,8 +487,9 @@ A sample, from stage 3:
 
 ## Order of work
 
-The fifteen stages are written. The crab opens from stage 10, the Rāmāyaṇa from
-stage 13 and the Mahābhārata from stage 15. The man and the
+The nineteen stages are written. The crab opens from stage 10, four passages of the
+Ayodhyākāṇḍa from stages 13 to 16, and three from the last books of the Mahābhārata
+from stages 17 to 19. The man and the
 tiger (ex257), once in stage 4, is left to the reference: it takes one noun through
 its cases, which stage 1 has done. The order is in `content/path.yaml`, and `bun
 run path` holds it to the rules (`--list` shows the new words of each reading).
@@ -435,7 +498,7 @@ Still to do, in this order:
 
 1. The reference and "more to read" shelves.
 2. More episodes of the two epics, each with its few readings, until a new one
-   needs none.
+   needs none. Nothing from the Uttarakāṇḍa.
 3. The Bhāgavata, by the same method.
 
 ## How the figures were made

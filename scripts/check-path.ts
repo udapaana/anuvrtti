@@ -59,11 +59,11 @@ for (const [i, s] of stages.entries()) {
 // compound that begins or ends with it.
 const PREVERB: Record<string, string[]> = {
   प्र: ['प्र'], आङ्: ['आ'], सम्: ['सं', 'सम्'], नि: ['नि'], निस्: ['निस्', 'निर्', 'निः'], अप: ['अप'], वि: ['वि', 'व्य'],
-  अभि: ['अभि'], अनु: ['अनु', 'अन्व'], प्रति: ['प्रति'], उप: ['उप'], उद्: ['उद्', 'उत्']
+  अभि: ['अभि'], अनु: ['अनु', 'अन्व'], प्रति: ['प्रति'], उप: ['उप'], उद्: ['उद्', 'उत्'], अधि: ['अधि'], अव: ['अव'], परि: ['परि']
 };
 const vowelSign: Record<string, string> = { 'ि': 'इ', 'ी': 'ई' };
 // the texts and the readings sometimes file one word under two headwords
-const ALIAS: Record<string, string> = { एनद्: 'एतद्', शीघ्र: 'शीघ्रम्', मृत: 'मृ' };
+const ALIAS: Record<string, string> = { एनद्: 'एतद्', शीघ्र: 'शीघ्रम्', क्षिप्र: 'क्षिप्रम्', मन्द: 'मन्दम्', मधुर: 'मधुरम्', मृत: 'मृ', प्राप्: 'आप्', परीक्ष्: 'ईक्ष्', अवेक्ष्: 'ईक्ष्', उत्था: 'स्था', प्रे: 'इ', परिष्वञ्ज्: 'स्वञ्ज्' };
 const meets = (w: any, lemma: string): boolean => {
   if (w.lemma === lemma || w.lemma === (ALIAS[lemma] ?? lemma)) return true;
   if (!w.lemma) return false;
