@@ -18,7 +18,7 @@ const KRT = ['क्तवतु', 'क्त', 'शतृ', 'शानच्', 
 const LINGA: Record<string, string> = { पुंलिङ्ग: 'पुं', स्त्रीलिङ्ग: 'स्त्री', नपुंसकलिङ्ग: 'नपुं' };
 const VOWEL: Record<string, string> = { 'ा': 'आ', 'ि': 'इ', 'ी': 'ई', 'ु': 'उ', 'ू': 'ऊ', 'ृ': 'ऋ', 'ो': 'ओ', 'ौ': 'औ' };
 /** pronouns and words declined by themselves, whatever their ending */
-const ALONE = ['अस्मद्', 'युष्मद्', 'त्रि', 'चतुर्', 'श्वन्', 'पथिन्', 'अप्', 'दिव्', 'महत्', 'सखि', 'पति', 'अक्षि'];
+const ALONE = ['अस्मद्', 'युष्मद्', 'त्रि', 'चतुर्', 'श्वन्', 'पथिन्', 'अप्', 'दिव्', 'महत्', 'सखि', 'पति', 'अक्षि', 'पुंस्'];
 
 function stem(lemma: string): string {
   if (!lemma.endsWith('्')) return VOWEL[lemma.slice(-1)] ?? 'अ';

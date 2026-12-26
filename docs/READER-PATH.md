@@ -31,7 +31,7 @@ Two more follow it, each longer, and each already retold in the reader:
 
 ## The path
 
-89 readings we had and 130 written for it, in twenty-three stages. A stage ends when its
+89 readings we had and 140 written for it, in twenty-four stages. A stage ends when its
 passages can be read, not when a date comes.
 
 By stage 10 a reader has met 109 of the 111 words of the crab's tale. The
@@ -444,6 +444,25 @@ a thing.
 
 **Then the verses**: Bhāgavata 4.8.8–24, condensed, Dhruva leaves home. 161 words, 95% taught.
 
+### 24. Nārada
+
+The seer tells the boy to go home. The boy will not, and is shown the way.
+
+| | reading | what it is for |
+|--:|---|---|
+| 220 | ex662 (new) | Nārada meets the boy |
+| 221 | ex663 (new) | honour and dishonour |
+| 222 | ex664 (new) | the cause of discontent |
+| 223 | ex665 (new) | the beggar who was content |
+| 224 | ex666 (new) | one hard to please |
+| 225 | ex667 (new) | the greater, the lesser and the equal |
+| 226 | ex668 (new) | the boy's answer |
+| 227 | ex669 (new) | a heart split by words |
+| 228 | ex670 (new) | the path to the highest good |
+| 229 | ex671 (new) | before the verses |
+
+**Then the verses**: Bhāgavata 4.8.25–42, condensed, Nārada and Dhruva. 148 words, 96% taught.
+
 ## Rules for the path
 
 1. **A word that matters comes back.** The aim is that every word of the goal tale
@@ -500,8 +519,8 @@ a vocabulary of its own.
 
 Those figures were taken after stage 10. Stages 11 to 22 teach 389 words more, chosen
 for seven episodes, and bring the condensed Rāmāyaṇa to 64%, the condensed
-Mahābhārata to 62% and the condensed Bhāgavata to 49%. Stage 23 teaches 54 more, for
-the Bhāgavata.
+Mahābhārata to 62% and the condensed Bhāgavata to 49%. Stages 23 and 24
+teach 118 more, for the Bhāgavata.
 
 Three things stand between the crab and an epic. Stages 11 to 14 make a beginning on
 each:
