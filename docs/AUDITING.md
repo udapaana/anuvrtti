@@ -76,3 +76,4 @@ well over a hundred errors in them.
 | Dec 2026 | the stage on longer compounds | 9 readings, 3 accounts of forms and 2 notes on patterns, before release | 24, over two readings | not sampled; the second reader read every line |
 | Dec 2026 | Dhruva leaves home, and the विग्रह under a compound | 8 readings, 17 विग्रह notes, 8 accounts of forms and 4 notes on patterns, before release | 15 | not sampled; the second reader read every line |
 | Dec 2026 | Nārada and Dhruva | 10 readings, 6 notes on patterns and 2 accounts of forms, before release | 21 | not sampled; the second reader read every line |
+| Dec 2026 | the vision, the boon and the return | 31 readings, 11 notes on patterns and 28 accounts of forms, before release | 77, over two readings | not sampled; three second readers read every line. The commonest fault was a translation that added to the Sanskrit |

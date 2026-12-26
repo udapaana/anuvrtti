@@ -1,8 +1,8 @@
 - id: ex693
   kind: graded
   segment: 300
-  sentence: "दूतः राजानम् उवाच — तव पुत्रः गृहम् आगच्छति इति। राजा प्रथमम् न श्रद्दधे। ततः नारदस्य वचनम् स्मृत्वा सः मुमुदे। भार्याभ्याम् सह रथम् आरुह्य सः निर्जगाम। मार्गे पुत्रम् दृष्ट्वा सः रथात् अवतीर्य तम् परिषस्वजे। ध्रुवः पितुः पादौ अभिवन्द्य पित्रा आशीर्भिः अभिमन्त्रितः। सज्जनाग्रणीः सः मातरौ शीर्ष्णा ननाम, ताभ्याम् सत्कृतः च।"
-  translation: "A messenger came to the king and said, \"Your son is coming home.\" The king at first did not believe it. Then he remembered Nārada's words, and was glad. With both his wives he mounted his chariot and went out. When he saw his son on the road he got down from the chariot and embraced him. Dhruva bowed at his father's feet, and his father greeted him with blessings. Then the foremost of good men bowed his head to his two mothers, and was honoured by them."
+  sentence: "दूतः राजानम् उवाच — तव पुत्रः गृहम् आगच्छति इति। राजा प्रथमम् न श्रद्दधे। ततः नारदस्य वचनम् स्मृत्वा सः मुमुदे। सः रथम् आरुह्य निर्जगाम, तस्य भार्ये अपि। मार्गे पुत्रम् दृष्ट्वा सः रथात् अवतीर्य तम् परिषस्वजे। ध्रुवः पितुः पादौ अभिवन्द्य पित्रा आशीर्भिः अभिमन्त्रितः। सज्जनाग्रणीः सः मातरौ शीर्ष्णा ननाम, ताभ्याम् सत्कृतः च।"
+  translation: "A messenger said to the king, \"Your son is coming home.\" The king at first did not believe it. Then he remembered Nārada's words, and was glad. He mounted his chariot and went out, and so did his two wives. When he saw his son on the road he got down from the chariot and embraced him. Dhruva bowed at his father's feet, and his father greeted him with blessings. He, the foremost of good men, bowed his head to his two mothers, and was honoured by them."
   teaches: "the father on the road: आशीर्भिः अभिमन्त्रितः"
   words:
   - form: दूतः
@@ -191,24 +191,20 @@
       en: "third person"
     - term: एकवचन
       en: "singular"
-  - form: भार्याभ्याम्
-    lemma: भार्या
-    gloss: "his two wives"
+  - form: सः
+    lemma: तद्
+    gloss: "he"
     notes:
-    - term: सहार्थ
-      en: "the companion"
-    - term: तृतीया
-      en: "instrumental"
-    - term: द्विवचन
-      en: "dual"
-    - term: स्त्रीलिङ्ग
-      en: "feminine"
-  - form: सह
-    lemma: सह
-    gloss: "with"
-    notes:
-    - term: अव्यय
-      en: "with a तृतीया"
+    - term: सर्वनाम
+      en: "pronoun"
+    - term: कर्तृ
+      en: "the doer"
+    - term: प्रथमा
+      en: "nominative"
+    - term: एकवचन
+      en: "singular"
+    - term: पुंलिङ्ग
+      en: "masculine"
   - form: रथम्
     lemma: रथ
     gloss: "the chariot"
@@ -233,20 +229,6 @@
       en: "the earlier of two acts by one doer"
     - term: अव्यय
       en: "it never changes its form"
-  - form: सः
-    lemma: तद्
-    gloss: "he"
-    notes:
-    - term: सर्वनाम
-      en: "pronoun"
-    - term: कर्तृ
-      en: "the doer"
-    - term: प्रथमा
-      en: "nominative"
-    - term: एकवचन
-      en: "singular"
-    - term: पुंलिङ्ग
-      en: "masculine"
   - form: निर्जगाम
     lemma: गम्
     gloss: "went out"
@@ -259,6 +241,38 @@
       en: "third person"
     - term: एकवचन
       en: "singular"
+  - form: तस्य
+    lemma: तद्
+    gloss: "his"
+    notes:
+    - term: सर्वनाम
+      en: "pronoun"
+    - term: सम्बन्ध
+      en: "belongs to the noun after it"
+    - term: षष्ठी
+      en: "genitive"
+    - term: एकवचन
+      en: "singular"
+    - term: पुंलिङ्ग
+      en: "masculine"
+  - form: भार्ये
+    lemma: भार्या
+    gloss: "two wives"
+    notes:
+    - term: कर्तृ
+      en: "the doer"
+    - term: प्रथमा
+      en: "nominative"
+    - term: द्विवचन
+      en: "dual"
+    - term: स्त्रीलिङ्ग
+      en: "feminine"
+  - form: अपि
+    lemma: अपि
+    gloss: "too"
+    notes:
+    - term: अव्यय
+      en: "\"also\""
   - form: मार्गे
     lemma: मार्ग
     gloss: "on the road"
@@ -451,7 +465,7 @@
       en: "masculine"
     rel:
     - kind: विशेषण
-      to: 32
+      to: 33
   - form: सज्जनाग्रणीः
     lemma: सज्जनाग्रणी
     gloss: "the foremost of good men"
@@ -468,7 +482,7 @@
       en: "masculine"
     rel:
     - kind: विशेषण
-      to: 40
+      to: 41
   - form: सः
     lemma: तद्
     gloss: "he"
@@ -551,7 +565,7 @@
       en: "masculine"
     rel:
     - kind: विशेषण
-      to: 40
+      to: 41
   - form: च
     lemma: च
     gloss: "and"

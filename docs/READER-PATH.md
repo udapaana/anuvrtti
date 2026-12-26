@@ -31,7 +31,7 @@ Two more follow it, each longer, and each already retold in the reader:
 
 ## The path
 
-89 readings we had and 140 written for it, in twenty-four stages. A stage ends when its
+89 readings we had and 171 written for it, in twenty-seven stages. A stage ends when its
 passages can be read, not when a date comes.
 
 By stage 10 a reader has seen 109 of the 111 words of the crab's tale. The
@@ -462,6 +462,64 @@ The seer tells the boy to go home. The boy will not, and is shown the way.
 | 229 | ex671 (new) | before the verses |
 
 **Then the verses**: Bhāgavata 4.8.25–42, condensed, Nārada and Dhruva. 148 words, 96% taught.
+
+### 25. The vision
+
+The boy fasts and stands on one foot, and Hari comes to him.
+
+| | reading | what it is for |
+|--:|---|---|
+| 230 | ex672 (new) | how to think of the Lord |
+| 231 | ex673 (new) | the first night in the forest |
+| 232 | ex674 (new) | four months |
+| 233 | ex675 (new) | the fifth month |
+| 234 | ex676 (new) | the three worlds tremble |
+| 235 | ex677 (new) | the form within and the form outside |
+| 236 | ex678 (new) | a bow like a fallen staff |
+| 237 | ex679 (new) | as if drinking, kissing, embracing |
+| 238 | ex680 (new) | the touch of the conch |
+
+**Then the verses**: Bhāgavata 4.8.51–4.9.4, condensed, The vision. 120 words, 95% taught.
+
+### 26. The boon
+
+The boy is given speech, and praises Hari. Hari gives him the place of the pole star.
+
+| | reading | what it is for |
+|--:|---|---|
+| 239 | ex681 (new) | the gift of speech |
+| 240 | ex682 (new) | speech that was asleep |
+| 241 | ex683 (new) | powers of many kinds |
+| 242 | ex684 (new) | what brahman is |
+| 243 | ex685 (new) | the Lord's answer |
+| 244 | ex686 (new) | the place of the pole star |
+| 245 | ex687 (new) | a long reign |
+| 246 | ex688 (new) | sacrifices, and the end |
+| 247 | ex689 (new) | the place from which none returns |
+| 248 | ex690 (new) | a boy not very glad |
+
+**Then the verses**: Bhāgavata 4.9.5–27, condensed, The boon. 177 words, 93% taught.
+
+### 27. The return
+
+The boy goes home, is king, and gives up the seat he wanted.
+
+| | reading | what it is for |
+|--:|---|---|
+| 249 | ex691 (new) | medicine for a dead man |
+| 250 | ex692 (new) | a beggar before a king |
+| 251 | ex693 (new) | the father on the road |
+| 252 | ex694 (new) | "Live!" |
+| 253 | ex695 (new) | as waters to low ground |
+| 254 | ex696 (new) | the mother gives up her anguish |
+| 255 | ex697 (new) | the king's wonder |
+| 256 | ex698 (new) | the old king leaves |
+| 257 | ex699 (new) | devotion like a river in flood |
+| 258 | ex700 (new) | whom the subjects thought their father |
+| 259 | ex701 (new) | many sacrifices, and a seat given up |
+| 260 | ex702 (new) | the pole star |
+
+**Then the verses**: Bhāgavata 4.9.34–4.12.38, condensed, The return, and the pole star. 173 words, 93% taught.
 
 ## Rules for the path
 
