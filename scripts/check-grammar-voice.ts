@@ -1,7 +1,7 @@
 #!/usr/bin/env bun
 /**
  * check-grammar-voice.ts — flags the sentences of content/grammar/, and of the
- * reader's explanations, on the path and off it, that break the voice of docs/GRAMMAR_AUTHORING.md.
+ * reader's explanations, on the path and off it, that break the voice of docs/VOICE.md.
  *
  * Two faults recur, and neither is caught by reading for sense, because the
  * sentence says something true:

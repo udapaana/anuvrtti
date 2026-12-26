@@ -246,7 +246,7 @@ if (lastExit !== 0) {
 
 // 8c. the grammar's voice — HARD for figures ("machinery", "the later rule
 // wins"), reported for sentences that give a rule a mind ("looks for … finds"),
-// which a reader must judge. See docs/GRAMMAR_AUTHORING.md.
+// which a reader must judge. See docs/VOICE.md.
 const voice = await run(['bun', 'scripts/check-grammar-voice.ts']);
 if (lastExit !== 0) {
   problems.push('grammar voice:\n' + voice.trim());

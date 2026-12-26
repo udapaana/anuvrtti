@@ -149,74 +149,23 @@ follows — not filler options nobody would pick.
 
 ## The voice
 
-A rule, a sound, a letter, a root does not want anything, know anything,
-choose anything, or have a life. It has a definition, and the definition is
-what it does. Write what it does.
+Read **`docs/VOICE.md`** first. No check reads the paths, so the writer must.
 
-**The tell:** the grammatical subject of the sentence is a rule, sound,
-letter, or root, and the verb gives it a person's behavior — *meets*,
-*wants*, *knows*, *chooses*, *hides*, *reveals*, *gets born*, *has a family*,
-*prefers*. That sentence needs to be rewritten around the actual mechanism.
+The commonest fault here is the second in that document: the subject of the
+sentence is a rule, a sound or a root, and the verb is a person's. These are not
+faults:
 
-**Not the tell**, and fine as written:
+- **A person in an example** who wants something. "Rice is what he wants cooked"
+  is about him, and for सम्प्रदान the intention is in the सूत्र itself (1.4.32
+  कर्मणा यमभिप्रैति).
+- **A gloss.** "द्विष्, 'he hates'" is what the root means.
+- **A fact of history.** "Sanskrit and English share a common ancestor" is true as
+  written.
 
-- **A real sentence's agent** wanting or intending something — "rice is what
-  he wants cooked" describes the agent in an example sentence, and for
-  सम्प्रदान specifically, *intent* is the sūtra's own definition
-  (1.4.32 कर्मणा यमभिप्रैति), not a metaphor laid on top of it.
-- **A literal gloss** — "द्विष् 'he hates'" is the root's meaning, stated
-  plainly, not personification.
-- **An actual historical fact** — "Sanskrit and English share a common
-  ancestor" is comparative linguistics, true as written.
-- **Addressing the reader** — "you'll see this constantly," "as you know" —
-  ordinary second person, not a metaphor.
-
-### From the existing paths, rewritten
-
-> Before any formal derivation, meet five roots you'll see constantly.
-
-A root isn't a person you're introduced to.
-
-> Here are five roots you'll see constantly:
-
----
-
-> Sanskrit verbs grow from seeds called @deva[धातु] (dhātu — root).
->
-> ## concept - The Seed of Every Verb
-
-"Root" is the standard term and needs no defense. "Grow from a seed" extends
-it into a botanical story the grammar doesn't have. Say what a dhātu is:
-
-> Every Sanskrit verb is built from a @deva[धातु] (dhātu — root). Roughly
-> 2000 are listed in Pāṇini's @deva[धातुपाठ].
->
-> ## concept - What a Root Is
-
----
-
-> Sanskrit vowels come in three "grades" or strengths. Think of it like
-> gears—you shift up when forming derivatives.
-
-The grades (guṇa, vṛddhi) are a fixed substitution relationship, not
-something you "shift" through. Describe the relationship:
-
-> Sanskrit vowels come in three grades: the base vowel, guṇa, and vṛddhi.
-> Certain rules replace a vowel with its guṇa or vṛddhi grade — this table
-> shows which vowel goes to which.
-
-### A separate thing worth fixing alongside it
-
-`introduction/path.md` opens "Welcome to Pāṇinian Grammar" and moves through
-"Let's begin with something concrete" — a warmer, more conversational
-register than the rest of the site (`AUTHORING.md`, the reading corpus, the
-UI copy) ever uses. That's not anthropomorphization, and it's a separate call
-than the one above — flagging it here because fixing the metaphors without
-touching the register would leave the paths sounding like two different
-documents. If you're rewriting a path's opening for the metaphor problem,
-match the direct, second-person-but-not-chatty register the rest of the
-paths already use elsewhere in the same files (e.g. dhātu-parichaya's "This
-path shows you: ...").
+The existing paths still have the faults, for example "meet five roots", verbs
+that "grow from seeds", and vowel grades as "gears". `introduction/path.md` also
+opens in a chatty manner, "Welcome to Pāṇinian Grammar" and "Let's begin". When
+you revise a path, mend both together, or it will sound like two documents.
 
 ## What's actually in ādhāraḥ right now
 

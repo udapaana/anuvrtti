@@ -209,8 +209,9 @@ is where the corpus is thinnest.
 ## Register — the part checks cannot catch
 
 Four separate passes fixed prose faults, and the user caught every one of them
-before the tooling did. The rules are recorded in `_syllabus.yaml`; the ones
-that keep recurring:
+before the tooling did. The voice is in
+**`docs/VOICE.md`**, and the rules are recorded in `_syllabus.yaml`; the ones
+that keep recurring here:
 
 - **`teaches` length.** Corpus median 78 characters. Lines authored later
   reached a median of 260 by narrating what a passage is *for* rather than
@@ -492,11 +493,8 @@ it is a present-tense *something*. If it says लट् · प्रथमपु
 
 ## The explanation
 
-`vyakhya_en` is written in the voice of `docs/GRAMMAR_AUTHORING.md`: three to
-five plain sentences, no figure, no cheering, Sanskrit in Devanagari. Explain
-only words that are in the sentence, and gloss them as the translation does.
-`bun scripts/check-grammar-voice.ts` reads every explanation, on the path and
-off it, and fails on a figure.
+`vyakhya_en` is three to five sentences in the voice of **`docs/VOICE.md`**. Read
+its section *Being right* before you keep one. `bun run check` fails on a figure.
 
 ## Sandhi — write padas, the build writes the saṃhitā
 

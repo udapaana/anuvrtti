@@ -17,6 +17,12 @@ step. Every data file is authored (`content/`), vendored (`data/`) or generated
 which, and what is being moved. It also carries the migration order, so two
 sessions working at once do not collide.
 
+## The voice
+
+Read **`docs/VOICE.md`** before writing any English for the site: plain sentences,
+no figures, no cheering, nothing that gives the grammar a mind, and every
+statement checked against its sentence.
+
 ## Working on the graded reader
 
 Read **`docs/AUTHORING.md` first**, and **`docs/AUTHORING-PLAN.md`** for what
@@ -126,8 +132,8 @@ unlights it silently rather than raising, so `bun run check` verifies them
 ## The grammar, rewritten
 
 `content/grammar/<slug>.md` rewrites Kāle a chapter at a time. Read
-**`docs/GRAMMAR_AUTHORING.md`** first: the voice (Halmos, Spivak), and the rule
-that all Sanskrit is written in Devanagari, which the build enforces.
+**`docs/GRAMMAR_AUTHORING.md`** first, after
+`docs/VOICE.md`. All Sanskrit in a chapter is in Devanagari, which the build enforces.
 
 ## Other surfaces
 

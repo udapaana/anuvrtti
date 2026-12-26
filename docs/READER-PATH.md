@@ -458,9 +458,8 @@ names when a text needs them.
 
 ## The explanations
 
-The voice is the grammar's. Read *The voice* and *Sanskrit is Devanagari* in
-**`docs/GRAMMAR_AUTHORING.md`**; both hold here, and `bun run check` reads the
-path's explanations with the same script. Only the setting differs:
+The voice is in **`docs/VOICE.md`**, and `bun run check` reads the explanations
+for it. These things are particular to the path:
 
 - Three to five sentences: what is new, and where to see it.
 - Only terms already taught. Each is defined once, where the reader first needs
