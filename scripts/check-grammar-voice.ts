@@ -1,7 +1,7 @@
 #!/usr/bin/env bun
 /**
  * check-grammar-voice.ts — flags the sentences of content/grammar/, and of the
- * explanations on the reader's path (content/path.yaml), that break the voice of docs/GRAMMAR_AUTHORING.md.
+ * reader's explanations, on the path and off it, that break the voice of docs/GRAMMAR_AUTHORING.md.
  *
  * Two faults recur, and neither is caught by reading for sense, because the
  * sentence says something true:
@@ -46,6 +46,10 @@ const FIGURES: [RegExp, string][] = [
   [fig(String.raw`wins|kicks in|(?:rule|सूत्र|it) fires`), 'contest or engineering figure: "prevails" or "applies"'],
   [fig(String.raw`part(?:s|ed)? company|in the eyes of|the whole story|earns? its place|at full strength|by another road|come to the same thing|carved out|put to work|at (?:its|their) usual work|into play|sets? going|forestalls?|outlasts?|did no work|the business of|'s business|shrinks?|exploits?|pulls? in two directions|do(?:es)? (?:most of )?the work|carr(?:y|ies) (?:nearly )?all of it|what goes wrong|worth (?:knowing|seeing|a second look|noting|remembering|a look)`), 'decorative figure: say it plainly'],
   [fig(String.raw`a handful|simply|really`), 'filler'],
+  // found in the reader's older explanations: figures from engines, cameras, houses and war
+  [fig(String.raw`engines?|machines?|operating system|workhorse|calendar|the doors? of|hinge|heartbeat|signature|ladder|rung|museum|toolbox|the grid|grid behind|front rank`), 'figure: name the thing'],
+  [fig(String.raw`the camera|scene-?setting|the cast|new arrivals?|quietly|the gem|the sting|the knife|punch-?line|payoff|the hook|heart of|the climb|frame breaking|braids?|weav(?:es|ing)|volley|drill(?:s|ed)?|hands? off|steers?|steered|swallows?|collapses?|condens(?:es|ing)|folded into|dense(?:ly)?|crowded`), 'decorative figure: say it plainly'],
+  [fig(String.raw`you (?:already )?(?:hold|own)|you now (?:hold|own|know)|the whole point|under(?:write|pin)s?|pins? (?:a|an|each|on)|at a stroke|falls? into place`), 'cheering or figure: say what the reader has learned'],
 ];
 
 // Grammatical subjects: the nouns that must not be given a mind.
@@ -80,7 +84,7 @@ const corpus = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'static/data/
 const sources: [string, string][] = [
   ...fs.readdirSync(DIR).filter((f) => f.endsWith('.md')).sort().map((f): [string, string] => [f, fs.readFileSync(path.join(DIR, f), 'utf-8')]),
   // one sentence to a line, so that a flag names the sentence
-  ...corpus.filter((r) => r.stage).map((r): [string, string] => [r.id, String(r.vyakhya_en ?? '').trim().replace(/([.?!:;]"?) +/g, '$1\n')])
+  ...corpus.filter((r) => r.vyakhya_en).map((r): [string, string] => [r.id, String(r.vyakhya_en ?? '').trim().replace(/([.?!:;]"?) +/g, '$1\n')])
 ];
 for (const [f, src] of sources) {
   const orig = src.replace(/^---[\s\S]*?\n---\n/, (m) => m).split('\n');
@@ -100,5 +104,5 @@ const figs = flags.filter((x) => x.kind === 'figure');
 const agency = flags.filter((x) => x.kind === 'agency');
 for (const x of agency) console.log(`  ? ${x.file}:${x.line}  [${x.why}]  ${x.text.slice(0, 120)}`);
 for (const x of figs) console.log(`  ✗ ${x.file}:${x.line}  ${x.why}  ${x.text.slice(0, 120)}`);
-console.log(`voice (grammar and path): ${figs.length} figure(s), ${agency.length} sentence(s) giving the grammar a mind, to review`);
+console.log(`voice (grammar and explanations): ${figs.length} figure(s), ${agency.length} sentence(s) giving the grammar a mind, to review`);
 if (figs.length) process.exit(1);

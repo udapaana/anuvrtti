@@ -490,6 +490,14 @@ paradigm — and check that the tags say all of it. If a तिङन्त says
 it is a present-tense *something*. If it says लट् · प्रथमपुरुष · एकवचन ·
 परस्मैपद, it is a cell.
 
+## The explanation
+
+`vyakhya_en` is written in the voice of `docs/GRAMMAR_AUTHORING.md`: three to
+five plain sentences, no figure, no cheering, Sanskrit in Devanagari. Explain
+only words that are in the sentence, and gloss them as the translation does.
+`bun scripts/check-grammar-voice.ts` reads every explanation, on the path and
+off it, and fails on a figure.
+
 ## Sandhi — write padas, the build writes the saṃhitā
 
 Author every sentence as **padas**: नरः गच्छति, सः अपि, विनयात् याति — each
