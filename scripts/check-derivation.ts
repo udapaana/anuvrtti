@@ -159,7 +159,10 @@ for (const r of R.sequence ?? []) {
           as the neuter dual. Its number cannot be judged from that table.
         */
         const saidLinga = [...terms].find((t) => /लिङ्ग$/.test(t));
-        const otherGender = !!saidLinga && !!raw?.linga && saidLinga !== raw.linga;
+        // a participle's gender is filed apart: कृतवती is the neuter dual there,
+        // and the feminine singular in ex196
+        const engineLinga = raw?.linga ?? U.krtLingas?.[lemma + '|' + form];
+        const otherGender = !!saidLinga && !!engineLinga && saidLinga !== engineLinga;
         if (saidVac && col && !otherGender) {
           checked++;
           const possible = (raw?.cells ?? []).some((c) => c[1] === saidVac);
