@@ -36,7 +36,7 @@ for (const a of accounts) for (const form of a.forms) {
     const [lak, purusha, vacana] = use.split('|');
     const all = derive(a.root, a.as ?? form, lak).filter((d) => (!purusha || d.purusha === purusha) && (!vacana || d.vacana === vacana));
     if (!all.length) { faults.push(`${form} (${use}): vidyut does not derive it`); continue; }
-    const missing = all.map((d) => { const has = new Set(d.steps.map((s) => s.code)); return [...a.rules, ...(a.then?.[form] ?? [])].filter((r) => !has.has(r.cite)).map((r) => r.cite); });
+    const missing = all.map((d) => { const has = new Set(d.steps.map((s) => s.code.replace(/:\d+$/, ''))); return [...a.rules, ...(a.then?.[form] ?? [])].filter((r) => !has.has(r.cite)).map((r) => r.cite); });
     const best = missing.sort((x, y) => x.length - y.length)[0];
     if (best.length) faults.push(`${form} (${use}): vidyut's derivation does not use ${best.join(', ')}`);
   }

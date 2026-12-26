@@ -18,7 +18,7 @@ const PURUSHA = { Prathama: 'प्रथमपुरुष', Madhyama: 'मध�
 const VACANA = { Eka: 'एकवचन', Dvi: 'द्विवचन', Bahu: 'बहुवचन' };
 const PREVERB: Record<string, RegExp> = {
   A: /^A/, pra: /^pr/, vi: /^v[iy]/, ni: /^n[iy]/, anu: /^an[uv]/, upa: /^up/, aDi: /^aD/,
-  ud: /^u[dt]/, pari: /^par/, prati: /^prat/, apa: /^apA?/, aBi: /^aB/, ava: /^ava/, sam: /^sa/
+  nis: /^ni[rsSz]/, ud: /^u[dt]/, pari: /^par/, prati: /^prat/, apa: /^apA?/, aBi: /^aB/, ava: /^ava/, sam: /^sa/
 };
 
 const V: Record<string, string> = { a: 'अ', A: 'आ', i: 'इ', I: 'ई', u: 'उ', U: 'ऊ', f: 'ऋ', F: 'ॠ', e: 'ए', E: 'ऐ', o: 'ओ', O: 'औ' };
@@ -67,8 +67,9 @@ export async function loadDeriver() {
   return (root: string, form: string, lakara: string): Derivation[] => {
     const want = toSlp(form);
     const out: Derivation[] = [];
+    // कथ् is in the dhātupāṭha as कथ, with its अ
     const preverbs = ['', ...Object.keys(PREVERB).filter((p) => PREVERB[p].test(want))];
-    for (const [aupadeshika, gana, antargana] of map[root] ?? [])
+    for (const [aupadeshika, gana, antargana] of map[root] ?? map[root.replace(/्$/, '')] ?? [])
       for (const preverb of preverbs)
         for (const mode of ['', 'Ric', 'Karmani'])
           for (const pu of Object.keys(PURUSHA) as (keyof typeof PURUSHA)[])
