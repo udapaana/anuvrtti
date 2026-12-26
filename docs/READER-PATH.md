@@ -31,7 +31,7 @@ Two more follow it, each longer, and each already retold in the reader:
 
 ## The path
 
-89 readings we had and 95 written for it, in nineteen stages. A stage ends when its
+89 readings we had and 104 written for it, in twenty stages. A stage ends when its
 passages can be read, not when a date comes.
 
 By stage 10 a reader has met 109 of the 111 words of the crab's tale. The
@@ -247,8 +247,7 @@ The storyteller's own words, अथ, अत्रान्तरे, स आह;
 
 ### 11. Words of the epics
 
-The words both epics use on every page, told in the village: *as … so*, *for the sake of*, grief and the heart, the gods. Then the words in -अत् and -मान, "going", "waiting", which stage 3 only touched.
-
+The words both epics use on every page, told in the village: *as … so*, *for the sake of*, grief and the heart, the gods. 
 | | reading | what it is for |
 |--:|---|---|
 | 131 | ex577 (new) | as a mother, so a king |
@@ -256,123 +255,139 @@ The words both epics use on every page, told in the village: *as … so*, *for t
 | 133 | ex579 (new) | a polite request |
 | 134 | ex580 (new) | Devadatta's dog |
 | 135 | ex581 (new) | the gods, and how to reach them |
-| 136 | ex582 (new) | going, seeing, waiting |
 
-### 12. The verse
+### 12. Going, and gone
+
+The words in -अत् and -मान, "going", "waiting", which stage 3 only touched; the words in -वत्, "who has gone"; and the सप्तमी that tells when. The epic passages have several of them in every episode. The stage ends with the story of the boy at the river, रामायण 2.57 and 2.58, which दशरथ remembers when राम is gone.
+
+| | reading | what it is for |
+|--:|---|---|
+| 136 | ex627 (new) | going, and seen as he goes |
+| 137 | ex628 (new) | many who go; the other cases |
+| 138 | ex629 (new) | a woman going, a fruit falling |
+| 139 | ex630 (new) | serving, waiting |
+| 140 | ex631 (new) | sitting, doing; being cooked |
+| 141 | ex582 (new) | going, seeing, waiting, in one story |
+| 142 | ex632 (new) | the one who has done it |
+| 143 | ex633 (new) | when the king has gone |
+| 144 | ex634 (new) | the sound at the river |
+| 145 | ex635 (new) | a father's curse |
+
+### 13. The verse
 
 One person has many names, and the words of a verse stand in any order. A story is told in prose and then read in its own śloka, so that only the verse is new.
 
 | | reading | what it is for |
 |--:|---|---|
-| 137 | ex583 (new) | one person, several names |
-| 138 | ex584 (new) | a story in prose |
-| 139 | rd112 (new) | half a verse |
-| 140 | rd113 (new) | the same story in a verse |
-| 141 | rd114 (new) | a thought in a verse |
-| 142 | rd115 (new) | you are our father, you are our mother |
+| 146 | ex583 (new) | one person, several names |
+| 147 | ex584 (new) | a story in prose |
+| 148 | rd112 (new) | half a verse |
+| 149 | rd113 (new) | the same story in a verse |
+| 150 | rd114 (new) | a thought in a verse |
+| 151 | rd115 (new) | you are our father, you are our mother |
 
-### 13. Rāma's exile
+### 14. Rāma's exile
 
 The two boons and the exile, in prose, up to the point where the poem takes over.
 
 | | reading | what it is for |
 |--:|---|---|
-| 143 | ex585 (new) | a king and his four sons |
-| 144 | ex586 (new) | two boons |
-| 145 | ex587 (new) | what Kaikeyī asked |
-| 146 | ex588 (new) | Rāma is called |
-| 147 | ex589 (new) | Rāma asks why |
-| 148 | ex590 (new) | Kaikeyī answers |
-| 149 | ex602 (new) | words that praise and blame |
-| 150 | ex591 (new) | the promise |
-| 151 | ex592 (new) | no greater duty |
+| 152 | ex585 (new) | a king and his four sons |
+| 153 | ex586 (new) | two boons |
+| 154 | ex587 (new) | what Kaikeyī asked |
+| 155 | ex588 (new) | Rāma is called |
+| 156 | ex589 (new) | Rāma asks why |
+| 157 | ex590 (new) | Kaikeyī answers |
+| 158 | ex602 (new) | words that praise and blame |
+| 159 | ex591 (new) | the promise |
+| 160 | ex592 (new) | no greater duty |
 
 **Then the verses**: Rāmāyaṇa 2.16.1–55, condensed, Kaikeyī tells Rāma. 412 words, of which the path has taught 83%.
 
-### 14. Sītā follows
+### 15. Sītā follows
 
 Rāma tells his wife that she must stay. The words of husband and wife, of virtue and fault, and of a road with thorns; then the argument in prose.
 
 | | reading | what it is for |
 |--:|---|---|
-| 152 | ex603 (new) | Rāma tells Sītā |
-| 153 | ex604 (new) | words for husband and wife |
-| 154 | ex605 (new) | a road with thorns |
-| 155 | ex606 (new) | the evils of the forest |
-| 156 | ex607 (new) | a wife who followed Death |
-| 157 | ex625 (new) | always the same |
-| 158 | ex608 (new) | what heaven is |
+| 161 | ex603 (new) | Rāma tells Sītā |
+| 162 | ex604 (new) | words for husband and wife |
+| 163 | ex605 (new) | a road with thorns |
+| 164 | ex606 (new) | the evils of the forest |
+| 165 | ex607 (new) | a wife who followed Death |
+| 166 | ex625 (new) | always the same |
+| 167 | ex608 (new) | what heaven is |
 
 **Then the verses**: Rāmāyaṇa 2.24.1 to 2.27.32, condensed, Sītā answers Rāma. 387 words, 80% taught.
 
-### 15. Bharata
+### 16. Bharata
 
 Bharata comes home to a kingdom he does not want, and goes to the forest to give it back.
 
 | | reading | what it is for |
 |--:|---|---|
-| 159 | ex609 (new) | Bharata comes home |
-| 160 | ex610 (new) | two brothers in the forest |
-| 161 | ex611 (new) | Bharata asks |
-| 162 | ex612 (new) | a promise is a debt |
+| 168 | ex609 (new) | Bharata comes home |
+| 169 | ex610 (new) | two brothers in the forest |
+| 170 | ex611 (new) | Bharata asks |
+| 171 | ex612 (new) | a promise is a debt |
 
 **Then the verses**: Rāmāyaṇa 2.97.1 to 2.99.16, condensed, Bharata begs Rāma to return. 272 words, 81% taught.
 
-### 16. The sandals
+### 17. The sandals
 
 A vow, a refusal and a pair of sandals. The conditional use of the विधिलिङ्, and the dual in -ए.
 
 | | reading | what it is for |
 |--:|---|---|
-| 163 | ex626 (new) | a teacher asks |
-| 164 | ex613 (new) | a harsh vow |
-| 165 | ex614 (new) | what cannot be |
-| 166 | ex615 (new) | two sandals |
-| 167 | ex616 (new) | fourteen years |
+| 172 | ex626 (new) | a teacher asks |
+| 173 | ex613 (new) | a harsh vow |
+| 174 | ex614 (new) | what cannot be |
+| 175 | ex615 (new) | two sandals |
+| 176 | ex616 (new) | fourteen years |
 
 **Then the verses**: Rāmāyaṇa 2.103.8 to 2.104.22+4, condensed, Rāma gives his sandals. 224 words, 82% taught.
 
-### 17. The sons of Pāṇḍu
+### 18. The sons of Pāṇḍu
 
 Who the five brothers are, by all their names, and how they come to the last road; then why each one falls.
 
 | | reading | what it is for |
 |--:|---|---|
-| 168 | ex593 (new) | five brothers |
-| 169 | ex594 (new) | their other names |
-| 170 | ex617 (new) | names of the brothers and their wife |
-| 171 | ex618 (new) | small faults |
-| 172 | ex595 (new) | the pond in the forest |
-| 173 | ex596 (new) | the last journey |
-| 174 | ex619 (new) | why each one falls |
+| 177 | ex593 (new) | five brothers |
+| 178 | ex594 (new) | their other names |
+| 179 | ex617 (new) | names of the brothers and their wife |
+| 180 | ex618 (new) | small faults |
+| 181 | ex595 (new) | the pond in the forest |
+| 182 | ex596 (new) | the last journey |
+| 183 | ex619 (new) | why each one falls |
 
 **Then the verses**: Mahābhārata 17.2.1–26, condensed, the falls on the way. 268 words, 83% taught.
 
-### 18. The dog
+### 19. The dog
 
 The argument at the gate of heaven, in prose. How it ends is left to the verses.
 
 | | reading | what it is for |
 |--:|---|---|
-| 175 | ex601 (new) | names of a god and of a king |
-| 176 | ex597 (new) | a chariot comes |
-| 177 | ex598 (new) | devoted to me |
-| 178 | ex599 (new) | the dead and the living |
-| 179 | ex600 (new) | before the verses |
+| 184 | ex601 (new) | names of a god and of a king |
+| 185 | ex597 (new) | a chariot comes |
+| 186 | ex598 (new) | devoted to me |
+| 187 | ex599 (new) | the dead and the living |
+| 188 | ex600 (new) | before the verses |
 
 **Then the verses**: Mahābhārata 17.3.1–25, condensed, Yudhiṣṭhira, Indra and the dog. 280 words, 85% taught.
 
-### 19. Heaven
+### 20. Heaven
 
 Who the dog was; then the dark road, the voices, and what Yudhiṣṭhira chooses.
 
 | | reading | what it is for |
 |--:|---|---|
-| 180 | ex620 (new) | an enemy on a throne |
-| 181 | ex621 (new) | a dark road |
-| 182 | ex622 (new) | voices |
-| 183 | ex623 (new) | the choice |
-| 184 | ex624 (new) | before the verses |
+| 189 | ex620 (new) | an enemy on a throne |
+| 190 | ex621 (new) | a dark road |
+| 191 | ex622 (new) | voices |
+| 192 | ex623 (new) | the choice |
+| 193 | ex624 (new) | before the verses |
 
 **Then the verses**: Mahābhārata 18.1.4 to 18.2.52, condensed, Yudhiṣṭhira in heaven. 343 words, 83% taught.
 
@@ -430,18 +445,19 @@ second shares most of its words and its verse. The third is the hardest: it has 
 members of compounds in a thousand words where the condensed Rāmāyaṇa has 103, and
 a vocabulary of its own.
 
-Those figures were taken after stage 10. Stages 11 to 19 teach 330 words more, chosen
+Those figures were taken after stage 10. Stages 11 to 20 teach 339 words more, chosen
 for seven episodes, and bring the condensed Rāmāyaṇa to 64%, the condensed
 Mahābhārata to 62% and the condensed Bhāgavata to 49%.
 
-Three things stand between the crab and an epic. Stages 11 and 12 make a beginning on
+Three things stand between the crab and an epic. Stages 11 to 13 make a beginning on
 each:
 
 1. **The words all three share.** 408 words come in each of the condensed texts
    three times or more: तथा, यथा, अर्थ, लोक, भ्रातृ, कर्मन्, वै, सुत, देव, मनस्, राज्य.
    They are taught first, and they serve everywhere.
 2. **The past in लिट्, and words in -अत् and -मान.** उवाच, ददर्श, जगाम, बभूव, चकार
-   and a score more carry the narrative. Stage 10 has made the beginning.
+   and a score more carry the narrative. Stage 10 has made the beginning, and stage
+   12 teaches the words in -अत्, -मान and -वत्.
 3. **The śloka.** Its words stand in any order, a sentence may run through two
    lines, and one person has many names: रामः is राघवः, and सीता is वैदेही.
 
@@ -486,9 +502,9 @@ A sample, from stage 3:
 
 ## Order of work
 
-The nineteen stages are written. The crab opens from stage 10, four passages of the
-Ayodhyākāṇḍa from stages 13 to 16, and three from the last books of the Mahābhārata
-from stages 17 to 19. The man and the
+The twenty stages are written. The crab opens from stage 10, four passages of the
+Ayodhyākāṇḍa from stages 14 to 17, and three from the last books of the Mahābhārata
+from stages 18 to 20. The man and the
 tiger (ex257), once in stage 4, is left to the reference: it takes one noun through
 its cases, which stage 1 has done. The order is in `content/path.yaml`, and `bun
 run path` holds it to the rules (`--list` shows the new words of each reading).
