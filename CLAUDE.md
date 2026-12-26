@@ -88,6 +88,9 @@ inside `npm run build`). `bun run check` fails when it goes stale.
 reading ids, shown first in `/reader`. `docs/READER-PATH.md` says what the
 stages are for and how their explanations are written. `segment` is still a
 reading's difficulty. `bun run path` holds a stage to one new word in five.
+`content/patterns.yaml` holds a line for each pattern of declension and
+conjugation, shown on the first word of the path to have it; the build fails if
+a new stage brings a pattern without one.
 
 ## Whole texts
 

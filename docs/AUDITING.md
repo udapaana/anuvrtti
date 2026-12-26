@@ -72,3 +72,4 @@ well over a hundred errors in them.
 | Dec 2026 | readings on the path | 184 readings | 266 by rule, about 300 singly | 3 of 24 readings, 3 of 705 word lines, taught something false |
 | Dec 2026 | the participles stage | 10 readings, before release | 21 | not sampled; the second reader read every line |
 | Dec 2026 | the लिट् stage | 9 readings and 28 accounts of forms, before release | about 35 | not sampled; the second reader read every line |
+| Dec 2026 | first meetings on the path (`content/patterns.yaml`) | 75 notes, before release | about 45 | 11 of 75 false or too broad, 13 with the wrong chapter; every note read |

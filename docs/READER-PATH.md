@@ -505,6 +505,22 @@ A sample, from stage 3:
 >
 > This is the walk we had before, with other words for the past: गतः "gone", स्थितः "stopped", सुप्तः "asleep", आगतः "come". Each describes the one who acts, and agrees with him. The last sentence is of the other kind. दृष्टः is "seen"; it describes देवदत्त, who was seen, and यज्ञदत्त, who saw him, is in the तृतीया.
 
+## First meetings
+
+On the path "recall" shows a meaning under a word the first time the path uses it,
+for no one can recall a word they have not met. After that the word stands bare.
+
+A word is underlined where it is the first to show a pattern: the first noun in
+उ, the first लिट्, the first verb of the रुधादि class. Its sheet opens with a line
+on what is new, and a link to the word it is best compared with or to the chapter
+of the grammar. The lines are in `content/patterns.yaml`, about 75 of them;
+`scripts/lib/patterns.ts` names the patterns, and the build finds where each is
+first met. When a stage brings a new pattern the build fails until it has a line.
+So a class of nouns or verbs can come in with a story, without a reading of its own.
+
+There is one sign and no more. A sign for each case, gender and class would be a
+second grammar to learn, and one that no book uses.
+
 ## What must change in the site
 
 - **The order.** A reading's place now comes from its tier. The path needs a list

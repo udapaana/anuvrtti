@@ -86,7 +86,7 @@
   // reading from tier 80 up shows its saṃhitā; on, its padas. They compose —
   // you can have cheda WITH glosses — so padaccheda is its own toggle, not a
   // third mutually-exclusive mode.
-  type Mode = 'recall' | 'marked' | 'gloss';
+  type Mode = 'recall' | 'gloss';
   let mode = $state<Mode>('recall');
   // On by default — a learner sees the padas first and turns the saṃhitā on —
   // and remembered, like the rail width.
@@ -175,7 +175,14 @@
     shows it as well.
   */
   const interlinear = $derived(mode === 'gloss');
-  const marked = $derived(mode === 'marked');
+  /*
+    On the path, recall still shows the meaning under a word the first time the
+    path uses it: no one can recall a word they have not met. The build marks
+    those words, and the ones that are the first to show a pattern, which are
+    underlined and explained at the head of their sheet (scripts/lib/patterns.ts).
+  */
+  const glossed = (row: any) => interlinear || row.hasFirst;
+  const glossUnder = (t: any) => (interlinear ? t.gloss || ' ' : t.firstGloss);
   /*
     How wide a word's column should be for its gloss, in ems of the gloss's
     own size. The gloss does not set the width itself (it fills whatever the
@@ -204,7 +211,6 @@
     glossEm.set(text, w);
     return w;
   }
-  const MARK_TITLE = (m: Mark) => (!m ? '' : m.k === 'verb' ? 'finite verb' : m.k === 'voc' ? 'सम्बोधन (address)' : `${m.name} (${m.n})`);
   /* is the translation open? A whole text's only when asked; a graded
      reading's always in glossed mode, as before */
   const trOpen = (row: any) => (textMode ? revealed.has(row.id) : mode === 'gloss' || revealed.has(row.id)) || !row.translation;
@@ -747,11 +753,8 @@
     if (hit) return hit;
     // a text's section comes with its tokens built (textAsReadings.ts)
     if (r.tokens) {
-      // …and its marks are read here, from each pada's tags
-      const ws = r.words || [];
-      const toks = r.tokens.map((t: any) => ({ ...t, mark: t.isWord && !String(t.text).endsWith('-') ? markOf(ws[t.wi]) : null }));
-      tokenCache.set(r.id, toks);
-      return toks;
+      tokenCache.set(r.id, r.tokens);
+      return r.tokens;
     }
 
     // Normalise anusvāra when indexing: the corpus writes both ग्रामं and
@@ -782,6 +785,7 @@
     /* past the arrow of a sandhi lesson (सः अपि → सोऽपि) stands the joined
        result, which is the lesson: it is never split again */
     let afterArrow = false;
+    const shown = new Set<number>();
     const out = String(r.sentence ?? '')
       .replace(/॥/g, ' ॥ ')
       .replace(/।/g, ' । ')
@@ -812,9 +816,12 @@
         const focal = wi >= 0 && (wordsRaw[wi].notes || []).some((nt: any) => nt.cite);
         // padaccheda: the pre-sandhi split (देवोऽत्र → देवः + अत्र), when authored.
         const split = wi >= 0 && !afterArrow ? (wordsRaw[wi].split ?? null) : null;
-        // a compound's inner member (written with a trailing hyphen) takes no mark
-        const mark = wi >= 0 && !tx.trim().endsWith('-') ? markOf(wordsRaw[wi]) : null;
-        return { ti, text: tx, wi, gloss: wi >= 0 ? wordsRaw[wi].gloss || '' : '', isWord: wi >= 0, focal, split, mark };
+        // only where the word stands first, not where it is repeated
+        const once = wi >= 0 && !shown.has(wi);
+        if (once) shown.add(wi);
+        const firstGloss = once && wordsRaw[wi].first ? wordsRaw[wi].gloss || '' : '';
+        const fresh = once && !!wordsRaw[wi].fresh;
+        return { ti, text: tx, wi, gloss: wi >= 0 ? wordsRaw[wi].gloss || '' : '', isWord: wi >= 0, focal, split, firstGloss, fresh };
       });
     /*
       A Ṛgveda verse is stored as its saṃhitā (पूर्वे॑भि॒र्ऋषि॑भि॒रीड्यो॒) and its
@@ -830,9 +837,9 @@
     if (/[॒॑]/.test(String(r.sentence ?? '')) && wordsRaw.length && matched < wordsRaw.length * 0.6) {
       const padas = wordsRaw.map((w: any, wi: number) => ({
         ti: wi, text: w.form, wi, gloss: w.gloss || '', isWord: true,
-        focal: (w.notes || []).some((nt: any) => nt.cite), split: null, mark: markOf(w)
+        focal: (w.notes || []).some((nt: any) => nt.cite), split: null, firstGloss: w.first ? w.gloss || '' : '', fresh: !!w.fresh
       }));
-      padas.push({ ti: padas.length, text: '॥', wi: -1, gloss: '', isWord: false, focal: false, split: null, mark: null });
+      padas.push({ ti: padas.length, text: '॥', wi: -1, gloss: '', isWord: false, focal: false, split: null, firstGloss: '', fresh: false });
       vedicSamhita.add(r.id);
       tokenCache.set(r.id, padas);
       return padas;
@@ -852,29 +859,6 @@
     }
     if (at < text.length) out.push({ t: text.slice(at) });
     return out;
-  }
-  /*
-    Marked mode: a small sign over each word for what it does in the sentence,
-    and nothing else. A case ending shows its number as dots (Sanskrit numbers
-    its cases: prathamā one, dvitīyā two … saptamī seven), address a ring, a
-    finite verb a bar. An indeclinable, a gerund, a compound's inner member
-    has none. The reader sees subject, object and verb at a glance and still
-    has to find the meanings.
-  */
-  type Mark = { k: 'case'; n: number; name: string } | { k: 'voc' } | { k: 'verb' } | null;
-  const CASES = ['प्रथमा', 'द्वितीया', 'तृतीया', 'चतुर्थी', 'पञ्चमी', 'षष्ठी', 'सप्तमी'];
-  function markOf(w: any): Mark {
-    if (!w) return null;
-    const tags = new Set<string>([...((w.notes ?? []).map((n: any) => n.term)), ...Object.values(w.derived ?? {}).map(String)]);
-    if (tags.has('प्रथमपुरुष') || tags.has('मध्यमपुरुष') || tags.has('उत्तमपुरुष')) return { k: 'verb' };
-    if (tags.has('सम्बोधन')) return { k: 'voc' };
-    const n = CASES.findIndex((c) => tags.has(c));
-    return n >= 0 ? { k: 'case', n: n + 1, name: CASES[n] } : null;
-  }
-  /** a written word of several padas: its verb if it has one, else its last case */
-  function markOfParts(parts: any[]): Mark {
-    const ms = parts.map((t) => t.mark).filter(Boolean) as Exclude<Mark, null>[];
-    return ms.find((m) => m.k === 'verb') ?? ms[ms.length - 1] ?? null;
   }
   /** readings shown as pada-pāṭha, whose saṃhitā goes beneath the line */
   const vedicSamhita = new Set<string>();
@@ -907,11 +891,13 @@
               text: g.text,
               from: g.from,
               // a text names the pada a tap on the written word opens (textAsReadings.ts)
-              ti: g.ti ?? (word ? word.ti : g.from[0]),
+              // and one with a new pattern in it opens on that pada
+              ti: g.ti ?? (parts.find((t: any) => t.fresh) ?? word)?.ti ?? g.from[0],
               isWord: !!word,
               br: !!g.br,
               focal: parts.some((t: any) => t.focal),
-              mark: markOfParts(parts),
+              fresh: parts.some((t: any) => t.fresh),
+              firstGloss: parts.map((t: any) => t.firstGloss).filter(Boolean).join(' · '),
               gloss: parts.filter((t: any) => t.isWord).map((t: any) => t.gloss).filter(Boolean).join(' · ')
             };
           })
@@ -921,6 +907,9 @@
       ex: true,
       written,
       joined: !!written && !!r.joined,
+      // on the path the dotted underline says what is new: no second sign beside it
+      stage: r.stage,
+      hasFirst: tokens.some((t: any) => t.firstGloss),
       id,
       chId: r.chapter,
       indexLabel: r.label ?? String(n).padStart(2, '0'),
@@ -998,7 +987,7 @@
     const cites = (w.notes ?? []).filter((n: any) => n.cite).map((n: any) => ({ cite: n.cite, role: n.role ?? '' }));
     // the sheet lists the rules cited on the word, and how the form is made
     const formed = [...cites, ...((w.formation ?? []) as { cite: string; role: string }[]).filter((f) => !cites.some((c: any) => c.cite === f.cite))];
-    return { id: r.id, wi, form: w.form, lemma: w.lemma ?? '', gloss: w.gloss ?? '', quizzes: (w.quizzes ?? []) as any[], terms, derivedTerms, cites, formed, notes: w.notes ?? [], derived: w.derived ?? {}, sentence: r.sentence ?? '', translation: r.translation ?? '',
+    return { id: r.id, wi, form: w.form, lemma: w.lemma ?? '', gloss: w.gloss ?? '', quizzes: (w.quizzes ?? []) as any[], terms, derivedTerms, cites, formed, notes: w.notes ?? [], derived: w.derived ?? {}, fresh: (w.fresh ?? []) as { says: string; like?: { id: string; form: string }; chapter?: { slug: string; title: string } }[], sentence: r.sentence ?? '', translation: r.translation ?? '',
       // a text's word: its own table and what the rail shows of it beyond this
       paradigm: (w.paradigm ?? null) as any, text: (w.text ?? null) as TextExtra | null };
   }
@@ -1539,6 +1528,8 @@
     paraOpen = textMode;
     if (sel && sel.id === id && sel.ti === ti) { sel = null; return; }
     sel = { id, ti };
+    // on a phone the sheet opens low; an underlined word has a line to read
+    if (narrow && tokensOf(list.find((x) => x.id === id) as Reading)[ti]?.fresh) railDetent = Math.max(railDetent, 1);
   }
 
   /*
@@ -2281,7 +2272,6 @@
   <Segmented
     options={[
       { id: 'recall', label: 'recall' },
-      { id: 'marked', label: 'marked' },
       { id: 'gloss', label: 'glossed' }
     ]}
     value={mode}
@@ -2901,6 +2891,23 @@
         </div>
       {/if}
 
+      {#if selWord?.fresh.length}
+        <!-- the first word of the path to show its pattern: what is new in it -->
+        <div class="ev">
+          <div class="ev-head"><span class="ev-label">new here</span></div>
+          {#each selWord.fresh as f}
+            <p class="tnote"><Mixed text={f.says} /></p>
+            <div class="fresh-like">
+              {#if f.like}
+                {@const like = f.like}
+                <a href={`/reader?reading=${enc(like.id)}`} onclick={(e) => { e.preventDefault(); sel = null; jumpToReading(like.id); }}>compare <Sanskrit text={like.form} source="devanagari" /></a>
+              {/if}
+              {#if f.chapter}<a href={`/grammar/${f.chapter.slug}?from=${enc(hereHref())}`}><Mixed text={f.chapter.title} /></a>{/if}
+            </div>
+          {/each}
+        </div>
+      {/if}
+
       {#if selWord && (selWord.formed.length || selDecomp)}
         <div class="ev">
           <div class="ev-head">
@@ -3134,7 +3141,7 @@
             <!-- A token is the word alone; its gloss is in
                  the side pane when it is selected. Glossed mode sets each gloss
                  under its word. -->
-            <div class="tokens" class:il={interlinear} class:graded={!textMode} class:mkd={marked}>
+            <div class="tokens" class:il={glossed(row)} class:graded={!textMode}>
               {#if !isCut(row) && row.written}
                 {#each row.written as w}
                   {#if w.br}
@@ -3143,18 +3150,19 @@
                     <span
                       class="token"
                       class:hot={w.from.some((i: number) => hl(row.id, i))}
-                      class:focal={w.focal}
+                      class:focal={w.focal && !row.stage}
                       class:sel={sel?.id === row.id && w.from.includes(sel?.ti)}
                       role="presentation"
                       title={w.gloss}
-                      style={interlinear ? `--gw:${glossWidth(w.gloss)}` : undefined}
+                      class:fresh={w.fresh}
+                      style={glossed(row) ? `--gw:${glossWidth(glossUnder(w))}` : undefined}
                       onmouseenter={() => enterWord(row.id, w.ti)}
                       onmouseleave={leaveWord}
                       onclick={() => tapWritten(row.id, w)}
-                    >{#if marked}<span class="mk" aria-hidden="true" title={MARK_TITLE(w.mark)}>{#if w.mark?.k === 'case'}{#each Array(w.mark.n) as _}<i class="dot"></i>{/each}{:else if w.mark?.k === 'voc'}<i class="ring"></i>{:else if w.mark?.k === 'verb'}<i class="bar"></i>{/if}</span>{/if}
+                    >
                       <!-- a word written as several padas stays as written when
                            selected: the head names its padas -->
-                      <Sanskrit text={w.text} source="devanagari" />{#if interlinear}<span class="ilg"><Mixed text={w.gloss || ' '} /></span>{/if}</span>
+                      <span class="face"><Sanskrit text={w.text} source="devanagari" /></span>{#if glossUnder(w)}<span class="ilg"><Mixed text={glossUnder(w)} /></span>{/if}</span>
                   {:else}
                     <span class="token punct" class:danda={/^[।॥\d०-९]+$/.test(w.text)}><Sanskrit text={w.text} source="devanagari" /></span>
                   {/if}
@@ -3167,27 +3175,28 @@
                   <span
                     class="token"
                     class:hot={hl(row.id, tok.ti)}
-                    class:focal={tok.focal}
+                    class:focal={tok.focal && !row.stage}
                     class:sel={sel?.id === row.id && sel?.ti === tok.ti}
                     role="presentation"
                     title={tok.gloss}
-                    style={interlinear ? `--gw:${glossWidth(tok.gloss)}` : undefined}
+                    class:fresh={tok.fresh}
+                    style={glossed(row) ? `--gw:${glossWidth(glossUnder(tok))}` : undefined}
                     onmouseenter={() => enterWord(row.id, tok.ti)}
                     onmouseleave={leaveWord}
                     onclick={() => selectToken(row.id, tok.ti)}
-                  >{#if marked}<span class="mk" aria-hidden="true" title={MARK_TITLE(tok.mark)}>{#if tok.mark?.k === 'case'}{#each Array(tok.mark.n) as _}<i class="dot"></i>{/each}{:else if tok.mark?.k === 'voc'}<i class="ring"></i>{:else if tok.mark?.k === 'verb'}<i class="bar"></i>{/if}</span>{/if}
+                  >
                     {#if isCut(row) && tok.split}
                       <!-- one run, or a column of glosses would stack the parts -->
-                      <span>{#each tok.split as part, pi}
+                      <span class="face">{#each tok.split as part, pi}
                         {#if pi > 0}<span class="split-plus">+</span>{/if}<Sanskrit
                           text={part}
                           source="devanagari"
                         />
                       {/each}</span>
                     {:else}
-                      <Sanskrit text={tok.text} source="devanagari" />
+                      <span class="face"><Sanskrit text={tok.text} source="devanagari" /></span>
                     {/if}
-                    {#if interlinear}<span class="ilg"><Mixed text={tok.gloss || ' '} /></span>{/if}
+                    {#if glossUnder(tok)}<span class="ilg"><Mixed text={glossUnder(tok)} /></span>{/if}
                   </span>
                 {:else}
                   <span class="token punct" class:danda={/^[।॥\d०-९]+$/.test(tok.text)}><Sanskrit text={tok.text} source="devanagari" /></span>
@@ -3610,36 +3619,26 @@
     overflow: hidden;
     margin-top: 2px;
   }
-  /* marked: a sign above each word for its function (dots = the case's number) */
-  .tokens.mkd .token {
-    display: inline-flex;
-    flex-direction: column;
-    align-items: center;
+  /* the first word of the path to show a pattern */
+  .token.fresh .face {
+    align-self: flex-start;
+    text-decoration: underline dotted color-mix(in srgb, var(--accent) 75%, transparent) 1.5px;
+    text-underline-offset: 0.32em;
+    text-decoration-skip-ink: none;
   }
-  .mk {
+  .fresh-like {
     display: flex;
-    gap: 2px;
-    height: 7px;
-    align-items: center;
-    margin-bottom: 1px;
+    flex-wrap: wrap;
+    gap: 4px 14px;
+    font-family: var(--font-prose);
+    font-size: 13px;
   }
-  .mk .dot {
-    width: 4px;
-    height: 4px;
-    border-radius: 50%;
-    background: var(--muted);
+  .fresh-like a {
+    color: var(--accent);
+    text-decoration: none;
   }
-  .mk .ring {
-    width: 6px;
-    height: 6px;
-    border-radius: 50%;
-    border: 1.2px solid var(--muted);
-  }
-  .mk .bar {
-    width: 16px;
-    height: 3px;
-    border-radius: 1px;
-    background: var(--ink-2);
+  .fresh-like a:hover {
+    text-decoration: underline;
   }
   /* the translation's controls: one row, one size, one colour */
   .tr-bar {

@@ -1,0 +1,289 @@
+# The first meeting with each pattern of declension and conjugation on the path.
+#
+# scripts/lib/patterns.ts names the patterns; the build finds the first word of
+# the path that shows each one, underlines it in the reader, and puts the line
+# written here at the head of its sheet.
+#
+#   says     two or three plain sentences: what the pattern is, and how it
+#            stands to one the reader has met. docs/VOICE.md. No sūtra numbers.
+#   like     this or an earlier reading of the path, and the word in it to compare.
+#   chapter  the chapter of content/grammar/ that sets it out in full, if one does.
+#
+# The build holds this file to the path: every pattern met has its line, no line
+# is unused, and `like` is not later than the first meeting.
+
+# ── nouns, by the end of the stem and the gender ─────────────────────────────
+अ पुं:
+  says: "नर ends in अ and is masculine: नरः, नरम्, नरेण. More nouns end in अ than in any other sound."
+  chapter: short-vowel-stems
+अ नपुं:
+  says: "फल ends in अ and is neuter. Its प्रथमा and द्वितीया are the same, फलम्. The other cases of the singular are those of नर: फलेन, फलाय, फलात्."
+  like: ex001 नरः
+  chapter: short-vowel-stems
+ई स्त्री:
+  says: "नदी ends in ई and is feminine: नदी, नदीम्, नद्या, नद्याम्. Before the आ of नद्या and नद्याम् the ई has become य्."
+  chapter: long-vowel-stems
+ऋ स्त्री:
+  says: "मातृ ends in ऋ. Its प्रथमा is माता, its द्वितीया मातरम्, and its चतुर्थी मात्रे, where the ऋ has become र्."
+  chapter: long-vowel-stems
+ऋ पुं:
+  says: "पितृ ends in ऋ, like मातृ: पिता, पितरम्, पित्रा. The two differ in one form only, the plural of the द्वितीया, where पितृ has पितॄन् and मातृ has मातॄः."
+  like: ex536 माता
+  chapter: long-vowel-stems
+इन् पुं:
+  says: "एकाकिन् ends in इन्. In the प्रथमा the न् is dropped and the इ is long, एकाकी. Before the endings that begin with a vowel the stem is whole: एकाकिनम्, एकाकिना."
+  chapter: consonant-stems
+आ स्त्री:
+  says: "अम्बा ends in आ, as very many feminines do: प्रथमा अम्बा, द्वितीया अम्बाम्. In address most of them have ए; अम्ब is peculiar to this word and a few others for 'mother'."
+  chapter: short-vowel-stems
+अन् नपुं:
+  says: "The stem is नामन्, neuter, and नाम is its प्रथमा and द्वितीया, without the न्. The न् is seen in the plural, नामानि, and in the तृतीया, नाम्ना."
+  chapter: consonant-stems
+उ पुं:
+  says: "गुरु ends in उ. The singular is गुरुः, गुरुम्, गुरुणा, and the चतुर्थी गुरवे. The न् of the ending -ना is ण् in गुरुणा because of the र् before it."
+  chapter: short-vowel-stems
+इ पुं:
+  says: "ऋषि, \"a sage\", ends in इ. It is declined like गुरु, with इ where गुरु has उ, and ए where गुरु has ओ: ऋषिः, ऋषिणा, and in the षष्ठी ऋषेः beside गुरोः."
+  like: ex186 गुरुणा
+  chapter: short-vowel-stems
+च् स्त्री:
+  says: "वाच्, \"speech\", ends in च्. In the प्रथमा the ending is dropped, and the च् left at the end of the word becomes क्: वाक्. Before a vowel it stays: वाचम्, वाचा."
+  chapter: consonant-stems
+उ स्त्री:
+  says: "चञ्चु ends in उ, like गुरु, but is feminine. In the तृतीया it has not -ना but -आ, before which the उ becomes व्: चञ्च्वा beside गुरुणा."
+  like: ex186 गुरुणा
+  chapter: short-vowel-stems
+मत् पुं:
+  says: "बुद्धिमत् is बुद्धि with -मत्, \"having\": one who has understanding. The प्रथमा is बुद्धिमान्, the द्वितीया बुद्धिमन्तम्, and the तृतीया बुद्धिमता."
+  chapter: consonant-stems
+अ स्त्री:
+  says: "This is the feminine of एक, which ends in अ. Most adjectives in अ have आ in the feminine; the द्वितीया is एकाम्, like विद्याम्."
+  like: rd001 विद्या
+  chapter: feminine-stems
+महत् स्त्री:
+  says: "महती is the feminine of महत्, \"great\". महत् and the adjectives in -मत् take ई in the feminine, and are then declined like नदी."
+  like: ex010 नद्याम्
+  chapter: feminine-stems-2
+अस् नपुं:
+  says: "सरस्, \"a lake\", ends in अस् and is neuter. The प्रथमा and द्वितीया are सरः. Before a vowel the स् is seen: सरसा, सरसि."
+  chapter: consonant-stems
+अन् पुं:
+  says: "राजन् ends in अन्. In the प्रथमा the न् is dropped and the अ is long: राजा. The द्वितीया is राजानम्, and in the तृतीया the अ is lost and न् becomes ञ्: राज्ञा."
+  chapter: consonant-stems
+उ नपुं:
+  says: "बहु ends in उ and is neuter here. In the singular the प्रथमा and द्वितीया are the stem itself, बहु, where फल adds म्. The plural is बहूनि."
+  like: ex005 फलम्
+  chapter: short-vowel-stems
+चतुर् पुं:
+  says: "चतुर् is \"four\", and has only the plural. In the प्रथमा the masculine is चत्वारः, the feminine चतस्रः, and the neuter चत्वारि."
+  chapter: numerals
+महत् पुं:
+  says: "महत् is declined like बुद्धिमत्, except that the अ before the न् is long in more forms: महान्, महान्तम्, beside बुद्धिमान्, बुद्धिमन्तम्."
+  like: ex244 बुद्धिमान्
+  chapter: consonant-stems
+महत् नपुं:
+  says: "This is the neuter of महत्. The प्रथमा and द्वितीया are महत्, without an ending, and the plural is महान्ति."
+  chapter: consonant-stems
+श्वन् पुं:
+  says: "श्वन्, \"dog\", has श्वा and श्वानम्, like राजा and राजानम्. From the plural of the द्वितीया on, before a vowel, the व becomes उ: शुनः, शुना."
+  like: ex066 राजा
+  chapter: consonant-stems
+द् पुं:
+  says: "सुहृद् ends in द्. Before a vowel the stem is unchanged: सुहृदम्, सुहृदा, सुहृदः. In the प्रथमा the ending is dropped, and the द् at the end of the word becomes त्: सुहृत्."
+  chapter: consonant-stems
+पति पुं:
+  says: "पति, \"husband, lord\", is declined like ऋषि in पतिः and पतिम्. When it stands alone, and not at the end of a compound, some cases are peculiar: पत्या, पत्ये, पत्युः."
+  like: ex186 ऋषिः
+  chapter: short-vowel-stems
+इ स्त्री:
+  says: "मति ends in इ, like ऋषि, but is feminine. The तृतीया is मत्या, not -ना, and the चतुर्थी may be मतये or मत्यै."
+  like: ex186 ऋषिः
+  chapter: short-vowel-stems
+अप् स्त्री:
+  says: "अप्, \"water\", has only the plural: आपः, अपः, अद्भिः. Before भ् its प् becomes द्."
+  chapter: irregular-nouns
+ऊ स्त्री:
+  says: "The feminine of भीरु, \"timid\", may have ऊ. It is then declined like नदी, with ऊ for ई, except that the प्रथमा is भीरूः. In address both have the short vowel: नदि, भीरु."
+  like: ex010 नद्याम्
+  chapter: feminine-stems-2
+त्रि नपुं:
+  says: "त्रि is \"three\", and has only the plural. In the प्रथमा the neuter is त्रीणि, the masculine त्रयः, and the feminine तिस्रः."
+  chapter: numerals
+अस् पुं:
+  says: "तेजस् is a neuter like सरस्. In महातेजस्, \"one of great तेजस्\", it describes a man. In the प्रथमा the अ is then long: महातेजाः."
+  like: ex243 सरसि
+  chapter: consonant-stems
+दिव् स्त्री:
+  says: "दिव् is \"the sky\". The प्रथमा is द्यौः. Before a vowel the व् stays: दिवम्, दिवः, दिवि."
+पथिन् पुं:
+  says: "पथिन्, \"path\", changes its stem as it is declined: पन्थाः, पन्थानम्, but पथा, and पथिभिः."
+  chapter: consonant-stems
+मत् नपुं:
+  says: "कियत् is \"how much\", from किम्. In the neuter it has no ending: कियत्. The masculine is कियान्, like बुद्धिमान्."
+  like: ex244 बुद्धिमान्
+  chapter: consonant-stems
+पञ्चन्:
+  says: "The numbers from पञ्च, \"five\", to those in -दश have only the plural, and the same forms in all three genders. The प्रथमा and द्वितीया have no ending: चतुर्दश. Only अष्ट, \"eight\", has another form beside it, अष्टौ."
+  chapter: numerals
+
+# ── pronouns, each by itself ─────────────────────────────────────────────────
+तद्:
+  says: "तद् is \"he, she, it\" and \"that\". The masculine is सः, the feminine सा, and the neuter तत्, which is also its द्वितीया. The other forms are made from त, in the feminine from ता: तम्, तेन, तस्मै, ताम्."
+  chapter: pronouns
+अस्मद्:
+  says: "अस्मद् is \"I, we\". अहम् is the प्रथमा; the द्वितीया is माम्, the षष्ठी मम. It is the same for a man and a woman."
+  chapter: pronouns
+युष्मद्:
+  says: "युष्मद् is \"you\". त्वम् is the प्रथमा, त्वाम् the द्वितीया, and तव the षष्ठी. It too is the same for a man and a woman."
+  like: ex014 अहम्
+  chapter: pronouns
+यद्:
+  says: "यद् is \"who, which\". Its clause is answered by one with तद्: यः, \"he who\", then सः, \"he\". It is declined like तद्, with य for त, and has यः and या beside सः and सा."
+  like: ex182 सः
+  chapter: pronouns
+किम्:
+  says: "किम् is \"who? what?\". With चित् after it, it means \"a certain\": कश्चित्, कस्मिंश्चित्. The masculine is कः and the feminine का, declined like यद् with क for य: कस्मिन् beside यस्मिन्. Only the neuter किम् is unlike यत्."
+  like: ex047 यः
+  chapter: pronouns
+एतद्:
+  says: "एतद् is तद् with ए before it, and is \"this\", something near: एषः, एषा, एतत्. In एषः the स् of सः has become ष्."
+  like: ex182 सः
+  chapter: pronouns
+इदम्:
+  says: "इदम् is \"this\". Its प्रथमा is अयम् in the masculine, इयम् in the feminine and इदम् in the neuter. The stem changes from case to case, इमम्, अनेन, अस्मै, but most of the endings are those of तद्: अस्मै beside तस्मै."
+  like: ex182 सः
+  chapter: pronouns
+भवत्:
+  says: "भवत् is \"you\", said with respect, and the verb with it is that of \"he\": भवान् गच्छति. It is declined like बुद्धिमत्: भवान्, भवन्तम्, भवता. The feminine is भवती, like नदी."
+  like: ex244 बुद्धिमान्
+  chapter: pronouns
+
+# ── the tenses and moods, by the endings ─────────────────────────────────────
+लट् परस्मैपद:
+  says: "This is the present, the लट्. The ending -ति is for one who is spoken of: \"he goes\", \"she goes\"."
+  chapter: verbs
+लङ् परस्मैपद:
+  says: "This is a past tense, the लङ्. It is made on the same stem as गच्छति, with अ before it and other endings: -त् for -ति."
+  like: ex001 गच्छति
+  chapter: first-group
+लोट् परस्मैपद:
+  says: "This is the command, the लोट्. For \"you\", one person, a stem in अ has no ending: पश्य, \"look!\". For \"he\" the ending is -तु: गच्छतु, \"let him go\"."
+  chapter: first-group
+लिट् परस्मैपद:
+  says: "This is another past tense, the लिट्, the commonest one in the epics. The root is said twice, and its first part may be changed, as वच् is in उवाच."
+  chapter: perfect
+लट् आत्मनेपद:
+  says: "Some verbs have -ते in the present where गच्छति has -ति. The two sets of endings are called आत्मनेपद and परस्मैपद. The meaning seldom shows which one a verb takes."
+  like: ex001 गच्छति
+  chapter: padas
+विधिलिङ् परस्मैपद:
+  says: "This is the विधिलिङ्, \"should\" or \"would\". It is made on the stem of the present, and after अ it has ए: गच्छेत्, गच्छेयम्."
+  chapter: first-group
+लृट् परस्मैपद:
+  says: "This is the future, the लृट्: -स्य- is added to the root, with the endings of the present. Many roots, कृ among them, take इ before it, and then the स् becomes ष्."
+  like: ex001 गच्छति
+  chapter: futures
+आशीर्लिङ् परस्मैपद:
+  says: "This is the लिङ् of blessing. It is made on the root and not on the stem of the present: भूयात् from भू, beside भवेत्."
+  like: ex042 गच्छेत्
+  chapter: benedictive
+लुङ् परस्मैपद:
+  says: "This is a third past tense, the लुङ्. Without its अ, and after मा, it forbids: मा भैषीः, \"do not be afraid\"."
+  chapter: aorist
+लोट् आत्मनेपद:
+  says: "This is the लोट् with the endings of the आत्मनेपद: -ताम्, where गच्छतु has -तु. The verb is passive, like गम्यते: अन्विष्यताम्, \"let him be looked for\"."
+  like: ex150 गम्यते
+  chapter: moods
+लिट् आत्मनेपद:
+  says: "This is the लिट् of a verb in -ते. The ending for one is -ए, and for many -इरे."
+  like: ex569 जगाम
+  chapter: perfect
+लङ् आत्मनेपद:
+  says: "This is the लङ् with the endings of the आत्मनेपद: -त, where अगच्छत् has -त्. The स्था of तिष्ठति takes these endings after प्र."
+  like: ex016 अगच्छत्
+  chapter: padas
+
+# ── the ten classes, by what stands between root and ending ──────────────────
+भ्वादि:
+  says: "Between the root and the ending stands अ, as in वद्, वदति. These verbs are the first class, the भ्वादि. The vowel of the root is often strengthened before this अ: शुभ्, शोभते. The root गम् has गच्छ् before it."
+  chapter: first-group
+तुदादि:
+  says: "इच्छति also has अ between root and ending, but in this class, the तुदादि, the vowel of the root is not strengthened. The root is इष्, and has इच्छ् before this अ."
+  like: ex001 गच्छति
+  chapter: first-group
+अदादि:
+  says: "In this class, the अदादि, the endings are added to the root itself, with nothing between. स्वप् is one of a few that then take इ, स्वपिति, and in this form of the लङ् अ: अस्वपत्."
+  like: ex016 अगच्छत्
+  chapter: second-class
+क्र्यादि:
+  says: "In this class, the क्र्यादि, ना is added to the root, and before some endings it is नी or न्: जानाति, जानीमः, जानन्ति. ज्ञा becomes जा before it."
+  chapter: fifth-eighth-ninth
+चुरादि:
+  says: "In this class, the चुरादि, -अय- is added to the root: चिन्त्, चिन्तयति."
+  chapter: first-group
+जुहोत्यादि:
+  says: "In this class, the जुहोत्यादि, the root is said twice and nothing is added. भी gives बिभेमि, \"I am afraid\"; दा gives ददाति, \"gives\"."
+  chapter: third-seventh
+स्वादि:
+  says: "In this class, the स्वादि, नु is added to the root, and before some endings it is नो: शक्नोमि, शक्नोति."
+  chapter: fifth-eighth-ninth
+दिवादि:
+  says: "In this class, the दिवादि, य is added to the root: तुष्, तुष्यति, \"is pleased\"."
+  like: ex001 गच्छति
+  chapter: first-group
+तनादि:
+  says: "In this class, the तनादि, उ is added to the root, and before some endings it is ओ: करोमि, करोति. It is a small class, and कृ is the verb of it that is met everywhere."
+  like: ex553 शक्नोमि
+  chapter: fifth-eighth-ninth
+रुधादि:
+  says: "In this class, the रुधादि, न is put inside the root, after its vowel. In भुङ्क्ते, from भुज्, only the nasal of it is left, and before क् it is ङ्."
+  chapter: third-seventh
+
+# ── stems made from a root ───────────────────────────────────────────────────
+कर्मणि:
+  says: "This is the passive. In the present य is added to the root, and the ending is always of the आत्मनेपद. गम्यते is \"is gone to\", beside गच्छति, \"goes\"."
+  like: ex001 गच्छति
+  chapter: passive
+णिच्:
+  says: "This is a causal: -अय- is added to the root, and the verb means to make another do or become something. शाम्यति is \"becomes quiet\", and शमयति \"makes quiet\"."
+  like: ex188 चिन्तयति
+  chapter: causal
+
+# ── words made from a root ───────────────────────────────────────────────────
+क्त:
+  says: "-त is added to the root, and the word means \"gone\", \"done\", \"seen\". गम् loses its म् before it. The word is an adjective, declined like नर and फल, with आ in the feminine."
+  like: ex001 नरः
+  chapter: past-participles
+क्त्वा:
+  says: "-त्वा is added to the root: \"having gone\". The word is never declined."
+  chapter: gerunds
+ल्यप्:
+  says: "This is -त्वा again, in the shape it has when a preverb such as आ stands before the root: आदाय beside दत्त्वा. The meaning is the same, \"having taken\"."
+  like: ex078 गत्वा
+  chapter: gerunds
+शतृ:
+  says: "-अत् is added to the stem of the present: गच्छत्, \"going\". The word is an adjective, and in the masculine it is गच्छन्, गच्छन्तम्."
+  chapter: present-participles
+तुमुन्:
+  says: "-तुम् is added to the root: \"to go\". The word is never declined."
+  like: ex078 गत्वा
+  chapter: gerund-am
+य (कृत्य):
+  says: "-य is added to the root, and the word means \"to be done\". Before this य the ऋ of कृ becomes आर्: कार्यम्. Here it is used as a noun, \"the task\"."
+  chapter: potential-participles
+तव्य:
+  says: "-तव्य is added to the root, and the word means \"to be done\". It is an adjective, and agrees with the thing that must be done."
+  like: ex074 गतः
+  chapter: future-participles
+अनीयर्:
+  says: "-अनीय is added to the root, with the same meaning as -तव्य: रक्षणीय, \"to be protected\"."
+  like: ex114 कर्तव्यम्
+  chapter: future-participles
+शानच्:
+  says: "A verb in -ते whose stem ends in अ has -मान where गच्छति has -अत्: सेवते, सेवमान, \"serving\". It is an adjective, declined like नर in the masculine."
+  like: ex076 गच्छन्
+  chapter: present-participles
+क्तवतु:
+  says: "-वत् is added to the word in -त: गत, गतवत्, \"one who has gone\". It is declined like बुद्धिमत्: गतवान्, गतवन्तम्."
+  like: ex244 बुद्धिमान्
+  chapter: past-participles-2

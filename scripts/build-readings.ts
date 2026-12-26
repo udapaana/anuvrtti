@@ -9,6 +9,7 @@
  *
  *   → static/data/readings.json
  */
+import { markFirsts } from './lib/patterns';
 import * as fs from 'fs';
 import * as path from 'path';
 import { parse as parseYaml } from 'yaml';
@@ -1239,6 +1240,10 @@ function main() {
   // in 10s and insert freely; `position` is what the reader counts with, and it
   // is recomputed on every build so it can never drift from the authored order.
   sequence.forEach((r, i) => (r.position = i + 1));
+
+  // each word's first meeting on the path, and each pattern's (scripts/lib/patterns.ts)
+  const unlined = markFirsts(onPath);
+  if (unlined.length) throw new Error(`content/patterns.yaml:\n  ${unlined.join('\n  ')}`);
 
   fs.writeFileSync(OUTPUT, JSON.stringify({ chapters, path: stages.map(({ title, note, teaches, tale: t }) => ({ title, note, teaches, ...(t && { tale: { text: t.text, part: t.part, from: t.from, title: t.title, note: t.note } }) })), sequence }, null, 2));
   if (agreedLinga) console.log(`  ${agreedLinga} लिङ्ग taken from the noun a विशेषण agrees with`);
