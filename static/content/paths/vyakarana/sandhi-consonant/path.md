@@ -6,7 +6,7 @@ titleSanskrit = "हल्सन्धिः"
 label = "व्यञ्जनसन्धिः"
 track = "grammar"
 category = "sandhi"
-description = "Master @term[hal] (@term[vyañjana]) @term[sandhi] rules. How stops, nasals, and other consonants interact."
+description = "Consonant sandhi: how a stop, a nasal or a sibilant changes beside another consonant."
 difficulty = "intermediate"
 estimatedTime = "3 hours"
 prerequisites = ["sandhi-vowel"]
@@ -14,9 +14,9 @@ prerequisites = ["sandhi-vowel"]
 
 ## concept - How Consonants Interact at Boundaries
 
-When consonants meet at word boundaries or morpheme junctions, Sanskrit demands harmony. Unlike vowel sandhi, where two sounds merge into one, consonant sandhi is about **assimilation** -- a consonant adjusts its voicing, aspiration, or place of articulation to match its neighbor.
+When two consonants meet, at the end of a word or inside it, the first is often changed to be more like the second. This is **assimilation**. When two vowels meet they may become one; here both consonants remain.
 
-The driving principle is simple: **the tongue can't jump between incompatible positions**. A voiceless sound followed by a voiced sound is awkward to pronounce. A dental followed by a retroflex is clumsy. Sanskrit resolves these clashes systematically.
+@deva[सत्] + @deva[गुरुः] is @deva[सद्गुरुः]: the voiceless @deva[त्] has become the voiced @deva[द्] before the voiced @deva[ग्]. @deva[सत्] + @deva[चित्] is @deva[सच्चित्]: the dental @deva[त्] has become the palatal @deva[च्] before a palatal.
 
 There are three main dimensions of consonant change:
 
@@ -34,7 +34,7 @@ To follow these rules, you need to know Panini's sound-groups:
 - @deva[खर्] = all voiceless consonants (stops + sibilants)
 - @deva[झश्] = all voiced non-nasal consonants
 
-These pratyaharas appear constantly in the rules ahead. Let's begin with what happens to consonants at the end of a word.
+We begin with the consonant at the end of a word.
 
 ---
 
@@ -44,9 +44,9 @@ These pratyaharas appear constantly in the rules ahead. Let's begin with what ha
 
 @deva[झलां जशोऽन्ते] -- For @deva[झल्] consonants at word-end, the corresponding @deva[जश्] letter substitutes.
 
-This is the fundamental word-final rule. When a word ends in any obstruent (@deva[झल्]), that consonant becomes voiced and unaspirated. The five @deva[जश्] letters are the "resting position" for word-final stops -- they neutralize both voicelessness and aspiration.
+At the end of a word a stop becomes voiced and loses its aspiration. The five @deva[जश्] letters are the only stops that this rule leaves there.
 
-The correspondence is by place of articulation. Each column of the stop-grid collapses to its voiced unaspirate:
+Each stop becomes the one of its own class:
 
 | Original (any of these) | Becomes   | Place     |
 | ----------------------- | --------- | --------- |
@@ -65,9 +65,9 @@ The correspondence is by place of articulation. Each column of the stop-grid col
 | @deva[सम्राज्] (emperor)        | @deva[सम्राट्] → @deva[सम्राड्] | @deva[ट्] → @deva[ड्] |
 | @deva[ककुभ्] (direction)        | @deva[ककुब्]                    | @deva[भ्] → @deva[ब्] |
 
-In the Bhagavadgita, @deva[सत्] + pause = @deva[सद्] -- you hear the voiced form at the end of a verse-quarter: @deva[ॐ तत्सद्].
+Before a pause the voiced stop may again become voiceless, by @ref[8.4.56]. So @deva[सत्] and @deva[सद्] are both correct at the end of a sentence, and texts usually write @deva[सत्].
 
-Note that this rule applies at absolute word-end (before pause). When another sound follows, rules @ref[8.4.53] and @ref[8.4.55] take over based on whether the following sound is voiced or voiceless.
+When another word follows, @ref[8.4.55] makes the stop voiceless again if its first sound is voiceless.
 
 ---
 
@@ -77,7 +77,7 @@ Note that this rule applies at absolute word-end (before pause). When another so
 
 @deva[चोः कुः] -- A velar (@deva[कु]) substitutes for a palatal (@deva[चु]) before @deva[झल्] consonants or at word-end.
 
-Palatal stops (@deva[च छ ज झ ञ]) are historically derived from velars. When a palatal finds itself at word-end or before another obstruent, it reverts to its velar origin. This rule applies before @ref[8.2.39], so the palatal first becomes velar, then that velar undergoes word-final voicing.
+A palatal at the end of a word, or before a stop or a sibilant, becomes the velar of the same kind. This happens before @ref[8.2.39], so that @deva[च्] becomes @deva[क्] and then @deva[ग्].
 
 The mapping:
 
@@ -98,7 +98,7 @@ The mapping:
 | @deva[पच्] + @deva[ता] | @deva[पक्ता]                | "cook" + agent suffix   |
 | @deva[यज्] + @deva[ति] | @deva[यक्ति] → @deva[इष्टि] | (further changes apply) |
 
-Consider the word @deva[वाच्] "speech." At word-end: @deva[वाच्] → @deva[वाक्] (by this rule) → @deva[वाग्] (by @ref[8.2.39]). Before a voiceless consonant: @deva[वाक्] + @deva[पतिः] = @deva[वाक्पतिः] "lord of speech." Before a voiced consonant: @deva[वाक्] + @deva[दानम्] = @deva[वाग्दानम्] (the @deva[क्] voices by @ref[8.4.53]).
+Take @deva[वाच्] "speech". At the end of a word it is @deva[वाक्] by this rule, and @deva[वाग्] by @ref[8.2.39]. Before a voiceless consonant we have @deva[वाक्पतिः] "lord of speech", and before a voiced one @deva[वाग्दानम्] "the giving of one's word".
 
 ---
 
@@ -108,9 +108,9 @@ Consider the word @deva[वाच्] "speech." At word-end: @deva[वाच्]
 
 @deva[झलां जश् झशि] -- For @deva[झल्] letters, @deva[जश्] substitutes when a @deva[झश्] letter follows.
 
-When an obstruent meets a voiced consonant (other than a nasal), the first consonant voices to match. The substitute is from the @deva[जश्] group -- voiced, unaspirated -- matching the place of the original.
+A stop before a voiced stop becomes voiced itself, and loses its aspiration. It keeps its class.
 
-This is voicing assimilation: the larynx "turns on" early, anticipating the voiced sound that follows. It applies both within compounds and across word boundaries in continuous speech.
+The rule is of use chiefly inside words, where @ref[8.2.39] does not apply: @deva[बुध्] + @deva[धि] is @deva[बुद्धि].
 
 **Examples:**
 
@@ -121,9 +121,9 @@ This is voicing assimilation: the larynx "turns on" early, anticipating the voic
 | @deva[चित्] | @deva[भानु]  | @deva[चिद्भानु]  | @deva[त्] → @deva[द्] before @deva[भ्] |
 | @deva[सत्]  | @deva[गुरुः] | @deva[सद्गुरुः]  | @deva[त्] → @deva[द्] before @deva[ग्] |
 
-The compound @deva[सद्गुरुः] "true teacher" from the Guru Stotram shows this clearly: @deva[सत्] + @deva[गुरुः] → @deva[सद्गुरुः]. The voiceless @deva[त्] becomes @deva[द्] before the voiced @deva[ग्].
+In @deva[सद्गुरुः] "the true teacher", @deva[सत्] + @deva[गुरुः], the @deva[त्] has become @deva[द्] before @deva[ग्].
 
-This rule and the next (@ref[8.4.55]) are complementary: this one voices before voiced, that one devoices before voiceless. Together they enforce complete voicing harmony at consonant junctions.
+This rule makes a stop voiced before a voiced one. The next, @ref[8.4.55], makes it voiceless before a voiceless one.
 
 ---
 
@@ -133,9 +133,9 @@ This rule and the next (@ref[8.4.55]) are complementary: this one voices before 
 
 @deva[खरि च] -- For @deva[झल्] consonants, @deva[चर्] substitutes when @deva[खर्] follows.
 
-The mirror of the previous rule. When an obstruent precedes a voiceless consonant, it becomes voiceless and unaspirated. The @deva[चर्] group (@deva[च ट त क प]) provides the voiceless unaspirate at each place.
+This is the opposite case. A stop before a voiceless consonant becomes voiceless, and loses its aspiration: @deva[च ट त क प] are the only stops left.
 
-This devoicing assimilation is essential for compound formation and verb derivation. Aspiration is also stripped -- a @deva[घ्] before @deva[त्] becomes @deva[क्], not @deva[ख्].
+So @deva[छिद्] + @deva[ता] is @deva[छेत्ता] "one who cuts", and @deva[युयुध्] + @deva[सु] is @deva[युयुत्सु] "eager to fight".
 
 **Examples:**
 
@@ -146,7 +146,7 @@ This devoicing assimilation is essential for compound formation and verb derivat
 | @deva[युध्] | @deva[ति] | ... @deva[युत्] ...            | @deva[ध्] → @deva[त्] before @deva[ति]     |
 | @deva[दुघ्] | @deva[ति] | @deva[दुक्ति] → @deva[दोग्धि]  | (with further rules)                       |
 
-A practical example: @deva[षड्] + @deva[पदम्] = @deva[षट्पदम्] "six-footed (bee)." The voiced @deva[ड्] of @deva[षष्] becomes @deva[ट्] before the voiceless @deva[प्], giving the familiar compound @deva[षट्पद].
+@deva[षट्पदः] "six-footed" is a bee. The word for six is @deva[षष्], which becomes @deva[षड्] at the end of a word by @ref[8.2.39], and @deva[षट्] before @deva[प्] by this rule.
 
 **The voicing harmony pair:**
 
@@ -163,7 +163,7 @@ A practical example: @deva[षड्] + @deva[पदम्] = @deva[षट्प
 
 @deva[स्तोः श्चुना श्चुः] -- When a dental (@deva[स्तु] = @deva[स त थ द ध न]) comes in contact with a palatal (@deva[श्चु] = @deva[श च छ ज झ ञ]), the dental becomes the corresponding palatal.
 
-This is place assimilation. The tongue position shifts from dental (teeth) to palatal (hard palate) to match the neighboring sound. The mapping is systematic:
+A dental beside a palatal becomes the palatal that corresponds to it:
 
 | Dental    | Becomes (palatal) |
 | --------- | ----------------- |
@@ -174,7 +174,7 @@ This is place assimilation. The tongue position shifts from dental (teeth) to pa
 | @deva[ध्] | @deva[झ्]         |
 | @deva[न्] | @deva[ञ्]         |
 
-The rule works in both directions -- a dental before a palatal changes, and a palatal before a dental also causes the dental to change. The palatal "wins."
+The order does not matter. The dental may come before the palatal or after it, and in either case it is the dental that changes: @deva[यज्] + @deva[न] is @deva[यज्ञ] "sacrifice".
 
 **Examples:**
 
@@ -185,7 +185,7 @@ The rule works in both directions -- a dental before a palatal changes, and a pa
 | @deva[तत्]   | @deva[शिवम्] | @deva[तच्छिवम्] | @deva[त्] → @deva[च्], @deva[श्] doubles |
 | @deva[रामस्] | @deva[च]     | @deva[रामश्च]   | @deva[स्] → @deva[श्] before @deva[च्]   |
 
-The famous compound @deva[सच्चिदानन्दः] "being-consciousness-bliss" shows this beautifully: @deva[सत्] + @deva[चित्] + @deva[आनन्दः] → @deva[सच्चिदानन्दः]. The @deva[त्] of @deva[सत्] becomes @deva[च्] before the @deva[च्] of @deva[चित्].
+In @deva[सच्चिदानन्दः], "being, consciousness, bliss", the @deva[त्] of @deva[सत्] has become @deva[च्] before @deva[चित्].
 
 Similarly, the common phrase @deva[रामश्च] "and Rama" comes from @deva[रामस्] + @deva[च] → the @deva[स्] becomes @deva[श्] before the palatal @deva[च्].
 
@@ -197,7 +197,7 @@ Similarly, the common phrase @deva[रामश्च] "and Rama" comes from @de
 
 @deva[ष्टुना ष्टुः] -- When a dental (@deva[स्तु]) comes in contact with a retroflex (@deva[ष्टु] = @deva[ष ट ठ ड ढ ण]), the dental becomes the corresponding retroflex.
 
-The same principle as the previous rule, but the target is retroflex instead of palatal. The tongue curls back from the dental position to the retroflex position:
+A dental beside a retroflex becomes a retroflex. The rule is the same as the last, with another class of sounds:
 
 | Dental    | Becomes (retroflex) |
 | --------- | ------------------- |
@@ -225,7 +225,7 @@ The word @deva[उड्डयनम्] "flying up" comes from the preverb @dev
 | Palatal (@deva[श्चु])   | Palatal       | @ref[8.4.40] |
 | Retroflex (@deva[ष्टु]) | Retroflex     | @ref[8.4.41] |
 
-The dental always yields to its neighbor. Palatals and retroflexes are articulatorily "stronger" positions that pull the dental toward them.
+In both rules it is the dental that changes.
 
 ---
 
@@ -235,7 +235,7 @@ The dental always yields to its neighbor. Palatals and retroflexes are articulat
 
 @deva[यरोऽनुनासिकेऽनुनासिको वा] -- For a @deva[यर्] letter (stops and semivowels) at word-end, there is optionally a nasal substitute when a nasal follows.
 
-When a word-final stop meets an initial nasal, the stop may optionally become the nasal of its own class. This is optional (@deva[वा]) -- both forms are correct.
+A final stop before a nasal may become the nasal of its own class. Both forms are correct.
 
 The nasal substitute matches the place of the original stop:
 
@@ -256,9 +256,9 @@ The nasal substitute matches the place of the original stop:
 | @deva[एतत्] | @deva[नाम]     | @deva[एतद्नाम]       | @deva[एतन्नाम]    |
 | @deva[षट्]  | @deva[मासाः]   | @deva[षड्मासाः]      | @deva[षण्मासाः]   |
 
-In practice, the nasalized form is often preferred. The compound @deva[तन्मात्रम्] "that alone" (from @deva[तत्] + @deva[मात्रम्]) almost always appears with the nasal @deva[न्] rather than @deva[द्]. Similarly, @deva[षण्मासाः] "six months" (from @deva[षट्] + @deva[मासाः]) is more common than @deva[षड्मासाः].
+The nasal form is the more usual: @deva[तन्मात्रम्] "that alone", @deva[षण्मासाः] "six months".
 
-In the Upanishads you find @deva[तन्मे मनः शिवसङ्कल्पमस्तु] "may that mind of mine be of auspicious resolve" -- where @deva[तत्] + @deva[मे] → @deva[तन्मे] by this rule.
+In the Śivasaṅkalpa hymn we have @deva[तन्मे मनः शिवसङ्कल्पमस्तु], "may that mind of mine be of good resolve", where @deva[तत्] + @deva[मे] is @deva[तन्मे].
 
 ---
 
@@ -268,9 +268,9 @@ In the Upanishads you find @deva[तन्मे मनः शिवसङ्क
 
 @deva[अट्कुप्वाङ्नुम्व्यवायेऽपि] -- @deva[ण्] substitutes for @deva[न्] when @deva[र्] or @deva[ष्] precedes, even with intervening @deva[अट्] (vowels, @deva[ह्], @deva[य्], @deva[व्]), gutturals (@deva[कु]), labials (@deva[पु]), @deva[आङ्], or @deva[नुम्].
 
-This is the famous @deva[णत्व] rule. When @deva[र्] or @deva[ष्] appears earlier in a word, a following @deva[न्] retroflexes to @deva[ण्] -- even if certain "transparent" sounds intervene. The retroflex quality of @deva[र्] or @deva[ष्] reaches forward through vowels, semivowels, and certain consonants to "color" the @deva[न्].
+When @deva[र्], @deva[ष्] or @deva[ऋ] comes earlier in a word, a following @deva[न्] becomes @deva[ण्]. Vowels, semivowels other than @deva[ल्], gutturals and labials may stand between.
 
-Sounds that **block** retroflexion (i.e., sounds NOT in the transparent list): dentals (@deva[त्]-class), palatals (@deva[च्]-class), retroflexes (@deva[ट्]-class), and @deva[ल्]. If any of these intervene between @deva[र्]/ष्] and @deva[न्], retroflexion does not occur.
+A dental, a palatal, a retroflex, @deva[ल्], @deva[श्] or @deva[स्] prevents the change: @deva[रथेन], @deva[अर्जुनेन].
 
 **Examples:**
 
@@ -282,7 +282,7 @@ Sounds that **block** retroflexion (i.e., sounds NOT in the transparent list): d
 | @deva[रामानुजः]  | No @deva[ण]                                                               | No @deva[न्] in the word                                 |
 | @deva[कर्तनम्]   | No @deva[ण]                                                               | @deva[त्] intervenes (blocks retroflexion)               |
 
-This rule explains why so many Sanskrit words have @deva[ण] instead of @deva[न]: @deva[गुण], @deva[पूर्ण], @deva[कारण], @deva[भूषण], @deva[रामायण]. In every case, trace back and you will find an @deva[र्] or @deva[ष्] earlier in the word with only transparent sounds between.
+This is why many words have @deva[ण]: @deva[कारण], @deva[भूषण], @deva[रामायण]. In each there is an @deva[र्] or @deva[ष्] before it.
 
 ---
 
@@ -292,9 +292,9 @@ This rule explains why so many Sanskrit words have @deva[ण] instead of @deva[�
 
 @deva[मोऽनुस्वारः] -- @deva[अनुस्वार] (@deva[ं]) substitutes for @deva[म्] at word-end when a consonant follows.
 
-This is the simplest consonant sandhi rule and one of the most frequently applied. When @deva[म्] ends a word and the next word begins with any consonant, the @deva[म्] becomes @deva[ं] (anusvara).
+When a word ends in @deva[म्] and the next begins with a consonant, the @deva[म्] becomes @deva[ं].
 
-Before a vowel, @deva[म्] remains @deva[म्] -- no change occurs. This rule is included here (it also appears in the Visarga Sandhi path) because it interacts with the other consonant sandhi rules and is essential for reading any Sanskrit text.
+Before a vowel it remains @deva[म्]. The rule is also given in the path on visarga sandhi.
 
 **Examples:**
 
@@ -306,15 +306,13 @@ Before a vowel, @deva[म्] remains @deva[म्] -- no change occurs. This ru
 | @deva[रामम्]   | @deva[पश्यति] | @deva[रामं पश्यति]                          |
 | @deva[फलम्]    | @deva[अस्ति]  | @deva[फलमस्ति] (no change -- vowel follows) |
 
-In the Bhagavadgita's opening, @deva[धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः] -- if the prior phrase ended in @deva[म्], it would become @deva[ं] before @deva[ध्].
-
 The anusvara is often further assimilated to the class-nasal of the following stop by @ref[8.4.58]: @deva[सं] + @deva[गमः] → @deva[सङ्गमः]. But @deva[अनुस्वार] remains as @deva[ं] before sibilants and @deva[ह्]: @deva[संस्कृतम्], @deva[संहिता].
 
 ---
 
 ## concept - Putting It Together
 
-Let's trace through a real compound that involves multiple consonant sandhi rules working in sequence.
+Three compounds will show several rules at work.
 
 **Example: @deva[सच्चिदानन्दः]** (being-consciousness-bliss)
 
@@ -322,29 +320,21 @@ This is @deva[सत्] + @deva[चित्] + @deva[आनन्दः].
 
 Step 1: @deva[सत्] + @deva[चित्]
 
-- The @deva[त्] of @deva[सत्] meets the @deva[च्] of @deva[चित्]
-- By @ref[8.4.40], dental @deva[त्] → palatal @deva[च्] before palatal @deva[च्]
-- Result: @deva[सच्चित्]
+Step 1: @deva[सत्] + @deva[चित्] is @deva[सच्चित्], by @ref[8.4.40].
 
-Step 2: @deva[सच्चित्] + @deva[आनन्दः]
+Step 2: @deva[सच्चित्] + @deva[आनन्दः]. A vowel follows the final @deva[त्]. At the end of a member of a compound @ref[8.2.39] applies, and the @deva[त्] becomes @deva[द्].
 
-- The @deva[त्] of @deva[चित्] meets the vowel @deva[आ]
-- No consonant sandhi applies (vowel follows)
-- Vowel sandhi: @deva[इ] + @deva[आ] = @deva[या] (by @ref[6.1.77])... but actually @deva[त्] stays and the vowels combine
-- Result: @deva[सच्चिदानन्दः] (the @deva[त्] voices to @deva[द्] before vowel by @ref[8.2.39] and word-internal rules)
-
+The result is @deva[सच्चिदानन्दः].
 **Example: @deva[तच्छ्रुत्वा]** (having heard that)
 
 This is @deva[तत्] + @deva[श्रुत्वा].
 
 Step 1: @deva[तत्] + @deva[श्रुत्वा]
-
-- The @deva[त्] meets @deva[श्]
-- By @ref[8.4.40], dental @deva[त्] → palatal @deva[च्] before palatal @deva[श्]
-- The @deva[श्] also becomes @deva[छ्] (palatalization doubles)
+- The @deva[त्] stands before @deva[श्], and by @ref[8.4.40] it becomes @deva[च्]
+- After a stop @deva[श्] may become @deva[छ्], by @ref[8.4.63]
 - Result: @deva[तच्छ्रुत्वा]
 
-This form appears frequently in the epics: @deva[तच्छ्रुत्वा वचनं तस्य] "having heard that speech of his."
+The epics use it constantly: @deva[तच्छ्रुत्वा वचनं तस्य] "having heard that speech of his".
 
 **Example: @deva[षण्मासाः]** (six months)
 
@@ -361,18 +351,18 @@ Step 2: @deva[षट्] + @deva[मासाः]
 - By @ref[8.4.45] (optional nasalization), @deva[ट्] → @deva[ण्]
 - Result: @deva[षण्मासाः]
 
-These examples show how multiple rules chain together. The key is to apply them in the order Panini intends -- generally, the tripadi rules (Book 8, Chapter 2 onward) apply in reverse order of statement, but the practical effect is a consistent system of assimilation.
+All of these but one belong to the last three pādas of the Aṣṭādhyāyī, where rules are applied in the order in which they stand.
 
 ---
 
 ## concept - Summary
 
-Consonant sandhi in Sanskrit is governed by three types of assimilation:
+The rules of this path:
 
 | Type                               | Rule         | What happens                                                     |
 | ---------------------------------- | ------------ | ---------------------------------------------------------------- |
 | **Word-final neutralization**      | @ref[8.2.39] | All obstruents become voiced unaspirate (@deva[जश्]) at word-end |
-| **Palatal → velar**                | @ref[8.2.30] | Palatals revert to velars before @deva[झल्] or at word-end       |
+| **Palatal → velar** | @ref[8.2.30] | Palatals become velars before a stop or sibilant, and at word-end |
 | **Voicing assimilation**           | @ref[8.4.53] | Voice before voiced                                              |
 | **Devoicing assimilation**         | @ref[8.4.55] | Devoice before voiceless                                         |
 | **Place assimilation (palatal)**   | @ref[8.4.40] | Dentals become palatals before palatals                          |
@@ -381,22 +371,20 @@ Consonant sandhi in Sanskrit is governed by three types of assimilation:
 | **@deva[ण]-retroflexion**          | @ref[8.4.2]  | @deva[न्] → @deva[ण्] after @deva[र्] or @deva[ष्]               |
 | **Anusvara**                       | @ref[8.3.23] | @deva[म्] → @deva[ं] before consonants                           |
 
-The underlying principle is always the same: **make adjacent consonants compatible**. Voicing, place, and manner all harmonize at boundaries.
-
-When reading Sanskrit, apply these rules mentally to "undo" sandhi and recover the original words. When composing, let the rules guide you to the natural pronunciation.
+In reading, the work is the reverse. We see @deva[सद्गुरुः] and must ask what the @deva[द्] was.
 
 ---
 
 ## concept - What's Next?
 
-You've now covered all three domains of sandhi:
+There are three kinds of sandhi, each with its path:
 
 1. **Vowel Sandhi** (@deva[अच्सन्धिः]) -- how vowels merge
 2. **Visarga Sandhi** (@deva[विसर्गसन्धिः]) -- how final @deva[स्] and @deva[र्] transform
 3. **Consonant Sandhi** (@deva[हल्सन्धिः]) -- how stops, nasals, and sibilants assimilate
 
-With these three paths complete, you can read and write Sanskrit with confidence at word boundaries. Recommended next steps:
+These paths make use of the rules:
 
-- **Compound Formation** (@deva[समासः]) -- sandhi rules apply constantly within compounds; now you'll understand why @deva[सत्] + @deva[चित्] = @deva[सच्चित्] in a tatpurusa compound
-- **Consonant-Stem Nouns** (@deva[हलन्तसुबन्तम्]) -- nouns ending in stops and nasals, where these sandhi rules apply before every case ending
-- **Verb Forms** -- internal sandhi within verb derivations uses many of these same rules
+- **Compound Formation** (@deva[समासः]) -- the members of a compound are joined by sandhi
+- **Consonant-Stem Nouns** (@deva[हलन्तसुबन्तम्]) -- stems whose last consonant changes before the case endings
+- **Verb Forms** -- the same rules inside the verb

@@ -6,29 +6,26 @@ titleSanskrit = "त्रिपादीप्रकरणम्"
 label = "त्रिपादी"
 track = "grammar"
 category = "prakarana"
-description = "Deep dive into the final three pādas of the Aṣṭādhyāyī — the special domain where rules operate \"invisibly.\""
+description = "The last three pādas of the Aṣṭādhyāyī. Their results are not seen by the rules that stand before them."
 difficulty = "advanced"
 estimatedTime = "2-3 hours"
 prerequisites = ["introduction", "prakarana-sandhi", "prakarana-it-samjna"]
 +++
 
-## concept - The Special Final Section
+## concept - The Last Three Pādas
 
-The Aṣṭādhyāyī has 8 chapters (@term[adhyāya]) with 4 sections (@term[pāda]) each — 32 @term[pāda]s total. But the last three sections (8.2, 8.3, 8.4) operate under special rules.
-
-These 295 sūtras are called the @deva[त्रिपादी] — "the three pādas." They form a distinct domain where results are "invisible" to earlier rules. Understanding the tripādī is essential for advanced derivations.
+The Aṣṭādhyāyī has eight books (@deva[अध्याय]) of four parts (@deva[पाद]) each. The last three parts, 8.2, 8.3 and 8.4, are called the @deva[त्रिपादी], "the three pādas". They have 295 sūtras, and one rule of order governs them all.
 
 ---
 
-## concept - Why the Tripādī Exists
+## concept - Why the Order Matters
 
-Consider the derivation of @deva[रामस्] (nominative singular of @deva[राम]):
+Take @deva[राजन्] "king" before the ending @deva[भ्याम्].
 
-1. @deva[राम] + @deva[सु] → @deva[रामस्] (by @ref[6.1.68]: @deva[उकारोऽत्] drops the @deva[उ])
+1. By @ref[8.2.7] the @deva[न्] is dropped: @deva[राज] + @deva[भ्याम्].
+2. The stem now seems to end in @deva[अ]. By @ref[7.3.102] an @deva[अ] before @deva[भ्याम्] is lengthened, as in @deva[रामाभ्याम्], and we should expect @deva[राजाभ्याम्].
 
-But wait — rule @ref[8.2.66] says word-final @deva[स्] becomes @deva[ः] (visarga). If that applied BEFORE @ref[6.1.68], we'd wrongly get *@deva[रामःउ] → *@deva[रामो].
-
-The solution: tripādī rules apply AFTER everything else but are treated as "not yet done" when earlier rules check. This prevents circular interactions.
+The correct form is @deva[राजभ्याम्]. The @deva[न्] has been dropped by a rule of the @deva[त्रिपादी], and @ref[7.3.102], which stands before the @deva[त्रिपादी], is applied as if the @deva[न्] were still there. The first rule of 8.2 says that this is so.
 
 ---
 
@@ -40,34 +37,27 @@ The solution: tripādī rules apply AFTER everything else but are treated as "no
 
 @sutra[8.2.1]
 
-This is the governing rule of the tripādī. It declares that all rules from 8.2.1 onward are @term[asiddha] ("not accomplished") relative to rules 1.1.1–8.1.74.
+What is taught from here to the end of the book is @deva[असिद्ध], "not accomplished", for every rule that stands before it.
 
-**What this means:**
-- Tripādī rules DO apply and produce changes
-- But earlier rules behave AS IF those changes haven't happened yet
-- When derivation order would create conflicts, the tripādī results are "invisible"
-
-This is Pāṇini's solution to rule-ordering problems.
+- The rules of the @deva[त्रिपादी] do apply, and they change the word.
+- An earlier rule is applied as if they had not.
 
 ---
 
 ## concept - Rule Ordering in the Tripādī
 
-Within the tripādī itself, the principle is:
+The same holds inside the @deva[त्रिपादी]. Each rule is @deva[असिद्ध] for those that precede it:
 
-@deva[पूर्वत्र असिद्धम्] — Each rule is @term[asiddha] to what PRECEDES it
+- @ref[8.2.31] can act upon a result of @ref[8.2.30].
+- @ref[8.2.30] cannot act upon a result of @ref[8.2.31].
 
-So within 8.2–8.4:
-- Rule 8.2.30 is visible to 8.2.31, but 8.2.31's result is invisible to 8.2.30
-- This creates a strict left-to-right ordering within the tripādī
-
-The result: derivations proceed through the tripādī sequentially, each rule seeing only the results of earlier tripādī rules.
+So in this section the rules are applied in the order in which they stand.
 
 ---
 
-## concept - Major Domains of the Tripādī
+## concept - What the Tripādī Contains
 
-The tripādī covers several phonological areas:
+Its three parts have different subjects:
 
 | @term[pāda] | Primary Content | Rules |
 |-------------|-----------------|-------|
@@ -79,7 +69,7 @@ The tripādī covers several phonological areas:
 
 ## concept - Pāda 8.2: Word-Finals and Accent
 
-8.2 handles what happens at word boundaries and to accents.
+8.2 has rules for the end of a word, and for the accent.
 
 ---
 
@@ -91,11 +81,10 @@ The tripādī covers several phonological areas:
 
 @sutra[8.2.7]
 
-Stems ending in @deva[न्] lose it before consonants:
+A noun stem in @deva[न्] loses it when the stem counts as a word (@deva[पद]), as it does before @deva[भ्याम्], @deva[भिस्], @deva[भ्यस्] and @deva[सुप्]:
 
-@deva[राजन्] + @deva[भ्याम्] → @deva[राजभ्याम्] (not *@deva[राज्न्भ्याम्])
-
-The @deva[न्] deletes to avoid an impossible cluster.
+@deva[राजन्] + @deva[भ्याम्] → @deva[राजभ्याम्]
+@deva[राजन्] + @deva[सु] → @deva[राजा]
 
 ---
 
@@ -112,8 +101,6 @@ When a word ends in a consonant cluster, the final consonant drops:
 @deva[भवन्त्] → @deva[भवन्] (before pause)
 @deva[विद्वान्स्] → @deva[विद्वान्]
 
-This simplifies pronunciation at word boundaries.
-
 ---
 
 ## 8.2.30 - @deva[चोः कुः]
@@ -124,12 +111,12 @@ This simplifies pronunciation at word boundaries.
 
 @sutra[8.2.30]
 
-Palatals shift to gutturals at word end:
+At the end of a word, and before a stop or a sibilant, a palatal becomes a velar:
 
-@deva[वाच्] → @deva[वाक्] (nominative: @deva[वाक्])
-@deva[राज्] → @deva[राट्] (actually further to @deva[ट्] by another rule)
+@deva[वाच्] → @deva[वाक्] "speech"
+@deva[वाच्] + @deva[सु] (plural) → @deva[वाक्षु]
 
-Palatal stops can't occur word-finally in Sanskrit.
+@deva[राज्] is an exception. By @ref[8.2.36] its @deva[ज्] becomes @deva[ष्], and the word is @deva[राट्], as in @deva[सम्राट्] "emperor".
 
 ---
 
@@ -141,15 +128,18 @@ Palatal stops can't occur word-finally in Sanskrit.
 
 @sutra[8.2.31]
 
-@deva[लिह्] + @deva[ढ] → @deva[लीढ] (past participle "licked")
+@deva[लिह्] "lick" with @deva[क्त] gives @deva[लीढ] "licked":
 
-The @deva[ह्] assimilates to the following retroflex.
+1. @deva[लिह्] + @deva[त] → @deva[लिढ्] + @deva[त] by this rule
+2. @deva[लिढ्] + @deva[ध] by @ref[8.2.40]
+3. @deva[लिढ्] + @deva[ढ] by @ref[8.4.41]
+4. @deva[लि] + @deva[ढ] by @ref[8.3.13], and the @deva[इ] is then lengthened by @ref[6.3.111]: @deva[लीढ]
 
 ---
 
 ## concept - Pāda 8.3: Visarga and S-Changes
 
-8.3 handles the famous @deva[विसर्ग] (ḥ) and @deva[र्]//@deva[स्] alternations.
+8.3 has the rules for @deva[विसर्ग], and for final @deva[स्], @deva[र्] and @deva[म्].
 
 ---
 
@@ -157,13 +147,13 @@ The @deva[ह्] assimilates to the following retroflex.
 
 **Key Terms:** anunāsika, anusvāra
 
-@deva[अनुनासिकात् परः अनुस्वारः] — @term[anusvāra] [appears] after a nasal [before consonants].
+@deva[अनुनासिकात् परोऽनुस्वारः] — Where the vowel is not made nasal, @deva[अनुस्वार] is added after it.
 
 @sutra[8.3.4]
 
-This inserts @deva[ं] after nasalized sounds:
+It belongs with the rules by which a final @deva[न्] becomes @deva[रु]. By @ref[8.3.7] the @deva[न्] of @deva[भवान्] is so replaced before @deva[त्], and the vowel before it is either nasal or followed by @deva[अनुस्वार]:
 
-@deva[संस्कृत] — the @deva[ं] appears as @term[anusvāra]
+@deva[भवान्] + @deva[तत्र] → @deva[भवाँस्तत्र] or @deva[भवांस्तत्र]
 
 ---
 
@@ -175,9 +165,7 @@ This inserts @deva[ं] after nasalized sounds:
 
 @sutra[8.3.13]
 
-When two @deva[ढ]'s meet, the first drops:
-
-@deva[लीढ् + ध्वम्] → @deva[लीढ्ढ्वम्] → @deva[लीढ्वम्] (actually more complex)
+The first @deva[ढ्] is dropped. We have seen it in @deva[लीढ], from @deva[लिढ्] + @deva[ढ]. The vowel before it is lengthened by @ref[6.3.111].
 
 ---
 
@@ -185,16 +173,12 @@ When two @deva[ढ]'s meet, the first drops:
 
 **Key Terms:** khar, avasāna, visarjanīya
 
-@deva[खरवसानयोः विसर्जनीयः] — [Final @deva[स्]//@deva[र्] becomes] @term[visarga] before @pratyahara[khar] or at utterance-end.
+@deva[खरवसानयोर्विसर्जनीयः] — A final @deva[र्] becomes @deva[विसर्ग] before a voiceless consonant or a pause.
 
-@sutra[8.3.15]
+The @deva[र्] is most often the @deva[रु] that has replaced a final @deva[स्] by @ref[8.2.66]:
 
-This is the main visarga rule:
-
-@deva[रामस्] + pause → @deva[रामः]
+@deva[रामस्] → @deva[रामर्] → @deva[रामः] before a pause
 @deva[रामस्] + @deva[पश्यति] → @deva[रामः पश्यति]
-
-The @deva[स्] becomes @deva[ः] before voiceless consonants or silence.
 
 ---
 
@@ -202,13 +186,13 @@ The @deva[स्] becomes @deva[ः] before voiceless consonants or silence.
 
 **Key Terms:** bho, bhago, yo, aś
 
-@deva[भोभगोअघोअपूर्वस्य यः अशि] — After @deva[भोः], @deva[भगोः], @deva[अघोः], or @deva[अ]-preceded [visarga], @deva[य्] [replaces visarga] before @pratyahara[aś].
+@deva[भोभगोअघोअपूर्वस्य योऽशि] — After @deva[भो], @deva[भगो], @deva[अघो], and after @deva[अ] or @deva[आ], the @deva[र्] of @deva[रु] becomes @deva[य्] before a voiced sound.
 
 @sutra[8.3.17]
 
-@deva[भोः] + @deva[अत्र] → @deva[भोयत्र] (Vedic)
+@deva[देवास्] + @deva[यान्ति] → @deva[देवार्] + @deva[यान्ति] → @deva[देवाय्] + @deva[यान्ति] → @deva[देवा यान्ति] "the gods go"
 
-Visarga glides to @deva[य्] in certain environments.
+The @deva[य्] is dropped before a consonant by @ref[8.3.22], and before a vowel it may be dropped by @ref[8.3.19]: @deva[देवा इह] "the gods here".
 
 ---
 
@@ -216,19 +200,19 @@ Visarga glides to @deva[य्] in certain environments.
 
 **Key Terms:** visarjanīya, sa
 
-@deva[विसर्जनीयस्य सः] — @term[visarga] becomes @deva[स्] [before @deva[त्]//@deva[थ्]].
+@deva[विसर्जनीयस्य सः] — @deva[विसर्ग] becomes @deva[स्] before a voiceless consonant.
 
 @sutra[8.3.34]
 
 @deva[रामः] + @deva[तत्र] → @deva[रामस्तत्र]
 
-The visarga "returns" to @deva[स्] before dentals.
+Before @deva[त्] and @deva[थ्] the @deva[स्] remains. Before @deva[च्] it becomes @deva[श्] by @ref[8.4.40]: @deva[रामश्च]. Before a sibilant @deva[विसर्ग] may remain (@ref[8.3.36]), and before @deva[क्] and @deva[प्] it does (@ref[8.3.37]).
 
 ---
 
 ## concept - Pāda 8.4: Retroflex and Final Changes
 
-8.4 handles the famous @deva[ण]-replacement (@term[ṇatva]) and final consonant changes.
+8.4 has the rule by which @deva[न्] becomes @deva[ण्] (@deva[णत्व]), and those for one consonant beside another.
 
 ---
 
@@ -240,12 +224,8 @@ The visarga "returns" to @deva[स्] before dentals.
 
 @sutra[8.4.1]
 
-This is the core @term[ṇatva] rule:
-
-@deva[रामायण] — the @deva[ण] results from @deva[र्]...@deva[न्] in the same word
-@deva[कृष्ण] — the @deva[ण] results from @deva[ष्]...@deva[न्]
-
-Retroflexion spreads rightward from @deva[र्]//@deva[ष्] to @deva[न्].
+@deva[चतुर्णाम्] "of four" — the @deva[न्] follows @deva[र्]
+@deva[पुष्णाति] "he nourishes" — the @deva[न्] follows @deva[ष्]
 
 ---
 
@@ -257,11 +237,12 @@ Retroflexion spreads rightward from @deva[र्]//@deva[ष्] to @deva[न्
 
 @sutra[8.4.2]
 
-The retroflexion jumps over certain sounds:
+Vowels, @deva[ह्], @deva[य्], @deva[व्], @deva[र्], gutturals, labials and the nasal @deva[नुम्] may stand between, and the change is still made:
 
-@deva[ब्राह्मण] — @deva[र्]...(@deva[आ], @deva[ह्], @deva[म्])...@deva[न्] → @deva[ण्]
+@deva[रामेण] "by Rāma" — @deva[आ], @deva[म्] and @deva[ए] stand between
+@deva[पुष्पाणि] "flowers" — @deva[प्] and @deva[आ] stand between
 
-Vowels, gutturals, labials, and certain elements don't block @term[ṇatva].
+A dental, a palatal, a retroflex or @deva[ल्] prevents it: @deva[रथेन] "by a chariot", @deva[अर्जुनेन] "by Arjuna".
 
 ---
 
@@ -273,12 +254,8 @@ Vowels, gutturals, labials, and certain elements don't block @term[ṇatva].
 
 @sutra[8.4.40]
 
-Dental→palatal assimilation:
-
 @deva[सत्] + @deva[चित्] → @deva[सच्चित्]
-@deva[तस्] + @deva[शेते] → @deva[तश्शेते]
-
-Dentals assimilate to following palatals.
+@deva[रामस्] + @deva[शेते] → @deva[रामश्शेते] "Rāma sleeps"
 
 ---
 
@@ -290,12 +267,8 @@ Dentals assimilate to following palatals.
 
 @sutra[8.4.41]
 
-Dental→retroflex assimilation:
-
-@deva[तत्] + @deva[टीका] → @deva[तट्टीका]
-@deva[रामस्] + @deva[षष्ठ्याम्] → @deva[रामष्षष्ठ्याम्]
-
-Dentals assimilate to following retroflexes.
+@deva[तत्] + @deva[टीका] → @deva[तट्टीका] "the commentary on it"
+@deva[रामस्] + @deva[षष्ठः] → @deva[रामष्षष्ठः] "Rāma is the sixth"
 
 ---
 
@@ -303,30 +276,26 @@ Dentals assimilate to following retroflexes.
 
 **Key Terms:** ac, ra, ha, dve
 
-@deva[अचः रहाभ्यां द्वे] — After a vowel, @deva[र्] and @deva[ह्] [cause] doubling [of following stops].
+@deva[अचो रहाभ्यां द्वे] — After a vowel followed by @deva[र्] or @deva[ह्], a consonant other than @deva[ह्] may be doubled.
 
-@sutra[8.4.46]
+@deva[अर्क] or @deva[अर्क्क] "sun"
 
-@deva[अर्क] → @deva[अर्क्क] (optional gemination after @deva[र्])
-
-This explains some consonant clusters in Sanskrit.
+Many manuscripts write such words with the double consonant.
 
 ---
 
-## 8.4.53 - @deva[झलां जशोऽन्ते]
+## 8.4.53 - झलां जश् झशि
 
-**Key Terms:** jhal, jaś, anta
+**Key Terms:** jhal, jaś
 
-@deva[झलां जशः अन्ते] — @pratyahara[jhal] consonants become @pratyahara[jaś] at word-end.
+@deva[झलां जश् झशि] — A stop is replaced by the voiced unaspirated stop of its class before a voiced stop.
 
 @sutra[8.4.53]
 
-Final devoicing REVERSAL — obstruents become voiced at word-end:
+@deva[बुध्] + @deva[धि] → @deva[बुद्धि] "understanding"
+@deva[युध्] + @deva[ध] → @deva[युद्ध] "fought" (the affix @deva[त] has become @deva[ध] by @ref[8.2.40])
 
-@deva[वाक्] → @deva[वाग्] (before voiced consonant)
-@deva[सम्राट्] → @deva[सम्राड्] (before voiced)
-
-But @ref[8.4.56] then devoices them again before voiceless consonants.
+It is easily confused with @ref[8.2.39], @deva[झलां जशोऽन्ते], which makes the same change at the end of a word.
 
 ---
 
@@ -338,41 +307,35 @@ But @ref[8.4.56] then devoices them again before voiceless consonants.
 
 @sutra[8.4.56]
 
-Final stops may be voiced or voiceless at pause:
+By @ref[8.2.39] a final stop is voiced. Before a pause it may be voiceless:
 
-@deva[वाक्] or @deva[वाग्] (both acceptable before silence)
-
----
-
-## concept - The Asiddha Principle in Action
-
-Consider @deva[अग्निम्] + @deva[ईडे]:
-
-1. @ref[6.1.77] (@deva[इको यणचि]) would make @deva[अग्न्य् + ईडे] → *@deva[अग्न्यीडे]
-2. But @ref[8.2.7] would delete the @deva[न्]: @deva[अग्न्यीडे] → *@deva[अग्यीडे]
-
-Problem: if @ref[8.2.7]'s deletion were visible to @ref[6.1.77], we'd get the wrong form.
-
-Solution: By @ref[8.2.1], the @deva[न्]-deletion is @term[asiddha] to @ref[6.1.77]. The sandhi rule sees @deva[अग्निम्] + @deva[ईडे] and correctly produces @deva[अग्निमीडे] (म् + ई = मी).
+@deva[वाक्] or @deva[वाग्] "speech"
 
 ---
 
-## concept - Summary: The Tripādī Architecture
+## concept - A Second Example
 
-| Feature | Effect |
+Take @deva[देवस्] + @deva[इह], "the god here".
+
+1. The @deva[स्] becomes @deva[रु] by @ref[8.2.66], and this becomes @deva[य्] by @ref[8.3.17]: @deva[देवय् इह].
+2. The @deva[य्] may be dropped by @ref[8.3.19]: @deva[देव इह].
+
+Now @deva[अ] stands before @deva[इ], and by @ref[6.1.87] the two should become @deva[ए]. They do not. The loss of @deva[य्] is @deva[असिद्ध] for @ref[6.1.87], which stands before the @deva[त्रिपादी], and the phrase remains @deva[देव इह].
+
+---
+
+## concept - Summary
+
+| Rule of order | Consequence |
 |---------|--------|
-| @term[asiddha] status | Results invisible to earlier rules |
-| Left-to-right application | Within tripādī, later rules see earlier results |
-| Phonological focus | Final consonants, visarga, assimilation, @term[ṇatva] |
-| 295 rules | 8.2 (108) + 8.3 (119) + 8.4 (68) |
-
-The tripādī is Pāṇini's elegant solution to rule-ordering paradoxes. By declaring this section "not accomplished" relative to the rest, he avoids circular dependencies while ensuring correct surface forms.
+| The @deva[त्रिपादी] is @deva[असिद्ध] for what precedes it | @deva[राजभ्याम्], not @deva[राजाभ्याम्] |
+| Each rule in it is @deva[असिद्ध] for those before it | Its rules are applied in the order in which they stand |
 
 ---
 
-## concept - See It in Action
+## concept - Three Derivations
 
-Watch tripādī rules apply:
+A rule of the @deva[त्रिपादी] is marked in each:
 
 **@deva[रामः]** — Visarga formation:
 
@@ -386,4 +349,3 @@ Watch tripādī rules apply:
 
 @prakriya[vAc + su]{highlight=8.2.30}
 
-Every Sanskrit word passes through the tripādī's phonological gauntlet.

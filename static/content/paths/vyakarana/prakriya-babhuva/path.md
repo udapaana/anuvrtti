@@ -6,19 +6,19 @@ titleSanskrit = "बभूवप्रक्रिया"
 label = "प्र॰बभूव"
 track = "grammar"
 category = "prakriya"
-description = "Trace the derivation of बभूव \"he was/became\" — the perfect tense showing reduplication."
+description = "Trace the derivation of बभूव \"he was, he became\", a perfect with its reduplication."
 difficulty = "intermediate"
 estimatedTime = "45 minutes"
 prerequisites = ["prakriya-bhavati", "tinganta-lit"]
 +++
 
-## concept - The Perfect Tense: Witnessed Past
+## concept - The Perfect Tense
 
-The @term[liṭ] (perfect) expresses past action NOT witnessed by the speaker — remote past, narrative past, or traditional accounts:
+@deva[लिट्] is the past tense used of what the speaker did not see (@deva[परोक्ष]). It is common in stories of long ago:
 
-@deva[रामो रावणं जघान] — "Rāma slew Rāvaṇa" (in the story)
+@deva[रामः रावणं जघान] — "Rāma slew Rāvaṇa"
 
-The perfect is distinctive for its **reduplication** — the root is doubled in a specific way. This path traces @deva[बभूव] "he was/became" from root @deva[भू].
+Its chief mark is **reduplication**: the first syllable of the root is said twice. This path derives @deva[बभूव] "he was, he became" from the root @deva[भू].
 
 @prakriya[bhU + liT + Nal]
 
@@ -32,10 +32,10 @@ We start with:
 2. **Meaning**: past action (remote/unwitnessed)
 3. **Person/Number**: 3rd singular
 
-The perfect tense will require:
-- @deva[लिट्] lakāra
-- Reduplication of the root
-- Special perfect endings
+The derivation has three parts:
+- the affix @deva[लिट्] and its ending
+- the reduplication of the root
+- the changes in the first of the two syllables
 
 ---
 
@@ -49,23 +49,37 @@ This adds the @deva[लिट्] marker:
 
 > @deva[भू] + @deva[लिट्]
 
-@deva[लिट्] signals "perfect tense." The @deva[ट्] is @term[it] (marker), leaving @deva[लि] as the meaningful part.
+The @deva[ट्] and the @deva[इ] of @deva[लिट्] are @deva[इत्]. The @deva[ल्] that remains is replaced by an ending.
 
 ---
 
-## 3.4.78 - Select the Perfect Ending
+## 3.4.82 - The Endings of the Perfect
 
 **Key Terms:** Nal, liT
 
-@deva[तिप्तस्झि...] — [The @deva[ल्] is replaced by endings.]
+@deva[परस्मैपदानां णलतुसुस्थलथुसणल्वमाः] — In @deva[लिट्] the nine @deva[परस्मैपद] endings are replaced by @deva[णल्], @deva[अतुस्], @deva[उस्], @deva[थल्], @deva[अथुस्], @deva[अ], @deva[णल्], @deva[व] and @deva[म].
 
-For 3rd singular @term[parasmaipada] in @deva[लिट्], the ending is @deva[णल्]:
+For the third person singular @deva[तिप्] is replaced by @deva[णल्]:
 
 > @deva[भू] + @deva[णल्]
 
-@deva[णल्] is specific to the perfect. The @deva[ण्] is @term[it] (triggers @term[vṛddhi] in some contexts), and @deva[ल्] is the final @term[it]. The pronounced ending is... nothing! @deva[णल्] reduces to zero after @term[it]-deletion.
+The @deva[ण्] and the @deva[ल्] are @deva[इत्], and the ending is @deva[अ]:
 
-But @deva[णल्] is @term[ṇit], which has important effects.
+> @deva[भू] + @deva[अ]
+
+---
+
+## 6.4.88 - Add व् to the Root
+
+**Key Terms:** bhū, liṭi
+
+@deva[भुवो वुग्लुङ्लिटोः] — Before a vowel in @deva[लुङ्] and @deva[लिट्], @deva[भू] takes the augment @deva[वुक्].
+
+Only @deva[व्] remains of @deva[वुक्], and its marker @deva[क्] places it at the end of the root (@ref[1.1.46]):
+
+> @deva[भूव्] + @deva[अ]
+
+The marker @deva[ण्] of @deva[णल्] would ordinarily cause @deva[वृद्धि] by @ref[7.2.115], as it does in @deva[निनाय] from @deva[नी]. Here the root now ends in @deva[व्], and the @deva[ऊ] is kept.
 
 ---
 
@@ -73,133 +87,57 @@ But @deva[णल्] is @term[ṇit], which has important effects.
 
 **Key Terms:** liṭi, dhātu, dvirvacana
 
-@deva[लिटि धातोरनभ्यासस्य] — In @deva[लिट्], a root that hasn't been reduplicated undergoes @term[dvirvacana].
+@deva[लिटि धातोरनभ्यासस्य] — Before @deva[लिट्] a root that has not been reduplicated is reduplicated.
 
-This is the key perfect rule: DOUBLE the root.
+> @deva[भूव्] + @deva[अ] → @deva[भूव् भूव्] + @deva[अ]
 
-> @deva[भू] → @deva[भू भू]
-
-The first @deva[भू] is the **@term[abhyāsa]** (reduplicative syllable). The second is the **@term[abhyasya]** (base). Now rules will modify the @term[abhyāsa].
+The first of the two is called the @deva[अभ्यास]. The rules that follow apply to it alone.
 
 ---
 
-## 7.4.59 - Shorten the Abhyāsa Vowel
-
-**Key Terms:** hrasva, abhyāsa
-
-@deva[ह्रस्वः] — The vowel of the @term[abhyāsa] becomes short.
-
-The @deva[ऊ] in the first @deva[भू] shortens to @deva[उ]:
-
-> @deva[भू भू] → @deva[भु भू]
-
-Long vowels in reduplication are shortened. This gives the characteristic "light-heavy" pattern of perfect forms.
-
----
-
-## 7.4.60 - Simplify Consonant Clusters
+## 7.4.60 - Keep Only the First Consonant
 
 **Key Terms:** abhyāsa, hal
 
-@deva[हलादिः शेषः] — In the @term[abhyāsa], only the initial consonant remains [if there's a cluster].
+@deva[हलादिः शेषः] — Of the consonants of the @deva[अभ्यास] only the first remains.
 
-Here, @deva[भ्] is already a single consonant, so no change. But for roots like @deva[स्था]:
+The @deva[व्] is dropped:
 
-> @deva[स्था स्था] → @deva[त स्था] (cluster @deva[स्थ्] → @deva[त्])
-
----
-
-## 7.4.62 - Handle Aspirates
-
-**Key Terms:** abhyāsa, cuṭū
-
-@deva[कुहोश्चुः] — Gutturals and @deva[ह्] in the @term[abhyāsa] become palatals.
-
-This doesn't apply to @deva[भ्] (a labial). But for @deva[हन्]:
-
-> @deva[ह ह] → @deva[ज ह] (@deva[ह्] → @deva[ज्] in abhyāsa)
+> @deva[भूव् भूव्] + @deva[अ] → @deva[भू भूव्] + @deva[अ]
 
 ---
 
-## 7.4.63 - Remove Aspiration
+## 7.4.59 - Shorten the Vowel
 
-**Key Terms:** abhyāsa, jhal
+**Key Terms:** hrasva, abhyāsa
 
-@deva[न अभ्यासे] — In the @term[abhyāsa], there's no aspiration [of stops other than @deva[ह्]].
+@deva[ह्रस्वः] — The vowel of the @deva[अभ्यास] becomes short.
 
-@deva[भ्] is an aspirated labial. In the @term[abhyāsa], it loses aspiration:
-
-> @deva[भु भू] → @deva[बु भू]
-
-The @deva[भ्] → @deva[ब्]. Now we have:
-
-> @deva[ब] + @deva[भू] + ending
+> @deva[भू भूव्] + @deva[अ] → @deva[भु भूव्] + @deva[अ]
 
 ---
 
-## 7.2.115 - Vṛddhi Before Ṇit Affixes
+## 7.4.73 - Replace उ With अ
 
-**Key Terms:** ṇit, vṛddhi, aṅga
+**Key Terms:** abhyāsa
 
-@deva[अचो ञ्णिति] — The vowel of the @term[aṅga] takes @term[vṛddhi] before @term[ñit] or @term[ṇit] affixes.
+@deva[भवतेरः] — In @deva[लिट्] the vowel of the @deva[अभ्यास] of @deva[भू] is replaced by @deva[अ].
 
-@deva[णल्] is @term[ṇit]. So the root vowel @deva[ऊ] takes @term[vṛddhi]:
+> @deva[भु भूव्] + @deva[अ] → @deva[भ भूव्] + @deva[अ]
 
-> @deva[ऊ] → @deva[औ]...
-
-But wait — @deva[ऊ] is a labial vowel, and its @term[vṛddhi] is @deva[औ]. However, @deva[भू] is special.
-
-Actually, for @deva[भू] in the perfect, a different pattern applies. Let me correct:
-
-The @deva[णल्] ending here doesn't trigger @term[vṛddhi] of @deva[ऊ] in the standard way. The @deva[ऊ] remains @deva[ऊ], giving:
-
-> @deva[ब] + @deva[भू] + @deva[∅] (णल् = zero)
+This rule is for @deva[भू] alone. Other roots in @deva[उ] keep it: @deva[शुश्राव], from @deva[श्रु].
 
 ---
 
-## 6.1.77 - Vowel Sandhi
+## 8.4.54 - Remove the Aspiration
 
-**Key Terms:** ik, yaṇ, aci
+**Key Terms:** abhyāsa
 
-@deva[इको यणचि] — An @pratyahara[ik] vowel becomes @pratyahara[yaṇ] when followed by a vowel.
+@deva[अभ्यासे चर्च] — In the @deva[अभ्यास] an aspirate is replaced by the stop without aspiration.
 
-The @deva[उ] of @deva[बु] is @pratyahara[ik]. If followed by a vowel, it would become @deva[व्]. But here @deva[भ्] follows (a consonant), so this doesn't apply directly.
-
-The @term[abhyāsa] @deva[ब] + @term[abhyasya] @deva[भू] combine as:
-
-> @deva[बबू] → with aspiration loss in abhyāsa → @deva[बभू]
-
-Wait, let me re-trace. After @ref[7.4.63]:
-- @term[abhyāsa]: @deva[ब] (from @deva[भ्] + short @deva[उ])
-- @term[abhyasya]: @deva[भू]
-
-Combined: @deva[बभू]
+> @deva[भ भूव्] + @deva[अ] → @deva[ब भूव्] + @deva[अ] = @deva[बभूव]
 
 ---
-
-## 3.4.82 - Zero Ending
-
-**Key Terms:** Nal, parassaippada
-
-After @term[it]-deletion, @deva[णल्] becomes zero (no overt ending):
-
-> @deva[बभू] + @deva[∅] → @deva[बभू]
-
-But we need the final form @deva[बभूव]. Where does the @deva[व] come from?
-
----
-
-## 6.4.88 - Insert व Before Certain Endings
-
-**Key Terms:** bhū, liṭi
-
-@deva[भुवो वुग्लुङ्लिटोः] — Before @deva[लुङ्] and @deva[लिट्] endings, @deva[भू] takes the augment @deva[वुक्].
-
-The @deva[वुक्] (= @deva[व्]) is inserted after @deva[भू]:
-
-> @deva[बभू] + @deva[व्] → @deva[बभूव]
-
-This is a special rule for root @deva[भू] in these tenses.
 
 ---
 
@@ -207,13 +145,14 @@ This is a special rule for root @deva[भू] in these tenses.
 
 | # | Rule | Operation |
 |---|------|-----------|
-| 1 | @ref[3.2.115] | Add @deva[लिट्] (perfect marker) |
-| 2 | @ref[3.4.78] | Select @deva[णल्] (3sg perfect ending) |
-| 3 | @ref[6.1.8] | Reduplicate: @deva[भू] → @deva[भू भू] |
-| 4 | @ref[7.4.59] | Shorten abhyāsa: @deva[भू भू] → @deva[भु भू] |
-| 5 | @ref[7.4.63] | De-aspirate: @deva[भु] → @deva[बु] |
-| 6 | @ref[6.4.88] | Insert @deva[व्]: @deva[बभू] → @deva[बभूव] |
-| 7 | @ref[1.3.9] | Delete @term[it] markers |
+| 1 | @ref[3.2.115] | Add @deva[लिट्] |
+| 2 | @ref[3.4.78], @ref[3.4.82] | Replace it with @deva[तिप्], and that with @deva[णल्] |
+| 3 | @ref[6.4.88] | Add @deva[व्]: @deva[भू] → @deva[भूव्] |
+| 4 | @ref[6.1.8] | Reduplicate: @deva[भूव् भूव्] |
+| 5 | @ref[7.4.60] | Keep the first consonant: @deva[भू भूव्] |
+| 6 | @ref[7.4.59] | Shorten: @deva[भु भूव्] |
+| 7 | @ref[7.4.73] | @deva[उ] → @deva[अ]: @deva[भ भूव्] |
+| 8 | @ref[8.4.54] | @deva[भ्] → @deva[ब्]: @deva[बभूव] |
 
 Final form: **@deva[बभूव]** — "he was, he became"
 
@@ -221,14 +160,14 @@ Final form: **@deva[बभूव]** — "he was, he became"
 
 ## concept - The Reduplication Pattern
 
-The @term[abhyāsa] transformations follow a consistent pattern:
+Four roots, with the @deva[अभ्यास] after each kind of change:
 
-| Root | Initial Reduplication | After Shortening | After De-aspiration | Perfect 3sg |
-|------|----------------------|------------------|---------------------|-------------|
-| @deva[भू] | @deva[भू भू] | @deva[भु भू] | @deva[बु भू] | @deva[बभूव] |
-| @deva[कृ] | @deva[कृ कृ] | @deva[कृ कृ] (already short) | — | @deva[चकार] |
-| @deva[गम्] | @deva[गम् गम्] | @deva[ग गम्] | — | @deva[जगाम] |
-| @deva[पठ्] | @deva[पठ् पठ्] | @deva[प पठ्] | — | @deva[पपाठ] |
+| Root | First consonant kept | Vowel | Consonant | Perfect 3sg |
+|------|------|------|------|------|
+| @deva[भू] | @deva[भू] | @deva[भ] (@ref[7.4.73]) | @deva[ब] (@ref[8.4.54]) | @deva[बभूव] |
+| @deva[कृ] | @deva[कृ] | @deva[क] (@ref[7.4.66]) | @deva[च] (@ref[7.4.62]) | @deva[चकार] |
+| @deva[गम्] | @deva[ग] | @deva[ग] | @deva[ज] (@ref[7.4.62]) | @deva[जगाम] |
+| @deva[पठ्] | @deva[प] | @deva[प] | @deva[प] | @deva[पपाठ] |
 
 ---
 
@@ -248,26 +187,24 @@ The @term[abhyāsa] transformations follow a consistent pattern:
 
 ---
 
-## concept - Why Reduplication?
+## concept - Reduplication in Related Languages
 
-Reduplication in the perfect is an ancient Indo-European feature, preserved in Sanskrit, Greek, Latin, and other languages:
+The perfect is reduplicated in Greek and in Latin too:
 
-| Language | "I have done" |
-|----------|---------------|
-| Sanskrit | @deva[चकार] |
-| Greek | πέπραγα (pepraga) |
-| Latin | fēcī (from *fe-fak-) |
+| Sanskrit | Related form | Meaning |
+|----------|---------------|---------------|
+| @deva[ददर्श] "he saw" | Greek δέδορκε (dedorke) | "he sees" |
+| @deva[तुतोद] "he struck" | Latin tutudit | "he struck" |
 
-The reduplicative syllable originally marked completed aspect. Pāṇini's rules precisely encode this inherited pattern.
+The three languages have inherited it from a common ancestor.
 
 ---
 
 ## concept - What's Next
 
-The perfect tense showcases some of the Aṣṭādhyāyī's most complex rules. Explore:
+These paths treat related forms:
 
 - **Other perfect endings**: @deva[थल्] (2sg), @deva[वल्] (1sg), @deva[अतुस्] (3du)
 - **Other reduplicated forms**: Intensive (@deva[यङ्]), desiderative (@deva[सन्])
 - **Irregular perfects**: @deva[विद्] → @deva[वेद] (no reduplication — @term[ṇijanta])
 
-The reduplication rules in 6.1 and 7.4 interact in subtle ways across these formations.

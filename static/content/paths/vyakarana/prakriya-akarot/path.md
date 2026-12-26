@@ -6,21 +6,21 @@ titleSanskrit = "अकरोत्प्रक्रिया"
 label = "प्र॰अकरोत्"
 track = "grammar"
 category = "prakriya"
-description = "Trace the derivation of अकरोत् \"he did\" — the imperfect showing augment and secondary endings."
+description = "Trace the derivation of अकरोत् \"he did\", an imperfect with its augment and its secondary ending."
 difficulty = "intermediate"
 estimatedTime = "45 minutes"
 prerequisites = ["prakriya-bhavati", "tinganta-lan"]
 +++
 
-## concept - The Imperfect: Witnessed Past
+## concept - The Imperfect
 
-The @term[laṅ] (imperfect) expresses past action witnessed by the speaker — recent past, narrative immediacy:
+@deva[लङ्] is the past tense used of what was done before today (@deva[अनद्यतन]):
 
-@deva[अहं तत्र अगच्छम्] — "I went there" (I saw it happen)
+@deva[अहं तत्र अगच्छम्] — "I went there"
 
-The imperfect is distinctive for two features:
-1. **@deva[अट्] augment** — a prefix @deva[अ] added before the root
-2. **Secondary endings** — different from present-tense endings
+It has two marks:
+1. **The augment @deva[अट्]** — @deva[अ], placed before the root
+2. **Secondary endings** — shorter than those of the present
 
 This path traces @deva[अकरोत्] "he did" from the Class 8 root @deva[कृ].
 
@@ -33,8 +33,8 @@ This path traces @deva[अकरोत्] "he did" from the Class 8 root @deva[
 We start with:
 
 1. **Root**: @deva[कृ] "to do, make" (Class 8, तनादिगण)
-2. **Meaning**: past tense (witnessed), 3rd singular
-3. **Special features**: Class 8 uses @deva[उ] class affix, and takes the augment
+2. **Meaning**: past, not of today; third person singular
+3. **What is particular to it**: a root of Class 8 takes @deva[उ] before the ending
 
 Note: @deva[कृ] is listed as @deva[डुकृञ्] in the Dhātupāṭha. The @deva[डु] and @deva[ञ्] are @term[it] markers.
 
@@ -50,23 +50,33 @@ This adds the @deva[लङ्] marker:
 
 > @deva[कृ] + @deva[लङ्]
 
-@deva[लङ्] signals "imperfect tense." The @deva[ङ्] is @term[it], leaving @deva[ल] as the meaningful part.
+The @deva[ङ्] of @deva[लङ्] is @deva[इत्]. A @deva[लकार] with this marker is called @deva[ङित्], and the third step depends on it.
 
 ---
 
-## 3.4.78 - Select the Secondary Ending
+## 3.4.78 - Replace the लकार With an Ending
 
-**Key Terms:** tiṅ, t
+**Key Terms:** tiṅ
 
-For @deva[लङ्], we don't use @deva[तिप्] (primary ending). Instead, @ref[3.4.100] prescribes secondary endings:
+@deva[तिप्तस्झि]... — The @deva[ल्] is replaced by one of the eighteen endings.
 
-@deva[इतश्च] — After @deva[इ] [in the lakāra name], [secondary endings are used].
+For the third person singular the ending is @deva[तिप्], as in the present:
 
-@deva[लङ्] ends in @deva[ङ्] (which follows @deva[अ], not @deva[इ]), but the secondary endings apply to the past tenses. The 3sg secondary ending is @deva[त्]:
+> @deva[कृ] + @deva[तिप्] → @deva[कृ] + @deva[ति]
+
+---
+
+## 3.4.100 - Drop the इ of the Ending
+
+**Key Terms:** lopa
+
+@deva[इतश्च] — The final @deva[इ] of a @deva[परस्मैपद] ending is dropped when it replaces a @deva[ङित् लकार].
+
+@deva[लङ्] is @deva[ङित्], and so @deva[ति] becomes @deva[त्]:
 
 > @deva[कृ] + @deva[त्]
 
-Note: @deva[त्] (secondary) vs @deva[ति] (primary). The secondary ending lacks the final @deva[इ].
+This is why the present has @deva[ति] and the imperfect @deva[त्].
 
 ---
 
@@ -76,15 +86,11 @@ Note: @deva[त्] (secondary) vs @deva[ति] (primary). The secondary ending
 
 @deva[लुङ्लङ्लृङ्क्ष्वडुदात्तः] — Before @deva[लुङ्], @deva[लङ्], and @deva[लृङ्], the augment @deva[अट्] (= @deva[अ]) is added with @term[udātta] accent.
 
-This is the characteristic past-tense prefix:
+The @deva[ट्] shows where the augment goes. By @ref[1.1.46] an augment marked with @deva[ट्] stands at the beginning:
 
-> @deva[अट्] + @deva[कृ] + @deva[त्]
+> @deva[अट्] + @deva[कृ] + @deva[त्] → @deva[अ] + @deva[कृ] + @deva[त्]
 
-The @deva[ट्] in @deva[अट्] is @term[it] (by @ref[1.3.3]). By @ref[1.1.46], @term[ṭit] augments attach at the BEGINNING:
-
-> @deva[अ] + @deva[कृ] + @deva[त्]
-
-This @deva[अ] is the hallmark of past tenses in Sanskrit (and across Indo-European).
+All the past tenses formed with @deva[लुङ्], @deva[लङ्] and @deva[लृङ्] have this @deva[अ].
 
 ---
 
@@ -98,8 +104,6 @@ This @deva[अ] is the hallmark of past tenses in Sanskrit (and across Indo-Euro
 
 > @deva[अ] + @deva[कृ] + @deva[उ] + @deva[त्]
 
-This @deva[उ] sits between root and ending.
-
 ---
 
 ## 7.3.84 - Apply Guṇa
@@ -108,61 +112,25 @@ This @deva[उ] sits between root and ending.
 
 @deva[सार्वधातुकार्धधातुकयोः] — An @pratyahara[ik] vowel takes @term[guṇa] before @term[sārvadhātuka] affixes.
 
-The @deva[उ] class affix is @term[sārvadhātuka]. So the root vowel @deva[ऋ] takes guṇa:
+@deva[उ] is an affix of the class called @deva[आर्धधातुक], and it causes @deva[गुण] as well. The @deva[गुण] of @deva[ऋ] is @deva[अ], and by @ref[1.1.51] it is followed by @deva[र्]:
 
-> @deva[ऋ] → @deva[अर्] (guṇa of @deva[ऋ])
+> @deva[कृ] + @deva[उ] → @deva[कर्] + @deva[उ]
 
-Now we have:
+The same rule applies once more. The stem now ends in @deva[उ], and the ending @deva[त्], which is @deva[सार्वधातुक], follows it. So @deva[उ] takes @deva[गुण] and becomes @deva[ओ]:
 
-> @deva[अ] + @deva[कर्] + @deva[उ] + @deva[त्]
+> @deva[अ] + @deva[कर्] + @deva[उ] + @deva[त्] → @deva[अ] + @deva[कर्] + @deva[ओ] + @deva[त्] = @deva[अकरोत्]
 
----
-
-## 7.3.89 - Strengthen to ओ
-
-**Key Terms:** u, ṇit, guṇa
-
-@deva[उदोष्ठ्यपूर्वस्य] — For [a stem ending in] @deva[उ] preceded by a labial or @deva[ऋ]-derived vowel, [further strengthening occurs].
-
-Actually, let me reconsider. The Class 8 @deva[उ] combines with the stem in a specific way.
-
-After guṇa, we have @deva[कर्] + @deva[उ]. The @deva[अर्] + @deva[उ] needs resolution.
+The ending began as @deva[तिप्], whose marker is @deva[प्], and before such an ending the @deva[गुण] is not forbidden. In the dual the ending has no @deva[प्], and @deva[उ] remains: @deva[अकुरुताम्].
 
 ---
 
-## 6.1.77 - Semivowel Sandhi
-
-**Key Terms:** ik, yaṇ, aci
-
-Before applying this, let's trace more carefully:
-
-@deva[कर्] ends in @deva[र्] (consonant). The @deva[उ] follows. No vowel sandhi needed yet.
-
-> @deva[अ] + @deva[कर्] + @deva[उ] + @deva[त्] = @deva[अकरुत्]?
-
-But the actual form is @deva[अकरोत्]. The @deva[उ] → @deva[ओ]. Let's find the rule.
-
----
-
-## 7.3.84 (continued) - Guṇa of the Class Affix
-
-The @deva[उ] itself takes guṇa before the ending @deva[त्]!
-
-@deva[त्] is @term[sārvadhātuka] (it's a @term[tiṅ] ending). So by @ref[7.3.84], the preceding @deva[उ] (which is the @term[aṅga]-final vowel) takes guṇa:
-
-> @deva[उ] → @deva[ओ]
-
-Now we have:
-
-> @deva[अ] + @deva[कर्] + @deva[ओ] + @deva[त्] = @deva[अकरोत्]
-
----
-
-## 8.4.56 - Final Consonant
+## 8.4.56 - The Final Consonant
 
 **Key Terms:** avasāna
 
-The final @deva[त्] remains as is (no further changes in this derivation).
+@deva[वाऽवसाने] — Before a pause the final stop may be voiceless.
+
+By @ref[8.2.39] the final @deva[त्] becomes @deva[द्], and by this rule it may be @deva[त्] again before a pause. Both @deva[अकरोत्] and @deva[अकरोद्] are correct.
 
 ---
 
@@ -170,13 +138,14 @@ The final @deva[त्] remains as is (no further changes in this derivation).
 
 | # | Rule | Operation |
 |---|------|-----------|
-| 1 | @ref[3.2.111] | Add @deva[लङ्] (imperfect marker) |
-| 2 | @ref[3.4.100] | Select secondary ending @deva[त्] |
-| 3 | @ref[6.4.71] | Add augment @deva[अ] at beginning |
-| 4 | @ref[3.1.79] | Insert class affix @deva[उ] |
-| 5 | @ref[7.3.84] | Guṇa of root: @deva[ऋ] → @deva[अर्] |
-| 6 | @ref[7.3.84] | Guṇa of @deva[उ]: @deva[उ] → @deva[ओ] |
-| 7 | @ref[1.3.9] | Delete @term[it] markers |
+| 1 | @ref[3.2.111] | Add @deva[लङ्] |
+| 2 | @ref[3.4.78] | Replace it with @deva[तिप्] |
+| 3 | @ref[3.4.100] | Drop the @deva[इ]: @deva[ति] → @deva[त्] |
+| 4 | @ref[6.4.71] | Add the augment @deva[अ] |
+| 5 | @ref[3.1.79] | Add @deva[उ] after the root |
+| 6 | @ref[7.3.84], @ref[1.1.51] | @deva[ऋ] → @deva[अर्] |
+| 7 | @ref[7.3.84] | @deva[उ] → @deva[ओ] |
+| 8 | @ref[8.2.39], @ref[8.4.56] | Final @deva[द्], or @deva[त्] before a pause |
 
 Final form: **@deva[अकरोत्]** — "he did, he made"
 
@@ -184,7 +153,7 @@ Final form: **@deva[अकरोत्]** — "he did, he made"
 
 ## concept - The Augment Pattern
 
-The @deva[अ]-augment is consistent across past tenses:
+The augment is the same in the three @deva[लकार] that take it:
 
 | Tense | Root | With Augment | 3sg Form |
 |-------|------|--------------|----------|
@@ -194,7 +163,7 @@ The @deva[अ]-augment is consistent across past tenses:
 | Aorist (@deva[लुङ्]) | @deva[भू] | @deva[अ] + @deva[भू] | @deva[अभूत्] |
 | Conditional (@deva[लृङ्]) | @deva[भू] | @deva[अ] + @deva[भू] | @deva[अभविष्यत्] |
 
-The augment attaches at the very beginning, even before prefixes in most cases.
+A prefix stands before the augment: @deva[सम्] + @deva[अगच्छत्] → @deva[समगच्छत्].
 
 ---
 
@@ -208,7 +177,7 @@ The augment attaches at the very beginning, even before prefixes in most cases.
 | 2sg | @deva[सि] | @deva[स्] |
 | 1sg | @deva[मि] | @deva[अम्] |
 
-The secondary endings are "shorter" — they lack the final vowel. This is why @deva[अकरोत्] ends in @deva[त्] while @deva[करोति] ends in @deva[ति].
+Several of the secondary endings are the primary ones without their final @deva[इ], and so @deva[करोति] has @deva[ति] and @deva[अकरोत्] has @deva[त्].
 
 ---
 
@@ -242,16 +211,15 @@ The @deva[अ]-augment is inherited from Proto-Indo-European:
 | Greek | ἔ-φερε (e-phere) |
 | Armenian | e-ber |
 
-The @deva[ए]/ἔ prefix marks past tense across the family. Pāṇini's @ref[6.4.71] encodes this ancient feature.
+The ἐ of Greek has the same origin and marks the past in the same way.
 
 ---
 
 ## concept - What's Next
 
-Now you've seen the augment and secondary endings. Explore:
+These paths treat related forms:
 
 - **Aorist** (@deva[लुङ्]): Multiple formation types, same augment
 - **Conditional** (@deva[लृङ्]): "Would have" — augment + future stem
 - **Prohibitive** (@deva[माङ्योगे लुङ्]): @deva[मा] + aorist for negative commands
 
-The past tense system is one of Sanskrit's most complex areas, with the augment as its consistent marker.

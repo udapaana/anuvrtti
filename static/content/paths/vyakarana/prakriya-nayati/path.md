@@ -6,17 +6,15 @@ titleSanskrit = "नयतिप्रक्रिया"
 label = "प्र॰नयति"
 track = "grammar"
 category = "prakriya"
-description = "Trace the derivation of नयति \"he leads\" — showing guṇa and yaṇ-sandhi in action."
+description = "Trace the derivation of नयति \"he leads\", with गुण and the sandhi of ए before अ."
 difficulty = "intermediate"
 estimatedTime = "30 minutes"
 prerequisites = ["prakriya-bhavati", "prakarana-sandhi"]
 +++
 
-## concept - Guṇa + Semivowel Sandhi
+## concept - Guṇa and the Sandhi of ए
 
-This path derives @deva[नयति] "he leads" from root @deva[नी]. Unlike @deva[भवति] (where @deva[ओ] + @deva[अ] → @deva[अव]), here we see a different sandhi pattern: @deva[ए] + @deva[अ] → @deva[अय].
-
-Both involve the same principle — diphthongs breaking before vowels — but the results differ based on the vowel quality.
+This path derives @deva[नयति] "he leads" from the root @deva[नी]. In @deva[भवति], @deva[ओ] before @deva[अ] becomes @deva[अव्]. Here @deva[ए] before @deva[अ] becomes @deva[अय्]. One rule gives both.
 
 @prakriya[nI + laT + tip]
 
@@ -30,7 +28,7 @@ We start with:
 2. **Meaning**: present tense, active voice, 3rd singular
 3. **Target**: @deva[नयति]
 
-The root vowel @deva[ई] will undergo two changes: guṇa (strengthening) and sandhi (vowel resolution).
+The @deva[ई] of the root changes twice: first by @deva[गुण], and then by sandhi.
 
 ---
 
@@ -90,25 +88,13 @@ Compare with @deva[भू]: there @deva[ऊ] → @deva[ओ]. Here @deva[ई] →
 
 ---
 
-## 6.1.77 - Resolve the Vowel Meeting
-
-**Key Terms:** ik, yaṇ, aci
-
-@deva[इको यणचि] — An @pratyahara[ik] vowel becomes @pratyahara[yaṇ] when followed by a vowel.
-
-Wait — we have @deva[ए] followed by @deva[अ]. But @deva[ए] is NOT @pratyahara[ik] — it's @pratyahara[ec] (the diphthongs @deva[ए ओ ऐ औ]).
-
-So @ref[6.1.77] doesn't apply here. We need a different rule.
-
----
-
 ## 6.1.78 - Diphthong Resolution
 
 **Key Terms:** ec, ayavāyāv
 
 @deva[एचोऽयवायावः] — An @pratyahara[ec] vowel followed by a vowel becomes its ayavāyāv equivalent.
 
-This is the key sandhi rule for diphthongs:
+Before a vowel the four diphthongs become:
 
 | @pratyahara[ec] | Before vowel |
 |-----------------|--------------|
@@ -119,17 +105,13 @@ This is the key sandhi rule for diphthongs:
 
 So @deva[ए] → @deva[अय्]:
 
-> @deva[ने] + @deva[अ] → @deva[नय्] + @deva[अ] → @deva[नय] + @deva[अ]
-
-The @deva[य्] combines with the following @deva[अ]:
-
-> @deva[नय] + @deva[ति] → @deva[नयति]
+> @deva[ने] + @deva[अ] + @deva[ति] → @deva[नय्] + @deva[अ] + @deva[ति] = @deva[नयति]
 
 ---
 
 ## concept - Comparing भवति and नयति
 
-Both derivations follow the same pattern, but with different vowels:
+The two derivations side by side:
 
 | Step | @deva[भू] → @deva[भवति] | @deva[नी] → @deva[नयति] |
 |------|-------------------------|-------------------------|
@@ -139,7 +121,7 @@ Both derivations follow the same pattern, but with different vowels:
 | Sandhi (6.1.78) | @deva[ओ] → @deva[अव्] | @deva[ए] → @deva[अय्] |
 | Result | @deva[भव] + @deva[ति] | @deva[नय] + @deva[ति] |
 
-The same rule (@ref[6.1.78]) handles both — it's the vowel quality that determines @deva[व्] vs @deva[य्].
+@ref[6.1.78] serves for both.
 
 ---
 
@@ -160,7 +142,7 @@ Final form: **@deva[नयति]** — "he leads"
 
 ## concept - The Guṇa-Sandhi Pattern
 
-This pattern is extremely common in Class 1 verbs with @pratyahara[ik] root vowels:
+Other roots of Class 1 follow the same course:
 
 | Root | Guṇa | + @deva[अ] | Result |
 |------|------|-----------|--------|
@@ -170,9 +152,7 @@ This pattern is extremely common in Class 1 verbs with @pratyahara[ik] root vowe
 | @deva[भू] "be" | @deva[भो] | @deva[भव] | @deva[भवति] |
 | @deva[स्तु] "praise" | @deva[स्तो] | @deva[स्तव] | @deva[स्तवति]* |
 
-(*Some of these roots have other complexities)
-
-The rule is consistent: guṇa produces a diphthong, then @ref[6.1.78] resolves it before the @deva[अ] of @deva[शप्].
+In each, @ref[7.3.84] gives a diphthong, and @ref[6.1.78] changes it before the @deva[अ] of @deva[शप्].
 
 ---
 
@@ -192,20 +172,15 @@ The rule is consistent: guṇa produces a diphthong, then @ref[6.1.78] resolves 
 
 ---
 
-## concept - Why This Matters
+## concept - Reading Such Verbs
 
-Understanding the guṇa + sandhi pattern unlocks hundreds of verb forms:
-
-1. **Guṇa** (@ref[7.3.84]) strengthens the root vowel before @term[sārvadhātuka] affixes
-2. **Diphthong sandhi** (@ref[6.1.78]) resolves the guṇa vowel before the following @deva[अ]
-
-This is why Class 1 verbs often show @deva[य] or @deva[व] in their stems — it's not part of the root, but a sandhi product of guṇa + class affix.
+In a verb of Class 1 a @deva[य] or @deva[व] before the ending may come from the vowel of the root. To find the root, undo the two steps: @deva[नय] comes from @deva[ने], and @deva[ने] from @deva[नी]; @deva[भव] from @deva[भो], and @deva[भो] from @deva[भू].
 
 ---
 
 ## concept - What's Next
 
-Now you've seen both @deva[व]-sandhi (@deva[भवति]) and @deva[य]-sandhi (@deva[नयति]). Explore:
+These paths treat related forms:
 
 - **Class 10 verbs**: Use @deva[णिच्] instead of @deva[शप्], with different patterns
 - **Passive**: @deva[नीयते] — how does the passive affix change things?

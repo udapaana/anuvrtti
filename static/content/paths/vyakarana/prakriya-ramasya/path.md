@@ -6,7 +6,7 @@ titleSanskrit = "रामस्यप्रक्रिया"
 label = "प्र॰रामस्य"
 track = "grammar"
 category = "prakriya"
-description = "Trace the derivation of रामस्य (of Rāma) from stem to finished word. See how nominal forms are built."
+description = "Trace the derivation of रामस्य \"of Rāma\" from its stem and its ending."
 difficulty = "intermediate"
 estimatedTime = "30 minutes"
 prerequisites = ["subanta-pratipadika"]
@@ -14,15 +14,15 @@ prerequisites = ["subanta-pratipadika"]
 
 ## concept - Deriving a Noun Form
 
-In the previous prakriyā paths, we traced verb derivations. Noun forms follow a parallel but distinct process. Instead of roots + tense markers + personal endings, nouns use stems + case endings.
+A noun is formed much as a verb is. A verb has a root, a sign of tense and a personal ending; a noun has a stem and a case ending.
 
-In this path, we'll derive @deva[रामस्य] "of Rāma" — the genitive singular. This is one of the most common noun forms in Sanskrit, appearing constantly in compounds and possessive constructions.
+This path derives @deva[रामस्य] "of Rāma", the genitive singular of @deva[राम].
 
-Here's the complete derivation:
+The whole derivation:
 
 @prakriya[rAma + Nas + pum]
 
-Let's trace each rule.
+The rules one by one:
 
 ---
 
@@ -45,7 +45,7 @@ The Aṣṭādhyāyī classifies @deva[राम] as a @deva[प्राति�
 
 @deva[षष्ठी शेषे] — The sixth case (@deva[षष्ठी], genitive) is used for the remaining relationships not covered by other cases.
 
-When you want to express "of X" — possession, relation, or any connection not already handled by instrumental, dative, etc. — this rule tells you to use the genitive. This triggers the selection of a @deva[षष्ठी] ending.
+The genitive is used for a relation that no other case expresses, such as that of an owner to what is owned. So we need an ending of the @deva[षष्ठी].
 
 ---
 
@@ -77,13 +77,13 @@ For genitive singular, the ending is @deva[ङस्]:
 
 **Key Terms:** Na, it, lasya
 
-@deva[लशक्वतद्धिते] — In affixes that are not @deva[तद्धित], initial @deva[ल], @deva[श], @deva[क], and the nasals are @deva[इत्] markers.
+@deva[लशक्वतद्धिते] — The initial @deva[ल्], @deva[श्] or guttural of an affix that is not a @deva[तद्धित] is an @deva[इत्].
 
-And by @ref[1.3.3] + @ref[1.3.9], the initial @deva[ङ] of @deva[ङस्] is an @deva[इत्] marker and gets deleted. The pronounced ending is just @deva[अस्]:
+@deva[ङ्] is a guttural, and so it is dropped by @ref[1.3.9]. The @deva[स्] at the end is kept, by @ref[1.3.4]:
 
 > @deva[राम] + @deva[अस्]
 
-But why have the @deva[ङ] at all? It encodes grammatical information. The @deva[ङित्] marking tells the system that this ending is "Nit" — which blocks certain operations like @deva[गुण] that would otherwise apply.
+The marker @deva[ङ्] has its use in other stems. By @ref[7.3.111] a stem in short @deva[इ] or @deva[उ] takes @deva[गुण] before such an ending: @deva[अग्नि] has @deva[अग्नेः].
 
 ---
 
@@ -93,7 +93,7 @@ But why have the @deva[ङ] at all? It encodes grammatical information. The @dev
 
 @deva[टाङसिङसामिनात्स्याः] — For stems ending in @deva[अ], the endings @deva[टा], @deva[ङसि], @deva[ङस्] are replaced by @deva[इन], @deva[आत्], @deva[स्य] respectively.
 
-This is a special replacement rule for a-stems. Instead of the generic @deva[अस्] (from @deva[ङस्]), a-stems get @deva[स्य]:
+After a stem in @deva[अ] the genitive ending is @deva[स्य] in place of @deva[ङस्]:
 
 > @deva[राम] + @deva[अस्] → @deva[राम] + @deva[स्य]
 
@@ -103,15 +103,11 @@ This explains why a-stem genitives look different from other declensions. Compar
 
 ---
 
-## 6.1.78 - Vowel Sandhi
+## concept - Joining the Two
 
-**Key Terms:** ecaH, ayavAyAvaH
+The ending now begins with a consonant, and there are no two vowels to join:
 
-When the final @deva[अ] of the stem meets the @deva[स्] of the new ending, no special sandhi is needed — @deva[अ] + @deva[स्य] simply concatenates:
-
-> @deva[रामस्य]
-
-In this particular derivation, the sandhi is straightforward. The @deva[अ] of the stem and the @deva[स्य] ending combine without any vowel conflict, since @deva[स्] is a consonant.
+> @deva[राम] + @deva[स्य] = @deva[रामस्य]
 
 ---
 
@@ -126,16 +122,15 @@ After all rules have applied:
 | 1 | @ref[2.3.50] | Assigns genitive case (the meaning requires @deva[षष्ठी]) |
 | 2 | @ref[4.1.2] | Adds @deva[ङस्] (6th case, singular ending) |
 | 3 | @ref[1.3.8] + @ref[1.3.9] | Deletes @deva[ङ] marker → ending is @deva[अस्] |
-| 4 | @ref[7.1.12] | Replaces @deva[अस्] with @deva[स्य] for a-stems |
-| 5 | Concatenation | @deva[राम] + @deva[स्य] → @deva[रामस्य] |
+| 4 | @ref[7.1.12] | Replaces @deva[ङस्] with @deva[स्य] after a stem in @deva[अ] |
 
-Notice how this derivation is much shorter than @deva[भवति]. Nominal forms don't need a class affix (@deva[विकरण]), and a-stem sandhi is simple. But the same machinery is at work: rules fire when their conditions are met, transforming the input step by step.
+This is shorter than the derivation of @deva[भवति], for a noun has no @deva[विकरण].
 
 ---
 
 ## concept - Compare Other Cases
 
-See how different case endings produce different forms from the same stem:
+Three other cases of the same stem:
 
 @prakriya[rAma + su + pum]{collapsed}
 
@@ -143,13 +138,13 @@ See how different case endings produce different forms from the same stem:
 
 @prakriya[rAma + wA + pum]{collapsed}
 
-Notice how each case ending triggers different replacement rules and sandhi operations. The @deva[सु] of nominative triggers @ref[6.1.68] (visarga), while @deva[टा] of instrumental gets replaced by @deva[इन] (= @deva[एन]) by @ref[7.1.12].
+In @deva[रामः] the @deva[स्] of @deva[सु] becomes @deva[विसर्ग] by @ref[8.2.66] and @ref[8.3.15]. In @deva[रामम् अ] + @deva[अम्] is @deva[अम्] by @ref[6.1.107]. In @deva[रामेण] the ending @deva[टा] is replaced by @deva[इन], by @ref[7.1.12], and the @deva[न्] becomes @deva[ण्] by @ref[8.4.2].
 
 ---
 
 ## concept - What's Next
 
-You've now seen both verb and noun derivations in action. Key differences:
+Verbs and nouns compared:
 
 | Feature | Tinanta (verbs) | Subanta (nouns) |
 |---------|----------------|-----------------|

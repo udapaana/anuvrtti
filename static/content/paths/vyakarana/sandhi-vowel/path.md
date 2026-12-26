@@ -14,9 +14,9 @@ prerequisites = ["introduction"]
 
 ## concept - What Is Sandhi?
 
-Sanskrit doesn't tolerate vowel collisions. When two vowels come into close contact (@deva[संहिता])—at a word boundary or inside a compound—they merge, strengthen, or transform. This process is called @deva[सन्धि] ("joining").
+When two vowels meet, at the end of one word and the beginning of the next or inside a compound, Sanskrit does not usually leave them side by side. They are joined into one, or the first becomes a consonant. This is called @deva[सन्धि], "joining", and the part of it that concerns vowels is @deva[अच्सन्धि].
 
-Vowel sandhi (@deva[अच्सन्धि]) governs what happens when a vowel meets another vowel. It is the most common type of sandhi you'll encounter, and mastering it unlocks the ability to read continuous Sanskrit prose and verse.
+No kind of sandhi is met more often, and running prose and verse cannot be read without it.
 
 **Why does this matter?**
 
@@ -28,15 +28,15 @@ In continuous text, this is written:
 
 @deva[न हि ज्ञानेन सदृशं पवित्रमिह विद्यते]
 
-The @deva[म्] + @deva[इ] junction follows consonant sandhi, but within this same verse, the phrase @deva[न इह] would become @deva[नेह] by vowel sandhi if they were adjacent. Understanding these rules is essential for both reading joined text and splitting it back into individual words.
+Here no vowel has been changed; the @deva[म्] is only written together with the @deva[इ]. But if @deva[न] stood before @deva[इह], the two would be read @deva[नेह]. We must know the rules both to read the joined text and to divide it again.
 
-In this path, you'll learn the eight core vowel sandhi rules of the Ashtadhyayi, organized from the simplest to the most specialized.
+This path has eight rules. The simplest come first.
 
 ---
 
 ## concept - The Vowel Landscape
 
-Before diving into rules, let's map the vowels. Panini groups them using @deva[प्रत्याहार] abbreviations:
+The rules name groups of vowels by @deva[प्रत्याहार]:
 
 | Pratyahara      | Vowels                                    | Description                   |
 | --------------- | ----------------------------------------- | ----------------------------- |
@@ -57,8 +57,6 @@ And the vowel grades you learned in the introduction path:
 
 Two vowels are @deva[सवर्ण] ("homogeneous") if they share the same point and manner of articulation, differing only in length. So @deva[अ] and @deva[आ] are savarna, @deva[इ] and @deva[ई] are savarna, but @deva[अ] and @deva[इ] are not.
 
-With this map in hand, the rules follow a clean logic. Let's begin.
-
 ---
 
 ## 6.1.101 - Like + Like = Long (Savarna-Dirgha)
@@ -67,9 +65,9 @@ With this map in hand, the rules follow a clean logic. Let's begin.
 
 @deva[अकः सवर्णे दीर्घः] — When a simple vowel (@deva[अक्]) is followed by a homogeneous (@deva[सवर्ण]) vowel, the long form of that vowel is the single substitute (@deva[एकादेश]) for both.
 
-This is the simplest and most intuitive sandhi rule. When two vowels of the same type meet—whether both short, both long, or one of each—they collapse into a single long vowel.
+Two vowels of the same kind, long or short, become one long vowel.
 
-The term @deva[एकादेश] means "single substitute for both." It replaces the two original vowels entirely. This concept, defined by @ref[1.1.50] (@deva[स्थानेऽन्तरतमः]), ensures that the substitute occupies the position of both the preceding and following elements.
+@deva[एकादेश] means "one substitute for two". By @ref[6.1.84] it replaces both the vowel before and the vowel after.
 
 | First vowel | Second vowel | Result   | Example                                          |
 | ----------- | ------------ | -------- | ------------------------------------------------ |
@@ -81,11 +79,11 @@ The term @deva[एकादेश] means "single substitute for both." It replac
 | @deva[उ]    | @deva[उ]     | @deva[ऊ] | @deva[गुरु] + @deva[उपदेशः] = @deva[गुरूपदेशः]   |
 | @deva[ऋ]    | @deva[ऋ]     | @deva[ॠ] | @deva[पितृ] + @deva[ऋणम्] = @deva[पितॄणम्]       |
 
-**From the Bhagavad Gita (2.11):**
+**From the Bhagavad Gītā (2.47):**
 
-@deva[अशोच्यान् अन्वशोचः त्वम्] → @deva[अशोच्यानन्वशोचस्त्वम्]
+@deva[कर्मण्येव] + @deva[अधिकारः ते] → @deva[कर्मण्येवाधिकारस्ते]
 
-Here @deva[अन्] + @deva[अ] merges to @deva[आ] by this rule: @deva[अशोच्यान्] + @deva[अन्वशोचः] → @deva[अशोच्यानन्वशोचः].
+Here @deva[अ] + @deva[अ] is @deva[आ].
 
 ---
 
@@ -95,9 +93,9 @@ Here @deva[अन्] + @deva[अ] merges to @deva[आ] by this rule: @deva[अ�
 
 @deva[आद्गुणः] — When @deva[अ] or @deva[आ] is followed by a simple @pratyahara[ik] vowel (@deva[इ/ई], @deva[उ/ऊ], @deva[ऋ/ॠ], @deva[ऌ]), the guna vowel is the single substitute for both.
 
-This is one of the most frequently applied rules in all of Sanskrit. When @deva[अ/आ] meets a dissimilar simple vowel, they merge into the guna grade of that vowel. Think of it as @deva[अ] "absorbing" the following vowel and producing the medium-strength result.
+When @deva[अ] or @deva[आ] meets a simple vowel of another kind, the two become the @deva[गुण] of the second.
 
-The guna vowels are @deva[ए], @deva[ओ], @deva[अर्], and @deva[अल्]—defined by @ref[1.1.2] (@deva[अदेङ्गुणः]).
+The @deva[गुण] vowels are @deva[अ], @deva[ए] and @deva[ओ] (@ref[1.1.2]). For @deva[ऋ] the substitute is @deva[अ] followed by @deva[र्], and for @deva[ऌ] it is @deva[अ] followed by @deva[ल्] (@ref[1.1.51]).
 
 | First      | Second     | Guna result | Example                                       |
 | ---------- | ---------- | ----------- | --------------------------------------------- |
@@ -106,11 +104,7 @@ The guna vowels are @deva[ए], @deva[ओ], @deva[अर्], and @deva[अल�
 | @deva[अ/आ] | @deva[ऋ/ॠ] | @deva[अर्]  | @deva[महा] + @deva[ऋषिः] = @deva[महर्षिः]     |
 | @deva[अ/आ] | @deva[ऌ]   | @deva[अल्]  | (rare in practice)                            |
 
-**From the Ramayana:**
-
-@deva[रामः तु इक्ष्वाकुवंशे] → @deva[रामस्तु] + @deva[इक्ष्वाकुवंशे] → @deva[रामस्तेक्ष्वाकुवंशे]
-
-Actually, a cleaner example from everyday Sanskrit:
+Two compounds in common use:
 
 @deva[देव] + @deva[इन्द्रः] = @deva[देवेन्द्रः] "lord of the gods"
 
@@ -128,7 +122,7 @@ Here @deva[आ] + @deva[उ] = @deva[ओ] (guna).
 
 @deva[वृद्धिरेचि] — When @deva[अ] or @deva[आ] is followed by a diphthong (@deva[एच्]: @deva[ए], @deva[ऐ], @deva[ओ], @deva[औ]), the vrddhi vowel is the single substitute for both.
 
-This is the companion to @ref[6.1.87]. Where guna handles @deva[अ/आ] + simple vowel, vrddhi handles @deva[अ/आ] + diphthong. The result is the "strong grade" vowel.
+This rule goes with @ref[6.1.87]. That one is for @deva[अ] or @deva[आ] before a simple vowel, and this one for @deva[अ] or @deva[आ] before a diphthong.
 
 The vrddhi vowels are @deva[आ], @deva[ऐ], and @deva[औ]—defined by @ref[1.1.1] (@deva[वृद्धिरादैच्]).
 
@@ -141,13 +135,13 @@ The vrddhi vowels are @deva[आ], @deva[ऐ], and @deva[औ]—defined by @ref[1
 
 **From the Bhagavad Gita (6.32):**
 
-@deva[आत्मा उपमेन] → @deva[आत्मौपम्येन]
+@deva[आत्म] + @deva[औपम्येन] → @deva[आत्मौपम्येन] "by comparison with oneself"
 
-Here @deva[आ] + @deva[औ] = @deva[औ] (vrddhi): @deva[आत्म] + @deva[औपम्येन] = @deva[आत्मौपम्येन] "by comparison with oneself."
+Here @deva[अ] + @deva[औ] is @deva[औ].
 
 **How to distinguish 6.1.87 from 6.1.88:**
 
-The logic is simple. Check what follows @deva[अ/आ]:
+Look at what follows @deva[अ] or @deva[आ]:
 
 - Simple vowel (@deva[इ उ ऋ ऌ] or their long forms) → guna (@ref[6.1.87])
 - Diphthong (@deva[ए ओ ऐ औ]) → vrddhi (@ref[6.1.88])
@@ -160,7 +154,7 @@ The logic is simple. Check what follows @deva[अ/आ]:
 
 @deva[इको यणचि] — An @pratyahara[ik] vowel (@deva[इ/ई], @deva[उ/ऊ], @deva[ऋ/ॠ], @deva[ऌ]) becomes the corresponding @deva[यण्] semivowel when followed by a dissimilar vowel.
 
-When @ref[6.1.101] does not apply (i.e., the following vowel is NOT savarna), and the first vowel is an @pratyahara[ik] vowel (not @deva[अ/आ]), the vowel "hardens" into its semivowel counterpart. Each vowel has a natural semivowel partner:
+An @deva[इ], @deva[उ], @deva[ऋ] or @deva[ऌ], long or short, before a vowel of another kind becomes the semivowel that is made in the same part of the mouth:
 
 | Vowel      | Becomes semivowel | Why            |
 | ---------- | ----------------- | -------------- |
@@ -168,8 +162,6 @@ When @ref[6.1.101] does not apply (i.e., the following vowel is NOT savarna), an
 | @deva[उ/ऊ] | @deva[व्]         | Both labial    |
 | @deva[ऋ/ॠ] | @deva[र्]         | Both retroflex |
 | @deva[ऌ]   | @deva[ल्]         | Both dental    |
-
-The semivowel shares the same articulatory position as its parent vowel — it is the consonantal form of that vowel.
 
 | First    | Second   | Result    | Example                                           |
 | -------- | -------- | --------- | ------------------------------------------------- |
@@ -197,7 +189,7 @@ The @deva[इ] of @deva[दधि] becomes @deva[य्] before @deva[अ].
 
 @deva[एचोऽयवायावः] — When a diphthong (@deva[एच्]: @deva[ए], @deva[ऐ], @deva[ओ], @deva[औ]) is followed by any vowel, it resolves into two components.
 
-Diphthongs are "compound vowels" — each contains @deva[अ/आ] fused with a semivowel. When a vowel follows, the diphthong splits apart, revealing its internal structure:
+We may think of each diphthong as @deva[अ] or @deva[आ] with an @deva[इ] or @deva[उ]. Before a vowel this second part becomes @deva[य्] or @deva[व्]:
 
 | Diphthong | Resolves to | Analysis             |
 | --------- | ----------- | -------------------- |
@@ -206,7 +198,7 @@ Diphthongs are "compound vowels" — each contains @deva[अ/आ] fused with a s
 | @deva[ओ]  | @deva[अव्]  | @deva[अ] + @deva[व्] |
 | @deva[औ]  | @deva[आव्]  | @deva[आ] + @deva[व्] |
 
-This rule is seen most commonly within word derivation rather than at external word boundaries (where @ref[6.1.109] often takes priority for @deva[ए/ओ] + @deva[अ]).
+The rule is used mostly inside words. Between words, @deva[ए] or @deva[ओ] before @deva[अ] falls under @ref[6.1.109]. Before any other vowel the @deva[य्] or @deva[व्] is usually dropped by @ref[8.3.19]: @deva[ते] + @deva[आगच्छन्ति] is @deva[त आगच्छन्ति].
 
 | Input                | Result     | Example                                                                                |
 | -------------------- | ---------- | -------------------------------------------------------------------------------------- |
@@ -232,9 +224,9 @@ This rule is why @deva[भू] becomes @deva[भव] in the present tense:
 
 @deva[एङः पदान्तादति] — When word-final @deva[ए] or @deva[ओ] (@deva[एङ्]) is followed by short @deva[अ], the first vowel remains unchanged and the @deva[अ] is elided.
 
-This is called @deva[पूर्वरूप] ("prior form") — the first element wins and the second disappears. In written text, the elided @deva[अ] is marked with an @deva[अवग्रह] (ऽ).
+The first vowel (@deva[पूर्वरूप]) stands for both. The mark @deva[ऽ], @deva[अवग्रह], is written where the @deva[अ] was.
 
-This rule overrides @ref[6.1.87] (which would give guna). It is restricted to:
+It is an exception to @ref[6.1.78], by which @deva[ए] would have become @deva[अय्]. It applies only when:
 
 - The first vowel must be @deva[ए] or @deva[ओ] (not @deva[ऐ] or @deva[औ])
 - The first vowel must be @deva[पदान्त] (word-final, i.e., at the end of a @deva[पद])
@@ -247,15 +239,11 @@ This rule overrides @ref[6.1.87] (which would give guna). It is restricted to:
 | @deva[सो]    | @deva[अपि]  | @deva[सोऽपि]     | "he also"              |
 | @deva[ते]    | @deva[अपि]  | @deva[तेऽपि]     | "they also"            |
 
-**From the Bhagavad Gita (2.19):**
+**From the Bhagavad Gītā (15.13):**
 
-@deva[य एनं वेत्ति हन्तारम्] — here @deva[य] + @deva[एनम्] does NOT trigger this rule because @deva[य] ends in @deva[अ], not @deva[ए/ओ]. That junction follows @ref[6.1.87] instead.
+@deva[गाम् आविश्य च भूतानि धारयामि अहम् ओजसा] — here @deva[धारयामि] + @deva[अहम्] is @deva[धारयाम्यहम्] by @ref[6.1.77], for the first vowel is @deva[इ] and not @deva[ए].
 
-But consider BG 11.37:
-
-@deva[कस्मात् च ते न नमेरन् महात्मन्] — if we had @deva[ते] + @deva[अपि], it would yield @deva[तेऽपि].
-
-**Why only short @deva[अ]?** If @deva[आ] follows, guna applies normally: @deva[ते] + @deva[आसन्] = @deva[तासन्] (? — actually guna: @deva[ए] + @deva[आ] would produce @deva[ऐ] by @ref[6.1.88]... but @deva[ते] is already a diphthong formed from @deva[अ+इ], and the point is this special rule only blocks guna/vrddhi for short @deva[अ]).
+But in @deva[सः] + @deva[अहम्], "that am I", the @deva[ः] first becomes @deva[ओ], and then this rule gives @deva[सोऽहम्].
 
 ---
 
@@ -265,7 +253,7 @@ But consider BG 11.37:
 
 @deva[इकोऽसवर्णे शाकल्यस्य हृस्वश्च] — According to the teacher Shakalya, an @pratyahara[ik] vowel before a dissimilar vowel may optionally remain as a short vowel (with hiatus), instead of becoming a semivowel by @ref[6.1.77].
 
-This provides an alternative to the semivowel rule. Instead of merging, the vowels can remain separate with a pause between them. The @pratyahara[ik] vowel shortens if it was long.
+The vowels may also be left apart, and a long one is then shortened.
 
 | Standard (@ref[6.1.77])                   | Shakalya option | Meaning                            |
 | ----------------------------------------- | --------------- | ---------------------------------- |
@@ -273,9 +261,9 @@ This provides an alternative to the semivowel rule. Instead of merging, the vowe
 | @deva[मधु] + @deva[अरिः] = @deva[मध्वरिः] | @deva[मधु अरिः] | "honey-enemy (bee)"                |
 | @deva[नदी] + @deva[अत्र] = @deva[नद्यत्र] | @deva[नदि अत्र] | "river here" (@deva[ई] → @deva[इ]) |
 
-This option is primarily found in Vedic recitation traditions. In classical Sanskrit prose and verse, the semivowel transformation (@ref[6.1.77]) is the standard.
+This is found chiefly in the Veda. Classical prose and verse use the semivowel.
 
-**Note:** The word @deva[शाकल्य] refers to the grammarian Shakalya, known for his recension of the Rgveda. This is one of several places where Panini records variant opinions from other scholars.
+@deva[शाकल्य] was a grammarian before @deva[पाणिनि], and a recension of the @deva[ऋग्वेद] bears his name. The @deva[अष्टाध्यायी] records the opinions of several such teachers.
 
 ---
 
@@ -285,45 +273,40 @@ This option is primarily found in Vedic recitation traditions. In classical Sans
 
 @deva[ईदूदेद्द्विवचनं प्रगृह्यम्] — Dual endings @deva[ई], @deva[ऊ], and @deva[ए] are called @deva[प्रगृह्य] ("held apart").
 
-A @deva[प्रगृह्य] vowel does NOT undergo sandhi with the following vowel. It remains unchanged, even when a vowel directly follows. This exception is critical — without it, dual forms would be unrecognizable after sandhi.
-
-The rule @ref[6.1.125] (@deva[प्लुतप्रगृह्या अचि नित्यम्]) then states that @deva[प्रगृह्य] vowels are always exempt from vowel sandhi.
+A @deva[प्रगृह्य] vowel is left as it is before another vowel. The rule that says so is @ref[6.1.125], @deva[प्लुतप्रगृह्या अचि नित्यम्].
 
 | Form            | Analysis                                           | Why pragrihya           |
 | --------------- | -------------------------------------------------- | ----------------------- |
 | @deva[हरी एतौ]  | @deva[हरी] (nom. du. of @deva[हरि]) + @deva[एतौ]   | @deva[ई] is dual ending |
 | @deva[गुरू इमौ] | @deva[गुरू] (nom. du. of @deva[गुरु]) + @deva[इमौ] | @deva[ऊ] is dual ending |
-| @deva[बाले इमे] | @deva[बाले] (nom. du. of @deva[बालः]) + @deva[इमे] | @deva[ए] is dual ending |
+| @deva[फले इमे] | @deva[फले] (nom. du. of @deva[फलम्]) + @deva[इमे] | @deva[ए] is dual ending |
 
 **Without pragrihya**, @ref[6.1.77] would apply:
 
 - \*@deva[हरी] + @deva[एतौ] would wrongly become @deva[हर्येतौ]
 - \*@deva[गुरू] + @deva[इमौ] would wrongly become @deva[गुर्विमौ]
 
-The pragrihya designation prevents this and preserves the dual marker.
+Because the vowel is @deva[प्रगृह्य], the dual keeps its form.
 
-**Other pragrihya items** include the particles @deva[अमी] (that, nom. pl.), and certain Vedic forms. The interjection @deva[आ] when meaning "a little" is also pragrihya.
+**Other @deva[प्रगृह्य] vowels** are those of @deva[अमी] "those" and @deva[अमू], by @ref[1.1.12], and a particle that is a single vowel, such as @deva[इ] or @deva[उ], by @ref[1.1.14]. The prefix @deva[आ] (@deva[आङ्]) is excepted, and is joined: @deva[आ] + @deva[इहि] is @deva[एहि] "come".
 
 ---
 
 ## concept - Putting It Together: Splitting Sandhi
 
-Reading Sanskrit requires splitting joined text back into its component words — the reverse of sandhi. Let's practice with a famous verse.
+To read Sanskrit we must also divide what has been joined. Take this line:
 
 **Bhagavad Gita 2.47:**
 
 @deva[कर्मण्येवाधिकारस्ते मा फलेषु कदाचन]
 
-Step by step, let's split the first half:
+The first half is one unbroken word on the page:
 
-1. @deva[कर्मण्येवाधिकारस्ते]
+1. @deva[कर्मण्ये]: a @deva[ण्य] before a vowel may be @deva[इ] before that vowel. So @deva[कर्मणि] + @deva[ए]…, by @ref[6.1.77].
+2. @deva[वा]: a long @deva[आ] may be @deva[अ] + @deva[अ]. So @deva[एव] + @deva[अधिकारः], by @ref[6.1.101].
+3. @deva[स्ते]: a @deva[स्] before @deva[त] may be @deva[विसर्ग]. So @deva[अधिकारः] + @deva[ते].
 
-2. Look for sandhi junctions. The @deva[ये] could be @deva[य] + @deva[ए]... but actually @deva[ण्य] is a consonant cluster. Let's look for vowel junctions:
-   - @deva[कर्मणि] + @deva[एव] — here @deva[इ] + @deva[ए] triggers @ref[6.1.77] (@deva[इ] → @deva[य्]): @deva[कर्मण्येव]
-   - @deva[एव] + @deva[अधिकारः] — here @deva[अ] + @deva[अ] triggers @ref[6.1.101]: @deva[एवाधिकारः]
-   - @deva[अधिकारः] + @deva[ते] — the visarga @deva[ः] + @deva[त] is consonant sandhi (→ @deva[स्ते])
-
-3. Splitting: @deva[कर्मणि] + @deva[एव] + @deva[अधिकारः] + @deva[ते]
+The words are @deva[कर्मणि] + @deva[एव] + @deva[अधिकारः] + @deva[ते].
    "In action alone is your right."
 
 **Another example from BG 9.22:**
@@ -341,7 +324,7 @@ And @deva[पर्युपासते]:
 
 ---
 
-## concept - Summary: The Decision Flowchart
+## concept - Summary: Which Rule Applies
 
 When two vowels meet, apply the first matching rule:
 
@@ -355,9 +338,9 @@ When two vowels meet, apply the first matching rule:
 | @pratyahara[ik] (@deva[इ/उ/ऋ/ऌ])    | Dissimilar vowel                 | @ref[6.1.77]  | Semivowel              | @deva[इति] + @deva[अपि] = @deva[इत्यपि]         |
 | @deva[एच्] (diphthong)              | Any vowel                        | @ref[6.1.78]  | @deva[अय्/आय्/अव्/आव्] | @deva[ने] + @deva[अनम्] = @deva[नयनम्]          |
 
-**Priority matters.** Always check @ref[6.1.109] before @ref[6.1.87] for word-final @deva[ए/ओ] + @deva[अ], because the special rule overrides the general one.
+**Order matters.** For a final @deva[ए] or @deva[ओ] before @deva[अ], use @ref[6.1.109] and not @ref[6.1.78].
 
-**Quick mnemonics:**
+**In brief:**
 
 - **Same meets same** → long (@ref[6.1.101])
 - **@deva[अ] meets simple** → guna (@ref[6.1.87])
@@ -418,8 +401,6 @@ You now understand the core vowel sandhi rules of the Ashtadhyayi:
 - @ref[6.1.77] — yan (vowel becomes semivowel)
 - @ref[6.1.78] — diphthong resolution
 - @ref[6.1.109] — purva-rupa (word-final @deva[ए/ओ] + @deva[अ])
-
-These rules interact constantly with every other part of the grammar — verb derivation, noun declension, compound formation, and more.
 
 Recommended next steps:
 

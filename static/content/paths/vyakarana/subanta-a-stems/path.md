@@ -14,7 +14,7 @@ prerequisites = ["subanta-pratipadika"]
 
 ## concept - The Most Common Declension
 
-@deva[अकारान्त] @term[prātipadika] — stems ending in short @deva[अ] — are the most common noun type in Sanskrit, accounting for roughly 60% of all nouns you will encounter. Mastering this single declension pattern unlocks a huge portion of the language.
+Stems in short @deva[अ] (@deva[अकारान्त]) are the commonest nouns in Sanskrit. Their declension is the first to learn, and the others are compared with it.
 
 This path covers both @term[puṃliṅga] (masculine) and @term[napuṃsakaliṅga] (neuter) @deva[अ]-stems. You will learn:
 
@@ -33,7 +33,7 @@ This path covers both @term[puṃliṅga] (masculine) and @term[napuṃsakaliṅ
 | @deva[ग्राम] | village | @deva[कुण्ड]  | pot       |
 | @deva[वृक्ष] | tree    | @deva[सुख]    | happiness |
 
-Let's begin with the full masculine paradigm, then learn the rules that derive each form.
+The masculine paradigm comes first, and then the rules for each form.
 
 ---
 
@@ -58,7 +58,7 @@ Here is the complete declension of @deva[देव] "god" (masculine a-stem):
 - Dative and Ablative plural share @deva[देवेभ्यः]
 - The stem @deva[अ] changes to @deva[ए], @deva[ऐ], or @deva[ओ] before certain endings
 
-Now let's learn the rules that produce these forms, starting with the Nominative.
+The rules follow, beginning with the nominative.
 
 ---
 
@@ -66,20 +66,26 @@ Now let's learn the rules that produce these forms, starting with the Nominative
 
 **Key Terms:** @deva[प्रथमा], @deva[पूर्वसवर्ण], @deva[दीर्घ]
 
-@deva[प्रथमयोः पूर्वसवर्णः] — For the first two cases (Nominative and Accusative), when the stem-final vowel and the vowel of the ending are homogeneous (@deva[सवर्ण]), a long vowel of the same class substitutes for both.
+@deva[प्रथमयोः पूर्वसवर्णः] — In the first two cases, a simple vowel at the end of the stem and the vowel that begins the ending become one long vowel, like the first.
 
-Let's trace the Nominative singular of @deva[देव] step by step:
+This gives the nominative plural:
 
-1. **Start:** @deva[देव] + @deva[सु] (Nominative singular ending from @ref[4.1.2])
-2. **Apply @ref[6.1.102]:** The stem-final @deva[अ] and the @deva[उ] of @deva[सु] are not homogeneous, so this rule does not combine them. The @deva[उ] of @deva[सु] is actually a @deva[इत्] marker and drops by @ref[1.3.2].
-3. **After @deva[इत्]-deletion:** @deva[देव] + @deva[स्]
-4. **@deva[रुत्व] by @ref[8.2.66]:** Word-final @deva[स्] becomes @deva[रु] (= @deva[र्])
-5. **Visarga by @ref[8.3.15]:** @deva[र्] becomes @deva[ः] at the end of a pause
-6. **Result:** @deva[देवः]
+1. @deva[देव] + @deva[जस्], where the @deva[ज्] is a marker: @deva[देव] + @deva[अस्]
+2. @deva[अ] + @deva[अ] → @deva[आ] by this rule: @deva[देवास्]
+3. @deva[स्] → @deva[ः] before a pause: @deva[देवाः]
 
-For the Accusative singular, @deva[देव] + @deva[अम्] gives @deva[देवम्] — the @deva[अ] of the stem and the @deva[अ] of @deva[अम्] merge to @deva[आ] by this rule (both are @deva[सवर्ण]), then the final @deva[म्] remains. But by convention, the traditional form is @deva[देवम्].
+The accusative plural is @deva[देव] + @deva[शस्]. It becomes @deva[देवास्] in the same way, and in the masculine the @deva[स्] is then replaced by @deva[न्] (@ref[6.1.103]): @deva[देवान्].
 
-**More examples:**
+In the dual the ending is @deva[औ], and the rule is set aside by @ref[6.1.104]. Instead @deva[अ] + @deva[औ] is @deva[औ] by @ref[6.1.88]: @deva[देवौ].
+
+**The singular does not use this rule.** In the nominative, @deva[सु] has lost its @deva[उ], a marker, and no vowel remains to be joined:
+
+1. @deva[देव] + @deva[स्]
+2. @deva[स्] → @deva[रु] by @ref[8.2.66], and @deva[र्] → @deva[ः] by @ref[8.3.15]: @deva[देवः]
+
+In the accusative, @deva[अ] + @deva[अम्] is @deva[अम्] by @ref[6.1.107]: @deva[देवम्].
+
+**More examples of the nominative singular:**
 
 - @deva[नर] + @deva[सु] = @deva[नरः] "the man"
 - @deva[अश्व] + @deva[सु] = @deva[अश्वः] "the horse"
@@ -104,9 +110,9 @@ The derivation:
 1. **Start:** @deva[वन] + @deva[सु]
 2. **Apply @ref[7.1.24]:** Since @deva[वन] is neuter and ends in @deva[अ], @deva[अम्] replaces @deva[सु]
 3. **@ref[6.1.102]:** @deva[अ] + @deva[अ] → @deva[आ] (homogeneous merge)
-4. **Result:** @deva[वनम्]
+3. @deva[अ] + @deva[अम्] → @deva[अम्] by @ref[6.1.107]
 
-This means Nominative and Accusative singular are **identical** for neuter a-stems — always ending in @deva[-म्].
+So the nominative and accusative singular of a neuter stem in @deva[अ] are the same, and end in @deva[म्].
 
 **More examples:**
 
@@ -144,7 +150,7 @@ Here is the complete declension of @deva[वन] "forest" (neuter a-stem):
 | I. sg. | @deva[देवेन]         | @deva[वनेन]      |
 | (rest) | (same pattern)       | (same pattern)   |
 
-Neuter forms are governed by special rules: @ref[7.1.24] for singular, @ref[7.1.19] for dual, and @ref[7.1.20] for plural. Let's learn the masculine rules first, then come back to these.
+The neuter has rules of its own: @ref[7.1.24] for the singular, @ref[7.1.19] for the dual and @ref[7.1.20] for the plural. The rest of the masculine comes first.
 
 ---
 
@@ -154,14 +160,12 @@ Neuter forms are governed by special rules: @ref[7.1.24] for singular, @ref[7.1.
 
 @deva[अतो भिस ऐस्] — After a stem ending in @deva[अ], @deva[ऐस्] substitutes for the case-ending @deva[भिस्] (Instrumental plural).
 
-Without this rule, we would expect \*@deva[देवभिः]. Instead:
+Without the rule we should have \*@deva[देवेभिः], which is in fact found in the Veda. Instead:
 
 1. **Start:** @deva[देव] + @deva[भिस्]
 2. **Apply @ref[7.1.9]:** @deva[ऐस्] replaces @deva[भिस्]
-3. **@deva[अ] + @deva[ऐ] merge:** @deva[देवैस्]
+3. @deva[अ] + @deva[ऐ] → @deva[ऐ] by @ref[6.1.88]: @deva[देवैस्]
 4. **@deva[स्] → @deva[ः] at pause:** @deva[देवैः]
-
-This is one of the most distinctive a-stem forms. The @deva[-ऐः] ending appears only in this one cell of the paradigm.
 
 **More examples:**
 
@@ -170,22 +174,16 @@ This is one of the most distinctive a-stem forms. The @deva[-ऐः] ending appe
 - @deva[फलैः] "by the fruits" (neuter — same form!)
 - @deva[अश्वैः] "by the horses"
 
----
+## 7.3.104 - Genitive/Locative Dual: देवयोः
 
-## 7.3.102 - Genitive/Locative Dual: देवयोः
+**Key Terms:** ओस्, अत्
 
-**Key Terms:** @deva[सुप्], @deva[अत्], @deva[ओ]
+@deva[ओसि च] — Before the ending @deva[ओस्] the final @deva[अ] of the stem becomes @deva[ए].
 
-@deva[सुपि च] — Before certain @deva[सुप्] (case) endings, the final @deva[अ] of the stem becomes @deva[ओ].
-
-This rule works together with @ref[7.3.101] (@deva[अतो दीर्घो यञि]) to produce the Genitive and Locative dual forms:
-
-1. **Start:** @deva[देव] + @deva[ओस्] (G./L. dual ending)
-2. **Apply @ref[7.3.102]:** The @deva[अ] of @deva[देव] becomes @deva[ओ]
-3. **@deva[ओ] + @deva[ओ] merge:** by @ref[6.1.101], homogeneous vowels yield the long form — but here @deva[ओ] is already the substitute
-4. **Result:** @deva[देवयोः]
-
-The @deva[य्] appears through @ref[6.1.78] (@deva[एचोऽयवायावः]) — the diphthong @deva[ओ] becomes @deva[अव्] before the following vowel, then simplifies.
+1. **Start:** @deva[देव] + @deva[ओस्]
+2. **Apply @ref[7.3.104]:** @deva[देवे] + @deva[ओस्]
+3. **@deva[ए] before a vowel becomes @deva[अय्], by @ref[6.1.78]:** @deva[देवयोस्]
+4. **@deva[स्] → @deva[ः] at pause:** @deva[देवयोः]
 
 **More examples:**
 
@@ -201,7 +199,7 @@ The @deva[य्] appears through @ref[6.1.78] (@deva[एचोऽयवाय�
 
 @deva[बहुवचने झल्येत्] — In the plural, before endings that begin with a @deva[झल्] consonant, the stem-final @deva[अ] becomes @deva[ए].
 
-The @deva[झल्] consonants include @deva[भ्] and @deva[ष्], which is why this rule affects the Dative/Ablative plural and Locative plural:
+A @deva[भ्] or a @deva[स्] is a @deva[झल्] consonant. So the rule applies in the dative and ablative plural, and in the locative plural:
 
 **Dative/Ablative plural:**
 
@@ -213,8 +211,8 @@ The @deva[झल्] consonants include @deva[भ्] and @deva[ष्], which i
 **Locative plural:**
 
 1. @deva[देव] + @deva[सुप्] (the L.pl ending, not to be confused with the @deva[सुप्] collection name)
-2. @deva[ष्] is @deva[झल्]-initial (the @deva[स्] of @deva[सु] becomes @deva[ष्] after @deva[ए] by @ref[8.3.59])
-3. @deva[अ] → @deva[ए]: @deva[देवेषु]
+2. The ending is @deva[सु], for its @deva[प्] is a marker, and it begins with a @deva[झल्]
+3. @deva[अ] → @deva[ए]: @deva[देवेसु]. The @deva[स्] becomes @deva[ष्] after @deva[ए], by @ref[8.3.59]: @deva[देवेषु]
 
 **More examples:**
 
@@ -225,20 +223,15 @@ The @deva[झल्] consonants include @deva[भ्] and @deva[ष्], which i
 
 ---
 
-## 7.3.105 - Locative Singular: देवे
+## 6.1.87 - Locative Singular: देवे
 
-**Key Terms:** @deva[आङ्], @deva[ए]
+**Key Terms:** गुण
 
-@deva[आङि चापः] — Before @deva[ङि] (the Locative singular ending), the stem-final @deva[अ] becomes @deva[ए].
-
-This is a straightforward substitution:
+@deva[आद्गुणः] — @deva[अ] and a following @deva[इ] become @deva[ए].
 
 1. **Start:** @deva[देव] + @deva[ङि]
-2. **Apply @ref[7.3.105]:** @deva[अ] → @deva[ए]
-3. **Drop @deva[ङ्] (marker):** only @deva[इ] remains of the ending
-4. **@deva[ए] + @deva[इ] merge:** the @deva[ए] absorbs @deva[इ] by @ref[6.1.104]
-5. **Result:** @deva[देवे]
-
+2. **The @deva[ङ्] is a marker:** @deva[देव] + @deva[इ]
+3. **@deva[अ] + @deva[इ] → @deva[ए]:** @deva[देवे]
 **More examples:**
 
 - @deva[वने] "in the forest"
@@ -246,7 +239,7 @@ This is a straightforward substitution:
 - @deva[नरे] "in the man"
 - @deva[वृक्षे] "in the tree"
 
-Note: The Locative singular @deva[देवे] and the Neuter Nominative/Accusative dual @deva[वने] look identical in form, but arise from different rules. Context determines which is meant.
+The locative singular @deva[वने] and the nominative dual @deva[वने] are the same in form. Both have @deva[अ] + @deva[इ] or @deva[ई]. The sentence shows which is meant.
 
 ---
 
@@ -278,14 +271,14 @@ In the masculine, N./A. dual is @deva[देवौ] (with @deva[औ]). But for n
 
 @deva[जश्शसोः शिः] — After a neuter stem, @deva[शि] substitutes for @deva[जस्] (N.pl) and @deva[शस्] (A.pl).
 
-After the @deva[श्] marker drops, we are left with @deva[इ]. Combined with the @deva[नुम्] augment from @ref[7.1.72], this produces the distinctive neuter plural:
+The @deva[श्] is a marker, and @deva[इ] remains. Two further rules, @ref[7.1.72] and @ref[6.4.8], give the form its @deva[न्] and its long vowel:
 
 1. **Start:** @deva[वन] + @deva[जस्]
 2. **Apply @ref[7.1.20]:** @deva[शि] (= @deva[इ]) replaces @deva[जस्]
 3. **Apply @ref[7.1.72]:** @deva[नुम्] augment is inserted (see next rule)
-4. **@deva[अ] + @deva[नुम्] + @deva[इ]:** @deva[वनानि]
+4. **@ref[6.4.8] lengthens the vowel before the @deva[न्]:** @deva[वनानि]
 
-The result: @deva[-आनि] is the unmistakable neuter plural ending for a-stems.
+So every neuter stem in @deva[अ] has its plural in -@deva[आनि].
 
 **More examples:**
 
@@ -302,14 +295,12 @@ The result: @deva[-आनि] is the unmistakable neuter plural ending for a-ste
 
 @deva[नपुंसकस्य झलचः] — For a neuter stem, when the @deva[शि] ending (from @ref[7.1.20]) follows, the augment @deva[नुम्] is inserted after the last vowel of the stem.
 
-This augment adds the @deva[न्] that makes neuter plurals so distinctive:
+Its @deva[न्] stands between the stem and the ending:
 
 1. **Start:** @deva[वन] + @deva[इ] (from @deva[शि])
-2. **Apply @ref[7.1.72]:** @deva[नुम्] inserts after the final @deva[अ] of the stem
-3. **@deva[नुम्] = @deva[न्]** (the @deva[उ] and @deva[म्] are markers)
-4. **@deva[वन] + @deva[न्] + @deva[इ]:** @deva[अ] + @deva[इ] = @deva[ए] by @ref[6.1.87] would apply, but the @deva[न्] intervenes
-5. **@ref[6.1.101]:** @deva[अ] + @deva[अ] (of @deva[नुम्]'s position) = @deva[आ]
-6. **Result:** @deva[वनानि]
+2. **Apply @ref[7.1.72]:** @deva[नुम्] is added after the last vowel of the stem. Its @deva[उ] and @deva[म्] are markers: @deva[वनन्] + @deva[इ]
+3. **Apply @ref[6.4.8]:** the vowel before the @deva[न्] is lengthened
+4. **Result:** @deva[वनानि]
 
 The @deva[-आनि] pattern applies to all neuter a-stems:
 
@@ -321,7 +312,7 @@ The @deva[-आनि] pattern applies to all neuter a-stems:
 
 ## concept - Reading Practice
 
-Let's apply what you've learned to real Sanskrit sentences. Identify every a-stem form, its case, number, and meaning.
+In these sentences find every form of a stem in @deva[अ], and say its case, its number and its meaning.
 
 **Sentence 1:**
 
@@ -360,23 +351,23 @@ Translation: "The trees are protected by the men in the villages."
 
 Translation: "The man brings fruits from the village for the god."
 
-**Practice:** For each form above, can you identify which rule produced it? For example, @deva[नरैः] uses @ref[7.1.9] (@deva[ऐस्] for @deva[भिस्]), and @deva[ग्रामेषु] uses @ref[7.3.103] (@deva[अ] → @deva[ए] before @deva[झल्] in plural).
+**Practice:** Which rule gives each form? @deva[नरैः] has @deva[ऐस्] for @deva[भिस्] by @ref[7.1.9], and @deva[ग्रामेषु] has @deva[ए] for @deva[अ] by @ref[7.3.103].
 
 ---
 
 ## concept - Summary: Rules Behind the Paradigm
 
-Here is the complete masculine paradigm again, now annotated with the rule that produces each form:
+The masculine again, with the chief rule for each form:
 
 | Case | Singular      | Rule          | Dual              | Rule          | Plural          | Rule          |
 | ---- | ------------- | ------------- | ----------------- | ------------- | --------------- | ------------- |
-| N.   | @deva[देवः]   | @ref[6.1.102] | @deva[देवौ]       | @ref[6.1.102] | @deva[देवाः]    | @ref[6.1.102] |
-| A.   | @deva[देवम्]  | @ref[6.1.102] | @deva[देवौ]       | @ref[6.1.102] | @deva[देवान्]   | @ref[6.1.102] |
-| I.   | @deva[देवेन]  | @ref[7.3.105] | @deva[देवाभ्याम्] | regular       | @deva[देवैः]    | @ref[7.1.9]   |
-| D.   | @deva[देवाय]  | regular       | @deva[देवाभ्याम्] | regular       | @deva[देवेभ्यः] | @ref[7.3.103] |
-| Ab.  | @deva[देवात्] | regular       | @deva[देवाभ्याम्] | regular       | @deva[देवेभ्यः] | @ref[7.3.103] |
-| G.   | @deva[देवस्य] | regular       | @deva[देवयोः]     | @ref[7.3.102] | @deva[देवानाम्] | regular       |
-| L.   | @deva[देवे]   | @ref[7.3.105] | @deva[देवयोः]     | @ref[7.3.102] | @deva[देवेषु]   | @ref[7.3.103] |
+| N. | @deva[देवः] | @ref[8.3.15] | @deva[देवौ] | @ref[6.1.88] | @deva[देवाः] | @ref[6.1.102] |
+| A. | @deva[देवम्] | @ref[6.1.107] | @deva[देवौ] | @ref[6.1.88] | @deva[देवान्] | @ref[6.1.102], @ref[6.1.103] |
+| I. | @deva[देवेन] | @ref[7.1.12] | @deva[देवाभ्याम्] | @ref[7.3.102] | @deva[देवैः] | @ref[7.1.9] |
+| D. | @deva[देवाय] | @ref[7.1.13], @ref[7.3.102] | @deva[देवाभ्याम्] | @ref[7.3.102] | @deva[देवेभ्यः] | @ref[7.3.103] |
+| Ab. | @deva[देवात्] | @ref[7.1.12] | @deva[देवाभ्याम्] | @ref[7.3.102] | @deva[देवेभ्यः] | @ref[7.3.103] |
+| G. | @deva[देवस्य] | @ref[7.1.12] | @deva[देवयोः] | @ref[7.3.104] | @deva[देवानाम्] | @ref[7.1.54], @ref[6.4.3] |
+| L. | @deva[देवे] | @ref[6.1.87] | @deva[देवयोः] | @ref[7.3.104] | @deva[देवेषु] | @ref[7.3.103] |
 
 And the neuter, showing only the cells that differ from masculine:
 
@@ -386,14 +377,14 @@ And the neuter, showing only the cells that differ from masculine:
 | A.    | @deva[वनम्]         | @ref[7.1.24] | @deva[वने] | @ref[7.1.19] | @deva[वनानि] | @ref[7.1.20] + @ref[7.1.72] |
 | I.–L. | (same as masculine) |              |            |              |              |                             |
 
-**The key rules to remember:**
+**The rules to remember:**
 
-- @ref[6.1.102] — Nominative/Accusative vowel merging
+- @ref[6.1.102] — the nominative and accusative plural
 - @ref[7.1.24] — Neuter @deva[अम्] for N./A. singular
 - @ref[7.1.9] — @deva[ऐस्] for @deva[भिस्] (I.pl)
-- @ref[7.3.102] — @deva[ओ] in G./L. dual
+- @ref[7.1.12] — @deva[इन], @deva[आत्] and @deva[स्य] for the instrumental, ablative and genitive singular
+- @ref[7.3.104] — @deva[ए] before @deva[ओस्] in the dual
 - @ref[7.3.103] — @deva[ए] before @deva[झल्] in plural (D./Ab./L.pl)
-- @ref[7.3.105] — @deva[ए] before @deva[ङि] in L.sg
 - @ref[7.1.19] — @deva[ई] for neuter dual
 - @ref[7.1.20] — @deva[शि] for neuter plural
 - @ref[7.1.72] — @deva[नुम्] augment for neuter plural
@@ -402,13 +393,6 @@ And the neuter, showing only the cells that differ from masculine:
 
 ## concept - What's Next
 
-You've mastered the a-stem declension — the largest and most important noun pattern in Sanskrit. Every other declension is learned by comparison to this one.
+The other declensions differ from this one in some endings and agree with it in many.
 
-**Next up: @deva[आ]-stems** (feminine nouns like @deva[सेना] "army," @deva[विद्या] "knowledge," @deva[कन्या] "girl"). You'll see that:
-
-- Cases 3-7 follow the same patterns as a-stems with minor adjustments
-- The Nominative and Accusative have their own distinctive forms
-- New rules like @ref[7.3.106] handle the Vocative
-- The @deva[आ]-stem is the primary feminine pattern, just as the @deva[अ]-stem is the primary masculine/neuter pattern
-
-Together, a-stems and @deva[आ]-stems account for the vast majority of noun forms you will encounter in classical Sanskrit texts.
+**Next: stems in @deva[आ]**, feminine nouns such as @deva[सेना] "army", @deva[विद्या] "knowledge" and @deva[कन्या] "girl". Some of their endings are new, and the vocative has a rule of its own, @ref[7.3.106].

@@ -1,36 +1,32 @@
 +++
 id = "prakarana-it-samjna"
 order = 60
-title = "Prakaraṇa: The It-saṃjñā System"
+title = "Prakaraṇa: The Markers (इत्)"
 titleSanskrit = "इत्संज्ञाप्रकरणम्"
 label = "इत्संज्ञा"
 track = "grammar"
 category = "prakarana"
-description = "Deep dive into how Pāṇini's marker letters (it) encode grammatical information. Eight rules that power the entire system."
+description = "Pāṇini adds marker letters to his roots and affixes. Eight rules say which letters they are and that they are dropped."
 difficulty = "beginner"
 estimatedTime = "1-2 hours"
 prerequisites = ["introduction"]
 +++
 
-## concept - The Hidden Layer of the Ashtadhyayi
+## concept - Letters That Are Not Pronounced
 
-Every affix, root, and technical term in the Aṣṭādhyāyī carries hidden information. The affix @deva[तिप्] is pronounced @deva[ति], but the @deva[प्] encodes something. The root @deva[भू] is listed as @deva[भू] in the Dhātupāṭha, but some roots like @deva[डुकृञ्] have extra letters that vanish in the final word.
+Roots and affixes are stated in the Aṣṭādhyāyī with letters that are not part of the word. The affix @deva[तिप्] is pronounced @deva[ति]. The root @deva[कृ] is listed as @deva[डुकृञ्].
 
-These hidden letters are called @deva[इत्] — **indicatory markers**. They're a compression mechanism: Pāṇini packs grammatical metadata into the very spelling of his terms. Eight rules (@ref[1.3.2]–@ref[1.3.9]) define what counts as @deva[इत्] and what happens to it.
-
-This prakaraṇa is the Aṣṭādhyāyī's encoding scheme. Without it, no derivation can proceed correctly.
+These letters are called @deva[इत्], markers. Each says something about the root or affix that carries it, and is then dropped. Rules 1.3.2 to 1.3.9 say which letters are @deva[इत्] and that they are dropped.
 
 ---
 
-## concept - Why Markers Matter
+## concept - What a Marker Does
 
-Consider the affix @deva[क्त]. You hear it as @deva[त] (as in @deva[कृतम्] "done"). The @deva[क्] is silent — it's a marker. But it's not arbitrary:
+The affix @deva[क्त] is pronounced @deva[त], as in @deva[कृतम्] "done". Its @deva[क्] is a marker:
 
-- The @deva[क्] tells us this affix is @deva[कित्] (has @deva[क्] as @deva[इत्])
-- By @ref[1.1.5] (@deva[क्ङिति च]), @deva[कित्] affixes **block गुण and वृद्धि**
-- That's why @deva[कृ] + @deva[क्त] = @deva[कृत] (no guṇa), but @deva[कृ] + @deva[तव्य] = @deva[कर्तव्य] (guṇa applies)
-
-One silent letter controls vowel strengthening. This is the power of the @deva[इत्] system.
+- An affix marked with @deva[क्] is called @deva[कित्].
+- By @ref[1.1.5] there is no @deva[गुण] or @deva[वृद्धि] before it.
+- So @deva[कृ] + @deva[क्त] gives @deva[कृत], while @deva[कृ] + @deva[तव्य], which has no such marker, gives @deva[कर्तव्य].
 
 ---
 
@@ -42,11 +38,11 @@ One silent letter controls vowel strengthening. This is the power of the @deva[�
 
 @sutra[1.3.2]
 
-This is the first @deva[इत्] rule and covers a rare case: nasalized vowels as markers. These appear mainly in the Dhātupāṭha. For example, the root @deva[गम्] is listed as @deva[गम्ऌ] — the @deva[ऌ] (which is nasalized in the original) is @deva[इत्].
+Many roots are listed with such a vowel. @deva[गम्] is listed as @deva[गमॢ], and its @deva[ऌ] is nasal and so a marker.
 
-**What the nasal marker encodes:**
-- Roots with nasal @deva[इत्] vowels can take the augment @deva[नुम्] in certain forms
-- This is how Pāṇini marks "nasal-infixing" roots without stating a separate rule for each one
+Which vowel it is matters:
+- A root marked with @deva[इ] takes a nasal by @ref[7.1.58]: @deva[टुनदि] is @deva[नन्द्], as in @deva[नन्दति] "he rejoices".
+- A root marked with @deva[ऌ] takes @deva[अङ्] in the aorist by @ref[3.1.55]: @deva[गमॢ] gives @deva[अगमत्] "he went".
 
 ---
 
@@ -58,20 +54,14 @@ This is the first @deva[इत्] rule and covers a rare case: nasalized vowels
 
 @sutra[1.3.3]
 
-This is the workhorse of the @deva[इत्] system. It's why:
+Four examples:
 
-| Term | Pronounced | Final @deva[इत्] | Information encoded |
+| Term | Pronounced | Final @deva[इत्] | What it says |
 |------|-----------|----------------|-------------------|
-| @deva[तिप्] | @deva[ति] | @deva[प्] | Marks this as a @deva[पित्] affix |
-| @deva[शप्] | @deva[अ] | @deva[प्] | Marks as @deva[पित्]; the @deva[श्] is initial @deva[इत्] |
-| @deva[लट्] | — | @deva[ट्] | @deva[टित्] marking for the lakāra |
-| @deva[क्त] | @deva[त] | — | Final @deva[त्] is NOT @deva[इत्] — it's the initial @deva[क्] that's the marker |
-
-Wait — that last row seems wrong. If final consonants are @deva[इत्], why isn't the @deva[त्] of @deva[क्त] a marker?
-
-Because @deva[क्त] has only two sounds: @deva[क्] and @deva[त]. The @deva[त] is the final *and only vowelless* portion. The @deva[क्] at the beginning is handled by a different rule (@ref[1.3.8]). In @deva[क्त], the "final consonant" rule marks @deva[क्] as the final consonant *of the initial cluster*, while the @deva[त] remains as the pronounced affix.
-
-Actually, the correct analysis: @deva[क्त] — the @deva[क्] is initial @deva[इत्] by @ref[1.3.8], and the @deva[त्] is what remains. The @deva[त] is NOT final @deva[इत्] because after removing @deva[क्], there's no final consonant left to mark.
+| @deva[तिप्] | @deva[ति] | @deva[प्] | @deva[गुण] is not forbidden before it |
+| @deva[शप्] | @deva[अ] | @deva[प्] | the same; the initial @deva[श्] is a marker by @ref[1.3.8] |
+| @deva[लट्] | — | @deva[ट्] | its @deva[आत्मनेपद] endings take @deva[ए] (@ref[3.4.79]) |
+| @deva[क्त] | @deva[त] | none | it ends in the vowel @deva[अ], and the rule is of consonants |
 
 ---
 
@@ -79,13 +69,11 @@ Actually, the correct analysis: @deva[क्त] — the @deva[क्] is initia
 
 **Key Terms:** vibhakti, tu, sa, ma
 
-@deva[न विभक्तौ तुस्माः] — In @deva[विभक्ति] (case/personal endings), the letters @deva[त्], @deva[थ्], @deva[द्], @deva[ध्], @deva[स्], @deva[म्] are NOT @deva[इत्].
+@deva[न विभक्तौ तुस्माः] — In the endings called @deva[विभक्ति], a final dental (@deva[त् थ् द् ध् न्]), @deva[स्] or @deva[म्] is not @deva[इत्].
 
 @sutra[1.3.4]
 
-Without this exception, endings like @deva[तस्] (3rd dual) would lose their final @deva[स्], and @deva[अम्] (accusative) would lose its @deva[म्]. The actual sounds of the endings would vanish.
-
-This rule protects the real phonetic content of endings. The general rule (@ref[1.3.3]) is too aggressive — it would eat the endings themselves. So this exception carves out the letters that are genuinely pronounced in endings.
+This is an exception to @ref[1.3.3]. Without it @deva[तस्] (third person dual) would lose its @deva[स्], and @deva[अम्] (accusative singular) its @deva[म्].
 
 ---
 
@@ -97,15 +85,13 @@ This rule protects the real phonetic content of endings. The general rule (@ref[
 
 @sutra[1.3.5]
 
-This covers initial markers on roots:
+These markers stand at the beginning of a root, and each allows a particular affix:
 
-| Root as listed | Pronounced | Initial @deva[इत्] | Purpose |
-|----------------|-----------|-------------------|---------|
-| @deva[डुकृञ्] | @deva[कृ] | @deva[डु] | Marks feminine in @deva[ई] |
-| @deva[ञिमषा] | @deva[मष्] | @deva[ञि] | Marks feminine in @deva[ई] |
-| @deva[टुनदि] | @deva[नद्] | @deva[टु] | Marks feminine in @deva[ई] |
-
-The @deva[डु]//@deva[ञि]//@deva[टु] prefixes tell the system how derived nouns from these roots form their feminine. Again — grammatical information packed into spelling.
+| Root as listed | Pronounced | Marker | The affix | Example |
+|----------------|-----------|--------|-----------|---------|
+| @deva[डुकृञ्] | @deva[कृ] | @deva[डु] | @deva[क्त्रि] (@ref[3.3.88]) | @deva[कृत्रिम] "artificial" |
+| @deva[टुवेपृ] | @deva[वेप्] | @deva[टु] | @deva[अथुच्] (@ref[3.3.89]) | @deva[वेपथु] "trembling" |
+| @deva[ञिभी] | @deva[भी] | @deva[ञि] | @deva[क्त] in a present sense (@ref[3.2.187]) | @deva[भीत] "afraid" |
 
 ---
 
@@ -117,9 +103,9 @@ The @deva[डु]//@deva[ञि]//@deva[टु] prefixes tell the system how der
 
 @sutra[1.3.6]
 
-Example: @deva[ष्ट्रन्] — the @deva[ष्] is @deva[इत्], leaving @deva[ट्रन्] (then @deva[ट्] is also @deva[इत्] by @ref[1.3.7], leaving the affix @deva[अन]).
+An example is @deva[ष्वुन्], which makes the word for one who practises an art. The @deva[ष्] and the @deva[न्] are markers, and @deva[वु] is replaced by @deva[अक]: @deva[नर्तक] "dancer".
 
-The @deva[षित्] marking has a specific function: by @ref[6.4.34], it triggers @deva[सम्प्रसारण] in certain roots.
+The marker @deva[ष्] says how the feminine is made. By @ref[4.1.41] it is in @deva[ङीष्], which is @deva[ई]: @deva[नर्तकी].
 
 ---
 
@@ -131,10 +117,10 @@ The @deva[षित्] marking has a specific function: by @ref[6.4.34], it tri
 
 @sutra[1.3.7]
 
-This is why the @deva[ट्] in @deva[ट्रन्] vanishes, and why affixes like @deva[ण्वुल्] (= @deva[अक]) lose their @deva[ण्]. The palatal/retroflex initial serves purely as a marker:
+This is why @deva[ण्वुल्] has no @deva[ण्] when it is pronounced. (Its @deva[वु] is replaced by @deva[अक], as in @deva[कारक].) Two of these markers cause @deva[वृद्धि]:
 
-- @deva[णित्] (has @deva[ण्] as @deva[इत्]) → triggers @deva[वृद्धि] by @ref[7.2.115]
-- @deva[ञित्] (has @deva[ञ्] as @deva[इत्]) → triggers @deva[वृद्धि] + feminine @deva[ई]
+- @deva[णित्], marked with @deva[ण्]: @deva[ण्वुल्] after @deva[कृ] gives @deva[कारक], by @ref[7.2.115]
+- @deva[ञित्], marked with @deva[ञ्]: @deva[घञ्] after @deva[पच्] gives @deva[पाक], by @ref[7.2.116]
 
 ---
 
@@ -146,15 +132,15 @@ This is why the @deva[ट्] in @deva[ट्रन्] vanishes, and why affixe
 
 @sutra[1.3.8]
 
-This explains @deva[शप्]: the @deva[श्] is initial @deva[इत्] (by this rule), and the @deva[प्] is final @deva[इत्] (by @ref[1.3.3]). Only @deva[अ] remains — which is the actual class affix.
+In @deva[शप्] the @deva[श्] is a marker by this rule and the @deva[प्] by @ref[1.3.3]. What remains is @deva[अ].
 
-The restriction "non-@deva[तद्धित]" is important. In @deva[तद्धित] affixes (secondary derivation), initial gutturals are NOT markers — they're pronounced.
+The rule is not for @deva[तद्धित] affixes, and there the first consonant is kept: the @deva[श] of @deva[लोमश] "hairy", from @deva[लोमन्].
 
 | Affix | Initial @deva[इत्] | Remaining | Type |
 |-------|-------------------|-----------|------|
 | @deva[शप्] | @deva[श्] | @deva[अ] | Non-taddhita ✓ |
 | @deva[क्त] | @deva[क्] | @deva[त] | Non-taddhita ✓ |
-| @deva[ण्वुल्] | @deva[ण्] | @deva[वुल्] → @deva[अक] | Non-taddhita ✓ |
+| @deva[ल्युट्] | @deva[ल्] | @deva[यु] → @deva[अन] | Non-taddhita ✓ |
 
 ---
 
@@ -166,13 +152,13 @@ The restriction "non-@deva[तद्धित]" is important. In @deva[तद्
 
 @sutra[1.3.9]
 
-This is the payoff. All seven preceding rules *identify* @deva[इत्]; this rule *removes* it. Every marker in every affix and root is deleted before the final word is produced.
+The seven rules before this one say which letters are @deva[इत्]. This one drops them.
 
-@deva[लोप] is a technical term: it means "replacement by nothing" (@ref[1.1.63]: @deva[शून्यं लोपः]). The marker is treated as having existed (which triggered rules) but now disappears.
+@deva[लोप] is defined in @ref[1.1.60], @deva[अदर्शनं लोपः], as "not being seen". The marker is gone, but the affix is still called @deva[कित्] or @deva[णित्], and the rules that depend on this still apply.
 
 **Complete example — @deva[शप्]:**
 
-1. @ref[1.3.8]: Initial @deva[श्] is @deva[इत्] (guttural/sibilant in non-taddhita)
+1. @ref[1.3.8]: The initial @deva[श्] is @deva[इत्]
 2. @ref[1.3.3]: Final @deva[प्] is @deva[इत्] (final consonant)
 3. @ref[1.3.9]: Both are deleted → @deva[अ] remains
 
@@ -185,37 +171,37 @@ This is the payoff. All seven preceding rules *identify* @deva[इत्]; this 
 
 ## concept - The Complete System
 
-Here's the full @deva[इत्] identification system at a glance:
+The rules together:
 
 | Rule | What's @deva[इत्] | Where | Exception |
 |------|-------------------|-------|-----------|
 | @ref[1.3.2] | Nasalized vowels | Anywhere in @deva[उपदेश] | — |
 | @ref[1.3.3] | Final consonants | Anywhere in @deva[उपदेश] | @ref[1.3.4] |
-| @ref[1.3.4] | — | @deva[विभक्ति] endings | @deva[त थ द ध स म] protected |
+| @ref[1.3.4] | — | @deva[विभक्ति] endings | final dentals, @deva[स्] and @deva[म्] are kept |
 | @ref[1.3.5] | Initial @deva[ञि टु डु] | Roots | — |
 | @ref[1.3.6] | Initial @deva[ष्] | Affixes | — |
 | @ref[1.3.7] | Initial palatals/retroflexes | Affixes | — |
 | @ref[1.3.8] | Initial @deva[ल श] + gutturals | Non-taddhita affixes | Taddhita excluded |
 | @ref[1.3.9] | (deletion) | All @deva[इत्] | — |
 
-And here's what the markers encode:
+Some of the markers, and what each does:
 
-| Marker type | Triggers |
+| Marker | Effect |
 |-------------|----------|
-| @deva[कित्] / @deva[ङित्] | Blocks guṇa/vṛddhi (@ref[1.1.5]) |
-| @deva[णित्] | Triggers vṛddhi (@ref[7.2.115]) |
-| @deva[पित्] | Various affix behaviors |
-| @deva[ञित्] | Feminine in @deva[ई] |
-| @deva[डु टु ञि] (on roots) | Feminine marking for derived nouns |
-| Nasal @deva[इत्] (on roots) | Allows @deva[नुम्] augment |
+| @deva[क्], @deva[ङ्] (@deva[कित्], @deva[ङित्]) | No @deva[गुण] or @deva[वृद्धि] (@ref[1.1.5]) |
+| @deva[ञ्], @deva[ण्] (@deva[ञित्], @deva[णित्]) | @deva[वृद्धि] (@ref[7.2.115], @ref[7.2.116]) |
+| @deva[ञ्] on a root | @deva[आत्मनेपद] when the result is for the agent (@ref[1.3.72]) |
+| @deva[श्] (@deva[शित्]) | The affix is @deva[सार्वधातुक] (@ref[3.4.113]) |
+| @deva[ष्] (@deva[षित्]) | Feminine in @deva[ई] (@ref[4.1.41]) |
+| @deva[इ] on a root (@deva[इदित्]) | A nasal is added (@ref[7.1.58]) |
 
-This eight-rule system is one of the most elegant inventions in the Aṣṭādhyāyī. With just eight rules, Pāṇini created a metadata encoding system that eliminates hundreds of separate statements. Every affix carries its own behavior instructions in its spelling.
+A marker saves a separate statement. Pāṇini need not list the affixes before which there is no @deva[गुण]; they are marked with @deva[क्] or @deva[ङ्], and one rule serves for all.
 
 ---
 
-## concept - See It in Action
+## concept - Two Derivations
 
-Watch @deva[इत्]-deletion happen in real derivations:
+The markers are dropped in both of these:
 
 **@deva[भवति]** — @deva[शप्] loses @deva[श्] and @deva[प्], @deva[तिप्] loses @deva[प्]:
 
@@ -225,4 +211,3 @@ Watch @deva[इत्]-deletion happen in real derivations:
 
 @prakriya[gam + laT + tip]{highlight=1.3.3}
 
-Every derivation in the Aṣṭādhyāyī passes through these eight rules. They are the invisible foundation of the entire system.

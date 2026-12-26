@@ -14,25 +14,25 @@ prerequisites = ["sandhi-vowel"]
 
 ## concept - What Is Visarga?
 
-The visarga @deva[ः] is the breath-sound you see at the end of countless Sanskrit words: @deva[रामः], @deva[नरः], @deva[तपः], @deva[मनः]. It is not an original sound — it is the **echo** of a final @deva[स्] or @deva[र्] that has lost its full consonantal quality at pause or before certain consonants.
+The @deva[विसर्ग], @deva[ः], is the breath heard at the end of many Sanskrit words: @deva[रामः], @deva[नरः], @deva[तपः], @deva[मनः]. It is not a sound of the stem. It takes the place of a final @deva[स्] or @deva[र्], before a pause and before certain consonants.
 
-Consider the nominative singular of @deva[राम]: the raw form is @deva[रामस्] (stem + @deva[सु]). When this word stands alone or before a voiceless stop, that final @deva[स्] appears as @deva[ः]. But when the next word begins with a voiced sound, the visarga transforms again — sometimes into @deva[ओ], sometimes into @deva[र्], sometimes it vanishes altogether.
+The nominative singular of @deva[राम] is @deva[रामस्]. When the word stands alone, or before a voiceless guttural or labial, the @deva[स्] is heard as @deva[ः]. Before a voiced sound it is not. There @deva[रामस्] may become @deva[रामो], @deva[अग्निस्] becomes @deva[अग्निर्], and @deva[देवास्] becomes @deva[देवा].
 
-Visarga sandhi is the set of rules that governs these transformations. Mastering them is essential because nearly every sentence in Sanskrit contains at least one visarga junction.
+The rules for these changes are few, and nearly every sentence uses one of them.
 
 **What you will learn:**
 
 - How final @deva[स्] first becomes @deva[रु] (the intermediate stage)
 - When @deva[रु] surfaces as visarga @deva[ः]
-- When it becomes @deva[ओ] (the most common spoken change)
-- When it assimilates to a following sibilant
+- When it becomes @deva[ओ], when it remains @deva[र्], and when it is lost
+- When it becomes @deva[श्], @deva[ष्] or @deva[स्]
 - How final @deva[म्] becomes @[anusvāra] and then a homorganic nasal
 
 ---
 
 ## concept - The Two-Step Process
 
-Visarga sandhi in Panini is not a single rule — it is a **chain** of substitutions:
+There are two steps:
 
 **Step 1:** Final @deva[स्] becomes @deva[रु] (@ref[8.2.66])
 
@@ -41,11 +41,12 @@ Visarga sandhi in Panini is not a single rule — it is a **chain** of substitut
 | What Follows                    | Result               | Example             |
 | ------------------------------- | -------------------- | ------------------- |
 | Voiceless stop or pause         | @deva[ः] (visarga)   | @deva[रामः तिष्ठति] |
-| Voiced sound after @deva[अ/आ]   | @deva[ओ]             | @deva[रामो गच्छति]  |
-| Voiced sound after other vowels | @deva[र्]            | @deva[मुनिरागच्छति] |
-| @deva[श/ष/स]                    | assimilated sibilant | @deva[नरश्चरति]     |
+| Voiced consonant or @deva[अ], after @deva[अ] | @deva[ओ] | @deva[रामो गच्छति] |
+| Voiced sound after @deva[आ] | dropped | @deva[देवा गच्छन्ति] |
+| Voiced sound after other vowels | @deva[र्] | @deva[मुनिरागच्छति] |
+| @deva[च], @deva[ट], @deva[त] and their aspirates | @deva[श्], @deva[ष्], @deva[स्] | @deva[नरश्चरति] |
 
-Understanding this two-step process is the key. The rules below trace each step in order.
+The rules below follow this order.
 
 ---
 
@@ -53,11 +54,11 @@ Understanding this two-step process is the key. The rules below trace each step 
 
 **Key Terms:** @deva[सस्], @deva[रु], @deva[ससजुष्], @deva[पदान्त]
 
-The foundational rule of visarga sandhi. At word-end, final @deva[स्] is replaced by @deva[रु]. The same applies to the @deva[ष्] of the irregular form @deva[ससजुष्].
+At the end of a word @deva[स्] is replaced by @deva[रु]. So is the @deva[ष्] of @deva[सजुष्] "companion".
 
-The @deva[रु] is a technical substitute — you never actually hear "ru" in speech. It is an **intermediate stage** that immediately feeds into further rules. Think of it as Panini's way of routing final @deva[स्] through a junction box: the @deva[रु] enters, and what comes out depends on the next sound.
+@deva[रु] is not itself heard. The rules that follow replace it by something else.
 
-Why @deva[रु] and not simply @deva[र्]? The @deva[उ] in @deva[रु] is an @deva[इत्] (marker). It triggers @ref[1.1.52] (@deva[अलोऽन्त्यस्य]), ensuring that only the final @deva[स्] is replaced, not the entire word. Once the substitution is done, the @deva[उ] drops away, leaving @deva[र्] as the operative sound.
+Why @deva[रु], and not simply @deva[र्]? There are words whose @deva[र्] is original, such as @deva[पुनर्] "again". The rules for @deva[ओ] below apply to @deva[रु] only, and the @deva[उ] keeps the two apart: @deva[रामस्] + @deva[अत्र] is @deva[रामोऽत्र], but @deva[पुनर्] + @deva[अत्र] is @deva[पुनरत्र]. The @deva[उ] is an @deva[इत्], and is dropped.
 
 | Underlying Form | After @ref[8.2.66]            | Next Step           |
 | --------------- | ----------------------------- | ------------------- |
@@ -65,8 +66,6 @@ Why @deva[रु] and not simply @deva[र्]? The @deva[उ] in @deva[रु] 
 | @deva[अग्निस्]  | @deva[अग्निर्]                | further rules apply |
 | @deva[वायुस्]   | @deva[वायुर्]                 | further rules apply |
 | @deva[तपस्]     | @deva[तपर्]                   | further rules apply |
-
-In the Mahabhasya, Patanjali explains that the @deva[रु]-substitution captures the historical connection between @deva[स्] and @deva[र्] — both are coronal continuants, and their alternation is one of the oldest features of Indo-Aryan phonology.
 
 ---
 
@@ -76,9 +75,9 @@ In the Mahabhasya, Patanjali explains that the @deva[रु]-substitution captur
 
 @deva[खरवसानयोर्विसर्जनीयः] — For the @deva[र्] that arose from @deva[रु], visarga (@deva[ः]) substitutes when what follows is a voiceless consonant (@deva[खर्]) or a pause (@deva[अवसान]).
 
-This is the rule that produces the visarga you see in most written Sanskrit. When a word ending in original @deva[स्] stands before @deva[क], @deva[ख], @deva[च], @deva[छ], @deva[ट], @deva[ठ], @deva[त], @deva[थ], @deva[प], @deva[फ], or at the end of a sentence, the intermediate @deva[र्] surfaces as @deva[ः].
+Before a voiceless consonant, and before a pause, @deva[र्] becomes @deva[ः].
 
-Note the pratyahara @deva[खर्] — it covers all voiceless consonants including the voiceless sibilants @deva[श], @deva[ष], @deva[स]. However, before sibilants, later rules (@ref[8.3.34], @ref[8.3.36]) may override this with sibilant-assimilation.
+Before @deva[च], @deva[ट], @deva[त] and their aspirates, and before the sibilants, a further rule applies to the @deva[ः] (@ref[8.3.34]).
 
 | Input                          | Following Sound      | Result               |
 | ------------------------------ | -------------------- | -------------------- |
@@ -87,87 +86,95 @@ Note the pratyahara @deva[खर्] — it covers all voiceless consonants incl
 | @deva[वायुस्] + @deva[प्रवहति] | @deva[प] (voiceless) | @deva[वायुः प्रवहति] |
 | @deva[रामस्] + (pause)         | sentence-end         | @deva[रामः]          |
 
-From the Ramayana: @deva[रामः कमलपत्राक्षः] — "Rama, whose eyes are like lotus petals." The visarga in @deva[रामः] stays because @deva[क] follows.
+From the Rāmāyaṇa: @deva[रामः कमलपत्राक्षः] — "Rāma, whose eyes are like lotus petals". The @deva[ः] remains before @deva[क].
 
 ---
 
-## 8.3.17 - ओ-Replacement Before Voiced Sounds
+## 6.1.113 - ओ Before अ
 
-**Key Terms:** @deva[भो], @deva[अपूर्व], @deva[य्], @deva[अश्]
+**Key Terms:** रु, अत्
 
-@deva[भोभगोअघोअपूर्वस्य योऽशि] — When the @deva[र्] from @deva[रु] is preceded by @deva[अ] or @deva[आ], @deva[य्] substitutes before a voiced sound (@deva[अश्]). The same applies after the special forms @deva[भो], @deva[भगो], and @deva[अघो].
+@deva[अतो रोरप्लुतादप्लुते] — Between @deva[अ] and @deva[अ], @deva[रु] is replaced by @deva[उ].
 
-This is the **most frequently encountered** visarga sandhi rule in Sanskrit. Here is how it works:
+1. @deva[रामस्] + @deva[अस्ति] → @deva[रामरु] + @deva[अस्ति] by @ref[8.2.66]
+2. @deva[रु] → @deva[उ] by this rule: @deva[राम] + @deva[उ] + @deva[अस्ति]
+3. @deva[अ] + @deva[उ] → @deva[ओ] by @ref[6.1.87]: @deva[रामो] + @deva[अस्ति]
+4. The @deva[अ] after @deva[ओ] is absorbed by @ref[6.1.109]: @deva[रामोऽस्ति]
 
-1. @deva[रामस्] becomes @deva[रामर्] by @ref[8.2.66]
-2. Before a voiced sound (say @deva[ग]), @deva[य्] replaces @deva[र्]: @deva[रामय्]
-3. @deva[अ] + @deva[य्] coalesces to @deva[ओ] by @ref[6.1.78] (@deva[एचोऽयवायावः] in reverse — the @deva[अय्] is the ayadi-substitute that shows @deva[ओ]): @deva[रामो]
-4. Result: @deva[रामो गच्छति]
+The mark @deva[ऽ] (@deva[अवग्रह]) shows where the @deva[अ] was.
 
-When @deva[अ] follows (i.e., @deva[अः] + @deva[अ]), the @deva[ओ] absorbs the following @deva[अ], and an avagraha @deva[ऽ] marks the absorbed vowel: @deva[रामोऽस्ति].
+---
 
-| Input                        | Following Sound   | Result             |
+## 6.1.114 - ओ Before a Voiced Consonant
+
+**Key Terms:** रु, हश्
+
+@deva[हशि च] — @deva[रु] is replaced by @deva[उ] after @deva[अ] before a voiced consonant too.
+
+Again @deva[अ] and @deva[उ] become @deva[ओ]. This is the change seen most often in reading:
+
+| Input | Following sound | Result |
 | ---------------------------- | ----------------- | ------------------ |
-| @deva[रामस्] + @deva[गच्छति] | @deva[ग] (voiced) | @deva[रामो गच्छति] |
-| @deva[नरस्] + @deva[वदति]    | @deva[व] (voiced) | @deva[नरो वदति]    |
-| @deva[देवस्] + @deva[अस्ति]  | @deva[अ] (voiced) | @deva[देवोऽस्ति]   |
-| @deva[बालस्] + @deva[हसति]   | @deva[ह] (voiced) | @deva[बालो हसति]   |
-| @deva[कालस्] + @deva[हि]     | @deva[ह] (voiced) | @deva[कालो हि]     |
+| @deva[रामस्] + @deva[गच्छति] | @deva[ग] | @deva[रामो गच्छति] |
+| @deva[नरस्] + @deva[वदति] | @deva[व] | @deva[नरो वदति] |
+| @deva[बालस्] + @deva[हसति] | @deva[ह] | @deva[बालो हसति] |
 
-This rule does **not** apply when the preceding vowel is @deva[इ], @deva[उ], @deva[ऋ], etc. In those cases, the @deva[र्] remains as @deva[र्] before voiced sounds: @deva[मुनिर् गच्छति] = @deva[मुनिर्गच्छति].
-
-From the Bhagavad Gita (2.47): @deva[कर्मण्येवाधिकारस्ते मा फलेषु कदाचन] — here @deva[अधिकारस्ते] comes from @deva[अधिकारः] + @deva[ते], where @deva[अः] before @deva[त] (voiceless) keeps the visarga by @ref[8.3.15], not this rule.
+After any vowel but @deva[अ] and @deva[आ] the @deva[र्] remains: @deva[मुनिस्] + @deva[गच्छति] gives @deva[मुनिर्गच्छति].
 
 ---
 
-## 8.3.19 - Optional Elision (Shakalya)
+## 8.3.17 - य् After अ and आ
 
-**Key Terms:** @deva[लोप], @deva[शाकल्य]
+**Key Terms:** रु, अश्
 
-@deva[लोपः शाकल्यस्य] — According to the grammarian Shakalya, the @deva[य्] that replaces @deva[रु] after @deva[अ] may be optionally deleted before a voiced sound.
+@deva[भोभगोअघोअपूर्वस्य योऽशि] — After @deva[भो], @deva[भगो], @deva[अघो], and after @deva[अ] or @deva[आ], the @deva[र्] of @deva[रु] becomes @deva[य्] before a voiced sound.
 
-When @ref[8.3.17] produces @deva[य्] after @deva[अ], Shakalya allows an alternative: simply drop the @deva[य्], leaving @deva[अ] in contact with the following vowel. This produces a hiatus (two vowels side by side without combination).
+After @deva[अ] this leaves only one case: a vowel other than @deva[अ] must follow, for the two rules above have dealt with the rest. After @deva[आ] it applies before every voiced sound.
 
-For example, from @deva[सः] + @deva[आस्ते]:
+The @deva[य्] is then lost. Before a consonant it is always dropped, by @ref[8.3.22]:
 
-- By @ref[8.3.17]: @deva[सोऽऽस्ते] (the standard form)
-- By @ref[8.3.19]: @deva[स आस्ते] (with elision — the @deva[य्] drops, leaving @deva[अ] + @deva[आ] without sandhi)
-
-This option is mainly found in Vedic recitation. In classical Sanskrit, the @ref[8.3.17] result (@deva[ओ]) is overwhelmingly standard. But Shakalya's option explains why some Vedic passages show forms like @deva[स एव] instead of @deva[सोऽव] or @deva[सैव].
-
-| Standard (@ref[8.3.17])          | Shakalya Option (@ref[8.3.19]) |
-| -------------------------------- | ------------------------------ |
-| @deva[सो अस्ति] → @deva[सोऽस्ति] | @deva[स अस्ति]                 |
-| @deva[को अत्र]                   | @deva[क अत्र]                  |
-| @deva[एषो अग्निः]                | @deva[एष अग्निः]               |
+@deva[देवास्] + @deva[गच्छन्ति] → @deva[देवाय्] + @deva[गच्छन्ति] → @deva[देवा गच्छन्ति] "the gods go"
 
 ---
 
-## concept - Visarga Before Sibilants
+## 8.3.19 - The Loss of य्
 
-When visarga meets a sibilant (@deva[श], @deva[ष], @deva[स]), special assimilation rules apply. The visarga does not simply remain @deva[ः] — it transforms to match the place of articulation of the following sibilant. Two rules govern this: @ref[8.3.34] provides the mandatory sibilant substitution, and @ref[8.3.36] offers an optional alternative where visarga may remain unchanged.
+**Key Terms:** लोप, शाकल्य
 
-These rules produce the very common patterns:
+@deva[लोपः शाकल्यस्य] — According to @deva[शाकल्य], a final @deva[य्] or @deva[व्] after @deva[अ] or @deva[आ] is dropped before a voiced sound.
 
-- @deva[नरः] + @deva[च] = @deva[नरश्च] (via sibilant assimilation)
-- @deva[नरः] + @deva[तत्र] = @deva[नरस्तत्र] (via sibilant assimilation)
-- @deva[नमः] + @deva[ते] = @deva[नमस्ते] (a form everyone knows)
+| Input | With @deva[य्] | Without it, as usually written |
+| -------------------------------- | -------------- | ------------------------------ |
+| @deva[रामस्] + @deva[इह] | @deva[रामयिह] | @deva[राम इह] |
+| @deva[देवास्] + @deva[इह] | @deva[देवायिह] | @deva[देवा इह] |
+| @deva[बालस्] + @deva[आगच्छति] | @deva[बालयागच्छति] | @deva[बाल आगच्छति] |
+
+The two vowels that now meet are not joined. By @ref[8.2.1] the loss of @deva[य्] is not seen by the rules of vowel sandhi, which come earlier in the grammar.
+
+@deva[सः] "he" and @deva[एषः] "this" have a rule of their own. By @ref[6.1.132] they lose their ending before every consonant: @deva[स गच्छति], @deva[एष नरः]. Before @deva[अ] they follow the rule above: @deva[सोऽपि].
 
 ---
 
-## 8.3.34 - Sibilant for Visarga
+## concept - Visarga Before Voiceless Consonants
 
-**Key Terms:** @deva[विसर्जनीय], @deva[स], @deva[खर्]
+We return to the @deva[ः] of @ref[8.3.15]. Before most voiceless consonants it changes again:
 
-@deva[विसर्जनीयस्य सः] — A sibilant homorganic with the following voiceless consonant substitutes for visarga.
+- @deva[नरः] + @deva[च] = @deva[नरश्च]
+- @deva[नरः] + @deva[तत्र] = @deva[नरस्तत्र]
+- @deva[नमः] + @deva[ते] = @deva[नमस्ते]
 
-When visarga stands before a voiceless consonant that is itself followed by (or grouped with) a particular place of articulation, the visarga assimilates to the sibilant of that place:
+---
 
-- Before palatals (@deva[च], @deva[छ]): visarga becomes @deva[श्]
-- Before retroflexes (@deva[ट], @deva[ठ]): visarga becomes @deva[ष्]
-- Before dentals (@deva[त], @deva[थ]): visarga becomes @deva[स्]
+## 8.3.34 - स् for Visarga
 
-The logic is simple: the breath-sound reshapes itself to match the tongue position required for the next consonant.
+**Key Terms:** विसर्जनीय, स, खर्
+
+@deva[विसर्जनीयस्य सः] — @deva[विसर्ग] is replaced by @deva[स्] before a voiceless consonant.
+
+Before @deva[त] and @deva[थ] the @deva[स्] remains. Before a palatal or a retroflex it is changed to match:
+
+- Before @deva[च], @deva[छ] it becomes @deva[श्] by @ref[8.4.40]
+- Before @deva[ट], @deva[ठ] it becomes @deva[ष्] by @ref[8.4.41]
 
 | Input                        | Following            | Sibilant  | Result              |
 | ---------------------------- | -------------------- | --------- | ------------------- |
@@ -177,9 +184,9 @@ The logic is simple: the breath-sound reshapes itself to match the tongue positi
 | @deva[नरः] + @deva[तिष्ठति]  | @deva[त] (dental)    | @deva[स्] | @deva[नरस्तिष्ठति]  |
 | @deva[नमः] + @deva[ते]       | @deva[त] (dental)    | @deva[स्] | @deva[नमस्ते]       |
 
-The famous greeting @deva[नमस्ते] is nothing but @deva[नमः] + @deva[ते] with this rule applied: visarga becomes @deva[स्] before the dental @deva[त].
+The greeting @deva[नमस्ते] is @deva[नमः] + @deva[ते], "homage to you".
 
-Before @deva[क], @deva[ख], @deva[प], @deva[फ] (gutturals and labials), there is no homorganic sibilant in standard Sanskrit, so visarga simply remains @deva[ः] by @ref[8.3.15]: @deva[नरः करोति], @deva[नरः पश्यति].
+Before @deva[क], @deva[ख], @deva[प], @deva[फ] the @deva[विसर्ग] may remain, by @ref[8.3.37]: @deva[नरः करोति], @deva[नरः पश्यति].
 
 ---
 
@@ -189,7 +196,7 @@ Before @deva[क], @deva[ख], @deva[प], @deva[फ] (gutturals and labials), t
 
 @deva[वा शरि] — Before the sibilants @deva[श], @deva[ष], @deva[स] themselves (the @deva[शर्] pratyahara), visarga may **optionally** remain unchanged, or it may assimilate to the following sibilant.
 
-This rule provides a choice when visarga directly precedes @deva[श], @deva[ष], or @deva[स] (not when it precedes a stop that happens to be palatal/retroflex/dental — that case is handled by @ref[8.3.34]).
+Here the sibilant itself follows. When @deva[च], @deva[ट] or @deva[त] follows, @ref[8.3.34] applies and there is no choice.
 
 | Input                      | Option 1 (visarga stays) | Option 2 (assimilation) |
 | -------------------------- | ------------------------ | ----------------------- |
@@ -197,7 +204,7 @@ This rule provides a choice when visarga directly precedes @deva[श], @deva[ष
 | @deva[नरः] + @deva[षण्डे]  | @deva[नरः षण्डे]         | @deva[नरष्षण्डे]        |
 | @deva[नरः] + @deva[स्मरति] | @deva[नरः स्मरति]        | @deva[नरस्स्मरति]       |
 
-In classical printed texts, Option 1 (keeping visarga) is far more common. Assimilation with doubling of the sibilant is seen primarily in certain South Indian manuscripts and in careful Vedic recitation traditions.
+Printed texts usually keep the @deva[विसर्ग].
 
 ---
 
@@ -207,9 +214,9 @@ In classical printed texts, Option 1 (keeping visarga) is far more common. Assim
 
 @deva[मोऽनुस्वारः] — At word-end, @deva[म्] becomes anusvara @deva[ं] before any consonant.
 
-Though not strictly a "visarga" rule, this rule belongs to the same section of the Ashtadhyayi and governs another extremely common word-boundary change. Whenever a word ending in @deva[म्] is followed by a consonant, the @deva[म्] is replaced by the nasal dot (anusvara).
+This is not a rule of @deva[विसर्ग], but it stands near them in the grammar and is needed as often. A final @deva[म्] becomes @deva[अनुस्वार] before any consonant.
 
-The @deva[म्] must be @deva[पदान्त] (word-final). Inside a word, @deva[म्] before a consonant may or may not become anusvara depending on convention, but at word boundaries, this rule is obligatory.
+The rule is for the end of a word. Inside a word @ref[8.3.24] makes the same change, but only before a stop or a sibilant.
 
 | Input                        | Result             |
 | ---------------------------- | ------------------ |
@@ -219,9 +226,9 @@ The @deva[म्] must be @deva[पदान्त] (word-final). Inside a word,
 | @deva[सत्यम्] + @deva[वद]    | @deva[सत्यं वद]    |
 | @deva[धर्मम्] + @deva[चर]    | @deva[धर्मं चर]    |
 
-From the Taittiriya Upanishad: @deva[सत्यं वद। धर्मं चर।] — "Speak truth. Practice dharma." Both show @ref[8.3.23] in action.
+From the Taittirīya Upaniṣad: @deva[सत्यं वद। धर्मं चर।] — "Speak the truth. Practise dharma." Both words show the rule.
 
-Before vowels, @deva[म्] remains @deva[म्]: @deva[फलम् अस्ति] = @deva[फलमस्ति] (with vowel sandhi, not anusvara).
+Before a vowel @deva[म्] remains: @deva[फलम् अस्ति], written @deva[फलमस्ति].
 
 ---
 
@@ -229,65 +236,64 @@ Before vowels, @deva[म्] remains @deva[म्]: @deva[फलम् अस्
 
 **Key Terms:** @deva[अनुस्वार], @deva[यय्], @deva[परसवर्ण]
 
-@deva[अनुस्वारस्य ययि परसवर्णः] — When anusvara is followed by a stop (@deva[यय्] — the stops from each varga), it optionally becomes a nasal homorganic with the following stop (@deva[परसवर्ण]).
+@deva[अनुस्वारस्य ययि परसवर्णः] — Before any consonant but a sibilant or @deva[ह्], @deva[अनुस्वार] is replaced by the nasal of that consonant's class.
 
-This rule converts the "generic nasal" (anusvara) into the specific nasal of the same place of articulation as the consonant that follows. The five vargas produce five nasals:
+There are five classes of stops, and so five nasals:
 
 | Anusvara +     | Varga     | Homorganic Nasal | Example                                      |
 | -------------- | --------- | ---------------- | -------------------------------------------- |
 | @deva[क/ख/ग/घ] | guttural  | @deva[ङ्]        | @deva[सं] + @deva[गच्छति] = @deva[सङ्गच्छति] |
 | @deva[च/छ/ज/झ] | palatal   | @deva[ञ्]        | @deva[सं] + @deva[चित] = @deva[सञ्चित]       |
-| @deva[ट/ठ/ड/ढ] | retroflex | @deva[ण्]        | @deva[सं] + @deva[डमरु] = @deva[सण्डमरु]     |
+| @deva[ट]/@deva[ठ]/@deva[ड]/@deva[ढ] | retroflex | @deva[ण्] | @deva[कुं] + @deva[ठित] = @deva[कुण्ठित] |
 | @deva[त/थ/द/ध] | dental    | @deva[न्]        | @deva[सं] + @deva[तोष] = @deva[सन्तोष]       |
 | @deva[प/फ/ब/भ] | labial    | @deva[म्]        | @deva[सं] + @deva[भवति] = @deva[सम्भवति]     |
 
-This rule is @deva[वा] (optional) — both @deva[संगच्छति] and @deva[सङ्गच्छति] are correct. In practice, printed texts vary: Devanagari texts often prefer anusvara (@deva[ं]) for simplicity, while careful grammatical works and South Indian scripts tend to write the explicit nasal.
+Inside a word this always happens. At the end of a word it is optional, by @ref[8.4.59], and both @deva[संगच्छति] and @deva[सङ्गच्छति] are written. Printed texts often write @deva[ं] in either place, for ease.
 
-Note that before @deva[य], @deva[र], @deva[ल], @deva[व], @deva[श], @deva[ष], @deva[स], @deva[ह] (non-stops), anusvara remains anusvara — this rule only applies before the 25 sparsha consonants (stops).
+Before @deva[श], @deva[ष], @deva[स] and @deva[ह] the @deva[अनुस्वार] remains: @deva[संहिता].
 
 ---
 
 ## concept - Putting It Together
 
-Let us trace visarga sandhi through a real verse. Consider this famous line from the Bhagavad Gita (2.20):
+Two lines will show the rules together. The first is from the Bhagavad Gītā (2.20):
 
 @deva[न जायते म्रियते वा कदाचिन्नायं भूत्वा भविता वा न भूयः]
 
-The second half contains: @deva[कदाचित्] + @deva[न] + @deva[अयम्]. Let us see the sandhi:
+Here @deva[कदाचित्] + @deva[न] + @deva[अयम्] has become @deva[कदाचिन्नायम्]. By @ref[8.4.45] a final stop may become a nasal before a nasal, and so @deva[त्] is @deva[न्]. Then @deva[अ] and @deva[अ] join as @deva[आ], by @ref[6.1.101].
 
-1. @deva[कदाचित्] + @deva[न]: the @deva[त्] before @deva[न] — by @ref[8.4.45] a nasal may optionally substitute, giving @deva[कदाचिन्न]. (Consonant sandhi, not visarga, but part of the same junction.)
-
-Now consider another line — Ramayana (1.1.2):
+The second is from the opening of the Rāmāyaṇa (1.1.2):
 
 @deva[को न्वस्मिन् साम्प्रतं लोके गुणवान् कश्च वीर्यवान्]
 
-Here the word @deva[गुणवान्] + @deva[कः] shows @deva[न्] before @deva[क], and @deva[कः] + @deva[च] shows @ref[8.3.34]: @deva[कः] + @deva[च] = @deva[कश्च].
+In @deva[कश्च] we have @deva[कः] + @deva[च]:
 
-Let us trace @deva[कः] + @deva[च] step by step:
+1. The word is @deva[कस्], and @deva[च] follows
+2. @ref[8.2.66]: @deva[स्] → @deva[रु], giving @deva[कर्]
+3. @ref[8.3.15]: @deva[र्] → @deva[ः] before @deva[च], giving @deva[कः]
+4. @ref[8.3.34]: @deva[ः] → @deva[स्], giving @deva[कस्]
+5. @ref[8.4.40]: @deva[स्] → @deva[श्] before @deva[च], giving @deva[कश्च]
 
-1. Underlying: @deva[कस्] + @deva[च]
-2. @ref[8.2.66]: @deva[स्] → @deva[रु], giving @deva[कर्] (intermediate)
-3. @ref[8.3.15]: before @deva[च] (voiceless), @deva[र्] → @deva[ः], giving @deva[कः]
-4. @ref[8.3.34]: before palatal @deva[च], @deva[ः] → @deva[श्], giving @deva[कश्च]
+And @deva[रामस्] + @deva[हि], as in @deva[रामो हि धार्मिकः]:
 
-And @deva[रामः] + @deva[हि] (from a typical sentence @deva[रामो हि धार्मिकः]):
-
-1. Underlying: @deva[रामस्] + @deva[हि]
-2. @ref[8.2.66]: @deva[स्] → @deva[रु], giving @deva[रामर्]
-3. @ref[8.3.17]: @deva[अ] + @deva[र्] before voiced @deva[ह] → @deva[य्], then @deva[अय्] → @deva[ओ], giving @deva[रामो हि]
+1. @ref[8.2.66]: @deva[स्] → @deva[रु]
+2. @ref[6.1.114]: @deva[रु] → @deva[उ] between @deva[अ] and @deva[ह], giving @deva[राम] + @deva[उ]
+3. @ref[6.1.87]: @deva[अ] + @deva[उ] → @deva[ओ], giving @deva[रामो हि]
 
 ---
 
 ## concept - Summary Table
 
-Here is a complete reference for visarga sandhi outcomes:
+The changes in one table:
 
 | Context                                | Rule              | Result                            | Example                           |
 | -------------------------------------- | ----------------- | --------------------------------- | --------------------------------- |
 | @deva[स्] at word-end                  | @ref[8.2.66]      | → @deva[रु] (intermediate)        | @deva[रामस्] → @deva[रामर्]       |
 | @deva[र्] before voiceless / pause     | @ref[8.3.15]      | → @deva[ः]                        | @deva[रामः तिष्ठति]               |
-| @deva[अ/आ] + @deva[र्] before voiced   | @ref[8.3.17]      | → @deva[ओ]                        | @deva[रामो गच्छति]                |
-| @deva[इ/उ/ऋ] + @deva[र्] before voiced | (no special rule) | → @deva[र्] remains               | @deva[मुनिर्गच्छति]               |
+| @deva[अ] + @deva[रु] before @deva[अ] or a voiced consonant | @ref[6.1.113], @ref[6.1.114] | → @deva[ओ] | @deva[रामो गच्छति] |
+| @deva[अ] + @deva[रु] before another vowel | @ref[8.3.17], @ref[8.3.19] | → usually dropped | @deva[राम इह] |
+| @deva[आ] + @deva[रु] before a voiced sound | @ref[8.3.17], @ref[8.3.22] | → dropped | @deva[देवा गच्छन्ति] |
+| Other vowel + @deva[रु] before a voiced sound | (no further rule) | → @deva[र्] | @deva[मुनिर्गच्छति] |
 | @deva[ः] before @deva[च/छ]             | @ref[8.3.34]      | → @deva[श्]                       | @deva[नरश्चरति]                   |
 | @deva[ः] before @deva[ट/ठ]             | @ref[8.3.34]      | → @deva[ष्]                       | @deva[नरष्टीकते]                  |
 | @deva[ः] before @deva[त/थ]             | @ref[8.3.34]      | → @deva[स्]                       | @deva[नमस्ते]                     |
@@ -299,15 +305,13 @@ Here is a complete reference for visarga sandhi outcomes:
 
 ## concept - What's Next?
 
-You now understand the complete chain of visarga sandhi:
+This path has treated:
 
-- Final @deva[स्] → @deva[रु] → @deva[ः], @deva[ओ], @deva[र्], or sibilant, depending on context
-- Final @deva[म्] → anusvara → optionally homorganic nasal before stops
-- The @deva[ओ]-change (@ref[8.3.17]) is the single most common sandhi you will see in texts
-- Sibilant assimilation (@ref[8.3.34]) produces patterns like @deva[नमस्ते] and @deva[कश्चित्]
+- final @deva[स्], which becomes @deva[रु], and then @deva[ः], @deva[ओ], @deva[र्], a sibilant or nothing
+- final @deva[म्], which becomes @deva[ं] before a consonant
 
 Next paths to explore:
 
-- **Consonant Sandhi** (@deva[हल्सन्धिः]) — how stops voice, devoice, and assimilate at word junctions
-- **Vowel Sandhi** (@deva[अच्सन्धिः]) — if you have not yet covered how vowels combine across boundaries
-- **Browse the Ashtadhyayi** — see these rules in their original sūtra context with full commentary
+- **Consonant Sandhi** (@deva[हल्सन्धिः]) — how stops change beside other consonants
+- **Vowel Sandhi** (@deva[अच्सन्धिः]) — how two vowels combine
+- **The Aṣṭādhyāyī** — each of these rules with its commentary
