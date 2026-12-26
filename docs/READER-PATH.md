@@ -31,7 +31,7 @@ Two more follow it, each longer, and each already retold in the reader:
 
 ## The path
 
-89 readings we had and 171 written for it, in twenty-seven stages. A stage ends when its
+89 readings we had and 214 written for it, in thirty-one stages. A stage ends when its
 passages can be read, not when a date comes.
 
 By stage 10 a reader has seen 109 of the 111 words of the crab's tale. The
@@ -521,6 +521,85 @@ The boy goes home, is king, and gives up the seat he wanted.
 
 **Then the verses**: Bhāgavata 4.9.34–4.12.38, condensed, The return, and the pole star. 173 words, 93% taught.
 
+### 28. The father's boons
+
+The two attendants are cursed, the first brother falls, and the second wins his boon.
+
+| | reading | what it is for |
+|--:|---|---|
+| 261 | ex703 (new) | two brothers |
+| 262 | ex704 (new) | a boar's body |
+| 263 | ex705 (new) | a brother's anger |
+| 264 | ex706 (new) | an order |
+| 265 | ex707 (new) | a wish never to die |
+| 266 | ex708 (new) | the austerity |
+| 267 | ex709 (new) | the sun at the end of the worlds |
+| 268 | ex710 (new) | like the sun behind clouds |
+| 269 | ex711 (new) | a boon is offered |
+| 270 | ex712 (new) | the boon |
+| 271 | ex713 (new) | more than a long life |
+
+**Then the verses**: Bhāgavata 7.1.39–3.38, condensed, The father's boons. 183 words, 93% taught.
+
+### 29. The conqueror
+
+He takes the three worlds, and the gods are told to wait.
+
+| | reading | what it is for |
+|--:|---|---|
+| 272 | ex714 (new) | the boon is given, and hatred stays |
+| 273 | ex715 (new) | the conqueror |
+| 274 | ex716 (new) | another's house |
+| 275 | ex717 (new) | refuge nowhere else |
+| 276 | ex718 (new) | a voice without form |
+| 277 | ex719 (new) | wait for the time |
+| 278 | ex720 (new) | whom he hates |
+| 279 | ex721 (new) | the promise |
+
+**Then the verses**: Bhāgavata 7.4.1–29, condensed, The conqueror. 159 words, 93% taught.
+
+### 30. The boy at school
+
+The son's virtues, his answers to his father, and the nine marks of devotion.
+
+| | reading | what it is for |
+|--:|---|---|
+| 280 | ex722 (new) | the best of four sons |
+| 281 | ex723 (new) | as a servant, as a father, as a brother |
+| 282 | ex724 (new) | a demon with nothing of a demon |
+| 283 | ex725 (new) | a love he was born with |
+| 284 | ex726 (new) | a father's question |
+| 285 | ex727 (new) | the boy's answer |
+| 286 | ex728 (new) | the father laughs |
+| 287 | ex729 (new) | the priests ask |
+| 288 | ex730 (new) | "own" and "other" |
+| 289 | ex731 (new) | iron near a magnet |
+| 290 | ex732 (new) | the king's servant |
+| 291 | ex733 (new) | before his father again |
+| 292 | ex734 (new) | "Recite something" |
+| 293 | ex735 (new) | the nine marks of devotion |
+
+**Then the verses**: Bhāgavata 7.4.30–5.24, condensed, The boy at school. 275 words, 92% taught.
+
+### 31. The attempts to kill him
+
+The father turns on the boy, and nothing can kill him.
+
+| | reading | what it is for |
+|--:|---|---|
+| 294 | ex736 (new) | the teacher is blamed |
+| 295 | ex737 (new) | not from me, nor from another |
+| 296 | ex738 (new) | chewing what has been chewed |
+| 297 | ex739 (new) | from the lap to the ground |
+| 298 | ex740 (new) | the sentence |
+| 299 | ex741 (new) | "Cut! Pierce!" |
+| 300 | ex742 (new) | blows without fruit |
+| 301 | ex743 (new) | means of killing |
+| 302 | ex744 (new) | a long brooding |
+| 303 | ex745 (new) | the other boys |
+
+**Then the verses**: Bhāgavata 7.5.25–55, condensed, The attempts to kill him. 219 words, 90% taught.
+
 ## Rules for the path
 
 1. **A word that matters comes back.** The aim is that every word of the goal tale
@@ -650,9 +729,10 @@ second grammar to learn, and one that no book uses.
 
 ## Order of work
 
-The twenty-two stages are written. The crab opens from stage 10, four passages of the
-Ayodhyākāṇḍa from stages 16 to 19, and three from the last books of the Mahābhārata
-from stages 20 to 22. The man and the
+The thirty-one stages are written. The crab opens from stage 10, four passages of the
+Ayodhyākāṇḍa from stages 16 to 19, three from the last books of the Mahābhārata
+from stages 20 to 22, and two stories of the Bhāgavata, Dhruva from stages 23 to 27
+and Prahlāda from stage 28. The man and the
 tiger (ex257), once in stage 4, is left to the reference: it takes one noun through
 its cases, which stage 1 has done. The order is in `content/path.yaml`, and `bun
 run path` holds it to the rules (`--list` shows the new words of each reading).

@@ -289,6 +289,10 @@ const GANA_SET = new Set(['भ्वादि', 'अदादि', 'जुहो
   Several roots can share a spelling, and the form says which is meant. The
   dhātu table, keyed by the spelling alone, can hold only one of them.
 */
+const VIKARANA_BY_GANA: Record<string, string> = {
+  'भ्वादि': 'शप्', 'अदादि': '', 'जुहोत्यादि': '', 'दिवादि': 'श्यन्', 'स्वादि': 'श्नु', 'तुदादि': 'श',
+  'रुधादि': 'श्नम्', 'तनादि': 'उ', 'क्र्यादि': 'श्ना', 'चुरादि': 'णिच्'
+};
 const GANA_BY_FORM: [root: string, form: RegExp, gana: string[]][] = [
   ['दा', /यच्छ/, ['भ्वादि', 'शप्']],          // दाण्, 7.3.78; डुदाञ् gives ददाति
   ['इष्', /प्रेष/, ['दिवादि', 'श्यन्']],         // इष गतौ, "send"; इषु इच्छायाम् gives इच्छति
@@ -297,7 +301,6 @@ const GANA_BY_FORM: [root: string, form: RegExp, gana: string[]][] = [
   ['मुच्', /./, ['तुदादि', 'श']],             // मुचॢ मोक्षणे: मुञ्चति
   ['भिद्', /./, ['रुधादि', 'श्नम्']],          // भिदिर् विदारणे: भिनत्ति
   ['श्लिष्', /श्लिषन्/, ['दिवादि']],          // the poet's form, without the श्यन् of श्लिष्यन्
-  ['भ्रम्', /भ्राम्य/, ['दिवादि', 'श्यन्']],      // भ्रमु अनवस्थाने: the long आ is 7.3.74, before श्यन् alone
   ['त्रै', /त्राहि/, ['भ्वादि']]                 // an irregular form, without the शप् of त्रायते
 ];
 const LINGA_SET = new Set(['पुंलिङ्ग', 'स्त्रीलिङ्ग', 'नपुंसकलिङ्ग']);
@@ -372,7 +375,11 @@ function derivedFeaturesRaw(word: any, governed: Set<number> = new Set(), wi = -
   // अदादि/जुहोत्यादि have a गण but no शप्-like विकरण, so the tuple may be length 1.
   const formKey = deaccent(String(word.form ?? ''));
   const rootKey = deaccent(word.lemma);
-  const gana = GANA_BY_FORM.find(([root, form]) => root === rootKey && form.test(formKey))?.[2] ?? GANAS[rootKey];
+  // A class the author has written wins: भ्राम्यति is दिवादि, though भ्रम् is
+  // भ्वादि too, and अस् "throw" is not the अस् of अस्ति.
+  const written = [...terms].find((t) => t in VIKARANA_BY_GANA);
+  const gana = written ? [written, VIKARANA_BY_GANA[written]].filter(Boolean)
+    : GANA_BY_FORM.find(([root, form]) => root === rootKey && form.test(formKey))?.[2] ?? GANAS[rootKey];
   /*
     A causative, desiderative or passive is not conjugated in its root's class:
     every णिच् stem takes शप् (धारयति, whatever धृ's own गण), सन् stems likewise,

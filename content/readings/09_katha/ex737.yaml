@@ -1,7 +1,7 @@
 - id: ex737
   kind: graded
   segment: 300
-  sentence: "गुरोः पुत्रः उवाच — इन्द्रशत्रो, तव सुतः यत् वदति, तत् न मत्प्रणीतम् न परप्रणीतम्। अहम् तम् एवम् न अशिक्षयम्, कः अपि अन्यः अपि न। इयम् तस्य मतिः नैसर्गिकी। राजन्, मन्युम् नियच्छ। अस्मभ्यम् दोषम् मा देहि इति।"
+  sentence: "गुरोः पुत्रः उवाच — इन्द्रशत्रो, तव सुतः यत् वदति, तत् न मत्प्रणीतम् न परप्रणीतम्। अहम् तम् एवम् न अशिक्षयम्, न च अन्यः कः अपि। इयम् तस्य मतिः नैसर्गिकी। राजन्, मन्युम् नियच्छ। अस्मभ्यम् दोषम् मा देहि इति।"
   translation: "The teacher's son said, \"Enemy of Indra, what your son says is not taught by me, nor taught by another. I did not teach him so, nor did anyone else. This mind of his is natural. King, hold back your anger. Do not give us the blame.\""
   teaches: "\"not from me, nor from another\": मत्प्रणीतम्"
   words:
@@ -209,6 +209,33 @@
       en: "singular"
     - term: परस्मैपद
       en: "active endings"
+  - form: न
+    lemma: न
+    gloss: "nor"
+    notes:
+    - term: अव्यय
+      en: "stands before what it denies"
+  - form: च
+    lemma: च
+    gloss: "and"
+    notes:
+    - term: अव्यय
+      en: "\"and\""
+  - form: अन्यः
+    lemma: अन्य
+    gloss: "else, other"
+    notes:
+    - term: विशेषण
+      en: "it describes a noun"
+    - term: प्रथमा
+      en: "nominative"
+    - term: एकवचन
+      en: "singular"
+    - term: पुंलिङ्ग
+      en: "masculine"
+    rel:
+    - kind: विशेषण
+      to: 21
   - form: कः
     lemma: किम्
     gloss: "who, anyone"
@@ -229,33 +256,6 @@
     notes:
     - term: अव्यय
       en: "with कः: \"anyone\""
-  - form: अन्यः
-    lemma: अन्य
-    gloss: "else, other"
-    notes:
-    - term: विशेषण
-      en: "it describes a noun"
-    - term: प्रथमा
-      en: "nominative"
-    - term: एकवचन
-      en: "singular"
-    - term: पुंलिङ्ग
-      en: "masculine"
-    rel:
-    - kind: विशेषण
-      to: 18
-  - form: अपि
-    lemma: अपि
-    gloss: "too"
-    notes:
-    - term: अव्यय
-      en: "\"also\""
-  - form: न
-    lemma: न
-    gloss: "not"
-    notes:
-    - term: अव्यय
-      en: "stands before what it denies"
   - form: इयम्
     lemma: इदम्
     gloss: "this"
