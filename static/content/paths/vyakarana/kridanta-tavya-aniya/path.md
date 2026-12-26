@@ -68,7 +68,7 @@ The affix @deva[यत्] comes after a root ending in a vowel. This creates a 
 - @deva[जि] + @deva[यत्] = @deva[जेयम्] "to be conquered"
 - @deva[भू] + @deva[यत्] = @deva[भव्यम्] "to be, destined"
 
-@deva[यत्] forms are more literary and often lexicalized as independent words (e.g., @deva[पानीयम्] "drinking water" from @deva[पा] + @deva[अनीय]).
+A @deva[यत्] form may become a noun with a meaning of its own: @deva[पेयम्] is "to be drunk", and also "a drink".
 
 ---
 
@@ -77,8 +77,6 @@ The affix @deva[यत्] comes after a root ending in a vowel. This creates a 
 **Key Terms:** @deva[आर्धधातुक], @deva[तव्य]
 
 Affixes other than @deva[तिङ्] and those marked @deva[शित्] are @deva[आर्धधातुक]. Since @deva[तव्य], @deva[अनीय], and @deva[यत्] fall in this category, the @deva[इट्] augment and @deva[गुण] substitution rules apply to them.
-
-This classification is what drives the stem changes in gerundive formation.
 
 ---
 
@@ -116,49 +114,35 @@ An @deva[आर्धधातुक] affix beginning with a @deva[वल्] co
 
 ---
 
-## @ref[6.4.65] - एचोऽयवायावः
+## 6.4.65 - ईद्यति
 
-**Key Terms:** @deva[एच्], @deva[यत्]
+**Key Terms:** आ, यत्
 
-Before a vowel-initial affix, the diphthongs @deva[ए], @deva[ओ], @deva[ऐ], @deva[औ] undergo @deva[आयादेश] (semi-vowel substitution):
+Before @deva[यत्] a final @deva[आ] of the root becomes @deva[ई], and this takes @deva[गुण]:
 
-- @deva[गा] → @deva[गे] (by @deva[गुण]) → @deva[ग् + अय्] (by @deva[आयादेश]) → + @deva[य] = @deva[गेयम्]
-- @deva[पा] → @deva[पे] → @deva[पेयम्]
-
-This is how the @deva[यत्] gerundives of vowel-final roots are formed.
+- @deva[गा] → @deva[गी] → @deva[गे] + @deva[य] = @deva[गेयम्] "to be sung"
+- @deva[पा] → @deva[पी] → @deva[पे] + @deva[य] = @deva[पेयम्] "to be drunk"
 
 ---
 
-## @ref[6.4.66] - घुमास्थागापाजहातिसां हलि
+## 3.1.124 - ऋहलोर्ण्यत्
 
-**Key Terms:** @deva[घु], @deva[अनीय]
+**Key Terms:** ण्यत्
 
-For @deva[घु] roots (@deva[दा], @deva[धा]) and @deva[मा], @deva[स्था], @deva[गा], @deva[पा], @deva[हा], @deva[सा] — @deva[ई] substitutes for the root vowel before consonant-initial @deva[कित्] or @deva[ङित्] affixes.
+@deva[ण्यत्] comes after a root that ends in @deva[ऋ] or in a consonant:
 
-This produces:
+- @deva[कृ] + @deva[ण्यत्] = @deva[कार्यम्] "to be done"
+- @deva[वच्] + @deva[ण्यत्] = @deva[वाच्यम्] "to be said"
 
-- @deva[दा] + @deva[यत्] → @deva[देयम्] "to be given"
-- @deva[धा] + @deva[यत्] → @deva[धेयम्] "to be placed"
-- @deva[पा] + @deva[यत्] → @deva[पेयम्] "to be drunk"
+The @deva[ण्] is a marker and causes @deva[वृद्धि]. So @deva[कार्यम्] has @deva[आ], where @deva[कर्तव्यम्] has @deva[अ].
 
----
-
-## @ref[3.1.100] - गदमदचरयमश्चानुपसर्गे
-
-**Key Terms:** @deva[ण्यत्], @deva[गद्]
-
-After certain roots without @deva[उपसर्ग] (prefix), @deva[ण्यत्] (= @deva[य] with @deva[वृद्धि]) applies instead of @deva[यत्]:
-
-- @deva[कृ] + @deva[ण्यत्] = @deva[कार्यम्] "to be done" (@deva[वृद्धि]: @deva[कृ] → @deva[कार्])
-- @deva[मद्] + @deva[ण्यत्] = @deva[माद्यम्] → @deva[मद्यम्] "to be intoxicated (= wine)"
-
-The @deva[ण्] of @deva[ण्यत्] triggers @deva[वृद्धि] of the first vowel. This is why @deva[कार्यम्] has @deva[आ] (not @deva[अ] as in @deva[कर्तव्यम्]).
+Some roots in a consonant take @deva[यत्] all the same when they have no prefix, by @ref[3.1.100]: @deva[गद्यम्] "prose", @deva[मद्यम्] "wine".
 
 ---
 
 ## concept - Gerundives in Literature
 
-Gerundives are extremely common in Sanskrit, especially in legal, philosophical, and practical texts:
+Gerundives are common in books of law and of practical instruction:
 
 **1. Expressing duty (@deva[कर्तव्यता]):**
 

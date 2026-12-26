@@ -6,25 +6,23 @@ titleSanskrit = "संज्ञाप्रकरणम्"
 label = "संज्ञा"
 track = "grammar"
 category = "prakarana"
-description = "Deep dive into Pāṇini's technical terminology — the definitional foundation of the Aṣṭādhyāyī."
+description = "The technical terms that the first pāda of the Aṣṭādhyāyī defines."
 difficulty = "beginner"
 estimatedTime = "2-3 hours"
 prerequisites = ["introduction", "prakarana-it-samjna"]
 +++
 
-## concept - The Vocabulary of Grammar
+## concept - The Terms of the Grammar
 
-The first @term[pāda] of the Aṣṭādhyāyī (1.1.1–75) is primarily a **vocabulary lesson**. Before Pāṇini can state his operational rules, he must define his terms. What exactly is @term[guṇa]? What counts as @term[savarṇa]? When is something @term[avyaya]?
+The rules of the @deva[अष्टाध्यायी] use terms such as @deva[गुण], @deva[सवर्ण] and @deva[अव्यय]. The first pāda (1.1.1 to 1.1.75) defines many of these, and adds rules that say how other rules are to be read.
 
-These definitions are called @deva[संज्ञा] — **technical names**. They create a precise metalanguage where every term has an exact, unambiguous meaning. Without this vocabulary, the grammar cannot function.
-
-This @term[prakaraṇa] walks through the major @term[saṃjñā] categories in 1.1, showing how Pāṇini builds his terminological foundation.
+A term so defined is called @deva[संज्ञा], a name. This path goes through the chief ones.
 
 ---
 
 ## concept - The Opening Definitions: Vowel Grades
 
-The Aṣṭādhyāyī famously opens not with a rule about language, but with definitions of vowel grades.
+The @deva[अष्टाध्यायी] begins with two definitions, both of vowels.
 
 ---
 
@@ -36,7 +34,7 @@ The Aṣṭādhyāyī famously opens not with a rule about language, but with de
 
 @sutra[1.1.1]
 
-This is the very first rule. @term[vṛddhi] ("growth, increase") names the strongest vowel grade:
+@deva[वृद्धि], "growth", is the name of the strongest grade of vowel:
 
 | Short | @term[guṇa] | @term[vṛddhi] |
 |-------|-------------|---------------|
@@ -57,12 +55,12 @@ This is the very first rule. @term[vṛddhi] ("growth, increase") names the stro
 
 @sutra[1.1.2]
 
-@term[guṇa] ("quality, attribute") names the middle vowel grade. It's the most common strengthening:
+@deva[गुण], "quality", is the name of the middle grade:
 
 - @deva[नी] + @deva[अ] → @deva[नय] (root vowel takes @term[guṇa])
 - @deva[भू] + @deva[अ] → @deva[भव] (root vowel takes @term[guṇa])
 
-The relationship: @pratyahara[ik] vowels (@deva[इ उ ऋ ऌ]) strengthen to @term[guṇa] or @term[vṛddhi] depending on the triggering affix.
+Which grade is substituted for an ik vowel (@deva[इ उ ऋ ऌ]) depends on the affix that follows.
 
 ---
 
@@ -74,9 +72,9 @@ The relationship: @pratyahara[ik] vowels (@deva[इ उ ऋ ऌ]) strengthen to 
 
 @sutra[1.1.3]
 
-This crucial @term[paribhāṣā] (interpretive rule) tells us: when the grammar says "let there be @term[guṇa]" or "let there be @term[vṛddhi]", these replace @pratyahara[ik] vowels (@deva[इ उ ऋ ऌ]) specifically.
+This is an interpretive rule. When @deva[गुण] or @deva[वृद्धि] is prescribed and nothing is said of what it replaces, it replaces an ik vowel (@deva[इ उ ऋ ऌ]).
 
-The vowel @deva[अ] doesn't change to @term[guṇa] — it already is @term[guṇa]. So @deva[पठ्] + @term[guṇa] environment = @deva[पठ्] (no change), but @deva[लिख्] + @term[guṇa] environment = @deva[लेख्].
+@deva[अ] is not an ik vowel, and is left: @deva[पठ्] + @deva[तुम्] is @deva[पठितुम्], but @deva[लिख्] + @deva[तुम्] is @deva[लेखितुम्].
 
 ---
 
@@ -88,15 +86,15 @@ The vowel @deva[अ] doesn't change to @term[guṇa] — it already is @term[gu�
 
 @sutra[1.1.5]
 
-This restriction (continuing from 1.1.4) is why @deva[कृ] + @deva[क्त] = @deva[कृत] (not *@deva[कर्त]). The @deva[क्] of @deva[क्त] is @term[it], making the affix @term[kit]. @term[kit] and @term[ṅit] affixes block vowel strengthening.
+So @deva[कृ] + @deva[क्त] is @deva[कृत], and not \*@deva[कर्त]. The @deva[क्] of @deva[क्त] is an it, and the affix is called kit. Before an affix marked with @deva[क्] or @deva[ङ्] there is no @deva[गुण] or @deva[वृद्धि].
 
-This single rule governs thousands of forms. It's why past participles often keep the root vowel unchanged.
+This is why most past participles keep the vowel of the root.
 
 ---
 
 ## concept - Sound Classifications
 
-After vowel grades, Pāṇini defines key phonetic categories.
+After the vowel grades come terms for the classes of sound.
 
 ---
 
@@ -108,7 +106,7 @@ After vowel grades, Pāṇini defines key phonetic categories.
 
 @sutra[1.1.7]
 
-A @term[saṃyoga] (consonant cluster) is any sequence like @deva[स्त्र], @deva[क्ष], @deva[ङ्क्त]. This matters for rules about syllable weight, consonant behavior, and sandhi.
+A saṃyoga is two or more consonants with no vowel between them, as in @deva[स्त्र] or @deva[क्ष]. Rules on syllable weight and on sandhi use the term.
 
 ---
 
@@ -120,7 +118,7 @@ A @term[saṃyoga] (consonant cluster) is any sequence like @deva[स्त्�
 
 @sutra[1.1.8]
 
-@term[anunāsika] sounds are nasalized vowels (like the @deva[अँ] in some Vedic texts). This is distinct from @deva[अनुस्वार] (the @deva[ं]). @term[anunāsika] vowels serve as markers in the @term[Dhātupāṭha].
+An anunāsika sound is spoken through the mouth and the nose together. It may be a vowel (@deva[अँ]) or a nasal consonant. In the @deva[धातुपाठ] a nasal vowel is a marker.
 
 ---
 
@@ -132,7 +130,7 @@ A @term[saṃyoga] (consonant cluster) is any sequence like @deva[स्त्�
 
 @sutra[1.1.9]
 
-@term[savarṇa] ("same class") groups sounds by articulation point:
+Sounds are savarṇa when they are made in the same place and with the same effort in the mouth:
 
 | Place | Vowels | Consonants |
 |-------|--------|------------|
@@ -142,7 +140,7 @@ A @term[saṃyoga] (consonant cluster) is any sequence like @deva[स्त्�
 | Dental | @deva[ऌ] | @deva[त थ द ध न] |
 | Labial | @deva[उ ऊ] | @deva[प फ ब भ म] |
 
-This classification drives sandhi rules — @term[savarṇa] sounds interact in specific ways.
+Many rules of sandhi use the term.
 
 ---
 
@@ -154,13 +152,13 @@ This classification drives sandhi rules — @term[savarṇa] sounds interact in 
 
 @sutra[1.1.10]
 
-This exception to 1.1.9 clarifies: even if @deva[अ] and @deva[क] share the guttural place, they're not @term[savarṇa] because one is a vowel and one is a consonant.
+@deva[अ] and @deva[ह], for example, share a place and might be thought savarṇa. This rule says that a vowel and a consonant never are.
 
 ---
 
 ## concept - The Pragṛhya Exception
 
-Rules 1.1.11–19 define @term[pragṛhya] — vowels that don't undergo sandhi.
+Rules 1.1.11 to 1.1.19 define pragṛhya, the vowels that do not take part in sandhi.
 
 ---
 
@@ -172,17 +170,15 @@ Rules 1.1.11–19 define @term[pragṛhya] — vowels that don't undergo sandhi.
 
 @sutra[1.1.11]
 
-@term[pragṛhya] means "exempt from sandhi." The dual endings @deva[ई] (as in @deva[कवी] "two poets"), @deva[ऊ] (@deva[गुरू] "two teachers"), and @deva[ए] (@deva[वने] "in two forests") keep their final vowels even before other vowels:
+A dual form in @deva[ई] (@deva[कवी] "two poets"), @deva[ऊ] (@deva[गुरू] "two teachers") or @deva[ए] (@deva[वने] "two forests") keeps its vowel before another vowel:
 
 @deva[कवी इमौ] → @deva[कवी इमौ] (not *@deva[कवीमौ])
-
-This preserves grammatical clarity — you can still hear it's dual.
 
 ---
 
 ## concept - Nominal Classifications
 
-A series of rules define important noun/pronoun categories.
+The next definitions are of groups of roots, affixes and words.
 
 ---
 
@@ -194,7 +190,7 @@ A series of rules define important noun/pronoun categories.
 
 @sutra[1.1.20]
 
-The @term[ghu] designation triggers specific behaviors in these common roots, including their treatment before certain affixes.
+Rules that apply to @deva[दा] and @deva[धा] alike use this name, for example @ref[6.4.66]: @deva[दीयते] "it is given", @deva[धीयते] "it is placed".
 
 ---
 
@@ -206,7 +202,7 @@ The @term[ghu] designation triggers specific behaviors in these common roots, in
 
 @sutra[1.1.22]
 
-These comparative and superlative suffixes (@deva[तर] and @deva[तम]) get a special designation because they trigger specific sandhi and accent behaviors.
+The comparative and superlative affixes, @deva[तर] and @deva[तम], are called gha. Before them certain vowels are shortened, by @ref[6.3.43].
 
 ---
 
@@ -238,7 +234,7 @@ These comparative and superlative suffixes (@deva[तर] and @deva[तम]) get
 - @deva[क्त] → @deva[त] (as in @deva[कृतम्] "done")
 - @deva[क्तवतु] → @deva[तवत्] (as in @deva[कृतवान्] "one who did")
 
-The designation lets other rules target these suffixes collectively.
+Other rules then refer to both by the one name.
 
 ---
 
@@ -255,7 +251,7 @@ The @term[sarvanāman] class includes pronouns and pronominal adjectives:
 - @deva[तद्], @deva[एतद्], @deva[इदम्], @deva[अदस्] (demonstratives)
 - @deva[यद्], @deva[किम्] (interrogative/relative)
 
-These words take special endings in certain cases (the @term[sarvanāmasthāna] endings).
+These words have some endings of their own: @deva[सर्वस्मै] "for all", where @deva[देव] has @deva[देवाय] (@ref[7.1.14]).
 
 ---
 
@@ -288,7 +284,7 @@ Rules 1.1.37–41 define indeclinables.
 
 @sutra[1.1.38]
 
-Some @term[taddhita] suffixes create indeclinables. For example, @deva[तत्र] ("there") from @deva[तद्] + @deva[त्रल्] doesn't decline — it's @term[avyaya].
+Some taddhita affixes make indeclinables. @deva[तत्र] "there", from @deva[तद्] with @deva[त्रल्], is one.
 
 ---
 
@@ -300,13 +296,13 @@ Some @term[taddhita] suffixes create indeclinables. For example, @deva[तत्
 
 @sutra[1.1.40]
 
-This makes absolutives (@deva[कृत्वा] "having done", @deva[गत्वा] "having gone") indeclinable. The @deva[क्त्वा] suffix produces a fixed form.
+So @deva[कृत्वा] "having done" and @deva[गत्वा] "having gone" do not change.
 
 ---
 
 ## concept - Technical Terms for Operations
 
-The next group defines terms used in rule operations.
+The next terms name operations.
 
 ---
 
@@ -318,7 +314,7 @@ The next group defines terms used in rule operations.
 
 @sutra[1.1.44]
 
-@term[vibhāṣā] means "optionality." When Pāṇini says a rule applies @deva[वा], both the changed and unchanged forms are correct.
+vibhāṣā means that a rule is optional. Where a rule has @deva[वा], both forms are correct, the changed and the unchanged.
 
 ---
 
@@ -342,7 +338,7 @@ This occurs in certain root modifications, like @deva[वच्] → @deva[उ�
 
 ## concept - Paribhāṣā Rules: How to Interpret
 
-Rules 1.1.46–55 are crucial @term[paribhāṣā] — they tell us HOW to interpret other rules.
+Rules 1.1.46 to 1.1.55 are paribhāṣā, rules that say how other rules are to be read.
 
 ---
 
@@ -370,7 +366,7 @@ Example: @deva[अट्] (the past tense augment) is @term[ṭit], so it attach
 
 @sutra[1.1.47]
 
-Augments marked with @deva[म्] as @term[it] insert after the final vowel. This is how @deva[नुम्] works: @deva[भुज्] + @deva[नुम्] → @deva[भुनज्] (the @deva[न] inserts after @deva[उ]).
+An augment marked with @deva[म्] is added after the last vowel. So @deva[मुच्] + @deva[नुम्] is @deva[मुन्च्], as in @deva[मुञ्चति] "he releases".
 
 ---
 
@@ -382,7 +378,7 @@ Augments marked with @deva[म्] as @term[it] insert after the final vowel. Th
 
 @sutra[1.1.49]
 
-When a rule says "X-genitive becomes Y", it means "Y replaces X." This interpretive rule governs how substitution rules are read throughout the grammar.
+When a word in a rule is in the genitive and no other relation is stated, the substitute stands "in the place of" what it names.
 
 ---
 
@@ -394,7 +390,7 @@ When a rule says "X-genitive becomes Y", it means "Y replaces X." This interpret
 
 @sutra[1.1.50]
 
-When multiple substitutes are possible, choose the one most similar to the original. This prevents arbitrary choices in sandhi and other operations.
+Where several substitutes are possible, the one most like the original is taken.
 
 ---
 
@@ -406,7 +402,7 @@ When multiple substitutes are possible, choose the one most similar to the origi
 
 @sutra[1.1.52]
 
-When one sound replaces a multi-sound unit, it replaces only the last sound. This is the default for single-sound substitutions.
+A substitute prescribed for a whole form replaces only its last sound.
 
 ---
 
@@ -418,7 +414,7 @@ When one sound replaces a multi-sound unit, it replaces only the last sound. Thi
 
 @sutra[1.1.55]
 
-This complements 1.1.52: when the substitute has multiple sounds OR is @term[śit] (has @deva[श्] as @term[it]), it replaces the entire original, not just the final sound.
+This is an exception to @ref[1.1.52]. A substitute of more than one sound, or one marked with @deva[श्], replaces the whole.
 
 ---
 
@@ -436,7 +432,7 @@ Rules 1.1.60–63 define deletion terms.
 
 @sutra[1.1.60]
 
-@term[lopa] (deletion) means "replacement by nothing." The deleted element is treated as if it was replaced by zero. This is crucial: the element existed (and triggered rules) but now isn't pronounced.
+lopa is the absence of something that would otherwise be there. The rules may still take account of what has been dropped.
 
 ---
 
@@ -449,15 +445,17 @@ Rules 1.1.60–63 define deletion terms.
 @sutra[1.1.61]
 
 Three specific deletion types for affixes:
-- @term[luk]: complete deletion
-- @term[ślu]: deletion with specific consequences
-- @term[lup]: deletion preserving certain properties
+- luk
+- ślu: before it the root is reduplicated (@ref[6.1.10]), as in @deva[जुहोति]
+- lup: the word keeps the gender and number of its base (@ref[1.2.51])
 
-Each type has different effects on the remaining word.
+By @ref[1.1.63] an affix dropped by one of these three does not act upon the stem as other dropped affixes do.
 
 ---
 
 ## concept - Position Terms
+
+Two terms name a part of a word by its place.
 
 ---
 
@@ -469,7 +467,7 @@ Each type has different effects on the remaining word.
 
 @sutra[1.1.64]
 
-@term[ṭi] designates "from the last vowel to the end." In @deva[राम], the @term[ṭi] is @deva[आम]. This term lets rules target the final syllable.
+ṭi is the last vowel of a word with whatever follows it. In @deva[राम] it is the final @deva[अ], and in @deva[राजन्] it is @deva[अन्].
 
 ---
 
@@ -481,11 +479,13 @@ Each type has different effects on the remaining word.
 
 @sutra[1.1.65]
 
-@term[upadhā] (penultimate) is the second-to-last sound. In @deva[पच्], the @term[upadhā] is @deva[अ]. Many rules strengthen or modify the @term[upadhā].
+upadhā is the sound before the last. In @deva[पच्] it is @deva[अ].
 
 ---
 
 ## concept - Interpretive Principles
+
+The next rules say how other rules are to be read.
 
 ---
 
@@ -497,7 +497,7 @@ Each type has different effects on the remaining word.
 
 @sutra[1.1.66]
 
-A locative condition ("when X") triggers an operation on what comes BEFORE. This governs how to read conditional rules.
+A word in the locative names what follows. The operation is on what stands immediately BEFORE it.
 
 ---
 
@@ -509,7 +509,7 @@ A locative condition ("when X") triggers an operation on what comes BEFORE. This
 
 @sutra[1.1.67]
 
-An ablative condition ("after X") triggers an operation on what comes AFTER. Together with 1.1.66, this establishes the grammar's left-right directionality.
+A word in the ablative names what precedes. The operation is on what comes AFTER it.
 
 ---
 
@@ -521,9 +521,7 @@ An ablative condition ("after X") triggers an operation on what comes AFTER. Tog
 
 @sutra[1.1.71]
 
-This defines the @term[pratyāhāra] system — Pāṇini's compression mechanism. @pratyahara[ac] means "from @deva[अ] to the @deva[च्] marker" = all vowels. @pratyahara[hal] means "from @deva[ह] to the @deva[ल्] marker" = all consonants.
-
-This single rule enables the Śivasūtras to encode sound classes in just 14 lines.
+This is the rule for the @deva[प्रत्याहार]. @deva[अच्] runs from @deva[अ] to the marker @deva[च्], and is all the vowels. @deva[हल्] runs from the @deva[ह] of the fifth sūtra to the marker @deva[ल्], and is all the consonants.
 
 ---
 
@@ -535,7 +533,7 @@ This single rule enables the Śivasūtras to encode sound classes in just 14 lin
 
 @sutra[1.1.72]
 
-When Pāṇini says "after @deva[इ]", he means "after words ending in @deva[इ]." This @term[paribhāṣā] expands the scope of rules from individual sounds to complete words.
+A rule that names a sound applies also to whatever ends in that sound. "After @deva[इ]" means "after a stem in @deva[इ]".
 
 ---
 
@@ -547,7 +545,7 @@ When Pāṇini says "after @deva[इ]", he means "after words ending in @deva[�
 
 @sutra[1.1.73]
 
-@term[vṛddha] ("old, venerable") describes words beginning with @deva[आ], @deva[ऐ], or @deva[औ]. This designation triggers specific @term[taddhita] formations — certain suffixes attach only to @term[vṛddha] bases.
+A word whose first vowel is @deva[आ], @deva[ऐ] or @deva[औ] is called vṛddha. Certain taddhita affixes are added only to such words: @deva[शालीय] "of the hall", from @deva[शाला], by @ref[4.2.114].
 
 ---
 
@@ -564,13 +562,13 @@ The first @term[pāda] establishes Pāṇini's vocabulary:
 | Operation terms | 1.1.44–65 | @term[vibhāṣā], @term[samprasāraṇa], @term[lopa], @term[ṭi], @term[upadhā] |
 | Interpretive rules | 1.1.46–55, 66–72 | Augment placement, substitution scope, @term[pratyāhāra] formation |
 
-These 75 rules create the metalanguage for the remaining 3900+ rules. Every technical term in the Aṣṭādhyāyī traces back to this foundational @term[prakaraṇa].
+The later books use these terms without defining them again.
 
 ---
 
-## concept - See It in Action
+## concept - The Terms in a Derivation
 
-Watch these @term[saṃjñā] definitions at work in a derivation:
+Here @deva[गुण] is prescribed, and replaces an ik vowel:
 
 **@deva[भवति]** — Uses @term[guṇa] (1.1.2), @term[lopa] of @term[it] letters:
 
@@ -580,4 +578,3 @@ Watch these @term[saṃjñā] definitions at work in a derivation:
 
 @prakriya[kR + kta]{highlight=1.1.5}
 
-Every derivation in the Aṣṭādhyāyī depends on these definitional foundations.

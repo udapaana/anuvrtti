@@ -6,7 +6,7 @@ titleSanskrit = "अच्सन्धिः"
 label = "स्वरसन्धिः"
 track = "grammar"
 category = "sandhi"
-description = "Master @term[ac] (vowel) @term[sandhi] rules. When @term[svara] meet at @term[pada] boundaries, these rules apply."
+description = "The rules for @term[ac] (vowel) @term[sandhi] rules. When @term[svara] meet at @term[pada] boundaries, these rules apply."
 difficulty = "intermediate"
 estimatedTime = "3 hours"
 prerequisites = ["introduction"]
@@ -171,9 +171,7 @@ An @deva[इ], @deva[उ], @deva[ऋ] or @deva[ऌ], long or short, before a vow
 | @deva[उ] | @deva[ए] | @deva[वे] | @deva[अनु] + @deva[एषणम्] = @deva[अन्वेषणम्]      |
 | @deva[ऋ] | @deva[अ] | @deva[र]  | @deva[पितृ] + @deva[अनुमतिः] = @deva[पित्रनुमतिः] |
 
-**From the Bhagavad Gita (2.70):**
-
-@deva[आपूर्यमाणम् अचलप्रतिष्ठम्] — within the compound @deva[अचलप्रतिष्ठम्], no vowel sandhi applies because the vowels don't collide. But consider:
+**An example of the rule:**
 
 @deva[दधि] + @deva[अत्र] = @deva[दध्यत्र] "yogurt here"
 

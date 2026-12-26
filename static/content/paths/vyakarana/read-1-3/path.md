@@ -6,7 +6,7 @@ titleSanskrit = "प्रथमाध्यायस्य तृतीयप�
 label = "1.3 पाठः"
 track = "grammar"
 category = "prakarana"
-description = "The it-saṃjñā rules: how marker letters in affixes encode grammatical information, and the voice assignment (parasmaipada/ātmanepada) rules."
+description = "The third pāda: the marker letters, and the rules for @term[parasmaipada] and @term[ātmanepada]."
 difficulty = "intermediate"
 estimatedTime = "7-10 hours"
 prerequisites = ["introduction"]
@@ -16,9 +16,9 @@ prerequisites = ["introduction"]
 
 The third pāda of Adhyāya 1 covers two major topics:
 
-1. **It-saṃjñā** (@ref[1.3.2]–@ref[1.3.9]): How marker letters (@deva[इत्]) in Pāṇini's metalanguage encode grammatical information. Every affix carries markers that trigger or block specific rules.
+1. **The markers** (1.3.2–1.3.9): which letters of a root or an affix are @deva[इत्], and that they are dropped.
 
-2. **Voice assignment** (@ref[1.3.12]–@ref[1.3.93]): When to use @deva[परस्मैपद] (active) vs. @deva[आत्मनेपद] (middle) verb endings. This is one of the longest prakaraṇas in the Aṣṭādhyāyī.
+2. **The two sets of endings** (1.3.12–1.3.93): when a verb takes @deva[परस्मैपद] and when @deva[आत्मनेपद].
 
 This pāda contains **93 sūtras** (1.3.1–1.3.93).
 
@@ -1036,6 +1036,6 @@ This pāda contains **93 sūtras** (1.3.1–1.3.93).
 
 ## concept - Summary
 
-You have read all 93 sūtras of Adhyāya 1, Pāda 3. Each sūtra builds on the definitions and principles established by earlier ones — this is the layered, self-referential architecture of the Aṣṭādhyāyī.
+This is the end of the third pāda, 93 sūtras.
 
-Use the depth toggle on each sūtra to explore simple, standard, and advanced explanations. Return to individual sūtras via the reference pages to see their full dependency networks.
+Each has a short, a middle and a long explanation. The page of a sūtra shows the rules that it depends on.

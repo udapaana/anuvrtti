@@ -6,19 +6,17 @@ titleSanskrit = "कारकप्रकरणम्"
 label = "कारक"
 track = "grammar"
 category = "prakarana"
-description = "Deep dive into Pāṇini's semantic role system — the kārakas that connect meaning to case endings."
+description = "The six @term[kāraka], in the order of the sūtras that define them."
 difficulty = "intermediate"
 estimatedTime = "2-3 hours"
 prerequisites = ["introduction", "subanta-a-stem"]
 +++
 
-## concept - The Bridge Between Meaning and Form
+## concept - Meaning and Case
 
-How does Sanskrit know that @deva[रामेण] means "by Rāma" while @deva[रामाय] means "to Rāma"?
+@deva[रामेण] is "by Rāma" and @deva[रामाय] is "for Rāma". The grammar explains such forms in two steps.
 
-The answer lies in the @term[kāraka] system — Pāṇini's semantic role theory. @term[kāraka] (from @deva[कृ] "to do") literally means "that which brings about the action." It's the conceptual layer between meaning and grammatical form.
-
-Rules 1.4.23–55 define six @term[kāraka] roles. These rules don't directly assign case endings — they identify semantic participants. Other rules (2.3.x) then map @term[kāraka] roles to @term[vibhakti] (case endings).
+Rules 1.4.23 to 1.4.55 define six kinds of participant in an action, called @deva[कारक]. Rules in 2.3 then say which case (@deva[विभक्ति]) expresses each. The first set says nothing of cases.
 
 ---
 
@@ -85,7 +83,7 @@ Extended use of @term[apādāna]:
 @deva[व्याघ्राद् बिभेति] "fears FROM the tiger"
 @deva[चोराद् रक्षति] "protects FROM the thief"
 
-There's no physical separation, but the tiger/thief is conceptualized as a source (of danger) from which one moves away (psychologically or protectively).
+Nothing moves here. But the tiger, or the thief, is what one is afraid of or kept from, and the rule makes it apādāna.
 
 ---
 
@@ -93,13 +91,13 @@ There's no physical separation, but the tiger/thief is conceptualized as a sourc
 
 **Key Terms:** parāji, asah, apādāna
 
-@deva[पराजेः असोढः] — For @deva[पराजि] "be defeated," the unbearable one is @term[apādāna].
+@deva[पराजेः असोढः] — With @deva[परा] + @deva[जि] in the sense "find too much to bear", what cannot be borne is apādāna.
 
 @sutra[1.4.26]
 
-@deva[राज्ञः पराजयते] "is defeated BY the king"
+@deva[अध्ययनात् पराजयते] "finds study too much to bear"
 
-The victor is the source from which defeat "comes."
+Study is what cannot be borne, and so is apādāna.
 
 ---
 
@@ -113,7 +111,7 @@ The victor is the source from which defeat "comes."
 
 @deva[ग्रामाद् गां वारयति] "prevents the cow FROM the village"
 
-The village (what the cow wants to reach) is the @term[apādāna] — the cow is being separated from its desired goal.
+The cow wishes to reach the village, and is kept from it.
 
 ---
 
@@ -127,11 +125,13 @@ The village (what the cow wants to reach) is the @term[apādāna] — the cow is
 
 @deva[मृदः घटो जायते] "a pot is born FROM clay"
 
-The clay is the source-material from which the pot emerges.
+The clay is that from which the pot comes.
 
 ---
 
 ## concept - Sampradāna: The Recipient
+
+The next rules define @deva[सम्प्रदान], the one for whom something is meant.
 
 ---
 
@@ -147,7 +147,7 @@ This is the core definition. @term[sampradāna] is the RECIPIENT — where the o
 
 @deva[विप्राय गां ददाति] "gives a cow TO the brahmin"
 
-The cow (object) moves toward the brahmin (recipient). The brahmin is @term[sampradāna].
+The brahmin is the one whom the giver wishes to reach with the cow, and so is sampradāna.
 
 ---
 
@@ -160,7 +160,7 @@ The cow (object) moves toward the brahmin (recipient). The brahmin is @term[samp
 @sutra[1.4.33]
 
 @deva[रामाय रोचते] "is pleasing TO Rāma"
-@deva[मह्यं प्रीणाति] "gives pleasure TO me"
+@deva[तस्मै स्वदते मोदकः] "the sweet tastes good TO him"
 
 The experiencer of pleasure is @term[sampradāna].
 
@@ -177,7 +177,7 @@ The experiencer of pleasure is @term[sampradāna].
 - @deva[तस्मै श्लाघते] "boasts TO him"
 - @deva[तस्मै शपते] "curses/swears TO him"
 
-The target audience of the speech act is @term[sampradāna].
+The one to whom something is said is sampradāna.
 
 ---
 
@@ -192,11 +192,13 @@ The target audience of the speech act is @term[sampradāna].
 @deva[रामाय क्रुध्यति] "is angry AT Rāma"
 @deva[तस्मै द्रुह्यति] "bears malice TOWARD him"
 
-The object of negative emotion is @term[sampradāna] (dative), not @term[karman] (accusative).
+The one at whom the anger is directed is sampradāna, and not karman.
 
 ---
 
 ## concept - Karaṇa: The Instrument
+
+One rule defines @deva[करण], the means.
 
 ---
 
@@ -208,12 +210,12 @@ The object of negative emotion is @term[sampradāna] (dative), not @term[karman]
 
 @sutra[1.4.42]
 
-This elegant definition: @term[karaṇa] is whatever is MOST instrumental in accomplishing the action.
+Of all that helps to accomplish the action, karaṇa is what helps MOST:
 
 @deva[कुठारेण वृक्षं छिनत्ति] "cuts the tree WITH an axe"
 @deva[चक्षुषा पश्यति] "sees WITH the eyes"
 
-The axe and eyes are the primary instruments — the @term[sādhakatama] ("most accomplishing") factors.
+The axe and the eyes are here the chief means.
 
 ---
 
@@ -233,6 +235,8 @@ Dice can be @term[karaṇa] (instrumental) OR @term[karman] (accusative) — bot
 
 ## concept - Adhikaraṇa: The Locus
 
+One rule defines @deva[अधिकरण], the place, and the rules after it make exceptions.
+
 ---
 
 ## 1.4.45 - @deva[आधारोऽधिकरणम्]
@@ -248,11 +252,13 @@ Dice can be @term[karaṇa] (instrumental) OR @term[karman] (accusative) — bot
 @deva[कटे आस्ते] "sits ON the mat"
 @deva[ग्रामे वसति] "lives IN the village"
 
-The mat and village are @term[ādhāra] — they "hold" or contain the action.
+The mat and the village are ādhāra, "that which supports".
 
 ---
 
 ## concept - Karman: The Object
+
+The next rules define @deva[कर्म], the object.
 
 ---
 
@@ -264,12 +270,10 @@ The mat and village are @term[ādhāra] — they "hold" or contain the action.
 
 @sutra[1.4.49]
 
-This is the primary definition. @term[karman] is the PATIENT — what the action is primarily directed at:
+This is the chief definition. karman is what the agent most wishes to reach by the action:
 
 @deva[ओदनं पचति] "cooks rice"
 @deva[ग्रामं गच्छति] "goes TO the village"
-
-Rice and village are what the agent most wants to reach/affect.
 
 ---
 
@@ -311,15 +315,17 @@ Both "cow" and "milk" are @term[karman] — the milk is @term[akathita] (not exp
 
 @sutra[1.4.52]
 
-In causatives, the original agent gets "demoted":
+With a causative of certain verbs, the original agent becomes the object:
 
 @deva[देवदत्तः गच्छति] → @deva[देवदत्तं गमयति] "makes Devadatta go"
 
-Devadatta was @term[kartṛ] (agent); in the causative, he becomes @term[karman] (object).
+The rule names the verbs: those of motion, knowing and eating, those whose object is speech, and those without an object. There Devadatta, the agent of the simple verb, is karman.
 
 ---
 
 ## concept - Kartṛ: The Agent
+
+Two rules define the agent.
 
 ---
 
@@ -331,11 +337,11 @@ Devadatta was @term[kartṛ] (agent); in the causative, he becomes @term[karman]
 
 @sutra[1.4.54]
 
-This is the definition of agency. @term[kartṛ] is whoever acts independently, with their own will:
+kartṛ is the one who acts independently:
 
 @deva[रामः पचति] "Rāma cooks"
 
-Rāma has autonomous control — he's @term[svatantra] ("self-powered").
+Rāma does the action, and the others in the sentence serve it.
 
 ---
 
@@ -347,18 +353,18 @@ Rāma has autonomous control — he's @term[svatantra] ("self-powered").
 
 @sutra[1.4.55]
 
-In causatives, there are two "agents":
+In a causative there are two agents:
 
-- The instigator (@term[hetu]//@term[prayojaka]) — true @term[kartṛ]
-- The original agent — now @term[karman] (by 1.4.52)
+- The one who prompts (hetu, or prayojaka)
+- The agent of the simple verb — karman with the verbs named in @ref[1.4.52], and with others still an agent
 
-@deva[यज्ञदत्तः देवदत्तं पाचयति] "Yajñadatta makes Devadatta cook"
+@deva[यज्ञदत्तः देवदत्तेन ओदनं पाचयति] "Yajñadatta has Devadatta cook rice"
 
-Yajñadatta is @term[hetu] (causative agent); Devadatta is @term[karman] (caused agent).
+Yajñadatta is hetu, the one who prompts. Devadatta still does the cooking, but is not independent. For @deva[पच्] is not among the verbs named in @ref[1.4.52], and with it the one prompted is ordinarily in the third case: @deva[देवदत्तेन पाचयति].
 
 ---
 
-## concept - The Complete Kāraka Architecture
+## concept - The Six Together
 
 | Rule   | @term[kāraka]     | Core Definition           |
 | ------ | ----------------- | ------------------------- |
@@ -369,13 +375,11 @@ Yajñadatta is @term[hetu] (causative agent); Devadatta is @term[karman] (caused
 | 1.4.49 | @term[karman]     | Most desired to affect    |
 | 1.4.54 | @term[kartṛ]      | Independent agent         |
 
-These six roles capture the semantic structure of any action. The @term[kāraka] system is Pāṇini's contribution to universal semantic theory.
-
 ---
 
 ## concept - From Kāraka to Vibhakti
 
-@term[kāraka] roles don't directly equal cases. Rules in 2.3 map them:
+A kāraka is not a case. Rules in 2.3 say which case expresses it:
 
 | @term[kāraka]     | Default Case    | But also...               |
 | ----------------- | --------------- | ------------------------- |
@@ -386,13 +390,13 @@ These six roles capture the semantic structure of any action. The @term[kāraka]
 | @term[apādāna]    | @term[pañcamī]  |                           |
 | @term[adhikaraṇa] | @term[saptamī]  |                           |
 
-The @term[kāraka] is the meaning; the @term[vibhakti] is the form. The mapping isn't always one-to-one.
+One kāraka may be expressed by more than one case, and one case may express more than one kāraka.
 
 ---
 
-## concept - See It in Action
+## concept - Two Sentences
 
-@term[kāraka] assignments in real sentences:
+The kārakas in each:
 
 **@deva[रामो वनं गच्छति]** "Rāma goes to the forest"
 
@@ -405,7 +409,7 @@ The @term[kāraka] is the meaning; the @term[vibhakti] is the form. The mapping 
 - @deva[बाणेन] = @term[karaṇa] (instrument) → @term[tṛtīyā]
 - @deva[रावणः] = @term[karman] (patient in passive) → @term[prathamā]
 
-The @term[kāraka] roles explain WHY the cases are chosen.
+The case of each noun follows from its kāraka.
 
 ---
 

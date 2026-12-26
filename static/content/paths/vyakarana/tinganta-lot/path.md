@@ -21,7 +21,7 @@ prerequisites = ["tinganta-lat"]
 - **Invitation**: @deva[अत्र उपविशतु भवान्] "please sit here"
 - **Blessing**: @deva[चिरं जीव] "live long!"
 
-Unlike @deva[लट्] (present), @deva[लोट्] doesn't describe what's happening — it expresses what the speaker wants to happen.
+@deva[लट्] says what is happening. @deva[लोट्] says what the speaker wishes to happen.
 
 ---
 
@@ -43,7 +43,7 @@ Compare with @deva[लट्]:
 | 2sg | @deva[भवसि] | @deva[भव] | @deva[सि] → @deva[हि] → deleted |
 | 3pl | @deva[भवन्ति] | @deva[भवन्तु] | @deva[इ] → @deva[उ] |
 
-The pattern: final @deva[इ] becomes @deva[उ], and the 2nd singular loses its ending entirely (for a-stems).
+Two changes mark it. A final @deva[इ] becomes @deva[उ], and in the second person singular of a stem in @deva[अ] there is no ending.
 
 ---
 
@@ -55,7 +55,7 @@ The pattern: final @deva[इ] becomes @deva[उ], and the 2nd singular loses its
 
 @sutra[3.3.162]
 
-This rule introduces the @deva[लोट्] lakāra. Like @deva[लट्], it's an abstract marker — the @deva[ल] gets replaced by endings, and the derivation proceeds from there.
+This rule gives @deva[लोट्]. Like @deva[लट्], it is replaced by an ending.
 
 @prakriya[bhU + loT + tip]{collapsed}
 
@@ -69,15 +69,13 @@ This rule introduces the @deva[लोट्] lakāra. Like @deva[लट्], it'
 
 @sutra[3.4.86]
 
-This is the core transformation that distinguishes @deva[लोट्] from @deva[लट्]:
+This is the first difference from @deva[लट्]:
 
 | @deva[लट्] ending | @deva[लोट्] ending | Form                        |
 | ----------------- | ------------------ | --------------------------- |
 | @deva[ति]         | @deva[तु]          | @deva[भवतु] "let him be"    |
 | @deva[अन्ति]      | @deva[अन्तु]       | @deva[भवन्तु] "let them be" |
 | @deva[मि]         | —                  | (different rule)            |
-
-The @deva[इ] → @deva[उ] change applies broadly to all @deva[लोट्] endings that end in @deva[इ].
 
 ---
 
@@ -89,12 +87,12 @@ The @deva[इ] → @deva[उ] change applies broadly to all @deva[लोट्] 
 
 @sutra[3.4.87]
 
-The 2nd singular is where imperatives differ most from other tenses. Instead of @deva[सि], you get @deva[हि]:
+In the second person singular, @deva[सि] is replaced by @deva[हि]:
 
-- @deva[नी] + @deva[हि] → @deva[नय] → wait, @deva[हि] is @deva[अपित्], so it's @deva[ङित्] by @ref[1.2.4]
-- Being @deva[ङित्], it blocks @deva[गुण]: @deva[लुनीहि] "cut!" @deva[कुरुहि] "do!"
+- @deva[लुनीहि] "cut!" — Class 9
+- @deva[इहि] "go!" — from the root @deva[इ], Class 2
 
-But this @deva[हि] often disappears...
+This @deva[हि] has no @deva[प्], so it is @deva[ङित्] by @ref[1.2.4], and there is no @deva[गुण] before it. After many stems it is dropped, as the next rule says.
 
 ---
 
@@ -106,18 +104,18 @@ But this @deva[हि] often disappears...
 
 @sutra[6.4.105]
 
-This is why most Class 1 imperatives have no ending at all in 2nd singular:
+So most verbs of Class 1 have no ending in the second person singular:
 
 - @deva[भव] + @deva[हि] → @deva[भव] (the @deva[हि] drops after @deva[अ])
 - @deva[पच] + @deva[हि] → @deva[पच] "cook!"
 - @deva[गच्छ] + @deva[हि] → @deva[गच्छ] "go!"
 - @deva[पठ] + @deva[हि] → @deva[पठ] "read!"
 
-But after other vowels, @deva[हि] stays:
+After other vowels @deva[हि] stays, but for two exceptions:
 
-- @deva[कुरु] + @deva[हि] → @deva[कुरु] (Class 8 — @deva[हि] drops after @deva[उ] too by related rules)
-- @deva[लुनीहि] "cut!" (Class 9 — @deva[ई], so @deva[हि] stays)
-- @deva[जुहुधि] "sacrifice!" (Class 3)
+- @deva[लुनीहि] "cut!" (Class 9): @deva[हि] stays after @deva[ई]
+- @deva[कुरु] "do!" (Class 8): @deva[हि] is dropped after the @deva[उ] of the class affix, by @ref[6.4.106]
+- @deva[जुहुधि] "sacrifice!" (Class 3): @deva[हि] becomes @deva[धि] after the root @deva[हु], by @ref[6.4.101]
 
 ---
 
@@ -139,30 +137,22 @@ But @deva[लोट्] does **not** take the @deva[अट्] augment that @dev
 
 ---
 
-## @ref[7.1.35] - तुह्योस्तातङाशिषि
+## 7.1.35 - तुह्योस्तातङ्ङाशिष्यन्यतरस्याम्
 
-**Key Terms:** @deva[तु], @deva[हि], @deva[तातङ्], @deva[आशिष्]
+**Key Terms:** तु, हि, तातङ्, आशिष्
 
-@deva[तुह्योस्तातङाशिषि] — In benedictions (@deva[आशिष्]), @deva[तातङ्] optionally replaces @deva[तु] and @deva[हि].
+In a blessing @deva[तु] and @deva[हि] are optionally replaced by @deva[तातङ्]:
 
 @sutra[7.1.35]
 
-This creates special blessing forms:
-
-- @deva[जीवतु] or @deva[जीवतात्] "may he live!"
-- @deva[जीव] or @deva[जीवतात्] "may you live!"
-
-The @deva[तात्] form has an archaic, formal quality and appears in blessings, prayers, and ritual language.
+- @deva[जीवतु] or @deva[जीवतात्] "may he live"
+- @deva[जीव] or @deva[जीवतात्] "may you live"
 
 ---
 
-## @ref[3.4.89] - मा लोटि
+## concept - Prohibition With मा
 
-**Key Terms:** @deva[मा], @deva[लोट्]
-
-@deva[मा लोटि] — The particle @deva[मा] with @deva[लोट्] expresses prohibition.
-
-@sutra[3.4.89]
+@deva[मा] with @deva[लोट्] forbids:
 
 Negative commands use @deva[मा] + imperative:
 
@@ -170,7 +160,7 @@ Negative commands use @deva[मा] + imperative:
 - @deva[मा भवतु] "let it not be"
 - @deva[मा कुरु] "don't do (it)!"
 
-Note: @deva[मा] can also be used with @deva[लुङ्] and @deva[लिङ्] for prohibition.
+@ref[3.3.175] prescribes @deva[लुङ्] with @deva[माङ्], and then the augment is dropped: @deva[मा गमः] "do not go".
 
 ---
 
@@ -191,7 +181,7 @@ Forms you'll encounter most often:
 
 ## concept - What's Next
 
-The imperative is one of the four @deva[सार्वधातुक] tenses (present, imperative, imperfect, optative) that share the same @deva[विकरण] system. Having learned @deva[लट्] and @deva[लोट्], you're ready for:
+Three other forms take the same @deva[विकरण] as @deva[लट्] and @deva[लोट्]:
 
 - **Imperfect** (@deva[लङ्]) — past tense with the @deva[अट्] augment
 - **Optative** (@deva[विधिलिङ्]) — "should, would, may"

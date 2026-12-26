@@ -14,18 +14,18 @@ prerequisites = ["introduction", "dhatu-parichaya"]
 
 ## concept - What You'll Learn
 
-@deva[लट्] (@term[vartamāna]) is the most common verb form in Sanskrit. By the end of this path, you'll understand:
+@deva[लट्] is the present tense, and the commonest form of the verb. This path treats:
 
 - How @deva[भू] becomes @deva[भवति] "he is"
 - How @deva[पच्] becomes @deva[पचति] "he cooks"
 - The 18 personal endings and how they organize
 - When to use @term[parasmaipada]{परस्मैपद} vs @term[ātmanepada]{आत्मनेपद}
 
-Here's a preview of the derivation you'll learn to trace:
+The derivation that it explains:
 
 @prakriya[bhU + laT + tip]
 
-Let's start with the rule that introduces present tense.
+We begin with the rule for the present.
 
 ---
 
@@ -41,13 +41,13 @@ Let's start with the rule that introduces present tense.
 - **Habitual actions**: @deva[गच्छति] "he goes (regularly)"
 - **General truths**: @deva[तिष्ठन्ति पर्वताः] "the mountains stand"
 
-The @deva[लट्] is just a placeholder — it gets replaced by actual endings.
+@deva[लट्] will be replaced by an ending.
 
 ---
 
 ## concept - The Ten लकाराः
 
-Pāṇini uses ten abstract markers called @deva[लकार] to represent tense/mood:
+There are ten affixes called @deva[लकार], for tenses and moods:
 
 | @deva[लकार]      | Meaning                           | Example          |
 | ---------------- | --------------------------------- | ---------------- |
@@ -72,7 +72,7 @@ The @deva[ल] in each is replaced by personal endings. That's what the next rul
 
 @deva[लस्य] — The @deva[ल] of a @deva[लकार] is replaced by personal endings.
 
-This is an @deva[अधिकार] (heading rule) that governs everything that follows. It tells us: when you see @deva[लट्], @deva[लिट्], etc., the @deva[ल] isn't pronounced — it's a slot for endings.
+This is an @deva[अधिकार], a heading. The rules under it say what replaces the @deva[ल्] of @deva[लट्], @deva[लिट्] and the rest.
 
 ---
 
@@ -122,8 +122,9 @@ Used when the action benefits the agent, or with certain roots by convention.
 
 ## concept - Person and Number
 
-The endings organize into a 3×3 grid:
+Each set of nine endings is arranged by person and by number. The next two sūtras name the persons and the numbers.
 
+---
 ## 1.4.101 - Three Persons
 
 **Key Terms:** praTama, maDyama, uttama
@@ -169,7 +170,7 @@ Between the root and the ending, most present-tense forms need a "class marker" 
 This @deva[अ] triggers important changes:
 
 - @deva[गुण] of the root vowel (@ref[7.3.84])
-- Becomes the basis for the "thematic" conjugation
+- It is found in all the forms called "thematic", those with @deva[अ] before the ending
 
 ---
 
@@ -183,9 +184,9 @@ This is why:
 
 - @deva[भू] → @deva[भो] → @deva[भव्] (before the @deva[अ] of @deva[शप्])
 - @deva[नी] → @deva[ने] → @deva[नय्]
-- @deva[तुद्] → @deva[तोद्] (in Class 6)
+- But @deva[तुद्], of Class 6, has no @deva[गुण]: @deva[तुदति]. Its affix @deva[श] is not marked with @deva[प्].
 
-Watch @term[guṇa] in action:
+The derivation, with this rule marked:
 
 @prakriya[bhU + laT + tip]{highlight=7.3.84}
 
@@ -197,7 +198,7 @@ Watch @term[guṇa] in action:
 
 @deva[शेषात् कर्तरि परस्मैपदम्] — For roots not covered by special @deva[आत्मनेपद] rules (@ref[1.3.12]–@ref[1.3.77]), use @deva[परस्मैपद] when the agent is expressed.
 
-This is the default: most roots take @deva[परस्मैपद] in active sentences.
+Most roots take @deva[परस्मैपद] in the active.
 
 - @deva[गच्छति] "he goes"
 - @deva[पचति] "he cooks"
@@ -209,7 +210,7 @@ In passive voice, switch to @deva[आत्मनेपद]: @deva[पच्य�
 
 ## concept - Sandhi: इक् → यण्
 
-When vowels meet at morpheme boundaries, sandhi rules apply.
+When two vowels meet inside a word, the rules of sandhi apply.
 
 ---
 
@@ -237,7 +238,7 @@ This also applies inside verb forms when stems end in these vowels.
 
 ## concept - Putting It Together
 
-Let's trace @deva[भवति] step by step:
+@deva[भवति], step by step:
 
 1. Root: @deva[भू] "to be"
 2. Add @deva[लट्] (present tense): @deva[भू] + @deva[लट्]
@@ -271,12 +272,12 @@ Try the derivation yourself, then expand to check:
 
 ## concept - What's Next?
 
-You now understand the basic machinery of present tense:
+The present is formed thus:
 
 - @deva[लट्] marks present tense
 - 18 @deva[तिङ्] endings (9 परस्मैपद + 9 आत्मनेपद)
-- @deva[शप्] (= @deva[अ]) links root to ending for Class 1
-- गुण strengthens the root vowel
+- @deva[शप्] (= @deva[अ]) stands between root and ending in Class 1
+- The final vowel of the root takes @deva[गुण] before it
 
 Next paths explore:
 

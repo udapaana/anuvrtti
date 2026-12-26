@@ -14,7 +14,7 @@ prerequisites = ["introduction"]
 
 ## concept - What is a @term[prātipadika]?
 
-In English, the word "king" can stand alone in a sentence: "The king rules." In Sanskrit, it cannot. The stem @deva[राज] ("king") is not a usable word by itself — it needs a @term[vibhakti] to tell you its role in the sentence:
+In English the word "king" is used as it stands: "The king rules." The Sanskrit stem @deva[राजन्] "king" is not. It must have a case ending, which shows its part in the sentence:
 
 | Form           | @term[vibhakti]                  | Meaning              |
 | -------------- | -------------------------------- | -------------------- |
@@ -25,15 +25,13 @@ In English, the word "king" can stand alone in a sentence: "The king rules." In 
 
 The bare form — the part that carries the meaning before any ending is attached — is called @term[prātipadika] (nominal stem).
 
-Think of it this way: the stem is like a root vegetable still in the ground. You can't eat it yet. You need to pull it up and prepare it — that preparation is the @term[sup] ending. Once the ending is attached, you have a @term[pada], a complete @term[subanta].
-
-**Why does this matter?** Everything in the noun system flows from here. Before you can decline @deva[देव] into @deva[देवः], @deva[देवम्], @deva[देवेन], you must first understand what @deva[देव] is and why it qualifies as a stem.
+When the ending has been added it is a @deva[पद], a word.
 
 ---
 
 ## concept - Three Sources of Stems
 
-Where do nominal stems come from? Panini identifies three derived sources, plus a large class of basic, underived stems.
+A stem may be made in three ways, or it may not be made at all.
 
 **1. @deva[कृत्] — Stems from Verbal Roots**
 
@@ -68,11 +66,11 @@ Combine two or more words into one stem:
 
 **4. Basic (Underived) Stems**
 
-Many stems are simply... words. They don't come from roots or other nouns. They just exist in the language:
+Many stems are not derived from anything else that the grammar names:
 
 @deva[देव] "god," @deva[वन] "forest," @deva[कन्या] "girl," @deva[अग्नि] "fire," @deva[गुरु] "teacher," @deva[नदी] "river," @deva[मधु] "honey"
 
-All four types are @deva[प्रातिपदिक]. Panini defines this in the next two sutras.
+All four kinds are @deva[प्रातिपदिक]. Two sūtras define the term.
 
 ---
 
@@ -82,7 +80,7 @@ All four types are @deva[प्रातिपदिक]. Panini defines this in
 
 A meaningful form (@deva[अर्थवत्]) that is neither a verbal root (@deva[अधातु]) nor an affix (@deva[अप्रत्यय]) is called @deva[प्रातिपदिक].
 
-This is the formal definition. It has three conditions — all three must be met:
+There are three conditions, and all must hold:
 
 | Condition       | Meaning      | Why it's needed                                                                            |
 | --------------- | ------------ | ------------------------------------------------------------------------------------------ |
@@ -111,7 +109,7 @@ This is the formal definition. It has three conditions — all three must be met
 | @deva[क्त्वा] | It's a @deva[प्रत्यय] (affix)    |
 | random noise  | Not @deva[अर्थवत्] (no meaning)  |
 
-This sutra covers the basic, underived stems. But what about stems formed by adding @deva[कृत्] suffixes, @deva[तद्धित] suffixes, or compounding? The next sutra addresses those.
+This covers the simple stems. The next sūtra covers those made with @deva[कृत्] affixes, with @deva[तद्धित] affixes, and by compounding.
 
 ---
 
@@ -121,7 +119,7 @@ This sutra covers the basic, underived stems. But what about stems formed by add
 
 Forms ending in @deva[कृत्] affixes, @deva[तद्धित] affixes, or compounds (@deva[समास]) are also called @deva[प्रातिपदिक].
 
-The word @deva[च] ("and, also") tells us: these are **in addition** to the basic stems defined in @ref[1.2.45]. Even though a @deva[कृत्] form technically _contains_ an affix, the whole derived unit is now a stem — ready to receive case endings.
+The word @deva[च], "and", adds these to the stems of @ref[1.2.45]. A @deva[कृत्] form contains an affix, and the whole is nevertheless a stem.
 
 **@deva[कृत्] examples — nouns derived from roots:**
 
@@ -148,7 +146,7 @@ The word @deva[च] ("and, also") tells us: these are **in addition** to the bas
 | @deva[पीत] + @deva[अम्बर]   | @deva[पीताम्बर]  | "yellow-robed"     |
 | @deva[बहु] + @deva[व्रीहि]  | @deva[बहुव्रीहि] | "having much rice" |
 
-All of these — @deva[कर्तृ], @deva[रामायण], @deva[राजपुरुष] — are @deva[प्रातिपदिक]. They can now receive case endings like @deva[सु], @deva[अम्], @deva[टा] to become complete words.
+So @deva[कर्तृ], @deva[रामायण] and @deva[राजपुरुष] are @deva[प्रातिपदिक], and take the case endings.
 
 ---
 
@@ -156,7 +154,7 @@ All of these — @deva[कर्तृ], @deva[रामायण], @deva[रा
 
 A stem becomes a word by receiving a case ending. Sanskrit has **seven cases** (plus a vocative), each expressing a different relationship between the noun and the action in the sentence.
 
-Let's see all seven cases in one sentence about @deva[राम]:
+The seven cases of @deva[राम]:
 
 | Case               | Sanskrit Name   | Ending (sg.) | Example               | Meaning                                             |
 | ------------------ | --------------- | ------------ | --------------------- | --------------------------------------------------- |
@@ -168,9 +166,7 @@ Let's see all seven cases in one sentence about @deva[राम]:
 | 6th (Genitive)     | @deva[षष्ठी]    | @deva[ङस्]   | @deva[रामस्य पुत्रः]  | "**Rama's** son" (possession)                       |
 | 7th (Locative)     | @deva[सप्तमी]   | @deva[ङि]    | @deva[रामे विश्वासः]  | "Trust **in Rama**" (location)                      |
 
-Each case has three numbers: singular (@deva[एकवचन]), dual (@deva[द्विवचन]), and plural (@deva[बहुवचन]). That gives us 7 x 3 = **21 endings** total.
-
-These 21 endings are collectively called @deva[सुप्] — named after the first ending @deva[सु] and the last ending @deva[सुप्] in the list. The next sutra gives us all 21.
+Each case has three numbers: singular (@deva[एकवचन]), dual (@deva[द्विवचन]) and plural (@deva[बहुवचन]). So there are 7 × 3 = **21 endings**. Together they are called @deva[सुप्], from the first, @deva[सु], and the marker of the last, @deva[सुप्].
 
 ---
 
@@ -178,7 +174,7 @@ These 21 endings are collectively called @deva[सुप्] — named after the
 
 **Key Terms:** @deva[सुप्], @deva[विभक्ति], @deva[प्रत्यय]
 
-This single sutra lists all 21 case endings for nouns. They are read out as a continuous string, then parsed into a 7 x 3 table:
+This one sūtra lists them all. In the table they are set out by case and number:
 
 | Case                | Singular   | Dual          | Plural       |
 | ------------------- | ---------- | ------------- | ------------ |
@@ -190,7 +186,7 @@ This single sutra lists all 21 case endings for nouns. They are read out as a co
 | 6th @deva[षष्ठी]    | @deva[ङस्] | @deva[ओस्]    | @deva[आम्]   |
 | 7th @deva[सप्तमी]   | @deva[ङि]  | @deva[ओस्]    | @deva[सुप्]  |
 
-Notice some endings are shared: @deva[भ्याम्] serves the 3rd, 4th, and 5th dual; @deva[भ्यस्] serves the 4th and 5th plural; @deva[ओस्] serves the 6th and 7th dual.
+Some endings are the same: @deva[भ्याम्] in the third, fourth and fifth dual, @deva[भ्यस्] in the fourth and fifth plural, @deva[ओस्] in the sixth and seventh dual.
 
 **Marker letters in these endings:**
 
@@ -213,11 +209,11 @@ These 21 endings attach to stems after @deva[ङी], @deva[आप्], or direc
 
 The @deva[सुप्] endings (and the operations taught from this point forward) come after @deva[ङी], @deva[आप्], or directly after a @deva[प्रातिपदिक].
 
-This is an @deva[अधिकार] (governing rule). It sets the stage for the entire noun-formation section of the Ashtadhyayi. Everything that follows — all 21 case endings, all the sound changes — applies to forms built on a @deva[प्रातिपदिक].
+This is an @deva[अधिकार], a heading. The affixes taught under it, in Books 4 and 5, come after a @deva[प्रातिपदिक].
 
 **@deva[ङी] and @deva[आप्] — Feminine Stem Formation**
 
-Before case endings are added, some stems first receive a feminine suffix:
+Some stems first take a feminine affix:
 
 | Masculine Stem      | + Feminine Suffix      | = Feminine Stem              | Then + Case Ending                          |
 | ------------------- | ---------------------- | ---------------------------- | ------------------------------------------- |
@@ -227,7 +223,7 @@ Before case endings are added, some stems first receive a feminine suffix:
 
 The @deva[आप्] group includes @deva[टाप्], @deva[डाप्], and @deva[चाप्] — three feminine suffixes that all reduce to @deva[आ] after their marker letters are deleted.
 
-**The process for building a noun:**
+**The order is:**
 
 @deva[प्रातिपदिक] → (optionally add @deva[ङी]/@deva[आप्]) → add @deva[सुप्] ending → apply sound changes → @deva[पद]
 
@@ -239,7 +235,7 @@ The @deva[आप्] group includes @deva[टाप्], @deva[डाप्], an
 
 That which ends in @deva[सुप्] (a case ending) or @deva[तिङ्] (a verb ending) is called @deva[पद].
 
-This is one of the most important definitions in the entire grammar. A @deva[पद] is a **complete word** — something that can actually appear in a sentence. Without an ending, a stem or root is just raw material.
+A @deva[पद] is a **word**, a thing that can be used in a sentence. A stem or a root without its ending is not one.
 
 **Two types of @deva[पद]:**
 
@@ -257,7 +253,7 @@ This is one of the most important definitions in the entire grammar. A @deva[प
 | @deva[वन]       | + @deva[ङि] (L.sg)  | @deva[वने]        | "in the forest" |
 | @deva[भू]       | + @deva[तिप्] (3sg) | @deva[भवति]       | "he/she/it is"  |
 
-**Why this matters:** Many rules in the Ashtadhyayi apply only to @deva[पद] — complete words. For instance, certain sandhi rules operate at word boundaries, which means they apply only between @deva[पद]s. If something hasn't received its @deva[सुप्] or @deva[तिङ्] ending yet, those rules don't kick in.
+**Where the term is used:** many rules hold only for a @deva[पद], or only at its end. Some rules of sandhi are of this kind.
 
 ---
 
@@ -267,7 +263,7 @@ This is one of the most important definitions in the entire grammar. A @deva[प
 
 The @deva[सुप्] endings are called @deva[विभक्ति].
 
-The term @deva[विभक्ति] literally means "division, distinction" — the case endings **distinguish** the roles nouns play in a sentence. Is @deva[राम] the doer or the object? The @deva[विभक्ति] tells you:
+@deva[विभक्ति] means "division". The endings divide the parts that nouns play in a sentence:
 
 | @deva[विभक्ति]      | Technical name | What it distinguishes    |
 | ------------------- | -------------- | ------------------------ |
@@ -279,15 +275,15 @@ The term @deva[विभक्ति] literally means "division, distinction" �
 | 6th @deva[षष्ठी]    | Genitive       | Possession or relation   |
 | 7th @deva[सप्तमी]   | Locative       | The location or domain   |
 
-**Why a technical name?** Many later rules say "when @deva[विभक्ति] is present" or "apply this after @deva[विभक्ति]." Having the term @deva[विभक्ति] lets Panini refer to all 21 @deva[सुप्] endings as a group in a single word.
+**Why there is a term:** other rules need to speak of all these endings at once.
 
-Note: @deva[तिङ्] endings for verbs are also called @deva[विभक्ति] by @ref[1.4.104]. So @deva[विभक्ति] covers both noun endings and verb endings — but in the context of nouns, it always means the @deva[सुप्] endings.
+The verb endings, @deva[तिङ्], are also called @deva[विभक्ति] by @ref[1.4.104]. Of a noun the word always means @deva[सुप्].
 
 ---
 
 ## concept - Stem Classification by Final Sound
 
-The sound a stem ends in determines which sound changes occur when case endings are attached. This is why Sanskrit grammars organize declension patterns by the stem's final sound.
+The changes that a stem undergoes before an ending depend on its last sound. Grammars therefore arrange the declensions by that sound.
 
 **Vowel-ending stems:**
 
@@ -315,13 +311,13 @@ The sound a stem ends in determines which sound changes occur when case endings 
 
 When @deva[सुप्] endings are added, different sound changes apply depending on the stem's final sound. For example, @deva[देव] (ending in @deva[अ]) + @deva[भिस्] becomes @deva[देवैः] (the @deva[भिस्] is replaced by @deva[ऐस्] after @deva[अ]). But @deva[अग्नि] (ending in @deva[इ]) + @deva[भिस्] becomes @deva[अग्निभिः] (no replacement).
 
-Each stem class has its own declension path in this app. Master the @deva[अ]-stems first — they're by far the most common.
+Each class of stem has its own path. Those in @deva[अ] are the commonest, and come first.
 
 ---
 
 ## concept - What's Next?
 
-You now understand the foundation of the Sanskrit noun system:
+In this path we have seen:
 
 | Concept           | What you learned                                                     |
 | ----------------- | -------------------------------------------------------------------- |
@@ -332,6 +328,4 @@ You now understand the foundation of the Sanskrit noun system:
 | @deva[पद]         | A complete word — stem + ending                                      |
 | Stem classes      | Stems classified by final sound determine declension patterns        |
 
-The next step is to see these endings in action. Start with the **A-stem Declension** path — it covers @deva[अ]-ending masculine and neuter stems like @deva[देव] and @deva[वन]. These are the most frequent nouns in Sanskrit, and mastering their paradigm will make every other declension easier to learn.
-
-After @deva[अ]-stems, continue with @deva[आ]-stems (feminine), then @deva[इ]/@deva[उ]-stems, and finally consonant stems.
+The next path is the **A-stem Declension**, with @deva[देव] and @deva[वन]. After it come the feminine stems in @deva[आ], the stems in @deva[इ] and @deva[उ], and the stems in a consonant.

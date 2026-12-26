@@ -6,7 +6,7 @@ titleSanskrit = "अकारान्तपुंनपुंसकम्"
 label = "अकारान्तपुंनपुंसकम्"
 track = "grammar"
 category = "subanta"
-description = "Master @deva[अकारान्त] @term[prātipadika] — @term[puṃliṅga] and @term[napuṃsakaliṅga] stems like @deva[देव], @deva[फल]."
+description = "Learn the @deva[अकारान्त] @term[prātipadika] — @term[puṃliṅga] and @term[napuṃsakaliṅga] stems like @deva[देव], @deva[फल]."
 difficulty = "beginner"
 estimatedTime = "3 hours"
 prerequisites = ["subanta-pratipadika"]
@@ -109,7 +109,6 @@ The derivation:
 
 1. **Start:** @deva[वन] + @deva[सु]
 2. **Apply @ref[7.1.24]:** Since @deva[वन] is neuter and ends in @deva[अ], @deva[अम्] replaces @deva[सु]
-3. **@ref[6.1.102]:** @deva[अ] + @deva[अ] → @deva[आ] (homogeneous merge)
 3. @deva[अ] + @deva[अम्] → @deva[अम्] by @ref[6.1.107]
 
 So the nominative and accusative singular of a neuter stem in @deva[अ] are the same, and end in @deva[म्].
@@ -173,7 +172,7 @@ Without the rule we should have \*@deva[देवेभिः], which is in fact
 - @deva[नरैः] "by the men"
 - @deva[फलैः] "by the fruits" (neuter — same form!)
 - @deva[अश्वैः] "by the horses"
-
+---
 ## 7.3.104 - Genitive/Locative Dual: देवयोः
 
 **Key Terms:** ओस्, अत्

@@ -14,7 +14,7 @@ prerequisites = ["tinganta-lat", "dhatu-ganas"]
 
 ## concept - "Having Done X, He Did Y"
 
-Sanskrit has a compact way to chain actions: the @deva[क्त्वान्त] (absolutive). Where English uses "having done X" or "after doing X," Sanskrit uses a single @term[avyaya] (indeclinable) word:
+Where English says "having done X" or "after doing X", Sanskrit uses one word, the @deva[क्त्वान्त] or absolutive. It is an @deva[अव्यय], and does not change:
 
 - @deva[भुक्त्वा व्रजति] "having eaten, he goes"
 - @deva[स्नात्वा पूजयति] "having bathed, he worships"
@@ -64,8 +64,6 @@ This means absolutives don't decline — they stay the same regardless of the su
 - @deva[सीता भुक्त्वा गच्छति] (fem. sg.)
 - @deva[बालकाः भुक्त्वा गच्छन्ति] (masc. pl.)
 
-The form @deva[भुक्त्वा] never changes. This makes absolutives easy to use.
-
 ---
 
 ## concept - Forming the Absolutive: क्त्वा
@@ -112,7 +110,7 @@ The form without @deva[इट्] shows the root changes directly (nasal → lon
 
 ## concept - With Prefixes: ल्यप् Replaces क्त्वा
 
-When a root has a prefix (@deva[उपसर्ग]), @deva[क्त्वा] is replaced by @deva[ल्यप्] (= @deva[य]):
+When the root has a prefix (@deva[उपसर्ग]), @deva[क्त्वा] is replaced by @deva[ल्यप्] (= @deva[य]):
 
 | Without prefix                 | With prefix                                                     |
 | ------------------------------ | --------------------------------------------------------------- |
@@ -142,22 +140,21 @@ This applies to @deva[ल्यप्] (which has @deva[प्] as @deva[इत�
 
 ## concept - Reading Absolutives in Text
 
-Absolutives are extremely common in narrative Sanskrit. Here's a typical passage:
+Absolutives are common in stories. For example:
 
 > @deva[रामः प्रातरुत्थाय स्नात्वा देवान् पूजयित्वा भोजनं कृत्वा वनं प्रविश्य मृगं दृष्ट्वा धनुषा विव्याध]
 
 "Rāma, having risen in the morning, having bathed, having worshipped the gods, having eaten food, having entered the forest, having seen a deer, struck it with his bow."
 
-Six absolutives chain before the main verb @deva[विव्याध]. Each one narrates a prior action by the same agent (@deva[राम]). This compressed style is characteristic of Sanskrit prose.
+Six absolutives stand before the main verb @deva[विव्याध]. Each tells an earlier act of the same agent, @deva[राम].
 
 ---
 
 ## concept - What's Next
 
-The absolutive is one of three essential @deva[कृत्] forms for reading Sanskrit prose:
+Sanskrit prose uses three such forms constantly:
 
 1. **@deva[क्त]** (past participle) — @deva[कृतम्] "done" ✓
 2. **@deva[क्त्वा]** (absolutive) — @deva[कृत्वा] "having done" ✓
 3. **@deva[तुमुन्]** (infinitive) — @deva[कर्तुम्] "to do" — next path
 
-Together, these three cover the vast majority of non-finite verb forms in Sanskrit.

@@ -14,7 +14,7 @@ prerequisites = ["subanta-pratipadika"]
 
 ## concept - @deva[इकारान्त] and @deva[उकारान्त] Stems
 
-Stems ending in @deva[इ] / @deva[ई] and @deva[उ] / @deva[ऊ] form one of the most important declension classes. The key feature is vowel gradation: the stem-final @term[svara] undergoes @term[guṇa] (→ @deva[ए] / @deva[ओ]) or @term[vṛddhi] (→ @deva[ऐ] / @deva[औ]) in certain cases, and @term[yaṇ] substitution (@deva[इ] → @deva[य्], @deva[उ] → @deva[व्]) before @term[ac]-initial endings.
+In these stems the final vowel changes before many endings. It may become @deva[गुण] (@deva[ए], @deva[ओ]), and before a vowel it may become a semivowel (@deva[य्], @deva[व्]).
 
 **@deva[अग्नि] (fire, m.) — full paradigm:**
 
@@ -42,7 +42,7 @@ Stems ending in @deva[इ] / @deva[ई] and @deva[उ] / @deva[ऊ] form one of 
 | Loc.  | @deva[गुरौ]   | @deva[गुर्वोः]    | @deva[गुरुषु]   |
 | Voc.  | @deva[गुरो]   | @deva[गुरू]       | @deva[गुरवः]    |
 
-Notice the parallel patterns: @deva[अग्नये] / @deva[गुरवे] (Dat.), @deva[अग्नेः] / @deva[गुरोः] (Abl./Gen.), @deva[अग्नौ] / @deva[गुरौ] (Loc.).
+The two run side by side: @deva[अग्नये] and @deva[गुरवे] (dative), @deva[अग्नेः] and @deva[गुरोः] (ablative and genitive), @deva[अग्नौ] and @deva[गुरौ] (locative).
 
 ---
 
@@ -70,7 +70,7 @@ The @deva[ए] / @deva[ओ] then undergoes @deva[अयादेश] before vowe
 
 **Key Terms:** @deva[ऋ], @deva[गुण], @deva[सर्वनामस्थान]
 
-@deva[गुण] substitutes for final @deva[ऋ] of a stem in Locative singular and in strong cases. Though primarily for @deva[ऋ]-stems, this rule shows the pattern of vowel gradation that parallels @deva[इ] / @deva[उ] stems:
+In stems in @deva[ऋ] too, @deva[गुण] is substituted before the locative singular and in the strong cases:
 
 - @deva[पितृ] → @deva[पितरि] (Loc.), @deva[पितरौ] (Nom. Du.)
 - @deva[मातृ] → @deva[मातरि] (Loc.), @deva[मातरः] (Nom. Pl.)
@@ -90,7 +90,7 @@ This is specific to **neuter** @deva[इ]- and @deva[उ]-stems:
 - @deva[मधु] (honey, n.) + @deva[इ] (Loc.) → @deva[मधुनि] "in honey"
 - @deva[मधु] + @deva[आ] (Inst.) → @deva[मधुना] "by honey"
 
-Masculine @deva[इ]- and @deva[उ]-stems do **not** take @deva[नुम्] in these cases: @deva[अग्निना] (not \*@deva[अग्निणा]).
+A masculine stem of this kind has @deva[ना] in the instrumental singular by another rule, @ref[7.3.120]: @deva[अग्निना].
 
 ---
 
@@ -98,7 +98,7 @@ Masculine @deva[इ]- and @deva[उ]-stems do **not** take @deva[नुम्] i
 
 **Key Terms:** @deva[इक्], @deva[यण्], @deva[अच्]
 
-The semi-vowels @deva[य्], @deva[व्], @deva[र्], @deva[ल्] substitute for @deva[इ], @deva[उ], @deva[ऋ], @deva[ऌ] when followed by a dissimilar vowel. This is the fundamental sandhi rule for @deva[इ]/@deva[उ]-stems:
+Before a vowel of another kind, @deva[इ], @deva[उ], @deva[ऋ] and @deva[ऌ] become @deva[य्], @deva[व्], @deva[र्] and @deva[ल्]:
 
 | Stem vowel           | Before vowel                               | Example         |
 | -------------------- | ------------------------------------------ | --------------- |
@@ -120,8 +120,6 @@ The substitute @deva[अन्] (@deva[अनङ्]) replaces the finals of fou
 | @deva[अस्थि] | @deva[अस्थि] | @deva[अस्थ्ना] | @deva[अस्थ्नि] / @deva[अस्थनि] |
 | @deva[दधि]   | @deva[दधि]   | @deva[दध्ना]   | @deva[दध्नि] / @deva[दधनि]     |
 | @deva[अक्षि] | @deva[अक्षि] | @deva[अक्ष्णा] | @deva[अक्ष्णि] / @deva[अक्षणि] |
-
-These are irregular and must be learned as exceptions.
 
 ---
 
@@ -164,4 +162,4 @@ Stems with indicatory @deva[उ], @deva[ऋ], @deva[ऌ] and @deva[अञ्च�
 | @deva[मधु]   | n.     | honey         | substance             |
 | @deva[दधि]   | n.     | curd          | substance (irregular) |
 
-Note: @deva[पति] is irregular — it follows @deva[अ]-stem declension in most forms when meaning "husband" but @deva[इ]-stem when in compounds (@deva[सेनापतिः]).
+Note: @deva[पति] alone, "lord, husband", is irregular: @deva[पत्या], @deva[पत्ये], @deva[पत्युः], @deva[पत्यौ]. At the end of a compound it is declined like @deva[अग्नि]: @deva[सेनापतिना].

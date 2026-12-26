@@ -12,9 +12,9 @@ estimatedTime = "2-3 hours"
 prerequisites = ["tinganta-lat"]
 +++
 
-## concept - @deva[लङ्] — The Narrative Past
+## concept - लङ् — The Imperfect
 
-@deva[लङ्] is the most common @term[bhūta] (past) @deva[लकार] in Sanskrit narrative. While @deva[लट्] describes what's happening now, @deva[लङ्] describes what happened — specifically, past actions **not of the current day** (@term[anadyatana]):
+@deva[लङ्] is a past tense, and is common in stories. It is used of what was done **before today** (anadyatana):
 
 - @deva[अभवत्] "he was, he became"
 - @deva[अपचत्] "he cooked"
@@ -46,7 +46,7 @@ Compare with @deva[लट्]:
 | 1sg | @deva[भवामि] | @deva[अभवम्] | adds @deva[अ], @deva[मि] → @deva[अम्] |
 | 3pl | @deva[भवन्ति] | @deva[अभवन्] | adds @deva[अ], @deva[झि] → @deva[जुस्] → @deva[अन्] |
 
-The pattern: add @deva[अ] at the front, and endings lose their final vowel.
+Two things mark it. @deva[अ] stands before the root, and most of the endings are shorter than those of the present.
 
 ---
 
@@ -58,7 +58,7 @@ The pattern: add @deva[अ] at the front, and endings lose their final vowel.
 
 @sutra[3.2.111]
 
-@deva[अनद्यतन] means "not of today" — the action happened before the current day. For actions earlier today, Sanskrit uses @deva[लुङ्] (aorist) in strict Pāṇinian usage, though in later Sanskrit @deva[लङ्] covers all past tenses.
+@deva[अनद्यतन] means "not of today". For what was done today the strict usage has @deva[लुङ्] (the aorist). Later writers often use @deva[लङ्] of any past time.
 
 @prakriya[bhU + laN + tip]{collapsed}
 
@@ -72,7 +72,7 @@ The pattern: add @deva[अ] at the front, and endings lose their final vowel.
 
 @sutra[6.4.71]
 
-This is the defining feature of the imperfect — the prefixed @deva[अ], traditionally called the "augment":
+The @deva[अ] placed before the root is called the "augment":
 
 - @deva[भवति] → @deva[**अ**भवत्]
 - @deva[पचति] → @deva[**अ**पचत्]
@@ -116,7 +116,7 @@ When the root starts with a vowel, the augment is @deva[आ] and @deva[वृद
 | @deva[मि]         | —                   | replaced by @deva[अम्] |
 | @deva[अन्ति]      | @deva[अन्]          | @deva[इ] dropped       |
 
-This explains why imperfect forms end in consonants: @deva[अभवत्], @deva[अभवन्], @deva[अभवः].
+So several forms of the imperfect end in a consonant: @deva[अभवत्], @deva[अभवन्], @deva[अभवः].
 
 ---
 
@@ -171,22 +171,22 @@ In @deva[लट्], 3rd plural is @deva[भवन्ति] (ending @deva[झ�
 
 ## concept - Reading Imperfect in Context
 
-The imperfect is the default narrative tense. Epic and story literature uses it constantly:
+The epics and the story books use it constantly:
 
 > @deva[अथ रामः वनम् अगच्छत्। तत्र सीतां अपश्यत्। स ताम् अभाषत।]
 
 "Then Rāma went to the forest. There he saw Sītā. He spoke to her."
 
-Every main verb is @deva[लङ्]: @deva[अगच्छत्], @deva[अपश्यत्], @deva[अभाषत]. The @deva[अ] prefix is a reliable visual marker — whenever you see a verb beginning with @deva[अ] that isn't a root starting with @deva[अ], it's likely imperfect (or aorist/conditional).
+Every main verb is @deva[लङ्]: @deva[अगच्छत्], @deva[अपश्यत्], @deva[अभाषत]. A verb that begins with @deva[अ] is probably an imperfect, an aorist or a conditional, unless its root begins with @deva[अ].
 
 ---
 
 ## concept - What's Next
 
-You now know three of the four @deva[सार्वधातुक] tenses:
+Three of the four @deva[सार्वधातुक] forms have now been treated:
 
 - @deva[लट्] (present) — @deva[भवति]
 - @deva[लोट्] (imperative) — @deva[भवतु]
 - @deva[लङ्] (imperfect) — @deva[अभवत्]
 
-The fourth is the **optative** (@deva[विधिलिङ्]) — @deva[भवेत्] "he should be" — which uses a different ending mechanism altogether.
+The fourth is the **optative** (@deva[विधिलिङ्]), as in @deva[भवेत्] "he should be".

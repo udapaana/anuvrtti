@@ -14,7 +14,7 @@ prerequisites = ["tinganta-lat", "dhatu-ganas"]
 
 ## concept - @term[sat] — Present Participles
 
-@term[sat] (@deva[शतृ] and @deva[शानच्]) forms are verbal adjectives describing ongoing action. They combine a verb's meaning with adjective-like declension, enabling complex sentences that would otherwise require relative clauses.
+The participles in @deva[शतृ] and @deva[शानच्] are together called @deva[सत्]. They describe someone as doing something, and agree with the noun as adjectives do.
 
 **Two types based on @term[pada]:**
 
@@ -118,19 +118,11 @@ They replace not only Present tense but sometimes **Future** too:
 
 The root-vowel of @deva[गम्], @deva[हन्], @deva[जन्], @deva[खन्], and @deva[घस्] is elided before an affix with indicatory @deva[क्] or @deva[ङ्] (but not before Aorist @deva[अङ्]).
 
-This explains why:
+@deva[शतृ] has no @deva[प्], and so is @deva[ङित्] by @ref[1.2.4]:
 
-- @deva[गम्] → @deva[गच्छत्] (not \*@deva[गमत्]) — the present stem @deva[गच्छ] is used, not the bare root
-- @deva[हन्] → @deva[घ्नत्] (in certain forms, the @deva[अ] drops)
-- @deva[जन्] → @deva[जायमानः] (middle participle uses the special present stem)
+- @deva[हन्] + @deva[शतृ] → @deva[घ्नत्] "killing". The @deva[अ] is dropped, and the @deva[ह्] then becomes @deva[घ्] by @ref[7.3.54]
 
----
-
-## @ref[6.1.67] - वेरपृक्तस्य
-
-**Key Terms:** @deva[वि], @deva[लोप]
-
-There is elision of the affix @deva[वि] when reduced to a single letter. This affects certain @deva[क्विप्] / @deva[क्विन्] derivatives but not the standard @deva[शतृ] / @deva[शानच्] forms.
+@deva[गम्] keeps its vowel in @deva[गच्छत्], for @deva[शप्] stands between the root and @deva[शतृ]. In @deva[जायमानः], from @deva[जन्], the root is replaced by @deva[जा], by @ref[7.3.79].
 
 ---
 
@@ -138,11 +130,11 @@ There is elision of the affix @deva[वि] when reduced to a single letter. Thi
 
 **Key Terms:** @deva[गुण], @deva[शतृ]
 
-@deva[गुण] substitutes for the final @deva[इक्] vowel of a stem before @deva[सार्वधातुक] and @deva[आर्धधातुक] affixes. Both @deva[शतृ] and @deva[शानच्] are @deva[सार्वधातुक], so @deva[गुण] applies:
+@deva[गुण] replaces a final @deva[इक्] vowel of a stem before @deva[सार्वधातुक] and @deva[आर्धधातुक] affixes. @deva[शतृ] and @deva[शानच्] are @deva[सार्वधातुक], and so @deva[शप्] stands between the root and the affix, and the @deva[गुण] is before @deva[शप्]:
 
 - @deva[भू] + @deva[शतृ] → @deva[भो] → @deva[भवत्] (by @deva[गुण] and @deva[अयादेश])
 - @deva[नी] + @deva[शतृ] → @deva[ने] → @deva[नयत्] (by @deva[गुण] and @deva[अयादेश])
-- @deva[कृ] + @deva[शतृ] → @deva[कुर्वत्] (8th class, special stem)
+- @deva[कृ] + @deva[उ] + @deva[शतृ] → @deva[कुर्वत्] (Class 8)
 
 ---
 
@@ -176,7 +168,7 @@ Weak cases: @deva[-अत्]
 
 ## concept - Participles in Sanskrit Prose
 
-Participles are the backbone of Sanskrit prose style, used far more frequently than relative clauses:
+Prose uses participles where English would often have a clause with "who" or "while":
 
 **1. Adjectival use:**
 

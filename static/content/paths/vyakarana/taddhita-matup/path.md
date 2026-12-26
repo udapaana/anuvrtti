@@ -14,7 +14,7 @@ prerequisites = ["introduction"]
 
 ## concept - Possessive Derivation with @deva[मतुप्]
 
-The suffix @deva[मतुप्] is one of the most productive in Sanskrit. It creates adjectives meaning "possessing X" or "endowed with X" from noun stems. The resulting words decline like consonant stems in @deva[-मत्] / @deva[-वत्].
+@deva[मतुप्] is added to a noun, and makes an adjective that means "having" what the noun names. The adjective is declined as a consonant stem in -@deva[मत्] or -@deva[वत्].
 
 **Core pattern:** noun + @deva[मतुप्] → adjective "having that noun"
 
@@ -36,8 +36,6 @@ The @deva[म्] of @deva[मतुप्] alternates with @deva[व्] under 
 **Key Terms:** @deva[मतुप्], @deva[अस्ति], @deva[अस्मिन्]
 
 The affix @deva[मतुप्] comes in the sense of "whose it is" or "in whom it is" after a word in the Nominative case.
-
-This rule defines the core semantic: @deva[मतुप्] encodes possession or inherent presence.
 
 **Two senses:**
 
@@ -77,11 +75,7 @@ This is why most common forms use @deva[-वत्] rather than @deva[-मत्
 
 ---
 
-## @ref[6.4.138] - अचः
-
-**Key Terms:** @deva[अच्], @deva[मतुप्]
-
-Before @deva[मतुप्], stems ending in vowels follow specific sandhi rules. The final vowel of the base undergoes adjustments before the suffix.
+## concept - The Feminine and the Neuter
 
 **Feminine formation:** The @deva[-मत्] / @deva[-वत्] stems form feminines with @deva[ङीप्] (= @deva[ई]):
 
@@ -100,9 +94,9 @@ The neuter nominative singular ends in @deva[-मत्] / @deva[-वत्] dir
 
 **Key Terms:** @deva[मतुप्], @deva[सर्वनामस्थान], @deva[नुम्]
 
-In @deva[सर्वनामस्थान] (strong) cases — Nominative, Vocative, and Accusative singular — stems ending in @deva[मतुप्] take the @deva[नुम्] augment.
+In the strong cases (@deva[सर्वनामस्थान]), which are the nominative and accusative singular and dual, the vocative, and the nominative plural, a stem in @deva[मतुप्] takes @deva[नुम्].
 
-This is what produces the characteristic @deva[-मान्] / @deva[-वान्] ending:
+In the nominative singular the vowel is also lengthened, by @ref[6.4.14]:
 
 - @deva[बलवत्] + @deva[नुम्] + @deva[सु] → @deva[बलवान्] (Nom. Sg.)
 - @deva[धीमत्] + @deva[नुम्] + @deva[सु] → @deva[धीमान्]
@@ -117,44 +111,27 @@ This is what produces the characteristic @deva[-मान्] / @deva[-वान
 | Nom. Pl. (strong) | @deva[बलवन्तः]           | @deva[धीमन्तः]           |
 | Inst. Pl. (weak)  | @deva[बलवद्भिः]          | @deva[धीमद्भिः]          |
 
-The paradigm follows the consonant-stem declension pattern, with @deva[नुम्] in strong cases and direct @deva[-त्] in weak cases.
+In the other cases there is no @deva[नुम्], and the stem ends in @deva[त्].
 
 ---
 
-## @ref[7.3.84] - सार्वधातुकार्धधातुकयोः
+## 8.2.10 - झयः
 
-**Key Terms:** @deva[गुण], @deva[मतुप्]
+**Key Terms:** झय्, मतुप्
 
-@deva[गुण] substitutes for @deva[इक्] vowels before suffixes marked @deva[सार्वधातुक] or @deva[आर्धधातुक]. Though @deva[मतुप्] itself is not directly affected by this rule, it interacts with stems that have undergone @deva[गुण] in their base form.
+After a stop too the @deva[म्] of @deva[मतुप्] becomes @deva[व्]:
 
-Note that @deva[धी] + @deva[मतुप्] = @deva[धीमत्] (no @deva[गुण] here because @deva[मतुप्] is not @deva[सार्वधातुक] or @deva[आर्धधातुक]). The @deva[ई] stays long.
+- @deva[विद्युत्] + @deva[मतुप्] → @deva[विद्युत्वत्] "having lightning"
 
----
-
-## @ref[6.1.68] - हलः
-
-**Key Terms:** @deva[हल्], @deva[मतुप्]
-
-After consonant-final stems, @deva[मतुप्] is added directly without sandhi complications.
-
-Examples with consonant-final stems:
-
-- @deva[विद्युत्] + @deva[मतुप्] → @deva[विद्युत्वत्] (having lightning)
-- @deva[पयस्] + @deva[मतुप्] → @deva[पयस्वत्] (having water/milk)
+@deva[पयस्] "milk, water" ends in @deva[स्] and not in a stop, but it has @deva[अ] before its last consonant, and so @ref[8.2.9] gives it @deva[व्]: @deva[पयस्वत्].
 
 ---
-
-## @ref[8.2.10] - वान्तो य्यि प्रत्यये
-
-**Key Terms:** @deva[वत्], @deva[पद]
-
-At word boundaries, the @deva[व्] in @deva[वत्] forms may undergo changes before certain following suffixes. This is relevant for compound formation and sentence sandhi.
 
 ---
 
 ## concept - Common @deva[मतुप्] Words in Literature
 
-Many of the most familiar Sanskrit words are @deva[मतुप्]-derivatives:
+Many familiar words are formed with @deva[मतुप्]:
 
 | Word            | Base                 | Meaning                 | Famous usage              |
 | --------------- | -------------------- | ----------------------- | ------------------------- |
@@ -170,5 +147,5 @@ Many of the most familiar Sanskrit words are @deva[मतुप्]-derivatives:
 
 1. @deva[पुत्रवान्] → @deva[पुत्र] (son) → "having a son"
 2. @deva[विद्यावान्] → @deva[विद्या] (knowledge) → "learned"
-3. @deva[तेजस्वी] → @deva[तेजस्] (brilliance) → "brilliant"
-4. @deva[मेधावी] → @deva[मेधा] (intellect) → "intelligent"
+3. @deva[आयुष्मान्] → @deva[आयुस्] (life) → "long-lived"
+4. @deva[मतिमान्] → @deva[मति] (thought) → "intelligent"

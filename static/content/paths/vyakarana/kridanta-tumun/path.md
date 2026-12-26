@@ -14,7 +14,7 @@ prerequisites = ["tinganta-lat", "dhatu-ganas"]
 
 ## concept - @deva[तुमन्त] — The Infinitive
 
-The @deva[तुमन्त] (infinitive) is a verbal noun ending in @deva[-तुम्] that expresses purpose ("in order to do X") or serves as a complement to verbs like "to be able," "to wish," "to begin." It is @term[avyaya] (indeclinable) and always takes the @term[karman] sense.
+The form in -@deva[तुम्] is the infinitive. It expresses a purpose, "in order to do X", or goes with verbs such as "be able", "wish" and "begin". It is an @deva[अव्यय], and does not change.
 
 **Core pattern:** root + (@deva[इ]) + @deva[तुम्]
 
@@ -40,8 +40,6 @@ Whether the linking vowel @deva[इ] (@deva[इट्]) appears depends on the r
 **Key Terms:** @deva[तुमुन्], @deva[क्रिया], @deva[क्रियार्था]
 
 The affixes @deva[तुमुन्] and @deva[ण्वुल्] are placed after a verbal root when the word in construction is another verb denoting an action performed **for the sake of** that future action.
-
-This establishes the primary use: **purpose clauses**.
 
 **Examples:**
 
@@ -72,7 +70,7 @@ The affix @deva[तुमुन्] is added to a verb when another verb with th
 | @deva[सह्]     | bear     | @deva[श्रोतुं सहते] "endures to hear"        |
 | @deva[अर्ह्]   | deserve  | @deva[ज्ञातुम् अर्हसि] "you deserve to know" |
 
-The @deva[अर्ह्] usage is extremely common in texts: @deva[क्षन्तुम् अर्हसि] "you should forgive" (lit. "you deserve to forgive").
+With @deva[अर्ह्] it often makes a polite request: @deva[क्षन्तुम् अर्हसि] "please forgive", literally "you ought to forgive".
 
 ---
 
@@ -113,7 +111,7 @@ The augment @deva[इट्] is **not** added before an affix joined to a root t
 | @deva[अनिट्] | @deva[वच्]  | @deva[वक्तुम्]   | No              |
 | @deva[अनिट्] | @deva[दृश्] | @deva[द्रष्टुम्] | No              |
 
-The @deva[सेट्] / @deva[अनिट्] distinction is one of the most important features of the Pāṇinian system for deriving correct forms.
+Whether a root is @deva[सेट्] or @deva[अनिट्] must be learnt with the root.
 
 ---
 
@@ -169,7 +167,7 @@ This creates **optional forms** — both with and without @deva[इट्] are c
 
 ## concept - Infinitives in Sentences
 
-The infinitive appears in several syntactic patterns:
+The infinitive is used in these ways:
 
 **1. Purpose ("in order to"):**
 

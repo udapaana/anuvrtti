@@ -6,7 +6,7 @@ titleSanskrit = "समासप्रकरणम्"
 label = "समासः"
 track = "grammar"
 category = "samasa"
-description = "Learn the four main @term[samāsa] types. How @term[pada] combine to form new semantic units."
+description = "The four chief kinds of @term[samāsa], and how a compound is formed."
 difficulty = "intermediate"
 estimatedTime = "3-4 hours"
 prerequisites = ["karaka-intro"]
@@ -14,7 +14,7 @@ prerequisites = ["karaka-intro"]
 
 ## concept - Sanskrit Compounds (@deva[समास])
 
-Compounding is one of the most distinctive features of Sanskrit. Two or more words combine into a single unit with case endings dropped internally. Sanskrit compounds can be extremely long — an entire sentence can become a single word.
+In a compound two or more words become one, and only the last keeps its case ending. Some are very long.
 
 **The four major compound types:**
 
@@ -25,7 +25,7 @@ Compounding is one of the most distinctive features of Sanskrit. Two or more wor
 | @deva[द्वन्द्व]  | Copulative    | both          | "X and Y"          | @deva[रामलक्ष्मणौ] "Rāma and Lakṣmaṇa"     |
 | @deva[अव्ययीभाव] | Adverbial     | first member  | "in relation to X" | @deva[उपकृष्णम्] "near Kṛṣṇa"              |
 
-Additional sub-types: @deva[कर्मधारय] (appositional tatpuruṣa: @deva[नीलोत्पलम्] "blue lotus"), @deva[दिगु] (numeral: @deva[पञ्चगवम्] "five cows"), @deva[नञ्तत्पुरुष] (negative: @deva[अब्राह्मणः] "non-Brahmin").
+Additional sub-types: @deva[कर्मधारय] (appositional tatpuruṣa: @deva[नीलोत्पलम्] "blue lotus"), @deva[द्विगु] (numeral: @deva[पञ्चगवम्] "five cows"), @deva[नञ्तत्पुरुष] (negative: @deva[अब्राह्मणः] "non-Brahmin").
 
 ---
 
@@ -51,7 +51,7 @@ The case relation is understood but not overtly expressed in the compound.
 
 **Key Terms:** @deva[तत्पुरुष]
 
-This @deva[अधिकार] establishes @deva[तत्पुरुष] as the name for determinative compounds from here through @ref[2.2.23]. In @deva[तत्पुरुष], the **second** member is primary (the "head") and the first member qualifies it.
+From this heading as far as 2.2.23 the compounds are called @deva[तत्पुरुष]. In a @deva[तत्पुरुष] the **second** member is the chief one, and the first qualifies it.
 
 **Sub-types by case relation:**
 
@@ -89,7 +89,7 @@ Before a vowel, @deva[नञ्] → @deva[अन्]: @deva[अनर्थः]
 
 **Key Terms:** @deva[अनेक], @deva[अन्यपदार्थ], @deva[बहुव्रीहि]
 
-Two or more words compound to denote something **other than** what either member individually means — this is @deva[बहुव्रीहि] (possessive/exocentric compound). The compound describes an external entity that "has" the quality expressed.
+Two or more words may form a compound that describes something **other than** what its members name. This is @deva[बहुव्रीहि].
 
 **Examples:**
 
@@ -102,7 +102,7 @@ Two or more words compound to denote something **other than** what either member
 | @deva[पीताम्बरः]   | @deva[पीत] + @deva[अम्बर]   | yellow-garment | one wearing yellow (= Viṣṇu)  |
 | @deva[प्राप्तोदकः] | @deva[प्राप्त] + @deva[उदक] | arrived-water  | (village) to which water came |
 
-The key test: if the compound refers to something **outside** its members, it is @deva[बहुव्रीहि].
+The test is this. If the compound describes something **outside** its members, it is @deva[बहुव्रीहि].
 
 ---
 
@@ -136,7 +136,7 @@ When words stand in a relation expressible by "and" (@deva[च]), they form a @d
 
 **Key Terms:** @deva[अव्ययीभाव]
 
-An @deva[अव्यय] (indeclinable) forms a compound in which the **first** member is head — unique among Sanskrit compounds. The result is always neuter singular and functions as an adverb.
+An @deva[अव्यय] with a noun forms a compound in which the **first** member is the chief one. The result is an adverb, and has the form of a neuter singular.
 
 | Compound          | Analysis                  | Meaning              |
 | ----------------- | ------------------------- | -------------------- |
@@ -165,11 +165,11 @@ An adjective optionally compounds with its substantive — this is @deva[कर�
 
 ## @ref[2.1.61] - सन्महत्परमोत्तमोत्कृष्टाः पूज्यमानैः
 
-**Key Terms:** @deva[सत्], @deva[महत्], @deva[दिगु]
+**Key Terms:** @deva[सत्], @deva[महत्], @deva[द्विगु]
 
-Words like @deva[सत्], @deva[महत्], @deva[परम] compound with honorific nouns. Related: @deva[दिगु] — compounds with a numeral as first member:
+Words like @deva[सत्], @deva[महत्], @deva[परम] compound with honorific nouns. Related: @deva[द्विगु] — compounds with a numeral as first member:
 
-| @deva[दिगु] compound | Meaning            |
+| @deva[द्विगु] compound | Meaning            |
 | -------------------- | ------------------ |
 | @deva[पञ्चगवम्]      | group of five cows |
 | @deva[त्रिलोकी]      | the three worlds   |
@@ -182,7 +182,7 @@ Words like @deva[सत्], @deva[महत्], @deva[परम] compound with
 
 **Key Terms:** @deva[सुप्], @deva[धातु], @deva[लुक्]
 
-There is @deva[लुक्] (deletion) of the case-affix when a word enters a compound. This is the mechanical rule that drops the case endings:
+The case endings inside a compound are dropped:
 
 - @deva[राज्ञः] (Gen.) + @deva[पुरुषः] → @deva[राज] + @deva[पुरुष] → @deva[राजपुरुषः]
 - @deva[नीलम्] (Nom.) + @deva[उत्पलम्] → @deva[नील] + @deva[उत्पल] → @deva[नीलोत्पलम्]
@@ -195,13 +195,13 @@ Only the last member retains its case ending (reflecting the compound's role in 
 
 **Key Terms:** @deva[बहुव्रीहि], @deva[पूर्वपद]
 
-In @deva[बहुव्रीहि], the first member retains its original form (accent, etc.). This preservation rule ensures the first member doesn't undergo unwanted modifications.
+In a @deva[बहुव्रीहि] the first member keeps its own accent. The Veda marks this, and it helps the reader to tell a @deva[बहुव्रीहि] from a @deva[तत्पुरुष].
 
 ---
 
 ## concept - Identifying Compound Types
 
-When reading, use this decision tree:
+In reading, ask these questions in order:
 
 1. Does the compound mean "X **and** Y"? → @deva[द्वन्द्व]
 2. Is the first member an indeclinable? → @deva[अव्ययीभाव]

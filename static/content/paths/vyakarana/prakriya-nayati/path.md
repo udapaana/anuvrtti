@@ -148,9 +148,9 @@ Other roots of Class 1 follow the same course:
 |------|------|-----------|--------|
 | @deva[नी] "lead" | @deva[ने] | @deva[नय] | @deva[नयति] |
 | @deva[जि] "conquer" | @deva[जे] | @deva[जय] | @deva[जयति] |
-| @deva[श्रु] "hear" | @deva[श्रो] | @deva[श्रव] | @deva[श्रवति]* |
+| @deva[द्रु] "run" | @deva[द्रो] | @deva[द्रव] | @deva[द्रवति] |
 | @deva[भू] "be" | @deva[भो] | @deva[भव] | @deva[भवति] |
-| @deva[स्तु] "praise" | @deva[स्तो] | @deva[स्तव] | @deva[स्तवति]* |
+| @deva[स्रु] "flow" | @deva[स्रो] | @deva[स्रव] | @deva[स्रवति] |
 
 In each, @ref[7.3.84] gives a diphthong, and @ref[6.1.78] changes it before the @deva[अ] of @deva[शप्].
 

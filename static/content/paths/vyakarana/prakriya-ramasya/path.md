@@ -22,7 +22,7 @@ The whole derivation:
 
 @prakriya[rAma + Nas + pum]
 
-The rules one by one:
+The steps below give the rules one by one.
 
 ---
 

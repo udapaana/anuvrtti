@@ -6,7 +6,7 @@ titleSanskrit = "लिट्लकारः"
 label = "लिट्"
 track = "grammar"
 category = "tinganta"
-description = "Derive @deva[लिट्] (@term[parokṣa]) forms with @term[abhyāsa] (reduplication). Unique doubling rules and special endings."
+description = "Derive @deva[लिट्] (@term[parokṣa]) forms, with their reduplication and their own endings."
 difficulty = "intermediate"
 estimatedTime = "3-4 hours"
 prerequisites = ["tinganta-lrt"]
@@ -14,7 +14,7 @@ prerequisites = ["tinganta-lrt"]
 
 ## concept - @deva[लिट्] — The Perfect
 
-@deva[लिट्] expresses @term[parokṣa] (unwitnessed) past action. Its most distinctive feature is @term[abhyāsa] (reduplication) — the @term[dhātu] is doubled according to specific rules, producing forms like @deva[चकार] (from @deva[कृ]) and @deva[जगाम] (from @deva[गम्]).
+@deva[लिट्] is used of a past action that the speaker did not see (parokṣa). The root is reduplicated: @deva[चकार] from @deva[कृ], @deva[जगाम] from @deva[गम्].
 
 **Paradigm of @deva[कृ] (do) — @deva[लिट्] @deva[परस्मैपद]:**
 
@@ -60,7 +60,7 @@ In Classical Sanskrit, this distinction is often relaxed, and @deva[लिट्
 
 **Key Terms:** @deva[लिट्], @deva[धातु], @deva[अभ्यास]
 
-When @deva[लिट्] endings follow, there is reduplication of the root (provided it is not already reduplicated). This is the trigger rule for perfect reduplication:
+Before @deva[लिट्] a root is reduplicated, if it has not been already:
 
 - @deva[कृ] → @deva[कृ-कृ] → (after simplification) @deva[चकृ]
 - @deva[भू] → @deva[भू-भू] → @deva[बभू]
@@ -99,8 +99,6 @@ The vowel of the reduplicate is shortened:
 - @deva[ची-ची] → @deva[चि-ची] → @deva[चिचे]
 - @deva[नी-नी] → @deva[नि-नी] → @deva[निने]
 
-This ensures the reduplicating syllable is always light.
-
 ---
 
 ## @ref[7.4.60] - हलादिः शेषः
@@ -113,7 +111,7 @@ Of the consonants of the reduplicate, only the **first** is retained; the rest a
 - @deva[त्यज्] → @deva[त्य-त्यज्] → @deva[त-त्यज्] → @deva[तत्याज]
 - @deva[स्था] → @deva[स्थ-स्था] → @deva[त-स्था] → @deva[तस्थौ]
 
-Consonant clusters in the reduplicate simplify to just the initial consonant.
+Of a cluster only the first consonant is left.
 
 ---
 
@@ -130,8 +128,6 @@ In the reduplicate, gutturals (@deva[क्], @deva[ख्], @deva[ग्], @dev
 | @deva[घ] → @deva[ज] | @deva[घ्रा] → @deva[जघ्रा] | @deva[जघ्रौ]    |
 | @deva[ह] → @deva[ज] | @deva[हन्] → @deva[जहन्]   | @deva[जघान]     |
 | @deva[ह] → @deva[ज] | @deva[हृ] → @deva[जहृ]     | @deva[जहार]     |
-
-This is one of the most recognizable features of the perfect tense.
 
 ---
 
@@ -222,4 +218,4 @@ The @deva[ए]-substitution and reduplicate-deletion do NOT apply to @deva[श�
 | @deva[पा]   | @deva[पपौ]      | he drank  | @deva[प] → @deva[प]   |
 | @deva[वद्]  | @deva[उवाद]     | he spoke  | vowel-initial         |
 
-The perfect is extremely common in epic and classical narrative. Learning the reduplication patterns for the most frequent roots enables rapid reading.
+The perfect is common in the epics. The forms above should be learnt first, for the reduplication is easier to recognize than to work out.

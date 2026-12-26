@@ -6,7 +6,7 @@ titleSanskrit = "आत्मनेपदप्रकरणम्"
 label = "आत्मनेपद"
 track = "grammar"
 category = "prakarana"
-description = "Deep dive into Pāṇini's voice assignment — when verbs take ātmanepada vs. parasmaipada endings."
+description = "When a verb takes @term[ātmanepada] endings and when it takes @term[parasmaipada]."
 difficulty = "intermediate"
 estimatedTime = "2-3 hours"
 prerequisites = ["introduction", "tinganta-lat"]
@@ -24,9 +24,7 @@ Sanskrit finite verbs have two complete sets of personal endings:
 | 2sg | @deva[सि] | @deva[से] |
 | 1sg | @deva[मि] | @deva[ए] |
 
-The same root @deva[भू] can appear as @deva[भवति] (parasmaipada) or @deva[भवते] (ātmanepada), but not arbitrarily. Rules 1.3.12–93 determine which endings a given verb takes.
-
-This @term[prakaraṇa] is the voice assignment system — 82 rules that govern one of Sanskrit's most intricate patterns.
+Which set a verb takes is laid down in rules 1.3.12 to 1.3.93. @deva[भवति] is right, and @deva[भवते] in the same sense is not.
 
 ---
 
@@ -42,13 +40,13 @@ The default is @term[parasmaipada] (rule 1.3.78). The rules in this section spec
 
 ---
 
-## concept - The Semantic Principle
+## concept - The Meaning of the Two Names
 
 The traditional explanation: @term[parasmaipada] ("word for another") is used when the action benefits someone else; @term[ātmanepada] ("word for oneself") when it benefits the agent.
 
 @deva[पचति] "he cooks [for others]" vs. @deva[पचते] "he cooks [for himself]"
 
-But this semantic distinction is just one factor. Many rules are lexical (specific roots) or syntactic (specific constructions).
+This is only part of the matter. Many of the rules are for particular roots, and some are for particular constructions.
 
 ---
 
@@ -60,16 +58,16 @@ But this semantic distinction is just one factor. Many rules are lexical (specif
 
 @sutra[1.3.12]
 
-This is the master rule. The @term[Dhātupāṭha] marks certain roots with:
+The @deva[धातुपाठ] marks certain roots with:
 - @term[anudātta] accent — inherently @term[ātmanepadin]
 - @deva[ङ्] as @term[it] — also @term[ātmanepadin]
 
 Examples:
-- @deva[एधँ] (@term[ṅit]) → @deva[एधते] "grows" (only @term[ātmanepada])
+- @deva[एध्] (anudātta) → @deva[एधते] "grows" (only ātmanepada)
 - @deva[शीङ्] (@term[ṅit]) → @deva[शेते] "lies down" (only @term[ātmanepada])
 - @deva[आस्] (@term[anudātta]) → @deva[आस्ते] "sits" (only @term[ātmanepada])
 
-These roots NEVER take @term[parasmaipada] in active voice.
+These roots take only ātmanepada in the active.
 
 ---
 
@@ -81,12 +79,12 @@ These roots NEVER take @term[parasmaipada] in active voice.
 
 @sutra[1.3.13]
 
-Regardless of the root's inherent class, passives and impersonals take @term[ātmanepada]:
+In the passive and the impersonal every root takes ātmanepada:
 
 - @deva[ग्रामो गम्यते] "the village is gone to" (passive of @deva[गम्])
 - @deva[अत्र स्थीयते] "there is standing here" (impersonal)
 
-This rule overrides the root's default. Even @term[parasmaipadin] roots use @term[ātmanepada] in passive.
+So a root that is otherwise parasmaipadin takes it as well.
 
 ---
 
@@ -98,12 +96,12 @@ This rule overrides the root's default. Even @term[parasmaipadin] roots use @ter
 
 @sutra[1.3.14]
 
-@term[karmavyatihāra] is reciprocal action — "they X each other":
+karmavyatihāra is an exchange of actions, where each does what belongs to the other:
 
-@deva[व्यतिलुनाते] "they cut each other"
+@deva[व्यतिलुनाते] "the two cut for one another"
 @deva[व्यतिपश्येते] "they see each other"
 
-Even normally @term[parasmaipadin] roots take @term[ātmanepada] in reciprocal constructions.
+A root that is otherwise parasmaipadin takes ātmanepada in this sense.
 
 ---
 
@@ -111,21 +109,19 @@ Even normally @term[parasmaipadin] roots take @term[ātmanepada] in reciprocal c
 
 **Key Terms:** itaretara, anyonya, upapada
 
-@deva[इतरेतरान्योन्योपपदात् च] — Also [ātmanepada] when @deva[इतरेतर] or @deva[अन्योन्य] is the @term[upapada].
+@deva[इतरेतरान्योन्योपपदात् च] — [Ātmanepada does not apply by @ref[1.3.14]] when @deva[इतरेतर] or @deva[अन्योन्य] is used with the verb.
 
 @sutra[1.3.16]
 
-When "each other" (@deva[इतरेतरम्] / @deva[अन्योन्यम्]) appears explicitly:
+But when a word for "each other" (@deva[इतरेतरम्], @deva[अन्योन्यम्]) is used, the verb is parasmaipada:
 
-@deva[इतरेतरं पश्येते] / @deva[अन्योन्यं पश्येते] "they see each other"
-
-The reciprocal word triggers @term[ātmanepada].
+@deva[इतरेतरस्य व्यतिलुनन्ति] / @deva[अन्योन्यस्य व्यतिलुनन्ति] "they cut for one another"
 
 ---
 
 ## concept - Compound-Specific Rules
 
-Many rules specify @term[ātmanepada] for particular preverb+root combinations.
+Many of the rules are for a root with a particular prefix.
 
 ---
 
@@ -151,11 +147,9 @@ The same root @deva[विश्] without @deva[नि] follows its default (@te
 
 @sutra[1.3.18]
 
-- @deva[परिक्रीणाते] "buys"
-- @deva[विक्रीणाते] "sells"
-- @deva[अवक्रीणाते] "redeems"
-
-The preverb restricts the rule to specific compounds.
+- @deva[परिक्रीणीते] "hires"
+- @deva[विक्रीणीते] "sells"
+- @deva[अवक्रीणीते] "buys"
 
 ---
 
@@ -167,10 +161,10 @@ The preverb restricts the rule to specific compounds.
 
 @sutra[1.3.22]
 
-- @deva[संतिष्ठते] "stands together, succeeds"
+- @deva[संतिष्ठते] "stands together, comes to an end"
 - @deva[अवतिष्ठते] "stands firm"
-- @deva[प्रतिष्ठते] "is established"
-- @deva[वितिष्ठते] "spreads out"
+- @deva[प्रतिष्ठते] "sets out"
+- @deva[वितिष्ठते] "stands apart"
 
 But @deva[तिष्ठति] (without these preverbs) is @term[parasmaipada].
 
@@ -180,21 +174,21 @@ But @deva[तिष्ठति] (without these preverbs) is @term[parasmaipada]
 
 **Key Terms:** sam, gam, ṛcch, pracch, svṛ, ṛ, śru, vid
 
-@deva[समः गम् ऋच्छि प्रच्छि स्वृ अति श्रु विदिभ्यः] — @deva[सम्] + these roots takes [ātmanepada].
+@deva[समः गम् ऋच्छि प्रच्छि स्वरति अर्ति श्रु विदिभ्यः] — After @deva[सम्], these roots take [ātmanepada].
 
 @sutra[1.3.29]
 
-A cluster rule for @deva[सम्] compounds:
+Several roots together, after @deva[सम्]:
 - @deva[संगच्छते] "meets, agrees" (@deva[सम्] + @deva[गम्])
-- @deva[संऋच्छते] "attains" (@deva[सम्] + @deva[ऋच्छ्])
+- @deva[समृच्छते] "comes together" (@deva[सम्] + @deva[ऋच्छ्])
 - @deva[संपृच्छते] "asks" (@deva[सम्] + @deva[प्रच्छ्])
-- @deva[संश्रुणोते] "promises" (@deva[सम्] + @deva[श्रु])
+- @deva[संशृणुते] "hears" (@deva[सम्] + @deva[श्रु])
 
 ---
 
 ## concept - Meaning-Dependent Rules
 
-Some rules trigger @term[ātmanepada] only in specific meanings.
+Some rules prescribe ātmanepada only in certain meanings.
 
 ---
 
@@ -206,12 +200,14 @@ Some rules trigger @term[ātmanepada] only in specific meanings.
 
 @sutra[1.3.32]
 
-The versatile root @deva[कृ] "do/make" takes @term[ātmanepada] in these specific senses:
-- @deva[गन्धनम्] — anointing: @deva[गन्धं कुरुते] "applies perfume"
-- @deva[सेवनम्] — serving: @deva[गुरुं कुरुते] "serves the teacher"
-- @deva[उपयोगः] — using: @deva[उदकं कुरुते] "uses water"
+@deva[कृ] "do, make" takes ātmanepada in these senses:
+- @deva[गन्धनम्] — informing against another, so as to harm: @deva[उत्कुरुते] "informs against"
+- @deva[अवक्षेपणम्] — overpowering: @deva[श्येनो वर्तिकाम् उदाकुरुते] "the hawk overpowers the quail"
+- @deva[सेवनम्] — serving: @deva[गणकान् उपकुरुते] "serves the astrologers"
+- @deva[प्रकथनम्] — reciting: @deva[गाथाः प्रकुरुते] "recites verses"
+- @deva[उपयोगः] — spending on a good purpose: @deva[शतं प्रकुरुते] "spends a hundred"
 
-But @deva[कुर्वति] "he does/makes" (general sense) is @term[parasmaipada].
+In its ordinary sense, when the result is for another, it is @deva[करोति].
 
 ---
 
@@ -219,13 +215,13 @@ But @deva[कुर्वति] "he does/makes" (general sense) is @term[parasm
 
 **Key Terms:** kram, vṛtti, sarga, tāyana
 
-@deva[वृत्तिसर्गतायनेषु क्रमः] — @deva[क्रम्] takes [ātmanepada] in meanings of occupation, emission, and going.
+@deva[वृत्तिसर्गतायनेषु क्रमः] — @deva[क्रम्] takes [ātmanepada] in the senses of being unhindered, being resolved, and thriving.
 
 @sutra[1.3.38]
 
-- @deva[वृत्तिः] — livelihood: @deva[वृत्तिं क्रमते] "pursues a livelihood"
-- @deva[सर्गः] — discharge: @deva[मूत्रं क्रमते] "urinates"
-- @deva[तायनम्] — going: @deva[पन्थानं क्रमते] "travels the path"
+- @deva[वृत्तिः] — being unhindered: @deva[ऋक्षु अस्य क्रमते बुद्धिः] "his mind moves freely in the Ṛk verses"
+- @deva[सर्गः] — resolve: @deva[व्याकरणाध्ययनाय क्रमते] "is resolved to study grammar"
+- @deva[तायनम्] — thriving: @deva[अस्मिन् शास्त्राणि क्रमन्ते] "the sciences thrive in him"
 
 ---
 
@@ -237,9 +233,7 @@ But @deva[कुर्वति] "he does/makes" (general sense) is @term[parasm
 
 @sutra[1.3.44]
 
-@deva[अपजानाते] "denies, disowns" — but @deva[जानाति] "knows" is @term[parasmaipada].
-
-The meaning shifts the voice.
+@deva[शतम् अपजानीते] "denies the hundred", that is, a debt of a hundred. But @deva[जानाति] "knows" is parasmaipada.
 
 ---
 
@@ -256,7 +250,7 @@ The meaning shifts the voice.
 - @deva[सुस्मूर्षते] "wishes to remember" (desid. of @deva[स्मृ])
 - @deva[दिदृक्षते] "wishes to see" (desid. of @deva[दृश्])
 
-These desideratives are exclusively @term[ātmanepadin].
+The desideratives of these roots take only ātmanepada.
 
 ---
 
@@ -268,12 +262,12 @@ These desideratives are exclusively @term[ātmanepadin].
 
 @sutra[1.3.72]
 
-This is the key rule for @term[ubhayapadin] roots. Many roots are marked @deva[ञ्] in the @term[Dhātupāṭha], indicating they can take EITHER voice:
+This is the rule for the ubhayapadin roots. Many roots are marked with @deva[ञ्], or with a svarita vowel, in the @deva[धातुपाठ], and take either set:
 
 - @deva[पचति] "cooks [for others]" — fruit goes to someone else
 - @deva[पचते] "cooks [for oneself]" — fruit stays with the agent
 
-The semantic criterion: who benefits from the action?
+It depends on whom the result of the action is for:
 
 ---
 
@@ -285,9 +279,7 @@ The semantic criterion: who benefits from the action?
 
 @sutra[1.3.78]
 
-This is the DEFAULT rule. After all the specific @term[ātmanepada] rules (1.3.12–77), everything else takes @term[parasmaipada].
-
-It establishes @term[parasmaipada] as the unmarked voice — you only need to specify when @term[ātmanepada] applies.
+This rule covers all that remains. Where none of the rules from 1.3.12 to 1.3.77 applies, the verb takes parasmaipada when the agent is expressed.
 
 ---
 
@@ -295,15 +287,15 @@ It establishes @term[parasmaipada] as the unmarked voice — you only need to sp
 
 **Key Terms:** ṇi, budh, yudh, naś
 
-@deva[बुधयुधनशजनेङ्प्रुद्रुस्रुभ्यो णेः] — The causative (@deva[णिच्]) of @deva[बुध्], @deva[युध्], @deva[नश्], @deva[जन्], @deva[इङ्], @deva[प्रु], @deva[द्रु], @deva[स्रु] takes [ātmanepada].
+@deva[बुधयुधनशजनेङ्प्रुद्रुस्रुभ्यो णेः] — The causatives (@deva[णिच्]) of @deva[बुध्], @deva[युध्], @deva[नश्], @deva[जन्], @deva[इङ्], @deva[प्रु], @deva[द्रु], and @deva[स्रु] take parasmaipada.
 
 @sutra[1.3.86]
 
-- @deva[बोधयते] "awakens" (caus. of @deva[बुध्])
-- @deva[योधयते] "causes to fight" (caus. of @deva[युध्])
-- @deva[जनयते] "begets, produces" (caus. of @deva[जन्])
+- @deva[बोधयति] "awakens" (caus. of @deva[बुध्])
+- @deva[योधयति] "causes to fight" (caus. of @deva[युध्])
+- @deva[जनयति] "begets, produces" (caus. of @deva[जन्])
 
-These causatives are @term[ātmanepadin].
+Without this rule these causatives would take either set, by @ref[1.3.74].
 
 ---
 
@@ -311,21 +303,21 @@ These causatives are @term[ātmanepadin].
 
 **Key Terms:** ṇi, nigaraṇa, calana
 
-@deva[निगरणचलनार्थेभ्यः च] — Also causatives of roots meaning "swallow" or "move" [take ātmanepada].
+@deva[निगरणचलनार्थेभ्यः च] — So do the causatives of roots meaning "swallow" or "move".
 
 @sutra[1.3.87]
 
-- @deva[ग्रासयते] "causes to swallow"
-- @deva[चालयते] "moves, shakes"
-- @deva[कम्पयते] "causes to tremble"
+- @deva[निगारयति] "causes to swallow"
+- @deva[चलयति] "moves, shakes"
+- @deva[कम्पयति] "causes to tremble"
 
-The semantic class (swallowing, moving) triggers @term[ātmanepada] for the causative.
+Here too @ref[1.3.74] would have allowed either set.
 
 ---
 
-## concept - The Complete Voice System
+## concept - The Rules Together
 
-The 82 rules (1.3.12–93) form a hierarchical system:
+The rules from 1.3.12 to 1.3.93 have this order:
 
 | Priority | Rule Type | Example |
 |----------|-----------|---------|
@@ -333,17 +325,15 @@ The 82 rules (1.3.12–93) form a hierarchical system:
 | 2 | Root marking | 1.3.12: @term[anudātta]/@term[ṅit] roots |
 | 3 | Preverb+Root | 1.3.17–42: specific compounds |
 | 4 | Meaning-specific | 1.3.32, 1.3.44: same root, different voice by meaning |
-| 5 | Derivative-specific | 1.3.57, 1.3.86: desiderative/causative |
+| 5 | Derived roots | @ref[1.3.57]: the desiderative takes ātmanepada. @ref[1.3.86]: some causatives take parasmaipada |
 | 6 | Semantic principle | 1.3.72: benefit to agent |
 | 7 | Default | 1.3.78: @term[parasmaipada] |
-
-Later rules are overridden by earlier, more specific ones.
 
 ---
 
 ## concept - The Three Root Classes
 
-From this @term[prakaraṇa] emerge three classes:
+The rules give three classes of roots:
 
 **@term[parasmaipadin]** — Unmarked roots (the majority)
 - Take @term[parasmaipada] by default (1.3.78)
@@ -359,13 +349,13 @@ From this @term[prakaraṇa] emerge three classes:
 
 ---
 
-## concept - See It in Action
+## concept - Four Derivations
 
-Watch voice assignment in derivations:
+The choice of endings in each:
 
-**@deva[भवते]** — @term[ātmanepada] with benefit to agent:
+**@deva[पचते]** — the result is for the agent:
 
-@prakriya[bhU + laT + ta]{highlight=1.3.72}
+@prakriya[pac + laT + ta]{highlight=1.3.72}
 
 **@deva[शेते]** — Inherently @term[ātmanepadin] root:
 
@@ -375,4 +365,3 @@ Watch voice assignment in derivations:
 
 @prakriya[gam + laT + ta]{highlight=1.3.13}
 
-The voice system interacts with every verbal derivation in Sanskrit.

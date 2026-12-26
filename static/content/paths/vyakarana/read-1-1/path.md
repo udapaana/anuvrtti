@@ -6,7 +6,7 @@ titleSanskrit = "प्रथमाध्यायस्य प्रथमप�
 label = "1.1 पाठः"
 track = "grammar"
 category = "prakarana"
-description = "Sequential reading of the saṃjñā-paribhāṣā foundation: vowel grades, sound classes, and the core definitions that all later rules depend on."
+description = "The first pāda, sūtra by sūtra: the vowel grades, the classes of sound, and the other terms that later rules use."
 difficulty = "intermediate"
 estimatedTime = "5-8 hours"
 prerequisites = ["introduction"]
@@ -14,15 +14,15 @@ prerequisites = ["introduction"]
 
 ## concept - Overview: Adhyāya 1, Pāda 1
 
-The first pāda of the Aṣṭādhyāyī lays the foundation for everything that follows. It defines the technical vocabulary (@deva[संज्ञा]) and interpretive principles (@deva[परिभाषा]) that the entire grammar depends on.
+The first pāda of the @deva[अष्टाध्यायी] defines terms (@deva[संज्ञा]), and gives rules for reading other rules (@deva[परिभाषा]).
 
 You'll encounter:
 - **Vowel grades**: @deva[वृद्धि] and @deva[गुण] — the two levels of vowel strengthening
 - **Sound classes**: @deva[प्रत्याहार] abbreviations that group sounds
 - **Substitution rules**: How one sound replaces another
-- **Scope principles**: How rules interact and override each other
+- **Order**: which rule applies when two might
 
-This is a sequential reading — we go through each sūtra in order, showing how the system builds on itself.
+The sūtras are read here in their own order.
 
 This pāda contains **75 sūtras** (1.1.1–1.1.75).
 
@@ -864,6 +864,6 @@ This pāda contains **75 sūtras** (1.1.1–1.1.75).
 
 ## concept - Summary
 
-You have read all 75 sūtras of Adhyāya 1, Pāda 1. Each sūtra builds on the definitions and principles established by earlier ones — this is the layered, self-referential architecture of the Aṣṭādhyāyī.
+This is the end of the first pāda, 75 sūtras.
 
-Use the depth toggle on each sūtra to explore simple, standard, and advanced explanations. Return to individual sūtras via the reference pages to see their full dependency networks.
+Each has a short, a middle and a long explanation. The page of a sūtra shows the rules that it depends on.

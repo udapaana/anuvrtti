@@ -6,17 +6,17 @@ titleSanskrit = "सन्धिप्रकरणम्"
 label = "सन्धिः"
 track = "grammar"
 category = "prakarana"
-description = "Deep dive into Pāṇini's sound-combination rules. How @term[ac] and @term[hal] interact at morpheme and word boundaries."
+description = "The rules for the meeting of two vowels, in the first pāda of the sixth book."
 difficulty = "intermediate"
 estimatedTime = "2-3 hours"
 prerequisites = ["sandhi-vowel", "sandhi-consonant"]
 +++
 
-## concept - The Architecture of Sandhi
+## concept - Where the Rules Stand
 
-@term[sandhi] ("junction") is the systematic modification of sounds when they meet. Every Sanskrit word undergoes sandhi during formation, and words undergo sandhi when combined in sentences. Pāṇini dedicates the entire 6th @term[adhyāya] primarily to sandhi, with the core rules in @deva[पाद] 6.1 (sutras 72–223).
+@deva[सन्धि], "joining", is the change that sounds undergo when they meet, inside a word or between two words. The rules for vowels are in 6.1, from 6.1.72 on. Those for consonants are for the most part in the last three pādas.
 
-The sandhi system has a clear architecture:
+The rules are placed as follows:
 
 | Domain | Heading Rule | Scope |
 |--------|--------------|-------|
@@ -25,7 +25,7 @@ The sandhi system has a clear architecture:
 | @term[hal] + @term[hal] | @ref[8.4.40]–@ref[8.4.68] | Consonant meeting consonant |
 | @term[visarga] | @ref[8.3.15]–@ref[8.3.48] | Final @deva[-स्]/@deva[-र्] changes |
 
-This @deva[प्रकरण] focuses on the vowel sandhi core in 6.1, the heart of the system.
+This path treats the vowels, in 6.1.
 
 ---
 
@@ -37,21 +37,21 @@ This @deva[प्रकरण] focuses on the vowel sandhi core in 6.1, the hear
 
 @sutra[6.1.72]
 
-This is the @term[adhikāra] (governing rule) for all sandhi that follows. @term[saṃhitā] means "placed together" — sounds in immediate contact, with no pause between them. Defined in @ref[1.4.109] as @deva[परः सन्निकर्षः संहिता] — "the closest proximity is @term[saṃhitā]."
+This is a heading, and the rules under it hold in saṃhitā. @ref[1.4.109] defines the term, @deva[परः सन्निकर्षः संहिता], as the closest contact of sounds, with no pause between.
 
-When you pause between words (as in slow, deliberate speech), sandhi doesn't apply. In normal connected speech and within word formation, sandhi is obligatory.
+When the speaker pauses between words there is no sandhi between them. Inside a word it is always made.
 
 ---
 
-## concept - The Three Vowel Sandhi Strategies
+## concept - What May Happen to Two Vowels
 
-When two @term[svara] (vowels) meet, one of three things happens:
+When two vowels meet, one of these things happens:
 
-1. **Coalescence** (@term[dīrgha]) — The two merge into one long vowel
+1. **One vowel for both** (ekādeśa) — a long vowel, @deva[गुण] or @deva[वृद्धि]
 2. **Semivowel substitution** (@term[yaṇ]) — The first becomes a semivowel
-3. **Replacement by the second** (@term[pararūpa]) — The first vanishes
+3. **The first vowel for both** (pūrvarūpa) — the second is absorbed
 
-The default is coalescence. The other two apply in specific conditions.
+Which of them happens depends on the two vowels.
 
 ---
 
@@ -63,7 +63,7 @@ The default is coalescence. The other two apply in specific conditions.
 
 @sutra[6.1.77]
 
-This is the most important vowel sandhi rule. When @deva[इ], @deva[ई], @deva[उ], @deva[ऊ], @deva[ऋ], or @deva[ऌ] is followed by a different vowel, it becomes the corresponding semivowel:
+An @deva[इ], @deva[उ], @deva[ऋ] or @deva[ऌ], long or short, before a different vowel becomes a semivowel:
 
 | @pratyahara[ik] | → @pratyahara[yaṇ] | Example |
 |-----------------|---------------------|---------|
@@ -72,7 +72,7 @@ This is the most important vowel sandhi rule. When @deva[इ], @deva[ई], @deva
 | @deva[ऋ/ॠ] | @deva[र्] | @deva[पितृ आज्ञा] → @deva[पित्राज्ञा] |
 | @deva[ऌ] | @deva[ल्] | (rare) |
 
-**Why does this happen?** The @pratyahara[ik] vowels and @pratyahara[yaṇ] semivowels share the same place of articulation. The vowel "closes" into its consonantal counterpart to make room for the following vowel.
+Each vowel and its semivowel are made in the same place in the mouth.
 
 ---
 
@@ -84,7 +84,7 @@ This is the most important vowel sandhi rule. When @deva[इ], @deva[ई], @deva
 
 @sutra[6.1.78]
 
-The diphthongs @deva[ए], @deva[ओ], @deva[ऐ], @deva[औ] can't simply become semivowels — they're already complex sounds. Instead they "split" into their component vowels:
+@deva[ए], @deva[ओ], @deva[ऐ] and @deva[औ] before a vowel become @deva[अय्], @deva[अव्], @deva[आय्] and @deva[आव्]:
 
 | @pratyahara[ec] | → | Example |
 |-----------------|---|---------|
@@ -92,8 +92,6 @@ The diphthongs @deva[ए], @deva[ओ], @deva[ऐ], @deva[औ] can't simply becom
 | @deva[ओ] | @deva[अव्] | @deva[भो + अति] → @deva[भवति] |
 | @deva[ऐ] | @deva[आय्] | @deva[नै + अक] → @deva[नायक] |
 | @deva[औ] | @deva[आव्] | @deva[पौ + अक] → @deva[पावक] |
-
-This is actually @pratyahara[yaṇ] sandhi applied to the second element of each diphthong: @deva[ए] = @deva[अ+इ], so @deva[इ] → @deva[य्], giving @deva[अय्].
 
 ---
 
@@ -105,7 +103,7 @@ This is actually @pratyahara[yaṇ] sandhi applied to the second element of each
 
 @sutra[6.1.87]
 
-When @deva[अ] or @deva[आ] is followed by @deva[इ], @deva[उ], @deva[ऋ], or @deva[ऌ], the two coalesce into the @term[guṇa] grade:
+@deva[अ] or @deva[आ] and a following @deva[इ], @deva[उ], @deva[ऋ] or @deva[ऌ] together become the @deva[गुण] of the second:
 
 | @deva[अ/आ] + | → @term[guṇa] | Example |
 |--------------|---------------|---------|
@@ -113,8 +111,6 @@ When @deva[अ] or @deva[आ] is followed by @deva[इ], @deva[उ], @deva[ऋ],
 | @deva[उ/ऊ] | @deva[ओ] | @deva[च उक्तम्] → @deva[चोक्तम्] |
 | @deva[ऋ/ॠ] | @deva[अर्] | @deva[महा ऋषि] → @deva[महर्षि] |
 | @deva[ऌ] | @deva[अल्] | (rare) |
-
-This is the "simpler vowel + complex vowel = medium vowel" rule. The @deva[अ] and the @pratyahara[ik] vowel merge into a single syllable.
 
 ---
 
@@ -126,7 +122,7 @@ This is the "simpler vowel + complex vowel = medium vowel" rule. The @deva[अ] 
 
 @sutra[6.1.88]
 
-When @deva[अ] or @deva[आ] meets a diphthong (@deva[ए], @deva[ओ], @deva[ऐ], @deva[औ]), they coalesce into @term[vṛddhi]:
+@deva[अ] or @deva[आ] and a following @deva[ए], @deva[ओ], @deva[ऐ] or @deva[औ] together become @deva[वृद्धि]:
 
 | @deva[अ/आ] + | → @term[vṛddhi] | Example |
 |--------------|-----------------|---------|
@@ -134,8 +130,6 @@ When @deva[अ] or @deva[आ] meets a diphthong (@deva[ए], @deva[ओ], @deva[�
 | @deva[ओ] | @deva[औ] | @deva[महा ओजस्] → @deva[महौजस्] |
 | @deva[ऐ] | @deva[ऐ] | (rare) |
 | @deva[औ] | @deva[औ] | (rare) |
-
-The pattern: @deva[अ] + diphthong = strengthened diphthong.
 
 ---
 
@@ -147,7 +141,7 @@ The pattern: @deva[अ] + diphthong = strengthened diphthong.
 
 @sutra[6.1.101]
 
-When two vowels of the same class meet, they merge into one long vowel:
+Two vowels of the same kind together become one long vowel:
 
 | Sequence | → @term[dīrgha] | Example |
 |----------|-----------------|---------|
@@ -168,43 +162,43 @@ When two vowels of the same class meet, they merge into one long vowel:
 
 @sutra[6.1.109]
 
-This is the @term[pararūpa] exception for word-final @deva[ए]/@deva[ओ]:
+This is the pūrvarūpa of a final @deva[ए] or @deva[ओ]:
 
 | Sequence | Result | Example |
 |----------|--------|---------|
 | @deva[ए + अ] | @deva[ए] | @deva[हरे अत्र] → @deva[हरेऽत्र] |
 | @deva[ओ + अ] | @deva[ओ] | @deva[प्रभो अत्र] → @deva[प्रभोऽत्र] |
 
-The @deva[अ] is elided, marked by @deva[अवग्रह] (ऽ) in writing. Note this only applies when @deva[ए]/@deva[ओ] are at word end; within words, @ref[6.1.78] applies instead.
+The @deva[अ] is written @deva[ऽ] (@deva[अवग्रह]). The rule is for the end of a word. Inside a word @ref[6.1.78] applies.
 
 ---
 
-## concept - The Sandhi Hierarchy
+## concept - Which Rule Applies
 
-When multiple rules could apply, which wins? The system has a clear precedence:
+Where two of the rules could apply, the narrower one prevails:
 
 1. **@term[savarṇa] lengthening** (@ref[6.1.101]) — Same-class vowels merge to long
 2. **@term[guṇa]/@term[vṛddhi]** (@ref[6.1.87]–@ref[6.1.88]) — @deva[अ/आ] + other vowel
 3. **@pratyahara[yaṇ] substitution** (@ref[6.1.77]) — @pratyahara[ik] + vowel → semivowel
-4. **Special exceptions** (@ref[6.1.109] etc.) — Word-boundary specials
+4. **The absorption of @deva[अ]** (@ref[6.1.109]) — an exception to @ref[6.1.78]
 
-The rule that matches the most specific environment applies. @term[savarṇa] is most specific (same vowel class), so it wins over @term[guṇa].
+So @deva[दण्ड] + @deva[अग्रम्] is @deva[दण्डाग्रम्] by @ref[6.1.101], although @deva[अ] is followed by a vowel and @ref[6.1.87] might have been thought to apply.
 
 ---
 
 ## concept - Internal vs. External Sandhi
 
-Sandhi operates in two domains:
+Sandhi takes place in two settings:
 
 **Internal (@deva[अभ्यन्तर]):** Within a word during derivation
 - @deva[भू] + @deva[अ] + @deva[ति] → @deva[भो] + @deva[अति] → @deva[भवति] (@ref[6.1.78])
-- @deva[नी] + @deva[अ] + @deva[ति] → @deva[नय्] + @deva[अति] → @deva[नयति] (@ref[6.1.77])
+- @deva[नी] + @deva[अ] + @deva[ति] → @deva[ने] + @deva[अ] + @deva[ति] → @deva[नयति] (@ref[6.1.78])
 
 **External (@deva[बाह्य]):** At word boundaries in connected speech
 - @deva[राम] + @deva[इति] → @deva[रामेति] (@ref[6.1.87])
 - @deva[गुरु] + @deva[आज्ञा] → @deva[गुर्वाज्ञा] (@ref[6.1.77])
 
-The rules are largely the same, but some exceptions apply only externally (like @ref[6.1.109]).
+The rules are mostly the same. A few, such as @ref[6.1.109], hold only between words.
 
 ---
 
@@ -216,15 +210,13 @@ The rules are largely the same, but some exceptions apply only externally (like 
 
 @sutra[6.1.84]
 
-This @term[paribhāṣā] (interpretive rule) clarifies that in vowel sandhi, the substitute (like @term[guṇa] @deva[ए]) replaces **both** original vowels, not just one. Without this rule, @deva[च + इति] → @deva[चे + इति] (गुण only replaces the @deva[अ]) would be ambiguous.
-
-The result occupies one syllable where there were two.
+In @deva[च] + @deva[इति] the @deva[ए] of @deva[चेति] replaces **both** vowels, the @deva[अ] and the @deva[इ]. This rule says so, for all the rules that follow it as far as @ref[6.1.111].
 
 ---
 
-## concept - Summary: The Core Pattern
+## concept - Summary
 
-The vowel sandhi system follows a clear logic:
+The chief rules:
 
 | First Vowel | Second Vowel | Result | Rule |
 |-------------|--------------|--------|------|
@@ -234,13 +226,13 @@ The vowel sandhi system follows a clear logic:
 | @pratyahara[ec] | any vowel | @deva[अय्/अव्/आय्/आव्] | @ref[6.1.78] |
 | same class | same class | @term[dīrgha] | @ref[6.1.101] |
 
-The entire vowel sandhi system flows from these five rules plus a handful of exceptions. Master these, and you can predict any vowel junction.
+Most meetings of two vowels fall under these five.
 
 ---
 
 ## concept - Practice: Apply the Rules
 
-Predict the sandhi result, then check your answer:
+Say what results, and then look at the answer:
 
 1. @deva[वने + अत्र] → ? (Rule: @ref[6.1.87])
 2. @deva[कवि + इव] → ? (Rule: @ref[6.1.101])

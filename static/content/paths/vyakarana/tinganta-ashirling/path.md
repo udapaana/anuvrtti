@@ -14,7 +14,7 @@ prerequisites = ["tinganta-vidhiling"]
 
 ## concept - @deva[आशीर्लिङ्] — The Benedictive
 
-@deva[आशीर्लिङ्] is a special mood used exclusively for expressing blessings, prayers, and solemn wishes. It shares the @deva[लिङ्] designation with @deva[विधिलिङ्] but has fundamentally different formation rules — the endings are @term[ārdhadhātuka] (not @term[sārvadhātuka]), so no @term[vikaraṇa] like @deva[शप्] is used.
+@deva[आशीर्लिङ्] is used only for a blessing or a wish. It shares the name @deva[लिङ्] with @deva[विधिलिङ्], but its endings are ārdhadhātuka, and so there is no @deva[विकरण] such as @deva[शप्].
 
 **Paradigm of @deva[भू] (be) — @deva[आशीर्लिङ्] @deva[परस्मैपद]:**
 
@@ -68,7 +68,7 @@ When @deva[लोट्] (imperative) is used instead, the sense is similar but 
 
 @deva[यासुट्] augments @deva[परस्मैपद] endings in both @deva[विधिलिङ्] and @deva[आशीर्लिङ्]. The endings are treated as @deva[ङित्] (which blocks @deva[गुण] and @deva[वृद्धि]).
 
-In @deva[आशीर्लिङ्], @deva[यासुट्] produces the @deva[-यास्-] / @deva[-यात्] pattern that is the hallmark of the benedictive.
+In @deva[आशीर्लिङ्] it gives the forms in -@deva[यात्] and -@deva[यास्]-.
 
 ---
 
@@ -89,7 +89,7 @@ The @deva[ट्] of @deva[सीयुट्] indicates it is placed before the
 
 **Key Terms:** @deva[कित्], @deva[आशीस्]
 
-In benediction, @deva[यासुट्] is treated as @deva[कित्] (having indicatory @deva[क्]). This has crucial consequences:
+In a benediction @deva[यासुट्] is treated as @deva[कित्], marked with @deva[क्]. This has two consequences:
 
 1. Being @deva[कित्] triggers @deva[सम्प्रसारण] for roots like @deva[वच्]:
    - @deva[विधिलिङ्]: @deva[वच्यात्] (no @deva[सम्प्रसारण])
@@ -105,7 +105,7 @@ In benediction, @deva[यासुट्] is treated as @deva[कित्] (hav
 
 **Key Terms:** @deva[लिङ्], @deva[आशीस्], @deva[आर्धधातुक]
 
-When the sense is benediction, the substitutes of @deva[लिङ्] are @deva[आर्धधातुक]. This is the defining rule that separates @deva[आशीर्लिङ्] from @deva[विधिलिङ्]:
+In a benediction the endings that replace @deva[लिङ्] are @deva[आर्धधातुक]. This separates it from @deva[विधिलिङ्]:
 
 **Consequences of @deva[आर्धधातुक] status:**
 
@@ -143,8 +143,6 @@ In @deva[सार्वधातुक] @deva[लिङ्] (@deva[विधि
 - @deva[विधिलिङ्]: @deva[कुर्यात्] (@deva[स्] deleted)
 - @deva[आशीर्लिङ्]: @deva[क्रियास्ताम्] (@deva[स्] retained)
 
-This retention of @deva[स्] is one of the key distinguishing features of the benedictive.
-
 ---
 
 ## @ref[7.2.80] - अतो येयः
@@ -160,7 +158,7 @@ After a stem ending in short @deva[अ], @deva[इय्] substitutes for @deva[
 
 ## concept - Benedictions in Literature
 
-The benedictive is rare in Classical Sanskrit but culturally significant:
+The benedictive is rare in Classical Sanskrit. It is found mostly in blessings:
 
 **1. Vedic blessings:**
 

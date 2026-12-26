@@ -318,13 +318,12 @@ Three compounds will show several rules at work.
 
 This is @deva[सत्] + @deva[चित्] + @deva[आनन्दः].
 
-Step 1: @deva[सत्] + @deva[चित्]
-
 Step 1: @deva[सत्] + @deva[चित्] is @deva[सच्चित्], by @ref[8.4.40].
 
 Step 2: @deva[सच्चित्] + @deva[आनन्दः]. A vowel follows the final @deva[त्]. At the end of a member of a compound @ref[8.2.39] applies, and the @deva[त्] becomes @deva[द्].
 
 The result is @deva[सच्चिदानन्दः].
+
 **Example: @deva[तच्छ्रुत्वा]** (having heard that)
 
 This is @deva[तत्] + @deva[श्रुत्वा].
@@ -351,7 +350,7 @@ Step 2: @deva[षट्] + @deva[मासाः]
 - By @ref[8.4.45] (optional nasalization), @deva[ट्] → @deva[ण्]
 - Result: @deva[षण्मासाः]
 
-All of these but one belong to the last three pādas of the Aṣṭādhyāyī, where rules are applied in the order in which they stand.
+All these rules belong to the last three pādas of the @deva[अष्टाध्यायी], where rules are applied in the order in which they stand.
 
 ---
 

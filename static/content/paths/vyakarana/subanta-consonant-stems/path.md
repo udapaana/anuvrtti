@@ -14,7 +14,7 @@ prerequisites = ["subanta-i-u-stems"]
 
 ## concept - @deva[हलन्त] @term[prātipadika]
 
-@deva[हलन्त] (consonant stems) are the most complex declension class. The stem-final @term[vyañjana] interacts with @term[sup] endings through @term[sandhi], assimilation, and special rules. Major sub-types include:
+In stems that end in a consonant (@deva[हलन्त]) the last consonant meets the ending, and often changes. The chief kinds are:
 
 **1. @deva[-अन्] stems (राजन्, आत्मन्):**
 
@@ -58,7 +58,7 @@ prerequisites = ["subanta-i-u-stems"]
 
 When a word ends in a consonant cluster (@deva[संयोग]), the last consonant is dropped.
 
-This is critical for consonant stems at word-end (Nom. Sg.):
+The rule is needed in the nominative singular:
 
 - @deva[भगवन्त्] + @deva[स्] → @deva[भगवान्] (cluster @deva[न्त्स्] → only @deva[न्] remains after simplification)
 - @deva[गोमन्त्] + @deva[स्] → @deva[गोमान्]
@@ -110,7 +110,7 @@ In a stem ending in @deva[न्], the preceding vowel is lengthened in strong c
 
 But Vocative: @deva[हे राजन्] (no lengthening).
 
-This is what produces the characteristic @deva[राजा] / @deva[राजान-] / @deva[राज्ञ-] alternation.
+So the stem @deva[राजन्] has three shapes: @deva[राजान्], @deva[राजन्] and @deva[राज्ञ्].
 
 ---
 
@@ -141,7 +141,7 @@ Before a voiceless consonant (@deva[खर्]), a voiced stop (@deva[झल्]
 - @deva[भेद्] + @deva[ता] → @deva[भेत्ता]
 - @deva[युज्] + @deva[ते] → @deva[युक्ते]
 
-This assimilation is a general sandhi rule affecting all consonant-final stems.
+It applies to every stem in a stop.
 
 ---
 
@@ -156,11 +156,14 @@ Stems formed with the @deva[क्विन्] affix show guttural substitution
 
 ---
 
-## @ref[6.1.68] - हलोऽनन्तरायां संयोगः
+## 6.1.68 - हल्ङ्याब्भ्यो दीर्घात् सुतिस्यपृक्तं हल्
 
-**Key Terms:** @deva[हल्], @deva[संयोग]
+**Key Terms:** हल्, सु
 
-Consonants combine into clusters when no vowel intervenes. This governs how consonant-final stems join with consonant-initial endings, producing the complex internal sandhi of these declensions.
+After a consonant the @deva[स्] of the nominative singular is dropped:
+
+- @deva[वाच्] + @deva[स्] → @deva[वाच्] → @deva[वाक्]
+- @deva[राजन्] + @deva[स्] → @deva[राजान्] → @deva[राजा]
 
 ---
 
@@ -170,7 +173,7 @@ Consonants combine into clusters when no vowel intervenes. This governs how cons
 | ----------- | -------------- | ------------- | -------------- | ---------------------------- |
 | @deva[-अन्] | @deva[राजन्]   | @deva[राजा]   | @deva[राज्ञा]  | strong/weak + @deva[न्]-drop |
 | @deva[-मन्] | @deva[आत्मन्]  | @deva[आत्मा]  | @deva[आत्मना]  | strong/weak                  |
-| @deva[-वन्] | @deva[मघवन्]   | @deva[मघवा]   | @deva[मघवता]   | strong/weak                  |
+| -@deva[वन्] | @deva[मघवन्] | @deva[मघवा] | @deva[मघोना] | strong/weak |
 | @deva[-अत्] | @deva[भवत्]    | @deva[भवान्]  | @deva[भवता]    | @deva[नुम्] in strong        |
 | @deva[-अस्] | @deva[मनस्]    | @deva[मनः]    | @deva[मनसा]    | @deva[स्] → @deva[ः] at end  |
 | @deva[-इस्] | @deva[हविस्]   | @deva[हविः]   | @deva[हविषा]   | @deva[ष्]-retroflexion       |
@@ -179,4 +182,4 @@ Consonants combine into clusters when no vowel intervenes. This governs how cons
 | @deva[-ज्]  | @deva[भिषज्]   | @deva[भिषक्]  | @deva[भिषजा]   | voiced → voiceless           |
 | @deva[-श्]  | @deva[दिश्]    | @deva[दिक्]   | @deva[दिशा]    | sibilant → guttural          |
 
-**Reading tip:** When encountering an unfamiliar form, strip the case ending to find the stem, then check if the remaining consonant has undergone word-final simplification (palatals → gutturals, cluster simplification, @deva[न्]-drop).
+**In reading:** take off the case ending, and then ask whether the last consonant has been changed. A final @deva[क्] may be from @deva[च्], and a final @deva[आ] from @deva[अन्].

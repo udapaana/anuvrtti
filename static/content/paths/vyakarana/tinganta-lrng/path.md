@@ -14,7 +14,7 @@ prerequisites = ["tinganta-lrt", "tinganta-lang"]
 
 ## concept - @deva[लृङ्] — The Conditional
 
-@deva[लृङ्] expresses counterfactual or unrealized conditions — "would have," "if X had happened, Y would have happened." It combines the @term[bhaviṣyat] @term[vikaraṇa] @deva[स्य] with the @term[bhūta] @term[āgama] @deva[अट्], creating a "past future" — something that was going to happen but did not.
+@deva[लृङ्] says what would have happened and did not: "if X had happened, Y would have happened". It has the @deva[स्य] of the future and the augment @deva[अट्] of the past.
 
 **Core pattern:** @deva[अट्] + root + (@deva[इट्]) + @deva[स्य] + secondary ending
 
@@ -42,7 +42,7 @@ prerequisites = ["tinganta-lrt", "tinganta-lang"]
 | @deva[लुङ्] (aorist)      | @deva[अट्] | various    | secondary | @deva[अभूत्]     |
 | @deva[लृङ्] (conditional) | @deva[अट्] | @deva[स्य] | secondary | @deva[अभविष्यत्] |
 
-The conditional is essentially the future tense (@deva[लृट्]) shifted into past time by the augment.
+So it is formed like the future, with an augment and with secondary endings.
 
 ---
 
@@ -58,7 +58,7 @@ This is the defining rule: @deva[लृङ्] marks an action that **did not ac
 - @deva[यदि अवर्षिष्यत् अजीविष्यत्] "If it had rained, (the crop) would have lived"
 - @deva[यदि अपठिष्यः अज्ञास्यः] "If you had studied, you would have known"
 
-The condition (@deva[यदि]-clause) uses @deva[लृङ्] too, creating matched pairs.
+Both clauses have @deva[लृङ्], the one with @deva[यदि] and the other.
 
 ---
 
@@ -79,7 +79,7 @@ The condition (@deva[यदि]-clause) uses @deva[लृङ्] too, creating m
 
 The augment @deva[अट्] (= @deva[अ]) with acute accent prefixes the verbal stem in three tenses: Aorist (@deva[लुङ्]), Imperfect (@deva[लङ्]), and Conditional (@deva[लृङ्]).
 
-This prefix is what gives the conditional its characteristic @deva[अ-] beginning:
+It is the @deva[अ] at the beginning of the conditional:
 
 - @deva[भू] → @deva[अ] + @deva[भू] + @deva[इ] + @deva[स्य] + @deva[त्] → @deva[अभविष्यत्]
 - @deva[कृ] → @deva[अ] + @deva[कृ] + @deva[इ] + @deva[स्य] + @deva[त्] → @deva[अकरिष्यत्]
@@ -141,7 +141,7 @@ The standard @deva[तिङ्] endings substitute for @deva[ल]. In @deva[ल
 
 ## concept - @deva[लृङ्] in Literature
 
-The conditional is the rarest of the ten @deva[लकार]s, appearing mainly in:
+The conditional is rare. It is found mostly in:
 
 **1. Counterfactual conditions:**
 

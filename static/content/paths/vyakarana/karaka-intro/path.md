@@ -6,7 +6,7 @@ titleSanskrit = "कारकप्रकरणम्"
 label = "कारकम्"
 track = "grammar"
 category = "karaka"
-description = "Understand the six @term[kāraka] — the semantic roles linking @term[subanta] to @term[kriyā]. Foundation of case syntax."
+description = "The six @term[kāraka]: the ways in which a noun takes part in an action, and the cases that express them."
 difficulty = "intermediate"
 estimatedTime = "3-4 hours"
 prerequisites = ["subanta-pratipadika"]
@@ -14,7 +14,7 @@ prerequisites = ["subanta-pratipadika"]
 
 ## concept - What Are Kārakas?
 
-In English, word order tells you who does what: "The boy kicks the ball" vs. "The ball kicks the boy." Sanskrit doesn't rely on word order — it uses **case endings** instead. But case endings aren't assigned randomly. They're assigned based on **semantic roles** called @deva[कारक].
+In English the order of the words shows who does what: "The boy kicks the ball" and "The ball kicks the boy" differ in nothing else. In Sanskrit the **case endings** show it. Which ending is used depends on the part that the noun plays in the action, and this part is called @deva[कारक].
 
 A @deva[कारक] is a participant in an action. Consider: @deva[देवदत्तः दात्रेण ग्रामे तृणं लुनाति] — "Devadatta cuts grass in the village with a sickle."
 
@@ -33,7 +33,7 @@ Pāṇini defines **six kārakas** — six ways a noun can relate to the verb's 
 
 ## concept - The Six Kārakas at a Glance
 
-Here is the complete system. We'll explore each one in detail below.
+The six are these. Each is treated below.
 
 | @deva[कारक]      | English    | Definition               | Typical Case            | Example               |
 | ---------------- | ---------- | ------------------------ | ----------------------- | --------------------- |
@@ -44,7 +44,7 @@ Here is the complete system. We'll explore each one in detail below.
 | @deva[अपादान]    | Source     | Fixed point of departure | 5th                     | @deva[वृक्षात् पतति]  |
 | @deva[अधिकरण]    | Locus      | Container of the action  | 7th                     | @deva[कटे आस्ते]      |
 
-Notice: there are seven cases in Sanskrit but only six kārakas. The 6th case (@deva[षष्ठी], genitive) is **not** a kāraka — it expresses possession and other relations that don't directly participate in the action (@ref[2.3.50]).
+There are seven cases and only six kārakas. The sixth case (@deva[षष्ठी], genitive) does not express a kāraka. It expresses relations such as possession, which are not part of the action (2.3.50).
 
 ---
 
@@ -74,7 +74,7 @@ The agent is whoever the speaker treats as the **independent, self-motivated sou
 - @deva[स्थाली पचति] "The pot cooks" — the pot is treated as the agent
 - @deva[देवदत्तेन ओदनः पच्यते] "Rice is cooked by Devadatta" — in passive, Devadatta is still the @deva[कर्ता], but now takes 3rd case (instrumental) instead of 1st
 
-Key insight: @deva[कर्ता] is the semantic role — the case ending depends on whether the sentence is active or passive.
+@deva[कर्ता] is the name of a part in the action, not of a case. The case depends on whether the verb is active or passive.
 
 ---
 
@@ -92,7 +92,7 @@ The object is what the action aims at — the thing most affected or most desire
 - @deva[ग्रामं गच्छति] "he goes to the village" — the village is the goal
 - @deva[कटं करोति] "he makes a mat" — the mat is what comes into being
 
-The word @deva[ईप्सिततम] ("most desired") is important. When multiple things are affected, the **most** desired one is the primary @deva[कर्म]:
+Several things may be affected by one action. The @deva[कर्म] is the one **most** desired:
 
 - @deva[देवदत्तं शतं दण्डयति] "he fines Devadatta a hundred" — Devadatta is the primary object (most directly affected)
 
@@ -112,7 +112,7 @@ The instrument is the chief tool or means — the thing without which the action
 - @deva[परशुना छिनत्ति] "he chops with an axe" — the axe does the work
 - @deva[चक्षुषा पश्यति] "he sees with his eyes" — eyes are the instrument of seeing
 
-The superlative @deva[साधकतम] ("most instrumental") distinguishes the primary instrument from other helpers. If you cut grass with a sickle while wearing gloves, the sickle is @deva[करण] — the gloves are just accessories.
+@deva[साधकतम] means "most instrumental", and only the chief means is @deva[करण]. If one cuts grass with a sickle, holding it with the hand, and the sickle is regarded as the chief means, it is the sickle that is @deva[करण].
 
 ---
 
@@ -129,7 +129,7 @@ The recipient is the intended destination of a gift or transfer:
 - @deva[उपाध्यायाय गां ददाति] "he gives a cow to the teacher" — the teacher receives
 - @deva[विप्राय धनं यच्छति] "he offers wealth to the Brahmin" — the Brahmin is the intended recipient
 
-The definition is precise: the recipient must be the person the agent _intends_ to connect with the object. If you throw a ball to your friend but a stranger catches it, your friend is still the @deva[सम्प्रदान] — it's about intention, not outcome.
+What counts is the intention of the giver. The gift need not arrive for the person to be @deva[सम्प्रदान].
 
 ---
 
@@ -147,7 +147,7 @@ The source is the fixed reference point that something moves away from:
 - @deva[वृक्षात् पत्रं पतति] "a leaf falls from the tree" — the tree is fixed
 - @deva[पर्वतादवरोहति] "he descends from the mountain" — the mountain stays
 
-The word @deva[ध्रुव] ("fixed, immovable") is the key condition. The source must be treated as the stable reference point. This extends beyond physical movement to abstract cases:
+@deva[ध्रुव] means "fixed". The thing left is regarded as fixed, and the other as moving from it. The rule is used of things that do not move in space as well:
 
 - @deva[आचार्यात् अधीते] "he studies from the teacher" — knowledge departs from the teacher
 - @deva[चोरात् बिभेति] "he fears the thief" — fear originates from the thief (@ref[1.4.25])
@@ -177,11 +177,9 @@ Three sub-types of @deva[अधिकरण]:
 
 ---
 
-## concept - From Kāraka to Case: The Bridge Rules
+## concept - From Kāraka to Case
 
-Knowing the six kārakas is only half the picture. You also need to know which **case ending** expresses each kāraka. This is where Adhyāya 2, Pāda 3 comes in.
-
-The bridge is governed by a crucial heading rule:
+The six definitions do not say which **case** expresses each kāraka. The rules for that are in the third pāda of the second book, and the first of them is a heading. It comes next.
 
 ---
 
@@ -193,9 +191,9 @@ The bridge is governed by a crucial heading rule:
 
 @sutra[2.3.1]
 
-This is an elegant constraint. If the verb form already expresses the agent (as in active voice @deva[पचति] "he cooks" — the @deva[ति] ending tells you it's third person), then you don't need a separate case ending for the agent. The case ending is only needed when the role is @deva[अनभिहित] — not yet expressed.
+A case ending expresses a kāraka only when nothing else has expressed it (@deva[अनभिहित]). In @deva[पचति] "he cooks" the ending @deva[ति] already expresses the agent.
 
-This is why the agent takes 1st case in active voice but 3rd case in passive:
+So the agent is in the first case in the active and in the third in the passive:
 
 - Active: @deva[रामः पचति] — @deva[ति] expresses the agent, so @deva[राम] gets default 1st case
 - Passive: @deva[रामेण पच्यते] — @deva[ते] expresses the object, so the agent needs 3rd case to be expressed
@@ -224,12 +222,12 @@ This is why the agent takes 1st case in active voice but 3rd case in passive:
 
 @sutra[2.3.18]
 
-The 3rd case has double duty — it expresses both @deva[करण] (instrument) and @deva[कर्ता] (agent in passive):
+The third case expresses both @deva[करण] (the instrument) and @deva[कर्ता] (the agent in the passive):
 
 - @deva[दात्रेण लुनाति] "he cuts with a sickle" — instrument
 - @deva[रामेण कृतम्] "done by Rāma" — agent in passive
 
-How do you tell them apart? Context. If the sentence is passive (@deva[कर्मणि] voice), the 3rd-case noun is the agent. If active, it's the instrument.
+The sense shows which is meant. In a passive sentence the third case may be either: @deva[रामेण बाणेन हतः] "killed by Rāma with an arrow".
 
 ---
 
@@ -263,7 +261,7 @@ How do you tell them apart? Context. If the sentence is passive (@deva[कर्
 
 ## concept - Sentence Analysis Practice
 
-Let's analyze a complete sentence using the kāraka framework:
+Take a whole sentence:
 
 **@deva[रामः वने परशुना वृक्षात् पर्णानि लुनाति]**
 "Rāma cuts leaves from the tree with an axe in the forest."
@@ -286,7 +284,7 @@ Try analyzing these yourself:
 
 ## concept - The Complete Kāraka–Vibhakti Map
 
-Here is the full mapping from semantic role to case ending:
+The six and their cases:
 
 | Kāraka           | Definition Rule | Case Rule    | Case | When                       |
 | ---------------- | --------------- | ------------ | ---- | -------------------------- |
@@ -305,7 +303,7 @@ The 1st case (@deva[प्रथमा]) has no specific kāraka assignment — 
 
 ## concept - What's Next
 
-The kāraka system is the bridge between meaning and form in Sanskrit. You now understand:
+In this path we have seen:
 
 - The six semantic roles and how they're defined
 - The @deva[अनभिहित] principle: case endings fill what the verb doesn't express
@@ -313,6 +311,6 @@ The kāraka system is the bridge between meaning and form in Sanskrit. You now u
 
 Next paths to explore:
 
-- **A-stem declension**: See how these case endings are actually realized on common noun stems
-- **Passive voice**: How @deva[कर्मणि] constructions rearrange the kāraka-to-case mapping
-- **Special case uses**: Many @deva[विभक्ति] rules go beyond the basic kāraka mappings
+- **A-stem declension**: the case endings themselves
+- **Passive voice**: how the cases change when the verb is @deva[कर्मणि]
+- **Special uses**: many @deva[विभक्ति] rules concern particular verbs and particles

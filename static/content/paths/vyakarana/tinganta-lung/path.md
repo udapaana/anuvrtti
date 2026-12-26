@@ -6,7 +6,7 @@ titleSanskrit = "लुङ्लकारः"
 label = "लुङ्"
 track = "grammar"
 category = "tinganta"
-description = "Derive @deva[लुङ्] (@term[bhūta]) forms. Seven aorist varieties — the most complex @deva[लकार]."
+description = "Derive @deva[लुङ्] (@term[bhūta]) forms. The aorist is formed in seven ways."
 difficulty = "advanced"
 estimatedTime = "4-5 hours"
 prerequisites = ["tinganta-lit"]
@@ -14,7 +14,7 @@ prerequisites = ["tinganta-lit"]
 
 ## concept - @deva[लुङ्] — The Aorist
 
-@deva[लुङ्] is the general @term[bhūta] (past), referring to action in past time without specifying when. It is the most complex @deva[लकार] because **seven different formation types** exist, each applying to different @term[dhātu] classes.
+@deva[लुङ्] is used of past action in general. It is formed in **seven ways**, and which of them is used depends on the root.
 
 **The seven aorist types:**
 
@@ -60,7 +60,7 @@ The affix @deva[लुङ्] comes after the verb in the sense of past time. Th
 | @deva[लिट्] | Perfect   | remote past, unwitnessed |
 | @deva[लुङ्] | Aorist    | indefinite past          |
 
-In Classical Sanskrit, the three past tenses are often used interchangeably, but in Vedic they have distinct functions.
+Classical writers often use the three past tenses alike. In the Veda they differ.
 
 ---
 
@@ -80,9 +80,9 @@ In Classical Sanskrit, the three past tenses are often used interchangeably, but
 
 **Key Terms:** @deva[च्लि], @deva[लुङ्]
 
-When @deva[लुङ्] follows, the affix @deva[च्लि] is added to the root. @deva[च्लि] is an abstract placeholder that gets replaced by the specific aorist marker for each root type.
+Before @deva[लुङ्] the affix @deva[च्लि] is added to the root. It is never itself pronounced, and is always replaced.
 
-The @deva[च्लि] → specific marker substitution is what creates the seven different aorist types.
+The seven kinds of aorist differ in what replaces it.
 
 ---
 
@@ -90,13 +90,13 @@ The @deva[च्लि] → specific marker substitution is what creates the sev
 
 **Key Terms:** @deva[च्लि], @deva[सिच्]
 
-@deva[सिच्] (realized as @deva[स्]) substitutes for @deva[च्लि] as the default. This creates the **sigmatic aorist** — the most common type:
+The general substitute is @deva[सिच्], which is @deva[स्]. This gives the **sigmatic aorist**, the commonest kind:
 
 - @deva[कृ] + @deva[सिच्] → @deva[अ] + @deva[कार्] + @deva[स्] + @deva[ईत्] → @deva[अकार्षीत्]
 - @deva[नी] + @deva[सिच्] → @deva[अ] + @deva[नै] + @deva[ष्] + @deva[ईत्] → @deva[अनैषीत्]
 - @deva[भिद्] + @deva[सिच्] → @deva[अ] + @deva[भैत्] + @deva[स्] + @deva[ईत्] → @deva[अभैत्सीत्]
 
-The @deva[स्] of @deva[सिच्] is the "sigma" (= s) that gives this aorist its name.
+"Sigmatic" is from the Greek letter sigma, that is, s.
 
 ---
 
@@ -129,8 +129,6 @@ Before @deva[सिच्] in @deva[परस्मैपद], @deva[वृद�
 | @deva[स्था] | @deva[अस्थात्] | he stood  |
 | @deva[गा]   | @deva[अगात्]   | he went   |
 | @deva[पा]   | @deva[अपात्]   | he drank  |
-
-These are among the most common aorist forms in the language.
 
 ---
 

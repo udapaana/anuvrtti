@@ -14,7 +14,7 @@ prerequisites = ["tinganta-lrt"]
 
 ## concept - @deva[लुट्] — Periphrastic Future
 
-@deva[लुट्] is used for events **not happening today** (@term[anadyatana]) — typically a more remote or definite @term[bhaviṣyat] (future). Unlike @deva[लृट्] (which uses the @deva[स्य] @term[vikaraṇa]), @deva[लुट्] uses the agent noun @term[pratyaya] @deva[तासि] (= @deva[ता]) combined with forms of @deva[अस्] "to be."
+@deva[लुट्] is used of what will happen, but **not today** (anadyatana). It has the affix @deva[तास्], and its forms resemble the noun of the agent, @deva[कर्ता] "doer".
 
 **Core pattern:** root + (@deva[इ]) + @deva[ता] (+ auxiliary @deva[अस्])
 
@@ -54,13 +54,13 @@ Note: The 3rd person forms are purely the agent noun (@deva[कर्ता], @d
 
 The affix @deva[लुट्] comes after a verbal root in the sense of what will happen **not in the course of today** (@deva[अनद्यतन]).
 
-This is the key distinction: @deva[लृट्] is the general future; @deva[लुट्] specifically marks a non-today future:
+This is what separates it from @deva[लृट्], which is the general future:
 
 - @deva[श्वः कर्ता] "He will do (it) tomorrow"
 - @deva[श्वो भोक्ता] "He will eat tomorrow"
 - @deva[परश्वः गन्ता] "He will go day after tomorrow"
 
-In practice, @deva[लृट्] is used far more commonly; @deva[लुट्] appears in Vedic literature and when emphasizing the certainty or definite nature of a future event.
+@deva[लृट्] is much the commoner. @deva[लुट्] is used mostly with a word for a later day, such as @deva[श्वः] "tomorrow".
 
 ---
 
@@ -70,14 +70,14 @@ In practice, @deva[लृट्] is used far more commonly; @deva[लुट्] 
 
 When @deva[लुट्] follows, the suffix @deva[तासि] is added after the root (while @deva[लृट्] gets @deva[स्य]).
 
-@deva[तासि] is realized as @deva[ता]: the @deva[स्] and @deva[इ] are indicatory. The @deva[इ] of @deva[तासि] indicates that root-final nasals are not dropped:
+The @deva[इ] of @deva[तासि] is a marker. In the third person the end of @deva[तास्] is lost before the endings of @ref[2.4.85], and @deva[ता] remains:
 
 - @deva[मन्] + @deva[तासि] → @deva[मन्ता] "he will think" (nasal retained)
 - @deva[कृ] + @deva[तासि] → @deva[कर्ता] "he will do"
 - @deva[गम्] + @deva[तासि] → @deva[गन्ता] "he will go"
 - @deva[दा] + @deva[तासि] → @deva[दाता] "he will give"
 
-The resulting form (@deva[कर्ता], @deva[दाता], etc.) looks identical to the agent noun — and that is the design: the periphrastic future literally says "he is a doer" for "he will do."
+@deva[कर्ता] and @deva[दाता] are in form the same as the nouns "doer" and "giver".
 
 ---
 
@@ -128,7 +128,7 @@ The standard @deva[तिङ्] endings substitute for @deva[ल]. For 1st and 
 
 ## concept - @deva[लुट्] in Literature
 
-The periphrastic future is relatively rare in Classical Sanskrit but meaningful when it appears:
+@deva[लुट्] is rare in Classical Sanskrit:
 
 **1. Definite future with time adverbs:**
 
@@ -142,7 +142,7 @@ The @deva[लुट्] 3rd person forms are indistinguishable from agent nouns:
 - @deva[दाता] = "giver" = "he will give"
 - @deva[हर्ता] = "taker" = "he will take"
 
-Context determines which reading applies. In @deva[श्वः कर्ता], the time adverb @deva[श्वः] ("tomorrow") signals the future tense reading.
+The sentence shows which is meant. In @deva[श्वः कर्ता], "he will do it tomorrow", @deva[श्वः] marks the future.
 
 **Common @deva[लुट्] / agent noun forms:**
 

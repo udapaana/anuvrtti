@@ -19,7 +19,7 @@ The whole derivation:
 
 @prakriya[gam + laT + tip]
 
-The rules one by one:
+The steps below give the rules one by one.
 
 ---
 
@@ -27,7 +27,7 @@ The rules one by one:
 
 Our inputs:
 
-1. **Root** (@deva[धातु]): @deva[गम्] "to go" — listed in the Dhātupāṭha as @deva[गम्ऌ] (Class 1, Bhvādi)
+1. **Root** (@deva[धातु]): @deva[गम्] "to go" — listed in the Dhātupāṭha as @deva[गमॢ] (Class 1, Bhvādi)
 2. **Meaning**: present tense, active voice, third person singular
 3. **Class**: Bhvādi (Class 1) — takes @deva[शप्] as its @deva[विकरण]
 
@@ -111,7 +111,7 @@ In @deva[भवति] @ref[7.3.84] gave @deva[गुण] to the @deva[ऊ] of t
 
 @deva[हलन्त्यम्] — The final consonant of an affix is an @deva[इत्].
 
-The @deva[प्] of @deva[तिप्] and the @deva[श्] and @deva[प्] of @deva[शप्] are dropped by @ref[1.3.9]:
+By this rule the @deva[प्] of @deva[तिप्] and of @deva[शप्] is an @deva[इत्], and by @ref[1.3.8] so is the @deva[श्] of @deva[शप्]. All three are dropped by @ref[1.3.9]:
 
 > @deva[गच्छ्] + @deva[अ] + @deva[ति] = @deva[गच्छति]
 

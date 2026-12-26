@@ -14,7 +14,7 @@ prerequisites = ["tinganta-lat", "dhatu-ganas"]
 
 ## concept - The Most Common @term[kṛdanta] Forms
 
-@term[niṣṭhā] (@deva[क्त] and @deva[क्तवतु]) forms are everywhere in Sanskrit. Open any text and you'll find @deva[कृतम्] "done," @deva[उक्तम्] "said," @deva[गतः] "gone," @deva[दृष्टम्] "seen" on nearly every page. They're more frequent than @term[tiṅanta] forms.
+The participles in @deva[क्त] and @deva[क्तवतु] are together called @deva[निष्ठा]. They are met on nearly every page: @deva[कृतम्] "done", @deva[उक्तम्] "said", @deva[गतः] "gone", @deva[दृष्टम्] "seen". Much prose uses them where English has a past tense.
 
 Sanskrit has two @term[niṣṭhā] @term[pratyaya]:
 
@@ -70,12 +70,12 @@ This is why @deva[भुज्] + @deva[क्त] = @deva[भुक्त] (no 
 
 ## concept - The क Is a Marker
 
-The @deva[क्] in @deva[क्त] is not pronounced — it's @deva[इत्] by @ref[1.3.8]. What remains is just @deva[त]. But that silent @deva[क्] does critical work:
+The @deva[क्] of @deva[क्त] is an @deva[इत्] by @ref[1.3.8], and what is pronounced is @deva[त]. The @deva[क्] has two effects:
 
 1. It makes the affix @deva[कित्], blocking @deva[गुण/वृद्धि]
 2. It triggers @deva[सम्प्रसारण] in certain roots (@ref[6.1.15])
 
-Without this marker, we'd get wrong forms: \*@deva[भोक्त] instead of @deva[भुक्त], \*@deva[वक्त] instead of @deva[उक्त].
+Without it we should have \*@deva[भोक्त] for @deva[भुक्त], and \*@deva[वक्त] for @deva[उक्त].
 
 ---
 
@@ -150,20 +150,20 @@ This rule produces the characteristic @deva[न] in many common participles:
 
 @sutra[3.4.72]
 
-Normally @deva[क्त] is passive ("cooked" = "that which was cooked"). But with these roots, it's **active**:
+@deva[क्त] usually has a passive sense: @deva[पक्व] is "that which was cooked". After these roots it may have an **active** one:
 
 - @deva[गतः] = "one who went" (not "that which was gone to")
 - @deva[स्थितः] = "one who stood"
 - @deva[जातः] = "one who was born"
 - @deva[प्रविष्टः] = "one who entered"
 
-This is why @deva[रामो वनं गतः] means "Rāma who went to the forest" — @deva[गतः] refers to the agent @deva[राम], not the object.
+So @deva[रामो वनं गतः] is "Rāma went to the forest". @deva[गतः] describes the agent, @deva[राम].
 
 ---
 
 ## concept - Common Past Participle Forms
 
-Here are high-frequency forms you'll encounter constantly:
+Some common forms:
 
 | Root        | Meaning | @deva[क्त] form | @deva[क्तवतु] form |
 | ----------- | ------- | --------------- | ------------------ |
@@ -178,16 +178,16 @@ Here are high-frequency forms you'll encounter constantly:
 | @deva[लिख्] | write   | @deva[लिखितम्]  | @deva[लिखितवान्]   |
 | @deva[पठ्]  | read    | @deva[पठितम्]   | @deva[पठितवान्]    |
 
-Notice the split: some roots attach @deva[त] directly (@deva[कृतम्], @deva[गतम्]); others insert @deva[इ] (@deva[लिखितम्], @deva[पठितम्]). The @deva[इ] is the @deva[इट्] augment — whether it appears depends on the root.
+Some roots take @deva[त] directly (@deva[कृतम्], @deva[गतम्]), and others have @deva[इ] before it (@deva[लिखितम्], @deva[पठितम्]). This @deva[इ] is the augment @deva[इट्], and it depends on the root.
 
 ---
 
 ## concept - What's Next
 
-Past participles are the gateway to more advanced Sanskrit. With @deva[क्त] and @deva[क्तवतु], you can now:
+With @deva[क्त] and @deva[क्तवतु] a reader can:
 
 - Read narrative prose (which heavily uses @deva[क्त] forms in place of finite verbs)
 - Form compound adjectives: @deva[सुकृतम्] "well-done," @deva[दुरुक्तम्] "badly said"
 - Build periphrastic tenses: @deva[कृतवान् अस्ति] ≈ "he has done"
 
-Next: **@deva[क्त्वा]** (absolutive) — another essential @deva[कृत्] affix that creates "having done X" forms.
+Next: **@deva[क्त्वा]**, which makes forms meaning "having done".

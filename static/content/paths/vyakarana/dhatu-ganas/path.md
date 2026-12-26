@@ -16,7 +16,7 @@ prerequisites = ["tinganta-lat"]
 
 In the @deva[लट्] path, you learned that the @term[pratyaya] @deva[शप्] (= @deva[अ]) goes between @term[dhātu] and ending: @deva[भू] + @deva[अ] + @deva[ति] = @deva[भवति]. This works for Class 1 @term[dhātu]. But Sanskrit has **ten classes**, and each class uses a different @term[pratyaya] in that slot.
 
-This intermediate @term[pratyaya] is called the @term[vikaraṇa] (class marker). It's the single feature that distinguishes the conjugation classes. @deva[भू] takes @deva[शप्] (= @deva[अ]), but @deva[तुद्] takes @deva[श] (= @deva[अ] with accent difference), @deva[तन्] takes @deva[उ], and @deva[क्री] takes @deva[श्ना] (= @deva[ना]).
+This affix is called @deva[विकरण], and it is what distinguishes the classes. @deva[भू] takes @deva[शप्], which is @deva[अ]. @deva[तुद्] takes @deva[श], which is also @deva[अ] but allows no @deva[गुण]. @deva[तन्] takes @deva[उ], and @deva[क्री] takes @deva[श्ना], which is @deva[ना].
 
 Pāṇini groups all ~2000 roots in the @deva[धातुपाठ] (root catalog) into ten lists. The first root of each list names the class: @deva[भू] starts Class 1 → @deva[भ्वादि], @deva[अद्] starts Class 2 → @deva[अदादि], etc.
 
@@ -64,7 +64,7 @@ This rule establishes the category. The @deva[धातुपाठ] — Pāṇi
 
 @sutra[3.1.68]
 
-@deva[शप्] is the **default** @deva[विकरण]. It applies to all roots unless overridden by a more specific rule. After removing markers (@deva[श्] and @deva[प्] are @deva[इत्]), the affix is just @deva[अ].
+@deva[शप्] is the general rule, and applies wherever no other does. Its @deva[श्] and @deva[प्] are @deva[इत्], and the affix is @deva[अ].
 
 This @deva[अ] triggers @deva[गुण] of the root vowel (@ref[7.3.84]):
 
@@ -84,7 +84,7 @@ This @deva[अ] triggers @deva[गुण] of the root vowel (@ref[7.3.84]):
 
 @sutra[2.4.72]
 
-No @deva[विकरण] at all — the root connects directly to the ending. This makes Class 2 forms look very different because the root consonant meets the ending consonant directly:
+There is no @deva[विकरण], and the ending is joined to the root itself. When the root ends in a consonant, two consonants meet:
 
 - @deva[अद्] + @deva[ति] → @deva[अत्ति] "he eats" (the @deva[द्] + @deva[ति] undergoes consonant sandhi)
 - @deva[हन्] + @deva[ति] → @deva[हन्ति] "he kills"
@@ -158,7 +158,7 @@ The alternation @deva[नो]//@deva[नु] (strong//weak) is characteristic of
 
 @sutra[3.1.77]
 
-The affix is @deva[अ] (same sound as Class 1's @deva[शप्]!), but with an accent difference that blocks guṇa. So Class 6 roots keep their original vowel:
+The affix is @deva[अ], as in Class 1. But @deva[शप्] is marked with @deva[प्] and @deva[श] is not, and by @ref[1.2.4] there is no @deva[गुण] before a @deva[सार्वधातुक] affix without this marker. So the roots of Class 6 keep their vowel:
 
 - @deva[तुद्] + @deva[अ] + @deva[ति] → @deva[तुदति] "he strikes" (no guṇa — contrast with Class 1)
 - @deva[लिख्] + @deva[अ] + @deva[ति] → @deva[लिखति] "he writes"
@@ -177,14 +177,12 @@ The affix is @deva[अ] (same sound as Class 1's @deva[शप्]!), but with an
 
 @sutra[3.1.78]
 
-This is the most unusual class. The @deva[म्] marker in @deva[श्नम्] indicates that the affix is inserted **inside** the root — after the last vowel, not after the whole root:
+The @deva[म्] of @deva[श्नम्] is a marker. By @ref[1.1.47] it places the affix **inside** the root, after the last vowel:
 
 - @deva[रुध्] → @deva[रु] + @deva[न] + @deva[ध्] + @deva[ति] → @deva[रुणद्धि] "he obstructs"
 - @deva[भिद्] → @deva[भि] + @deva[न] + @deva[द्] + @deva[ति] → @deva[भिनत्ति] "he splits"
 - @deva[छिद्] → @deva[छि] + @deva[न] + @deva[द्] + @deva[ति] → @deva[छिनत्ति] "he cuts"
 - @deva[युज्] → @deva[यु] + @deva[न] + @deva[ज्] + @deva[ति] → @deva[युनक्ति] "he joins"
-
-The nasal @deva[न] splits the root in two. This infix pattern is found in many other Indo-European languages (Latin _ru-m-po_ "I break" from _rup-_).
 
 ---
 
@@ -222,7 +220,7 @@ The affix is @deva[ना] (strong) // @deva[नी] (weak). It appears between 
 - @deva[ग्रह्] + @deva[ना] + @deva[ति] → @deva[गृह्णाति] "he seizes"
 - @deva[प्री] + @deva[ना] + @deva[ति] → @deva[प्रीणाति] "he pleases"
 
-Class 9 includes several high-frequency verbs: @deva[ज्ञा] "to know" and @deva[ग्रह्] "to seize."
+Two verbs of this class are met constantly: @deva[ज्ञा] "to know" and @deva[ग्रह्] "to seize".
 
 ---
 
@@ -234,19 +232,17 @@ Class 9 includes several high-frequency verbs: @deva[ज्ञा] "to know" and
 
 @sutra[3.1.25]
 
-Class 10 is unique — its @deva[विकरण] is @deva[णिच्], the same affix used for **causatives**. The @deva[ण] marker triggers @deva[वृद्धि] of the root vowel. After removing markers, the affix is @deva[इ], and this @deva[इ] then takes @deva[शप्] (= @deva[अ]) on top of it:
+The affix of Class 10 is @deva[णिच्], which also makes **causatives**. Its @deva[ण्] causes @deva[वृद्धि] of the vowel of the root. What remains is @deva[इ], and after it comes @deva[शप्] (= @deva[अ]):
 
 - @deva[चुर्] + @deva[णिच्] + @deva[शप्] + @deva[ति] → @deva[चोरयति] "he steals"
 - @deva[कथ्] + @deva[णिच्] + @deva[शप्] + @deva[ति] → @deva[कथयति] "he tells"
 - @deva[गण्] + @deva[णिच्] + @deva[शप्] + @deva[ति] → @deva[गणयति] "he counts"
 
-Because the structure is identical to causatives, there's ongoing debate in traditional grammar about whether Class 10 is a true @deva[गण] or just a subcase of the causative.
-
 ---
 
-## concept - Recognizing Classes in the Wild
+## concept - How to Recognize the Class
 
-When you encounter an unknown verb form, the @deva[विकरण] is your biggest clue:
+What stands between the root and the ending shows the class:
 
 | If you see...                             | It's likely...    | Class |
 | ----------------------------------------- | ----------------- | ----- |
@@ -265,7 +261,7 @@ When you encounter an unknown verb form, the @deva[विकरण] is your bigg
 
 ## concept - Common Roots by Class
 
-Here are frequently encountered roots organized by class:
+Some common roots of each class:
 
 **Class 1** (@deva[भ्वादि]) — largest class:
 @deva[भू] "be," @deva[गम्] "go," @deva[पच्] "cook," @deva[नी] "lead," @deva[पठ्] "read," @deva[वद्] "speak," @deva[नम्] "bow," @deva[हस्] "laugh"
@@ -301,14 +297,14 @@ Here are frequently encountered roots organized by class:
 
 ## concept - What's Next
 
-You now understand the @deva[विकरण] system — the ten different affixes that go between root and ending. This is essential for:
+The ten @deva[विकरण] stand between the root and the ending. To know them is of use in three ways:
 
-- **Reading**: When you see @deva[जुहोति], you know it's Class 3 (reduplication, no @deva[शप्])
-- **Derivation**: The @deva[गण] determines which @deva[विकरण] rule fires in the prakriyā
-- **Vocabulary**: Knowing a root's class lets you conjugate it in any tense
+- **Reading**: @deva[जुहोति] is reduplicated and has no @deva[शप्], and so its root is of Class 3
+- **Derivation**: the class decides which rule gives the @deva[विकरण]
+- **Vocabulary**: a root learnt with its class can be conjugated in every form that takes a @deva[विकरण]
 
 Next paths to explore:
 
-- **Prakriyā paths**: See how different @deva[विकरण] choices play out in full derivations
-- **Other लकाराः**: The @deva[विकरण] system applies to all @deva[सार्वधातुक] tenses (present, imperative, imperfect, optative)
-- **Non-सार्वधातुक tenses**: Future, perfect, and aorist use different mechanisms entirely
+- **Prakriyā paths**: whole derivations, with different @deva[विकरण]
+- **The other @deva[सार्वधातुक] forms**: the imperative, the imperfect and the optative take a @deva[विकरण] too
+- **The rest**: the future, the perfect and the aorist do not

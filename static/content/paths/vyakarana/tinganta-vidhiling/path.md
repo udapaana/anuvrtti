@@ -14,7 +14,7 @@ prerequisites = ["tinganta-lat"]
 
 ## concept - @deva[विधिलिङ्] — The Optative
 
-@deva[विधिलिङ्] is one of the most versatile moods in Sanskrit, covering commands, invitations, wishes, possibilities, and polite requests. It corresponds roughly to English "should," "would," "may," "let him," or "ought to."
+@deva[विधिलिङ्] is used for commands, invitations, wishes, possibilities and polite requests. English has "should", "would", "may" and "let him" for these.
 
 **Paradigm of @deva[भू] (be) — @deva[विधिलिङ्]:**
 
@@ -59,7 +59,7 @@ The characteristic marker is @deva[यासुट्] (realized as @deva[-य�
 | @deva[सम्प्रश्न] | question    | "should one...?" | @deva[किं कुर्यात्] "what should he do?"     |
 | @deva[प्रार्थना] | prayer      | "may it be"      | @deva[जीवेत्] "may he live"                  |
 
-This wide range makes @deva[विधिलिङ्] the go-to mood for prescriptions, advice, and general statements of duty.
+It is the usual form in books of conduct, for what one ought to do.
 
 ---
 
@@ -118,8 +118,6 @@ In benediction, @deva[यासुट्] is treated as @deva[कित्] (hav
 - @deva[कुर्वीरन्]
 - @deva[सेवेरन्]
 
-This is a special replacement specific to the optative mood.
-
 ---
 
 ## @ref[3.4.106] - इटोऽत्
@@ -163,7 +161,7 @@ In @deva[आशीर्लिङ्], @deva[स्] is retained: @deva[क्�
 
 ## concept - @deva[विधिलिङ्] in Literature
 
-The optative is pervasive in Sanskrit literature, especially in:
+The optative is common everywhere, and especially in:
 
 **1. Legal/prescriptive texts (@deva[धर्मशास्त्र]):**
 

@@ -16,7 +16,7 @@ prerequisites = ["introduction"]
 
 The suffixes @deva[अण्] (= @deva[अ] with @deva[वृद्धि]) and @deva[ठक्] (= @deva[इक]) are the primary @deva[तद्धित] affixes for expressing relationships — "belonging to X," "descended from X," "coming from X," or "relating to X."
 
-**Core mechanism:** The base noun undergoes @deva[वृद्धि] of its first vowel, then receives the suffix.
+**How they are formed:** the first vowel of the noun takes @deva[वृद्धि], and the affix is added.
 
 | Type       | Base              | Suffix     | Result             | Meaning               |
 | ---------- | ----------------- | ---------- | ------------------ | --------------------- |
@@ -29,7 +29,7 @@ The suffixes @deva[अण्] (= @deva[अ] with @deva[वृद्धि]) and 
 | Relation   | @deva[नौ] (boat)  | @deva[ठक्] | @deva[नाविकः]      | boatman               |
 | Relation   | @deva[इतिहास]     | @deva[ठक्] | @deva[ऐतिहासिकः]   | historical            |
 
-Note how @deva[वृद्धि] of the first vowel is the hallmark: @deva[अ] → @deva[आ], @deva[इ] → @deva[ऐ], @deva[उ] → @deva[औ].
+The first vowel shows the affix: @deva[अ] has become @deva[आ], @deva[इ ऐ], and @deva[उ औ].
 
 ---
 
@@ -71,7 +71,7 @@ This is one of the most important @deva[तद्धित] functions: creating 
 
 @deva[वृद्धि] substitutes for the **first vowel** of the stem when a @deva[तद्धित] affix with indicatory @deva[ञ्] or @deva[ण्] follows.
 
-This is the mechanical heart of the @deva[अण्] derivation:
+This is how it applies with @deva[अण्]:
 
 | Base          | First vowel         | @deva[वृद्धि] | Result                       |
 | ------------- | ------------------- | ------------- | ---------------------------- |
@@ -134,7 +134,7 @@ An affix comes after a word in the Locative case in the sense of "who stays/orig
 
 **Key Terms:** @deva[य], @deva[अण्]
 
-Final @deva[अ] of a stem is deleted before @deva[अण्] and similar vowel-initial suffixes. This is how the stem and suffix combine smoothly:
+A final @deva[अ] or @deva[इ] of the stem is dropped before @deva[अण्] and other affixes that begin with a vowel:
 
 - @deva[शिव] + @deva[अ] → @deva[शिव्] + @deva[अ] → @deva[शैवः] (after @deva[वृद्धि])
 - @deva[विष्णु] + @deva[अ] → @deva[वैष्णवः]
@@ -157,8 +157,6 @@ Various suffixes like @deva[ठक्] (= @deva[इक]) create professional, to
 | @deva[शास्त्र]   | @deva[शास्त्रीयः] | scientific, śāstric           |
 | @deva[लोक]       | @deva[लौकिकः]     | worldly, popular              |
 | @deva[पौराण]     | @deva[पौराणिकः]   | puranic, relating to Purāṇas  |
-
-Many of these derivatives survive as common words in modern Indian languages.
 
 ---
 

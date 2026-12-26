@@ -12,13 +12,13 @@ estimatedTime = "30 minutes"
 prerequisites = ["prakarana-it-samjna", "kridanta-ktva"]
 +++
 
-## concept - The Absolutive: "Having Done X..."
+## concept - कृत्वा, "Having Done"
 
-The absolutive (@deva[क्त्वा]) expresses a completed action before another: "having done X, [he did Y]."
+The form in @deva[क्त्वा] says that one action is over before another: "having done X, he did Y."
 
-@deva[भोजनं कृत्वा गच्छति] — "Having eaten (lit. having done eating), he goes."
+@deva[भोजनं कृत्वा गच्छति] — "Having taken his meal, he goes."
 
-This path traces how Pāṇini's system derives @deva[कृत्वा] from the root @deva[कृ] "to do." Unlike finite verbs, this is a @term[kṛdanta] — a verbal derivative that functions as an indeclinable.
+This path derives @deva[कृत्वा] from the root @deva[कृ] "to do". The word is not a finite verb. It is made with a @deva[कृत्] affix, and it does not change.
 
 @prakriya[kR + ktvA]
 
@@ -36,17 +36,17 @@ The @deva[डु] and @deva[ञ्] in @deva[डुकृञ्] are markers (@t
 
 ---
 
-## 3.4.21 - Add the Absolutive Suffix
+## 3.4.21 - Add the Affix क्त्वा
 
 **Key Terms:** ktvā, samānakartṛka
 
-@deva[समानकर्तृकयोः पूर्वकाले] — When actions share the same agent and one precedes the other in time, [the prior action takes @deva[क्त्वा]].
+@deva[समानकर्तृकयोः पूर्वकाले] — When two actions have the same agent, @deva[क्त्वा] comes after the root that expresses the earlier.
 
-This rule triggers the addition of @deva[क्त्वा]:
+Here the doing comes before the going, and the agent is the same:
 
 > @deva[कृ] + @deva[क्त्वा]
 
-The suffix @deva[क्त्वा] marks the action as completed BEFORE another action by the SAME agent. "Having done" implies "then [the same person] did something else."
+If the agents were different, @deva[क्त्वा] could not be used.
 
 ---
 
@@ -56,26 +56,24 @@ The suffix @deva[क्त्वा] marks the action as completed BEFORE anothe
 
 @deva[लशक्वतद्धिते] — In non-@term[taddhita] affixes, initial @deva[ल्], @deva[श्], or gutturals are @term[it].
 
-The @deva[क्] at the beginning of @deva[क्त्वा] is a guttural. Since @deva[क्त्वा] is a @term[kṛt] suffix (not @term[taddhita]), the @deva[क्] is @term[it]:
+@deva[क्त्वा] is a @deva[कृत्] affix and not a @deva[तद्धित], and its first sound @deva[क्] is a guttural. So the @deva[क्] is an @deva[इत्]:
 
 > @deva[क्त्वा] → @term[it] = @deva[क्], pronounced part = @deva[त्वा]
 
-This @deva[क्] has a crucial function: it makes the suffix @term[kit] ("having @deva[क्] as @term[it]").
+An affix with this marker is called @deva[कित्], and the next rule speaks of such affixes.
 
 ---
 
-## 1.1.5 - Block Guṇa
+## 1.1.5 - No गुण
 
 **Key Terms:** kit, ṅit, guṇa
 
 @deva[क्ङिति च] — @term[guṇa] and @term[vṛddhi] do NOT apply when the affix is @term[kit] or @term[ṅit].
 
-Because @deva[क्त्वा] is @term[kit], the root vowel @deva[ऋ] does NOT strengthen to @deva[अर्] (guṇa). Compare:
+By @ref[7.3.84] the @deva[ऋ] of @deva[कृ] would take @deva[गुण] before @deva[त्वा]. This rule forbids it, for @deva[क्त्वा] is @deva[कित्]. Compare:
 
 - @deva[कृ] + @deva[क्त्वा] → @deva[कृत्वा] (no guṇa, kit blocks it)
 - @deva[कृ] + @deva[तव्य] → @deva[कर्तव्य] (guṇa applies, no kit)
-
-This is why the @deva[क्] marker exists — to preserve the root vowel.
 
 ---
 
@@ -89,31 +87,31 @@ The @deva[क्] is now deleted:
 
 > @deva[कृ] + @deva[क्त्वा] → @deva[कृ] + @deva[त्वा]
 
-But the @deva[क्]'s effect (blocking guṇa) has already applied. The marker did its job and disappears.
+The @deva[क्] is gone, but the affix is still @deva[कित्], and the @deva[ऋ] remains.
 
 ---
 
-## 6.1.71 - Combine Root and Suffix
+## 6.1.71 - The Augment तुक्
 
-**Key Terms:** hrasvasya, piti, kṛti
+**Key Terms:** तुक्, पित्
 
-@deva[ह्रस्वस्य पिति कृति तुक्] — Before a @term[pit] @term[kṛt] suffix, a short vowel gets @deva[तुक्] augment.
+@deva[ह्रस्वस्य पिति कृति तुक्] — Before a @deva[कृत्] affix marked with @deva[प्], a root in a short vowel takes the augment @deva[तुक्] (= @deva[त्]).
 
-Wait — does @deva[क्त्वा] trigger @deva[तुक्]? Let's check: @deva[क्त्वा] is @term[kit] (has @deva[क्]), not @term[pit]. So this rule does NOT apply.
-
-The root @deva[कृ] directly attaches to @deva[त्वा]:
+@deva[क्त्वा] is not marked with @deva[प्], and the rule does not apply to it. @deva[कृ] and @deva[त्वा] are simply joined:
 
 > @deva[कृ] + @deva[त्वा] → @deva[कृत्वा]
 
+But @deva[ल्यप्], which replaces @deva[क्त्वा] after a prefix, is marked with @deva[प्]. That is why @deva[प्रकृत्य] has a @deva[त्].
+
 ---
 
-## 1.1.40 - Mark as Indeclinable
+## 1.1.40 - The Word Is an अव्यय
 
 **Key Terms:** ktvā, avyaya
 
 @deva[क्त्वातोसुन्कसुनः] — [Words ending in] @deva[क्त्वा], @deva[तोसुन्], or @deva[कसुन्] are @term[avyaya].
 
-The resulting form @deva[कृत्वा] is now classified as @term[avyaya] — an indeclinable. It takes no case endings. It functions as an adverb modifying the main verb.
+So @deva[कृत्वा] is an indeclinable, and takes no case ending that can be heard. It goes with the main verb.
 
 ---
 
@@ -131,22 +129,22 @@ Final form: **@deva[कृत्वा]** — "having done"
 
 ---
 
-## concept - Why the क् Marker Matters
+## concept - What the Marker Does
 
-Compare these two suffixes from the same root:
+Two affixes after the same root:
 
 | Suffix | @term[it] status | Root treatment | Result |
 |--------|------------------|----------------|--------|
 | @deva[क्त्वा] | @term[kit] | No guṇa | @deva[कृत्वा] |
 | @deva[तव्य] | Not @term[kit] | Guṇa applies | @deva[कर्तव्य] |
 
-The silent @deva[क्] in @deva[क्त्वा] controls vowel behavior across hundreds of forms. This is the power of the @term[it]-system.
+The two differ in the marker @deva[क्], and so in the vowel of the root.
 
 ---
 
 ## concept - Try Other Roots
 
-The same pattern applies to other roots:
+Three other roots with the same affix:
 
 @prakriya[bhU + ktvA]{collapsed}
 
@@ -154,7 +152,7 @@ The same pattern applies to other roots:
 
 @prakriya[gam + ktvA]{collapsed}
 
-@deva[गम्] → @deva[गत्वा] "having gone" (note: @deva[म्] → zero by special rule)
+@deva[गम्] → @deva[गत्वा] "having gone" (the @deva[म्] is dropped by @ref[6.4.37])
 
 @prakriya[pac + ktvA]{collapsed}
 
@@ -164,11 +162,11 @@ The same pattern applies to other roots:
 
 ## concept - The Absolutive with Prefixes
 
-When a root has a prefix (@term[upasarga]), a different suffix is used: @deva[ल्यप्] instead of @deva[क्त्वा].
+After a prefix @deva[क्त्वा] is replaced by @deva[ल्यप्].
 
-@deva[प्र] + @deva[कृ] + absolutive → @deva[प्रकृत्य] (not *@deva[प्रकृत्वा])
+@deva[प्र] + @deva[कृ] → @deva[प्रकृत्य] (not \*@deva[प्रकृत्वा])
 
-This is governed by @ref[7.1.37]: @deva[समासेऽनञ्पूर्वे क्त्वो ल्यप्] — In a compound (except with @deva[अ-नञ्]), @deva[क्त्वा] is replaced by @deva[ल्यप्].
+The rule is @ref[7.1.37], @deva[समासेऽनञ्पूर्वे क्त्वो ल्यप्]: in a compound whose first member is not the negative @deva[अ], @deva[ल्यप्] replaces @deva[क्त्वा].
 
 @prakriya[pra + kR + lyap]{collapsed}
 
@@ -176,10 +174,10 @@ This is governed by @ref[7.1.37]: @deva[समासेऽनञ्पूर्�
 
 ## concept - What's Next
 
-Now you've seen how @term[kṛt] suffixes attach differently from @term[tiṅ] endings. Explore:
+Three other affixes that are added to a root:
 
 - **@deva[क्त]** — The past participle suffix (also @term[kit], so no guṇa): @deva[कृ] → @deva[कृत]
 - **@deva[तव्य]** — The gerundive (not @term[kit], so guṇa applies): @deva[कृ] → @deva[कर्तव्य]
 - **@deva[तृच्]** — The agent noun suffix: @deva[कृ] → @deva[कर्तृ] (with guṇa)
 
-The @term[it]-markers in each suffix determine root treatment.
+Whether the root takes @deva[गुण] depends in each case on the marker.

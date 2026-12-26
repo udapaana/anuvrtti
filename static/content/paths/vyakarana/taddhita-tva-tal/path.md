@@ -14,7 +14,7 @@ prerequisites = ["introduction"]
 
 ## concept - Abstract Nouns in Sanskrit
 
-The suffixes @deva[त्व] and @deva[तल्] (realized as @deva[ता]) convert any noun or adjective into an abstract noun expressing "the state or nature of being X." They function like English "-ness," "-ity," or "-hood."
+@deva[त्व] and @deva[तल्] (which becomes @deva[ता]) are added to a noun or an adjective, and make a noun that means "being X". English has "-ness", "-ity" and "-hood" for this.
 
 **Core pattern:** stem + @deva[त्व] / @deva[ता] → abstract noun (always neuter for @deva[त्व], feminine for @deva[ता])
 
@@ -28,7 +28,7 @@ The suffixes @deva[त्व] and @deva[तल्] (realized as @deva[ता]) c
 | @deva[बहु]    | many    | @deva[बहुत्वम्]    | @deva[बहुता]    | plurality        |
 | @deva[सत्य]   | true    | @deva[सत्यत्वम्]   | @deva[सत्यता]   | truth            |
 
-Both suffixes convey the same meaning; the choice is largely stylistic. @deva[त्व] forms (neuter) are more common in philosophical texts, while @deva[ता] forms (feminine) appear frequently in poetry and general usage.
+Both have the same meaning. A word may be found with either, and some are commonly used with one only.
 
 ---
 
@@ -51,11 +51,9 @@ Note: @deva[भाव] here means "abstract state" — the essential nature or c
 
 ---
 
-## @ref[6.4.155] - त्वातलोः
+## concept - The Stem Before त्व and ता
 
-**Key Terms:** @deva[त्व], @deva[ता]
-
-Specific stem-final changes occur before @deva[त्व] and @deva[ता]. This rule governs how the base stem adjusts before these suffixes.
+The stem is usually unchanged.
 
 **Stem adjustments before @deva[त्व] / @deva[ता]:**
 
@@ -67,69 +65,27 @@ Specific stem-final changes occur before @deva[त्व] and @deva[ता]. Thi
 | @deva[ई]-final | @deva[नदी] (river)   | @deva[नदीत्वम्]   | @deva[नदीता]   |
 | Consonant      | @deva[राजन्] (king)  | @deva[राजत्वम्]   | @deva[राजता]   |
 
-For consonant-final stems, the final consonant often drops before @deva[त्व] / @deva[ता] (e.g., @deva[राजन्] → @deva[राज-] before the suffix).
+A stem in @deva[न्] loses it by @ref[8.2.7], as before @deva[भ्याम्]: @deva[राजन्] has @deva[राजत्वम्].
 
 ---
 
-## @ref[7.4.32] - अस्य च्वौ
+## concept - Names of the Numbers
 
-**Key Terms:** @deva[अ], @deva[त्व], @deva[च्वि]
+The numerals form such nouns too:
 
-The @deva[अ] of certain stems undergoes changes in the @deva[च्वि]-construction ("becoming X"). This interacts with @deva[त्व] in philosophical contexts where transformation is discussed.
-
-The @deva[च्वि] construction expresses "becoming what one was not before":
-
-- @deva[कृष्णः अकृष्णः सन् कृष्णी-भवति] "what was not black becomes black"
-- @deva[शुक्लः अशुक्लः सन् शुक्ली-भवति]
-
-This relates to @deva[त्व] / @deva[ता] because both address the abstract essence or state.
-
----
-
-## @ref[6.1.66] - लोपो व्योर्वलि
-
-**Key Terms:** @deva[लोप], @deva[त्व]
-
-The semi-vowels @deva[व्] and @deva[य्] are elided before @deva[वल्] consonants. This affects the junction between certain stems and @deva[त्व]:
-
-- @deva[भ्रू] (eyebrow) + @deva[त्व] → the @deva[व्] glide does not appear: @deva[भ्रूत्वम्]
-- @deva[गो] + @deva[त्व] → @deva[गोत्वम्] (the @deva[व्] that might arise is elided)
-
----
-
-## @ref[7.3.84] - सार्वधातुकार्धधातुकयोः
-
-**Key Terms:** @deva[गुण], @deva[त्व]
-
-@deva[गुण] substitutes for @deva[इक्] before @deva[सार्वधातुक] and @deva[आर्धधातुक] affixes. Since @deva[त्व] and @deva[ता] are @deva[तद्धित] (not @deva[आर्धधातुक]), @deva[गुण] does **not** apply before them.
-
-This is why the base vowel is preserved unchanged:
-
-- @deva[गुरु] + @deva[त्व] = @deva[गुरुत्वम्] (not \*@deva[गुरोत्वम्])
-- @deva[लघु] + @deva[त्व] = @deva[लघुत्वम्] (not \*@deva[लघोत्वम्])
-- @deva[मृदु] + @deva[ता] = @deva[मृदुता] (not \*@deva[मृदोता])
-
----
-
-## @ref[5.1.121] - तेः समुदाये
-
-**Key Terms:** @deva[समुदाय], @deva[त्व]
-
-The suffix may express collective sense (@deva[समुदाय]). @deva[बहुत्वम्] = "plurality, the state of being many" — this goes beyond simple abstraction to denote a collective property.
-
-Other collective uses:
+- @deva[बहुत्वम्] "being many"
 
 - @deva[एकत्वम्] "singularity, oneness"
 - @deva[द्वित्वम्] "duality, the state of being two"
 - @deva[त्रित्वम्] "triplicity"
 
-These are used extensively in the Aṣṭādhyāyī itself as grammatical technical terms: @deva[एकत्वम्] (singular number), @deva[द्वित्वम्] (dual number), @deva[बहुत्वम्] (plural number).
+The commentators use them for the three numbers of the grammar: @deva[एकत्वम्] is the singular, @deva[द्वित्वम्] the dual and @deva[बहुत्वम्] the plural.
 
 ---
 
 ## concept - @deva[त्व] / @deva[ता] in Philosophical Texts
 
-These suffixes are indispensable in Indian philosophical literature:
+The philosophical writers use such nouns constantly:
 
 | Term               | Meaning                          | Context                         |
 | ------------------ | -------------------------------- | ------------------------------- |

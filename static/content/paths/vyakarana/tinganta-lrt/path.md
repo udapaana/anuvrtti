@@ -6,7 +6,7 @@ titleSanskrit = "लृट्लकारः"
 label = "लृट्"
 track = "grammar"
 category = "tinganta"
-description = "Derive @deva[लृट्] (@term[bhaviṣyat]) forms. The first @term[ārdhadhātuka] @deva[लकार] — different @term[vikaraṇa] and ending patterns."
+description = "Derive @deva[लृट्] (@term[bhaviṣyat]) forms, with the affix @deva[स्य]."
 difficulty = "intermediate"
 estimatedTime = "2-3 hours"
 prerequisites = ["tinganta-lat", "dhatu-ganas"]
@@ -14,7 +14,7 @@ prerequisites = ["tinganta-lat", "dhatu-ganas"]
 
 ## concept - @deva[लृट्] — Simple Future
 
-@deva[लृट्] expresses @term[bhaviṣyat] (future) action. Unlike @deva[लट्] and @deva[लङ्] which use @term[sārvadhātuka] endings, @deva[लृट्] uses the @term[ārdhadhātuka] @term[vikaraṇa] @deva[स्य], making it structurally different.
+@deva[लृट्] is the future. In place of a @deva[विकरण] such as @deva[शप्] it has the affix @deva[स्य], which is ārdhadhātuka.
 
 **Core pattern:** root + (@deva[इट्]) + @deva[स्य] + ending
 
@@ -74,8 +74,6 @@ The affix @deva[लृट्] is used after a verb to express futurity (@deva[�
 
 When @deva[लृ] (covering @deva[लृट्] and @deva[लृङ्]) follows, the vikaraṇa @deva[स्य] is added after the root. When @deva[लुट्] follows, @deva[तासि] is added instead.
 
-The @deva[स्य] vikaraṇa is the defining marker of the simple future:
-
 - @deva[कृ] + @deva[स्य] + @deva[ति] → @deva[करिष्यति]
 - @deva[भू] + @deva[स्य] + @deva[ति] → @deva[भविष्यति]
 - @deva[गम्] + @deva[स्य] + @deva[ति] → @deva[गमिष्यति]
@@ -119,7 +117,7 @@ The augment @deva[इट्] is **not** added before an affix following a monosy
 | @deva[वच्]        | @deva[वक्ष्यति]   | @deva[गम्]       | @deva[गमिष्यति]  |
 | @deva[पच्]        | @deva[पक्ष्यति]   | @deva[लिख्]      | @deva[लेखिष्यति] |
 
-The @deva[सेट्] / @deva[अनिट्] distinction is crucial for forming correct futures.
+Which roots are @deva[अनिट्] must be learnt.
 
 ---
 
@@ -154,7 +152,7 @@ After @deva[र्] or @deva[ष्], the letter @deva[न्] becomes @deva[ण
 
 ---
 
-## @ref[6.4.62] - स्यसिच्सीयुट्तासिषु भावकर्मणोः
+## 6.4.62 - स्यसिच्सीयुट्तासिषु भावकर्मणोरुपदेशेऽज्झनग्रहदृशां वा चिण्वदिट् च
 
 **Key Terms:** @deva[स्य], @deva[तासि], @deva[भाव], @deva[कर्मन्]
 
