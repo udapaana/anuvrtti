@@ -121,6 +121,17 @@ export function samhitaOf(sentence: string, padaAt: (clean: string, ti: number) 
       out.push({ slp: cur, trail, from: [ti] });
       lastPada = clean; lastDual = !!info?.dual; open = !trail; return;
     }
+    /*
+      भोः keeps its ओ and drops the रु before any voiced sound: रु becomes य्
+      (8.3.17 भोभगोअघोअपूर्वस्य योऽशि), which is lost before a consonant
+      (8.3.22 हलि सर्वेषाम्) and before a vowel (8.3.20 ओतो गार्ग्यस्य). So भो मृग,
+      भो याति; the engine, joining any -ोः, writes भोर्मृग.
+    */
+    if (open && last && lastPada === 'भोः' && !/^[kKcCwWtTpPSzs]/.test(cur)) {
+      last.slp = last.slp.replace(/s$/, '');
+      out.push({ slp: cur, trail, from: [ti] });
+      lastPada = clean; lastDual = !!info?.dual; open = !trail; return;
+    }
     if (open && last) {
       const j = join(last.slp, cur);
       const sp = j.lastIndexOf(' ');
