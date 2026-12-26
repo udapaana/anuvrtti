@@ -255,9 +255,12 @@ chosen by what the word *is*:
   राज्ञः पुरुषः), the derivative's affix chain (गम् + त → गतः), or the sandhi
   split (वाक् + अत्र). This is `src/lib/reader/wordDecomp.ts`, and it **parses
   your free text** — so the shapes it keys on now matter:
-  - a compound's `text` note must lead with `विग्रह: <analysis>` — the analysis
-    is read up to the first `—` or `;`, so put the Devanagari members first and
-    any English gloss after a dash.
+  - a compound's kind (तत्पुरुष, बहुव्रीहि …) carries its विग्रह in the note's `en`,
+    the Sanskrit first and the English after a colon: `महत् बलम् यस्य: whose
+    strength is great`. The reader shows it under the meaning. The older form, a
+    `text` note that begins `विग्रह: <analysis>`, is read too. Every compound on
+    the path must have one, and `bun scripts/check-notes.ts` fails without it;
+    `--vigraha` lists them all.
   - a कृदन्त/तद्धित's citation `role` should spell the chain and end in the form:
     `… → base + affix → form` (as ex218's तृच्/त्व/मतुप् roles do). The strip
     extracts the `X + Y → Z` tail; a role with no arrow yields no strip.
