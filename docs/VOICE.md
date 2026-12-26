@@ -116,5 +116,5 @@ sūtra paths, and `bun run check` runs it. A figure on its list fails the build.
 seems to give the grammar a mind is only listed, because "the reader may find" is
 right and "the rule finds" is not, and a person must judge.
 
-It does not read the interface, and it knows only the figures that someone has already caught. When you catch a new one, add it to the script.
-It cannot tell whether a sentence is true.
+It does not read the interface, and it knows only the figures that someone has
+already caught. When you catch a new one, add it to the script. It cannot tell whether a sentence is true.

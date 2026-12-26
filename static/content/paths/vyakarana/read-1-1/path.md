@@ -16,7 +16,7 @@ prerequisites = ["introduction"]
 
 The first pāda of the @deva[अष्टाध्यायी] defines terms (@deva[संज्ञा]), and gives rules for reading other rules (@deva[परिभाषा]).
 
-You'll encounter:
+It treats:
 - **Vowel grades**: @deva[वृद्धि] and @deva[गुण] — the two levels of vowel strengthening
 - **Sound classes**: @deva[प्रत्याहार] abbreviations that group sounds
 - **Substitution rules**: How one sound replaces another
