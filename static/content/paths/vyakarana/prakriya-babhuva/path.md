@@ -204,7 +204,7 @@ The three languages have inherited it from a common ancestor.
 
 These paths treat related forms:
 
-- **Other perfect endings**: @deva[थल्] (2sg), @deva[वल्] (1sg), @deva[अतुस्] (3du)
+- **Other perfect endings**: @deva[थल्] (2sg), @deva[णल्] (1sg), @deva[अतुस्] (3du)
 - **Other reduplicated forms**: Intensive (@deva[यङ्]), desiderative (@deva[सन्])
-- **Irregular perfects**: @deva[विद्] → @deva[वेद] (no reduplication — @term[ṇijanta])
+- **The present @deva[वेद]**, "he knows": after @deva[विद्] the endings of @deva[लट्] are optionally replaced by @deva[णल्] and the rest, by @ref[3.4.83]. It is not @deva[लिट्], and so it is not reduplicated
 

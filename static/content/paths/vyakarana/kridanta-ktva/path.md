@@ -83,9 +83,9 @@ The affix @deva[क्त्वा] attaches to the root the same way @deva[क�
 | @deva[श्रु] | @deva[श्रुत्वा] | having heard  |
 | @deva[दा]   | @deva[दत्त्वा]  | having given  |
 | @deva[स्ना] | @deva[स्नात्वा] | having bathed |
-| @deva[पी]   | @deva[पीत्वा]   | having drunk  |
+| @deva[पा] | @deva[पीत्वा] | having drunk |
 
-Notice these follow the same patterns as @deva[क्त] (past participle): same samprasāraṇa, same sandhi changes.
+These changes are the same as before @deva[क्त]. But by @ref[1.2.18] @deva[क्त्वा] with the augment @deva[इट्] is not @deva[कित्], and so @deva[गुण] is not blocked: @deva[देवित्वा] "having played", from @deva[दिव्].
 
 ---
 
@@ -104,7 +104,7 @@ Some roots allow two forms:
 | @deva[शम्] | @deva[शमित्वा]  | @deva[शान्त्वा]    |
 | @deva[दम्] | @deva[दमित्वा]  | @deva[दान्त्वा]    |
 
-The form without @deva[इट्] shows the root changes directly (nasal → long vowel by @ref[6.4.15]).
+In the form without @deva[इट्] the vowel before the nasal becomes long, by @ref[6.4.15].
 
 ---
 
@@ -117,7 +117,7 @@ When the root has a prefix (@deva[उपसर्ग]), @deva[क्त्वा
 | @deva[कृत्वा] "having done"    | @deva[प्रकृत्य] "having done forth"                             |
 | @deva[गत्वा] "having gone"     | @deva[प्रगत्य] / @deva[आगत्य] "having gone forth / having come" |
 | @deva[भुक्त्वा] "having eaten" | @deva[उपभुज्य] "having enjoyed"                                 |
-| @deva[दृष्ट्वा] "having seen"  | @deva[निरीक्ष्य] "having examined"                              |
+| @deva[दृष्ट्वा] "having seen" | @deva[सन्दृश्य] "having seen" |
 
 The @deva[य] ending is also indeclinable and follows all the same rules about same agent and prior action.
 

@@ -24,10 +24,10 @@ The suffixes @deva[अण्] (= @deva[अ] with @deva[वृद्धि]) and 
 | Patronymic | @deva[दक्ष]       | @deva[इञ्] | @deva[दाक्षिः]     | descendant of Daksha  |
 | Patronymic | @deva[गर्ग]       | @deva[यञ्] | @deva[गार्ग्यः]    | of the Garga lineage  |
 | Place      | @deva[मथुरा]      | @deva[अण्] | @deva[माथुरः]      | of Mathura            |
-| Place      | @deva[पाटलिपुत्र] | @deva[अण्] | @deva[पाटलिपुत्रः] | of Pātaliputra        |
-| Relation   | @deva[वेद]        | @deva[ठक्] | @deva[वैदिकः]      | relating to the Vedas |
-| Relation   | @deva[नौ] (boat)  | @deva[ठक्] | @deva[नाविकः]      | boatman               |
-| Relation   | @deva[इतिहास]     | @deva[ठक्] | @deva[ऐतिहासिकः]   | historical            |
+| Place | @deva[पाटलिपुत्र] | @deva[वुञ्] | @deva[पाटलिपुत्रकः] | of Pāṭaliputra |
+| Relation | @deva[धर्म] | @deva[ठक्] | @deva[धार्मिकः] | righteous |
+| Relation | @deva[नौ] (boat) | @deva[ठन्] | @deva[नाविकः] | boatman |
+| Relation | @deva[इतिहास] | @deva[ठक्] | @deva[ऐतिहासिकः] | historical |
 
 The first vowel shows the affix: @deva[अ] has become @deva[आ], @deva[इ ऐ], and @deva[उ औ].
 
@@ -37,7 +37,7 @@ The first vowel shows the affix: @deva[अ] has become @deva[आ], @deva[इ ऐ
 
 **Key Terms:** @deva[अण्], @deva[तद्धित]
 
-The affix @deva[अण्] governs the rules up to @ref[4.4.2]. This is an @deva[अधिकार] (governing rule) that establishes @deva[अण्] as the default relational suffix throughout the @deva[तद्धित] section.
+This is an @deva[अधिकार], a heading. In the rules before @ref[4.4.2] the affix is @deva[अण्] unless another is named.
 
 @deva[अण्] has indicatory @deva[ण्], which triggers @deva[वृद्धि] of the first vowel (by @ref[7.2.117]). The realized form is just @deva[अ]:
 
@@ -60,7 +60,7 @@ This is one of the most important @deva[तद्धित] functions: creating 
 - @deva[उपगोः अपत्यम्] = @deva[औपगवः] "descendant of Upagu"
 - @deva[वसुदेवस्य अपत्यम्] = @deva[वासुदेवः] "son of Vasudeva" (= Kṛṣṇa)
 - @deva[द्रुपदस्य अपत्यम्] = @deva[द्रौपदी] "daughter of Drupada"
-- @deva[कुन्तीपुत्रस्य अपत्यम्] = @deva[कौन्तेयः] "son of Kuntī" (= Arjuna)
+- @deva[कुन्त्याः अपत्यम्] = @deva[कौन्तेयः] "son of Kuntī" (= Arjuna), with @deva[ढक्] by @ref[4.1.120]
 - @deva[पाण्डोः अपत्यम्] = @deva[पाण्डवः] "son of Pāṇḍu"
 
 ---
@@ -71,7 +71,7 @@ This is one of the most important @deva[तद्धित] functions: creating 
 
 @deva[वृद्धि] substitutes for the **first vowel** of the stem when a @deva[तद्धित] affix with indicatory @deva[ञ्] or @deva[ण्] follows.
 
-This is how it applies with @deva[अण्]:
+This is how it applies with @deva[अण्], @deva[यञ्] and @deva[इञ्]:
 
 | Base          | First vowel         | @deva[वृद्धि] | Result                       |
 | ------------- | ------------------- | ------------- | ---------------------------- |
@@ -79,7 +79,7 @@ This is how it applies with @deva[अण्]:
 | @deva[गर्ग]   | @deva[अ] → @deva[आ] | @deva[गार्ग]  | + @deva[य] = @deva[गार्ग्यः] |
 | @deva[दक्ष]   | @deva[अ] → @deva[आ] | @deva[दाक्ष]  | + @deva[इ] = @deva[दाक्षिः]  |
 | @deva[विष्णु] | @deva[इ] → @deva[ऐ] | @deva[वैष्णु] | + @deva[अ] = @deva[वैष्णवः]  |
-| @deva[सूर्य]  | @deva[ऊ] → @deva[औ] | @deva[सौर्य]  | = @deva[सौरः]                |
+| @deva[सूर्य] | ऊ → औ | @deva[सौर्य] | + अ = @deva[सौर्यः] |
 | @deva[बुद्ध]  | @deva[उ] → @deva[औ] | @deva[बौद्ध]  | + @deva[अ] = @deva[बौद्धः]   |
 
 Note: Only the **first** vowel undergoes @deva[वृद्धि], not all vowels in the stem.
@@ -95,7 +95,7 @@ The affix @deva[इञ्] (= @deva[इ]) comes after stems ending in short @dev
 @deva[इञ्] also has indicatory @deva[ञ्], so @deva[वृद्धि] still applies:
 
 - @deva[दक्षस्य अपत्यम्] = @deva[दाक्षिः] "descendant of Daksha"
-- @deva[अत्रेः अपत्यम्] = @deva[आत्रेयः] "descendant of Atri"
+- @deva[दशरथस्य अपत्यम्] = @deva[दाशरथिः] "son of Daśaratha"
 
 Multiple patronymic suffixes exist; which one applies depends on the stem ending and specific exceptions.
 
@@ -126,7 +126,7 @@ An affix comes after a word in the Locative case in the sense of "who stays/orig
 - @deva[स्रुघ्ने भवः] = @deva[स्रौघ्नः] "one from Srughna"
 - @deva[मथुरायां भवः] = @deva[माथुरः] "one from Mathura"
 - @deva[पाटलिपुत्रे भवः] = @deva[पाटलिपुत्रकः] "one from Pātaliputra"
-- @deva[मगधेषु भवः] = @deva[मागधः] "one from Magadha"
+- @deva[मगधेषु भवः] = @deva[मागधकः] "one from Magadha", with @deva[वुञ्] by @ref[4.2.125]
 
 ---
 
@@ -134,29 +134,31 @@ An affix comes after a word in the Locative case in the sense of "who stays/orig
 
 **Key Terms:** @deva[य], @deva[अण्]
 
-A final @deva[अ] or @deva[इ] of the stem is dropped before @deva[अण्] and other affixes that begin with a vowel:
+A final @deva[अ] or @deva[इ] of the stem, long or short, is dropped before @deva[ई], and before a @deva[तद्धित] affix that begins with a vowel or @deva[य्]:
 
 - @deva[शिव] + @deva[अ] → @deva[शिव्] + @deva[अ] → @deva[शैवः] (after @deva[वृद्धि])
-- @deva[विष्णु] + @deva[अ] → @deva[वैष्णवः]
+- @deva[दक्ष] + @deva[इ] → @deva[दक्ष्] + @deva[इ] → @deva[दाक्षिः]
+- @deva[गर्ग] + @deva[य] → @deva[गर्ग्] + @deva[य] → @deva[गार्ग्यः]
+
+A final @deva[उ] is not dropped. It takes @deva[गुण] by @ref[6.4.146]: @deva[विष्णु] + @deva[अ] → @deva[वैष्णो] + @deva[अ] → @deva[वैष्णवः].
 
 ---
 
-## @ref[4.2.80] - वुञ्छण्कठजिलसेनिरढञ्...
+## @ref[4.4.1] - प्राग्वहतेष्ठक्
 
-**Key Terms:** @deva[ठक्], @deva[वुञ्]
+**Key Terms:** @deva[ठक्]
 
-Various suffixes like @deva[ठक्] (= @deva[इक]) create professional, topical, and relational terms. @deva[ठक्] is especially productive for creating adjectives meaning "relating to X":
+This too is a heading. In the rules from here to @ref[4.4.76] the affix is @deva[ठक्] unless another is named. By @ref[7.3.50] its @deva[ठ्] becomes @deva[इक], and by @ref[7.2.118] its @deva[क्] causes @deva[वृद्धि] of the first vowel.
 
-| Base             | + @deva[ठक्]      | Meaning                       |
-| ---------------- | ----------------- | ----------------------------- |
-| @deva[नौ] (boat) | @deva[नाविकः]     | boatman, sailor               |
-| @deva[वेद]       | @deva[वैदिकः]     | Vedic, relating to the Vedas  |
-| @deva[इतिहास]    | @deva[ऐतिहासिकः]  | historical                    |
-| @deva[व्याकरण]   | @deva[वैयाकरणः]   | grammarian                    |
-| @deva[धर्म]      | @deva[धार्मिकः]   | righteous, relating to dharma |
-| @deva[शास्त्र]   | @deva[शास्त्रीयः] | scientific, śāstric           |
-| @deva[लोक]       | @deva[लौकिकः]     | worldly, popular              |
-| @deva[पौराण]     | @deva[पौराणिकः]   | puranic, relating to Purāṇas  |
+Several affixes end as @deva[इक]. These words have one of them:
+
+| Base | Affix | Word | Meaning |
+| ---- | ----- | ---- | ------- |
+| @deva[धर्म] | @deva[ठक्], @ref[4.4.41] | @deva[धार्मिकः] | one who practises dharma |
+| @deva[नौ] (boat) | @deva[ठन्], @ref[4.4.7] | @deva[नाविकः] | one who crosses by boat |
+| @deva[लोक] | @deva[ठञ्], @ref[5.1.44] | @deva[लौकिकः] | known in the world |
+| @deva[पुराण] | @deva[ठक्], @ref[4.2.60] | @deva[पौराणिकः] | one who studies the Purāṇas |
+| @deva[इतिहास] | @deva[ठक्], @ref[4.2.60] | @deva[ऐतिहासिकः] | one who studies the old histories |
 
 ---
 
@@ -175,7 +177,6 @@ When reading Sanskrit, you can identify @deva[अण्] / @deva[ठक्] deri
 | @deva[वासुदेवः] | @deva[वसुदेव] | @deva[अण्] | son of Vasudeva      |
 | @deva[पाण्डवः]  | @deva[पाण्डु] | @deva[अण्] | son of Pāṇḍu         |
 | @deva[गार्ग्यः] | @deva[गर्ग]   | @deva[यञ्] | of the Garga lineage |
-| @deva[वैदिकः]   | @deva[वेद]    | @deva[ठक्] | Vedic                |
 | @deva[बौद्धः]   | @deva[बुद्ध]  | @deva[अण्] | Buddhist             |
 | @deva[शैवः]     | @deva[शिव]    | @deva[अण्] | Śaiva                |
 | @deva[वैष्णवः]  | @deva[विष्णु] | @deva[अण्] | Vaiṣṇava             |

@@ -45,9 +45,9 @@ The affixes @deva[तुमुन्] and @deva[ण्वुल्] are placed a
 
 - @deva[भोक्तुं व्रजति] "he goes **to eat**"
 - @deva[पठितुं गच्छति] "he goes **to study**"
-- @deva[द्रष्टुं इच्छति] "he wishes **to see**"
-- @deva[कर्तुं शक्नोति] "he is able **to do**"
 - @deva[जीवितुं खादति] "he eats **to live**"
+
+With a verb of wishing the affix is by @ref[3.3.158], @deva[द्रष्टुम् इच्छति] "he wishes to see", and with "be able" by @ref[3.4.65], @deva[कर्तुं शक्नोति] "he is able to do".
 
 The main verb expresses the actual action; the infinitive expresses its goal or purpose.
 
@@ -78,16 +78,16 @@ With @deva[अर्ह्] it often makes a polite request: @deva[क्षन�
 
 **Key Terms:** @deva[आर्धधातुक], @deva[इट्]
 
-An @deva[आर्धधातुक] affix beginning with a consonant of @deva[वल्] (most consonants except @deva[य]) gets the augment @deva[इट्] (= @deva[इ]).
+An @deva[आर्धधातुक] affix beginning with a consonant of @deva[वल्] (every consonant except @deva[य्]) gets the augment @deva[इट्] (= @deva[इ]).
 
 Since @deva[तुमुन्] begins with @deva[त्] (a @deva[वल्] consonant) and is @deva[आर्धधातुक], it receives @deva[इट्] for most roots:
 
 | Root        | + @deva[इट्] + @deva[तुम्] | Result                            |
 | ----------- | -------------------------- | --------------------------------- |
 | @deva[पठ्]  | @deva[पठ् + इ + तुम्]      | @deva[पठितुम्]                    |
-| @deva[लिख्] | @deva[लिख् + इ + तुम्]     | @deva[लिखितुम्]                   |
+| @deva[लिख्] | @deva[लिख्] + @deva[इ] + @deva[तुम्] | @deva[लेखितुम्] (after @deva[गुण]) |
 | @deva[भू]   | @deva[भू + इ + तुम्]       | @deva[भवितुम्] (after @deva[गुण]) |
-| @deva[नी]   | @deva[नी + इ + तुम्]       | @deva[नेतुम्] (some @deva[अनिट्]) |
+| @deva[जीव्] | @deva[जीव्] + @deva[इ] + @deva[तुम्] | @deva[जीवितुम्] |
 
 But certain roots are @deva[अनिट्] (see next rule) and do **not** take @deva[इट्].
 
@@ -121,7 +121,7 @@ Whether a root is @deva[सेट्] or @deva[अनिट्] must be learnt w
 
 @deva[गुण] substitutes for the final @deva[इक्] vowel of a stem before @deva[आर्धधातुक] affixes. Since @deva[तुमुन्] is @deva[आर्धधातुक], @deva[गुण] applies:
 
-- @deva[भू] → @deva[भो] → @deva[भव्] (by @deva[अयादेश]) → @deva[भवितुम्]
+- @deva[भू] → @deva[भो] → @deva[भव्] (by @deva[अवादेश]) → @deva[भवितुम्]
 - @deva[नी] → @deva[ने] → @deva[नेतुम्]
 - @deva[कृ] → @deva[कर्] (by @deva[गुण]) → @deva[कर्तुम्]
 - @deva[श्रु] → @deva[श्रो] → @deva[श्रोतुम्]
@@ -144,12 +144,14 @@ Since @deva[तुमुन्] does not have indicatory @deva[क्], @deva[�
 
 For @deva[घु] roots (@deva[दा], @deva[धा]) and @deva[मा], @deva[स्था], @deva[गा], @deva[पा], @deva[हा], @deva[सा] — @deva[ई] substitutes for the root vowel before a consonant-initial @deva[आर्धधातुक] affix with indicatory @deva[क्] or @deva[ङ्].
 
-This gives forms like:
+@deva[तुमुन्] is not marked with @deva[क्] or @deva[ङ्], and so this rule does not apply to it. The @deva[आ] stays:
 
 - @deva[दा] → @deva[दातुम्] "to give"
 - @deva[धा] → @deva[धातुम्] "to place"
 - @deva[स्था] → @deva[स्थातुम्] "to stand"
-- @deva[पा] → @deva[पातुम्] "to drink" / "to protect"
+- @deva[पा] → @deva[पातुम्] "to drink"
+
+Compare the passive, where the affix @deva[यक्] is marked with @deva[क्]: @deva[दीयते], @deva[धीयते], @deva[स्थीयते], @deva[पीयते].
 
 ---
 
@@ -180,9 +182,11 @@ The infinitive is used in these ways:
 - @deva[न शक्नोमि वक्तुम्] "I am not able to speak"
 - @deva[इच्छामि द्रष्टुम्] "I wish to see"
 
-**3. With @deva[अलम्] ("enough, don't"):**
+**3. With @deva[अलम्] ("able, enough for"), by @ref[3.4.66]:**
 
-- @deva[अलं शोचितुम्] "Enough of grieving!" (= don't grieve)
+- @deva[अलं भोक्तुम्] "able to eat"
+
+To forbid, @deva[अलम्] takes @deva[क्त्वा] (@ref[3.4.18]) or a noun in the third case: @deva[अलं रुदित्वा], @deva[अलं रोदनेन] "do not weep".
 
 **4. With @deva[युक्तम्] ("proper, fitting"):**
 

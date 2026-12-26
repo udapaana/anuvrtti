@@ -182,6 +182,6 @@ In a verb of Class 1 a @deva[य] or @deva[व] before the ending may come from 
 
 These paths treat related forms:
 
-- **Class 10 verbs**: Use @deva[णिच्] instead of @deva[शप्], with different patterns
+- **Class 10 verbs**: @deva[णिच्] is added to the root first, and then @deva[शप्]: @deva[चुर्] → @deva[चोरि] → @deva[चोरयति]
 - **Passive**: @deva[नीयते] — how does the passive affix change things?
 - **Causative**: @deva[नाययति] — adds another layer of derivation

@@ -14,22 +14,22 @@ prerequisites = ["tinganta-lat", "dhatu-ganas"]
 
 ## concept - @term[kṛtya] — "To Be Done"
 
-@term[kṛtya] (gerundive/future passive participle) expresses necessity, obligation, or fitness — "X should/must/ought to be done." Three @term[pratyaya] create @term[kṛtya]: @deva[तव्यत्], @deva[अनीयर्], and @deva[यत्] / @deva[ण्यत्].
+A @deva[कृत्य] form (gerundive) expresses necessity, obligation or fitness: "X is to be done". It is made with @deva[तव्यत्], with @deva[अनीयर्], or with an affix of which only @deva[य] remains: @deva[यत्], @deva[ण्यत्] or @deva[क्यप्].
 
 **Core pattern:** root + suffix → adjective meaning "to be X-ed"
 
 | Root        | @deva[तव्य]        | @deva[अनीय]      | @deva[य]       | Meaning             |
 | ----------- | ------------------ | ---------------- | -------------- | ------------------- |
 | @deva[कृ]   | @deva[कर्तव्यम्]   | @deva[करणीयम्]   | @deva[कार्यम्] | to be done          |
-| @deva[पठ्]  | @deva[पठितव्यम्]   | @deva[पठनीयम्]   | —              | to be read          |
-| @deva[गम्]  | @deva[गन्तव्यम्]   | @deva[गमनीयम्]   | —              | to be gone to       |
+| @deva[पठ्] | @deva[पठितव्यम्] | @deva[पठनीयम्] | @deva[पाठ्यम्] | to be read |
+| @deva[गम्] | @deva[गन्तव्यम्] | @deva[गमनीयम्] | @deva[गम्यम्] | to be gone to |
 | @deva[दा]   | @deva[दातव्यम्]    | @deva[दानीयम्]   | @deva[देयम्]   | to be given         |
-| @deva[भू]   | @deva[भवितव्यम्]   | @deva[भवनीयम्]   | —              | to be (must happen) |
-| @deva[वच्]  | @deva[वक्तव्यम्]   | @deva[वचनीयम्]   | —              | to be said          |
+| @deva[भू] | @deva[भवितव्यम्] | @deva[भवनीयम्] | @deva[भव्यम्] | to be (must happen) |
+| @deva[वच्] | @deva[वक्तव्यम्] | @deva[वचनीयम्] | @deva[वाच्यम्] | to be said |
 | @deva[पा]   | @deva[पातव्यम्]    | @deva[पानीयम्]   | @deva[पेयम्]   | to be drunk         |
-| @deva[दृश्] | @deva[द्रष्टव्यम्] | @deva[दर्शनीयम्] | —              | to be seen          |
+| @deva[दृश्] | @deva[द्रष्टव्यम्] | @deva[दर्शनीयम्] | @deva[दृश्यम्] | to be seen |
 
-All three convey the same meaning; @deva[तव्य] and @deva[अनीय] are the most common. The @deva[यत्] / @deva[ण्यत्] forms are more restricted but some are very frequent (@deva[कार्यम्], @deva[देयम्], @deva[पेयम्]).
+All three convey the same meaning, and @deva[तव्य] and @deva[अनीय] are the most common. Which of the affixes in @deva[य] is used depends on the root.
 
 Gerundives agree with the noun in gender, number, and case (they decline like @deva[अ]-stem adjectives): @deva[कर्तव्यम्] (n.), @deva[कर्तव्यः] (m.), @deva[कर्तव्या] (f.).
 
@@ -92,8 +92,8 @@ An @deva[आर्धधातुक] affix beginning with a @deva[वल्] co
 | ------------ | ----------- | ------------- | ------------------ | ------------- |
 | @deva[सेट्]  | @deva[पठ्]  | yes           | @deva[पठितव्यम्]   | to be read    |
 | @deva[सेट्]  | @deva[भू]   | yes           | @deva[भवितव्यम्]   | must be       |
-| @deva[सेट्]  | @deva[गम्]  | yes           | @deva[गन्तव्यम्]   | to be gone to |
-| @deva[अनिट्] | @deva[कृ]   | no            | @deva[कर्तव्यम्]   | to be done    |
+| @deva[अनिट्] | @deva[गम्] | no | @deva[गन्तव्यम्] | to be gone to |
+| @deva[अनिट्] | @deva[कृ] | no | @deva[कर्तव्यम्] | to be done |
 | @deva[अनिट्] | @deva[वच्]  | no            | @deva[वक्तव्यम्]   | to be said    |
 | @deva[अनिट्] | @deva[दृश्] | no            | @deva[द्रष्टव्यम्] | to be seen    |
 
@@ -107,7 +107,7 @@ An @deva[आर्धधातुक] affix beginning with a @deva[वल्] co
 
 @deva[गुण] substitutes for the final @deva[इक्] of a stem before @deva[आर्धधातुक] affixes:
 
-- @deva[भू] → @deva[भो] → @deva[भव] (by @deva[गुण] + @deva[अयादेश]) → @deva[भवितव्यम्]
+- @deva[भू] → @deva[भो] → @deva[भव्] (by @deva[गुण] and @deva[अवादेश]) → @deva[भवितव्यम्]
 - @deva[नी] → @deva[ने] → @deva[नेतव्यम्]
 - @deva[कृ] → @deva[कर्] (by @deva[गुण]) → @deva[कर्तव्यम्]
 - @deva[श्रु] → @deva[श्रो] → @deva[श्रोतव्यम्]
@@ -152,7 +152,7 @@ Gerundives are common in books of law and of practical instruction:
 
 **2. Necessity / inevitability:**
 
-- @deva[भवितव्यं तथा तत्] "That must happen so" (destiny)
+- @deva[तेन तथा भवितव्यम्] "That must happen so"
 - @deva[मर्तव्यम्] "One must die" (from @deva[मृ])
 
 **3. Worth / fitness:**

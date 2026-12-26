@@ -77,7 +77,7 @@ So far the derivation is that of @deva[भवति]. The next rule is new.
 
 **Key Terms:** gam, iSgamyamAm
 
-@deva[इषुगमियमां छः] — For the roots @deva[इष्] "to desire," @deva[गम्] "to go," and @deva[यम्] "to restrain," the substitute @deva[छ] replaces the final consonant before @deva[शप्].
+@deva[इषुगमियमां छः] — For the final consonant of @deva[इष्] "to desire", @deva[गम्] "to go" and @deva[यम्] "to restrain", @deva[छ्] is substituted before an affix marked with @deva[श्], such as @deva[शप्].
 
 The @deva[म्] of @deva[गम्] is replaced by @deva[छ्]:
 
@@ -125,7 +125,7 @@ By this rule the @deva[प्] of @deva[तिप्] and of @deva[शप्] is
 | 2 | @ref[3.4.78] | Replaces @deva[ल] with @deva[तिप्] (3sg parasmaipada) |
 | 3 | @ref[3.1.68] | Inserts @deva[शप्] (= @deva[अ]) as class affix |
 | 4 | @ref[7.3.77] | Replaces @deva[म्] with @deva[छ] for root @deva[गम्] |
-| 5 | @ref[6.1.73] | Inserts @deva[त्] before @deva[छ] → @deva[गच्छ] |
+| 5 | @ref[6.1.73] | Inserts @deva[त्] before @deva[छ्] → @deva[गत्छ्] |
 | 6 | @ref[8.4.40] | @deva[त्] → @deva[च्] before @deva[छ्] |
 | 7 | @ref[1.3.3] + @ref[1.3.9] | Delete marker letters |
 

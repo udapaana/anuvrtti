@@ -1,12 +1,12 @@
 +++
 id = "taddhita-matup"
 order = 17
-title = "मतुप् / वतुप् — Possessive Suffixes"
-titleSanskrit = "मतुब्वतुबौ"
-label = "मतुब्वतुबौ"
+title = "मतुप् — The Possessive Suffix"
+titleSanskrit = "मतुप्"
+label = "@deva[मतुप्]"
 track = "grammar"
 category = "taddhita"
-description = "Derive possessive @term[taddhita] with @deva[मतुप्] and @deva[वतुप्]. \"Having X\" — @deva[धीमत्], @deva[बलवत्]."
+description = "Derive possessive @term[taddhita] with @deva[मतुप्]. \"Having X\": @deva[धीमत्], @deva[बलवत्]."
 difficulty = "intermediate"
 estimatedTime = "2-3 hours"
 prerequisites = ["introduction"]
@@ -27,7 +27,7 @@ prerequisites = ["introduction"]
 | @deva[हनु]  | jaw      | @deva[हनुमत्]  | @deva[हनुमान्]  | having (prominent) jaws |
 | @deva[भग]   | fortune  | @deva[भगवत्]   | @deva[भगवान्]   | blessed                 |
 
-The @deva[म्] of @deva[मतुप्] alternates with @deva[व्] under specific phonological conditions (see @ref[8.2.9] below), yielding the familiar @deva[-वत्] / @deva[-वान्] pattern.
+The @deva[म्] of @deva[मतुप्] becomes @deva[व्] after certain stems, by @ref[8.2.9] below. This gives -@deva[वत्] and -@deva[वान्].
 
 ---
 
@@ -53,11 +53,7 @@ The affix @deva[मतुप्] comes in the sense of "whose it is" or "in whom
 
 **Key Terms:** @deva[मतुप्], @deva[वत्], @deva[उपधा]
 
-For the @deva[म्] of @deva[मत्], @deva[व्] substitutes when the base:
-
-- ends in @deva[अ] / @deva[आ], or
-- has @deva[म्] in penultimate position, or
-- belongs to the @deva[अयवादि] group.
+The @deva[म्] of @deva[मत्] becomes @deva[व्] when the stem ends in @deva[म्], @deva[अ] or @deva[आ], or has @deva[म्], @deva[अ] or @deva[आ] before its last sound. It does not become @deva[व्] after @deva[यव] and the other words of its list: @deva[यवमान्].
 
 This is why most common forms use @deva[-वत्] rather than @deva[-मत्]:
 
@@ -66,12 +62,12 @@ This is why most common forms use @deva[-वत्] rather than @deva[-मत्
 | @deva[अ]-final       | @deva[बल]  | @deva[बलवत्]  | stem ends in @deva[अ] → @deva[व्]       |
 | @deva[अ]-final       | @deva[धन]  | @deva[धनवत्]  | stem ends in @deva[अ] → @deva[व्]       |
 | @deva[अ]-final       | @deva[भग]  | @deva[भगवत्]  | stem ends in @deva[अ] → @deva[व्]       |
-| @deva[म]-penultimate | @deva[गम]  | @deva[गमवत्]  | @deva[म] in penultimate → @deva[व्]     |
+| @deva[म्] before the last | @deva[शमी] | @deva[शमीवत्] | @deva[म्] before the last sound → @deva[व्] |
 | Other                | @deva[गो]  | @deva[गोमत्]  | not @deva[अ]-final → @deva[म्] retained |
 | Other                | @deva[धी]  | @deva[धीमत्]  | not @deva[अ]-final → @deva[म्] retained |
 | Other                | @deva[हनु] | @deva[हनुमत्] | @deva[उ]-final → @deva[म्] retained     |
 
-**Rule of thumb:** @deva[अ]-stems → @deva[-वत्]; other vowel stems → @deva[-मत्].
+**In brief:** a stem in @deva[अ] or @deva[आ] has -@deva[वत्]. A stem in another vowel has -@deva[मत्], unless @deva[म्] stands before that vowel: @deva[लक्ष्मीवत्].
 
 ---
 

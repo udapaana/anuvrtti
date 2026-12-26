@@ -61,7 +61,7 @@ Examples:
 
 Both @deva[क्त] and @deva[क्तवतु] are @deva[आर्धधातुक]. This classification matters because:
 
-- @deva[आर्धधातुक] affixes trigger @deva[गुण] by @ref[7.3.84] — **but** @deva[क्त] and @deva[क्तवतु] have @deva[क्] as @deva[इत्], making them @deva[कित्]
+- @deva[आर्धधातुक] affixes cause @deva[गुण] by @ref[7.3.84] (a final vowel) and @ref[7.3.86] (a short vowel before a final consonant). But @deva[क्त] and @deva[क्तवतु] have @deva[क्] as @deva[इत्], and so are @deva[कित्]
 - By @ref[1.1.5] (@deva[क्ङिति च]), @deva[कित्] affixes **block** @deva[गुण]
 
 This is why @deva[भुज्] + @deva[क्त] = @deva[भुक्त] (no guṇa), not \*@deva[भोक्त].
@@ -87,7 +87,7 @@ Without it we should have \*@deva[भोक्त] for @deva[भुक्त], a
 
 @sutra[7.3.84]
 
-This rule **would** apply to @deva[क्त]//@deva[क्तवतु] — but @ref[1.1.5] blocks it because they're @deva[कित्]. Compare:
+This rule would apply to @deva[कृ] and @deva[नी] before @deva[क्त] and @deva[क्तवतु], and @ref[7.3.86] would apply to @deva[भुज्]. @ref[1.1.5] blocks both, because the affixes are @deva[कित्]. Compare:
 
 | Root        | + @deva[क्त] (कित्, no guṇa) | + @deva[तव्य] (not कित्, guṇa) |
 | ----------- | ---------------------------- | ------------------------------ |
@@ -131,14 +131,14 @@ This rule produces the characteristic @deva[न] in many common participles:
 **After @deva[र्]:**
 
 - @deva[तॄ] + @deva[क्त] → @deva[तीर्ण] "crossed" (not \*@deva[तीर्त])
-- @deva[पॄ] + @deva[क्त] → @deva[पूर्ण] "filled"
+- @deva[कॄ] + @deva[क्त] → @deva[कीर्ण] "scattered"
 - @deva[स्तॄ] + @deva[क्त] → @deva[स्तीर्ण] "spread"
 
-**After @deva[द्]** (both @deva[द्] and @deva[त्] become @deva[न्]):\*\*
+**After @deva[द्]** (both @deva[द्] and @deva[त्] become @deva[न्]):
 
 - @deva[भिद्] + @deva[क्त] → @deva[भिन्न] "split" (not \*@deva[भित्त])
 - @deva[छिद्] + @deva[क्त] → @deva[छिन्न] "cut"
-- @deva[विद्] + @deva[क्त] → @deva[विन्न] / @deva[विदित] "known"
+- @deva[खिद्] + @deva[क्त] → @deva[खिन्न] "distressed"
 
 ---
 

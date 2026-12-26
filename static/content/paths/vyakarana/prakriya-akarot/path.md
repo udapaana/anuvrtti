@@ -90,7 +90,7 @@ The @deva[ट्] shows where the augment goes. By @ref[1.1.46] an augment marke
 
 > @deva[अट्] + @deva[कृ] + @deva[त्] → @deva[अ] + @deva[कृ] + @deva[त्]
 
-All the past tenses formed with @deva[लुङ्], @deva[लङ्] and @deva[लृङ्] have this @deva[अ].
+The forms made with @deva[लुङ्], @deva[लङ्] and @deva[लृङ्] have this @deva[अ]. A root that begins with a vowel has @deva[आट्] instead, by @ref[6.4.72]: @deva[ऐक्षत], from @deva[ईक्ष्].
 
 ---
 
@@ -163,7 +163,7 @@ The augment is the same in the three @deva[लकार] that take it:
 | Aorist (@deva[लुङ्]) | @deva[भू] | @deva[अ] + @deva[भू] | @deva[अभूत्] |
 | Conditional (@deva[लृङ्]) | @deva[भू] | @deva[अ] + @deva[भू] | @deva[अभविष्यत्] |
 
-A prefix stands before the augment: @deva[सम्] + @deva[अगच्छत्] → @deva[समगच्छत्].
+A prefix stands before the augment: @deva[अनु] + @deva[अगच्छत्] → @deva[अन्वगच्छत्].
 
 ---
 
@@ -205,9 +205,9 @@ Several of the secondary endings are the primary ones without their final @deva[
 
 The @deva[अ]-augment is inherited from Proto-Indo-European:
 
-| Language | "he was going" |
+| Language | "he was carrying, he bore" |
 |----------|----------------|
-| Sanskrit | @deva[अगच्छत्] |
+| Sanskrit | @deva[अभरत्] |
 | Greek | ἔ-φερε (e-phere) |
 | Armenian | e-ber |
 

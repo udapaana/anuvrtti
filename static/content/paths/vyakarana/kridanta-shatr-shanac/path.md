@@ -36,7 +36,7 @@ The participles in @deva[शतृ] and @deva[शानच्] are together call
 | @deva[हस्]  | @deva[हसति]   | @deva[हसन्]          | laughing        |
 | @deva[धाव्] | @deva[धावति]  | @deva[धावन्]         | running         |
 
-The @deva[शतृ] stem ends in @deva[-अत्] (weak) / @deva[-अन्त्] (strong), following the consonant-stem declension like @deva[भगवत्].
+The @deva[शतृ] stem ends in -@deva[अत्] (weak) or -@deva[अन्त्] (strong). It is declined as @deva[भगवत्] is, except in the nominative singular masculine, where the vowel stays short: @deva[भवन्], but @deva[भगवान्].
 
 ---
 
@@ -116,7 +116,7 @@ They replace not only Present tense but sometimes **Future** too:
 
 **Key Terms:** @deva[गम्], @deva[हन्], @deva[लोप]
 
-The root-vowel of @deva[गम्], @deva[हन्], @deva[जन्], @deva[खन्], and @deva[घस्] is elided before an affix with indicatory @deva[क्] or @deva[ङ्] (but not before Aorist @deva[अङ्]).
+The vowel of @deva[गम्], @deva[हन्], @deva[जन्], @deva[खन्] and @deva[घस्] is dropped before an affix that begins with a vowel and is marked with @deva[क्] or @deva[ङ्] (but not before the aorist @deva[अङ्]).
 
 @deva[शतृ] has no @deva[प्], and so is @deva[ङित्] by @ref[1.2.4]:
 
@@ -132,7 +132,7 @@ The root-vowel of @deva[गम्], @deva[हन्], @deva[जन्], @deva[�
 
 @deva[गुण] replaces a final @deva[इक्] vowel of a stem before @deva[सार्वधातुक] and @deva[आर्धधातुक] affixes. @deva[शतृ] and @deva[शानच्] are @deva[सार्वधातुक], and so @deva[शप्] stands between the root and the affix, and the @deva[गुण] is before @deva[शप्]:
 
-- @deva[भू] + @deva[शतृ] → @deva[भो] → @deva[भवत्] (by @deva[गुण] and @deva[अयादेश])
+- @deva[भू] + @deva[शतृ] → @deva[भो] → @deva[भवत्] (by @deva[गुण] and @deva[अवादेश])
 - @deva[नी] + @deva[शतृ] → @deva[ने] → @deva[नयत्] (by @deva[गुण] and @deva[अयादेश])
 - @deva[कृ] + @deva[उ] + @deva[शतृ] → @deva[कुर्वत्] (Class 8)
 
@@ -151,10 +151,10 @@ The @deva[शतृ] participle declines like a consonant stem with strong/weak 
 | Inst. | @deva[भवता]    | @deva[भवद्भ्याम्] | @deva[भवद्भिः] |
 | Gen.  | @deva[भवतः]    | @deva[भवतोः]      | @deva[भवताम्]  |
 
-Strong cases (Nom., Voc., Acc. Sg.): @deva[-अन्त्]
+Strong cases (all of the Nom. and Voc., and the Acc. Sg. and Du.): -@deva[अन्त्]
 Weak cases: @deva[-अत्]
 
-**@deva[भवत्] — Feminine (@deva[-अन्ती] / @deva[-अती]):**
+**@deva[भवत्] — Feminine (-@deva[अन्ती]):**
 
 - Nom. Sg.: @deva[भवन्ती] "she who is being"
 - Acc. Sg.: @deva[भवन्तीम्]
@@ -187,5 +187,5 @@ Prose uses participles where English would often have a clause with "who" or "wh
 
 **4. As nouns:**
 
-- @deva[भवन्] / @deva[भवान्] "your honor" (the "being one" → polite "you")
+- @deva[पठन्] "one who is reading, a reader"
 - @deva[सेवमानः] "the one who serves, the worshipper"

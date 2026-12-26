@@ -187,6 +187,6 @@ The derivation is the same but for the ending.
 Other derivations:
 
 - **Different endings**: The same root + tense with different person/number
-- **Different roots**: @deva[नी] "to lead" → @deva[नयति] uses @ref[6.1.77] instead of @ref[6.1.78]
+- **Different roots**: @deva[नी] "to lead" → @deva[नयति] has the same rule, @ref[6.1.78], for @deva[ए] → @deva[अय्]
 - **Different tenses**: @deva[भू] + @deva[लिट्] → @deva[बभूव] requires reduplication (@ref[6.1.8])
 - **Nouns**: @deva[राम] + @deva[ङस्] → @deva[रामस्य] uses entirely different rule sets
