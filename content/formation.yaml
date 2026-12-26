@@ -1,0 +1,1297 @@
+# formation.yaml — how the irregular verbs of the readings are formed.
+#
+# One entry serves every reading that has the form. `forms` lists the forms the
+# account holds for word for word; the build attaches it to each of them, and the
+# reader's sheet shows it under "how it is formed" (never typed into a reading).
+# The sūtra's own text is added by the build: write only what it does here.
+#
+#   as:       the full form, where the sentence has lost part of it (भैषीः)
+#   then:     the last steps of one form, where several share an account
+#   context:  rules that apply because of the sentence or the meaning, which
+#             vidyut's derivation of the form alone does not state
+#
+# Every other rule must stand in one derivation of the form by vidyut:
+# scripts/check-formation.ts.
+
+- root: अस्
+  forms: [अस्ति]
+  rules:
+    - cite: "2.4.72"
+      does: "in the अद् class शप् is dropped, and the ending joins the root: अस् + ति"
+
+- root: अस्
+  forms: [असि]
+  rules:
+    - cite: "2.4.72"
+      does: "in the अद् class शप् is dropped, and the ending joins the root: अस् + सि"
+    - cite: "7.4.50"
+      does: "the स् of अस् is dropped before स्: अ + सि"
+
+- root: अस्
+  forms: [सन्ति]
+  rules:
+    - cite: "2.4.72"
+      does: "in the अद् class शप् is dropped, and the ending joins the root: अस् + अन्ति"
+    - cite: "6.4.111"
+      does: "before a weak ending the अ of अस् is dropped: स् + अन्ति"
+
+- root: अस्
+  forms: [आसीत्]
+  rules:
+    - cite: "2.4.72"
+      does: "in the अद् class शप् is dropped: अस् + ति"
+    - cite: "3.4.100"
+      does: "in the लङ् the इ of ति is dropped: अस् + त्"
+    - cite: "7.3.96"
+      does: "ई is added before the single त्: अस् + ई + त्"
+    - cite: "6.4.72"
+      does: "a root beginning with a vowel takes आ in front, not अ: आ + अस् + ई + त्"
+    - cite: "6.1.90"
+      does: "this आ and the vowel after it make one वृद्धि vowel: आसीत्"
+
+- root: अस्
+  forms: [आसन्]
+  rules:
+    - cite: "2.4.72"
+      does: "in the अद् class शप् is dropped: अस् + अन्त्"
+    - cite: "6.4.72"
+      does: "a root beginning with a vowel takes आ in front, not अ: आ + अस् + अन्त्"
+    - cite: "6.4.111"
+      does: "before a weak ending the अ of अस् is dropped: आ + स् + अन्त्"
+    - cite: "8.2.23"
+      does: "of two consonants at the end of a word the last is dropped: आसन्"
+
+- root: अस्
+  forms: [आस्ताम्]
+  rules:
+    - cite: "2.4.72"
+      does: "in the अद् class शप् is dropped: अस् + तस्"
+    - cite: "3.4.101"
+      does: "in the लङ् तस् becomes ताम्: अस् + ताम्"
+    - cite: "6.4.72"
+      does: "a root beginning with a vowel takes आ in front, not अ: आ + अस् + ताम्"
+    - cite: "6.4.111"
+      does: "before a weak ending the अ of अस् is dropped: आ + स् + ताम्"
+
+- root: अस्
+  forms: [अस्तु]
+  rules:
+    - cite: "2.4.72"
+      does: "in the अद् class शप् is dropped: अस् + ति"
+    - cite: "3.4.86"
+      does: "in the लोट् the इ of ति becomes उ: अस् + तु"
+
+- root: आप्
+  forms: [आप्नोति, प्राप्नोति]
+  rules:
+    - cite: "3.1.73"
+      does: "roots of the सु class take श्नु: आप् + नु + ति"
+    - cite: "7.3.84"
+      does: "before ति the उ of नु takes गुण: आप् + नो + ति"
+  then:
+    प्राप्नोति:
+      - cite: "6.1.101"
+        does: "the अ of प्र and the आ of the root make one आ: प्राप्नोति"
+
+- root: आप्
+  forms: [प्राप्नुवन्ति]
+  rules:
+    - cite: "3.1.73"
+      does: "roots of the सु class take श्नु: आप् + नु + अन्ति"
+    - cite: "6.4.77"
+      does: "before a vowel the उ of नु becomes उव्, as two consonants (प्न्) stand before it: आप् + नुव् + अन्ति"
+    - cite: "6.1.101"
+      does: "the अ of प्र and the आ of the root make one आ: प्राप्नुवन्ति"
+
+- root: आप्
+  forms: [आप्नोत्]
+  rules:
+    - cite: "3.1.73"
+      does: "roots of the सु class take श्नु: आप् + नु + त्"
+    - cite: "7.3.84"
+      does: "the उ of नु takes गुण: आप् + नो + त्"
+    - cite: "6.4.72"
+      does: "a root beginning with a vowel takes आ in front, not अ: आ + आप् + नो + त्"
+    - cite: "6.1.90"
+      does: "this आ and the vowel after it make one वृद्धि vowel: आप्नोत्"
+
+- root: शक्
+  forms: [शक्नोमि]
+  rules:
+    - cite: "3.1.73"
+      does: "roots of the सु class take श्नु: शक् + नु + मि"
+    - cite: "7.3.84"
+      does: "before मि the उ of नु takes गुण: शक् + नो + मि"
+
+- root: शक्
+  forms: [शक्नोति]
+  rules:
+    - cite: "3.1.73"
+      does: "roots of the सु class take श्नु: शक् + नु + ति"
+    - cite: "7.3.84"
+      does: "before ति the उ of नु takes गुण: शक् + नो + ति"
+
+- root: शक्
+  forms: [अशक्नोत्]
+  rules:
+    - cite: "3.1.73"
+      does: "roots of the सु class take श्नु: शक् + नु + त्"
+    - cite: "7.3.84"
+      does: "the उ of नु takes गुण: शक् + नो + त्"
+    - cite: "6.4.71"
+      does: "the लङ् takes अ in front: अ + शक् + नो + त्"
+
+- root: वृ
+  forms: [अवृणोत्]
+  rules:
+    - cite: "3.1.73"
+      does: "roots of the सु class take श्नु: वृ + नु + त्"
+    - cite: "7.3.84"
+      does: "the उ of नु takes गुण: वृ + नो + त्"
+    - cite: "6.4.71"
+      does: "the लङ् takes अ in front: अ + वृ + नो + त्"
+    - cite: "8.4.1"
+      does: "after र् or ष्, and by a वार्त्तिक on this rule after ऋ, न् becomes ण्: अवृणोत्"
+
+- root: श्रु
+  forms: [शृणोति]
+  rules:
+    - cite: "3.1.74"
+      does: "श्रु takes श्नु, and itself becomes शृ: शृ + नु + ति"
+    - cite: "7.3.84"
+      does: "before ति the उ of नु takes गुण: शृ + नो + ति"
+    - cite: "8.4.1"
+      does: "after र् or ष्, and by a वार्त्तिक on this rule after ऋ, न् becomes ण्: शृणोति"
+
+- root: श्रु
+  forms: [अशृणोत्]
+  rules:
+    - cite: "3.1.74"
+      does: "श्रु takes श्नु, and itself becomes शृ: शृ + नु + त्"
+    - cite: "7.3.84"
+      does: "the उ of नु takes गुण: शृ + नो + त्"
+    - cite: "6.4.71"
+      does: "the लङ् takes अ in front: अ + शृ + नो + त्"
+    - cite: "8.4.1"
+      does: "after र् or ष्, and by a वार्त्तिक on this rule after ऋ, न् becomes ण्: अशृणोत्"
+
+- root: श्रु
+  forms: [शृणु]
+  rules:
+    - cite: "3.1.74"
+      does: "श्रु takes श्नु, and itself becomes शृ: शृ + नु + सि"
+    - cite: "3.4.87"
+      does: "in the लोट् सि becomes हि: शृ + नु + हि"
+    - cite: "6.4.106"
+      does: "after this उ the हि is dropped: शृ + नु"
+    - cite: "8.4.1"
+      does: "after र् or ष्, and by a वार्त्तिक on this rule after ऋ, न् becomes ण्: शृणु"
+
+- root: श्रु
+  forms: [श्रूयते]
+  rules:
+    - cite: "3.1.67"
+      does: "in the passive यक् comes after the root: श्रु + य + ते"
+    - cite: "7.4.25"
+      does: "before this य a final vowel is lengthened: श्रू + य + ते"
+
+- root: श्रु
+  forms: [शुश्राव]
+  rules:
+    - cite: "6.1.8"
+      does: "in the लिट् the root is doubled: श्रु + श्रु + अ"
+    - cite: "7.4.60"
+      does: "of the consonants of the first part only the first stays: शु + श्रु + अ"
+    - cite: "7.2.115"
+      does: "before the अ of णल् a final vowel takes वृद्धि: शु + श्रौ + अ"
+    - cite: "6.1.78"
+      does: "before a vowel औ becomes आव्: शुश्राव"
+
+- root: इष्
+  forms: [इच्छति, इच्छामि, इच्छसि, इच्छन्ति, अन्विच्छ]
+  rules:
+    - cite: "3.1.77"
+      does: "roots of the तुद् class take श, an अ before which there is no गुण: इष् + अ"
+    - cite: "7.3.77"
+      does: "in the present system the ष् of इष् becomes छ्: इछ् + अ"
+    - cite: "6.1.73"
+      does: "after a short vowel त् is added before छ्: इत्छ् + अ"
+    - cite: "8.4.40"
+      does: "this त् becomes च्: इच्छ् + अ"
+  then:
+    इच्छामि:
+      - cite: "7.3.101"
+        does: "before मि a final अ is lengthened: इच्छा + मि"
+    इच्छन्ति:
+      - cite: "6.1.97"
+        does: "before अन्ति the अ of the stem and the अ of the ending make one: इच्छन्ति"
+    अन्विच्छ:
+      - cite: "3.4.87"
+        does: "in the लोट् सि becomes हि: इच्छ + हि"
+      - cite: "6.4.105"
+        does: "after अ the हि is dropped: इच्छ"
+      - cite: "6.1.77"
+        does: "before a vowel the उ of अनु becomes व्: अन्विच्छ"
+
+- root: इष्
+  forms: [अन्विष्यताम्]
+  rules:
+    - cite: "3.1.67"
+      does: "in the passive यक् comes after the root: इष् + य + ते"
+    - cite: "3.4.90"
+      does: "in the लोट् the ए of ते becomes आम्: इष् + य + ताम्"
+    - cite: "6.1.77"
+      does: "before a vowel the उ of अनु becomes व्: अन्विष्यताम्"
+
+- root: इष्
+  forms: [प्रेषयति, प्रेषयिष्यामः]
+  rules:
+    - cite: "3.1.26"
+      does: "णिच् makes \"send\" from \"go\": इष् + इ"
+    - cite: "7.3.86"
+      does: "the इ of the root takes गुण: एष् + इ"
+    - cite: "6.1.94"
+      does: "the अ of प्र and this ए make one ए: प्रेष् + इ"
+    - cite: "7.3.84"
+      does: "the इ of णिच् takes गुण: प्रेष् + ए"
+    - cite: "6.1.78"
+      does: "before a vowel ए becomes अय्: प्रेषय्"
+
+- root: कृ
+  forms: [करोति]
+  rules:
+    - cite: "3.1.79"
+      does: "कृ takes उ: कृ + उ + ति"
+    - cite: "7.3.84"
+      does: "the ऋ takes गुण before उ, and उ takes it before ति: कर् + ओ + ति"
+
+- root: कृ
+  forms: [करोमि]
+  rules:
+    - cite: "3.1.79"
+      does: "कृ takes उ: कृ + उ + मि"
+    - cite: "7.3.84"
+      does: "the ऋ takes गुण before उ, and उ takes it before मि: कर् + ओ + मि"
+
+- root: कृ
+  forms: [करोतु]
+  rules:
+    - cite: "3.1.79"
+      does: "कृ takes उ: कृ + उ + ति"
+    - cite: "3.4.86"
+      does: "in the लोट् the इ of ति becomes उ: कृ + उ + तु"
+    - cite: "7.3.84"
+      does: "the ऋ takes गुण before उ, and उ takes it before तु: कर् + ओ + तु"
+
+- root: कृ
+  forms: [अकरोत्]
+  rules:
+    - cite: "3.1.79"
+      does: "कृ takes उ: कृ + उ + त्"
+    - cite: "7.3.84"
+      does: "the ऋ takes गुण before उ, and उ takes it before त्: कर् + ओ + त्"
+    - cite: "6.4.71"
+      does: "the लङ् takes अ in front: अ + कर् + ओ + त्"
+
+- root: कृ
+  forms: [कुरुतः]
+  rules:
+    - cite: "3.1.79"
+      does: "कृ takes उ: कृ + उ + तस्"
+    - cite: "7.3.84"
+      does: "the ऋ takes गुण before उ: कर् + उ + तस्"
+    - cite: "6.4.110"
+      does: "before a weak ending the अ of कर् becomes उ: कुर् + उ + तस्"
+
+- root: कृ
+  forms: [कुर्वन्ति]
+  rules:
+    - cite: "3.1.79"
+      does: "कृ takes उ: कृ + उ + अन्ति"
+    - cite: "7.3.84"
+      does: "the ऋ takes गुण before उ: कर् + उ + अन्ति"
+    - cite: "6.4.110"
+      does: "before a weak ending the अ of कर् becomes उ: कुर् + उ + अन्ति"
+    - cite: "6.1.77"
+      does: "before a vowel this उ becomes व्: कुर्वन्ति"
+
+- root: कृ
+  forms: [अकुर्वन्]
+  rules:
+    - cite: "3.1.79"
+      does: "कृ takes उ: कृ + उ + अन्त्"
+    - cite: "7.3.84"
+      does: "the ऋ takes गुण before उ: कर् + उ + अन्त्"
+    - cite: "6.4.110"
+      does: "before a weak ending the अ of कर् becomes उ: कुर् + उ + अन्त्"
+    - cite: "6.1.77"
+      does: "before a vowel this उ becomes व्: कुर्व् + अन्त्"
+    - cite: "6.4.71"
+      does: "the लङ् takes अ in front: अ + कुर्व् + अन्त्"
+    - cite: "8.2.23"
+      does: "of two consonants at the end of a word the last is dropped: अकुर्वन्"
+
+- root: कृ
+  forms: [कुरु]
+  rules:
+    - cite: "3.1.79"
+      does: "कृ takes उ: कृ + उ + सि"
+    - cite: "3.4.87"
+      does: "in the लोट् सि becomes हि, a weak ending: कृ + उ + हि"
+    - cite: "7.3.84"
+      does: "the ऋ takes गुण before उ: कर् + उ + हि"
+    - cite: "6.4.110"
+      does: "before a weak ending the अ of कर् becomes उ: कुर् + उ + हि"
+    - cite: "6.4.106"
+      does: "after this उ the हि is dropped: कुरु"
+
+- root: कृ
+  forms: [चकार]
+  rules:
+    - cite: "6.1.8"
+      does: "in the लिट् the root is doubled: कृ + कृ + अ"
+    - cite: "7.4.66"
+      does: "the ऋ of the first part becomes अ, and so अर्: कर् + कृ + अ"
+    - cite: "7.4.60"
+      does: "of the consonants of the first part only the first stays: क + कृ + अ"
+    - cite: "7.4.62"
+      does: "the क् of the first part becomes च्: च + कृ + अ"
+    - cite: "7.2.115"
+      does: "before the अ of णल् a final vowel takes वृद्धि: च + कार् + अ"
+
+- root: कृ
+  forms: [करिष्यति, करिष्यसि, करिष्यथः, करिष्यतः]
+  rules:
+    - cite: "3.1.33"
+      does: "the लृट् adds स्य: कृ + स्य"
+    - cite: "7.2.70"
+      does: "a root in ऋ takes इ before स्य: कृ + इ + स्य"
+    - cite: "7.3.84"
+      does: "the ऋ takes गुण: कर् + इ + स्य"
+    - cite: "8.3.59"
+      does: "after इ the स् becomes ष्: करिष्य"
+
+- root: गम्
+  forms: [गच्छति, गच्छामि, गच्छसि, गच्छतः, गच्छन्ति, गच्छामः, आगच्छति, आगच्छन्ति, आगच्छतः, अनुगच्छति, अनुगच्छन्ति, गच्छतु, गच्छ, आगच्छ]
+  rules:
+    - cite: "3.1.68"
+      does: "शप् comes between root and ending: गम् + अ"
+    - cite: "7.3.77"
+      does: "before it the म् of गम् becomes छ्: गछ् + अ"
+    - cite: "6.1.73"
+      does: "after a short vowel त् is added before छ्: गत्छ् + अ"
+    - cite: "8.4.40"
+      does: "this त् becomes च्: गच्छ् + अ"
+  then:
+    गच्छामि:
+      - cite: "7.3.101"
+        does: "before मि a final अ is lengthened: गच्छा + मि"
+    गच्छन्ति:
+      - cite: "6.1.97"
+        does: "before अन्ति the अ of the stem and the अ of the ending make one: गच्छन्ति"
+    गच्छामः:
+      - cite: "7.3.101"
+        does: "before मस् a final अ is lengthened: गच्छा + मस्"
+    आगच्छन्ति:
+      - cite: "6.1.97"
+        does: "before अन्ति the अ of the stem and the अ of the ending make one: आगच्छन्ति"
+    अनुगच्छन्ति:
+      - cite: "6.1.97"
+        does: "before अन्ति the अ of the stem and the अ of the ending make one: अनुगच्छन्ति"
+    गच्छतु:
+      - cite: "3.4.86"
+        does: "in the लोट् the इ of ति becomes उ: गच्छतु"
+    गच्छ:
+      - cite: "3.4.87"
+        does: "in the लोट् सि becomes हि: गच्छ + हि"
+      - cite: "6.4.105"
+        does: "after अ the हि is dropped: गच्छ"
+    आगच्छ:
+      - cite: "3.4.87"
+        does: "in the लोट् सि becomes हि: गच्छ + हि"
+      - cite: "6.4.105"
+        does: "after अ the हि is dropped: गच्छ"
+
+- root: गम्
+  forms: [अगच्छत्, अगच्छम्, अगच्छः, अगच्छताम्, आगच्छत्]
+  rules:
+    - cite: "3.1.68"
+      does: "शप् comes between root and ending: गम् + अ"
+    - cite: "7.3.77"
+      does: "before it the म् of गम् becomes छ्: गछ् + अ"
+    - cite: "6.1.73"
+      does: "after a short vowel त् is added before छ्: गत्छ् + अ"
+    - cite: "8.4.40"
+      does: "this त् becomes च्: गच्छ् + अ"
+    - cite: "6.4.71"
+      does: "the लङ् takes अ in front: अ + गच्छ् + अ"
+  then:
+    आगच्छत्:
+      - cite: "6.1.101"
+        does: "the आ in front of it and this अ make one आ: आगच्छत्"
+
+- root: गम्
+  forms: [गच्छेत्]
+  rules:
+    - cite: "7.3.77"
+      does: "before शप् the म् of गम् becomes छ्, and so गच्छ्: गच्छ् + अ + या + त्"
+    - cite: "7.2.80"
+      does: "after अ the या of the लिङ् becomes इय्: गच्छ + इय् + त्"
+    - cite: "6.1.66"
+      does: "before त् the य् is dropped: गच्छ + इ + त्"
+    - cite: "6.1.87"
+      does: "अ and इ make ए: गच्छेत्"
+
+- root: गम्
+  forms: [गच्छेयम्]
+  rules:
+    - cite: "7.3.77"
+      does: "before शप् the म् of गम् becomes छ्, and so गच्छ्: गच्छ् + अ + या + अम्"
+    - cite: "7.2.80"
+      does: "after अ the या of the लिङ् becomes इय्: गच्छ + इय् + अम्"
+    - cite: "6.1.87"
+      does: "अ and इ make ए: गच्छेयम्"
+
+- root: गम्
+  forms: [गमयति]
+  rules:
+    - cite: "3.1.26"
+      does: "णिच् makes \"cause to go\": गम् + इ"
+    - cite: "7.2.116"
+      does: "before णिच् the अ of the root is lengthened: गाम् + इ"
+    - cite: "6.4.92"
+      does: "in गम् and some other roots it is made short again: गम् + इ"
+    - cite: "7.3.84"
+      does: "before शप् the इ takes गुण: गम् + ए + अ + ति"
+    - cite: "6.1.78"
+      does: "before a vowel ए becomes अय्: गमयति"
+
+- root: गम्
+  forms: [जगाम, आजगाम]
+  rules:
+    - cite: "6.1.8"
+      does: "in the लिट् the root is doubled: गम् + गम् + अ"
+    - cite: "7.4.60"
+      does: "of the consonants of the first part only the first stays: ग + गम् + अ"
+    - cite: "7.4.62"
+      does: "the ग् of the first part becomes ज्: ज + गम् + अ"
+    - cite: "7.2.116"
+      does: "before the अ of णल् the अ of the root is lengthened: ज + गाम् + अ"
+
+- root: गम्
+  forms: [जग्मतुः]
+  rules:
+    - cite: "6.1.8"
+      does: "in the लिट् the root is doubled: गम् + गम् + अतुः"
+    - cite: "7.4.60"
+      does: "of the consonants of the first part only the first stays: ग + गम् + अतुः"
+    - cite: "7.4.62"
+      does: "the ग् of the first part becomes ज्: ज + गम् + अतुः"
+    - cite: "6.4.98"
+      does: "before a weak ending beginning with a vowel the अ of गम् is dropped: ज + ग्म् + अतुः"
+
+- root: गम्
+  forms: [गमिष्यति, गमिष्यामि, गमिष्यसि, गमिष्यथः, आगमिष्यति, अनुगमिष्यामि]
+  rules:
+    - cite: "3.1.33"
+      does: "the लृट् adds स्य: गम् + स्य"
+    - cite: "7.2.58"
+      does: "before स्य गम् takes इ: गम् + इ + स्य"
+    - cite: "8.3.59"
+      does: "after इ the स् becomes ष्: गमिष्य"
+  then:
+    गमिष्यामि:
+      - cite: "7.3.101"
+        does: "before मि a final अ is lengthened: गमिष्या + मि"
+    अनुगमिष्यामि:
+      - cite: "7.3.101"
+        does: "before मि a final अ is lengthened: गमिष्या + मि"
+
+- root: ग्रह्
+  forms: [गृह्णाति]
+  rules:
+    - cite: "3.1.81"
+      does: "roots of the क्री class take श्ना: ग्रह् + ना + ति"
+    - cite: "6.1.16"
+      does: "before a weak affix the र् of ग्रह् becomes ऋ: गृअह् + ना + ति"
+    - cite: "6.1.108"
+      does: "this ऋ takes in the अ after it: गृह् + ना + ति"
+    - cite: "8.4.2"
+      does: "after ऋ the न् becomes ण्, though ह् stands between: गृह्णाति"
+
+- root: ग्रह्
+  forms: [गृहाण]
+  rules:
+    - cite: "3.1.81"
+      does: "roots of the क्री class take श्ना: ग्रह् + ना + सि"
+    - cite: "3.4.87"
+      does: "in the लोट् सि becomes हि: ग्रह् + ना + हि"
+    - cite: "6.1.16"
+      does: "before a weak affix the र् of ग्रह् becomes ऋ, and so गृह्: गृह् + ना + हि"
+    - cite: "3.1.83"
+      does: "after a consonant, before हि, श्ना becomes आन: गृह् + आन + हि"
+    - cite: "6.4.105"
+      does: "after अ the हि is dropped: गृह् + आन"
+    - cite: "8.4.2"
+      does: "after ऋ the न् becomes ण्, though ह् and आ stand between: गृहाण"
+
+- root: ग्रह्
+  forms: [ग्रहीष्यामि]
+  rules:
+    - cite: "3.1.33"
+      does: "the लृट् adds स्य: ग्रह् + स्य + मि"
+    - cite: "7.2.35"
+      does: "before स्य an इ is added: ग्रह् + इ + स्य + मि"
+    - cite: "7.2.37"
+      does: "after ग्रह् this इ is long: ग्रह् + ई + स्य + मि"
+    - cite: "7.3.101"
+      does: "before मि a final अ is lengthened: ग्रह् + ई + स्या + मि"
+    - cite: "8.3.59"
+      does: "after ई the स् becomes ष्: ग्रहीष्यामि"
+
+- root: चक्ष्
+  forms: [आचक्ष्व]
+  rules:
+    - cite: "2.4.72"
+      does: "in the अद् class शप् is dropped, and the ending joins the root: आ + चक्ष् + से"
+    - cite: "3.4.91"
+      does: "in the लोट् the ए of से becomes व: आ + चक्ष् + स्व"
+    - cite: "8.2.29"
+      does: "the क् of क्ष् is dropped before स्: आ + चष् + स्व"
+    - cite: "8.2.41"
+      does: "before स् the ष् becomes क्: आ + चक् + स्व"
+    - cite: "8.3.59"
+      does: "after क् the स् becomes ष्: आचक्ष्व"
+
+- root: ज्ञा
+  forms: [जानाति]
+  rules:
+    - cite: "3.1.81"
+      does: "roots of the क्री class take श्ना: ज्ञा + ना + ति"
+    - cite: "7.3.79"
+      does: "before it ज्ञा becomes जा: जा + ना + ति"
+
+- root: ज्ञा
+  forms: [जानन्ति]
+  rules:
+    - cite: "3.1.81"
+      does: "roots of the क्री class take श्ना: ज्ञा + ना + अन्ति"
+    - cite: "7.3.79"
+      does: "before it ज्ञा becomes जा: जा + ना + अन्ति"
+    - cite: "6.4.112"
+      does: "before a weak ending the आ of ना is dropped: जा + न् + अन्ति"
+
+- root: ज्ञा
+  forms: [अजानात्]
+  rules:
+    - cite: "3.1.81"
+      does: "roots of the क्री class take श्ना: ज्ञा + ना + त्"
+    - cite: "7.3.79"
+      does: "before it ज्ञा becomes जा: जा + ना + त्"
+    - cite: "6.4.71"
+      does: "the लङ् takes अ in front: अ + जा + ना + त्"
+
+- root: दा
+  forms: [यच्छति]
+  rules:
+    - cite: "7.3.78"
+      does: "before शप् the root दा (दाण्) becomes यच्छ: यच्छ + अ + ति"
+    - cite: "6.1.97"
+      does: "the two अs make one: यच्छति"
+
+- root: दा
+  forms: [अयच्छत्, प्रायच्छत्]
+  rules:
+    - cite: "7.3.78"
+      does: "before शप् the root दा (दाण्) becomes यच्छ: यच्छ + अ + त्"
+    - cite: "6.1.97"
+      does: "the two अs make one: यच्छ + त्"
+    - cite: "6.4.71"
+      does: "the लङ् takes अ in front: अ + यच्छ + त्"
+  then:
+    प्रायच्छत्:
+      - cite: "6.1.101"
+        does: "the अ of प्र and this अ make one आ: प्रायच्छत्"
+
+- root: दा
+  forms: [ददाति]
+  rules:
+    - cite: "2.4.75"
+      does: "in the हु class शप् gives way to श्लु, which leaves no sound: दा + ति"
+    - cite: "6.1.10"
+      does: "before श्लु the root is doubled: दा + दा + ति"
+    - cite: "7.4.59"
+      does: "the vowel of the first part is short: द + दा + ति"
+
+- root: दा
+  forms: [ददामि]
+  rules:
+    - cite: "2.4.75"
+      does: "in the हु class शप् gives way to श्लु, which leaves no sound: दा + मि"
+    - cite: "6.1.10"
+      does: "before श्लु the root is doubled: दा + दा + मि"
+    - cite: "7.4.59"
+      does: "the vowel of the first part is short: द + दा + मि"
+
+- root: दा
+  forms: [अददात्]
+  rules:
+    - cite: "2.4.75"
+      does: "in the हु class शप् gives way to श्लु, which leaves no sound: दा + त्"
+    - cite: "6.1.10"
+      does: "before श्लु the root is doubled: दा + दा + त्"
+    - cite: "7.4.59"
+      does: "the vowel of the first part is short: द + दा + त्"
+    - cite: "6.4.71"
+      does: "the लङ् takes अ in front: अ + द + दा + त्"
+
+- root: दा
+  forms: [दद्याम्]
+  rules:
+    - cite: "2.4.75"
+      does: "in the हु class शप् gives way to श्लु, which leaves no sound: दा + या + अम्"
+    - cite: "6.1.10"
+      does: "before श्लु the root is doubled: दा + दा + या + अम्"
+    - cite: "7.4.59"
+      does: "the vowel of the first part is short: द + दा + या + अम्"
+    - cite: "6.4.112"
+      does: "before a weak ending the आ of the root is dropped: द + द् + या + अम्"
+    - cite: "6.1.101"
+      does: "आ and अ make one आ: दद्याम्"
+
+- root: दा
+  forms: [ददौ]
+  rules:
+    - cite: "6.1.8"
+      does: "in the लिट् the root is doubled: दा + दा + अ"
+    - cite: "7.4.59"
+      does: "the vowel of the first part is short: द + दा + अ"
+    - cite: "7.1.34"
+      does: "after a root in आ the ending अ (णल्) becomes औ: द + दा + औ"
+    - cite: "6.1.88"
+      does: "आ and औ make one औ: ददौ"
+
+- root: दृश्
+  forms: [पश्यति, पश्य]
+  rules:
+    - cite: "7.3.78"
+      does: "before शप् the root दृश् becomes पश्य: पश्य + अ"
+    - cite: "6.1.97"
+      does: "the two अs make one: पश्य"
+  then:
+    पश्य:
+      - cite: "3.4.87"
+        does: "in the लोट् सि becomes हि: पश्य + हि"
+      - cite: "6.4.105"
+        does: "after अ the हि is dropped: पश्य"
+
+- root: दृश्
+  forms: [अपश्यत्, अपश्यम्]
+  rules:
+    - cite: "7.3.78"
+      does: "before शप् the root दृश् becomes पश्य: पश्य + अ"
+    - cite: "6.1.97"
+      does: "the two अs make one: पश्य"
+    - cite: "6.4.71"
+      does: "the लङ् takes अ in front: अ + पश्य"
+
+- root: दृश्
+  forms: [ददर्श]
+  rules:
+    - cite: "6.1.8"
+      does: "in the लिट् the root is doubled: दृश् + दृश् + अ"
+    - cite: "7.4.66"
+      does: "the ऋ of the first part becomes अ, and so अर्: दर्श् + दृश् + अ"
+    - cite: "7.4.60"
+      does: "of the consonants of the first part only the first stays: द + दृश् + अ"
+    - cite: "7.3.86"
+      does: "the ऋ of the root takes गुण: द + दर्श् + अ"
+
+- root: दृश्
+  forms: [ददृशतुः]
+  rules:
+    - cite: "6.1.8"
+      does: "in the लिट् the root is doubled: दृश् + दृश् + अतुः"
+    - cite: "7.4.66"
+      does: "the ऋ of the first part becomes अ, and so अर्: दर्श् + दृश् + अतुः"
+    - cite: "7.4.60"
+      does: "of the consonants of the first part only the first stays: द + दृश् + अतुः"
+    - cite: "1.2.5"
+      does: "अतुः is a weak ending here, and so the ऋ of the root takes no गुण: ददृशतुः"
+
+- root: नी
+  forms: [नेष्यामि, आनेष्यामि]
+  rules:
+    - cite: "3.1.33"
+      does: "the लृट् adds स्य: नी + स्य + मि"
+    - cite: "7.2.10"
+      does: "नी is one of the roots that take no इ before it"
+    - cite: "7.3.84"
+      does: "the ई takes गुण: ने + स्य + मि"
+    - cite: "7.3.101"
+      does: "before मि a final अ is lengthened: ने + स्या + मि"
+    - cite: "8.3.59"
+      does: "after ए the स् becomes ष्: नेष्यामि"
+
+- root: पा
+  forms: [पिबति]
+  rules:
+    - cite: "7.3.78"
+      does: "before शप् the root पा becomes पिब: पिब + अ + ति"
+    - cite: "6.1.97"
+      does: "the two अs make one: पिबति"
+
+- root: पा
+  forms: [अपिबत्]
+  rules:
+    - cite: "7.3.78"
+      does: "before शप् the root पा becomes पिब: पिब + अ + त्"
+    - cite: "6.1.97"
+      does: "the two अs make one: पिब + त्"
+    - cite: "6.4.71"
+      does: "the लङ् takes अ in front: अ + पिब + त्"
+
+- root: प्रच्छ्
+  forms: [पृच्छति]
+  rules:
+    - cite: "3.1.77"
+      does: "roots of the तुद् class take श, a weak अ: प्रच्छ् + अ + ति"
+    - cite: "6.1.16"
+      does: "before a weak affix the र् of प्रच्छ् becomes ऋ: पृअच्छ् + अ + ति"
+    - cite: "6.1.108"
+      does: "this ऋ takes in the अ after it: पृच्छ् + अ + ति"
+
+- root: प्रच्छ्
+  forms: [अपृच्छत्]
+  rules:
+    - cite: "3.1.77"
+      does: "roots of the तुद् class take श, a weak अ: प्रच्छ् + अ + त्"
+    - cite: "6.1.16"
+      does: "before a weak affix the र् of प्रच्छ् becomes ऋ: पृअच्छ् + अ + त्"
+    - cite: "6.1.108"
+      does: "this ऋ takes in the अ after it: पृच्छ् + अ + त्"
+    - cite: "6.4.71"
+      does: "the लङ् takes अ in front: अ + पृच्छ् + अ + त्"
+
+- root: प्रच्छ्
+  forms: [पप्रच्छ]
+  rules:
+    - cite: "6.1.8"
+      does: "in the लिट् the root is doubled: प्रच्छ् + प्रच्छ् + अ"
+    - cite: "7.4.60"
+      does: "of the consonants of the first part only the first stays: प + प्रच्छ् + अ"
+
+- root: ब्रू
+  forms: [आह]
+  rules:
+    - cite: "3.4.84"
+      does: "in five forms of the लट् ब्रू may become आह्, with the endings of the लिट्: आह् + अ"
+
+- root: ब्रू
+  forms: [अब्रवीत्]
+  rules:
+    - cite: "2.4.72"
+      does: "in the अद् class शप् is dropped: ब्रू + त्"
+    - cite: "7.3.93"
+      does: "after ब्रू an ई is added before त्: ब्रू + ई + त्"
+    - cite: "7.3.84"
+      does: "the ऊ takes गुण: ब्रो + ई + त्"
+    - cite: "6.1.78"
+      does: "before a vowel ओ becomes अव्: ब्रव् + ई + त्"
+    - cite: "6.4.71"
+      does: "the लङ् takes अ in front: अब्रवीत्"
+
+- root: भी
+  forms: [बिभेमि]
+  rules:
+    - cite: "2.4.75"
+      does: "in the हु class शप् gives way to श्लु, which leaves no sound: भी + मि"
+    - cite: "6.1.10"
+      does: "before श्लु the root is doubled: भी + भी + मि"
+    - cite: "7.4.59"
+      does: "the vowel of the first part is short: भि + भी + मि"
+    - cite: "7.3.84"
+      does: "the ई of the root takes गुण: भि + भे + मि"
+    - cite: "8.4.54"
+      does: "the भ् of the first part becomes ब्: बिभेमि"
+
+- root: भी
+  forms: [बिभेषि]
+  rules:
+    - cite: "2.4.75"
+      does: "in the हु class शप् gives way to श्लु, which leaves no sound: भी + सि"
+    - cite: "6.1.10"
+      does: "before श्लु the root is doubled: भी + भी + सि"
+    - cite: "7.4.59"
+      does: "the vowel of the first part is short: भि + भी + सि"
+    - cite: "7.3.84"
+      does: "the ई of the root takes गुण: भि + भे + सि"
+    - cite: "8.3.59"
+      does: "after ए the स् becomes ष्: भि + भे + षि"
+    - cite: "8.4.54"
+      does: "the भ् of the first part becomes ब्: बिभेषि"
+
+- root: भी
+  forms: [भैषीः]
+  as: अभैषीः
+  context:
+    - cite: "3.3.175"
+      does: "with मा, the लुङ् is used"
+    - cite: "6.4.74"
+      does: "with मा the अ in front is not added: अभैषीः, but मा भैषीः"
+  rules:
+    - cite: "3.1.44"
+      does: "the लुङ् puts सिच्, a स्, between root and ending: भी + स् + स्"
+    - cite: "7.2.1"
+      does: "before this स् the ई of भी takes वृद्धि: भै + स् + स्"
+    - cite: "7.3.96"
+      does: "ई is added before the ending स्: भै + स् + ई + स्"
+    - cite: "8.3.59"
+      does: "after ऐ the first स् becomes ष्: भैषीः"
+
+- root: भुज्
+  forms: [भुङ्क्ते]
+  context:
+    - cite: "1.3.66"
+      does: "भुज् takes आत्मनेपद, except where it means \"protect\""
+  rules:
+    - cite: "3.1.78"
+      does: "roots of the रुध् class take श्नम्, a न inside the root: भुनज् + ते"
+    - cite: "6.4.111"
+      does: "before a weak ending the अ of न is dropped: भुन्ज् + ते"
+    - cite: "8.2.30"
+      does: "before त् the ज् becomes ग्: भुन्ग् + ते"
+    - cite: "8.4.55"
+      does: "before त् this ग् becomes क्: भुन्क् + ते"
+    - cite: "8.4.58"
+      does: "the nasal takes the place of the क् after it: भुङ्क्ते"
+
+- root: भू
+  forms: [भवति, भवतु, भव]
+  rules:
+    - cite: "3.1.68"
+      does: "शप् comes between root and ending: भू + अ"
+    - cite: "7.3.84"
+      does: "before it the ऊ takes गुण: भो + अ"
+    - cite: "6.1.78"
+      does: "before a vowel ओ becomes अव्: भव् + अ"
+  then:
+    भवतु:
+      - cite: "3.4.86"
+        does: "in the लोट् the इ of ति becomes उ: भवतु"
+    भव:
+      - cite: "3.4.87"
+        does: "in the लोट् सि becomes हि: भव + हि"
+      - cite: "6.4.105"
+        does: "after अ the हि is dropped: भव"
+
+- root: भू
+  forms: [अभवत्]
+  rules:
+    - cite: "3.1.68"
+      does: "शप् comes between root and ending: भू + अ + त्"
+    - cite: "7.3.84"
+      does: "before it the ऊ takes गुण: भो + अ + त्"
+    - cite: "6.1.78"
+      does: "before a vowel ओ becomes अव्: भव् + अ + त्"
+    - cite: "6.4.71"
+      does: "the लङ् takes अ in front: अ + भव् + अ + त्"
+
+- root: भू
+  forms: [भविष्यति]
+  rules:
+    - cite: "3.1.33"
+      does: "the लृट् adds स्य: भू + स्य + ति"
+    - cite: "7.2.35"
+      does: "before स्य an इ is added: भू + इ + स्य + ति"
+    - cite: "7.3.84"
+      does: "the ऊ takes गुण: भो + इ + स्य + ति"
+    - cite: "6.1.78"
+      does: "before a vowel ओ becomes अव्: भव् + इ + स्य + ति"
+    - cite: "8.3.59"
+      does: "after इ the स् becomes ष्: भविष्यति"
+
+- root: भू
+  forms: [बभूव]
+  rules:
+    - cite: "6.4.88"
+      does: "in the लिट् व् is added to भू before a vowel: भूव् + अ"
+    - cite: "6.1.8"
+      does: "the root is doubled: भूव् + भूव् + अ"
+    - cite: "7.4.60"
+      does: "of the consonants of the first part only the first stays: भू + भूव् + अ"
+    - cite: "7.4.73"
+      does: "the vowel of the first part becomes अ: भ + भूव् + अ"
+    - cite: "8.4.54"
+      does: "the भ् of the first part becomes ब्: बभूव"
+
+- root: भू
+  forms: [बभूवुः]
+  rules:
+    - cite: "6.4.88"
+      does: "in the लिट् व् is added to भू before a vowel: भूव् + उः"
+    - cite: "6.1.8"
+      does: "the root is doubled: भूव् + भूव् + उः"
+    - cite: "7.4.60"
+      does: "of the consonants of the first part only the first stays: भू + भूव् + उः"
+    - cite: "7.4.73"
+      does: "the vowel of the first part becomes अ: भ + भूव् + उः"
+    - cite: "8.4.54"
+      does: "the भ् of the first part becomes ब्: बभूवुः"
+
+- root: भू
+  forms: [भूयात्]
+  rules:
+    - cite: "3.3.173"
+      does: "a wish takes this लिङ्"
+    - cite: "3.4.104"
+      does: "यास् comes before the ending, and it is weak, so that भू takes no गुण: भू + यास् + त्"
+    - cite: "8.2.29"
+      does: "the स् is dropped: भू + या + त्"
+
+- root: या
+  forms: [याति]
+  rules:
+    - cite: "2.4.72"
+      does: "in the अद् class शप् is dropped, and the ending joins the root: या + ति"
+
+- root: या
+  forms: [उपययौ]
+  rules:
+    - cite: "6.1.8"
+      does: "in the लिट् the root is doubled: या + या + अ"
+    - cite: "7.4.59"
+      does: "the vowel of the first part is short: य + या + अ"
+    - cite: "7.1.34"
+      does: "after a root in आ the ending अ (णल्) becomes औ: य + या + औ"
+    - cite: "6.1.88"
+      does: "आ and औ make one औ: ययौ"
+
+- root: रक्ष्
+  forms: [ररक्ष]
+  rules:
+    - cite: "6.1.8"
+      does: "in the लिट् the root is doubled: रक्ष् + रक्ष् + अ"
+    - cite: "7.4.60"
+      does: "of the consonants of the first part only the first stays: र + रक्ष् + अ"
+
+- root: वच्
+  forms: [उवाच, प्रत्युवाच]
+  rules:
+    - cite: "6.1.8"
+      does: "in the लिट् the root is doubled: वच् + वच् + अ"
+    - cite: "6.1.17"
+      does: "the व of the first part becomes उ: उच् + वच् + अ"
+    - cite: "7.4.60"
+      does: "the first part loses its last consonant: उ + वच् + अ"
+    - cite: "7.2.116"
+      does: "before the अ of णल् the अ of the root is lengthened: उ + वाच् + अ"
+  then:
+    प्रत्युवाच:
+      - cite: "6.1.77"
+        does: "before a vowel the इ of प्रति becomes य्: प्रत्युवाच"
+
+- root: वच्
+  forms: [ऊचुः]
+  rules:
+    - cite: "6.1.15"
+      does: "before a weak ending the व of वच् becomes उ: उच् + उः"
+    - cite: "6.1.8"
+      does: "in the लिट् the root is doubled: उच् + उच् + उः"
+    - cite: "7.4.60"
+      does: "the first part loses its last consonant: उ + उच् + उः"
+    - cite: "6.1.101"
+      does: "उ and उ make one ऊ: ऊचुः"
+
+- root: वन्द्
+  forms: [ववन्दे]
+  rules:
+    - cite: "6.1.8"
+      does: "in the लिट् the root is doubled: वन्द् + वन्द् + त"
+    - cite: "7.4.60"
+      does: "of the consonants of the first part only the first stays: व + वन्द् + त"
+    - cite: "3.4.81"
+      does: "in the लिट् the ending त becomes ए: ववन्दे"
+
+- root: वस्
+  forms: [उवास]
+  rules:
+    - cite: "6.1.8"
+      does: "in the लिट् the root is doubled: वस् + वस् + अ"
+    - cite: "6.1.17"
+      does: "the व of the first part becomes उ: उस् + वस् + अ"
+    - cite: "7.4.60"
+      does: "the first part loses its last consonant: उ + वस् + अ"
+    - cite: "7.2.116"
+      does: "before the अ of णल् the अ of the root is lengthened: उ + वास् + अ"
+
+- root: वस्
+  forms: [वत्स्यामि]
+  rules:
+    - cite: "3.1.33"
+      does: "the लृट् adds स्य: वस् + स्य + मि"
+    - cite: "7.2.10"
+      does: "वस् is one of the roots that take no इ before it"
+    - cite: "7.4.49"
+      does: "before this स् the स् of the root becomes त्: वत् + स्य + मि"
+    - cite: "7.3.101"
+      does: "before मि a final अ is lengthened: वत् + स्या + मि"
+
+- root: विद्
+  forms: [विद्धि]
+  rules:
+    - cite: "2.4.72"
+      does: "in the अद् class शप् is dropped: विद् + सि"
+    - cite: "3.4.87"
+      does: "in the लोट् सि becomes हि: विद् + हि"
+    - cite: "6.4.101"
+      does: "after a consonant other than a nasal or य्, र्, ल्, व् this हि becomes धि: विद् + धि"
+
+- root: व्यथ्
+  forms: [विव्यथे]
+  rules:
+    - cite: "6.1.8"
+      does: "in the लिट् the root is doubled: व्यथ् + व्यथ् + ए"
+    - cite: "7.4.68"
+      does: "the य of the first part becomes इ: विथ् + व्यथ् + ए"
+    - cite: "7.4.60"
+      does: "of the consonants of the first part only the first stays: वि + व्यथ् + ए"
+
+- root: शम्
+  forms: [शमयति]
+  rules:
+    - cite: "3.1.26"
+      does: "णिच् makes \"make quiet\": शम् + इ"
+    - cite: "7.2.116"
+      does: "before णिच् the अ of the root is lengthened: शाम् + इ"
+    - cite: "6.4.92"
+      does: "in शम् and some other roots it is made short again: शम् + इ"
+    - cite: "7.3.84"
+      does: "before शप् the इ takes गुण: शम् + ए + अ + ति"
+    - cite: "6.1.78"
+      does: "before a vowel ए becomes अय्: शमयति"
+
+- root: शास्
+  forms: [आशास्ते]
+  rules:
+    - cite: "2.4.72"
+      does: "in the अद् class शप् is dropped, and the ending joins the root: आ + शास् + ते"
+
+- root: सद्
+  forms: [सीदन्ति]
+  rules:
+    - cite: "7.3.78"
+      does: "before शप् the root सद् becomes सीद: सीद + अ + अन्ति"
+    - cite: "6.1.97"
+      does: "each अ joins the one after it: सीदन्ति"
+
+- root: सिच्
+  forms: [अभिषिञ्चस्व]
+  rules:
+    - cite: "3.1.77"
+      does: "roots of the तुद् class take श: सिच् + अ + से"
+    - cite: "3.4.91"
+      does: "in the लोट् the ए of से becomes व: सिच् + अ + स्व"
+    - cite: "7.1.59"
+      does: "before श this root takes a nasal: सिञ्च् + अ + स्व"
+    - cite: "8.3.65"
+      does: "after अभि the स् of the root becomes ष्: अभिषिञ्चस्व"
+
+- root: स्था
+  forms: [तिष्ठति, तिष्ठन्ति, उत्तिष्ठन्ति, तिष्ठ, तिष्ठतु, तिष्ठन्तु, उत्तिष्ठ]
+  rules:
+    - cite: "7.3.78"
+      does: "before शप् the root स्था becomes तिष्ठ: तिष्ठ + अ"
+    - cite: "6.1.97"
+      does: "the two अs make one: तिष्ठ"
+  then:
+    उत्तिष्ठन्ति:
+      - cite: "8.4.55"
+        does: "before त् the द् of उद् becomes त्: उत्तिष्ठन्ति"
+    तिष्ठ:
+      - cite: "3.4.87"
+        does: "in the लोट् सि becomes हि: तिष्ठ + हि"
+      - cite: "6.4.105"
+        does: "after अ the हि is dropped: तिष्ठ"
+    तिष्ठतु:
+      - cite: "3.4.86"
+        does: "in the लोट् the इ of ति becomes उ: तिष्ठतु"
+    तिष्ठन्तु:
+      - cite: "3.4.86"
+        does: "in the लोट् the इ of अन्ति becomes उ: तिष्ठन्तु"
+    उत्तिष्ठ:
+      - cite: "3.4.87"
+        does: "in the लोट् सि becomes हि: तिष्ठ + हि"
+      - cite: "6.4.105"
+        does: "after अ the हि is dropped: तिष्ठ"
+      - cite: "8.4.55"
+        does: "before त् the द् of उद् becomes त्: उत्तिष्ठ"
+
+- root: स्था
+  forms: [अतिष्ठत्]
+  rules:
+    - cite: "7.3.78"
+      does: "before शप् the root स्था becomes तिष्ठ: तिष्ठ + अ + त्"
+    - cite: "6.1.97"
+      does: "the two अs make one: तिष्ठ + त्"
+    - cite: "6.4.71"
+      does: "the लङ् takes अ in front: अ + तिष्ठ + त्"
+
+- root: स्था
+  forms: [प्रातिष्ठत]
+  context:
+    - cite: "1.3.22"
+      does: "after प्र स्था takes आत्मनेपद"
+  rules:
+    - cite: "7.3.78"
+      does: "before शप् the root स्था becomes तिष्ठ: तिष्ठ + अ + त"
+    - cite: "6.1.97"
+      does: "the two अs make one: तिष्ठ + त"
+    - cite: "6.4.71"
+      does: "the लङ् takes अ in front of the root, after प्र: प्र + अ + तिष्ठ + त"
+    - cite: "6.1.101"
+      does: "अ and अ make आ: प्रातिष्ठत"
+
+- root: स्था
+  forms: [अस्थापयत्]
+  rules:
+    - cite: "3.1.26"
+      does: "णिच् makes \"cause to stand\": स्था + इ"
+    - cite: "7.3.36"
+      does: "a root in आ takes प् before णिच्: स्थाप् + इ"
+    - cite: "7.3.84"
+      does: "before शप् the इ takes गुण: स्थाप् + ए + अ + त्"
+    - cite: "6.1.78"
+      does: "before a vowel ए becomes अय्: स्थापय + त्"
+    - cite: "6.4.71"
+      does: "the लङ् takes अ in front: अ + स्थापय + त्"
+
+- root: स्था
+  forms: [स्थास्यामि]
+  rules:
+    - cite: "3.1.33"
+      does: "the लृट् adds स्य: स्था + स्य + मि"
+    - cite: "7.2.10"
+      does: "स्था is one of the roots that take no इ before it"
+    - cite: "7.3.101"
+      does: "before मि a final अ is lengthened: स्था + स्या + मि"
+
+- root: स्था
+  forms: [उत्थास्यामि]
+  rules:
+    - cite: "3.1.33"
+      does: "the लृट् adds स्य: उद् + स्था + स्य + मि"
+    - cite: "7.2.10"
+      does: "स्था is one of the roots that take no इ before it"
+    - cite: "7.3.101"
+      does: "before मि a final अ is lengthened: उद् + स्था + स्या + मि"
+    - cite: "8.4.61"
+      does: "after उद् the स् of स्था becomes a dental stop: उद् + थ्था + स्या + मि"
+    - cite: "8.4.55"
+      does: "before थ् the द् becomes त्, and so does the first थ्: उत् + त्था + स्या + मि"
+    - cite: "8.4.65"
+      does: "one of the two stops may be dropped: उत्थास्यामि"
+
+- root: स्वप्
+  forms: [स्वपिति]
+  rules:
+    - cite: "2.4.72"
+      does: "in the अद् class शप् is dropped: स्वप् + ति"
+    - cite: "7.2.76"
+      does: "after स्वप् and four other roots an इ is added: स्वप् + इ + ति"
+
+- root: स्वप्
+  forms: [अस्वपत्]
+  rules:
+    - cite: "2.4.72"
+      does: "in the अद् class शप् is dropped: स्वप् + त्"
+    - cite: "7.3.99"
+      does: "after स्वप् and four other roots an अ may be added before the single त् (or ई, by 7.3.98: अस्वपीत्): स्वप् + अ + त्"
+    - cite: "6.4.71"
+      does: "the लङ् takes अ in front: अस्वपत्"
+
+- root: हन्
+  forms: [अहन्]
+  rules:
+    - cite: "2.4.72"
+      does: "in the अद् class शप् is dropped: हन् + त्"
+    - cite: "6.4.71"
+      does: "the लङ् takes अ in front: अ + हन् + त्"
+    - cite: "6.1.68"
+      does: "after a consonant the single त् is dropped: अहन्"
+
+- root: हन्
+  forms: [हन्याम्]
+  rules:
+    - cite: "2.4.72"
+      does: "in the अद् class शप् is dropped: हन् + या + अम्"
+    - cite: "6.1.101"
+      does: "आ and अ make one आ: हन्याम्"
+
+- root: हन्
+  forms: [जघान]
+  rules:
+    - cite: "6.1.8"
+      does: "in the लिट् the root is doubled: हन् + हन् + अ"
+    - cite: "7.4.60"
+      does: "of the consonants of the first part only the first stays: ह + हन् + अ"
+    - cite: "7.4.62"
+      does: "the ह् of the first part becomes झ्: झ + हन् + अ"
+    - cite: "7.3.55"
+      does: "after the first part the ह् of the root becomes घ्: झ + घन् + अ"
+    - cite: "7.2.116"
+      does: "before the अ of णल् the अ of the root is lengthened: झ + घान् + अ"
+    - cite: "8.4.54"
+      does: "the झ् of the first part becomes ज्: जघान"
+
+- root: ह्वे
+  forms: [आह्वयति]
+  rules:
+    - cite: "3.1.68"
+      does: "शप् comes between root and ending: ह्वे + अ + ति"
+    - cite: "6.1.78"
+      does: "before a vowel ए becomes अय्: ह्वय् + अ + ति"
+
+- root: त्यज्
+  forms: [त्यजेत्]
+  rules:
+    - cite: "7.2.80"
+      does: "after अ the या of the लिङ् becomes इय्: त्यज + इय् + त्"
+    - cite: "6.1.66"
+      does: "before त् the य् is dropped: त्यज + इ + त्"
+    - cite: "6.1.87"
+      does: "अ and इ make ए: त्यजेत्"
+
+- root: त्यज्
+  forms: [त्यजेयम्]
+  rules:
+    - cite: "7.2.80"
+      does: "after अ the या of the लिङ् becomes इय्: त्यज + इय् + अम्"
+    - cite: "6.1.87"
+      does: "अ and इ make ए: त्यजेयम्"
+
+- root: दह्
+  forms: [दहेत्]
+  rules:
+    - cite: "7.2.80"
+      does: "after अ the या of the लिङ् becomes इय्: दह + इय् + त्"
+    - cite: "6.1.66"
+      does: "before त् the य् is dropped: दह + इ + त्"
+    - cite: "6.1.87"
+      does: "अ and इ make ए: दहेत्"
+
+- root: पत्
+  forms: [पतेयम्]
+  rules:
+    - cite: "7.2.80"
+      does: "after अ the या of the लिङ् becomes इय्: पत + इय् + अम्"
+    - cite: "6.1.87"
+      does: "अ and इ make ए: पतेयम्"
+
+- root: भक्ष्
+  forms: [भक्षयेयम्]
+  rules:
+    - cite: "7.2.80"
+      does: "after अ the या of the लिङ् becomes इय्: भक्षय + इय् + अम्"
+    - cite: "6.1.87"
+      does: "अ and इ make ए: भक्षयेयम्"

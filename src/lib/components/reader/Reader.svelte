@@ -996,7 +996,9 @@
       .filter(([, v]) => v && !authored.has(v as string))
       .map(([dim, v]) => ({ term: v as string, en: `${dim} — worked out from the form`, dim }));
     const cites = (w.notes ?? []).filter((n: any) => n.cite).map((n: any) => ({ cite: n.cite, role: n.role ?? '' }));
-    return { id: r.id, wi, form: w.form, lemma: w.lemma ?? '', gloss: w.gloss ?? '', quizzes: (w.quizzes ?? []) as any[], terms, derivedTerms, cites, notes: w.notes ?? [], derived: w.derived ?? {}, sentence: r.sentence ?? '', translation: r.translation ?? '',
+    // the sheet lists the rules cited on the word, and how the form is made
+    const formed = [...cites, ...((w.formation ?? []) as { cite: string; role: string }[]).filter((f) => !cites.some((c: any) => c.cite === f.cite))];
+    return { id: r.id, wi, form: w.form, lemma: w.lemma ?? '', gloss: w.gloss ?? '', quizzes: (w.quizzes ?? []) as any[], terms, derivedTerms, cites, formed, notes: w.notes ?? [], derived: w.derived ?? {}, sentence: r.sentence ?? '', translation: r.translation ?? '',
       // a text's word: its own table and what the rail shows of it beyond this
       paradigm: (w.paradigm ?? null) as any, text: (w.text ?? null) as TextExtra | null };
   }
@@ -2899,16 +2901,16 @@
         </div>
       {/if}
 
-      {#if selWord && (selWord.cites.length || selDecomp)}
+      {#if selWord && (selWord.formed.length || selDecomp)}
         <div class="ev">
           <div class="ev-head">
             <span class="ev-label">how it is formed</span>
             <!-- the count on the shut row, so it says what is behind it rather
                  than making you open it to find out -->
-            {#if selWord.cites.length}
+            {#if selWord.formed.length}
               <span class="ev-meta rom">
-                {selWord.cites.length}
-                {selWord.cites.length === 1 ? 'sūtra' : 'sūtras'}
+                {selWord.formed.length}
+                {selWord.formed.length === 1 ? 'sūtra' : 'sūtras'}
               </span>
             {/if}
             <button
@@ -2926,7 +2928,7 @@
               </div>
             {/if}
             <div class="cites">
-              {#each selWord.cites as c}
+              {#each selWord.formed as c}
                 <button class="cite" onclick={() => goto('/ref/' + c.cite)}>
                   <span class="cite-id">{c.cite}</span>
                   <span class="cite-role"><Sanskrit text={c.role} source="devanagari" /></span>

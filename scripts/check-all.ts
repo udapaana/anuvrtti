@@ -265,6 +265,15 @@ if (lastExit !== 0) {
   console.log('  ✓ ' + wordNotes.trim().split('\n').pop());
 }
 
+// 8f. how an irregular verb is formed must be how vidyut forms it — HARD.
+const formation = await run(['bun', 'scripts/check-formation.ts']);
+if (lastExit !== 0) {
+  problems.push('formation:\n' + formation.trim());
+  console.log('  ✗ ' + formation.trim().split('\n').pop());
+} else {
+  console.log('  ✓ ' + formation.trim().split('\n').pop());
+}
+
 // 8d. a sūtra path must quote the sūtras that exist — HARD: several steps once
 // carried an invented rule under a true number.
 const pathRules = await run(['bun', 'scripts/check-path-rules.ts']);

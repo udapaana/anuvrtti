@@ -12,6 +12,7 @@
 import * as fs from 'fs';
 import * as path from 'path';
 import { parse as parseYaml } from 'yaml';
+import { formationIndex, LAKARAS } from './lib/formation';
 import { parseGrid, isRectangular } from '../src/lib/reader/paradigm';
 import { deaccent } from '../src/lib/usage/normalize';
 import { samhitaOf } from './lib/sandhi';
@@ -333,7 +334,8 @@ function derivedFeaturesRaw(word: any, governed: Set<number> = new Set(), wi = -
   const out: Record<string, string> = {};
 
   const pada = PADAS[key];
-  if (pada && ![...terms].some((t) => PADA_SET.has(t))) out['पद'] = pada;
+  // (a participle can look like a finite verb: कृष्णे गच्छति, "as Kṛṣṇa was going")
+  if (pada && !terms.has('कृदन्त') && ![...terms].some((t) => PADA_SET.has(t))) out['पद'] = pada;
 
   // The gender is a property of the stem, not the occurrence, so it is keyed
   // on the lemma alone. Narrowed from the attested forms in build-quiz; a stem
@@ -423,7 +425,7 @@ function derivedFeaturesRaw(word: any, governed: Set<number> = new Set(), wi = -
     if (tin['लकार'] && ![...terms].some((t) => LAKARA_SET.has(t))) out['लकार'] = tin['लकार'];
     if (tin['पुरुष'] && !out['पुरुष'] && ![...terms].some((t) => PURUSHA_SET.has(t))) out['पुरुष'] = tin['पुरुष'];
     if (tin['वचन'] && !out['वचन'] && ![...terms].some((t) => VACANA_SET.has(t))) out['वचन'] = tin['वचन'];
-    if (tin['पद'] && !out['पद'] && ![...terms].some((t) => PADA_SET.has(t))) out['पद'] = tin['पद'];
+    if (tin['पद'] && !terms.has('कृदन्त') && !out['पद'] && ![...terms].some((t) => PADA_SET.has(t))) out['पद'] = tin['पद'];
     /*
       The preverb the derivation needed, carried through.
 
@@ -766,6 +768,8 @@ function main() {
     }
   }
 
+  const formation = formationIndex();
+  let formed = 0;
   let agreedLinga = 0;
   let agreedVacana = 0;
   let agreedKaraka = 0;
@@ -789,6 +793,15 @@ function main() {
       const feats = derivedFeatures(w, governed, wi);
       if (feats) w.derived = feats;
       else delete w.derived;
+
+      /*
+        How an irregular verb is formed (content/formation.yaml). Kept apart
+        from the notes: a sūtra cited there marks the word in the text and asks
+        a question about it, and this is only an account to be looked up.
+      */
+      delete w.formation;
+      const account = formation.get(`${w.lemma}|${w.form}`);
+      if (account && (w.notes ?? []).some((n: any) => LAKARAS.includes(n.term))) { w.formation = account; formed++; }
 
       // no quiz is written: the reader builds them from these annotations
       delete w.quizzes;
@@ -1233,6 +1246,7 @@ function main() {
   if (agreedSubject) console.log(`  ${agreedSubject} प्रथमा कारक taken from the verb the word agrees with (${impliedWins} clause(s) with अस्ति understood)`);
   if (agreedKaraka) console.log(`  ${agreedKaraka} कारक taken from the noun a विशेषण agrees with`);
   if (agreedVacanaFromVerb) console.log(`  ${agreedVacanaFromVerb} वचन taken from the verb a subject agrees with`);
+  if (formed) console.log(`  ${formed} verb(s) given their formation`);
   console.log(`  ${samhitaBuilt} reading(s) given their saṃhitā by vidyut-sandhi`);
   console.log(
     `Wrote ${flat.length} readings — ${chapters.length} topical chapters + sequence view → ${path.relative(process.cwd(), OUTPUT)}`

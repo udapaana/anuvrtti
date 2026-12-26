@@ -794,3 +794,14 @@ rule files them beside राजन्, which is not how anyone learns them.
 - **The quiz gate and the recall-first token display overlap** — both make the
   reader try before seeing the gloss. The design has both; whether they should
   both stay is unsettled.
+
+## How a verb is formed
+
+`content/formation.yaml` says how the irregular verbs are formed: the sūtras, in
+order, and what each does to the form. One entry serves every reading that has
+the form, and the reader's sheet shows it under *how it is formed*. Do not type
+these rules on the word: a sūtra cited there also marks the word in the text and
+asks a question about it. Rules that depend on the sentence (3.3.175 माङि लुङ्)
+go under `context`. `bun scripts/check-formation.ts`, part of `bun run check`,
+derives each form with vidyut and fails on a rule the derivation does not use.
+It does not read the sentences beside the rules: a second reader does.
