@@ -34,7 +34,7 @@ Two more follow it, each longer, and each already retold in the reader:
 89 readings we had and 140 written for it, in twenty-four stages. A stage ends when its
 passages can be read, not when a date comes.
 
-By stage 10 a reader has met 109 of the 111 words of the crab's tale. The
+By stage 10 a reader has seen 109 of the 111 words of the crab's tale. The
 two left are a name (ब्रह्मदत्त) and camphor (कर्पूर); the tale's own glosses will do
 for them.
 
@@ -466,8 +466,8 @@ The seer tells the boy to go home. The boy will not, and is shown the way.
 ## Rules for the path
 
 1. **A word that matters comes back.** The aim is that every word of the goal tale
-   be met in four readings of the path. 80 of the 111 are, and most of the others
-   in two or three. `bun run path` prints the count and fails if a word is met
+   be seen in four readings of the path. 80 of the 111 are, and most of the others
+   in two or three. `bun run path` prints the count and fails if a word is seen
    nowhere; `bun run path --tale` lists those that fall short.
 2. **Few new words at once.** In a new reading, no more than one
    word in five is new. Where a reading
@@ -563,17 +563,17 @@ A sample, from stage 3:
 >
 > This is the walk we had before, with other words for the past: गतः "gone", स्थितः "stopped", सुप्तः "asleep", आगतः "come". Each describes the one who acts, and agrees with him. The last sentence is of the other kind. दृष्टः is "seen"; it describes देवदत्त, who was seen, and यज्ञदत्त, who saw him, is in the तृतीया.
 
-## First meetings
+## First appearances
 
 On the path "recall" shows a meaning under a word the first time the path uses it,
-for no one can recall a word they have not met. After that the word stands bare.
+for no one can recall a word they have not seen. After that the word stands bare.
 
 A word is underlined where it is the first to show a pattern: the first noun in
 उ, the first लिट्, the first verb of the रुधादि class. Its sheet opens with a line
 on what is new, and a link to the word it is best compared with or to the chapter
 of the grammar. The lines are in `content/patterns.yaml`, about 75 of them;
 `scripts/lib/patterns.ts` names the patterns, and the build finds where each is
-first met. When a stage brings a new pattern the build fails until it has a line.
+first seen. When a stage brings a new pattern the build fails until it has a line.
 So a class of nouns or verbs can come in with a story, without a reading of its own.
 
 There is one sign and no more. A sign for each case, gender and class would be a
@@ -608,6 +608,6 @@ Still to do, in this order:
 
 ## How the figures were made
 
-Shares count running words whose dictionary form the reader has met. A verb with
-a preverb counts as met when its root is, and the Pañcatantra's analysis is
+Shares count running words whose dictionary form the reader has seen. A verb with
+a preverb counts as seen when its root is, and the Pañcatantra's analysis is
 partly by machine, so take them as good to a few points.

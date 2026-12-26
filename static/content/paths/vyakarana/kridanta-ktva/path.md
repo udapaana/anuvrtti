@@ -38,7 +38,7 @@ The absolutive is formed with @deva[क्त्वा] (for simple @term[dhātu
 
 @sutra[3.4.21]
 
-Two conditions must be met:
+Two conditions must hold:
 
 1. **@deva[समानकर्तृक]** — same agent for both actions
 2. **@deva[पूर्वकाल]** — the @deva[क्त्वा]-marked action is earlier in time

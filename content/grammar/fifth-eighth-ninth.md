@@ -409,7 +409,7 @@ In the second, third and seventh classes the endings are added straight to a
 root that ends in a consonant, or to a reduplicated root, and the meeting of
 the two needs rules that the fifth, eighth and ninth classes, whose sign
 always stands between, do not. Kāle gathers them here, at the head of the
-second group. Most are the rules of consonant sandhi already met, applied at
+second group. Most are the rules of consonant sandhi already given, applied at
 the join of root and ending: वृद्धि of a root's final उ before a strong
 consonant (नौमि), इय् and उव् before a weak vowel (नुवन्ति), the ढ् or घ् of a
 final ह् (लेढि, दोग्धि), ध् for the त् or थ् of an ending after an aspirate

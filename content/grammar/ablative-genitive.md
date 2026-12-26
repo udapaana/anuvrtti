@@ -211,7 +211,7 @@ genitive with दूर and अन्तिक.
 ## The ablative of cause and of comparison
 
 Two further uses of the ablative are common in every kind of prose, and both
-follow from rules already met.
+follow from rules already given.
 
 **Cause.** The cause of an action or a state may be in the ablative,
 translated "because of, by reason of". A debt that is stated as a cause, and

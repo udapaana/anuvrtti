@@ -155,7 +155,7 @@ and an initial श् or ङ् (@sutra[1.3.8]), as in शस् and ङे. But
 म् of a case ending is not a marker (@sutra[1.3.4]), and so it stays in जस्,
 अम्, भ्याम्.
 
-Two of the markers will be met again. The ट् of औट् closes the list सु … औट्,
+Two of the markers will be seen again. The ट् of औट् closes the list सु … औट्,
 the first five endings, which in the masculine and feminine are the strong
 endings, सर्वनामस्थान (@sutra[1.1.43]), defined below. And the ङ् of ङे,
 ङसिँ, ङस्, ङि marks the four before which certain stems take a form of their own: हरि has हरये,

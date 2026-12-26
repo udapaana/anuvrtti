@@ -72,7 +72,7 @@ root with no य is the *परस्मैपद frequentative*, or यङ्�
 as well.
 
 The two share their अभ्यास, and differ in everything after it. We take the
-आत्मनेपद frequentative first, because it is the one met with in classical
+आत्मनेपद frequentative first, because it is the one found in classical
 Sanskrit; the other belongs to the वेद, and Kāle gives it only in outline.
 
 In Kāle: @ref[625] on the meaning, @ref[626] on the roots admitted and the
@@ -294,7 +294,7 @@ In Kāle: @ref[632] on the conjugation, @ref[633] for the paradigm.
 ## The परस्मैपद frequentative
 
 The reader may pass over this section on a first reading. Kāle calls the
-form "peculiar to the Veda", and its forms are very rarely met in classical
+form "peculiar to the Veda", and its forms are very rarely found in classical
 Sanskrit.
 
 **The base.** With यङ् dropped, the root itself is doubled, and its अभ्यास is

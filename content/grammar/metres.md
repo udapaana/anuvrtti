@@ -3,7 +3,7 @@ title: The metres
 part: Prosody
 order: 920
 kale: 984-987
-summary: The metres a reader of the texts will meet — the श्लोक, the common समवृत्तs, the अर्धसमवृत्तs and विषमवृत्तs, and the आर्या and वैतालीय — each with its scheme and a real line.
+summary: The metres a reader of the texts will find — the श्लोक, the common समवृत्तs, the अर्धसमवृत्तs and विषमवृत्तs, and the आर्या and वैतालीय — each with its scheme and a real line.
 ---
 
 The chapter on the elements of prosody supplies everything this chapter uses:
@@ -11,8 +11,8 @@ the light and heavy syllable, the eight गणs of three syllables, the division
 of metres into वृत्तs, counted by syllables, and जातिs, counted by मात्राs,
 the three kinds of वृत्त, and the यति. Here we apply those terms to particular
 metres. The catalogue of the handbooks runs to hundreds of names, most of them
-written for the handbook and met nowhere else; we take only the metres a
-reader of the epics, the कथा literature and the court poems will meet, give
+written for the handbook and found nowhere else; we take only the metres a
+reader of the epics, the कथा literature and the court poems will find, give
 each its scheme, and show each in a line from a text.
 
 We first recall the few facts the schemes depend on, and learn to read a
@@ -334,7 +334,7 @@ because the क्रि of क्रियाम् follows it.
 A पुष्पिताग्रा, again Kāle's example. The last syllable, व, is light, and
 counts as heavy because it ends the quarter.
 
-Kāle gives five more, which the reader will meet seldom: the उपचित्र
+Kāle gives five more, which the reader will see seldom: the उपचित्र
 (स स स ल ग, then भ भ भ ग ग), the अपरवक्त्र (न न र ल ग, then न ज ज र), the
 मालभारिणी (स स ज ग ग, then स भ र य), the वेगवती (स स स ग, then भ भ भ ग),
 and the हरिणप्लुता (स स स ल ग, then न भ भ र).

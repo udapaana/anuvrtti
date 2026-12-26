@@ -41,7 +41,7 @@ The forms of this chapter serve three constructions (@ref[590]).
   पच्यते "the rice is cooking". @sutra[3.1.87] treats such an agent as if it
   were an object, and so the verb takes the passive form.
 
-The first two were met in the chapter on the verb's general rules; the third is
+The first two were given in the chapter on the verb's general rules; the third is
 a matter of syntax, and returns in the chapter on the two padas. For the forms
 the three are one, and we speak of them all as the passive.
 

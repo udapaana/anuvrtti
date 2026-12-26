@@ -249,7 +249,7 @@ stems:
 The rule is optional, and the texts do not use its forms evenly. In those
 the site carries, हृदि, निशि, मासि, पद्भ्याम् and दोर्भ्याम् are common;
 आस्ना, यक्ना, उद्ना, नसा and दोष्णा do not occur at all. The reader should
-recognise the second group, but need not expect to meet it.
+recognise the second group, but need not expect to see it.
 
 In Kāle: @ref[129]. Kāle declines दोस् in full in both genders, and सानु as a
 masculine too, like गुरु, with सानून् or स्नून् in the accusative plural.

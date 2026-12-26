@@ -287,11 +287,11 @@ const tierStr = (t: number | null) => (t === null ? 'never' : String(t));
 for (const r of results) {
   if (md) {
     console.log(`\n### ${r.title}\n\n\`${r.id}\`: ${r.tokens} padas — ${r.confident} confident, ${r.uncertain.unanalysed} unanalysed, ${r.uncertain.reranked} re-ranked away from vidyut (${f1(pct(r.tokens - r.confident, r.tokens))}% uncertain, left out of the grammar column). ${r.compoundTokens} padas carry समास.\n`);
-    console.log('| met by tier | grammar % (confident) | grammar % (any alternative) | vocabulary % |\n|---|---|---|---|');
+    console.log('| seen by tier | grammar % (confident) | grammar % (any alternative) | vocabulary % |\n|---|---|---|---|');
     for (const c of r.curve) console.log(`| ${c.N} | ${f1(c.g)} | ${f1(c.any)} | ${f1(c.v)} |`);
     console.log(`\nCrossings — grammar 90%: **${tierStr(r.cross.g90)}**, 95%: **${tierStr(r.cross.g95)}** (any-alternative: ${tierStr(r.cross.any90)} / ${tierStr(r.cross.any95)}); vocabulary 90%: ${tierStr(r.cross.v90)}, 95%: ${tierStr(r.cross.v95)}. Ceiling (all tiers): grammar ${f1(r.maxGrammar)}%, vocabulary ${f1(r.maxVocab)}%.\n`);
-    console.log(`Never met (confident tokens): ${r.unmet.slice(0, 15).map(([k, n]) => `${k} ×${n}`).join(' · ') || '—'}\n`);
-    console.log(`Met only after tier 200: ${r.late.slice(0, 10).map(([k, v]) => `${k} ×${v.n} (tier ${v.tier})`).join(' · ') || '—'}\n`);
+    console.log(`Never seen (confident tokens): ${r.unmet.slice(0, 15).map(([k, n]) => `${k} ×${n}`).join(' · ') || '—'}\n`);
+    console.log(`Seen only after tier 200: ${r.late.slice(0, 10).map(([k, v]) => `${k} ×${v.n} (tier ${v.tier})`).join(' · ') || '—'}\n`);
     console.log(`Commonest unmet lemmas: ${r.unmetLemma.slice(0, 15).map(([k, n]) => `${k} ×${n}`).join(' · ')}`);
   } else {
     console.log(`\n${r.id} — ${r.title}\n  ${r.tokens} padas, ${r.confident} confident (${r.uncertain.unanalysed} unanalysed, ${r.uncertain.reranked} re-ranked)`);

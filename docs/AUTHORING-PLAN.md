@@ -43,7 +43,7 @@ one at a time:
 - direct speech with इति, nested.
 
 Retellings of stories the first full texts contain (the crow and the deer, Nala
-and the swan) — a reader who meets them graded first reads the original as a
+and the swan) — a reader who reads them graded first reads the original as a
 reward. ~40 readings.
 
 ### 2. Attested chapters for the pinned texts not yet read
@@ -54,7 +54,7 @@ written to illustrate Pāṇini. 6–10 famous verses each, at tiers 400–550.
 
 ### 3. Notes for words that carry tags only
 ~2,900 later occurrences have tags but no note. Prioritise the words whose
-first meeting is in an attested reading (the hardest for a reader), then by
+first appearance is in an attested reading (the hardest for a reader), then by
 frequency.
 
 ### 4. Whole texts (below)
@@ -84,7 +84,7 @@ and the Hitopadeśa kathā.
 type) and every reading has a tier. So for a text:
 
 > readiness at tier N = share of the text's tokens whose cell, affix and
-> compound type the reader has already met in a reading below N.
+> compound type the reader has already seen in a reading below N.
 
 A script (`bun run readiness -- --text <id>`) reports that share by tier and
 lists what is unmet. A text unlocks at the tier where readiness crosses ~95%;
@@ -118,7 +118,7 @@ annotated by the build, and the author only confirms and adds:
   (`scripts/import-mw.ts`, used for genders). The rail shows the MW headword
   sense for the lemma and links to the full entry (Cologne digital MW / Ambuda);
   a hand gloss only where the sense in context is not MW's first.
-- **Notes only where they teach**: a form the corpus has not met, a hard
+- **Notes only where they teach**: a form the corpus has not had, a hard
   construction. The glossary covers every tag, so the rail always explains.
 - `check-new-readings` gets a `text` profile: every token segmented and
   analysed (vidyut or override), every lemma linked; no notes required.

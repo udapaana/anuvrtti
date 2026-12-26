@@ -271,7 +271,7 @@ year.
   असम्प्रति "not now".
 
 Kāle adds a group of compounds on समा "year" (सुषमम्, विषमम्, पापसमम्, पुण्यसमम् and
-others), which the reader will seldom meet.
+others), which the reader will seldom see.
 
 > आतिष्ठद्गु जपन् सन्ध्यां प्रक्रान्ताम् आयतीगवम्
 > प्रातस्तरां पतत्रिभ्यः प्रबुद्धः प्रणमन् रविम्

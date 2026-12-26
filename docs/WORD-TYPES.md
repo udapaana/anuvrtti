@@ -4,7 +4,7 @@ The annotation vocabulary grew one reading at a time — root names, sandhi
 processes, affixes and grammatical features once sat in one flat namespace with
 no statement of which were required, which is why 95% of nouns carried no वचन:
 nothing ever said they should. This document is that statement, and it is now
-**complete over the language a graded reader meets**: every kind of word, the
+**complete over the language a graded reader needs**: every kind of word, the
 dimensions each is annotated along, and — the part that was missing — a closed,
 checked value set for each.
 
@@ -417,7 +417,7 @@ accent teaching arrives, it is a **reading-level note** ("the उदात्त
 syllable of अग्निम् is what the meter turns on"), not a per-word coordinate — the
 same shape as a सन्धि overlay, not the shape of a declension dimension. Accent
 rules (the फिट्-सूत्र, the स्वरित rules of 8.4, the नियत-स्वर of compounds) are
-**leaf** targets in `_rules.yaml`: met once in a hymn, cited, looked up — not
+**leaf** targets in `_rules.yaml`: seen once in a hymn, cited, looked up — not
 drilled to recurrence. प्रचय (the monotone run after a स्वरित, 1.2.39) is a
 स्वर value for accented texts.
 
@@ -513,7 +513,7 @@ overlays, the समास sub-types, विकरण) is now **encoded and chec
 the code agree; when they drift, the code is what runs.
 
 That means the split is now the intended one: the schema covers every word a
-graded reader meets, and the open tail — nested compounds, चुरादि denominatives,
+graded reader needs, and the open tail — nested compounds, चुरादि denominatives,
 accent minimal-pairs, Vedic irregularity — is carried by the reference tier
 (`/ref`, all 3,983 sūtras) by citation, not by cell. A coordinate schema was
 never meant to grid that tail, and does not try to.

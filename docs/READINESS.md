@@ -16,7 +16,7 @@ records the first run, over four candidate texts. Regenerate the tables with
 | Kaṭhopaniṣad, vallī 1 | skipped (not pinned) | | | | | |
 
 "Grammar 90%" is the tier by which (inclusive) 90% of the confident tokens
-have every grammatical item already met in some reading. The corpus runs to
+have every grammatical item already seen in some reading. The corpus runs to
 tier 570.
 
 **What the numbers say.** All four texts look alike. Grammar readiness is
@@ -45,7 +45,7 @@ as the first long text.**
   is mostly names (शान्तनु, भीष्म, विदुर…), it is verse, and the owner has not
   pinned it yet.
 - The Hitopadeśa kathā crosses 95% last (372), held back by अदस् (×3, never
-  met), -वत् neuter nominatives, and the verses embedded in it.
+  seen), -वत् neuter nominatives, and the verses embedded in it.
 - The differences between the texts are small, smaller than the generator's
   error rate (next section). The measurement does not rank the texts so much
   as place all four at about tier 200 for 90% and about 270–370 for 95%. The
@@ -68,13 +68,13 @@ Here is how that error enters each number:
 - **The remaining errors mostly cancel.** Most wrong top choices are
   syncretisms: nominative vs accusative neuter, m/n pronoun gender, dative vs
   ablative. A wrong pick in a common paradigm almost always names *another
-  common cell* that the reader has also met by tier 200. So the grammar column
+  common cell* that the reader has also seen by tier 200. So the grammar column
   is roughly right for the *tier* even when individual cells are wrong. The
-  "any alternative" column is the upper bound: a token counts as met if *any*
-  of vidyut's analyses is met. It runs 3–10 points higher and crosses 95% at
+  "any alternative" column is the upper bound: a token counts as seen if *any*
+  of vidyut's analyses is seen. It runs 3–10 points higher and crosses 95% at
   190–210.
-- **Errors inflate the never-met list.** Rare kṛt analyses (घ, क, खल्,
-  क्तिच्), and many of the 40-odd क्विप् root-nouns per long text that are met
+- **Errors inflate the never-seen list.** Rare kṛt analyses (घ, क, खल्,
+  क्तिच्), and many of the 40-odd क्विप् root-nouns per long text that are seen
   only at tier 210, are typically mis-segmentations. vidyut reads a fragment as
   a root-noun. Treat the "kṛt X" items below as suspect until a human
   confirms them.
@@ -85,11 +85,11 @@ Here is how that error enters each number:
   उक्त do not line up).
 - **Compounds are undercounted.** cheda finds a compound only when a member
   comes back as an a-stem vocative. The script counts those padas as needing
-  `समास`, which the corpus meets early. Real compound load is higher: GRETIL
+  `समास`, which the corpus has early. Real compound load is higher: GRETIL
   hyphenates far more words than the 14–119 padas flagged here.
 - **उपसर्ग is undercounted on the reader's side.** Only 189 of 7,726 corpus
   words carry an उपसर्ग tag, and none carries सम्. "उपसर्ग सम्" appears as never
-  met (×10–12) even though सम्-verbs occur in readings. This is an annotation
+  seen (×10–12) even though सम्-verbs occur in readings. This is an annotation
   gap, not a teaching gap.
 - The Pañcatantra sample is small (78 confident tokens). One token is 1.3
   points.
@@ -115,7 +115,7 @@ Lemmas are compared as bare SLP1 letters, keeping the first tier each appears.
 
 **Text side.** Each sentence goes through `analyzeSentence`. Each pada's
 re-ranked `best` maps into the same items. A token is grammar-ready after tier
-N when all its items were met at a tier ≤ N. Indeclinables need no item. The
+N when all its items were seen at a tier ≤ N. Indeclinables need no item. The
 generator never proposes a तद्धित, so taddhita load is invisible on this side.
 
 **Texts.**
@@ -129,7 +129,7 @@ generator never proposes a तद्धित, so taddhita load is invisible on 
 - **Kaṭhopaniṣad**: skipped. No Kaṭha text is pinned in `data/texts.json`, and
   the corpus holds only 1.1.1–3 as readings (`ku0101–3`). If it is pinned, add
   it to `TEXTS_ALL` with `exclude: /kathopanishad/`, so its own readings do not
-  count as already met.
+  count as already seen.
 
 The generator needs `./scripts/build-vidyut-native.sh`,
 `bun scripts/import-mw-gloss.ts` and `bun run texts`. Without `gloss.tsv`
@@ -139,12 +139,12 @@ the re-ranker loses its dictionary and the numbers shift.
 
 Across all four texts, by token frequency:
 
-1. **The kṛt layer below tier 200.** क्विप् root-nouns (first met at 210, ~40
+1. **The kṛt layer below tier 200.** क्विप् root-nouns (first seen at 210, ~40
    tokens per long text, some of them generator noise), अच् (210), शानच् (275),
    ण्यत् (295), क्तवतु (240), तृच् (215), घञ् (210), तव्य (219), णिनि (360).
    These are among the commonest forms in narrative prose, and each enters late.
-2. **अदस्**: never met (Hitopadeśa ×3, Mahābhārata ×2, Vetāla ×2).
-3. **Pronoun cells met late**: एतद् accusative singular (tier 396), यद्
+2. **अदस्**: never seen (Hitopadeśa ×3, Mahābhārata ×2, Vetāla ×2).
+3. **Pronoun cells seen late**: एतद् accusative singular (tier 396), यद्
    nominative plural (320), the pronominal सर्वादि forms (षष्ठी बहुवचन never;
    neuter nominative at 400).
 4. **Consonant-stem obliques**: अस्-stem neuter locative/instrumental (258,
@@ -160,7 +160,7 @@ Across all four texts, by token frequency:
 
 `panc-kilotpatin`: 102 padas — 78 confident, 9 unanalysed, 15 re-ranked away from vidyut (23.5% uncertain, left out of the grammar column). 2 padas carry समास.
 
-| met by tier | grammar % (confident) | grammar % (any alternative) | vocabulary % |
+| seen by tier | grammar % (confident) | grammar % (any alternative) | vocabulary % |
 |---|---|---|---|
 | 50 | 55.1 | 65.6 | 20.4 |
 | 100 | 60.3 | 67.7 | 28.0 |
@@ -176,9 +176,9 @@ Across all four texts, by token frequency:
 
 Crossings — grammar 90%: **193**, 95%: **320** (any-alternative: 189 / 210); vocabulary 90%: never, 95%: never. Ceiling (all tiers): grammar 96.2%, vocabulary 59.1%.
 
-Never met (confident tokens): सुबन्त क्विप्·नपुंसकलिङ्ग: सप्तमी एकवचन ×1 · सर्वादि ·पुंलिङ्ग: सप्तमी एकवचन ×1 · उपसर्ग सम् ×1
+Never seen (confident tokens): सुबन्त क्विप्·नपुंसकलिङ्ग: सप्तमी एकवचन ×1 · सर्वादि ·पुंलिङ्ग: सप्तमी एकवचन ×1 · उपसर्ग सम् ×1
 
-Met only after tier 200: कृत् क्विप् ×3 (tier 210) · सुबन्त क्विप्·पुंलिङ्ग: प्रथमा एकवचन ×2 (tier 210) · सर्वनाम यद्: प्रथमा बहुवचन ×1 (tier 320)
+Seen only after tier 200: कृत् क्विप् ×3 (tier 210) · सुबन्त क्विप्·पुंलिङ्ग: प्रथमा एकवचन ×2 (tier 210) · सर्वनाम यद्: प्रथमा बहुवचन ×1 (tier 320)
 
 Commonest unmet lemmas: आरब्ध ×2 · फा ×2 · अव्य ×1 · कीला ×1 · उत्पाटिन् ×1 · देवतायतन ×1 · कर्मकर ×1 · स्थापना ×1 · दय् ×1 · अधि ×1 · ए ×1 · कत्थ् ×1 · आचित् ×1 · आनुषङ्गिक ×1 · अचित् ×1
 
@@ -186,7 +186,7 @@ Commonest unmet lemmas: आरब्ध ×2 · फा ×2 · अव्य ×1 ·
 
 `vetala-1`: 1988 padas — 1436 confident, 105 unanalysed, 447 re-ranked away from vidyut (27.8% uncertain, left out of the grammar column). 119 padas carry समास.
 
-| met by tier | grammar % (confident) | grammar % (any alternative) | vocabulary % |
+| seen by tier | grammar % (confident) | grammar % (any alternative) | vocabulary % |
 |---|---|---|---|
 | 50 | 49.9 | 62.6 | 28.5 |
 | 100 | 58.4 | 67.8 | 34.6 |
@@ -202,9 +202,9 @@ Commonest unmet lemmas: आरब्ध ×2 · फा ×2 · अव्य ×1 ·
 
 Crossings — grammar 90%: **210**, 95%: **275** (any-alternative: 170 / 210); vocabulary 90%: never, 95%: never. Ceiling (all tiers): grammar 96.5%, vocabulary 63.8%.
 
-Never met (confident tokens): उपसर्ग सम् ×12 · कृत् अङ् ×6 · कृत् घ ×4 · सुबन्त क्विप्·नपुंसकलिङ्ग: प्रथमा एकवचन ×3 · कृत् क्तिच् ×3 · सुबन्त घ·स्त्रीलिङ्ग: तृतीया एकवचन ×3 · कृत् खल् ×2 · कृत् क ×2 · सुबन्त अत्·पुंलिङ्ग: चतुर्थी एकवचन ×2 · सुबन्त क्तिच्·पुंलिङ्ग: सप्तमी एकवचन ×2 · सर्वनाम यद्: सम्बोधन एकवचन ×2 · सर्वनाम अदस्: द्वितीया एकवचन ×2 · सुबन्त खल्·नपुंसकलिङ्ग: प्रथमा एकवचन ×1 · सुबन्त अत्·पुंलिङ्ग: तृतीया एकवचन ×1 · सुबन्त क्विप्·स्त्रीलिङ्ग: प्रथमा एकवचन ×1
+Never seen (confident tokens): उपसर्ग सम् ×12 · कृत् अङ् ×6 · कृत् घ ×4 · सुबन्त क्विप्·नपुंसकलिङ्ग: प्रथमा एकवचन ×3 · कृत् क्तिच् ×3 · सुबन्त घ·स्त्रीलिङ्ग: तृतीया एकवचन ×3 · कृत् खल् ×2 · कृत् क ×2 · सुबन्त अत्·पुंलिङ्ग: चतुर्थी एकवचन ×2 · सुबन्त क्तिच्·पुंलिङ्ग: सप्तमी एकवचन ×2 · सर्वनाम यद्: सम्बोधन एकवचन ×2 · सर्वनाम अदस्: द्वितीया एकवचन ×2 · सुबन्त खल्·नपुंसकलिङ्ग: प्रथमा एकवचन ×1 · सुबन्त अत्·पुंलिङ्ग: तृतीया एकवचन ×1 · सुबन्त क्विप्·स्त्रीलिङ्ग: प्रथमा एकवचन ×1
 
-Met only after tier 200: कृत् क्विप् ×43 (tier 210) · सुबन्त क्विप्·पुंलिङ्ग: प्रथमा एकवचन ×37 (tier 210) · कृत् ण्यत् ×10 (tier 295) · कृत् शानच् ×8 (tier 275) · कृत् क्तवतु ×8 (tier 240) · कृत् अच् ×7 (tier 210) · कृत् तृच् ×6 (tier 215) · सर्वनाम एतद्: द्वितीया एकवचन ×5 (tier 396) · सुबन्त अस्·नपुंसकलिङ्ग: सप्तमी एकवचन ×4 (tier 258) · कृत् णिनि ×4 (tier 360)
+Seen only after tier 200: कृत् क्विप् ×43 (tier 210) · सुबन्त क्विप्·पुंलिङ्ग: प्रथमा एकवचन ×37 (tier 210) · कृत् ण्यत् ×10 (tier 295) · कृत् शानच् ×8 (tier 275) · कृत् क्तवतु ×8 (tier 240) · कृत् अच् ×7 (tier 210) · कृत् तृच् ×6 (tier 215) · सर्वनाम एतद्: द्वितीया एकवचन ×5 (tier 396) · सुबन्त अस्·नपुंसकलिङ्ग: सप्तमी एकवचन ×4 (tier 258) · कृत् णिनि ×4 (tier 360)
 
 Commonest unmet lemmas: मन्त्रिपुत्र ×17 · वे ×16 · पद्मावती ×13 · सा ×11 · अ ×9 · सखि ×9 · राज ×9 · गद् ×8 · अन्तिक ×8 · ऋ ×7 · नि ×7 · संज्ञा ×7 · उक्त ×7 · कर्ण ×6 · उत् ×6
 
@@ -212,7 +212,7 @@ Commonest unmet lemmas: मन्त्रिपुत्र ×17 · वे ×16
 
 `hitopadesa-1`: 461 padas — 354 confident, 20 unanalysed, 87 re-ranked away from vidyut (23.2% uncertain, left out of the grammar column). 14 padas carry समास.
 
-| met by tier | grammar % (confident) | grammar % (any alternative) | vocabulary % |
+| seen by tier | grammar % (confident) | grammar % (any alternative) | vocabulary % |
 |---|---|---|---|
 | 50 | 64.1 | 75.1 | 20.6 |
 | 100 | 68.1 | 76.2 | 24.7 |
@@ -228,9 +228,9 @@ Commonest unmet lemmas: मन्त्रिपुत्र ×17 · वे ×16
 
 Crossings — grammar 90%: **210**, 95%: **372** (any-alternative: 170 / 190); vocabulary 90%: never, 95%: never. Ceiling (all tiers): grammar 96.6%, vocabulary 65.3%.
 
-Never met (confident tokens): सर्वनाम अदस्: प्रथमा एकवचन ×3 · कृत् घ ×2 · सुबन्त वत्/मत्·नपुंसकलिङ्ग: प्रथमा एकवचन ×2 · सुबन्त घ·पुंलिङ्ग: सप्तमी एकवचन ×1 · सुबन्त घ·पुंलिङ्ग: द्वितीया बहुवचन ×1 · उपसर्ग अति ×1 · सुबन्त ओ·पुंलिङ्ग: षष्ठी बहुवचन ×1 · सुबन्त क्तिच्·पुंलिङ्ग: प्रथमा एकवचन ×1 · कृत् क्तिच् ×1 · कृत् क्यप् ×1 · सुबन्त इस्/उस्·नपुंसकलिङ्ग: षष्ठी बहुवचन ×1
+Never seen (confident tokens): सर्वनाम अदस्: प्रथमा एकवचन ×3 · कृत् घ ×2 · सुबन्त वत्/मत्·नपुंसकलिङ्ग: प्रथमा एकवचन ×2 · सुबन्त घ·पुंलिङ्ग: सप्तमी एकवचन ×1 · सुबन्त घ·पुंलिङ्ग: द्वितीया बहुवचन ×1 · उपसर्ग अति ×1 · सुबन्त ओ·पुंलिङ्ग: षष्ठी बहुवचन ×1 · सुबन्त क्तिच्·पुंलिङ्ग: प्रथमा एकवचन ×1 · कृत् क्तिच् ×1 · कृत् क्यप् ×1 · सुबन्त इस्/उस्·नपुंसकलिङ्ग: षष्ठी बहुवचन ×1
 
-Met only after tier 200: सुबन्त क्विप्·पुंलिङ्ग: प्रथमा एकवचन ×6 (tier 210) · कृत् क्विप् ×6 (tier 210) · सर्वादि ·नपुंसकलिङ्ग: प्रथमा एकवचन ×5 (tier 400) · कृत् अच् ×4 (tier 210) · कृत् यत् ×3 (tier 250) · कृत् णिनि ×2 (tier 360) · कृत् घञ् ×2 (tier 210) · सुबन्त इन्·नपुंसकलिङ्ग: प्रथमा एकवचन ×1 (tier 285) · कृत् ण्यत् ×1 (tier 295) · कृत् तव्य ×1 (tier 219)
+Seen only after tier 200: सुबन्त क्विप्·पुंलिङ्ग: प्रथमा एकवचन ×6 (tier 210) · कृत् क्विप् ×6 (tier 210) · सर्वादि ·नपुंसकलिङ्ग: प्रथमा एकवचन ×5 (tier 400) · कृत् अच् ×4 (tier 210) · कृत् यत् ×3 (tier 250) · कृत् णिनि ×2 (tier 360) · कृत् घञ् ×2 (tier 210) · सुबन्त इन्·नपुंसकलिङ्ग: प्रथमा एकवचन ×1 (tier 285) · कृत् ण्यत् ×1 (tier 295) · कृत् तव्य ×1 (tier 219)
 
 Commonest unmet lemmas: उक्त ×4 · पान्थ ×3 · अदस् ×3 · सुवर्णकङ्कण ×2 · लोभ ×2 · संशय ×2 · अञ्जि ×2 · तावत् ×2 · अवदत् ×2 · कथम् ×2 · आत्मक ×2 · मानुष ×2 · चतुर्वर्ग ×2 · दरिद्रा ×2 · भूता ×2
 
@@ -238,7 +238,7 @@ Commonest unmet lemmas: उक्त ×4 · पान्थ ×3 · अदस् 
 
 `mbh-150`: 2109 padas — 1646 confident, 73 unanalysed, 390 re-ranked away from vidyut (22.0% uncertain, left out of the grammar column). 71 padas carry समास.
 
-| met by tier | grammar % (confident) | grammar % (any alternative) | vocabulary % |
+| seen by tier | grammar % (confident) | grammar % (any alternative) | vocabulary % |
 |---|---|---|---|
 | 50 | 52.2 | 64.6 | 19.8 |
 | 100 | 63.8 | 72.3 | 25.5 |
@@ -254,8 +254,8 @@ Commonest unmet lemmas: उक्त ×4 · पान्थ ×3 · अदस् 
 
 Crossings — grammar 90%: **186**, 95%: **269** (any-alternative: 170 / 191); vocabulary 90%: never, 95%: never. Ceiling (all tiers): grammar 96.9%, vocabulary 57.6%.
 
-Never met (confident tokens): उपसर्ग सम् ×10 · सुबन्त क्विप्·स्त्रीलिङ्ग: प्रथमा एकवचन ×7 · सुबन्त क्विप्·नपुंसकलिङ्ग: प्रथमा एकवचन ×6 · कृत् घ ×4 · सर्वादि ·पुंलिङ्ग: षष्ठी बहुवचन ×3 · कृत् क्यप् ×2 · सर्वनाम अदस्: प्रथमा बहुवचन ×2 · कृत् क्तिच् ×2 · सुबन्त घ·पुंलिङ्ग: प्रथमा एकवचन ×2 · कृत् क ×2 · सर्वनाम तद्: सम्बोधन द्विवचन ×1 · सर्वनाम यद्: सम्बोधन एकवचन ×1 · सुबन्त इ·नपुंसकलिङ्ग: प्रथमा एकवचन ×1 · सुबन्त क्विप्·पुंलिङ्ग: द्वितीया एकवचन ×1 · सुबन्त घ·नपुंसकलिङ्ग: द्वितीया बहुवचन ×1
+Never seen (confident tokens): उपसर्ग सम् ×10 · सुबन्त क्विप्·स्त्रीलिङ्ग: प्रथमा एकवचन ×7 · सुबन्त क्विप्·नपुंसकलिङ्ग: प्रथमा एकवचन ×6 · कृत् घ ×4 · सर्वादि ·पुंलिङ्ग: षष्ठी बहुवचन ×3 · कृत् क्यप् ×2 · सर्वनाम अदस्: प्रथमा बहुवचन ×2 · कृत् क्तिच् ×2 · सुबन्त घ·पुंलिङ्ग: प्रथमा एकवचन ×2 · कृत् क ×2 · सर्वनाम तद्: सम्बोधन द्विवचन ×1 · सर्वनाम यद्: सम्बोधन एकवचन ×1 · सुबन्त इ·नपुंसकलिङ्ग: प्रथमा एकवचन ×1 · सुबन्त क्विप्·पुंलिङ्ग: द्वितीया एकवचन ×1 · सुबन्त घ·नपुंसकलिङ्ग: द्वितीया बहुवचन ×1
 
-Met only after tier 200: कृत् क्विप् ×44 (tier 210) · सुबन्त क्विप्·पुंलिङ्ग: प्रथमा एकवचन ×28 (tier 210) · कृत् अच् ×12 (tier 210) · कृत् शानच् ×6 (tier 275) · कृत् ण्यत् ×5 (tier 295) · सुबन्त अस्·नपुंसकलिङ्ग: तृतीया एकवचन ×5 (tier 397) · कृत् घञ् ×4 (tier 210) · कृत् तव्य ×2 (tier 219) · तिङन्त लुङ्: प्रथमपुरुष बहुवचन ×2 (tier 540) · सुबन्त अत्·पुंलिङ्ग: द्वितीया एकवचन ×2 (tier 421)
+Seen only after tier 200: कृत् क्विप् ×44 (tier 210) · सुबन्त क्विप्·पुंलिङ्ग: प्रथमा एकवचन ×28 (tier 210) · कृत् अच् ×12 (tier 210) · कृत् शानच् ×6 (tier 275) · कृत् ण्यत् ×5 (tier 295) · सुबन्त अस्·नपुंसकलिङ्ग: तृतीया एकवचन ×5 (tier 397) · कृत् घञ् ×4 (tier 210) · कृत् तव्य ×2 (tier 219) · तिङन्त लुङ्: प्रथमपुरुष बहुवचन ×2 (tier 540) · सुबन्त अत्·पुंलिङ्ग: द्वितीया एकवचन ×2 (tier 421)
 
 Commonest unmet lemmas: शांतनु ×19 · अ ×18 · पाण्डु ×16 · भीष्म ×14 · ऐश ×10 · पायन ×10 · जात ×10 · विचित्रवीर्य ×9 · विदुर ×9 · धृतराष्ट्र ×8 · सम् ×6 · अञ्जि ×6 · महीपति ×6 · ई ×6 · समय ×5

@@ -16,7 +16,7 @@ prerequisites = ["introduction"]
 
 When two vowels meet, at the end of one word and the beginning of the next or inside a compound, Sanskrit does not usually leave them side by side. They are joined into one, or the first becomes a consonant. This is called @deva[सन्धि], "joining", and the part of it that concerns vowels is @deva[अच्सन्धि].
 
-No kind of sandhi is met more often, and running prose and verse cannot be read without it.
+No kind of sandhi is more common, and running prose and verse cannot be read without it.
 
 **Why does this matter?**
 

@@ -116,7 +116,7 @@ and must stay apart.
 
 ### Other uses
 
-Kāle gives five more, all of which the reader will meet.
+Kāle gives five more, all of which the reader will find.
 
 - **"Yet."** Between two clauses that do not agree, च has the force of a
   contrast: शान्तम् इदम् आश्रमपदं स्फुरति च बाहुः "this hermitage is

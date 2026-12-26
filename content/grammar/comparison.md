@@ -9,7 +9,7 @@ summary: The comparative and the superlative — तर and तम after any wor
 Sanskrit makes its comparative and superlative with suffixes, and it has two
 pairs of them: तर and तम, which may follow almost any word, and ईयस् and इष्ठ,
 which follow only adjectives of quality. Nearly everything in this chapter
-follows from one fact already met in the chapter on consonant stems: a suffix
+follows from one fact already given in the chapter on consonant stems: a suffix
 beginning with a consonant makes the stem before it a पद, and a suffix beginning
 with a vowel makes it भ. तर begins with a consonant, ईयस् with a vowel; and so
 the same word takes two different forms before the two pairs. We set out the

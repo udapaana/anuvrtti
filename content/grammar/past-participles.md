@@ -231,7 +231,7 @@ first with गुण, the second losing its आ before इ as it does elsewhere:
 जागरित, दरिद्रित. शी takes इ and, as we saw, गुण: शयित.
 
 So does every derived root, which is सेट् because it has more than one
-syllable. What it loses before the इ is fixed by rules already met:
+syllable. What it loses before the इ is fixed by rules already given:
 
 - a tenth-class root or a causal loses its इ (णिच्) before an इ-augmented
   निष्ठा (@sutra[6.4.52]): कथ् → कथित, बुध् causal बोधि → बोधित;

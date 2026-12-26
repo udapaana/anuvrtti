@@ -45,7 +45,7 @@ Two gaps in the table should be noticed. ऌ has no long form, and it occurs in
 practice only in the root क्लृप्. The diphthongs have no short form: ए, ऐ, ओ
 and औ are always long. The protracted vowels, written with a figure ३ after
 the vowel (आ३, ए३), belong to calling from a distance and to the Veda; the
-reader will seldom meet them, and they are set aside to the last section.
+reader will seldom see them, and they are set aside to the last section.
 
 ### Consonants
 

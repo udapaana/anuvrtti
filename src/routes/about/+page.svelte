@@ -32,7 +32,7 @@
     <p class="note">
       The last two used to be one door. They are different books answering different questions —
       Pāṇini states the rules that generate the language; Kāle describes how the language behaves,
-      in the order a learner meets it — so they are two.
+      in the order a learner comes to it — so they are two.
     </p>
   </section>
 

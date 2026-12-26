@@ -147,7 +147,7 @@ glossed for meaning only (`gloss` + a bare identity `term`, **no `cite`**), and
 let the reader recognize the ending they already know on a word they do not.
 
 This is the same recall-first principle the सङ्ग्रह chapter runs on, applied
-one level down: there, a *rule* met earlier becomes scenery; here, a *cell* met
+one level down: there, a *rule* seen earlier becomes scenery; here, a *cell* seen
 earlier lets a new lemma enter as scenery. The two compound — a passage that
 consolidates four rules can also be where six new lemmas first appear, so long
 as every ending on them belongs to a cell already taught.
@@ -168,7 +168,7 @@ When you catch yourself about to author "X does Y" where X is a fresh lemma in a
 cell some earlier reading already owns, put X in a passage instead.
 
 **The check on this is the register pass.** A word entering mid-passage still
-must not use a *cell* the reader has not met — that would be introducing grammar
+must not use a *cell* the reader has not seen — that would be introducing grammar
 without teaching it, the same fault the सङ्ग्रह constraint catches for rules.
 `bun run check:register` flags a term used before its introduction; treat a new
 lemma whose ending belongs to an untaught cell the same way.
@@ -401,7 +401,7 @@ values (कारक, प्रयोग, सम्बन्धार्थ) are
 token new to the corpus becomes a stub that states its kernel in place.
 
 Then fill the FIXMEs and run `bun run build:quiz` (readings → quiz → readings —
-a NEW stem needs the round trip so derivation can meet it) and
+a NEW stem needs the round trip so derivation can find it) and
 `bun scripts/check-complete.ts --reading <id>`. The gate holds new readings at
 100%; in the smoke test, one new stem needed exactly two authored tags (कर्तृ,
 प्रथमा) and derivation supplied वचन and लिङ्ग.
@@ -531,13 +531,13 @@ splits it (ex186, ex193).
 Through tier 45 (`EXPLAINED_THROUGH` in `Reader.svelte`) a reading's
 `vyakhya_en` is open under its line, not only in the pane. Write those for
 someone who has read nothing but the lines above: a few plain sentences, no
-sūtra numbers, no term that has not been met.
+sūtra numbers, no term that has not been seen.
 
 ## The quiz asks what has been taught
 
 `TAUGHT_AT` in `src/lib/reader/quiz.ts` gives the tier at which each kind of
 question begins: role and case at 10, gender at 20, number at 30, and so on. Its
-wrong answers are drawn from tags already met. If a lesson that introduces a
+wrong answers are drawn from tags already seen. If a lesson that introduces a
 topic moves, move its line there too. A tag's English name, shown beside it, is
 in `src/lib/usage/english.ts`.
 
@@ -547,14 +547,14 @@ The aim is a complete reference **by example**. Repetition is fine; a
 contrived example is not. Two consequences:
 
 **Below tier 200, write.** A beginner needs short sentences built from the
-vocabulary already met, and an authored scene is the right tool — but it must
+vocabulary already seen, and an authored scene is the right tool — but it must
 be a scene: people with a reason to say what they say, pairs that really come
 in pairs (twins, two kings on a visit, knees), address that someone would
 really call out. If the only way to show a cell is a sentence nobody would
 say, don't: remove it and record it as owed (`bun scripts/check-paradigms.ts
 --want`, see `content/paradigm-wanted.json`).
 
-**From tier 200 up, look for the author first.** By then the reader can meet
+**From tier 200 up, look for the author first.** By then the reader can read
 a form where a poet or a storyteller used it, in its own context. Before
 writing a sentence to carry a form, search the pinned texts:
 

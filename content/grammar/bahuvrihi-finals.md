@@ -7,7 +7,7 @@ summary: The words that change shape at the end of a बहुव्रीहि
 ---
 
 The chapter on the बहुव्रीहि said what such a compound means and how it is
-expounded. This chapter is about its form. A reader who meets सुहृद् "friend",
+expounded. This chapter is about its form. A reader who finds सुहृद् "friend",
 शार्ङ्गधन्वा "armed with the horn bow", द्विपात् "biped", महोरस्कः
 "broad-chested" or चित्रगुः "owner of dappled cows" will look in vain for
 हृद्, धन्वन्, पात्, उरस्क or गु as the last word: the dictionary gives हृदय,

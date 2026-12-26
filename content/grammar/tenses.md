@@ -166,7 +166,7 @@ cleanly, and in the oldest language they were kept apart. In the classical
 language they are not. Kāle's own judgement is that once Sanskrit ceased to
 be spoken the distinctions were lost sight of, and any of the three came to be
 used for the past (@ref[925]). The reader should know the rules, because the
-grammar states them; but he should expect to meet the three side by side in
+grammar states them; but he should expect to see the three side by side in
 one passage, with no difference of meaning.
 
 > रम्यम् आवसथं कृत्वा रममाणा वने त्रयः।
@@ -296,7 +296,7 @@ In Kāle: @ref[934], @ref[935], @ref[936] and @ref[938].
 
 The reader may pass over this section on a first reading. Each rule is
 attached to a particle or a turn of phrase, and is best learned when it is
-met.
+seen in a text.
 
 - **Hope.** When a condition and its result are hoped for, the aorist, the
   present or the second future may be used in both clauses for the future

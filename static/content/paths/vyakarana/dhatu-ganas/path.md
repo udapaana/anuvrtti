@@ -220,7 +220,7 @@ The affix is @deva[ना] (strong) // @deva[नी] (weak). It appears between 
 - @deva[ग्रह्] + @deva[ना] + @deva[ति] → @deva[गृह्णाति] "he seizes"
 - @deva[प्री] + @deva[ना] + @deva[ति] → @deva[प्रीणाति] "he pleases"
 
-Two verbs of this class are met constantly: @deva[ज्ञा] "to know" and @deva[ग्रह्] "to seize".
+Two verbs of this class are seen constantly: @deva[ज्ञा] "to know" and @deva[ग्रह्] "to seize".
 
 ---
 

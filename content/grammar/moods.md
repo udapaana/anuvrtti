@@ -183,7 +183,7 @@ by another form, and the grammar says which.
 its effect, the potential may be used in both clauses (@sutra[3.3.156]):
 कृष्णं नमेच् चेत् सुखं यायात् "if he bows to कृष्ण, he will reach
 happiness". The second future may be used instead: कृष्णं नंस्यति चेत् सुखं
-यास्यति. Neither says whether the condition will be met. When it is known
+यास्यति. Neither says whether the condition will be fulfilled. When it is known
 that it was not, the conditional is used, and the last section of the chapter
 takes this up.
 

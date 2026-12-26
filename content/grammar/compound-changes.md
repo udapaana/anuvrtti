@@ -258,7 +258,7 @@ the suffix अच्, not with घञ्, and so falls outside the rule before i
 (@sutra[6.3.125]): अष्टापद "gold; a spider", but अष्टपुत्र "having eight
 sons". विश्व before नर, in a name (@sutra[6.3.129]): विश्वानर. विश्व before
 मित्र, when a seer is meant (@sutra[6.3.130]): विश्वामित्र; but
-विश्वमित्र, of a boy who is not the seer. The विश्वा- of विश्वाराट्, met in
+विश्वमित्र, of a boy who is not the seer. The विश्वा- of विश्वाराट्, seen in
 the chapter on consonant stems, is made by the सूत्र between these two
 (@sutra[6.3.128]).
 

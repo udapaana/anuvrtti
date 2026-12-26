@@ -41,9 +41,9 @@ connection between the noun and the meaning of its root is often not plain.
 अश्व "horse" is derived from अश् "pervade", or else from अध्वन् "road" with
 the root आप्; the grammarians' own analysis is अश्नुते अध्वानं व्याप्नोतीति वा
 अश्वः, "it is a horse because it pervades, or because it covers the road".
-Several nouns already met are उणादि derivatives: हविस्, चक्षुस् and धनुस्
+Several nouns already seen are उणादि derivatives: हविस्, चक्षुस् and धनुस्
 in the chapter on consonant stems, with the affixes इस् and उस्, and महत्
-with अत्. They are declined by their shape, and the reader who meets one needs
+with अत्. They are declined by their shape, and the reader who finds one needs
 nothing more.
 
 The कृत् affixes that remain are the subject of this part of the book, and

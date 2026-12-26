@@ -125,7 +125,7 @@ the मध्यम person when that word is युष्मद् "thou" (@sutr
 the object in place of the agent: the verb agrees with what is done, as the
 chapter on the passive explains.
 
-The table is that of अस् "be", which the reader will meet most often as the
+The table is that of अस् "be", which the reader will see most often as the
 verb that is left out (the next section). The rows are the persons and the
 columns the numbers; a verb takes its cell from its subject.
 

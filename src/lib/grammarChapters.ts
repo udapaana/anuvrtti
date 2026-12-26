@@ -27,7 +27,7 @@ export function loadGrammarIndex(): Promise<Index | null> {
 }
 
 /**
- * The chapters that treat these tags, each once, in the order first met.
+ * The chapters that treat these tags, each once, in the order first seen.
  * `first` takes only each tag's first section: kale.yaml cites formation
  * first, then use, and a word wants the tag's main treatment, not every use
  * of it (कर्तृ's second section is the agent of a passive, which नरः is not).

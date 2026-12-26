@@ -51,7 +51,7 @@ The wish may shade into what is about to happen: मुमूर्षति "he
 die", from मृ. Kāle gives both senses to the one form.
 
 The finite verb is not common in the classical language. What the reader
-meets constantly are the words made from the desiderative base: an adjective
+sees constantly are the words made from the desiderative base: an adjective
 in उ (@sutra[3.2.168]), जिगीषु "wishing to conquer", दिदृक्षु "wishing to
 see", मुमूर्षु "about to die"; a feminine noun in आ (@sutra[3.3.102]),
 जिज्ञासा "the wish to know", पिपासा "thirst"; and the past participle,

@@ -14,7 +14,7 @@ Then the places where the grammar allows another case beside it, nearly
 always the genitive. Last, a use of the locative that is not a कारक at all:
 the *absolute*, in which a noun and a participle in the locative (or the
 genitive) stand for a whole clause of time or circumstance. The absolute is
-the part of the chapter the reader will meet on every page of a text, and the
+the part of the chapter the reader will find on every page of a text, and the
 first part exists largely to make it intelligible.
 
 ## The अधिकरण

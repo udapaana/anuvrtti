@@ -121,7 +121,7 @@ the agent in the instrumental and nothing for the participle to agree with
 जितं पुत्रप्रेम्णा "victory went to the love of sons"; पण्डितायितं तत्रभवता
 "his honour played the scholar".
 
-### Four uses already met
+### Four uses already seen
 
 The chapter on past participles set out four uses that depart from the
 passive past, each with its सूत्र. Here we need only recall them.

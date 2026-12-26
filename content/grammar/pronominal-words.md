@@ -365,7 +365,7 @@ From the pronouns, and from सर्व and the words of the पूर्व gr
 suffixes makes indeclinable adverbs (@sutra[5.3.2]). The commonest are four:
 -तः for the ablative (@sutra[5.3.7]), -त्र for the locative
 (@sutra[5.3.10]), -दा for time (@sutra[5.3.15]), and -था for manner
-(@sutra[5.3.23]). -तः and -त्र were met in the chapter on irregular and
+(@sutra[5.3.23]). -तः and -त्र were given in the chapter on irregular and
 defective nouns, as suffixes with the sense of a case.
 
 | | -तः, whence | -त्र, where | -दा, when | -था, how |

@@ -245,7 +245,7 @@ A few of the conditions, and the compounds they give:
   वेदविद् "knower of the वेद", वृत्रहन्, मधुलिह्.
 
 The compound is declined as a noun of its last member's stem. The reader has
-met the क्विप् stems in the chapter on consonant stems; the rest are stems in
+seen the क्विप् stems in the chapter on consonant stems; the rest are stems in
 अ.
 
 ```forms

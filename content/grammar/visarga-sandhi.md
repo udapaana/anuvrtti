@@ -8,7 +8,7 @@ summary: स् and र् at the end of a word — how both become visarga, and
 
 A word that ends in स् or र् does not keep it. At a pause both become
 visarga; before another word they become, according to what follows, a
-sibilant, ओ, र्, or nothing at all. No sandhi is met more often: every
+sibilant, ओ, र्, or nothing at all. No sandhi is more common: every
 nominative singular in -अः, -इः or -उः, every genitive in -अः, every verb in
 -तः or -थः passes through these rules. The rules look many, but they turn on
 two questions only: whether the visarga came from स् or from र्, and what vowel

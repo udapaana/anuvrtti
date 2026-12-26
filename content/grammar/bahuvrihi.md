@@ -6,7 +6,7 @@ kale: 246-253
 summary: The compound that describes something its members do not name — its definition, its two kinds, and the बहुव्रीहि with negatives, सह, numerals and the quarters.
 ---
 
-Every compound met so far names what its own members name: a राजपुरुष is a
+Every compound seen so far names what its own members name: a राजपुरुष is a
 man, a नीलोत्पल is a lotus. The compound of this chapter does not. महाबाहु
 is not an arm, great or otherwise; it is someone whose arm is great. That one
 fact governs the chapter. Because the compound describes something outside

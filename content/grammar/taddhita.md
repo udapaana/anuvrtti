@@ -37,7 +37,7 @@ phrase उपगोः अपत्यम् "उपगु's offspring" says in 
 the suffix as an alternative to the phrase: it is added, optionally, to the
 first of the words that are connected in sense (@sutra[4.1.82]). The phrase is
 always available, and Kāle gives most of his examples with it, as the
-commentators do. The reader who meets an unfamiliar derivative should try to
+commentators do. The reader who finds an unfamiliar derivative should try to
 restore its phrase. The meaning of a तद्धित is fixed by the rule that teaches
 it, and the rules state it as such a phrase: तस्यापत्यम् "his offspring"
 (@sutra[4.1.92]), तस्य समूहः "a collection of it" (@sutra[4.2.37]), तस्य

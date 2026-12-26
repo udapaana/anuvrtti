@@ -15,7 +15,7 @@ The participle in आन is then declined like any stem in अ. The participle i
 वस् is not: it has three stems, strong, middle and weak, and its declension is
 the larger part of the chapter. We take the two affixes and their base first,
 then the augment, then the declension, and leave to the end the roots in ॠ, the
-periphrastic perfect, and how seldom these participles are met with.
+periphrastic perfect, and how seldom these participles are found.
 
 ## The two affixes
 
@@ -218,10 +218,10 @@ stems:
 
 In Kāle: @ref[675], the आत्मनेपद table, and @ref[675] (b) on the declension.
 
-## How often they are met with
+## How often they are found
 
 Kāle warns that the perfect participle is not common, and that the ones the
-reader will meet most are those of सद्, वस्, स्था and श्रु: सेदिवस्, ऊषिवस्,
+reader will see most are those of सद्, वस्, स्था and श्रु: सेदिवस्, ऊषिवस्,
 तस्थिवस्, शुश्रुवस्. पाणिनि says much the same. Outside the वेद he allows
 these participles only from सद्, वस् and श्रु (@sutra[3.2.108]), and beside
 them the three ready-made forms उपेयिवस्, अनाश्वस्, अनूचान (@sutra[3.2.109]).

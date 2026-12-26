@@ -57,7 +57,7 @@ stems:
   - { stem: अर्चिस्, gender: n, gloss: "flame, light", derive: { krdanta: { dhatu: { aupadeshika: 'arca~', gana: Bhvadi, sanadi: [], prefixes: [] }, unadi: isi } } }
 ```
 
-So the gender of a noun met in a text is often not decided by the form in
+So the gender of a noun found in a text is often not decided by the form in
 front of the reader. An adjective that agrees with it, or a pronoun that
 refers to it, may decide it; the chapter on agreement says how. Otherwise the
 dictionary must.
@@ -298,7 +298,7 @@ plural; घृतं is here neuter.
 Kāle adds a caution in a note. The सिद्धान्तकौमुदी says of these words
 बहुत्वं प्रायिकम्, "the plural is usual", not invariable, and it cites the
 महाभाष्य for a singular सिकता, "a single grain of sand", and समां समां
-"year after year". The reader will meet the plural almost always, and the
+"year after year". The reader will see the plural almost always, and the
 singular now and then.
 
 In Kāle: @ref[348], @ref[353].
@@ -353,7 +353,7 @@ They are given here only in sample; the dictionary gives each word's gender.
   "autumn", परिषद् "assembly", उषस् "dawn", क्षुध् "hunger", समिध्
   "firewood", आशिस् "blessing", गिर् "voice", पुर् "town", द्वार् "door",
   त्वच् "skin", नौ "boat", तारा "star", धारा "stream". Several of these
-  are the consonant stems of the chapter on them, where the reader has met
+  are the consonant stems of the chapter on them, where the reader has seen
   them as feminines already.
 - **Neuter** (@ref[358]), some seventy: जगत् "world", यकृत् "liver", शकृत्
   "dung", अमृत "nectar", अनृत "falsehood", निमित्त "cause", चित्त "mind",

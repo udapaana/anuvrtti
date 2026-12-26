@@ -7,7 +7,7 @@ summary: Verse and prose; the quarter, the syllable and the मात्रा; 
 ---
 
 Kāle ends his grammar with an appendix on verse, and we follow him. Most of
-what a reader of Sanskrit meets, from the epics to the stories of the
+what a reader of Sanskrit finds, from the epics to the stories of the
 हितोपदेश, is in verse, and a verse is easier to read, and to correct, when
 its metre is known. This chapter gives the terms in which every metre is
 described: the line and its quarters, the syllable and the unit of time,

@@ -140,7 +140,7 @@ Then:
 
 ```bash
 bun run build:quiz                # readings → quiz → readings; a NEW stem needs
-                                  # the round trip so derivation can meet it
+                                  # the round trip so derivation can find it
 bun run complete --reading <id>   # MUST reach 100% — every word typed, every
                                   # required dimension filled after derivation
 bun run lint                      # MUST be clean — wrong tags fail

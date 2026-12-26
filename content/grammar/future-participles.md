@@ -221,7 +221,7 @@ stems:
 > हितोपदेश 1.4
 
 **Roots that differ.** A few roots are treated before these affixes as they
-are elsewhere among the आर्धधातुक affixes, and the reader who has met them in
+are elsewhere among the आर्धधातुक affixes, and the reader who has seen them in
 the futures will expect it.
 
 - सृज् and दृश् take the augment अ before a consonant affix that is not कित्

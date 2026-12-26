@@ -23,7 +23,7 @@ A word of warning about the word "optionally", which recurs below. Within a
 word and in a compound sandhi is obligatory; between the words of a sentence
 it is the writer's choice, as the chapter on vowel sandhi explains. But where a rule itself is optional
 (पाणिनि's वा, अन्यतरस्याम्), both results are correct Sanskrit, inside a word
-as much as between words, and the reader will meet both in the texts.
+as much as between words, and the reader will find both in the texts.
 
 ## Voice
 
@@ -232,7 +232,7 @@ on the अनुस्वार.
 ## Insertions
 
 In each rule of this section a consonant is added between two sounds. Most of
-them are optional, and the reader will most often meet the result rather than
+them are optional, and the reader will most often see the result rather than
 need to make it.
 
 ### Between a nasal and a sibilant
@@ -295,7 +295,7 @@ doubled nasal; @ref[40] on न् before श्; @ref[43] on स् after न्
 
 ## Three finals in full
 
-Most of the junctions the reader will meet end in त्, न् or म्. Here are
+Most of the junctions the reader will see end in त्, न् or म्. Here are
 their outcomes in one place, by the rules above. Where a rule is optional, the
 form the texts mostly show is given first.
 

@@ -143,7 +143,7 @@
     there they stay in the pane.
 
     They stand open in every mode, recall too. An explanation does say what
-    words mean, but these are the lines where the words are first met, and there
+    words mean, but these are the lines where the words are first seen, and there
     is nothing yet to recall; the translation still waits for the eye. While a
     question is open they are hidden, in place, since they could answer it.
 
@@ -177,7 +177,7 @@
   const interlinear = $derived(mode === 'gloss');
   /*
     On the path, recall still shows the meaning under a word the first time the
-    path uses it: no one can recall a word they have not met. The build marks
+    path uses it: no one can recall a word they have not seen. The build marks
     those words, and the ones that are the first to show a pattern, which are
     underlined and explained at the head of their sheet (scripts/lib/patterns.ts).
   */
@@ -878,7 +878,7 @@
       the corpus build from the padas (scripts/lib/sandhi.ts). Each written
       word knows the pada tokens it came from, so selecting inside सोऽपि still
       lands on सः or अपि. Shown from the sandhi chapter (tier 80) up; below it
-      the reader has not met sandhi, and sees the padas.
+      the reader has not seen sandhi, and sees the padas.
     */
     const SANDHI_TIER = 80;
     const SANDHI_STAGE = 5; // the path's own (docs/READER-PATH.md)
@@ -1097,9 +1097,9 @@
     return en.split(/\s+/).length > 2 ? en : '';
   });
 
-  // Which cells of a system the learner has met — every tag carried by a word in
+  // Which cells of a system the learner has seen — every tag carried by a word in
   // a reading already read. The system card under a concept card lights these, so
-  // the shape fills in as the reader moves: "7 of 10 lakāras met" made visible.
+  // the shape fills in as the reader moves: "7 of 10 lakāras seen" made visible.
   const metTerms = $derived.by(() => {
     const s = new Set<string>();
     for (const r of list) {
@@ -1735,7 +1735,7 @@
       iast: null,
       englishGloss: w.gloss,
       tag: w.terms.map((t: any) => t.term).join(' '),
-      // where it was met, so the deck can name the place and link back: the
+      // where it was seen, so the deck can name the place and link back: the
       // reading's id (not the word's own index, which is what it once kept),
       // or a text's part and section
       sourceId: textMode && tMeta && tPartMeta

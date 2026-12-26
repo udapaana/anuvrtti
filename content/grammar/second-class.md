@@ -237,7 +237,7 @@ In Kāle: @ref[421], the second half.
 
 Most of what follows applies the rules above, with one rule more. The reader
 should take अस्, ब्रू, हन्, इ and विद् first: they are among the commonest
-verbs in the language. The rest may be learned as they are met.
+verbs in the language. The rest may be learned as they are found.
 
 ### अस् "be"
 

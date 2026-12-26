@@ -7,9 +7,9 @@
  *     new. A reading older than the path may be excused by `dense: true`;
  *   - every kind of question a stage unlocks is one the quiz knows.
  *
- *   - the passage a stage leads to (`tale`) has been prepared: every word met
+ *   - the passage a stage leads to (`tale`) has been prepared: every word seen
  *     but those `new` admits to, or, in a long passage, `met` percent of its
- *     running words. `--tale` lists the words met fewer than four times.
+ *     running words. `--tale` lists the words seen fewer than four times.
  *
  * That the ids exist and are listed once is the build's own check.
  * `--list` prints the share of new words in each reading.
@@ -52,10 +52,10 @@ for (const [i, s] of stages.entries()) {
   }
 }
 
-// ---- the tale: how many readings of the path meet each of its words ----
+// ---- the tale: how many readings of the path have each of its words ----
 // The texts name a verb with its preverb (प्रस्था), the readings name the root
 // and note the preverb; and the texts take a compound apart, where a reading
-// keeps it whole. So a verb is met with the same preverb, and a member in any
+// keeps it whole. So a verb is seen with the same preverb, and a member in any
 // compound that begins or ends with it.
 const PREVERB: Record<string, string[]> = {
   प्र: ['प्र'], आङ्: ['आ'], सम्: ['सं', 'सम्'], नि: ['नि'], निस्: ['निस्', 'निर्', 'निः'], अप: ['अप'], वि: ['वि', 'व्य'],
@@ -78,7 +78,7 @@ const meets = (w: any, lemma: string): boolean => {
   }
   return false;
 };
-// `new` names the few words a short tale may bring (every other must be met);
+// `new` names the few words a short tale may bring (every other must be seen);
 // a long passage in verse gives `met` instead, the least share of its running
 // words, in percent, that the path must have taught.
 const lines: string[] = [];
@@ -101,12 +101,12 @@ for (const st of stages) {
   } else {
     const admitted = new Set<string>(st.tale.new ?? []);
     for (const [l, n] of times) {
-      if (!n && !admitted.has(l)) bad.push(`${title}: ${l} is met nowhere on the path`);
+      if (!n && !admitted.has(l)) bad.push(`${title}: ${l} is seen nowhere on the path`);
       if (n && admitted.has(l)) bad.push(`${title}: ${l} is listed as new, but the path has it`);
     }
   }
   const all = [...times];
-  lines.push(`    ${title}: ${share}% of its ${running.length} words met; of ${all.length} different words, ${all.filter(([, n]) => n).length} met, ${all.filter(([, n]) => n >= 4).length} four times or more`);
+  lines.push(`    ${title}: ${share}% of its ${running.length} words seen; of ${all.length} different words, ${all.filter(([, n]) => n).length} seen, ${all.filter(([, n]) => n >= 4).length} four times or more`);
   if (process.argv.includes('--tale')) {
     console.log(`${title}`);
     for (const k of [0, 1, 2, 3]) console.log(`  ${k}: ${all.filter(([, n]) => n === k).map(([l]) => l).join(' ')}`);

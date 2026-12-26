@@ -55,6 +55,17 @@ refuse, borrow or know. Say what happens.
 | अन्तरेण demands the accusative. | अन्तरेण takes the द्वितीया. |
 | The later rule wins. | The later rule prevails. |
 
+Nor does a reader *meet* a word, a form or a rule. A meeting is between people:
+Nārada meets the boy. A word is seen, found or read.
+
+| not | but |
+|---|---|
+| The word we met on the dark road. | The word we saw on the dark road. |
+| The reader will meet both in the texts. | The reader will find both in the texts. |
+| rules already met | rules already given |
+
+Two sounds may meet, as two rivers do: they touch.
+
 A person may look and find: the reader, पाणिनि, the man in the story. A text may
 state, name and list.
 

@@ -62,7 +62,7 @@
     "reference" used to be one door over two different books. The Aṣṭādhyāyī is
     Pāṇini in 3983 sūtras; the grammar is Kāle's *A Higher Sanskrit Grammar* in
     988 rules, and it answers the question the sūtras do not — how the language
-    behaves, in the order a learner meets it. Filing the second inside the first
+    behaves, in the order a learner comes to it. Filing the second inside the first
     made it reachable only by knowing it was there.
   */
   const doors = [

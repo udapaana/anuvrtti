@@ -6,7 +6,7 @@ kale: 362-377
 summary: Words that take no endings — what makes a word an अव्यय, the prepositions and what they do to a verb, the गतिs, adverbs and the case forms used as adverbs, the particles, the conjunctions and the interjections.
 ---
 
-Every word met so far in this book has been declined. This chapter is about
+Every word seen so far in this book has been declined. This chapter is about
 the words that are not: the prepositions, the adverbs, the particles, the
 conjunctions and the interjections. They have no paradigms, and so there is
 little to learn about their form; what has to be learned is which words they
@@ -309,7 +309,7 @@ stems:
 ### Kāle's list
 
 Kāle's next section is an alphabetical list of some two hundred and fifty
-words used as adverbs. Some of them have been met already, as pronominal
+words used as adverbs. Some of them have been seen already, as pronominal
 adverbs, as गतिs, as particles; the list mixes all five of his kinds. It is to
 be consulted, not learned. We sample it by sense.
 

@@ -14,7 +14,7 @@ prerequisites = ["tinganta-lat", "dhatu-ganas"]
 
 ## concept - The Most Common @term[kṛdanta] Forms
 
-The participles in @deva[क्त] and @deva[क्तवतु] are together called @deva[निष्ठा]. They are met on nearly every page: @deva[कृतम्] "done", @deva[उक्तम्] "said", @deva[गतः] "gone", @deva[दृष्टम्] "seen". Much prose uses them where English has a past tense.
+The participles in @deva[क्त] and @deva[क्तवतु] are together called @deva[निष्ठा]. They are found on nearly every page: @deva[कृतम्] "done", @deva[उक्तम्] "said", @deva[गतः] "gone", @deva[दृष्टम्] "seen". Much prose uses them where English has a past tense.
 
 Sanskrit has two @term[niṣṭhā] @term[pratyaya]:
 

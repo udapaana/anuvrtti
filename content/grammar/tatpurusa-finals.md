@@ -144,7 +144,7 @@ In Kāle: @ref[239] a on रात्रि; @ref[238] on अङ्गुलि.
 
 Kāle lists a dozen more. Each has its own rule and its own condition, and none
 is common; the reader should know that the list exists and look a word up when
-it is met.
+it is found.
 
 - **गो** takes अ (@sutra[5.4.92]): परमगवः "an excellent bull", पञ्चगवम् "a
   collection of five cows". It does not when a तद्धित has been added to the

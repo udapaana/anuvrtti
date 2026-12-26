@@ -298,7 +298,7 @@ names कुन्ती.
 ### The augment आन्
 
 The augment, आगम, a sound added to a stem or suffix without being a suffix
-itself, was met in the chapter on inserted sounds in compounds.
+itself, was described in the chapter on inserted sounds in compounds.
 
 Twelve words take ई with the augment आन् before it (@sutra[4.1.49]). The
 augment is taught as आनुक्; its marker क् places it at the end of the stem

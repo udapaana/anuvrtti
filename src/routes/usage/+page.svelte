@@ -18,7 +18,7 @@
   import { entryKey, type UsageTexts, type TextCell } from '$lib/usage/textsKey';
 
   // प्रयोग — the corpus indexed by what the language declines, rather than by
-  // what the reader meets next. सूत्र (/ref) keeps Pāṇini's order; this is the
+  // what the reader sees next. सूत्र (/ref) keeps Pāṇini's order; this is the
   // other index over the same 256 readings, joined to it by citation.
   //
   // The axes come from the data, not from this file: सुबन्त is विभक्ति × वचन, but
