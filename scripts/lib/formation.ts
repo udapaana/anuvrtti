@@ -1,8 +1,11 @@
 /** formation.ts — reads content/formation.yaml: how the irregular verbs are formed. */
 import * as fs from 'fs';
 import { parse } from 'yaml';
+import { parseVidvatSutra } from '../../src/lib/data/parser-vidvat';
 
 export const LAKARAS = ['लट्', 'लङ्', 'लिट्', 'लुट्', 'लृट्', 'लृङ्', 'लोट्', 'विधिलिङ्', 'आशीर्लिङ्', 'लुङ्'];
+
+const SUTRAS = 'src/lib/data/sutras';
 
 type Rule = { cite: string; does: string };
 export type Account = { root: string; forms: string[]; as?: string; context?: Rule[]; rules: Rule[]; then?: Record<string, Rule[]> };
@@ -13,9 +16,14 @@ export function loadFormation(): Account[] {
 
 /** root|form → what the reader shows: the sūtra, its text, and what it does here. */
 export function formationIndex(): Map<string, { cite: string; role: string }[]> {
-  const text = new Map<string, string>(
-    JSON.parse(fs.readFileSync('static/data/sutras.json', 'utf8')).sutras.map((s: any) => [s.id, s.text])
-  );
+  // the authored files, not static/data/sutras.json: that is generated, and a
+  // fresh checkout builds the readings before it exists
+  const text = new Map<string, string>();
+  for (const file of fs.readdirSync(SUTRAS).filter((f) => f.endsWith('.yaml')))
+    for (const r of parse(fs.readFileSync(`${SUTRAS}/${file}`, 'utf8'))?.sutras ?? []) {
+      const { id, text: words } = parseVidvatSutra(r);
+      text.set(id, words);
+    }
   const out = new Map<string, { cite: string; role: string }[]>();
   for (const a of loadFormation()) {
     for (const f of Object.keys(a.then ?? {}))
