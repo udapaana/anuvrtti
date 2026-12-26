@@ -91,7 +91,10 @@ for (const st of stages) {
   const a = sections.findIndex((s) => s.id === from), b = sections.findIndex((s) => s.id === to);
   if (a < 0 || b < a) { bad.push(`${title}: no sections ${from} to ${to} in ${text} ${part}`); continue; }
   const running = sections.slice(a, b + 1).flatMap((s) => s.words.flatMap((w: any) => w.padas.map((p: any) => p.lemma))).filter(Boolean) as string[];
-  const times = new Map([...new Set(running)].map((l) => [l, on.filter((r) => (r.words ?? []).some((w: any) => meets(w, l))).length]));
+  // or the reading has the very form, however the text files it (आरोप्य under आरोपि)
+  const forms = new Map<string, Set<string>>();
+  for (const s of sections.slice(a, b + 1)) for (const w of s.words) for (const p of w.padas) if (p.lemma) forms.set(p.lemma, (forms.get(p.lemma) ?? new Set()).add(p.form));
+  const times = new Map([...new Set(running)].map((l) => [l, on.filter((r) => (r.words ?? []).some((w: any) => meets(w, l) || forms.get(l)!.has(w.form))).length]));
   const share = Math.floor((running.filter((l) => times.get(l)).length / running.length) * 100);
   if (st.tale.met !== undefined) {
     if (share < st.tale.met) bad.push(`${title}: the path has taught ${share}% of its words; content/path.yaml asks ${st.tale.met}%`);

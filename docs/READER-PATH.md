@@ -31,7 +31,7 @@ Two more follow it, each longer, and each already retold in the reader:
 
 ## The path
 
-89 readings we had and 122 written for it, in twenty-two stages. A stage ends when its
+89 readings we had and 130 written for it, in twenty-three stages. A stage ends when its
 passages can be read, not when a date comes.
 
 By stage 10 a reader has met 109 of the 111 words of the crab's tale. The
@@ -426,6 +426,24 @@ Who the dog was; then the dark road, the voices, and what Yudhiṣṭhira choose
 
 **Then the verses**: Mahābhārata 18.1.4 to 18.2.52, condensed, Yudhiṣṭhira in heaven. 343 words, 83% taught.
 
+### 23. Dhruva leaves home
+
+The first story from the Bhāgavata, and the first words that say one *wishes* to do
+a thing.
+
+| | reading | what it is for |
+|--:|---|---|
+| 212 | ex654 (new) | two wives and two sons |
+| 213 | ex655 (new) | one who wishes to climb |
+| 214 | ex656 (new) | a hard way to a seat |
+| 215 | ex657 (new) | a snake struck with a stick |
+| 216 | ex658 (new) | the mother hears of it |
+| 217 | ex659 (new) | a wife of whom the king is ashamed |
+| 218 | ex660 (new) | the mother's advice |
+| 219 | ex661 (new) | before the verses |
+
+**Then the verses**: Bhāgavata 4.8.8–24, condensed, Dhruva leaves home. 161 words, 95% taught.
+
 ## Rules for the path
 
 1. **A word that matters comes back.** The aim is that every word of the goal tale
@@ -482,7 +500,8 @@ a vocabulary of its own.
 
 Those figures were taken after stage 10. Stages 11 to 22 teach 389 words more, chosen
 for seven episodes, and bring the condensed Rāmāyaṇa to 64%, the condensed
-Mahābhārata to 62% and the condensed Bhāgavata to 49%.
+Mahābhārata to 62% and the condensed Bhāgavata to 49%. Stage 23 teaches 54 more, for
+the Bhāgavata.
 
 Three things stand between the crab and an epic. Stages 11 to 14 make a beginning on
 each:
