@@ -50,13 +50,13 @@ So it is formed like the future, with an augment and with secondary endings.
 
 **Key Terms:** @deva[लिङ्], @deva[निमित्त], @deva[लृङ्], @deva[क्रियातिपत्ति]
 
-Where there is a reason for using @deva[लिङ्] (optative), @deva[लृङ्] is used instead when the **non-completion** (@deva[अतिपत्ति]) of the action is to be expressed.
+Where there is a reason for using @deva[लिङ्] (optative), @deva[लृङ्] is used instead when the action will not come to pass (@deva[अतिपत्ति]). This rule is for future time:
 
-This is the defining rule: @deva[लृङ्] marks an action that **did not actually happen** but would have:
+- @deva[यदि अभविष्यत् अधारिष्यत्] "If it were to be, it would hold"
+- @deva[यदि अवर्षिष्यत् अजीविष्यत्] "If it were to rain, (the crop) would live"
+- @deva[यदि अपठिष्यः अज्ञास्यः] "If you were to study, you would know"
 
-- @deva[यदि अभविष्यत् अधारिष्यत्] "If it had existed, it would have held"
-- @deva[यदि अवर्षिष्यत् अजीविष्यत्] "If it had rained, (the crop) would have lived"
-- @deva[यदि अपठिष्यः अज्ञास्यः] "If you had studied, you would have known"
+The speaker means that it will not be so.
 
 Both clauses have @deva[लृङ्], the one with @deva[यदि] and the other.
 
@@ -66,7 +66,7 @@ Both clauses have @deva[लृङ्], the one with @deva[यदि] and the oth
 
 **Key Terms:** @deva[भूत], @deva[लृङ्]
 
-@deva[लृङ्] is also used when the sense is past time — the unrealized condition was in the past. This extends the conditional to past counterfactuals:
+@deva[लृङ्] is also used of past time, for what might have happened and did not:
 
 - @deva[यदि त्वम् अगमिष्यः अद्रक्ष्यः] "If you had gone, you would have seen"
 - @deva[यदि सः अवक्ष्यत् अश्रोष्यम्] "If he had spoken, I would have heard"
@@ -84,9 +84,11 @@ It is the @deva[अ] at the beginning of the conditional:
 - @deva[भू] → @deva[अ] + @deva[भू] + @deva[इ] + @deva[स्य] + @deva[त्] → @deva[अभविष्यत्]
 - @deva[कृ] → @deva[अ] + @deva[कृ] + @deva[इ] + @deva[स्य] + @deva[त्] → @deva[अकरिष्यत्]
 
-When the root begins with a vowel, the augment merges by @deva[वृद्धि]:
+When the stem begins with a vowel, the augment is @deva[आट्] (@ref[6.4.72]), and it makes @deva[वृद्धि] with that vowel (@ref[6.1.90]):
 
-- @deva[अस्] → @deva[आ] (= @deva[अ + अ]) + @deva[स्य] + @deva[त्] → (irregular forms)
+- @deva[इ] "go" → @deva[आ] + @deva[एष्यत्] → @deva[ऐष्यत्] "he would have gone"
+
+@deva[अस्] has no conditional of its own. Before an @deva[आर्धधातुक] affix @deva[भू] replaces it (@ref[2.4.52]): @deva[अभविष्यत्].
 
 ---
 
@@ -105,7 +107,7 @@ When @deva[लृ] follows (covering both @deva[लृट्] and @deva[लृ�
 
 **Key Terms:** @deva[तिप्], @deva[तिङ्]
 
-The standard @deva[तिङ्] endings substitute for @deva[ल]. In @deva[लृङ्], the secondary (non-@deva[सार्वधातुक]) endings are used, parallel to @deva[लङ्]:
+The usual @deva[तिङ्] endings are substituted for @deva[ल]. In @deva[लृङ्] they are changed as in @deva[लङ्], because the @deva[ल] has the marker @deva[ङ्] (@ref[3.4.99] to @ref[3.4.101]):
 
 | Person  | @deva[लृट्] ending | @deva[लृङ्] ending |
 | ------- | ------------------ | ------------------ |
@@ -120,10 +122,12 @@ The standard @deva[तिङ्] endings substitute for @deva[ल]. In @deva[ल
 
 **Key Terms:** @deva[आर्धधातुक], @deva[इट्]
 
-@deva[इट्] augment applies to @deva[स्य] for @deva[सेट्] roots, same as in @deva[लृट्]:
+@deva[इट्] comes before @deva[स्य] after @deva[सेट्] roots, as in @deva[लृट्]:
 
 - @deva[भू] + @deva[इट्] + @deva[स्य] → @deva[अभविष्यत्]
-- @deva[गम्] + @deva[इट्] + @deva[स्य] → @deva[अगमिष्यत्]
+- @deva[पठ्] + @deva[इट्] + @deva[स्य] → @deva[अपठिष्यत्]
+
+@deva[गम्] is @deva[अनिट्], but takes @deva[इट्] before @deva[स्] by @ref[7.2.58]: @deva[अगमिष्यत्].
 
 ---
 
@@ -145,7 +149,7 @@ The conditional is rare. It is found mostly in:
 
 **1. Counterfactual conditions:**
 
-- @deva[यदि सः अपठिष्यत् सर्वं ज्ञास्यत्] "If he had studied, he would have known everything"
+- @deva[यदि सः अपठिष्यत् सर्वम् अज्ञास्यत्] "If he had studied, he would have known everything"
 - @deva[यदि मेघः अवर्षिष्यत् सस्यानि अवर्धिष्यन्त] "If the cloud had rained, the crops would have grown"
 
 **2. Unrealized possibilities:**

@@ -26,7 +26,7 @@ prerequisites = ["tinganta-lit"]
 | 4    | @deva[स]-aorist (@deva[सिच्]) | @deva[स्]      | @deva[अकार्षीत्] | @deva[कृ] "do"      |
 | 5    | @deva[इष्]-aorist             | @deva[इ + स्]  | @deva[अपाविषुः]  | @deva[पू] "purify"  |
 | 6    | @deva[सिष्]-aorist            | @deva[सि + स्] | @deva[अयासिषम्]  | @deva[या] "go"      |
-| 7    | @deva[स]-aorist (Ā.)          | @deva[स्]      | @deva[अलाविषि]   | @deva[लू] "cut"     |
+| 7 | @deva[स]-aorist (@deva[क्स]) | @deva[स] | @deva[अदिक्षत्] | @deva[दिश्] "point out" |
 
 **Paradigm of @deva[भू] (be) — Root aorist (@deva[लुङ्]):**
 
@@ -56,8 +56,8 @@ The affix @deva[लुङ्] comes after the verb in the sense of past time. Th
 
 | @deva[लकार] | Name      | Usage                    |
 | ----------- | --------- | ------------------------ |
-| @deva[लङ्]  | Imperfect | general past, narrative  |
-| @deva[लिट्] | Perfect   | remote past, unwitnessed |
+| @deva[लङ्] | Imperfect | past, not of today |
+| @deva[लिट्] | Perfect | past, not of today, unwitnessed |
 | @deva[लुङ्] | Aorist    | indefinite past          |
 
 Classical writers often use the three past tenses alike. In the Veda they differ.
@@ -68,7 +68,7 @@ Classical writers often use the three past tenses alike. In the Veda they differ
 
 **Key Terms:** @deva[अट्], @deva[लुङ्]
 
-@deva[अट्] (= @deva[अ]) prefixes the verbal stem in the aorist (and imperfect and conditional). All aorist forms begin with this augment:
+@deva[अट्] (= @deva[अ]) is placed before the stem in the aorist, the imperfect and the conditional. It is absent after @deva[माङ्] (@ref[6.4.74]): @deva[मा कार्षीत्] "let him not do". A stem that begins with a vowel has @deva[आट्] instead (@ref[6.4.72]): @deva[ऐक्षिष्ट] "he saw". Examples with @deva[अट्]:
 
 - @deva[अ] + @deva[भूत्] → @deva[अभूत्] "he was/became"
 - @deva[अ] + @deva[कार्षीत्] → @deva[अकार्षीत्] "he did"
@@ -214,5 +214,5 @@ Personal endings are deleted after @deva[चिण्] — the passive aorist 3r
 | @deva[अकार्षीत्] | @deva[सिच्]   | @deva[कृ]   | did      |
 | @deva[अनैषीत्]   | @deva[सिच्]   | @deva[नी]   | led      |
 | @deva[अवोचत्]    | @deva[अङ्]    | @deva[वच्]  | spoke    |
-| @deva[अपश्यत्]   | @deva[अ]-type | @deva[दृश्] | saw      |
+| @deva[अदर्शत्] | अ-type | @deva[दृश्] | saw |
 | @deva[अकारि]     | passive       | @deva[कृ]   | was done |

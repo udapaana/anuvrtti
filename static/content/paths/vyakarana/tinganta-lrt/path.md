@@ -46,7 +46,7 @@ The @deva[ष्] in @deva[-ष्य-] arises from @deva[स्] → @deva[ष�
 | @deva[पठ्] | @deva[पठति]          | @deva[पठिष्यति]      |
 | @deva[नी]  | @deva[नयति]          | @deva[नेष्यति]       |
 | @deva[दा]  | @deva[ददाति]         | @deva[दास्यति]       |
-| @deva[वच्] | @deva[वदति]          | @deva[वक्ष्यति]      |
+| @deva[वच्] | @deva[वक्ति] | @deva[वक्ष्यति] |
 
 ---
 
@@ -54,7 +54,7 @@ The @deva[ष्] in @deva[-ष्य-] arises from @deva[स्] → @deva[ष�
 
 **Key Terms:** @deva[लृट्], @deva[भविष्यत्]
 
-The affix @deva[लृट्] is used after a verb to express futurity (@deva[भविष्यत्]). The word @deva[शेष] ("remainder") indicates that @deva[लृट्] covers future time not covered by other future tenses (@deva[लुट्]).
+The affix @deva[लृट्] expresses the future. The rule before this one treats a verb used beside another action that is done for its sake. @deva[शेष], "the rest", is the future without such a verb: @deva[करिष्यति] "he will do". By @deva[च] the affix comes in the other case too: @deva[करिष्यामीति व्रजति] "he goes, meaning to do it".
 
 **Examples:**
 
@@ -64,7 +64,7 @@ The affix @deva[लृट्] is used after a verb to express futurity (@deva[�
 - @deva[वक्ष्यामि] "I will speak"
 - @deva[द्रक्ष्यसि] "you will see"
 
-@deva[लृट्] is the general-purpose future; @deva[लुट्] (periphrastic future) is used for more remote future.
+@deva[लृट्] is the general future. @deva[लुट्] is used for what will happen on a day other than today.
 
 ---
 
@@ -93,12 +93,13 @@ Since @deva[स्य] begins with @deva[स्] (a @deva[वल्] consonant),
 | Root       | + @deva[इट्]   | + @deva[स्य] | Result          |
 | ---------- | -------------- | ------------ | --------------- |
 | @deva[भू]  | @deva[भू + इ]  | + @deva[स्य] | @deva[भविष्यति] |
-| @deva[गम्] | @deva[गम् + इ] | + @deva[स्य] | @deva[गमिष्यति] |
+| @deva[हस्] | @deva[हस्] + @deva[इ] | + @deva[स्य] | @deva[हसिष्यति] |
 | @deva[पठ्] | @deva[पठ् + इ] | + @deva[स्य] | @deva[पठिष्यति] |
 
 But @deva[अनिट्] roots do not take @deva[इट्]:
 
-- @deva[कृ] + @deva[स्य] → @deva[करिष्यति] (@deva[इट्] by separate rule @ref[7.2.70])
+- @deva[कृ] + @deva[स्य] → @deva[करिष्यति] (@deva[इट्] by a separate rule, @ref[7.2.70])
+- @deva[गम्] + @deva[स्य] → @deva[गमिष्यति] (@deva[इट्] by a separate rule, @ref[7.2.58])
 - @deva[नी] + @deva[स्य] → @deva[नेष्यति] (no @deva[इट्])
 - @deva[वच्] + @deva[स्य] → @deva[वक्ष्यति] (no @deva[इट्])
 
@@ -114,7 +115,7 @@ The augment @deva[इट्] is **not** added before an affix following a monosy
 | ----------------- | ----------------- | ---------------- | ---------------- |
 | @deva[नी]         | @deva[नेष्यति]    | @deva[भू]        | @deva[भविष्यति]  |
 | @deva[दृश्]       | @deva[द्रक्ष्यति] | @deva[पठ्]       | @deva[पठिष्यति]  |
-| @deva[वच्]        | @deva[वक्ष्यति]   | @deva[गम्]       | @deva[गमिष्यति]  |
+| @deva[वच्] | @deva[वक्ष्यति] | @deva[हस्] | @deva[हसिष्यति] |
 | @deva[पच्]        | @deva[पक्ष्यति]   | @deva[लिख्]      | @deva[लेखिष्यति] |
 
 Which roots are @deva[अनिट्] must be learnt.
@@ -125,7 +126,7 @@ Which roots are @deva[अनिट्] must be learnt.
 
 **Key Terms:** @deva[सार्वधातुक], @deva[अपित्], @deva[ङित्]
 
-A @deva[सार्वधातुक] affix not marked with @deva[प्] is treated as @deva[ङित्]. This rule is relevant because the @deva[तिङ्] endings after @deva[स्य] are @deva[सार्वधातुक], and their @deva[ङित्] status affects whether @deva[गुण] applies to them.
+A @deva[सार्वधातुक] affix not marked with @deva[प्] is treated as @deva[ङित्]. @deva[स्य] is not @deva[सार्वधातुक], and so it is not @deva[ङित्] by this rule. The vowel of the root therefore takes @deva[गुण] before it: @deva[भविष्यति], @deva[करिष्यति], @deva[नेष्यति].
 
 ---
 
@@ -144,11 +145,11 @@ In place of @deva[ल] (the abstract @deva[लकार] marker), the actual @de
 
 **Key Terms:** @deva[र्], @deva[ष्], @deva[ण]
 
-After @deva[र्] or @deva[ष्], the letter @deva[न्] becomes @deva[ण्] when they occur in the same word. This @deva[णत्व] rule applies in future forms:
+After @deva[र्] or @deva[ष्] in the same word, @deva[न्] becomes @deva[ण्]. By @ref[8.4.2] this holds also when a vowel, @deva[ह्], @deva[य्], @deva[व्], @deva[र्], a guttural or a labial stands between. It is seen in the participle of the future:
 
-- @deva[करिष्यन्ति] — the @deva[र्] in @deva[कर्] causes @deva[ण] in some forms (like @deva[कारणम्])
-- @deva[तरिष्यति] — @deva[तर्] + @deva[इष्य] + @deva[ति]
-- @deva[हरिष्यति] — @deva[हर्] + @deva[इष्य] + @deva[ति]
+- @deva[करिष्यमाणः] "about to do"
+
+It is not seen in @deva[करिष्यन्ति]. There @deva[न्] stands before @deva[त्], and first becomes @deva[अनुस्वार] by @ref[8.3.24].
 
 ---
 

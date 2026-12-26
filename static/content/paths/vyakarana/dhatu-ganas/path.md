@@ -35,12 +35,12 @@ Pāṇini groups all ~2000 roots in the @deva[धातुपाठ] (root catal
 | 7     | @deva[रुधादि]     | @deva[श्नम्]         | @deva[न] (infix)     | @deva[रुध्] → | @deva[रुणद्धि]  |
 | 8     | @deva[तनादि]      | @deva[उ]             | @deva[ओ]//@deva[उ]   | @deva[तन्] →  | @deva[तनोति]    |
 | 9     | @deva[क्र्यादि]   | @deva[श्ना]          | @deva[ना]//@deva[नी] | @deva[क्री] → | @deva[क्रीणाति] |
-| 10    | @deva[चुरादि]     | @deva[णिच्]          | @deva[अय]            | @deva[चुर्] → | @deva[चोरयति]   |
+| 10 | @deva[चुरादि] | @deva[णिच्], then @deva[शप्] | अय | @deva[चुर्] → | @deva[चोरयति] |
 
 Two important patterns:
 
 - Classes 1, 4, 6, 10 add a **vowel** (@deva[अ] or @deva[य]) — these are the "thematic" classes
-- Classes 2, 3, 5, 7, 8, 9 either add nothing, add a consonant cluster, or infix — these are the "athematic" classes
+- Classes 2, 3, 5, 7, 8, 9 add nothing (2, 3), add @deva[नु], @deva[उ] or @deva[ना] (5, 8, 9), or put @deva[न] inside the root (7) — these are the "athematic" classes
 
 ---
 
@@ -125,7 +125,7 @@ After removing markers (@deva[श्] and @deva[न्] are @deva[इत्]), t
 
 - @deva[दिव्] + @deva[य] + @deva[ति] → @deva[दीव्यति] "he plays, gambles"
 - @deva[नृत्] + @deva[य] + @deva[ति] → @deva[नृत्यति] "he dances"
-- @deva[मद्] + @deva[य] + @deva[ति] → @deva[मद्यति] "he is intoxicated"
+- @deva[मद्] + @deva[य] + @deva[ति] → @deva[माद्यति] "he is intoxicated" (the vowel is long by @ref[7.3.74])
 - @deva[पुष्] + @deva[य] + @deva[ति] → @deva[पुष्यति] "he flourishes"
 
 Class 4 is the "ya-class" — you can recognize its forms by the @deva[य] before the ending.
@@ -165,7 +165,7 @@ The affix is @deva[अ], as in Class 1. But @deva[शप्] is marked with @dev
 - @deva[विश्] + @deva[अ] + @deva[ति] → @deva[विशति] "he enters"
 - @deva[मुच्] + @deva[अ] + @deva[ति] → @deva[मुञ्चति] "he releases"
 
-@prakriya[pac + laT + tip]{collapsed}
+@prakriya[likh + laT + tip]{collapsed}
 
 ---
 
@@ -228,15 +228,15 @@ Two verbs of this class are met constantly: @deva[ज्ञा] "to know" and @d
 
 **Key Terms:** @deva[णिच्], @deva[चुरादि]
 
-@deva[चुरादिभ्यो णिच्] — The affix @deva[णिच्] comes after Class 10 roots.
+...@deva[चुरादिभ्यो णिच्] — The affix @deva[णिच्] comes after Class 10 roots, and after the nouns @deva[सत्य], @deva[पाश] and the rest that the sūtra names first.
 
 @sutra[3.1.25]
 
-The affix of Class 10 is @deva[णिच्], which also makes **causatives**. Its @deva[ण्] causes @deva[वृद्धि] of the vowel of the root. What remains is @deva[इ], and after it comes @deva[शप्] (= @deva[अ]):
+The affix of Class 10 is @deva[णिच्], which also makes **causatives**. What remains of it is @deva[इ], and after it comes @deva[शप्] (= @deva[अ]). Its @deva[ण्] causes @deva[वृद्धि] of a final vowel (@ref[7.2.115]) and of an @deva[अ] before the last consonant (@ref[7.2.116]). A short @deva[इ], @deva[उ] or @deva[ऋ] in that place takes @deva[गुण] (@ref[7.3.86]), and so @deva[चोरयति]. @deva[कथ] and @deva[गण] are listed with a final @deva[अ]. It is dropped, and there is no @deva[वृद्धि]:
 
 - @deva[चुर्] + @deva[णिच्] + @deva[शप्] + @deva[ति] → @deva[चोरयति] "he steals"
-- @deva[कथ्] + @deva[णिच्] + @deva[शप्] + @deva[ति] → @deva[कथयति] "he tells"
-- @deva[गण्] + @deva[णिच्] + @deva[शप्] + @deva[ति] → @deva[गणयति] "he counts"
+- @deva[कथ] + @deva[णिच्] + @deva[शप्] + @deva[ति] → @deva[कथयति] "he tells"
+- @deva[गण] + @deva[णिच्] + @deva[शप्] + @deva[ति] → @deva[गणयति] "he counts"
 
 ---
 
@@ -255,7 +255,7 @@ What stands between the root and the ending shows the class:
 | Nasal inside the root                     | @deva[रुधादि]     | 7     |
 | Root + @deva[ओ/उ] + ending                | @deva[तनादि]      | 8     |
 | Root + @deva[ना/नी] + ending              | @deva[क्र्यादि]   | 9     |
-| Root + @deva[अय] + ending (with vṛddhi)   | @deva[चुरादि]     | 10    |
+| Root + @deva[अय] + ending | @deva[चुरादि] | 10 |
 
 ---
 

@@ -181,7 +181,7 @@ Forms you'll encounter most often:
 
 ## concept - What's Next
 
-Three other forms take the same @deva[विकरण] as @deva[लट्] and @deva[लोट्]:
+Two other forms take the same @deva[विकरण] as @deva[लट्] and @deva[लोट्]:
 
 - **Imperfect** (@deva[लङ्]) — past tense with the @deva[अट्] augment
 - **Optative** (@deva[विधिलिङ्]) — "should, would, may"

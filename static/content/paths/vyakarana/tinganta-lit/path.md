@@ -36,7 +36,7 @@ prerequisites = ["tinganta-lrt"]
 
 1. Reduplication of the root
 2. Special endings (@deva[णल्], @deva[अतुस्], @deva[उस्], @deva[थल्], etc.)
-3. Strong/weak stem alternation (1st/3rd sg. are "strong")
+3. Strong/weak stem alternation (the three singular forms are "strong")
 4. Guttural → palatal in reduplication (@deva[कृ] → @deva[चकृ])
 
 ---
@@ -75,7 +75,7 @@ Before @deva[लिट्] a root is reduplicated, if it has not been already:
 
 The first part of the root that contains a single vowel is said twice. This is an @deva[अधिकार], a heading, and holds as far as @ref[6.1.12].
 
-The "first portion" = the initial consonant(s) + first vowel of the root.
+The "first part" is the first vowel of the root with the consonants that go with it, before and after. In @deva[पच्] and @deva[गम्] it is the whole root.
 
 ---
 
@@ -83,9 +83,11 @@ The "first portion" = the initial consonant(s) + first vowel of the root.
 
 **Key Terms:** @deva[अजादि], @deva[द्वितीय]
 
-For a root beginning with a vowel, the second syllable (rather than the first) is reduplicated. This handles vowel-initial roots:
+When the root begins with a vowel and has two syllables, the second is doubled:
 
-- @deva[अश्] → @deva[आन-अश] → @deva[आनश] (special treatment)
+- @deva[अट्] with the desiderative @deva[सन्] is @deva[अटिस], and its second syllable @deva[टिस्] is doubled: @deva[अटिटिषति] "he wishes to wander"
+
+A root of one syllable has no second, and is itself doubled: @deva[अश्] "reach" → @deva[अश्]-@deva[अश्] → @deva[आनशे] "he reached", with the augment @deva[नुट्] by @ref[7.4.72].
 
 ---
 
@@ -96,8 +98,8 @@ For a root beginning with a vowel, the second syllable (rather than the first) i
 The vowel of the reduplicate is shortened:
 
 - @deva[भू-भू] → @deva[भु-भू] → @deva[बभू]
-- @deva[ची-ची] → @deva[चि-ची] → @deva[चिचे]
-- @deva[नी-नी] → @deva[नि-नी] → @deva[निने]
+- @deva[भी]-@deva[भी] → @deva[भि]-@deva[भी] → @deva[बिभी] → @deva[बिभाय] "he feared"
+- @deva[नी]-@deva[नी] → @deva[नि]-@deva[नी] → @deva[निन्ये] "he led" (Ā.)
 
 ---
 
@@ -109,9 +111,7 @@ Of the consonants of the reduplicate, only the **first** is retained; the rest a
 
 - @deva[स्मृ] → @deva[स्म-स्मृ] → @deva[स-स्मृ] → @deva[सस्मार]
 - @deva[त्यज्] → @deva[त्य-त्यज्] → @deva[त-त्यज्] → @deva[तत्याज]
-- @deva[स्था] → @deva[स्थ-स्था] → @deva[त-स्था] → @deva[तस्थौ]
-
-Of a cluster only the first consonant is left.
+Of a cluster only the first consonant is left. But when @deva[श्], @deva[ष्] or @deva[स्] stands before a hard stop, the stop is left, by @ref[7.4.61]: @deva[स्था] → @deva[थ]-@deva[स्था] → @deva[त]-@deva[स्था] → @deva[तस्थौ].
 
 ---
 
@@ -192,9 +192,12 @@ In @deva[लिट्] @deva[आत्मनेपद], @deva[एश्] (= @dev
 
 **Key Terms:** @deva[न], @deva[शस्], @deva[लिट्]
 
-The @deva[ए]-substitution and reduplicate-deletion do NOT apply to @deva[शस्], @deva[दद्], or roots beginning with @deva[व्]:
+This does not apply to @deva[शस्], @deva[दद्], roots beginning with @deva[व्], or an @deva[अ] that comes from @deva[गुण]:
 
-- @deva[शस्] → @deva[शशंस] (not \*@deva[शेंस])
+- @deva[शस्] → @deva[शशसतुः] (not \*@deva[शेसतुः])
+- @deva[दद्] → @deva[दददे]
+- @deva[वम्] → @deva[ववमतुः]
+- @deva[शॄ] → @deva[शशरतुः]
 
 ---
 
@@ -210,12 +213,12 @@ The @deva[ए]-substitution and reduplicate-deletion do NOT apply to @deva[श�
 | @deva[दा]   | @deva[ददौ]      | he gave   | @deva[द] → @deva[द]   |
 | @deva[स्था] | @deva[तस्थौ]    | he stood  | @deva[स्थ] → @deva[त] |
 | @deva[पच्]  | @deva[पपाच]     | he cooked | @deva[प] → @deva[प]   |
-| @deva[वच्]  | @deva[उवाच]     | he spoke  | vowel-initial         |
+| @deva[वच्] | @deva[उवाच] | he spoke | व → उ (@ref[6.1.17]) |
 | @deva[दृश्] | @deva[ददर्श]    | he saw    | @deva[द] → @deva[द]   |
 | @deva[श्रु] | @deva[शुश्राव]  | he heard  | @deva[श] → @deva[शु]  |
 | @deva[ज्ञा] | @deva[जज्ञौ]    | he knew   | @deva[ज] → @deva[ज]   |
 | @deva[नी]   | @deva[निनाय]    | he led    | @deva[न] → @deva[नि]  |
 | @deva[पा]   | @deva[पपौ]      | he drank  | @deva[प] → @deva[प]   |
-| @deva[वद्]  | @deva[उवाद]     | he spoke  | vowel-initial         |
+| @deva[वद्] | @deva[उवाद] | he spoke | व → उ (@ref[6.1.17]) |
 
 The perfect is common in the epics. The forms above should be learnt first, for the reduplication is easier to recognize than to work out.

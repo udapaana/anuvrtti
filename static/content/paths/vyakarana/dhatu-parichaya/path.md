@@ -105,7 +105,7 @@ Step 1 — Add the sign of the present, @deva[लट्]:
 @deva[भू] + @deva[लट्]
 
 Step 2 — Replace @deva[लट्] with an ending. For the third person singular it is @deva[तिप्], which is @deva[ति]:
-@deva[भू] + @deva[अ] + @deva[ति]
+@deva[भू] + @deva[ति]
 
 Step 3 — Add the @deva[विकरण]. @deva[भू] is of Class 1, and takes @deva[शप्], which is @deva[अ]:
 @deva[भू] + @deva[अ] + @deva[ति]
@@ -135,7 +135,7 @@ Some common roots and their meanings:
 | @deva[भू] | to be, become | @deva[भवति] |
 | @deva[कृ] | to do, make | @deva[करोति] |
 | @deva[दृश्] | to see | @deva[पश्यति] |
-| @deva[वच्] | to speak | @deva[वदति] (variant) |
+| @deva[वद्] | to speak | @deva[वदति] |
 | @deva[श्रु] | to hear | @deva[शृणोति] |
 | @deva[गम्] | to go | @deva[गच्छति] |
 | @deva[स्था] | to stand | @deva[तिष्ठति] |

@@ -16,7 +16,7 @@ prerequisites = ["tinganta-lrt"]
 
 @deva[लुट्] is used of what will happen, but **not today** (anadyatana). It has the affix @deva[तास्], and its forms resemble the noun of the agent, @deva[कर्ता] "doer".
 
-**Core pattern:** root + (@deva[इ]) + @deva[ता] (+ auxiliary @deva[अस्])
+**Core pattern:** root + (@deva[इट्]) + @deva[तास्] + ending
 
 **Paradigm of @deva[कृ] (do) — @deva[लुट्] @deva[परस्मैपद]:**
 
@@ -34,7 +34,7 @@ prerequisites = ["tinganta-lrt"]
 | 2nd | @deva[भवितासि]   | @deva[भवितास्थः] | @deva[भवितास्थ]  |
 | 1st | @deva[भवितास्मि] | @deva[भवितास्वः] | @deva[भवितास्मः] |
 
-Note: The 3rd person forms are purely the agent noun (@deva[कर्ता], @deva[कर्तारौ], @deva[कर्तारः]). The 1st and 2nd person forms combine the agent noun with present tense of @deva[अस्] (@deva[अस्मि], @deva[असि], etc.).
+Note: The forms of the third person are the same in shape as the agent noun (@deva[कर्ता], @deva[कर्तारौ], @deva[कर्तारः]). Those of the second and first persons are @deva[तास्] with the usual endings: @deva[कर्तास्] + @deva[मि] → @deva[कर्तास्मि].
 
 **Comparison with @deva[लृट्]:**
 
@@ -93,7 +93,7 @@ The @deva[इ] of @deva[तासि] is a marker. In the third person the end o
 | @deva[तस्] (3rd du.)  | @deva[रौ]   | @deva[कर्तारौ] |
 | @deva[झि] (3rd pl.)   | @deva[रस्]  | @deva[कर्तारः] |
 
-These replacements produce the agent-noun forms directly. The 3rd person forms do **not** use the @deva[अस्] auxiliary — they stand alone as agent nouns functioning as futures.
+Before @deva[डा] the @deva[आस्] of @deva[तास्] is dropped, because @deva[डा] is marked with @deva[ड्]. Before @deva[रौ] and @deva[रस्] only its @deva[स्] is dropped, by @ref[7.4.51]. The results look like the agent noun, but they are verbs.
 
 ---
 
@@ -101,11 +101,11 @@ These replacements produce the agent-noun forms directly. The 3rd person forms d
 
 **Key Terms:** @deva[तिप्], @deva[लुट्]
 
-The standard @deva[तिङ्] endings substitute for @deva[ल]. For 1st and 2nd person @deva[लुट्], these endings are attached to the @deva[-ता] stem, producing a compound of agent noun + @deva[अस्]:
+The usual @deva[तिङ्] endings are substituted for @deva[ल]. In the second and first persons of @deva[लुट्] they are added to @deva[तास्]:
 
-- 2nd sg.: @deva[कर्ता] + @deva[असि] → @deva[कर्तासि] "you will do"
-- 1st sg.: @deva[कर्ता] + @deva[अस्मि] → @deva[कर्तास्मि] "I will do"
-- 2nd pl.: @deva[कर्ता] + @deva[स्थ] → @deva[कर्तास्थ] "you all will do"
+- 2nd sg.: @deva[कर्तास्] + @deva[सि] → @deva[कर्तासि] "you will do" (@deva[स्] is dropped before @deva[स्] by @ref[7.4.50])
+- 1st sg.: @deva[कर्तास्] + @deva[मि] → @deva[कर्तास्मि] "I will do"
+- 2nd pl.: @deva[कर्तास्] + @deva[थ] → @deva[कर्तास्थ] "you all will do"
 
 ---
 
@@ -120,8 +120,8 @@ The standard @deva[तिङ्] endings substitute for @deva[ल]. For 1st and 
 | @deva[अनिट्] | @deva[कृ]  | @deva[कर्ता]     | No              |
 | @deva[अनिट्] | @deva[नी]  | @deva[नेता]      | No              |
 | @deva[अनिट्] | @deva[वच्] | @deva[वक्ता]     | No              |
-| @deva[सेट्]  | @deva[भू]  | @deva[भविता]     | Yes             |
-| @deva[सेट्]  | @deva[गम्] | @deva[गन्ता]     | Yes (special)   |
+| @deva[अनिट्] | @deva[गम्] | @deva[गन्ता] | No |
+| @deva[सेट्] | @deva[भू] | @deva[भविता] | Yes |
 | @deva[सेट्]  | @deva[पठ्] | @deva[पठिता]     | Yes             |
 
 ---

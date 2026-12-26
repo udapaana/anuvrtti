@@ -66,7 +66,7 @@ When @deva[लोट्] (imperative) is used instead, the sense is similar but 
 
 **Key Terms:** @deva[यासुट्], @deva[परस्मैपद], @deva[ङित्]
 
-@deva[यासुट्] augments @deva[परस्मैपद] endings in both @deva[विधिलिङ्] and @deva[आशीर्लिङ्]. The endings are treated as @deva[ङित्] (which blocks @deva[गुण] and @deva[वृद्धि]).
+@deva[यासुट्] is the augment of the @deva[परस्मैपद] endings in both @deva[विधिलिङ्] and @deva[आशीर्लिङ्]. In @deva[विधिलिङ्] the ending with it is treated as @deva[ङित्]. In @deva[आशीर्लिङ्] it is treated as @deva[कित्] instead, by @ref[3.4.104]. Both block @deva[गुण] and @deva[वृद्धि].
 
 In @deva[आशीर्लिङ्] it gives the forms in -@deva[यात्] and -@deva[यास्]-.
 
@@ -76,10 +76,10 @@ In @deva[आशीर्लिङ्] it gives the forms in -@deva[यात्]
 
 **Key Terms:** @deva[सीयुट्], @deva[आत्मनेपद]
 
-The @deva[तिङ्] endings of @deva[लिङ्] take the augment @deva[सीयुट्]. This primarily applies to @deva[आत्मनेपद] forms:
+The @deva[तिङ्] endings of @deva[लिङ्] take the augment @deva[सीयुट्]. In the @deva[परस्मैपद यासुट्] comes instead, by @ref[3.4.103], and so @deva[सीयुट्] is found only in the @deva[आत्मनेपद]:
 
 - @deva[कृ] + @deva[सीयुट्] + @deva[त] → @deva[कृषीष्ट] "may he do" (Ā.)
-- @deva[लू] + @deva[सीयुट्] + @deva[त] → @deva[लविसीष्ट] "may he cut" (Ā.)
+- @deva[लू] + @deva[सीयुट्] + @deva[त] → @deva[लविषीष्ट] "may he cut" (Ā.)
 
 The @deva[ट्] of @deva[सीयुट्] indicates it is placed before the ending.
 
@@ -95,7 +95,7 @@ In a benediction @deva[यासुट्] is treated as @deva[कित्], ma
    - @deva[विधिलिङ्]: @deva[वच्यात्] (no @deva[सम्प्रसारण])
    - @deva[आशीर्लिङ्]: @deva[उच्यात्] (@deva[सम्प्रसारण]: @deva[व] → @deva[उ])
 
-2. Being @deva[कित्] blocks @deva[गुण] (together with @deva[ङित्] from @ref[3.4.103]):
+2. Being @deva[कित्] blocks @deva[गुण], by @ref[1.1.5], as @deva[ङित्] does in @deva[विधिलिङ्]:
    - @deva[भू] → @deva[भूयात्] (not \*@deva[भोयात्] — no @deva[गुण])
    - @deva[कृ] → @deva[क्रियात्] (not \*@deva[करियात्] — no @deva[गुण])
 
@@ -110,7 +110,7 @@ In a benediction the endings that replace @deva[लिङ्] are @deva[आर�
 **Consequences of @deva[आर्धधातुक] status:**
 
 1. No vikaraṇa (@deva[शप्]) is added — the root directly takes the endings
-2. @deva[इट्] augment may apply (by @ref[7.2.35])
+2. @deva[इट्] may stand before @deva[सीयुट्] (by @ref[7.2.35]), but not before @deva[यासुट्], which begins with @deva[य्]
 3. The root appears in a more primitive form
 
 Compare:
@@ -128,8 +128,8 @@ Compare:
 
 - @deva[दा] → @deva[दे] → @deva[देयात्] "may he give"
 - @deva[स्था] → @deva[स्थे] → @deva[स्थेयात्] "may he stand"
-- @deva[पा] → @deva[पे] → @deva[पेयात्] "may he drink/protect"
-- @deva[गा] → @deva[गे] → @deva[गेयात्] "may he go"
+- @deva[पा] → @deva[पे] → @deva[पेयात्] "may he drink"
+- @deva[गै] → @deva[गा] → @deva[गे] → @deva[गेयात्] "may he sing"
 - @deva[हा] → @deva[हे] → @deva[हेयात्] "may he abandon"
 
 ---
@@ -152,7 +152,7 @@ In @deva[सार्वधातुक] @deva[लिङ्] (@deva[विधि
 After a stem ending in short @deva[अ], @deva[इय्] substitutes for @deva[या] of @deva[यासुट्] in @deva[सार्वधातुक] @deva[लिङ्] (@deva[विधिलिङ्]). This does **not** apply to @deva[आशीर्लिङ्]:
 
 - @deva[विधिलिङ्]: @deva[पच्] + @deva[अ] + @deva[यास्] → @deva[पच्] + @deva[इय्] + ... → @deva[पचेत्]
-- @deva[आशीर्लिङ्]: @deva[पच्] + @deva[यास्] → @deva[पक्षीष्ट] (Ā., very rare)
+- @deva[आशीर्लिङ्]: @deva[पच्] + @deva[यास्] + @deva[त्] → @deva[पच्यात्]
 
 ---
 
@@ -160,7 +160,7 @@ After a stem ending in short @deva[अ], @deva[इय्] substitutes for @deva[
 
 The benedictive is rare in Classical Sanskrit. It is found mostly in blessings:
 
-**1. Vedic blessings:**
+**1. Peace and long life:**
 
 - @deva[भूयात् ते शान्तिः] "May there be peace for you"
 - @deva[जीव्यात् शतं शरदः] "May he live a hundred autumns"

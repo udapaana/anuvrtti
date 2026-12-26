@@ -40,7 +40,7 @@ prerequisites = ["tinganta-lat"]
 | 2nd | @deva[कुर्वीथाः] | @deva[कुर्वीयाथाम्] | @deva[कुर्वीध्वम्] |
 | 1st | @deva[कुर्वीय]   | @deva[कुर्वीवहि]    | @deva[कुर्वीमहि]   |
 
-The characteristic marker is @deva[यासुट्] (realized as @deva[-या-] in P. or @deva[-ई-] in Ā.) between the stem and the ending.
+In the @deva[परस्मैपद] the ending takes the augment @deva[यासुट्] (@ref[3.4.103]), seen as @deva[या] in @deva[कुर्यात्]. After a stem in @deva[अ] this becomes @deva[इय्] (@ref[7.2.80]), and so @deva[भवेत्]. In the @deva[आत्मनेपद] the augment is @deva[सीयुट्] (@ref[3.4.102]), seen as @deva[ई] in @deva[कुर्वीत].
 
 ---
 
@@ -57,7 +57,7 @@ The characteristic marker is @deva[यासुट्] (realized as @deva[-य�
 | @deva[आमन्त्रण]  | permission  | "you may"        | @deva[गच्छेत्] "he may go"                   |
 | @deva[अधीष्ट]    | polite wish | "kindly do"      | @deva[पठेत्] "he should study"               |
 | @deva[सम्प्रश्न] | question    | "should one...?" | @deva[किं कुर्यात्] "what should he do?"     |
-| @deva[प्रार्थना] | prayer      | "may it be"      | @deva[जीवेत्] "may he live"                  |
+| @deva[प्रार्थना] | request | "I ask to..." | @deva[भवति मे प्रार्थना व्याकरणमधीयीय] "it is my request that I may study grammar" |
 
 It is the usual form in books of conduct, for what one ought to do.
 
@@ -71,11 +71,10 @@ It is the usual form in books of conduct, for what one ought to do.
 
 The process for @deva[कृ] + @deva[लिङ्] + @deva[तिप्]:
 
-1. @deva[कृ] + @deva[शप्] (= @deva[अ]) → not applicable (@deva[कृ] is 8th class, uses @deva[उ])
-2. @deva[कृ] + @deva[उ] → @deva[कुरु] (by @deva[सम्प्रसारण])
-3. - @deva[यासुट्] + @deva[त्] → @deva[कुर्यात्]
-
-The @deva[स्] of @deva[यासुट्] is later deleted by @ref[7.2.79].
+1. @deva[कृ] is of Class 8, and takes @deva[उ]
+2. @deva[कृ] + @deva[उ] → @deva[करु], with @deva[गुण] by @ref[7.3.84]
+3. @deva[करु] + @deva[यास्] + @deva[त्] → @deva[कुरु] + @deva[यास्] + @deva[त्]. The @deva[अ] becomes @deva[उ] by @ref[6.4.110], since the ending is @deva[ङित्]
+4. The @deva[उ] of the @deva[विकरण] is dropped before @deva[य्] by @ref[6.4.109], and the @deva[स्] of @deva[यास्] by @ref[7.2.79]: @deva[कुर्यात्]
 
 ---
 
@@ -93,7 +92,7 @@ In benediction (@deva[आशीर्लिङ्]), @deva[लिङ्] substit
 | @deva[कृ]   | @deva[कुर्यात्] "should do" | @deva[क्रियात्] "may he do!"   | blessing |
 | @deva[जीव्] | @deva[जीवेत्] "should live" | @deva[जीव्यात्] "may he live!" | blessing |
 
-@deva[विधिलिङ्] is @deva[सार्वधातुक] (takes vikaraṇa); @deva[आशीर्लिङ्] is @deva[आर्धधातुक] (no vikaraṇa, takes @deva[इट्]).
+@deva[विधिलिङ्] is @deva[सार्वधातुक], and takes a @deva[विकरण]. @deva[आशीर्लिङ्] is @deva[आर्धधातुक], and has none. In the @deva[परस्मैपद] it has no @deva[इट्] either, because @deva[यास्] begins with @deva[य्]. In the @deva[आत्मनेपद इट्] may stand before @deva[सीय्], as in @deva[लविषीष्ट].
 
 ---
 
@@ -147,11 +146,11 @@ In @deva[आशीर्लिङ्], @deva[स्] is retained: @deva[क्�
 
 ---
 
-## @ref[7.1.5] - आत्मनेपदेष्वनतः
+## @ref[3.4.102] - लिङस्सीयुट्
 
-**Key Terms:** @deva[आत्मनेपद], @deva[अनतः]
+**Key Terms:** @deva[सीयुट्], @deva[लिङ्]
 
-@deva[आत्मनेपद] endings not ending in @deva[अ] receive the @deva[सीयुट्] augment in @deva[विधिलिङ्], producing the @deva[-ई-] marker:
+The endings of @deva[लिङ्] take the augment @deva[सीयुट्]. In the @deva[परस्मैपद यासुट्] comes instead, and so @deva[सीयुट्] is found in the @deva[आत्मनेपद]. In @deva[विधिलिङ्] its @deva[स्] is dropped by @ref[7.2.79], and @deva[ईय्] remains. The @deva[य्] is dropped before a consonant by @ref[6.1.66]:
 
 - @deva[कुर्वीत] (3rd sg. Ā.)
 - @deva[कुर्वीथाः] (2nd sg. Ā.)
@@ -166,7 +165,7 @@ The optative is common everywhere, and especially in:
 **1. Legal/prescriptive texts (@deva[धर्मशास्त्र]):**
 
 - @deva[सत्यं ब्रूयात्] "One should speak truth" (Manu)
-- @deva[अहिंसा परमो धर्मः — न हिंस्यात् सर्वभूतानि] "One should not harm any beings"
+- @deva[न हिंस्यात् सर्वभूतानि] "One should not harm any beings"
 
 **2. Philosophical discourse:**
 
@@ -178,7 +177,7 @@ The optative is common everywhere, and especially in:
 - @deva[यदि गच्छेत् तर्हि पश्येत्] "If he were to go, he would see"
 - @deva[यदि पठेत् तर्हि जानीयात्] "If he studied, he would know"
 
-**4. General truths with @deva[सदा] / @deva[नित्यम्]:**
+**4. Rules of conduct:**
 
 - @deva[धर्मं चरेत्] "One should practice dharma"
 - @deva[सत्सङ्गं सेवेत] "One should keep good company"

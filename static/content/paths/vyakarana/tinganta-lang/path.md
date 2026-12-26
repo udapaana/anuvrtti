@@ -44,7 +44,7 @@ Compare with @deva[लट्]:
 | 3sg | @deva[भवति] | @deva[अभवत्] | adds @deva[अ], drops final @deva[इ] |
 | 2sg | @deva[भवसि] | @deva[अभवः] | adds @deva[अ], @deva[सि] → @deva[स्] → visarga |
 | 1sg | @deva[भवामि] | @deva[अभवम्] | adds @deva[अ], @deva[मि] → @deva[अम्] |
-| 3pl | @deva[भवन्ति] | @deva[अभवन्] | adds @deva[अ], @deva[झि] → @deva[जुस्] → @deva[अन्] |
+| 3pl | @deva[भवन्ति] | @deva[अभवन्] | adds अ, drops final इ, then त् |
 
 Two things mark it. @deva[अ] stands before the root, and most of the endings are shorter than those of the present.
 
@@ -78,9 +78,9 @@ The @deva[अ] placed before the root is called the "augment":
 - @deva[पचति] → @deva[**अ**पचत्]
 - @deva[करोति] → @deva[**अ**करोत्]
 
-When the root itself begins with a vowel, the augment merges by sandhi:
+When the stem begins with a vowel, the augment is not @deva[अट्] but @deva[आट्], by the next rule:
 
-- @deva[अस्ति] → @deva[**आ**सीत्] (@deva[अ] + @deva[अ] = @deva[आ] by @ref[6.1.87])
+- @deva[अस्ति] → **@deva[आ]**@deva[सीत्] (@deva[आ] + @deva[अ] = @deva[आ] by @ref[6.1.90])
 
 ---
 
@@ -114,7 +114,7 @@ When the root starts with a vowel, the augment is @deva[आ] and @deva[वृद
 | @deva[ति]         | @deva[त्]           | @deva[इ] dropped       |
 | @deva[सि]         | @deva[स्] → visarga | @deva[इ] dropped       |
 | @deva[मि]         | —                   | replaced by @deva[अम्] |
-| @deva[अन्ति]      | @deva[अन्]          | @deva[इ] dropped       |
+| @deva[अन्ति] | @deva[अन्] | @deva[इ] dropped, then @deva[त्] by @ref[8.2.23] |
 
 So several forms of the imperfect end in a consonant: @deva[अभवत्], @deva[अभवन्], @deva[अभवः].
 
@@ -141,18 +141,21 @@ So: @deva[अभवताम्] "they two were," @deva[अभवतम्] "you
 
 ---
 
-## @ref[3.4.108] - झेर्जुस्
+## @ref[3.4.109] - सिजभ्यस्तविदिभ्यश्च
 
 **Key Terms:** @deva[झि], @deva[जुस्]
 
-@deva[झेर्जुस्] — @deva[जुस्] replaces @deva[झि] (3rd plural P) in @deva[लङ्] and @deva[विधिलिङ्].
-
-@sutra[3.4.108]
-
-In @deva[लट्], 3rd plural is @deva[भवन्ति] (ending @deva[झि] → @deva[अन्ति]). In @deva[लङ्], @deva[झि] is replaced by @deva[जुस्] (= @deva[अन्] after marker deletion):
+The third person plural usually ends in @deva[अन्]. @deva[झि] becomes @deva[अन्ति] (@ref[7.1.3]), and its @deva[इ] and then its @deva[त्] are dropped:
 
 - @deva[अभव] + @deva[अन्] → @deva[अभवन्] "they were"
 - @deva[अपच] + @deva[अन्] → @deva[अपचन्] "they cooked"
+
+But after a reduplicated stem, and after @deva[विद्] "know", @deva[झि] is replaced by @deva[जुस्]. The @deva[ज्] is a marker, and the ending is @deva[उस्]:
+
+@sutra[3.4.109]
+
+- @deva[अददुः] "they gave"
+- @deva[अविदुः] "they knew"
 
 ---
 
@@ -163,7 +166,7 @@ In @deva[लट्], 3rd plural is @deva[भवन्ति] (ending @deva[झ�
 | @deva[भू] "be"     | @deva[अभवत्]   | @deva[अभवन्]    | @deva[अभवम्]   |
 | @deva[गम्] "go"    | @deva[अगच्छत्] | @deva[अगच्छन्]  | @deva[अगच्छम्] |
 | @deva[कृ] "do"     | @deva[अकरोत्]  | @deva[अकुर्वन्] | @deva[अकरवम्]  |
-| @deva[वच्] "speak" | @deva[अवदत्]   | @deva[अवदन्]    | @deva[अवदम्]   |
+| @deva[वद्] "speak" | @deva[अवदत्] | @deva[अवदन्] | @deva[अवदम्] |
 | @deva[दृश्] "see"  | @deva[अपश्यत्] | @deva[अपश्यन्]  | @deva[अपश्यम्] |
 | @deva[दा] "give"   | @deva[अददात्]  | @deva[अददुः]    | @deva[अददाम्]  |
 

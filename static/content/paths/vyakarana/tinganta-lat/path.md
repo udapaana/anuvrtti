@@ -47,7 +47,7 @@ We begin with the rule for the present.
 
 ## concept - The Ten लकाराः
 
-There are ten affixes called @deva[लकार], for tenses and moods:
+There are ten affixes called @deva[लकार]: @deva[लट्], @deva[लिट्], @deva[लुट्], @deva[लृट्], @deva[लेट्], @deva[लोट्], @deva[लङ्], @deva[लिङ्], @deva[लुङ्] and @deva[लृङ्]. @deva[लिङ्] has two uses, @deva[विधिलिङ्] and @deva[आशीर्लिङ्], and so has two rows below. @deva[लेट्] is used only in the Veda, and is left out of the table.
 
 | @deva[लकार]      | Meaning                           | Example          |
 | ---------------- | --------------------------------- | ---------------- |
@@ -80,7 +80,7 @@ This is an @deva[अधिकार], a heading. The rules under it say what rep
 
 **Key Terms:** tiN, tip, tas, Ji
 
-The 18 @term[tiṅ]{तिङ्} endings that replace @deva[ल]:
+The sūtra lists eighteen endings: @deva[तिप् तस् झि], @deva[सिप् थस् थ], @deva[मिप् वस् मस्]; @deva[त आताम् झ], @deva[थास् आथाम् ध्वम्], @deva[इट् वहि महिङ्]. In @deva[लट्] they appear thus:
 
 **@deva[परस्मैपद]** (for others / active):
 | | Singular | Dual | Plural |
@@ -96,7 +96,7 @@ The 18 @term[tiṅ]{तिङ्} endings that replace @deva[ल]:
 | 2nd | @deva[से] | @deva[आथे] | @deva[ध्वे] |
 | 1st | @deva[ए] | @deva[वहे] | @deva[महे] |
 
-The raw endings have marker letters (like @deva[तिप्], @deva[तस्], @deva[झि]) that get deleted.
+Some of these have markers, as @deva[तिप्], @deva[सिप्] and @deva[मिप्] have @deva[प्], and the markers are dropped. The @deva[झ्] of @deva[झि] and @deva[झ] is not a marker. It is replaced by @deva[अन्त्] (@ref[7.1.3]). In the @deva[आत्मनेपद] the last vowel, with what follows it, becomes @deva[ए] (@ref[3.4.79]), and @deva[थास्] becomes @deva[से] (@ref[3.4.80]).
 
 ---
 
@@ -114,7 +114,7 @@ This set is used when the action benefits someone other than the agent, or as th
 
 **Key Terms:** Atmanepadam
 
-@deva[तङानावात्मनेपदम्] — The nine endings under @deva[तङ्] (@deva[ते] through @deva[महे]) are called @deva[आत्मनेपद] "word for oneself."
+@deva[तङानावात्मनेपदम्] — The nine endings under @deva[तङ्] (@deva[त] through @deva[महिङ्]), and the affixes in @deva[आन], are called @deva[आत्मनेपद] "word for oneself."
 
 Used when the action benefits the agent, or with certain roots by convention.
 
