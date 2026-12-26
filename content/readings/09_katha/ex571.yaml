@@ -1,7 +1,7 @@
 - id: ex571
   kind: graded
   segment: 275
-  sentence: "प्रयोजनवशात् देवदत्तेन अन्यम् ग्रामम् गन्तव्यम्। यज्ञदत्तः तु गृहे न अस्ति। तत् देवदत्तः एकाकी प्रस्थितः। मार्गे गुरुः तम् दृष्ट्वा अब्रवीत् — वत्स, कथम् एकाकी व्रजसि इति। सः आह — अवश्यम् मया गन्तव्यम्। सहायः न अस्ति। किम् करोमि इति। तस्य निश्चयम् ज्ञात्वा गुरुः आह — यदि एवम्, तत् शृणु। एकस्य ब्राह्मणस्य कथाम् कथयिष्यामि, यस्य सहायः कर्कटः आसीत् इति।"
+  sentence: "प्रयोजनवशात् देवदत्तेन अन्यः ग्रामः गन्तव्यः। यज्ञदत्तः तु गृहे न अस्ति। तत् देवदत्तः एकाकी प्रस्थितः। मार्गे गुरुः तम् दृष्ट्वा अब्रवीत् — वत्स, कथम् एकाकी व्रजसि इति। सः आह — अवश्यम् मया गन्तव्यम्। सहायः न अस्ति। किम् करोमि इति। तस्य निश्चयम् ज्ञात्वा गुरुः आह — यदि एवम्, तत् शृणु। एकस्य ब्राह्मणस्य कथाम् कथयिष्यामि, यस्य सहायः कर्कटः आसीत् इति।"
   translation: "For a certain purpose Devadatta must go to another village. But Yajñadatta is not at home. So Devadatta set out alone. On the road his teacher saw him and said, \"My child, how is it that you go alone?\" He said, \"I must go. There is no companion. What am I to do?\" Knowing his resolve, the teacher said, \"If that is so, then listen. I shall tell you the story of a brahmin whose companion was a crab.\""
   teaches: "the way to the tale: प्रयोजनवशात्, प्रस्थितः, शृणु"
   words:
@@ -17,6 +17,8 @@
       en: "singular"
     - term: पुंलिङ्ग
       en: "masculine"
+    - term: हेतु
+      en: "the cause"
   - form: देवदत्तेन
     lemma: देवदत्त
     gloss: "by Devadatta"
@@ -25,7 +27,7 @@
       en: "the doer; with a passive participle he stands in the तृतीया"
     - term: तृतीया
       en: "instrumental"
-  - form: अन्यम्
+  - form: अन्यः
     lemma: अन्य
     gloss: "another"
     notes:
@@ -33,35 +35,37 @@
       en: "declined like a pronoun"
     - term: विशेषण
       en: "it describes a noun"
-    - term: द्वितीया
-      en: "accusative"
+    - term: प्रथमा
+      en: "nominative"
     rel:
     - kind: विशेषण
       to: 3
-  - form: ग्रामम्
+  - form: ग्रामः
     lemma: ग्राम
-    gloss: "to the village"
+    gloss: "village"
     notes:
     - term: कर्मन्
-      en: "the goal: where the going ends"
-    - term: द्वितीया
-      en: "accusative"
-  - form: गन्तव्यम्
+      en: "the goal, and what गन्तव्यः agrees with"
+    - term: प्रथमा
+      en: "nominative"
+  - form: गन्तव्यः
     lemma: गम्
-    gloss: "one must go"
+    gloss: "must be gone to"
     notes:
     - term: कृदन्त
       en: "made from a root"
     - term: तव्य
       en: "what must or should be done"
     - term: कर्मणि
-      en: "it describes the thing to be done, not the doer"
+      en: "it describes the thing to be reached, not the doer"
     - term: प्रथमा
       en: "nominative"
     - term: एकवचन
       en: "singular"
-    - term: नपुंसकलिङ्ग
-      en: "neuter"
+    - term: पुंलिङ्ग
+      en: "masculine"
+    - term: कर्मन्
+      en: "it agrees with ग्रामः, the place to be gone to"
   - form: यज्ञदत्तः
     lemma: यज्ञदत्त
     gloss: "Yajñadatta"
@@ -260,8 +264,8 @@
       en: "made from a root"
     - term: तव्य
       en: "what must or should be done"
-    - term: कर्मणि
-      en: "it describes the thing to be done, not the doer"
+    - term: भावे
+      en: "it names the act alone; no object is spoken of"
     - term: प्रथमा
       en: "nominative"
     - term: एकवचन
@@ -276,6 +280,8 @@
       en: "the doer"
     - term: प्रथमा
       en: "nominative"
+    - term: कर्तृ
+      en: "the doer: what is not there"
   - form: न
     lemma: न
     gloss: "not"
@@ -361,7 +367,7 @@
     gloss: "if"
     notes:
     - term: अव्यय
-      en: "answered by तदा"
+      en: "answered by तत्"
   - form: एवम्
     lemma: एवम्
     gloss: "thus, so"
@@ -441,6 +447,8 @@
     notes:
     - term: प्रथमा
       en: "nominative — with आसीत्: what the crab was"
+    - term: कर्तृ
+      en: "the doer: what is not there"
     rel:
     - kind: विधेय
       to: 50

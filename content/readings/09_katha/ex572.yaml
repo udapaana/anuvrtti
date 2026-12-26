@@ -1,8 +1,8 @@
 - id: ex572
   kind: graded
   segment: 275
-  sentence: "वृक्षे एकः काकः प्रतिवसति स्म। तस्य वृक्षस्य कोटरे कश्चित् सर्पः अपि वसति। सः लौल्यात् काकस्य फलानि भक्षयति। काकः व्यचिन्तयत् — कथम् एषः मया हन्तव्यः इति। अथ सः राज्ञः गृहात् पुटिकाम् अपहृत्य कोटरस्य अभ्यन्तरे निधाय वृक्षस्य उपरि स्थितः। राजपुरुषाः पुटिकाम् अन्वेष्टुम् वृक्षस्य समीपम् आगताः। तैः कोटरात् निर्गतः सर्पः हतः, पुटिका च गृहीता। एवम् बुद्धिमता काकेन निजाः प्राणाः रक्षिताः।"
-  translation: "In a tree there lived a crow. In the hollow of that tree lived a certain snake too. Out of greed it eats the crow's fruit. The crow thought, \"How am I to kill it?\" Then it carried off a little box from the king's house, put it inside the hollow, and stayed up in the tree. The king's men came to the tree to look for the box. When the snake came out of the hollow they killed it, and they took the box. So the clever crow saved its own life."
+  sentence: "वृक्षे एकः काकः प्रतिवसति स्म। तस्य वृक्षस्य कोटरे कश्चित् सर्पः अपि वसति। सः लौल्यात् काकम् अपि भक्षयितुम् इच्छति। काकः व्यचिन्तयत् — कथम् एषः मया हन्तव्यः इति। अथ सः राज्ञः गृहात् पुटिकाम् अपहृत्य कोटरस्य अभ्यन्तरे निधाय वृक्षस्य उपरि स्थितः। राजपुरुषाः पुटिकाम् अन्वेष्टुम् वृक्षस्य समीपम् आगताः। तैः कोटरात् निर्गतः सर्पः हतः, पुटिका च गृहीता। एवम् बुद्धिमता काकेन निजाः प्राणाः रक्षिताः।"
+  translation: "In a tree there lived a crow. In the hollow of that tree lived a certain snake too. Out of greed it wishes to eat the crow as well. The crow thought, \"How am I to kill it?\" Then it carried off a little box from the king's house, put it inside the hollow, and stayed up in the tree. The king's men came to the tree to look for the box. When the snake came out of the hollow they killed it, and they took the box. So the clever crow saved its own life."
   teaches: "how the crow was rid of the snake: कोटर, लौल्य, प्राणाः"
   words:
   - form: वृक्षे
@@ -41,7 +41,7 @@
     gloss: "lives"
     notes:
     - term: प्रति
-      en: "the preverb प्रति, \"in return\""
+      en: "the preverb प्रति"
     - term: लट्
       en: "present; with स्म, past"
   - form: स्म
@@ -63,7 +63,7 @@
     gloss: "of a tree"
     notes:
     - term: सम्बन्ध
-      en: "वृक्षस्य समीपे: near a tree"
+      en: "belongs to the noun after it"
     - term: षष्ठी
       en: "genitive"
   - form: कोटरे
@@ -130,25 +130,33 @@
       en: "singular"
     - term: नपुंसकलिङ्ग
       en: "neuter"
-  - form: काकस्य
+  - form: काकम्
     lemma: काक
-    gloss: "the crow's"
-    notes:
-    - term: सम्बन्ध
-      en: "belongs to the noun after it"
-    - term: षष्ठी
-      en: "genitive"
-  - form: फलानि
-    lemma: फल
-    gloss: "fruits"
+    gloss: "the crow"
     notes:
     - term: कर्मन्
       en: "the object"
     - term: द्वितीया
       en: "accusative"
-  - form: भक्षयति
+  - form: अपि
+    lemma: अपि
+    gloss: "too"
+    notes:
+    - term: अव्यय
+      en: "stands after the word it adds"
+  - form: भक्षयितुम्
     lemma: भक्ष्
-    gloss: "eats"
+    gloss: "to eat"
+    notes:
+    - term: कृदन्त
+      en: "made from a root"
+    - term: तुमुन्
+      en: "what one wishes, or is able, to do"
+    - term: अव्यय
+      en: "it never changes its form"
+  - form: इच्छति
+    lemma: इष्
+    gloss: "wishes"
     notes:
     - term: लट्
       en: "present"
@@ -212,7 +220,7 @@
       en: "masculine"
     rel:
     - kind: विशेषण
-      to: 20
+      to: 21
   - form: इति
     lemma: इति
     gloss: "thus"
@@ -316,7 +324,7 @@
     gloss: "of a tree"
     notes:
     - term: सम्बन्ध
-      en: "वृक्षस्य समीपे: near a tree"
+      en: "with उपरि: up in the tree"
     - term: षष्ठी
       en: "genitive"
   - form: उपरि
@@ -343,7 +351,7 @@
       en: "masculine"
     rel:
     - kind: विशेषण
-      to: 25
+      to: 26
   - form: राजपुरुषाः
     lemma: राजपुरुष
     gloss: "the king's men"
@@ -387,7 +395,7 @@
     gloss: "of a tree"
     notes:
     - term: सम्बन्ध
-      en: "वृक्षस्य समीपे: near a tree"
+      en: "belongs to the noun after it"
     - term: षष्ठी
       en: "genitive"
   - form: समीपम्
@@ -422,7 +430,7 @@
       en: "masculine"
     rel:
     - kind: विशेषण
-      to: 36
+      to: 37
   - form: तैः
     lemma: तद्
     gloss: "by them"
@@ -461,7 +469,7 @@
       en: "nominative, agreeing with its noun"
     rel:
     - kind: विशेषण
-      to: 45
+      to: 46
   - form: सर्पः
     lemma: सर्प
     gloss: "the snake"
@@ -488,7 +496,7 @@
       en: "masculine"
     rel:
     - kind: विशेषण
-      to: 45
+      to: 46
   - form: पुटिका
     lemma: पुटिका
     gloss: "the little box"
@@ -525,7 +533,7 @@
       en: "feminine"
     rel:
     - kind: विशेषण
-      to: 47
+      to: 48
   - form: एवम्
     lemma: एवम्
     gloss: "thus, so"
@@ -546,7 +554,7 @@
       en: "masculine"
     rel:
     - kind: विशेषण
-      to: 52
+      to: 53
   - form: काकेन
     lemma: काक
     gloss: "by the crow"
@@ -569,7 +577,7 @@
       en: "masculine"
     rel:
     - kind: विशेषण
-      to: 54
+      to: 55
   - form: प्राणाः
     lemma: प्राण
     gloss: "life"
@@ -600,5 +608,5 @@
       en: "masculine"
     rel:
     - kind: विशेषण
-      to: 54
+      to: 55
   vyakhya_en: "An old story in a short form. The पञ्चतन्त्र has it too, with a gold chain in place of the box. The crow's own acts are told by words in -य, अपहृत्य and निधाय. What the king's men did is told from the other side: तैः सर्पः हतः, \"by them the snake was killed\"."

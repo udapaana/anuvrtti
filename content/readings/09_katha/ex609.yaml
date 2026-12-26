@@ -1,8 +1,8 @@
 - id: ex609
   kind: graded
   segment: 300
-  sentence: "भरतः तदा अन्यस्मिन् देशे आसीत्। अयोध्याम् आगत्य सः पितरम् मृतम् अपश्यत्। कैकेयी आह — पुत्र, राज्यम् तव एव इति। भरतः क्रुद्धः उवाच — न अहम् राज्यम् इच्छामि। ज्येष्ठः भ्राता एव राजा। तम् अरण्यात् आनेष्यामि इति। सः शत्रुघ्नेन सहितः रामम् अन्वेष्टुम् गतः। मातरः विधवाः, पौराः जानपदाः च तम् अनुगच्छन्ति।"
-  translation: "Bharata was then in another country. When he came to Ayodhyā, he saw that his father was dead. Kaikeyī says, \"Son, the kingdom is yours.\" Bharata was angry and said, \"I do not want the kingdom. The eldest brother alone is king. I shall bring him back from the forest.\" Together with Śatrughna he went to look for Rāma. His widowed mothers, the people of the city and the people of the country follow him."
+  sentence: "भरतः तदा अन्यस्मिन् देशे आसीत्। अयोध्याम् आगत्य सः पितरम् न अपश्यत्। कैकेयी आह — पुत्र, पिता मृतः। राज्यम् तव एव इति। भरतः क्रुद्धः उवाच — न अहम् राज्यम् इच्छामि। ज्येष्ठः भ्राता एव राजा। तम् अरण्यात् आनेष्यामि इति। सः शत्रुघ्नेन सहितः रामम् अन्वेष्टुम् गतः। मातरः विधवाः, पौराः जानपदाः च तम् अनुगच्छन्ति।"
+  translation: "Bharata was then in another country. When he came to Ayodhyā, he did not see his father. Kaikeyī says, \"Son, your father is dead. The kingdom is yours.\" Bharata was angry and said, \"I do not want the kingdom. The eldest brother alone is king. I shall bring him back from the forest.\" Together with Śatrughna he went to look for Rāma. His widowed mothers, the people of the city and the people of the country follow him."
   teaches: "भरतः comes home: अरण्य, सहित, पौर"
   words:
   - form: भरतः
@@ -102,25 +102,12 @@
       en: "singular"
     - term: पुंलिङ्ग
       en: "masculine"
-  - form: मृतम्
-    lemma: मृ
-    gloss: "dead"
+  - form: न
+    lemma: न
+    gloss: "not"
     notes:
-    - term: कृदन्त
-      en: "made from a root"
-    - term: क्त
-      en: "past"
-    - term: कर्तरि
-      en: "it describes the doer"
-    - term: द्वितीया
-      en: "accusative"
-    - term: एकवचन
-      en: "singular"
-    - term: पुंलिङ्ग
-      en: "masculine"
-    rel:
-    - kind: विशेषण
-      to: 8
+    - term: अव्यय
+      en: "stands before what it denies"
   - form: अपश्यत्
     lemma: दृश्
     gloss: "saw"
@@ -151,6 +138,30 @@
     notes:
     - term: सम्बोधन
       en: "vocative — said to him"
+  - form: पिता
+    lemma: पितृ
+    gloss: "father"
+    notes:
+    - term: कर्तृ
+      en: "the doer"
+    - term: प्रथमा
+      en: "nominative"
+  - form: मृतः
+    lemma: मृ
+    gloss: "dead"
+    notes:
+    - term: कृदन्त
+      en: "made from a root"
+    - term: क्त
+      en: "past"
+    - term: कर्तरि
+      en: "it describes the doer"
+    - term: प्रथमा
+      en: "nominative"
+    - term: एकवचन
+      en: "singular"
+    - term: पुंलिङ्ग
+      en: "masculine"
   - form: राज्यम्
     lemma: राज्य
     gloss: "the kingdom"
@@ -215,7 +226,7 @@
       en: "masculine"
     rel:
     - kind: विशेषण
-      to: 18
+      to: 20
   - form: उवाच
     lemma: वच्
     gloss: "said"
@@ -280,7 +291,7 @@
       en: "masculine"
     rel:
     - kind: विशेषण
-      to: 26
+      to: 28
   - form: भ्राता
     lemma: भ्रातृ
     gloss: "brother"
@@ -301,10 +312,10 @@
       en: "stresses the word before it"
   - form: राजा
     lemma: राजन्
-    gloss: "a king"
+    gloss: "king"
     notes:
     - term: कर्तृ
-      en: "in apposition"
+      en: "what he is said to be"
     - term: प्रथमा
       en: "nominative"
   - form: तम्
@@ -389,17 +400,17 @@
       en: "masculine"
     rel:
     - kind: विशेषण
-      to: 33
+      to: 35
   - form: रामम्
     lemma: राम
-    gloss: "to Rāma"
+    gloss: "Rāma"
     notes:
     - term: पुंलिङ्ग
       en: "masculine"
     - term: एकवचन
       en: "singular"
     - term: कर्मन्
-      en: "the one addressed — वच् with the द्वितीया"
+      en: "the object"
     - term: द्वितीया
       en: "accusative"
   - form: अन्वेष्टुम्
@@ -428,7 +439,7 @@
       en: "nominative, agreeing with its noun"
     rel:
     - kind: विशेषण
-      to: 33
+      to: 35
   - form: मातरः
     lemma: मातृ
     gloss: "the mothers"
@@ -455,7 +466,7 @@
       en: "feminine"
     rel:
     - kind: विशेषण
-      to: 39
+      to: 41
   - form: पौराः
     lemma: पौर
     gloss: "people of the city"
