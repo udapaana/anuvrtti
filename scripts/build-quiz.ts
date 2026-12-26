@@ -150,7 +150,7 @@ const DHATU: Record<string, [string, string]> = {
   'कृ': ['qukf\\Y', 'Tanadi'], 'गम्': ['ga\\mx~', 'Bhvadi'], 'दा': ['qudA\\Y', 'Juhotyadi'],
   'दृश्': ['df\\Si~r', 'Bhvadi'], 'अस्': ['asa~', 'Adadi'], 'इष्': ['izu~', 'Tudadi'],
   'स्था': ['zWA\\', 'Bhvadi'], 'प्रच्छ्': ['pra\\Ca~', 'Tudadi'], 'खाद्': ['KAdf~', 'Bhvadi'],
-  'चिन्त्': ['citi~', 'Curadi'], 'या': ['yA\\', 'Bhvadi'], 'पत्': ['patx~', 'Bhvadi'],
+  'चिन्त्': ['citi~', 'Curadi'], 'या': ['yA\\', 'Adadi'], 'पत्': ['patx~', 'Bhvadi'],
   'भी': ['YiBi\\', 'Juhotyadi'], 'इ': ['i\\R', 'Adadi'], 'हन्': ['ha\\na~', 'Adadi'],
   'लभ्': ['qula\\Ba~\\', 'Bhvadi'], 'मन्': ['ma\\na~\\', 'Divadi'], 'सद्': ['za\\dx~', 'Bhvadi']
 };

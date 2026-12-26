@@ -71,3 +71,4 @@ well over a hundred errors in them.
 | Dec 2026 | sūtra paths | 44 paths | well over 100 | 3 of 77 steps taught something false (6 paths) |
 | Dec 2026 | readings on the path | 184 readings | 266 by rule, about 300 singly | 3 of 24 readings, 3 of 705 word lines, taught something false |
 | Dec 2026 | the participles stage | 10 readings, before release | 21 | not sampled; the second reader read every line |
+| Dec 2026 | the लिट् stage | 9 readings and 28 accounts of forms, before release | about 35 | not sampled; the second reader read every line |
