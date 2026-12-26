@@ -255,6 +255,16 @@ if (lastExit !== 0) {
   console.log('  · ' + voice.trim().split('\n').pop());
 }
 
+// 8e. a word's note must speak of the sentence it is in — HARD: notes were once
+// carried from one reading to another, and named words the second did not have.
+const wordNotes = await run(['bun', 'scripts/check-notes.ts']);
+if (lastExit !== 0) {
+  problems.push('word notes:\n' + wordNotes.trim());
+  console.log('  ✗ ' + wordNotes.trim().split('\n').pop());
+} else {
+  console.log('  ✓ ' + wordNotes.trim().split('\n').pop());
+}
+
 // 8d. a sūtra path must quote the sūtras that exist — HARD: several steps once
 // carried an invented rule under a true number.
 const pathRules = await run(['bun', 'scripts/check-path-rules.ts']);
