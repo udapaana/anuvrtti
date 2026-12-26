@@ -166,7 +166,7 @@ Compounds, by kind, then in use.
 | 73 | ex145 | the king's man |
 | 74 | ex143 | gone to Kṛṣṇa |
 | 75 | ex050 | a great man |
-| 76 | ex147 | not a brahmin |
+| 76 | ex147 | not dharma |
 | 77 | ex038 | Rāma and Kṛṣṇa |
 | 78 | ex039 | he of the yellow robe |
 | 79 | ex040 | near Kṛṣṇa |

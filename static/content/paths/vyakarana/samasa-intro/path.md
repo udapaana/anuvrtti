@@ -25,7 +25,7 @@ In a compound two or more words become one, and only the last keeps its case end
 | @deva[द्वन्द्व]  | Copulative    | both          | "X and Y"          | @deva[रामलक्ष्मणौ] "Rāma and Lakṣmaṇa"     |
 | @deva[अव्ययीभाव] | Adverbial     | first member  | "in relation to X" | @deva[उपकृष्णम्] "near Kṛṣṇa"              |
 
-Additional sub-types: @deva[कर्मधारय] (appositional tatpuruṣa: @deva[नीलोत्पलम्] "blue lotus"), @deva[द्विगु] (numeral: @deva[पञ्चगवम्] "five cows"), @deva[नञ्तत्पुरुष] (negative: @deva[अब्राह्मणः] "non-Brahmin").
+Additional sub-types: @deva[कर्मधारय] (appositional tatpuruṣa: @deva[नीलोत्पलम्] "blue lotus"), @deva[द्विगु] (numeral: @deva[पञ्चगवम्] "five cows"), @deva[नञ्तत्पुरुष] (negative: @deva[अधर्मः] "what is not dharma, a wrong").
 
 ---
 
@@ -74,8 +74,7 @@ The negative particle @deva[नञ्] compounds with a case-inflected word to f
 
 | Positive         | Negative compound | Meaning         |
 | ---------------- | ----------------- | --------------- |
-| @deva[ब्राह्मणः] | @deva[अब्राह्मणः] | non-Brahmin     |
-| @deva[धर्मः]     | @deva[अधर्मः]     | unrighteousness |
+| @deva[धर्मः]     | @deva[अधर्मः]     | what is not dharma, a wrong |
 | @deva[सत्यम्]    | @deva[असत्यम्]    | untruth         |
 | @deva[विद्या]    | @deva[अविद्या]    | ignorance       |
 | @deva[ज्ञानम्]   | @deva[अज्ञानम्]   | non-knowledge   |

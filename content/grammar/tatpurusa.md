@@ -415,16 +415,16 @@ Its form depends on what follows. The न् of नञ् is dropped (@sutra[6.3
 leaving अ; before a vowel न् is then added after that अ (@sutra[6.3.74]),
 giving अन्.
 
-- न ब्राह्मणः → अब्राह्मणः, one who is not a ब्राह्मण
+- न धर्मः → अधर्मः, what is not धर्म, a wrong
 - न अश्वः → अनश्वः, not a horse
 - न सत् → असत्, not existing; not good
 
-> पुरा कृतयुगे राम ब्राह्मणा वै तपस्विनः । अब्राह्मणस् तदा राजन् न तपस्वी
-> कथं चन
+> ततः करुणवेदित्वाद् अधर्मो ऽयम् इति द्विजः । निशाम्य रुदतीं क्रौञ्चीम् इदं
+> वचनम् अब्रवीत्
 >
-> Of old, राम, in the age of truth, ब्राह्मणs were ascetics; one who was not
-> a ब्राह्मण, O king, was then in no way an ascetic. —
-> रामायण [7.65.9](/reader/text/ramayana?part=7.65&section=7.65.9)
+> Then, in his compassion, the brahmin heard the hen curlew crying, thought
+> "This is a wrong", and spoke these words. —
+> रामायण [1.2.13](/reader/text/ramayana?part=1.2&section=1.2.13)
 
 A list of words keeps the न unchanged (@sutra[6.3.75]): नभ्राट् "a cloud",
 नपात् "not protecting", नवेदाः "not knowing", नासत्यौ "the two अश्विन्s", नमुचिः, नकुलः "the mongoose",

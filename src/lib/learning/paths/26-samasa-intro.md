@@ -40,7 +40,7 @@ From this @deva[सूत्र] through @ref[2.2.23], the word @deva[तत्�
 
 **Key Terms:** @deva[नञ्], @deva[तत्पुरुष]
 
-The negative particle @deva[नञ्] is compounded with a case-inflected word, and the compound is @deva[तत्पुरुष]. @deva[न ब्राह्मणः] = @deva[अब्राह्मणः] "non-Brahmin."
+The negative particle @deva[नञ्] is compounded with a case-inflected word, and the compound is @deva[तत्पुरुष]. @deva[न धर्मः] = @deva[अधर्मः] "what is not dharma, a wrong."
 
 ---
 
