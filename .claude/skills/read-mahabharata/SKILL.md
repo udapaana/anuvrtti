@@ -15,6 +15,13 @@ Everything but the reading is `scripts/read-round.ts`. Output costs more than in
 write nothing the script or an agent does not need, and read neither the drafts nor the
 readings yourself.
 
+## Before a round: the owner's allowance
+
+Call `get_session` with no session id and read `external_metadata.rate_limit_info`. Go on
+only if `status` is `allowed` and `isUsingOverage` is false. On a warning, a refusal or
+overage, start nothing, say so once, and give the time in `resetsAt` (Unix seconds). It
+says only whether the limit is near, not how much is left.
+
 ## A round
 
 `W` is a working directory in the scratchpad; `$W/trailer.txt` holds the commit's
