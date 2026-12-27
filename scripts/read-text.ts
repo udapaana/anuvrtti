@@ -234,6 +234,8 @@ for (const file of rest) {
       if (/ं$/.test(w.surface)) surface = surface.replace(/म्$/, 'ं');
       if (/ो$/.test(w.surface)) surface = surface.replace(/ः$/, 'ो');
       if (surface !== w.surface) o.to = surface;
+      // the mend is of the whole printed word: ह्रदैर्दिव्यैर् for ह्वदैर्दिव्यैर्विभूषितम् has lost the rest
+      if (iast(surface).length < iast(w.surface).length - 3) say(at, `${c[1]} is shorter than what is printed, ${iast(w.surface)}: give the whole word`);
       // a misprint is a letter or two; `=>!` says that more is meant
       if (!body0.startsWith('=>!') && apart(w.surface, surface) > 3) say(at, `${c[1]} is too far from what is printed, ${iast(w.surface)}`);
     }
