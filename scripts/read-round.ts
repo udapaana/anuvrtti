@@ -3,8 +3,9 @@
  * read-round.ts — everything in a round of reading the Mahābhārata but the reading.
  *
  *   bun scripts/read-round.ts status
- *   bun scripts/read-round.ts next <dir> [--words 4000]   lays out what is to be read next, with the reader's brief
- *   bun scripts/read-round.ts take <dir>                  takes the reader's lines in, counts them, commits and pushes
+ *   bun scripts/read-round.ts next <dir> [--batches 2] [--words 4000]   lays out what is to be read next, with the readers' briefs
+ *   bun scripts/read-round.ts take <dir> <batch>          takes a reader's lines in, counts them, commits and pushes;
+ *                                                         after a first reading, lays out the second
  *
  * The parvans go in order and their parts in order. A batch is read twice: `next`
  * gives the first reading, and once that is taken in the second. content/texts/<id>/rounds.tsv
@@ -21,10 +22,10 @@ import { resolveText } from './build-texts';
 const PARVANS: [string, string][] = [['adi', 'Ādi'], ['sabha', 'Sabhā'], ['vana', 'Vana'], ['virata', 'Virāṭa'], ['udyoga', 'Udyoga'], ['bhisma', 'Bhīṣma'], ['drona', 'Droṇa'], ['karna', 'Karṇa'], ['shalya', 'Śalya'], ['sauptika', 'Sauptika'], ['stri', 'Strī'], ['shanti', 'Śānti'], ['anushasana', 'Anuśāsana'], ['ashvamedhika', 'Āśvamedhika'], ['ashramavasika', 'Āśramavāsika'], ['mausala', 'Mausala'], ['mahaprasthanika', 'Mahāprasthānika'], ['svargarohana', 'Svargārohaṇa']];
 const argv = process.argv.slice(2);
 const opt = (k: string) => { const i = argv.indexOf(k); return i < 0 ? undefined : argv.splice(i, 2)[1]; };
-const LIMIT = Number(opt('--words') ?? 4000), push = !argv.includes('--no-push');
-const [cmd, dirArg] = argv.filter((a) => !a.startsWith('--'));
-const usage = () => { console.error('usage: bun scripts/read-round.ts status | next <dir> [--words n] | take <dir> [--no-push]'); process.exit(1); };
-if (!['status', 'next', 'take'].includes(cmd) || (cmd !== 'status' && !dirArg)) usage();
+const LIMIT = Number(opt('--words') ?? 4000), BATCHES = Number(opt('--batches') ?? 2), push = !argv.includes('--no-push');
+const [cmd, dirArg, batchArg] = argv.filter((a) => !a.startsWith('--'));
+const usage = () => { console.error('usage: bun scripts/read-round.ts status | next <dir> [--batches n] [--words n] | take <dir> <batch> [--no-push]'); process.exit(1); };
+if (!['status', 'next', 'take'].includes(cmd) || (cmd !== 'status' && !dirArg) || (cmd === 'take' && !batchArg)) usage();
 const idOf = (i: number) => `mahabharata-${String(i + 1).padStart(2, '0')}-${PARVANS[i][0]}`;
 const run = (...a: string[]) => execFileSync(a[0], a.slice(1), { cwd: ROOT, encoding: 'utf-8', maxBuffer: 1 << 28 });
 
@@ -44,7 +45,7 @@ if (cmd === 'status') {
 
 const W = path.resolve(dirArg);
 fs.mkdirSync(W, { recursive: true });
-const stateFile = path.join(W, 'round.json');
+const stateFile = (batch: string) => path.join(W, `${batch}.json`);
 type State = { id: string; name: string; batch: string; parts: string[]; words: number; pass: 1 | 2; draft: string; out: string; brief: string };
 
 const COMMON = (s: State) => `Work alone; do not start agents. Work only from your own knowledge of Sanskrit: open no files but those named here, no translations, no web, and edit nothing in the repository.
@@ -70,27 +71,39 @@ Write the shortest line that says it: \`a\` for an analysis, \`g\` for a gloss, 
   cd ${ROOT} && bun scripts/read-text.ts check ${s.id} ${s.out}
 and mend only the lines it names. A doubt that remains is a line \`# doubt 1-5-4 3 …\`. Do not run apply. Reply with the one word "done".`;
 
+/** lay a batch out for a reader, and say whom to give it to */
+function lay(id: string, name: string, parts: string[], words: number, pass: 1 | 2) {
+  const batch = parts[0];
+  const s: State = { id, name, batch, parts, words, pass, draft: path.join(W, `${batch}-${pass}.draft.txt`), out: path.join(W, `${batch}-${pass}.txt`), brief: path.join(W, `${batch}-${pass}.brief.txt`) };
+  fs.writeFileSync(s.draft, run('bun', 'scripts/read-text.ts', 'show', id, ...parts, pass === 1 ? '--first' : '--short'));
+  fs.writeFileSync(s.brief, (pass === 1 ? BRIEF1 : BRIEF2)(s) + '\n');
+  // the first reader's doubts, for a container that has lost that reader's lines
+  if (pass === 2) { const o = s.out.replace(/-2\.txt$/, '-1.txt'), d = path.join(TEXTS_DIR, id, 'doubts.txt'); if (!fs.existsSync(o)) fs.writeFileSync(o, fs.existsSync(d) ? fs.readFileSync(d, 'utf-8') : ''); }
+  fs.writeFileSync(stateFile(batch), JSON.stringify(s));
+  console.log(`batch ${batch}: ${id}, parts ${parts[0]} to ${parts.at(-1)}, ${words} words, reading ${pass}\n  model: ${pass === 1 ? 'sonnet' : 'the session\'s own'}\n  prompt: Follow ${s.brief} exactly.`);
+}
+
 if (cmd === 'next') {
   for (let i = 0; i < PARVANS.length; i++) {
-    const id = idOf(i);
+    const id = idOf(i), name = PARVANS[i][1];
     if (!fs.existsSync(path.join(TEXTS_DIR, id, 'text.yaml'))) { console.log(`NEW PARVAN: ${id} is to be imported first (see the skill)`); process.exit(0); }
     const un = draftParts(id), left = partsOf(readText(id)).filter((p) => un.has(p.id)).map((p) => ({ id: p.id, n: p.sections.reduce((a, s) => a + wordsOf(s).length, 0) }));
     if (!left.length) continue;
     const tsv = path.join(TEXTS_DIR, id, 'rounds.tsv');
     // a batch read once is finished before another is begun
     const rows = fs.existsSync(tsv) ? fs.readFileSync(tsv, 'utf-8').trim().split('\n').slice(1).map((l) => l.split('\t')) : [];
-    const open = rows.find((r) => r[2] === '1' && !rows.some((q) => q[1] === r[1] && q[2] === '2'));
-    let parts: string[] = [], words = 0;
-    if (open) { parts = open[3].split(' '); words = +open[4]; }
-    else for (const p of left) { if (parts.length && words + p.n > LIMIT) break; parts.push(p.id); words += p.n; }
-    const batch = parts[0], pass = open ? 2 : 1;
-    const s: State = { id, name: PARVANS[i][1], batch, parts, words, pass, draft: path.join(W, `${batch}-${pass}.draft.txt`), out: path.join(W, `${batch}-${pass}.txt`), brief: path.join(W, `${batch}-${pass}.brief.txt`) };
-    // the first reader's lines, for a container that has lost them
-    fs.writeFileSync(s.draft, run('bun', 'scripts/read-text.ts', 'show', id, ...parts, pass === 1 ? '--first' : '--short'));
-    fs.writeFileSync(s.brief, (pass === 1 ? BRIEF1 : BRIEF2)(s) + '\n');
-    if (pass === 2) { const o = s.out.replace(/-2\.txt$/, '-1.txt'), d = path.join(TEXTS_DIR, id, 'doubts.txt'); if (!fs.existsSync(o)) fs.writeFileSync(o, fs.existsSync(d) ? fs.readFileSync(d, 'utf-8') : ''); }
-    fs.writeFileSync(stateFile, JSON.stringify(s));
-    console.log(`${id}: parts ${parts[0]} to ${parts.at(-1)}, ${words} words, reading ${pass}; ${left.length - parts.length} parts left after these\nmodel: ${pass === 1 ? 'sonnet' : 'the session\'s own'}\nprompt: Follow ${s.brief} exactly.`);
+    const open = rows.filter((r) => r[2] === '1' && !rows.some((q) => q[1] === r[1] && q[2] === '2'));
+    let n = 0;
+    const taken = new Set(open.flatMap((r) => r[3].split(' ')));
+    for (const r of open.slice(0, BATCHES)) { lay(id, name, r[3].split(' '), +r[4], 2); n++; }
+    const fresh = left.filter((p) => !taken.has(p.id));
+    while (n < BATCHES && fresh.length) {
+      const parts: string[] = [];
+      let words = 0;
+      while (fresh.length && (!parts.length || words + fresh[0].n <= LIMIT)) { const p = fresh.shift()!; parts.push(p.id); words += p.n; }
+      lay(id, name, parts, words, 1); n++;
+    }
+    console.log(`${fresh.length} parts of ${id} left after these`);
     process.exit(0);
   }
   console.log('Every parvan is read.');
@@ -98,7 +111,7 @@ if (cmd === 'next') {
 }
 
 // ── take ─────────────────────────────────────────────────────────────────────
-const s: State = JSON.parse(fs.readFileSync(stateFile, 'utf-8'));
+const s: State = JSON.parse(fs.readFileSync(stateFile(batchArg), 'utf-8'));
 if (!fs.existsSync(s.out)) { console.error(`no reading yet: ${s.out}`); process.exit(1); }
 const secs = new Set(partsOf(readText(s.id)).filter((p) => s.parts.includes(p.id)).flatMap((p) => p.sections.map((x) => x.id)));
 const snap = () => new Map(resolveText(s.id, secs).sections.flatMap((x) => x.words.map((w, i) => [`${x.id} ${i}`, { w: w.surface, a: w.padas.map((p) => `${p.form.replace(/-$/, '')}|${p.lemma}|${p.member ? '' : p.a}`).join('+'), g: w.padas.map((p) => p.gloss).join('+') }] as const)));
@@ -135,3 +148,4 @@ run('git', 'add', path.relative(ROOT, dir));
 run('git', 'commit', '-qm', `Read the ${line}${fs.existsSync(tr) ? '\n\n' + fs.readFileSync(tr, 'utf-8').trim() : ''}`);
 if (push) run('git', 'push', '-q', 'origin', 'HEAD');
 console.log(`committed${push ? ' and pushed' : ''} ${run('git', 'log', '-1', '--format=%h').trim()}`);
+if (s.pass === 1) lay(s.id, s.name, s.parts, s.words, 2);

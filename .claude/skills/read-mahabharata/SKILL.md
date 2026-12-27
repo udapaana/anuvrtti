@@ -6,9 +6,9 @@ description: Read the next batch of the whole Mahābhārata word by word — dra
 # Reading the Mahābhārata, a batch a round
 
 The eighteen parvans are read in order; the Sauptika and the Strī were read first.
-A round reads one batch of about 4,000 words, twice, and ends. Rounds are spaced so as
-not to use up the owner's allowance: never start a second batch in a round, and never
-run two rounds at once. If an agent stops because a usage limit was reached, end the
+A round reads two batches of about 4,000 words, side by side, each twice, and ends. Rounds
+are spaced so as not to use up the owner's allowance: never start a third batch in a
+round, and never run two rounds at once. If an agent stops because a usage limit was reached, end the
 round; the next one takes it up where it stands.
 
 Everything but the reading is `scripts/read-round.ts`. Output costs more than input:
@@ -27,12 +27,14 @@ says only whether the limit is near, not how much is left.
 `W` is a working directory in the scratchpad; `$W/trailer.txt` holds the commit's
 attribution lines. A new container needs `npm ci` first.
 
-1. `bun scripts/read-round.ts next $W`. It prints the model and the prompt of the reader.
-2. Start that one agent, in the background, with exactly that prompt.
-3. When it is done: `bun scripts/read-round.ts take $W`. It applies the reading, counts it, records
-   it, commits and pushes. Look over the misprints it lists: a mend that is not plainly
-   right by the sense comes out of `corrections.yaml`.
-4. The same three steps again: `next` now lays out the second reading.
+1. `bun scripts/read-round.ts next $W`. It lays out two batches and prints for each the model
+   and the prompt of its reader.
+2. Start those two agents, in the background, with exactly those prompts.
+3. As each is done: `bun scripts/read-round.ts take $W <batch>` (never two at a time). It applies
+   the reading, counts it, records it, commits and pushes. Look over the misprints it lists:
+   a mend that is not plainly right by the sense comes out of `corrections.yaml`. After a first
+   reading it lays out the second and prints the prompt; start that agent at once.
+4. When both batches have been taken in twice, the round is over.
 
 If `take` prints MANY, the first reading of the next batch goes to the stronger model.
 The snapshot is not remade each round: it is large, and only a deploy needs it.
