@@ -1,10 +1,30 @@
 - id: ex870
   kind: graded
   segment: 300
-  sentence: "मम नाथम् शूरम् रामम् च पुनः पुनः इदम् ब्रूयाः — दशरथस्य आत्मज, अहम् मासम् जीवितम् धारयिष्यामि। मासात् ऊर्ध्वम् न जीवेयम्। अहम् त्वाम् सत्येन ब्रवीमि इति।"
+  sentence: "इदम् च मम नाथम् शूरम् रामम् पुनः पुनः ब्रूयाः — दशरथस्य आत्मज, अहम् मासम् जीवितम् धारयिष्यामि। मासात् ऊर्ध्वम् न जीवेयम्। अहम् त्वाम् सत्येन ब्रवीमि इति।"
   translation: "\"And to my lord, brave Rāma, you should say this again and again: 'Son of Daśaratha, for a month I shall keep my life. After a month I would not live. In truth I tell you.'\""
   teaches: "for a month I shall keep my life: मासम् जीवितम् धारयिष्यामि"
   words:
+  - form: इदम्
+    lemma: इदम्
+    gloss: "this"
+    notes:
+    - term: सर्वनाम
+      en: "pronoun"
+    - term: कर्मन्
+      en: "the object"
+    - term: द्वितीया
+      en: "accusative"
+    - term: एकवचन
+      en: "singular"
+    - term: नपुंसकलिङ्ग
+      en: "neuter"
+  - form: च
+    lemma: च
+    gloss: "and"
+    notes:
+    - term: अव्यय
+      en: "\"and\""
   - form: मम
     lemma: अस्मद्
     gloss: "my"
@@ -21,14 +41,17 @@
     lemma: नाथ
     gloss: "to the lord"
     notes:
-    - term: कर्मन्
-      en: "the object"
+    - term: विशेषण
+      en: "it describes a noun"
     - term: द्वितीया
       en: "accusative"
     - term: एकवचन
       en: "singular"
     - term: पुंलिङ्ग
       en: "masculine"
+    rel:
+    - kind: विशेषण
+      to: 5
   - form: शूरम्
     lemma: शूर
     gloss: "brave"
@@ -43,54 +66,31 @@
       en: "masculine"
     rel:
     - kind: विशेषण
-      to: 3
+      to: 5
   - form: रामम्
     lemma: राम
     gloss: "Rāma"
     notes:
-    - term: विशेषण
-      en: "it describes a noun"
-    - term: द्वितीया
-      en: "accusative"
-    - term: एकवचन
-      en: "singular"
-    - term: पुंलिङ्ग
-      en: "masculine"
-    rel:
-    - kind: विशेषण
-      to: 1
-  - form: च
-    lemma: च
-    gloss: "and"
-    notes:
-    - term: अव्यय
-      en: "\"and\""
-  - form: पुनः
-    lemma: पुनर्
-    gloss: "again"
-    notes:
-    - term: अव्यय
-      en: "\"again\""
-  - form: पुनः
-    lemma: पुनर्
-    gloss: "again"
-    notes:
-    - term: अव्यय
-      en: "\"again\""
-  - form: इदम्
-    lemma: इदम्
-    gloss: "this"
-    notes:
-    - term: सर्वनाम
-      en: "pronoun"
     - term: कर्मन्
       en: "the object"
     - term: द्वितीया
       en: "accusative"
     - term: एकवचन
       en: "singular"
-    - term: नपुंसकलिङ्ग
-      en: "neuter"
+    - term: पुंलिङ्ग
+      en: "masculine"
+  - form: पुनः
+    lemma: पुनर्
+    gloss: "again"
+    notes:
+    - term: अव्यय
+      en: "\"again\""
+  - form: पुनः
+    lemma: पुनर्
+    gloss: "again"
+    notes:
+    - term: अव्यय
+      en: "\"again\""
   - form: ब्रूयाः
     lemma: ब्रू
     gloss: "you should say"
@@ -210,7 +210,7 @@
     gloss: "would live"
     notes:
     - term: विधिलिङ्
-      en: "what should be done"
+      en: "what should or might be"
     - term: उत्तमपुरुष
       en: "first person"
     - term: एकवचन
