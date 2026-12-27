@@ -31,7 +31,7 @@ Two more follow it, each longer, and each already retold in the reader:
 
 ## The path
 
-89 readings we had and 537 written for it, in fifty-four stages. A stage ends when its
+89 readings we had and 551 written for it, in fifty-five stages. A stage ends when its
 passages can be read, not when a date comes.
 
 By stage 10 a reader has seen 109 of the 111 words of the crab's tale. The
@@ -1129,6 +1129,29 @@ The two sides agree on the laws of the war, युधिष्ठिरः loses
 | 626 | ex1068 (new) | having left the Kauravas, he went to the army of the sons of Pāṇḍu |
 
 **Then the verses**: Mahābhārata, Bhīṣma 43.6–102, condensed, Yudhiṣṭhira asks leave. 268 words, 93% taught.
+
+### 55. Kṛṣṇa takes up the wheel
+
+भीष्मः breaks the army of the sons of पाण्डुः, अर्जुनः fights him gently, and कृष्णः, who had said he would not fight, runs at the old man with his wheel.
+
+| | reading | what it is for |
+|--:|---|---|
+| 627 | ex1069 (new) | Bhīṣma ran toward Dhanañjaya |
+| 628 | ex1070 (new) | Bhīṣma let go blazing arrows, like snakes |
+| 629 | ex1071 (new) | making Bhīṣma's arrows vain, he moved in circles |
+| 630 | ex1072 (new) | Pārtha was fighting gently |
+| 631 | ex1073 (new) | today I myself slay Bhīṣma for the sake of the sons of Pāṇḍu |
+| 632 | ex1074 (new) | he remembered the wheel Sudarśana |
+| 633 | ex1075 (new) | having leapt down from the chariot, Kṛṣṇa ran at Bhīṣma |
+| 634 | ex1076 (new) | having seen the god running at him, Bhīṣma was not afraid |
+| 635 | ex1077 (new) | come, come, lord of the gods; let there be homage to you |
+| 636 | ex1078 (new) | for me, even slain by you, there is good in this world and in the next |
+| 637 | ex1079 (new) | Pārtha too leapt down from the chariot and quickly ran after him |
+| 638 | ex1080 (new) | at the tenth step he somehow held Hari back |
+| 639 | ex1081 (new) | draw back your anger; you are the refuge of the sons of Pāṇḍu |
+| 640 | ex1082 (new) | pleased in mind, Janārdana mounted the chariot again |
+
+**Then the verses**: Mahābhārata, Bhīṣma 45.8–59.103, condensed, Kṛṣṇa takes up the wheel. 292 words, 85% taught.
 
 ## Rules for the path
 

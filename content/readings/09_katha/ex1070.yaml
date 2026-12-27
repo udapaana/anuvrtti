@@ -1,9 +1,9 @@
 - id: ex1070
   kind: graded
   segment: 300
-  sentence: "रथे नृत्यन् इव भीष्मः सर्पान् इव दीप्तान् शरान् मुमोच। सः तत्र तत्र अग्नेः मण्डलम् इव दृश्यते स्म। न तस्य कश्चित् शरः मोघः आसीत्।"
+  sentence: "रथे नृत्यन् इव भीष्मः दीप्तान् शरान् सर्पान् इव मुमोच। सः तत्र तत्र अग्नेः मण्डलम् इव दृश्यते स्म। न तस्य कश्चित् शरः मोघः आसीत्।"
   translation: "Dancing, as it were, on his chariot, Bhīṣma let go blazing arrows, like snakes. Now here, now there he was seen, like a circle of fire. No arrow of his was in vain."
-  teaches: "Bhīṣma let go blazing arrows, like snakes: भीष्मः सर्पान् इव दीप्तान् शरान् मुमोच"
+  teaches: "Bhīṣma let go blazing arrows, like snakes: भीष्मः दीप्तान् शरान् सर्पान् इव मुमोच"
   words:
   - form: रथे
     lemma: रथ
@@ -53,6 +53,33 @@
       en: "singular"
     - term: पुंलिङ्ग
       en: "masculine"
+  - form: दीप्तान्
+    lemma: दीप्त
+    gloss: "blazing"
+    notes:
+    - term: विशेषण
+      en: "it describes a noun"
+    - term: द्वितीया
+      en: "accusative"
+    - term: बहुवचन
+      en: "plural"
+    - term: पुंलिङ्ग
+      en: "masculine"
+    rel:
+    - kind: विशेषण
+      to: 5
+  - form: शरान्
+    lemma: शर
+    gloss: "arrows"
+    notes:
+    - term: कर्मन्
+      en: "the object"
+    - term: द्वितीया
+      en: "accusative"
+    - term: बहुवचन
+      en: "plural"
+    - term: पुंलिङ्ग
+      en: "masculine"
   - form: सर्पान्
     lemma: सर्प
     gloss: "snakes"
@@ -71,33 +98,6 @@
     notes:
     - term: अव्यय
       en: "follows what it likens to"
-  - form: दीप्तान्
-    lemma: दीप्त
-    gloss: "blazing"
-    notes:
-    - term: विशेषण
-      en: "it describes a noun"
-    - term: द्वितीया
-      en: "accusative"
-    - term: बहुवचन
-      en: "plural"
-    - term: पुंलिङ्ग
-      en: "masculine"
-    rel:
-    - kind: विशेषण
-      to: 7
-  - form: शरान्
-    lemma: शर
-    gloss: "arrows"
-    notes:
-    - term: कर्मन्
-      en: "the object"
-    - term: द्वितीया
-      en: "accusative"
-    - term: बहुवचन
-      en: "plural"
-    - term: पुंलिङ्ग
-      en: "masculine"
   - form: मुमोच
     lemma: मुच्
     gloss: "let go"
@@ -118,8 +118,8 @@
     notes:
     - term: सर्वनाम
       en: "pronoun"
-    - term: कर्तृ
-      en: "the doer"
+    - term: कर्मन्
+      en: "the one who is seen"
     - term: प्रथमा
       en: "nominative"
     - term: एकवचन
