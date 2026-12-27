@@ -2,7 +2,8 @@
 
 This is how English is written on this site: in the grammar, in the explanations
 under the readings, in the sūtra paths and in the interface. The other documents
-say what is particular to each; the voice is here, and only here.
+say what is particular to each; the voice is here, and only here. The rules of
+grammar and usage, with a checklist for each line, are in **`docs/ENGLISH.md`**.
 
 The model is the mathematical textbook at its best, Halmos and Spivak. We take
 their habits and not their phrases. The aim is that the reader should look
@@ -21,7 +22,7 @@ through the prose at the Sanskrit.
   three consonants are "hard to say".
 - **Speak as a guide.** "We" is for work done together, and "the reader" for what
   they should do or may skip.
-- **Meet the objection.** "With three nouns in the sentence we might expect their
+- **Answer the objection.** "With three nouns in the sentence we might expect their
   order to matter. It does not."
 - **Use the common word.** "Use", not "leverage"; "the ending", not "the ending's
   payload". A technical term is used when the reader has been given it.

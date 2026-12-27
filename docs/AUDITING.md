@@ -51,7 +51,8 @@ explanations, grammar chapters and sūtra paths are checked in five steps:
 2. **The automatic checks pass**: `bun run check`.
 3. **A second reader reads every line**, for grammar, for sense, and for whether
    the Sanskrit is natural. The reader is told what kinds of error to expect, but
-   not what anyone has found. The reader reports, and edits nothing.
+   not what anyone has found. The reader reports, and edits nothing. The English
+   of each line is held to the checklist in `docs/ENGLISH.md`.
 4. **The writer tests each objection against the source** before accepting it. The
    second reader is sometimes wrong too.
 5. **A random sample is read once more** by someone who has seen none of this. Its

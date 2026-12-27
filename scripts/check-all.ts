@@ -255,6 +255,16 @@ if (lastExit !== 0) {
   console.log('  · ' + voice.trim().split('\n').pop());
 }
 
+// 8d. the English — HARD: spelling, doubled words and the few idioms a script
+// can test. The rest of docs/ENGLISH.md is the second reader's.
+const english = await run(['bun', 'scripts/check-english.ts']);
+if (lastExit !== 0) {
+  problems.push('english:\n' + english.trim());
+  console.log('  ✗ ' + english.trim().split('\n').pop());
+} else {
+  console.log('  ✓ ' + english.trim().split('\n').pop());
+}
+
 // 8e. a word's note must speak of the sentence it is in — HARD: notes were once
 // carried from one reading to another, and named words the second did not have.
 const wordNotes = await run(['bun', 'scripts/check-notes.ts']);
