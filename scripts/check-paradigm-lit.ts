@@ -41,19 +41,18 @@ let lost = 0; // a whole text's pada whose visarga sandhi dropped (8.3.17, 8.3.2
 const usage = JSON.parse(fs.readFileSync(path.join(ROOT, 'static/data/usage.json'), 'utf-8'));
 const data = paradigmIndex(usage);
 const readings = JSON.parse(fs.readFileSync(path.join(ROOT, 'static/data/readings.json'), 'utf-8'));
-for (const ch of readings.chapters)
-  for (const r of ch.readings)
-    for (const w of r.words ?? []) {
-      if (!w.form) continue;
-      const terms = [...(w.notes ?? []).filter((n: any) => n.term).map((n: any) => n.term), ...Object.values(w.derived ?? {})] as string[];
-      const p = resolve(data, w.lemma ?? '', w.form, terms);
-      if (!p || p.row < 0 || p.col < 0) continue;
-      // an accented Vedic form lights its classical equivalent, by design
-      if (/[\u0951\u0952]/.test(w.form)) { vedic++; continue; }
-      checked++;
-      const cell = p.grid.rows[p.row].cells[p.col];
-      if (!holds(cell, w.form)) misses.push({ where: r.id, form: w.form, table: `${p.stem}${p.lakara ? ' · ' + p.lakara : ''}`, cell });
-    }
+for (const r of readings.sequence)
+  for (const w of r.words ?? []) {
+    if (!w.form) continue;
+    const terms = [...(w.notes ?? []).filter((n: any) => n.term).map((n: any) => n.term), ...Object.values(w.derived ?? {})] as string[];
+    const p = resolve(data, w.lemma ?? '', w.form, terms);
+    if (!p || p.row < 0 || p.col < 0) continue;
+    // an accented Vedic form lights its classical equivalent, by design
+    if (/[\u0951\u0952]/.test(w.form)) { vedic++; continue; }
+    checked++;
+    const cell = p.grid.rows[p.row].cells[p.col];
+    if (!holds(cell, w.form)) misses.push({ where: r.id, form: w.form, table: `${p.stem}${p.lakara ? ' · ' + p.lakara : ''}`, cell });
+  }
 
 // ── whole texts, from the cell the build attached ────────────────────────
 const tdir = path.join(ROOT, 'static/data/texts');

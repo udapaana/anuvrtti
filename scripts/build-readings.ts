@@ -2,10 +2,9 @@
 /**
  * Build the graded-reader payload from content/readings/*.yaml.
  *
- * Ported from vidvat/grammar/src/build_reader_json.py. Emits TWO projections of
- * one corpus (the reader-vs-reference architecture):
- *   chapters[] — grouped by topic   → the REFERENCE view
- *   sequence[] — flat, by `segment`  → the READER view (difficulty order)
+ * Ported from vidvat/grammar/src/build_reader_json.py. Emits:
+ *   chapters[] — the topics: id and title, without their readings
+ *   sequence[] — every reading once: the path first, then by `segment`
  *
  *   → static/data/readings.json
  */
@@ -1264,15 +1263,17 @@ function main() {
   // is recomputed on every build so it can never drift from the authored order.
   sequence.forEach((r, i) => (r.position = i + 1));
 
-  // each word's first meeting on the path, and each pattern's (scripts/lib/patterns.ts)
+  // each word's first appearance on the path, and each pattern's (scripts/lib/patterns.ts)
   const unlined = markFirsts(onPath);
   // build:quiz runs this twice: the first time usage.json is not there, and no
   // verb has its गण yet, so only the second can judge the file
   if (unlined.length && Object.keys(GANAS).length) throw new Error(`content/patterns.yaml:\n  ${unlined.join('\n  ')}`);
 
-  // Written without indentation: Cloudflare Pages takes no file over 25 MiB, and
-  // the spaces were nearly half of this one (scripts/check-size.ts).
-  fs.writeFileSync(OUTPUT, JSON.stringify({ chapters, path: stages.map(({ title, note, teaches, tale: t }) => ({ title, note, teaches, ...(t && { tale: { text: t.text, part: t.part, from: t.from, title: t.title, note: t.note } }) })), sequence }));
+  // Written without indentation, and each reading once: Cloudflare Pages takes no
+  // file over 25 MiB (scripts/check-size.ts). A chapter is its id and title; its
+  // readings are those of the sequence that name it.
+  const headings = chapters.map(({ readings: _, ...c }) => c);
+  fs.writeFileSync(OUTPUT, JSON.stringify({ chapters: headings, path: stages.map(({ title, note, teaches, tale: t }) => ({ title, note, teaches, ...(t && { tale: { text: t.text, part: t.part, from: t.from, title: t.title, note: t.note } }) })), sequence }));
   if (agreedLinga) console.log(`  ${agreedLinga} लिङ्ग taken from the noun a विशेषण agrees with`);
   if (agreedVacana) console.log(`  ${agreedVacana} वचन taken from the noun a विशेषण agrees with`);
   if (agreedSubject) console.log(`  ${agreedSubject} प्रथमा कारक taken from the verb the word agrees with (${impliedWins} clause(s) with अस्ति understood)`);

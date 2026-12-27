@@ -86,15 +86,13 @@
       const res = await fetch(dataUrl('/data/readings.json'));
       if (res.ok) {
         const data = await res.json();
-        const chapters = data.chapters ?? data;
-        const flat: any[] = Array.isArray(chapters)
-          ? chapters.flatMap((c: any) => c.readings ?? [c])
-          : [];
-        readings = flat.map((r: any) => ({
+        readings = (data.sequence ?? []).map((r: any) => ({
           id: r.id,
           text: r.sanskrit ?? r.text ?? r.translation ?? '',
           segment: r.segment ?? null
         }));
+        // by difficulty, so that a tier finds the nearest reading at or above it
+        readings.sort((a, b) => (a.segment ?? Infinity) - (b.segment ?? Infinity) || 0);
       }
     } catch {
       readings = [];
