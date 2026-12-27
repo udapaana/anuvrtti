@@ -31,7 +31,7 @@ Two more follow it, each longer, and each already retold in the reader:
 
 ## The path
 
-89 readings we had and 567 written for it, in fifty-six stages. A stage ends when its
+89 readings we had and 583 written for it, in fifty-seven stages. A stage ends when its
 passages can be read, not when a date comes.
 
 By stage 10 a reader has seen 109 of the 111 words of the crab's tale. The
@@ -1177,6 +1177,31 @@ The two sides agree on the laws of the war, युधिष्ठिरः loses
 | 656 | ex1098 (new) | see the pillow given me by the son of Pāṇḍu |
 
 **Then the verses**: Mahābhārata, Bhīṣma 109.34–120.52, condensed, The fall of Bhīṣma. 315 words, 86% taught.
+
+### 57. Water for Bhīṣma
+
+अर्जुनः brings a stream of water out of the earth for the fallen भीष्मः, who asks दुर्योधनः to make peace, and in vain. Then कर्णः comes to him alone, is told whose son he is, and asks leave to fight. Here the भीष्मपर्व ends.
+
+| | reading | what it is for |
+|--:|---|---|
+| 657 | ex1099 (new) | when the night had passed, all the kings went to the grandfather |
+| 658 | ex1100 (new) | the enjoyments of men are not fit for me today |
+| 659 | ex1101 (new) | you are able to give water as it should be given |
+| 660 | ex1102 (new) | Pārtha pierced the earth at Bhīṣma's right side |
+| 661 | ex1103 (new) | from there a stream of cool water flew up |
+| 662 | ex1104 (new) | another doer of this is not found in this world |
+| 663 | ex1105 (new) | let the war have its end in me |
+| 664 | ex1106 (new) | your son did not like it, as one about to die does not like medicine |
+| 665 | ex1107 (new) | having heard that Bhīṣma was struck down, Rādhā's son came quickly |
+| 666 | ex1108 (new) | as a father a son, he embraced him with one hand |
+| 667 | ex1109 (new) | you are Kuntī's son, not Rādhā's son |
+| 668 | ex1110 (new) | you hate the sons of Pāṇḍu without cause |
+| 669 | ex1111 (new) | go together with them, if you wish what is dear to me |
+| 670 | ex1112 (new) | I was cast off by Kuntī and brought up by a charioteer |
+| 671 | ex1113 (new) | permit me, father; I will fight |
+| 672 | ex1114 (new) | where dharma is, there is victory |
+
+**Then the verses**: Mahābhārata, Bhīṣma 121.18–122.39, condensed, Water for Bhīṣma. 476 words, 89% taught.
 
 ## Rules for the path
 
