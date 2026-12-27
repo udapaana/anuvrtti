@@ -8,6 +8,8 @@
 #   dense    excuses a reading older than the path from the rule below.
 #   for      what the reading adds, in a few plain words. For the author; the
 #            reader does not show it.
+#   work     the work a stage retells. The list of stages puts it over them as a
+#            heading, and a new stage of a story must name it.
 #   teaches  the quiz questions the stage makes fair (kinds in
 #            src/lib/reader/quiz.ts). Meaning may be asked from the first word.
 #
@@ -268,6 +270,7 @@ stages:
 
   - title: "Rāma's exile"
     note: "The story, and then the poem."
+    work: Rāmāyaṇa
     teaches: []
     readings:
       - { id: ex585, for: "a king and his four sons" }
@@ -291,6 +294,7 @@ stages:
 
   - title: Sītā follows
     note: "Rāma would go alone. His wife answers him."
+    work: Rāmāyaṇa
     teaches: []
     readings:
       - { id: ex603, for: "Rāma tells Sītā" }
@@ -311,6 +315,7 @@ stages:
 
   - title: Bharata
     note: "The brother for whom the kingdom was asked, and who will not have it."
+    work: Rāmāyaṇa
     teaches: []
     readings:
       - { id: ex609, for: "Bharata comes home" }
@@ -328,6 +333,7 @@ stages:
 
   - title: The sandals
     note: "Bharata rules for fourteen years in Rāma's name."
+    work: Rāmāyaṇa
     teaches: []
     readings:
       - { id: ex626, for: "a teacher asks" }
@@ -346,6 +352,7 @@ stages:
 
   - title: The sons of Pāṇḍu
     note: "The Mahābhārata: who they are, and how the story ends."
+    work: Mahābhārata
     teaches: []
     readings:
       - { id: ex593, for: "five brothers" }
@@ -366,6 +373,7 @@ stages:
 
   - title: The dog
     note: "Whom may one leave, and whom not?"
+    work: Mahābhārata
     teaches: []
     readings:
       - { id: ex601, for: "names of a god and of a king" }
@@ -385,6 +393,7 @@ stages:
 
   - title: Heaven
     note: "A man reaches heaven, and asks where his brothers are."
+    work: Mahābhārata
     teaches: []
     readings:
       - { id: ex620, for: "an enemy on a throne" }
@@ -403,6 +412,7 @@ stages:
 
   - title: Dhruva leaves home
     note: "A boy is turned away from his father's lap."
+    work: Bhāgavata
     teaches: []
     readings:
       - { id: ex654, for: "two wives and two sons" }
@@ -424,6 +434,7 @@ stages:
 
   - title: Nārada
     note: "A seer tells the boy to go home, and the boy will not."
+    work: Bhāgavata
     teaches: []
     readings:
       - { id: ex662, for: "Nārada meets the boy" }
@@ -447,6 +458,7 @@ stages:
 
   - title: The vision
     note: "The boy stands on one foot, and Hari comes."
+    work: Bhāgavata
     teaches: []
     readings:
       - { id: ex672, for: "how to think of the Lord" }
@@ -469,6 +481,7 @@ stages:
 
   - title: The boon
     note: "The boy speaks, and Hari gives him his place."
+    work: Bhāgavata
     teaches: []
     readings:
       - { id: ex681, for: "the gift of speech" }
@@ -492,6 +505,7 @@ stages:
 
   - title: The return
     note: "The boy goes home, is king, and gives up the seat he wanted."
+    work: Bhāgavata
     teaches: []
     readings:
       - { id: ex691, for: "medicine for a dead man" }
@@ -517,6 +531,7 @@ stages:
 
   - title: The father's boons
     note: "Prahlāda's father asks that nothing may kill him."
+    work: Bhāgavata
     teaches: []
     readings:
       - { id: ex703, for: "two brothers" }
@@ -541,6 +556,7 @@ stages:
 
   - title: The conqueror
     note: "He takes the three worlds, and the gods hear a voice."
+    work: Bhāgavata
     teaches: []
     readings:
       - { id: ex714, for: "the boon is given, and hatred stays" }
@@ -562,6 +578,7 @@ stages:
 
   - title: The boy at school
     note: "His father asks what he has learned."
+    work: Bhāgavata
     teaches: []
     readings:
       - { id: ex722, for: "the best of four sons" }
@@ -589,6 +606,7 @@ stages:
 
   - title: The attempts to kill him
     note: "Spears, fire and poison do him no harm."
+    work: Bhāgavata
     teaches: []
     readings:
       - { id: ex736, for: "the teacher is blamed" }
@@ -612,6 +630,7 @@ stages:
 
   - title: What he taught the boys
     note: "Begin now, and love every being."
+    work: Bhāgavata
     teaches: []
     readings:
       - { id: ex746, for: 'begin as a boy' }
@@ -640,6 +659,7 @@ stages:
 
   - title: The pillar
     note: "The lord of all is in a pillar too."
+    work: Bhāgavata
     teaches: []
     readings:
       - { id: ex758, for: 'the boys choose' }
@@ -664,6 +684,7 @@ stages:
 
   - title: The Man-Lion
     note: "Every word of the boon is kept."
+    work: Bhāgavata
     teaches: []
     readings:
       - { id: ex768, for: '"What can he do?"' }
@@ -686,6 +707,7 @@ stages:
 
   - title: What he feared
     note: "Not the Man-Lion, but the wheel of births."
+    work: Bhāgavata
     teaches: []
     readings:
       - { id: ex781, for: '"Child, go near him"' }
@@ -713,6 +735,7 @@ stages:
 
   - title: The boons
     note: "He asks one thing for himself, and one for his father."
+    work: Bhāgavata
     teaches: []
     readings:
       - { id: ex795, for: '"Choose a boon"' }
@@ -733,6 +756,7 @@ stages:
 
   - title: Arjuna chooses
     note: "An army, or Kṛṣṇa without weapons."
+    work: Mahābhārata
     teaches: []
     readings:
       - { id: ex802, for: 'spies among the Pāṇḍavas' }
@@ -763,6 +787,7 @@ stages:
 
   - title: Hanūmat finds Sītā
     note: "The messenger from Rāma, and her answer."
+    work: Rāmāyaṇa
     teaches: []
     readings:
       - { id: ex819, for: 'he carried off Sītā from the forest' }
@@ -788,11 +813,12 @@ stages:
 
   - title: What Rāma is like
     note: "Hanūmat describes him, and tells how he was sent."
+    work: Rāmāyaṇa
     teaches: []
     readings:
       - { id: ex831, for: 'how was there a coming together of monkeys and men?' }
       - { id: ex832, for: 'grief may not enter me' }
-      - { id: ex833, for: 'he began to tell of Rāma as he truly is' }
+      - { id: ex833, for: 'he began to describe Rāma as he truly is' }
       - { id: ex834, for: 'equal to the sun' }
       - { id: ex835, for: 'in patience equal to the earth' }
       - { id: ex836, for: 'the guardian of the world of the living' }
@@ -819,6 +845,7 @@ stages:
 
   - title: The ring
     note: "Hanūmat gives it to her, and she asks after Rāma."
+    work: Rāmāyaṇa
     teaches: []
     readings:
       - { id: ex849, for: 'see this ring' }
@@ -845,6 +872,7 @@ stages:
 
   - title: The jewel
     note: "Sītā gives Hanūmat a jewel, and a message for Rāma."
+    work: Rāmāyaṇa
     teaches: []
     readings:
       - { id: ex862, for: 'climb on my back' }
@@ -870,6 +898,7 @@ stages:
 
   - title: Vibhīṣaṇa speaks
     note: "Rāvaṇa's brother gives him good advice, and is cursed for it."
+    work: Rāmāyaṇa
     teaches: []
     readings:
       - { id: ex874, for: 'they say it is the time for valour' }
@@ -893,6 +922,7 @@ stages:
 
   - title: One who asks for refuge
     note: "Vibhīṣaṇa comes to Rāma, and Rāma receives him."
+    work: Rāmāyaṇa
     teaches: []
     readings:
       - { id: ex884, for: 'still standing in the air' }
@@ -919,6 +949,7 @@ stages:
 
   - title: The challenge
     note: "Duryodhana cannot bear his cousin's wealth, and Śakuni knows a way."
+    work: Mahābhārata
     teaches: []
     readings:
       - { id: ex897, for: 'I do not come to peace' }
@@ -946,6 +977,7 @@ stages:
 
   - title: The stakes
     note: "Yudhiṣṭhira stakes his wealth, his brothers, himself, and Draupadī."
+    work: Mahābhārata
     teaches: []
     readings:
       - { id: ex911, for: 'when they had sat down there' }
@@ -959,7 +991,7 @@ stages:
       - { id: ex919, for: 'with one who does not deserve it and is dear' }
       - { id: ex920, for: 'who in battle takes us like a boat to the far shore' }
       - { id: ex921, for: 'equal to whom in strength there is no man' }
-      - { id: ex922, for: 'tell of wealth, if you have any not lost' }
+      - { id: ex922, for: 'name your wealth, if you have any not lost' }
       - { id: ex923, for: 'I myself would do the work' }
       - { id: ex924, for: 'while wealth was left' }
       - { id: ex925, for: 'win yourself back' }
@@ -978,6 +1010,7 @@ stages:
 
   - title: Draupadī's question
     note: "Did he lose himself first, or her? No one in the hall can answer."
+    work: Mahābhārata
     teaches: []
     readings:
       - { id: ex930, for: 'drunk with pride' }
@@ -1006,6 +1039,7 @@ stages:
 
   - title: The cloth and the boons
     note: "Draupadī is saved, and frees her husbands."
+    work: Mahābhārata
     teaches: []
     readings:
       - { id: ex945, for: 'bring here the garments' }
@@ -1037,6 +1071,7 @@ stages:
 
   - title: Kṛṣṇa asks for peace
     note: "Kṛṣṇa speaks in the hall of the Kurus, and the elders speak with him."
+    work: Mahābhārata
     teaches: []
     readings:
       - { id: ex963, for: 'the hall that seemed to blaze with splendour' }
@@ -1064,6 +1099,7 @@ stages:
 
   - title: Not a needle's point
     note: "Duryodhana will give nothing, and Kṛṣṇa goes back to Yudhiṣṭhira."
+    work: Mahābhārata
     teaches: []
     readings:
       - { id: ex977, for: 'all of you blame me alone' }
@@ -1092,6 +1128,7 @@ stages:
 
   - title: The eve of the war
     note: "Kṛṣṇa has failed, and both sides choose a commander."
+    work: Mahābhārata
     teaches: []
     readings:
       - { id: ex992, for: 'I spoke to him in the hall words that were true and good' }
@@ -1119,6 +1156,7 @@ stages:
 
   - title: The two armies
     note: "The laws of the war, a king's grief, and the answer to it."
+    work: Mahābhārata
     teaches: []
     readings:
       - { id: ex1006, for: 'the Somakas, the Kurus and the sons of Pāṇḍu made an agreement' }
@@ -1147,6 +1185,7 @@ stages:
 
   - title: Arjuna's despair
     note: "He sees his own people in both armies, and will not fight."
+    work: Mahābhārata
     teaches: []
     readings:
       - { id: ex1021, for: 'place my chariot in the middle of the two armies' }
@@ -1176,6 +1215,7 @@ stages:
 
   - title: Kṛṣṇa's answer
     note: "Work, its fruit, and the one to go to for refuge."
+    work: Mahābhārata
     teaches: []
     readings:
       - { id: ex1037, for: 'no one stays even for a moment without doing work' }
@@ -1204,6 +1244,7 @@ stages:
 
   - title: Yudhiṣṭhira asks leave
     note: "Leave asked of the elders, and an offer to Karṇa."
+    work: Mahābhārata
     teaches: []
     readings:
       - { id: ex1052, for: 'the great chariot-warriors let out a great shout' }
@@ -1234,6 +1275,7 @@ stages:
 
   - title: Kṛṣṇa takes up the wheel
     note: "Bhīṣma in battle, and the promise Kṛṣṇa nearly broke."
+    work: Mahābhārata
     teaches: []
     readings:
       - { id: ex1069, for: 'Bhīṣma ran toward Dhanañjaya' }
@@ -1261,6 +1303,7 @@ stages:
 
   - title: The fall of Bhīṣma
     note: "How the old man told them the way to slay him, and lay on a bed of arrows."
+    work: Mahābhārata
     teaches: []
     readings:
       - { id: ex1083, for: 'tell us yourself the means of slaying you' }
@@ -1290,6 +1333,7 @@ stages:
 
   - title: Water for Bhīṣma
     note: "How Arjuna gave the old man water, and Karṇa came to him alone."
+    work: Mahābhārata
     teaches: []
     readings:
       - { id: ex1099, for: 'when the night had passed, all the kings went to the grandfather' }
@@ -1319,6 +1363,7 @@ stages:
 
   - title: Abhimanyu
     note: "How a boy broke the wheel of an army, and could not come out."
+    work: Mahābhārata
     teaches: []
     readings:
       - { id: ex1115, for: 'today I shall bring down some great chariot-warrior' }
@@ -1348,6 +1393,7 @@ stages:
 
   - title: Arjuna’s vow
     note: "How Arjuna came home to a silent camp, and what he swore for the next day."
+    work: Mahābhārata
     teaches: []
     readings:
       - { id: ex1131, for: 'my heart is afraid, Keśava' }
@@ -1375,6 +1421,7 @@ stages:
 
   - title: The death of Jayadratha
     note: "How Arjuna kept his oath before the sun had set."
+    work: Mahābhārata
     teaches: []
     readings:
       - { id: ex1145, for: 'stay behind all' }
@@ -1404,6 +1451,7 @@ stages:
 
   - title: Karṇa’s dart
     note: "How the weapon kept for Arjuna was spent on Bhīma’s son."
+    work: Mahābhārata
     teaches: []
     readings:
       - { id: ex1161, for: 'from the sky fell a dreadful shower of weapons' }
@@ -1427,6 +1475,7 @@ stages:
 
   - title: The death of Droṇa
     note: "How a half-truth made the teacher lay down his weapons."
+    work: Mahābhārata
     teaches: []
     readings:
       - { id: ex1171, for: 'he cannot be conquered in battle even by the gods' }
@@ -1456,6 +1505,7 @@ stages:
 
   - title: The death of Karṇa
     note: "How the wheel sank, and Kṛṣṇa asked where dharma had been."
+    work: Mahābhārata
     teaches: []
     readings:
       - { id: ex1187, for: 'with which hand did you drag Kṛṣṇā''s hair?' }

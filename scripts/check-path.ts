@@ -32,6 +32,7 @@ const bad: string[] = [];
 const met = new Set<string>();
 let count = 0;
 for (const [i, s] of stages.entries()) {
+  if (!s.work && stages[i - 1]?.work) bad.push(`stage ${i + 1}, ${s.title}: no \`work\`; which story does it retell?`);
   for (const k of s.teaches ?? [])
     if (!new RegExp(`['"]?${k}['"]?\\s*:`).test(table)) bad.push(`stage ${i + 1}: "${k}" is not a kind of question`);
   for (const e of s.readings) {

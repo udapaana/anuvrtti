@@ -29,7 +29,7 @@ const OUTPUT = path.join(process.cwd(), 'static/data/readings.json');
 
 /** `tale` is the passage of a whole text that a stage leads to, offered after its last page. */
 type PathTale = { text: string; part: string; from: string; title: string; note: string };
-type PathStage = { title: string; note: string; teaches: string[]; readings: { id: string; for: string }[]; tale?: PathTale };
+type PathStage = { title: string; note: string; work?: string; teaches: string[]; readings: { id: string; for: string }[]; tale?: PathTale };
 function pathStages(): PathStage[] {
   if (!fs.existsSync(PATH_FILE)) return [];
   return (parseYaml(fs.readFileSync(PATH_FILE, 'utf-8')) as any)?.stages ?? [];
@@ -1273,7 +1273,7 @@ function main() {
   // file over 25 MiB (scripts/check-size.ts). A chapter is its id and title; its
   // readings are those of the sequence that name it.
   const headings = chapters.map(({ readings: _, ...c }) => c);
-  fs.writeFileSync(OUTPUT, JSON.stringify({ chapters: headings, path: stages.map(({ title, note, teaches, tale: t }) => ({ title, note, teaches, ...(t && { tale: { text: t.text, part: t.part, from: t.from, title: t.title, note: t.note } }) })), sequence }));
+  fs.writeFileSync(OUTPUT, JSON.stringify({ chapters: headings, path: stages.map(({ title, note, work, teaches, tale: t }) => ({ title, note, ...(work && { work }), teaches, ...(t && { tale: { text: t.text, part: t.part, from: t.from, title: t.title, note: t.note } }) })), sequence }));
   if (agreedLinga) console.log(`  ${agreedLinga} लिङ्ग taken from the noun a विशेषण agrees with`);
   if (agreedVacana) console.log(`  ${agreedVacana} वचन taken from the noun a विशेषण agrees with`);
   if (agreedSubject) console.log(`  ${agreedSubject} प्रथमा कारक taken from the verb the word agrees with (${impliedWins} clause(s) with अस्ति understood)`);

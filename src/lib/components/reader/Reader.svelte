@@ -65,7 +65,7 @@
   let chapters = $state<Chapter[]>([]);
   let sequence = $state<Reading[]>([]);
   /** `tale`: the passage of a whole text a stage leads to (content/path.yaml). */
-  let stages = $state<{ title: string; note: string; teaches: string[]; tale?: { text: string; part: string; from: string; title: string; note: string } }[]>([]);
+  let stages = $state<{ title: string; note: string; work?: string; teaches: string[]; tale?: { text: string; part: string; from: string; title: string; note: string } }[]>([]);
   let usage = $state<any>(null); // usage.json — carries per-word paradigms
   // whole texts (scripts/build-texts.ts): the shelf beside the chapters
   let texts = $state<{ id: string; title: string; title_en: string; sections: number }[]>([]);
@@ -553,6 +553,17 @@
     so it gets a source entry too — just one that opens the text directly.
   */
   const pathChapters = $derived(chapters.filter((c) => c.stage));
+  // the path's list, divided where the stages pass from one work to another
+  const pathGroups = $derived.by(() => {
+    const groups: { work?: string; items: Chapter[] }[] = [];
+    for (const c of pathChapters) {
+      const work = stages[c.stage! - 1]?.work;
+      const last = groups[groups.length - 1];
+      if (last && last.work === work) last.items.push(c);
+      else groups.push({ work, items: [c] });
+    }
+    return groups;
+  });
   // a chapter all of whose readings are on the path has nothing left to open
   const gradedChapters = $derived(chapters.filter((c) => !c.attested && !c.stage && firstIdx[c.id] !== undefined));
   const sourceChapters = $derived(chapters.filter((c) => c.attested));
@@ -2378,24 +2389,26 @@
       </form>
     </div>
   {/if}
-  {#if pathChapters.length}
-    <Spine
-      title="the path"
-      items={pathChapters.map((c) => {
-        const p = chapterRead[c.id];
-        return {
-          id: c.id, label: c.title, script: 'latin' as const,
-          progress: p && p.read ? `${p.read}/${p.total}` : undefined,
-          done: !!p && p.read === p.total
-        };
-      })}
-      activeId={focusedChapter}
-      onpick={(id) => {
-        jumpToChapter(id);
-        spineOpen = false;
-      }}
-    />
-  {/if}
+  {#each pathGroups as g, i (i)}
+    <div class="shelf" class:sources-shelf={i > 0}>
+      <Spine
+        title={i ? g.work : 'the path'}
+        items={g.items.map((c) => {
+          const p = chapterRead[c.id];
+          return {
+            id: c.id, label: c.title, script: 'latin' as const,
+            progress: p && p.read ? `${p.read}/${p.total}` : undefined,
+            done: !!p && p.read === p.total
+          };
+        })}
+        activeId={focusedChapter}
+        onpick={(id) => {
+          jumpToChapter(id);
+          spineOpen = false;
+        }}
+      />
+    </div>
+  {/each}
   <div class="shelf" class:sources-shelf={pathChapters.length > 0}>
   <Spine
     title={pathChapters.length ? 'more, by topic' : narrow ? null : 'chapters'}
@@ -3122,7 +3135,7 @@
           </div>
         {:else if row.head}
           <div data-ch-id={row.chId} class="ch-head">
-            <span class="label">{row.chId.startsWith('path-') ? `the path · ${row.chId.slice(5)}` : 'chapter'}</span>
+            <span class="label">{row.chId.startsWith('path-') ? ['the path', row.chId.slice(5), stages[+row.chId.slice(5) - 1]?.work].filter(Boolean).join(' · ') : 'chapter'}</span>
             <span class="ch-dev"><Sanskrit text={row.dev} source="devanagari" /></span>
             <span class="ch-en"><Sanskrit text={row.en} source="devanagari" /></span>
             <SaveControls kind="chapter" id={row.chId} downloads={[{ label: 'chapter', filename: `${row.chId}.html`,
