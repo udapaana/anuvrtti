@@ -52,10 +52,11 @@ export function exemptFrom(type: WordType, dim: string, terms: Set<string>, rel:
   // started tagging अहम् पुंलिङ्ग to hold it.
   if (dim === 'लिङ्ग' && (lemma === 'अस्मद्' || lemma === 'युष्मद्')) return true;
 
-  // A कृदन्त owes विभक्ति, वचन and लिङ्ग only if its suffix declines. क्त्वा,
+  // A कृदन्त owes विभक्ति, वचन, लिङ्ग and कारक only if its suffix declines. क्त्वा,
   // तुमुन्, ल्यप् and णमुल् are अव्यय by 1.1.40 and take no declension at all —
-  // an indeclinable has no gender any more than it has a case.
-  if (type.id === 'kridanta' && (dim === 'विभक्ति' || dim === 'वचन' || dim === 'लिङ्ग')
+  // an indeclinable has no gender any more than it has a case, and so no कारक.
+  // While कारक was left out here, every story with gerunds lowered its floor.
+  if (type.id === 'kridanta' && (dim === 'विभक्ति' || dim === 'वचन' || dim === 'लिङ्ग' || dim === 'कारक')
       && !krtDeclines(terms)) return true;
 
   // So does an adverbial तद्धित. अत्र, कदा, द्विधा, पञ्चकृत्वः are अव्यय
