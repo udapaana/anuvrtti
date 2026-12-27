@@ -110,6 +110,7 @@ const after = new Map(JSON.parse(run('bun', '-e', `import {resolveText} from './
 let cut = 0, gloss = 0;
 const mends: string[] = [];
 for (const [k, b] of before) { const a = after.get(k)!; if (a.w !== b.w) mends.push(`${k}: ${b.w} → ${a.w}`); if (a.a !== b.a || a.w !== b.w) cut++; else if (a.g !== b.g) gloss++; }
+const missing = run('bun', 'scripts/read-text.ts', 'show', s.id, ...s.parts, '--short').split('\n').filter((l) => l.includes('← a pada missing?'));
 const dir = path.join(TEXTS_DIR, s.id), tsv = path.join(dir, 'rounds.tsv');
 if (!fs.existsSync(tsv)) fs.writeFileSync(tsv, 'date\tbatch\treading\tparts\twords\tcut or analysis\tgloss only\n');
 fs.appendFileSync(tsv, [new Date().toISOString().slice(0, 10), s.batch, s.pass, s.parts.join(' '), s.words, cut, gloss].join('\t') + '\n');
@@ -127,7 +128,6 @@ const pc = (n: number) => `${((100 * n) / s.words).toFixed(1)}%`;
 const line = `${s.name}parvan ${s.parts[0]} to ${s.parts.at(-1)}, reading ${s.pass}: ${cut} words corrected in cut or analysis (${pc(cut)}), ${gloss} in the gloss alone (${pc(gloss)})`;
 console.log(line);
 if (mends.length) console.log(`misprints mended (${mends.length}): ${mends.join('; ')}`);
-const missing = run('bun', 'scripts/read-text.ts', 'show', s.id, ...s.parts, '--short').split('\n').filter((l) => l.includes('← a pada missing?'));
 if (s.pass === 2 && missing.length) console.log(`a pada may be missing still:\n${missing.join('\n')}`);
 if (s.pass === 2 && cut > 0.04 * s.words) console.log('MANY: the first reading was poor; give the next to the stronger model');
 const tr = path.join(W, 'trailer.txt');

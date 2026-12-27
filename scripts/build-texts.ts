@@ -203,8 +203,9 @@ export function resolveText(id: string, only?: Set<string>): Resolved {
     ws.forEach((w, wi) => {
       words++;
       const sw = ss.words[wi];
-      if (!sw || sw.surface !== w.surface) { problems.push(`${s.id}/${w.surface}: the snapshot has ${sw?.surface ?? 'nothing'} here — rerun snapshot-text.ts`); return; }
       const o = sov[keys[wi]];
+      // in a chapter still being read, a misprint just mended stands by the reader's own cut until the snapshot is remade
+      if (!sw || (sw.surface !== w.surface && !(draft.has(s.id) && o?.split))) { problems.push(`${s.id}/${w.surface}: the snapshot has ${sw?.surface ?? 'nothing'} here — rerun snapshot-text.ts`); return; }
       if (o) used.add(`${s.id}/${keys[wi]}`);
       const pool = sw.padas.flatMap((p) => p.alts.map(decodeA));
       const kinds = new Set<FixKind>();
