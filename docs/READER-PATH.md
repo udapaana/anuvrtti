@@ -31,7 +31,7 @@ Two more follow it, each longer, and each already retold in the reader:
 
 ## The path
 
-89 readings we had and 672 written for it, in sixty-three stages. A stage ends when its
+89 readings we had and 690 written for it, in sixty-four stages. A stage ends when its
 passages can be read, not when a date comes.
 
 By stage 10 a reader has seen 109 of the 111 words of the crab's tale. The
@@ -45,7 +45,7 @@ is the question the tale answers.
 
 ### 1. Who does what
 
-One sentence at a time. The ending tells the role.
+One sentence at a time. The ending says what the role is.
 
 | | reading | what it is for |
 |--:|---|---|
@@ -756,7 +756,7 @@ What Rāma looks like, how he keeps the law, and who his messenger is.
 |--:|---|---|
 | 389 | ex831 (new) | how was there a coming together of monkeys and men? |
 | 390 | ex832 (new) | grief may not enter me |
-| 391 | ex833 (new) | he began to tell of Rāma as he truly is |
+| 391 | ex833 (new) | he began to describe Rāma as he truly is |
 | 392 | ex834 (new) | equal to the sun |
 | 393 | ex835 (new) | in patience equal to the earth |
 | 394 | ex836 (new) | the guardian of the world of the living |
@@ -899,7 +899,7 @@ Yudhiṣṭhira loses his wealth, his brothers, himself, and Draupadī.
 | 477 | ex919 (new) | with one who does not deserve it and is dear |
 | 478 | ex920 (new) | who in battle takes us like a boat to the far shore |
 | 479 | ex921 (new) | equal to whom in strength there is no man |
-| 480 | ex922 (new) | tell of wealth, if you have any not lost |
+| 480 | ex922 (new) | name your wealth, if you have any not lost |
 | 481 | ex923 (new) | I myself would do the work |
 | 482 | ex924 (new) | while wealth was left |
 | 483 | ex925 (new) | win yourself back |
@@ -1345,6 +1345,33 @@ The wheel of Karṇa’s chariot sinks into the earth; he asks for the laws of b
 | 761 | ex1203 (new) | Savitṛ, looking at his fallen son, went slowly to his house |
 
 **Then the verses**: Mahābhārata, Karṇa 97.20–98.50, condensed, The death of Karṇa. 467 words, 85% taught.
+
+### 64. The fall of Duryodhana
+
+Śalya falls, and Duryodhana hides in a lake. He comes out to fight Bhīma with the mace, and falls by a blow below the navel.
+
+| | reading | what it is for |
+|--:|---|---|
+| 762 | ex1204 (new) | he who before was mild became terrible then |
+| 763 | ex1205 (new) | get today the fruit of that deed |
+| 764 | ex1206 (new) | of the thousands of kings, Duryodhana alone was seen |
+| 765 | ex1207 (new) | rise, king, fight with us |
+| 766 | ex1208 (new) | this earth is yours |
+| 767 | ex1209 (new) | how do you give up the whole earth today? |
+| 768 | ex1210 (new) | let one at a time come against me |
+| 769 | ex1211 (new) | having slain him, be king |
+| 770 | ex1212 (new) | he is not able to conquer me |
+| 771 | ex1213 (new) | fighting by dharma, Bhīma will not conquer |
+| 772 | ex1214 (new) | his thighs broken, the king fell on the earth |
+| 773 | ex1215 (new) | do not touch his head with your foot |
+| 774 | ex1216 (new) | but you are not to be mourned |
+| 775 | ex1217 (new) | shame on Bhīma |
+| 776 | ex1218 (new) | victory would not be yours |
+| 777 | ex1219 (new) | who has a better end than I? |
+| 778 | ex1220 (new) | when Kṛṣṇa had got down, Arjuna's chariot, of itself, blazed up |
+| 779 | ex1221 (new) | for good fortune's sake we should not dwell in the camp |
+
+**Then the verses**: Mahābhārata, Śalya 31.16–59.47, condensed, The fall of Duryodhana. 424 words, 87% taught.
 
 ## Rules for the path
 
