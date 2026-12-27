@@ -50,6 +50,7 @@
  * Demanding zero would mean annotating around the engine, which is backwards.
  * Demanding NO MORE THAN TODAY means every new disagreement gets looked at.
  */
+import { loadDeriver } from './lib/derive-tin';
 import * as fs from 'fs';
 import * as path from 'path';
 
@@ -118,6 +119,7 @@ const PUR = ['प्रथमपुरुष', 'मध्यमपुरुष',
 const PADA = ['परस्मैपद', 'आत्मनेपद'];
 
 type Row = { reading: string; form: string; dim: string; said: string; engine: string };
+let derive: Awaited<ReturnType<typeof loadDeriver>> | undefined;
 const rows: Row[] = [];
 let checked = 0;
 let vedicSkipped = 0;
@@ -206,7 +208,18 @@ for (const r of R.sequence ?? []) {
         const said = [...terms].find((x) => pool.includes(x));
         if (!said || !t[dim]) continue;
         checked++;
-        if (t[dim] !== said) rows.push({ reading: r.id, form, dim, said, engine: t[dim] });
+        if (t[dim] === said) continue;
+        /*
+          The index keeps one cell for a form, but a root in two classes may
+          give the same form in two tenses: अस्फुटत् is the लङ् of the तुदादि
+          स्फुट् and the लुङ् of the भ्वादि. So vidyut is asked for the tense
+          the author wrote, and only a form it cannot derive there is a fault.
+        */
+        if (dim === 'लकार') {
+          derive ??= await loadDeriver();
+          if (derive(lemma, form, said).length) continue;
+        }
+        rows.push({ reading: r.id, form, dim, said, engine: t[dim] });
       }
     }
   }
