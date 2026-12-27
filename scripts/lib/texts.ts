@@ -27,6 +27,8 @@ export type TextSource = {
   id: string; title: string; title_en: string; work: string; place?: string;
   /** optional: the text's parts, by first and last section id; see partsOf */
   parts?: PartSpec[];
+  /** how data/text-analyses holds it: see poolPart */
+  snapshot?: 'pooled';
   /** optional: what a part is called, where the parts are drawn by id prefix (vallī, sarga) */
   part_label?: string;
   source: Record<string, string>;
@@ -207,6 +209,8 @@ export type WordOverride = {
   /** fixes one pada (1-based) of vidyut's segmentation, keeping the rest */
   fix?: Record<string, PadaSpec>;
   note?: string;
+  /** not an author's: data/carried's */
+  carried?: boolean;
 };
 /** section id → surface word (with "#2" for a repeat in one section) → override */
 export type Overrides = Record<string, Record<string, WordOverride>>;
@@ -232,7 +236,42 @@ export function readOverrides(id: string): Overrides {
       out[sid] = sec;
     }
   }
-  return out;
+  return withCarried(id, out);
+}
+
+/**
+ * data/carried/<id>.json (scripts/carry-readings.ts): readings carried from our
+ * settled texts. `words` holds a printed word's readings, `at` which of them a
+ * place has where it is not the first. A draft: it stands only where no
+ * override decides the word, and each word it gives is marked `carried`.
+ */
+export type CarriedPada = [form: string, lemma: string, a: string | 0, gloss?: string]; // a: 0 for a compound member
+export type CarriedFile = { words: Record<string, CarriedPada[][]>; at: Record<string, Record<string, number>> };
+export const carriedPath = (id: string) => path.join(ROOT, 'data/carried', `${id}.json`);
+function withCarried(id: string, ov: Overrides): Overrides {
+  const f = carriedPath(id);
+  if (!fs.existsSync(f)) return ov;
+  const c = JSON.parse(fs.readFileSync(f, 'utf-8')) as CarriedFile;
+  for (const s of readText(id).sections) for (const k of wordKeys(s)) {
+    if (ov[s.id]?.[k]) continue;
+    const ps = c.words[k.replace(/#\d+$/, '')]?.[c.at[s.id]?.[k] ?? 0];
+    if (ps) (ov[s.id] ??= {})[k] = { carried: true, split: ps.map(([form, lemma, a, gloss]) => ({ form, lemma, ...(a === 0 ? { member: true } : { a }), ...(gloss ? { gloss } : {}) })) };
+  }
+  return ov;
+}
+
+/**
+ * read.yaml: the parts of a text an author has read through, as a list of part
+ * ids. A text without the file is read whole. A part not listed is a draft:
+ * the page says so, and its words are not held to the gate.
+ */
+export function draftParts(id: string): Set<string> {
+  const f = path.join(TEXTS_DIR, id, 'read.yaml');
+  if (!fs.existsSync(f)) return new Set();
+  const read = new Set(((parse(fs.readFileSync(f, 'utf-8')) ?? []) as string[]).map(String));
+  const all = partsOf(readText(id)).map((p) => p.id);
+  for (const r of read) if (!all.includes(r)) throw new Error(`${id}: read.yaml names ${r}, which is no part of it`);
+  return new Set(all.filter((p) => !read.has(p)));
 }
 /** The override key of each surface word in a section: the word, "#n" on a repeat. */
 export function wordKeys(s: Section): string[] {
@@ -355,7 +394,11 @@ export function readSnapshot(id: string, onlyParts?: Set<string>): Snapshot | nu
   const parts = partsOf(readText(id)).filter((p) => !onlyParts || onlyParts.has(p.id));
   const files = parts.map((p) => snapPath(id, p.id));
   if (!files.every((f) => fs.existsSync(f))) return null;
-  const snaps = files.map((f) => JSON.parse(fs.readFileSync(f, 'utf-8')) as Snapshot);
+  const pool = readPool(id);
+  const snaps = files.map((f) => {
+    const x = JSON.parse(fs.readFileSync(f, 'utf-8'));
+    return (x.pooled ? unpool(x, pool!) : x) as Snapshot;
+  });
   if (new Set(snaps.map((x) => JSON.stringify(x.inputs))).size > 1) return null;
   return {
     id, engine: snaps[0].engine, inputs: snaps[0].inputs,
@@ -363,6 +406,66 @@ export function readSnapshot(id: string, onlyParts?: Set<string>): Snapshot | nu
     kosha: Object.assign({}, ...snaps.map((x) => x.kosha)),
     lexicon: Object.assign({}, ...snaps.map((x) => x.lexicon))
   };
+}
+
+/**
+ * A POOLED snapshot, for a text too long to store word by word (a parvan of
+ * the Mahābhārata; `snapshot: pooled` in text.yaml). The alternatives of a pada
+ * depend on its form, and a parvan's 100,000 words are some 20,000 forms: so
+ * pool.json holds each form's list once, and MW's entries once, and a part's
+ * file holds only which list each pada has. A quarter of the size or less.
+ *   pool.json   alts: "saYjayas" → [encodeA lines]   ("saYjayas~2": another list of the same form)
+ *               kosha, lexicon: as in Snapshot
+ *   <part>.json sections: [id, [[surface, line, [[alts key, vidyut's pick], …]], …]]
+ */
+export type Pool = { alts: Record<string, string[]>; kosha: Snapshot['kosha']; lexicon: Record<string, MwEntry> };
+export const poolPath = (id: string) => path.join(snapDir(id), 'pool.json');
+export function readPool(id: string): Pool | null {
+  const f = poolPath(id);
+  return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf-8')) : null;
+}
+type PooledPart = { id: string; engine: string; inputs: Snapshot['inputs']; pooled: true; forms: string[]; lemmas: string[]; sections: [string, [string, number, [string, number][]][]][] };
+function unpool(x: PooledPart, pool: Pool): Snapshot {
+  return {
+    id: x.id, engine: x.engine, inputs: x.inputs,
+    kosha: Object.fromEntries(x.forms.map((k) => [k, pool.kosha[k] ?? []])),
+    lexicon: Object.fromEntries(x.lemmas.map((l) => [l, pool.lexicon[l] ?? null])),
+    sections: x.sections.map(([id, words]) => ({
+      id,
+      words: words.map(([surface, line, padas]) => ({
+        surface, line,
+        padas: padas.map(([k, vidyut]) => { const slp1 = k.replace(/~\d+$/, ''); return { form: '', slp1, alts: pool.alts[k], vidyut }; })
+      }))
+    }))
+  };
+}
+/** One part of a snapshot in the pooled form, its lists and entries put into `pool`. */
+export function poolPart(snap: Snapshot, pool: Pool): string {
+  const J = JSON.stringify;
+  const keyOf = (slp1: string, alts: string[]) => {
+    const want = J(alts);
+    for (let n = 1; ; n++) {
+      const k = n === 1 ? slp1 : `${slp1}~${n}`;
+      if (!pool.alts[k]) pool.alts[k] = alts;
+      if (J(pool.alts[k]) === want) return k;
+    }
+  };
+  // MW's entry for each lemma of the alternatives is found through the pool;
+  // the part names the lemmas it uses, that a missing one may be seen
+  Object.assign(pool.lexicon, snap.lexicon);
+  Object.assign(pool.kosha, snap.kosha);
+  const sections = snap.sections.map((s) => [s.id, s.words.map((w) => [w.surface, w.line, w.padas.map((p) => [keyOf(p.slp1, p.alts), p.vidyut])])]);
+  return [
+    '{', ` "id": ${J(snap.id)}, "pooled": true,`, ` "engine": ${J(snap.engine)},`, ` "inputs": ${J(snap.inputs)},`,
+    ` "forms": ${J(Object.keys(snap.kosha))},`, ` "lemmas": ${J(Object.keys(snap.lexicon))},`, ' "sections": [',
+    sections.map((s) => '  ' + J(s)).join(',\n'), ' ]', '}', ''
+  ].join('\n');
+}
+/** The pool, a form or a lemma to a line. */
+export function serializePool(p: Pool): string {
+  const J = JSON.stringify;
+  const table = (o: Record<string, unknown>) => Object.keys(o).sort().map((k) => `  ${J(k)}: ${J(o[k])}`).join(',\n');
+  return `{\n "alts": {\n${table(p.alts)}\n },\n "kosha": {\n${table(p.kosha)}\n },\n "lexicon": {\n${table(p.lexicon)}\n }\n}\n`;
 }
 
 /**

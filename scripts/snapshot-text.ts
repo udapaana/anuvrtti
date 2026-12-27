@@ -30,7 +30,7 @@ import * as path from 'path';
 import { Engine, analyzeSentence, analyzeWord, gloss, slp, type Token } from './analyze-text';
 import {
   SNAP_DIR, textIds, readText, readOverrides, linesOf, wordsOf, inputsOf, snapPath, snapDir, partsOf,
-  encodeA, parseA, agrees, type Snapshot, type SnapWord, type Analysis
+  encodeA, parseA, agrees, readPool, poolPath, poolPart, serializePool, type Pool, type Snapshot, type SnapWord, type Analysis
 } from './lib/texts';
 
 const args = process.argv.slice(2);
@@ -73,6 +73,8 @@ export function overrideLemmas(id: string): string[] {
 
 /** How many of vidyut's ranked readings a snapshot keeps per pada (see the cut, below). */
 const MAX_ALTS = 12;
+/** …and a pooled one, whose words mostly carry a reading already (data/carried) */
+const MAX_ALTS_POOLED = 6;
 
 /** What each section draws on, so each part's file carries only its own lexicon and kosha. */
 type Uses = Record<string, { lemmas: Set<string>; forms: Set<string> }>;
@@ -80,6 +82,7 @@ type Uses = Record<string, { lemmas: Set<string>; forms: Set<string> }>;
 async function snapshot(engine: Engine, id: string): Promise<Snapshot & { uses: Uses }> {
   const t = readText(id);
   const ov = readOverrides(id);
+  const pooled = t.snapshot === 'pooled';
   const sections: Snapshot['sections'] = [];
   const lemmas = new Set<string>();
   const uses: Uses = {};
@@ -123,7 +126,7 @@ async function snapshot(engine: Engine, id: string): Promise<Snapshot & { uses: 
         // other entries (भू is four) come with the reading they share, since an
         // override may name the गण it means.
         const sig = (a: any) => enc({ ...a, aupadeshika: undefined, गण: undefined });
-        const kept = new Set(tk.alts.map(sig).filter((x, i, xs) => xs.indexOf(x) === i).slice(0, MAX_ALTS));
+        const kept = new Set(tk.alts.map(sig).filter((x, i, xs) => xs.indexOf(x) === i).slice(0, pooled ? MAX_ALTS_POOLED : MAX_ALTS));
         const alts = [...new Set(tk.alts.filter((a) => kept.has(sig(a))).map(enc))];
         if (pick && ranked.includes(pick) && !alts.includes(pick)) alts.push(pick);
         const word = words[base + (read[wi] ?? Math.min(wi, n - 1))];
@@ -147,12 +150,18 @@ async function snapshot(engine: Engine, id: string): Promise<Snapshot & { uses: 
   // the word and only cut the chunk wrong, the author's pada is a pick, and
   // inherits the engine's whole analysis (root, गण — what a paradigm needs)
   const kosha: Snapshot['kosha'] = {};
+  const specs = new Map<string, { a?: string; lemma?: string }[]>();
+  if (pooled) for (const sec of Object.values(ov)) for (const w of Object.values(sec)) for (const p of w.split ?? []) if (p.form && !p.member) specs.set(kfKey(p.form), [...(specs.get(kfKey(p.form)) ?? []), p]);
   const koshaLemmas: Record<string, string[]> = {};
   for (const f of splitForms(id)) {
     const tk = await analyzeWord(engine, f);
-    koshaLemmas[f] = tk.alts.flatMap((a) => [a.lemma_slp1, ...(a.lemma_full ? [slp(a.lemma_full)] : [])]);
+    koshaLemmas[f] = pooled ? [] : tk.alts.flatMap((a) => [a.lemma_slp1, ...(a.lemma_full ? [slp(a.lemma_full)] : [])]);
     koshaLemmas[f].forEach((l) => lemmas.add(l));
-    kosha[f] = [...new Set(tk.alts.map(enc))];
+    // a pooled text keeps, of the kosha's list, what its overrides say of the
+    // form: some have a hundred analyses, and only a match is ever used
+    const said = pooled ? specs.get(f) ?? [] : [];
+    const near = tk.alts.filter((a) => said.some((p) => agrees(a as any, parseA(p.a, p.lemma ?? ''), p.lemma)));
+    kosha[f] = [...new Set((pooled ? (near.length ? near : tk.alts.slice(0, 2)) : tk.alts).map(enc))];
   }
   // a split pada's kosha lemmas belong to the section that splits it
   for (const u of Object.values(uses)) for (const f of u.forms) for (const l of koshaLemmas[f] ?? []) u.lemmas.add(l);
@@ -207,7 +216,10 @@ function serialize(s: Snapshot): string {
 /** One file per part: its sections, and only the kosha and lexicon they use. */
 function partFiles(snap: Snapshot & { uses: Uses }): { file: string; json: string }[] {
   const want = partsWanted(snap.id);
-  return partsOf(readText(snap.id)).filter((p) => !want || want.has(p.id)).map((part) => {
+  // a pooled text: pool.json goes with its parts. Of a few parts, only new
+  // forms are added to it; a whole run makes it afresh
+  const pool: Pool | null = readText(snap.id).snapshot === 'pooled' ? (want && readPool(snap.id)) || { alts: {}, kosha: {}, lexicon: {} } : null;
+  const parts = partsOf(readText(snap.id)).filter((p) => !want || want.has(p.id)).map((part) => {
     const ids = new Set(part.sections.map((x) => x.id));
     const lem = new Set<string>(), forms = new Set<string>();
     for (const sid of ids) { snap.uses[sid]?.lemmas.forEach((l) => lem.add(l)); snap.uses[sid]?.forms.forEach((f) => forms.add(f)); }
@@ -218,8 +230,9 @@ function partFiles(snap: Snapshot & { uses: Uses }): { file: string; json: strin
       kosha: pick(snap.kosha, forms),
       lexicon: pick(snap.lexicon, lem)
     };
-    return { file: snapPath(snap.id, part.id), json: serialize(piece) };
+    return { file: snapPath(snap.id, part.id), json: pool ? poolPart(piece, pool) : serialize(piece) };
   });
+  return pool ? [{ file: poolPath(snap.id), json: serializePool(pool) }, ...parts] : parts;
 }
 
 const engine = new Engine();

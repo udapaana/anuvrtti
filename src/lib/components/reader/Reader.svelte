@@ -3104,6 +3104,9 @@
       onpointercancel={narrow ? swipeLine.onpointercancel : undefined}
     >
       {#if backTo}<a class="backto" href={backTo.href}>← back to {backTo.label}</a>{/if}
+      {#if textMode && tPartMeta?.draft}
+        <p class="draft">The division and the meanings of the words in this chapter were made by program from the texts already read here, and no one has checked them yet. About one word in four is wrong in some respect.</p>
+      {/if}
       {#each rows as row}
         {#if row.head && row.resumed}
           <!-- a chapter already opened: one hairline with the name inline, so a
@@ -3348,7 +3351,7 @@
           {/if}
           <p>
             Segmentation and analysis by <a href="https://github.com/ambuda-org/vidyut" target="_blank" rel="noopener">vidyut</a>,
-            checked and corrected by the editor. Meanings from Monier-Williams, <i>A Sanskrit-English Dictionary</i> (1899),
+            {#if tPartMeta?.draft}not yet checked by the editor{:else}checked and corrected by the editor{/if}. Meanings from Monier-Williams, <i>A Sanskrit-English Dictionary</i> (1899),
             digitised by the <a href="https://www.sanskrit-lexicon.uni-koeln.de/" target="_blank" rel="noopener">Cologne Digital Sanskrit Dictionaries</a>,
             used under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>
             (first senses only, lightly cleaned); this text's glosses are shared under the same licence.
@@ -4902,6 +4905,14 @@
     font-size: 10.5px;
     color: var(--quiet);
     border-bottom: none;
+  }
+  .draft {
+    max-width: 62ch;
+    margin: 0 0 1rem;
+    font-family: var(--font-prose);
+    font-size: 13.5px;
+    line-height: 1.55;
+    color: var(--muted);
   }
   .credit {
     border-top: 1px solid var(--rule);

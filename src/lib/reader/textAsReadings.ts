@@ -66,7 +66,7 @@ export type TextTable = {
   rows: string[][];
 };
 export type TextPart = { sections: TextSection[]; paradigms: Record<string, TextTable> };
-export type PartMeta = { id: string; title?: string; file: string; sections: string[]; words: number };
+export type PartMeta = { id: string; title?: string; file: string; sections: string[]; words: number; /** no author has read it yet */ draft?: boolean };
 /** A story in the text's contents (content/texts/<id>/stories.yaml): where it
     begins, as a part and a section's index in it, and how many sections it runs. */
 export type StoryMeta = { title: string; title_en?: string; first: string; part: string; at: number; sections: number; stories?: StoryMeta[] };

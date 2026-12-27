@@ -26,7 +26,7 @@ import * as path from 'path';
 import { slp, deva, mwUrl } from './analyze-text';
 import { parse as parseYaml } from 'yaml';
 import {
-  ROOT, textIds, readText, readOverrides, correctionProblems, readSnapshot, wordsOf, wordKeys, linesOf, partsOf, partFile,
+  ROOT, textIds, readText, readOverrides, draftParts, correctionProblems, readSnapshot, wordsOf, wordKeys, linesOf, partsOf, partFile,
   parseA, agrees, decodeA, fmtA, type Analysis, type PadaSpec, type MwEntry, type Snapshot
 } from './lib/texts';
 
@@ -42,6 +42,8 @@ export type OutPada = {
   gloss: string | null; glossBy: 'author' | 'mw' | null;
   mw: { key: string; url: string; lex: string; senses: string[] } | null;
   note?: string; source: Source; alts: number;
+  /** carried from another text, and not yet read here */
+  carried?: boolean;
   para?: { key: string; row: number; col: number };
 };
 /** `printed`: the source's own reading, where corrections.yaml put a slip right (`surface` is the corrected word) */
@@ -49,7 +51,7 @@ export type OutWord = { surface: string; padas: OutPada[]; note?: string; printe
 export type FixKind = 'compound' | 'split' | 'pick' | 'supplied' | 'gloss' | 'note';
 
 /** Pausal form of a pada as cheda gives it (नरस् → नरः). */
-const pausal = (s: string) => deva(s.replace(/[sr]$/, 'H'));
+export const pausal = (s: string) => deva(s.replace(/[sr]$/, 'H'));
 
 /** content/texts/particles.yaml: the gloss of a common indeclinable, by lemma. */
 const PARTICLES: Record<string, string> = (() => {
@@ -121,6 +123,9 @@ function mwFor(lex: Snapshot['lexicon'], a: Analysis): MwEntry {
   return null;
 }
 
+/** The gerund in -य is by ल्यप्, not क्त्वा (7.1.37); vidyut names both क्त्वा. */
+const gerund = (a: Analysis, form: string): Analysis => (a.कृत् === 'क्त्वा' && /य$/.test(form) ? { ...a, कृत्: 'ल्यप्' } : a);
+
 /**
  * चानश् (habit, age, ability: 3.2.129) and the ordinary present participle
  * शानच् spell alike (कुर्वाणः), and vidyut lists चानश् first. Where it offers
@@ -166,6 +171,12 @@ export type Resolved = {
 };
 
 /** `only`: resolve just these sections (an author's run of a long text), reading only their parts. */
+/** The sections of the parts no author has read yet (read.yaml). */
+export function draftSections(id: string): Set<string> {
+  const d = draftParts(id);
+  return new Set(d.size ? partsOf(readText(id)).filter((p) => d.has(p.id)).flatMap((p) => p.sections.map((x) => x.id)) : []);
+}
+
 export function resolveText(id: string, only?: Set<string>): Resolved {
   const t = readText(id);
   const parts = only ? new Set(partsOf(t).filter((p) => p.sections.some((x) => only.has(x.id))).map((p) => p.id)) : undefined;
@@ -174,6 +185,7 @@ export function resolveText(id: string, only?: Set<string>): Resolved {
   const ov = readOverrides(id);
   const fixes: Record<FixKind, number> = { compound: 0, split: 0, pick: 0, supplied: 0, gloss: 0, note: 0 };
   const problems: string[] = correctionProblems(id);
+  const draft = draftSections(id);
   let words = 0, padas = 0;
   const sections: Resolved['sections'] = [];
   const used = new Set<string>();
@@ -222,11 +234,11 @@ export function resolveText(id: string, only?: Set<string>): Resolved {
       }
       const outPadas: OutPada[] = resolved.map((r) => {
         padas++;
-        const a = r.a;
+        const a = r.a && gerund(r.a, r.form);
         if (r.spec?.gloss) kinds.add('gloss');
         if (r.spec?.note) kinds.add('note');
         if (!a) {
-          problems.push(`${s.id}/${w.surface}: ${r.form} — vidyut has no analysis; split or fix it in overrides.yaml`);
+          if (!draft.has(s.id)) problems.push(`${s.id}/${w.surface}: ${r.form} — vidyut has no analysis; split or fix it in overrides.yaml`);
           return { form: r.form, lemma: '', a: '', terms: [], gloss: null, glossBy: null, mw: null, source: 'none', alts: 0 };
         }
         const m = mwFor(snap.lexicon, a);
@@ -255,19 +267,19 @@ export function resolveText(id: string, only?: Set<string>): Resolved {
         // MW's first sense of आत्मन् is "the breath", of भगवत् a compound's "like a vulva"
         const common = r.spec?.gloss || particle || verbal || fmtA(a) === 'अव्यय' ? undefined : LEMMAS[a.lemma_full ?? a.lemma];
         const gloss = r.spec?.gloss ?? particle ?? common ?? mwGloss ?? null;
-        if (!gloss) problems.push(`${s.id}/${w.surface}: ${r.form} (${a.lemma}) — no MW entry and no gloss; add gloss: in overrides.yaml`);
+        if (!gloss && !draft.has(s.id)) problems.push(`${s.id}/${w.surface}: ${r.form} (${a.lemma}) — no MW entry and no gloss; add gloss: in overrides.yaml`);
         return {
           form: r.form, lemma: a.lemma_full ?? a.lemma, a: fmtA(a), terms: termsOf(a),
           ...(a.type === 'member' ? { member: true } : {}),
           gloss, glossBy: r.spec?.gloss || particle || common ? 'author' : m ? 'mw' : null,
           mw: m ? { key: m.key, url: m.url ?? mwUrl(m.key), ...verbalSenses(m, verbal) } : null,
           ...(r.spec?.note ? { note: r.spec.note } : {}),
-          source: r.source, alts: r.alts,
+          source: r.source, alts: r.alts, ...(o?.carried ? { carried: true } : {}),
           _a: a
         } as OutPada & { _a: Analysis };
       });
       if (o?.note) kinds.add('note');
-      for (const k of kinds) fixes[k]++;
+      if (!o?.carried) for (const k of kinds) fixes[k]++;
       const pr = s.printed?.[wi];
       out.push({
         surface: w.surface, padas: outPadas, ...(o?.note ? { note: o.note } : {}),
@@ -507,6 +519,7 @@ if (import.meta.main) {
     };
     const originalOf = (sid: string): string | undefined => (modern(tr[sid]) ? original(tr[sid]) : undefined);
     const adapted = Object.entries(tr).some(([k, e]) => k !== 'source' && (e as any)?.modern);
+    const drafts = draftParts(id);
     const meta = { id, title: t.title, title_en: t.title_en, work: t.work, place: t.place, source: t.source, credit: CREDIT,
       ...(tr.source ? { translation: { ...tr.source, ...(adapted ? { adapted: true } : {}) } } : {}),
       ...(ours.source ? { translationOurs: ours.source } : {}), parts: [] as any[] };
@@ -526,7 +539,7 @@ if (import.meta.main) {
       const keys = new Set(secs.flatMap((x) => x.words.flatMap((w) => w.padas.map((p) => (p as any).para?.key).filter(Boolean))));
       const used = Object.fromEntries(Object.entries(tables).filter(([k]) => keys.has(k)));
       fs.writeFileSync(path.join(dir, partFile(part.id)), JSON.stringify({ id, part: part.id, sections: secs, paradigms: used }));
-      meta.parts.push({ id: part.id, ...(part.title ? { title: part.title } : {}), file: partFile(part.id), sections: secs.map((x) => x.id), words: secs.reduce((n, x) => n + x.words.length, 0) });
+      meta.parts.push({ id: part.id, ...(part.title ? { title: part.title } : {}), file: partFile(part.id), sections: secs.map((x) => x.id), words: secs.reduce((n, x) => n + x.words.length, 0), ...(drafts.has(part.id) ? { draft: true } : {}) });
     }
     // the contents below the parts, where the text has one (stories.yaml)
     const told = readStories(id);

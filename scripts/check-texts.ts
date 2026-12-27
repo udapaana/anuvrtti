@@ -20,7 +20,7 @@
  */
 import { slp } from './analyze-text';
 import { textIds, readSnapshot, readOverrides, inputsOf } from './lib/texts';
-import { resolveText, report } from './build-texts';
+import { resolveText, report, draftSections } from './build-texts';
 
 const problems: string[] = [];
 let n = 0, words = 0;
@@ -43,7 +43,8 @@ for (const id of textIds()) {
   const r = resolveText(id);
   words += r.words;
   problems.push(...r.problems.map((p) => `${id}: ${p}`));
-  for (const s of r.sections)
+  const draft = draftSections(id);
+  for (const s of r.sections.filter((x) => !draft.has(x.id)))
     for (const w of s.words) {
       // a token with no Devanagari letter is the edition's punctuation ("!",
       // "?", a bracketed number): it has no padas and needs none

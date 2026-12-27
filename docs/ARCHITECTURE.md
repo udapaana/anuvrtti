@@ -98,6 +98,25 @@ Three files, one of each kind, and one generated payload:
 | `static/data/texts/` | generated | `build-texts.ts` (in `build:data`): snapshot + overrides → the reader's payload, with a paradigm for each inflected word from the committed vidyut-prakriya WASM. `index.json` lists the texts; each text is `<id>/index.json` (metadata and parts) and `<id>/<part>.json` (a part's sections and only the paradigms they light). The reader loads one part at a time; downloads come in three sizes (text, part, section) |
 | *parts* | authored rule | `partsOf` in `scripts/lib/texts.ts`: `parts:` in `text.yaml` if given, else one part per section-id prefix (a vallī, a sarga), else the whole text. `part_label:` names them. The same parts split the snapshot, so no committed file grows with the text |
 
+**A text too long to begin by hand: the Mahābhārata.** `scripts/mahabharata-text.ts`
+makes each parvan of the Kumbhakonam edition a text of its own, with the section
+ids `mahabharata-condensed` uses, so that the condensed text is a filter on it.
+Three things differ from a short text:
+
+- *Its snapshot is pooled* (`snapshot: pooled` in `text.yaml`): `pool.json` holds
+  each form's analyses once, and a part's file only names them. The Sauptikaparvan
+  takes 6 MB so, and would take 17 MB.
+- *Its words come drafted.* `scripts/carry-readings.ts` learns from the texts an
+  author has read how each word is cut and analysed, and reads the new text by
+  that. `data/carried/<id>.json` lies under the overrides; an override always wins.
+  `--eval` scores it: the condensed Mahābhārata, read by the Rāmāyaṇa and the
+  Bhāgavata alone, comes out as its author has it in three words of four, where
+  vidyut alone has three of five. Make it once, before the authors begin.
+- *A part is a draft until an author has read it.* `content/texts/<id>/read.yaml`
+  lists the parts read. The page of any other says that its words are unchecked, and
+  `bun run check` does not hold it to the gate. How an author reads one:
+  `docs/READING-A-TEXT.md`.
+
 **Why the snapshot is committed rather than built in CI.** The two options
 were (a) commit vidyut's output and check it for staleness, as
 `static/data/stats.json` once was, or (b) give CI the native build: a Rust
