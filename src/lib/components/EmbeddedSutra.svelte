@@ -46,7 +46,7 @@
         commentary = comm;
       }
     } catch (e) {
-      error = `Failed to load sutra: ${e}`;
+      error = `The sūtra could not be loaded: ${e}`;
     } finally {
       loading = false;
     }

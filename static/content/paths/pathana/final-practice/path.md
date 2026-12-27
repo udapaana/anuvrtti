@@ -128,7 +128,7 @@ You can now read Sanskrit! You've learned:
 | Verbs | Read present and past tense |
 | Sandhi | Split vowel and visarga combinations |
 | Compounds | Analyze tatpuruṣa, bahuvrīhi, etc. |
-| Participles | Recognize kta, śatṛ, ktvā |
+| Participles | Recognise kta, śatṛ, ktvā |
 | Passages | Read Pañcatantra, Meghadūta, subhāṣitas |
 
 ---

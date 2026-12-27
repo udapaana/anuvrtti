@@ -410,7 +410,7 @@
         <p class="text-sm text-[var(--muted)] {showTelugu ? 'font-telugu' : ''}">
           {showTelugu
             ? 'అన్ని ఉదాహరణలు మీరు ఎంచుకున్న లిపిలో కనిపిస్తాయి. లిపిని, వ్యాఖ్యాన భాషను settings లో మార్చండి.'
-            : 'All Sanskrit renders in your chosen script. Both the script and the explanation language live on the settings page.'}
+            : 'All Sanskrit is shown in the script you choose. The script and the language of the explanations can both be changed on the settings page.'}
         </p>
       </div>
     {/if}

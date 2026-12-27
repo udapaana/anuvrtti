@@ -11,7 +11,7 @@ is the stem. A consonant stem meets the endings with no vowel between, and many
 such stems change shape from case to case. Both facts rest on two
 ideas, which we set out first: the three grades of the stem, and
 what a consonant becomes at the end of a word. With these two in hand, nearly
-every form in the chapter can be worked out rather than memorized.
+every form in the chapter can be worked out rather than memorised.
 
 ## The three grades
 

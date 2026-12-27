@@ -111,7 +111,7 @@ The augment @deva[इट्] is **not** added before an affix joined to a root t
 | @deva[अनिट्] | @deva[वच्]  | @deva[वक्तुम्]   | No              |
 | @deva[अनिट्] | @deva[दृश्] | @deva[द्रष्टुम्] | No              |
 
-Whether a root is @deva[सेट्] or @deva[अनिट्] must be learnt with the root.
+Whether a root is @deva[सेट्] or @deva[अनिट्] must be learned with the root.
 
 ---
 
@@ -192,7 +192,7 @@ To forbid, @deva[अलम्] takes @deva[क्त्वा] (@ref[3.4.18]) or
 
 - @deva[युक्तं त्वां रक्षितुम्] "It is proper to protect you"
 
-**Common infinitives to memorize:**
+**Common infinitives to memorise:**
 
 | Infinitive       | Root        | Meaning  |
 | ---------------- | ----------- | -------- |

@@ -3337,7 +3337,7 @@
           {#if (tMeta as any).translation}
             {@const tr = (tMeta as any).translation}
             {#if tr.adapted}
-              <p>Translation adapted from {tr.translator}, <i>{tr.title}</i> ({tr.publisher}, {tr.year}; public domain), modernized for this site; his own wording is one tap away under each section.</p>
+              <p>Translation adapted from {tr.translator}, <i>{tr.title}</i> ({tr.publisher}, {tr.year}; public domain), modernised for this site; his own wording is one tap away under each section.</p>
             {:else}
               <p>Translation: {tr.translator}, <i>{tr.title}</i> ({tr.publisher}, {tr.year}); public domain.</p>
             {/if}

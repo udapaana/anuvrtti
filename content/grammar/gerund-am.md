@@ -266,7 +266,7 @@ the affix does.
   (@sutra[6.3.67]): प्रियंवद (खच्), मितंपच (खश्). An affix with none of
   these takes गुण: कर्तृ (तृच्), स्तव (अप्), भोजन (ल्युट्).
 - **यु and वु.** These are not sounds that survive: यु is replaced by अन and
-  वु by अक (@sutra[7.1.1]). So ल्युट् gives भोजन, and ण्वुल् gives पाचक.
+  वु by अक (@sutra[7.1.1]). So ल्युट् gives us भोजन, and ण्वुल् gives us पाचक.
 - **The sense.** A कृत् affix names the agent unless a rule says otherwise
   (@sutra[3.4.67]): पाचक "cook", कर्तृ "doer". The commonest affixes for the
   action itself are घञ् (@sutra[3.3.18]), क्तिन् for feminines

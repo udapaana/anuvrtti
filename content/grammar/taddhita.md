@@ -412,7 +412,7 @@ has cows", or "a place in which there are cows".
 
 The commentators add that the possessive may carry a further sense: of
 abundance (यवमान् "rich in barley"), of blame (ककुदावर्तिनी कन्या "a girl with
-an ill-omened curl"), of praise (रूपवान् "handsome"), of constant connexion
+an ill-omened curl"), of praise (रूपवान् "handsome"), of constant connection
 (क्षीरिणः वृक्षाः "milky trees"), of excess (उदरिणी कन्या "a big-bellied
 girl"), or of mere relation. A word in मत् is an adjective, and is declined as
 the chapter on consonant stems shows: गोमान्, गोमन्तौ; feminine गोमती.

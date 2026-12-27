@@ -424,7 +424,7 @@ The case of each noun depends on its kāraka, and on whether the verb already ex
 - [x] @term[sampradāna] — the recipient
 - [ ] @term[apādāna] — the source
 
-**Explanation:** The brahmin (@deva[विप्र]) is the recipient toward whom the cow moves. By @ref[1.4.32], the one whom the agent approaches through the @term[karman] is @term[sampradāna]. This takes @term[caturthī] (dative), giving @deva[विप्राय].
+**Explanation:** The brahmin (@deva[विप्र]) is the recipient towards whom the cow moves. By @ref[1.4.32], the one whom the agent approaches through the @term[karman] is @term[sampradāna]. This takes @term[caturthī] (dative), giving @deva[विप्राय].
 
 ---
 

@@ -114,7 +114,7 @@ With practice, you'll split these naturally.
 
 You've read real Meghadūta! Key skills:
 - Splitting long compounds
-- Recognizing bahuvrīhi ("whose X is Y")
+- Recognising bahuvrīhi ("whose X is Y")
 - Following poetic word order
 - Parsing instrumental cause (@deva[शापेन])
 

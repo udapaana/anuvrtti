@@ -261,7 +261,7 @@ follows the आत्मनेपद of the frequentative (@sutra[1.3.63]): ब�
 **The passive.** The frequentative is a root like any other, and its passive
 is made as the passive of a derived root: the य of the passive is added to the
 base as it stands in the general tenses. देदी + य gives देदीय्यते, beside the
-active देदीयते. But बोबुध्, which has lost its य, gives बोबुध्यते, the same
+active देदीयते. But बोबुध्, which has lost its य, gives us बोबुध्यते, the same
 form as the active; for a root that ends in a consonant the two coincide in
 every special tense.
 

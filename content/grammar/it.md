@@ -112,7 +112,7 @@ only of roots of one syllable: जागृ, जागरिता; दरिद
 ऊर्णुविता. So is **every derived root**, since a root made with a further
 affix (the causal, the desiderative, the frequentative, and the roots made
 from nouns) is a root in its own right (@sutra[3.1.32]) and has more than one
-syllable: भावि, the causal base of भू, gives भावयिता. So is **every root of
+syllable: भावि, the causal base of भू, gives us भावयिता. So is **every root of
 the tenth class**, whose base ends in the affix -इ (णिच्, @sutra[3.1.25]):
 चुरि, चोरयिता.
 

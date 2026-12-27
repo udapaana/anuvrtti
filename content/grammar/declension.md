@@ -148,7 +148,7 @@ for each of seven cases, and पाणिनि lists them in a single सूत
 
 Several of these carry a letter that is not part of the ending but a marker,
 an इत्, which names the ending for the rules that refer to it and is then
-dropped (@sutra[1.3.9]). A nasalized vowel is a marker (@sutra[1.3.2]): the उ
+dropped (@sutra[1.3.9]). A nasalised vowel is a marker (@sutra[1.3.2]): the उ
 of सुँ, the इ of ङसिँ. So is a final consonant (@sutra[1.3.3]): the ट् of औट्,
 the प् of सुप्. So is an initial ज् or ट् (@sutra[1.3.7]), as in जस् and टा,
 and an initial श् or ङ् (@sutra[1.3.8]), as in शस् and ङे. But a final स् or

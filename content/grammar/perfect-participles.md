@@ -244,8 +244,8 @@ The reader may pass over this section on a first reading.
 
 A root in long ॠ, which includes तॄ and जॄ, forms its participle in वस् in an
 order of its own, as Kāle describes it: the ॠ first becomes ईर्, or ऊर् after a
-labial, as in किरति, and the result is reduplicated. So कॄ gives कीर्वस्, then
-चिकीर्वस्; पॄ gives पुपूर्वस्. In the आत्मनेपद the root is reduplicated first,
+labial, as in किरति, and the result is reduplicated. So कॄ gives us कीर्वस्, then
+चिकीर्वस्; पॄ gives us पुपूर्वस्. In the आत्मनेपद the root is reduplicated first,
 and the ॠ becomes इर् or उर् before the vowel of आन: चकिराण, पपुराण.
 
 ```forms

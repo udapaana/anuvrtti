@@ -283,7 +283,7 @@ gloss: master, husband
 सखि has, besides, a strong stem. Its strong endings, other than the vocative
 singular, take वृद्धि of the final vowel (@sutra[7.1.92], @sutra[7.2.115]):
 सखायौ, सखायम्. Its nominative singular is made from a stem सखन्
-(@sutra[7.1.93]), which gives सखा as राजन् gives राजा.
+(@sutra[7.1.93]), which gives us सखा as राजन् gives us राजा.
 
 ```paradigm
 stem: सखि

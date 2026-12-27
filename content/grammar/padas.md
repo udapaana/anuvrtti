@@ -432,6 +432,6 @@ in Kāle's list with an example.
   futures give them.
 
 Kāle closes the chapter with thirty verses from the आख्यातचन्द्रिका, which
-put the whole list into a form that can be memorized.
+put the whole list into a form that can be memorised.
 
 In Kāle: @ref[664], root by root, alphabetically.

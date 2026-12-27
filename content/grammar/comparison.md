@@ -102,7 +102,7 @@ chapter on stems in अ, आ, इ and उ. उत्तर "upper, later" and �
 same suffixes after the preposition उद्, and अतितर, अतितम after अति.
 
 **The feminine.** A feminine adjective is compared on its masculine stem
-(@sutra[6.3.35]): पट्वी "clever (f.)" gives पटुतरा, not पट्वीतरा. Where the
+(@sutra[6.3.35]): पट्वी "clever (f.)" gives us पटुतरा, not पट्वीतरा. Where the
 feminine is itself the stem, its final ई or ऊ is shortened before घ, that is
 before तर and तम: always when it is the feminine suffix ई of a word of more
 than one syllable (@sutra[6.3.43]), ब्राह्मणी → ब्राह्मणितरा; optionally in

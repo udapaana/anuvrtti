@@ -77,7 +77,7 @@
       }
     } catch (e) {
       console.error('Derivation error:', e);
-      error = 'Failed to generate derivation';
+      error = 'The form could not be derived.';
     }
 
     loading = false;

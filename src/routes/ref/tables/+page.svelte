@@ -140,7 +140,7 @@
       </div>
     {/if}
   {:else}
-    <p class="empty">This reference section is coming soon.</p>
+    <p class="empty">This section has not been written yet.</p>
   {/if}
 </Shell>
 

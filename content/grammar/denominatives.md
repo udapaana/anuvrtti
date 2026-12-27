@@ -114,7 +114,7 @@ Three words take क्यच् in a sense of their own (@sutra[3.1.19]): न�
 "homage" gives नमस्यति "pays homage to", वरिवस् "service" gives वरिवस्यति
 "serves", and चित्र "a wonder" gives चित्रीयते "astonishes". The ङ् with which
 the सूत्र marks चित्र is a marker of the आत्मनेपद, and so चित्रीयते, not
-चित्रीयति. तपस् "austerity" gives तपस्यति "practises austerity"; the सूत्र
+चित्रीयति. तपस् "austerity" gives us तपस्यति "practises austerity"; the सूत्र
 that teaches it (@sutra[3.1.15]) gives क्यङ्, and a वार्त्तिक allows it the
 परस्मैपद.
 
@@ -248,8 +248,8 @@ class.
 - A final इ, उ or ऋ takes गुण before the अ (@sutra[7.3.84]): कवि → कवयति
   "plays the poet", वि "bird" → वयति, पितृ → पितरति "acts the father".
 - A final अ and the अ of the class make one अ (@sutra[6.1.97]); in the first
-  person it is lengthened (@sutra[7.3.101]). अ, a name of विष्णु, gives अति
-  "acts like विष्णु", अमि; कृष्ण gives कृष्णति, कृष्णामि. Kāle prints
+  person it is lengthened (@sutra[7.3.101]). अ, a name of विष्णु, gives us अति
+  "acts like विष्णु", अमि; कृष्ण gives us कृष्णति, कृष्णामि. Kāle prints
   कृष्णाति, but by the rule just cited the two अ make a short one.
 - A final आ stays: माला → मालाति "acts like a garland".
 - In a stem in a nasal the vowel before the nasal is lengthened
@@ -282,7 +282,7 @@ is सेट्, and before the इ of an आर्धधातुक affix two 
 - The final अ of the base is dropped (@sutra[6.4.48]): पुत्रीय + इता →
   पुत्रीयिता.
 - After a consonant, the य of क्यच् or क्यङ् may be dropped as well
-  (@sutra[6.4.50]): समिध्य gives समिधिता or समिध्यिता. Kāle gives only the
+  (@sutra[6.4.50]): समिध्य gives us समिधिता or समिध्यिता. Kāle gives only the
   shorter form (@ref[647]). After a vowel the य stays: पुत्रीयिता.
 
 ```verbforms

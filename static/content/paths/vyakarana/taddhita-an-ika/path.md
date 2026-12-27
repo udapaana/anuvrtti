@@ -162,7 +162,7 @@ Several affixes end as @deva[इक]. These words have one of them:
 
 ---
 
-## concept - Recognizing @deva[तद्धित] Derivatives
+## concept - Recognising @deva[तद्धित] Derivatives
 
 When reading Sanskrit, you can identify @deva[अण्] / @deva[ठक्] derivatives by:
 

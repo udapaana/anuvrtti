@@ -65,8 +65,8 @@
   <header class="head">
     <h1>systems</h1>
     <p>
-      The grammar as a handful of shapes. Each cell is a real tag: lit where the
-      reader teaches it, dim where it is only defined. Tap any cell for its note.
+      The grammar set out in a few tables. A cell is bright where the readings teach its term,
+      and dim where the term is only defined. Select a cell to read its note.
     </p>
   </header>
 

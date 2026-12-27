@@ -88,7 +88,7 @@ Parse:
 You're reading real Pañcatantra prose! You can now:
 - Spot nominative subjects (@deva[-ः], @deva[-आः])
 - Spot accusative objects (@deva[-म्], @deva[-आन्])
-- Recognize story opening formulas
+- Recognise story opening formulas
 - Follow basic narrative flow
 
 **Next:** Instrumental case — "by" or "with" something.

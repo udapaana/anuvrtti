@@ -24,15 +24,15 @@
     <p>
       A graded Sanskrit reader indexed to the Aṣṭādhyāyī. Readings are ordered by difficulty,
       classical and Vedic; every word carries its grammatical analysis and the sūtras that derive
-      it. Five doors: <a href="/reader">read</a> is the sequence,
-      <a href="/workbook">workbook</a> is the Bālabodhinī lesson by lesson,
-      <a href="/usage">usage</a> is which forms the corpus actually attests,
-      <a href="/ref">sūtra</a> is Pāṇini in full, and <a href="/grammar">grammar</a> is Kāle.
+      it. The site has five parts: <a href="/reader">read</a> has the readings in order,
+      <a href="/workbook">workbook</a> has the Bālabodhinī lesson by lesson,
+      <a href="/usage">usage</a> lists the forms found in the readings,
+      <a href="/ref">sūtra</a> has the whole of the Aṣṭādhyāyī, and
+      <a href="/grammar">grammar</a> has a grammar rewritten from Kāle's.
     </p>
     <p class="note">
-      The last two used to be one door. They are different books answering different questions —
-      Pāṇini states the rules that generate the language; Kāle describes how the language behaves,
-      in the order a learner comes to it — so they are two.
+      The last two answer different questions. Pāṇini states the rules by which the forms are made.
+      Kāle describes the forms and their use, in an order that suits a learner.
     </p>
   </section>
 
@@ -132,20 +132,19 @@
     <dl>
       <dt>vidyut-prakriya</dt>
       <dd>
-        derives forms from a root, step by step, with the sūtra applied at each step — it is what
-        <a href="/conjugate">conjugate</a> and <a href="/ref/prakriya">derivation</a> run on, and
-        what the paradigm grids in <a href="/usage">usage</a> are checked against
+        derives forms from a root, step by step, with the sūtra applied at each step;
+        <a href="/conjugate">conjugate</a> and <a href="/ref/prakriya">derivation</a> use it, and
+        the paradigms in <a href="/usage">usage</a> are checked against it
       </dd>
 
       <dt>vidyut-cheda, vidyut-kosha</dt>
       <dd>
-        split a whole text into words and list every analysis of each — the first draft of every
-        word in the <a href="/texts">texts</a>, which an
-        editor then checks (MIT licence)
+        split a whole text into words and list every analysis of each; this is the first draft of the
+        <a href="/texts">texts</a>, which an editor then checks (MIT licence)
       </dd>
 
       <dt>shlesha</dt>
-      <dd>transliteration — every script the display toggle offers passes through it</dd>
+      <dd>changes Sanskrit from one script to another, for every script the site offers</dd>
 
       <dt>SvelteKit</dt>
       <dd>the application, deployed on Cloudflare Pages</dd>
@@ -176,8 +175,8 @@
         <a href="https://archive.org/details/thirteenprincipa00hume" target="_blank" rel="noopener noreferrer"
           >scan on archive.org</a
         > and checked against its page images; public domain. His bracketed speakers ("[Death:]")
-        are kept; his footnotes are not shown. Each of these translations is modernized here, in plain
-        present-day English that keeps the translator's sense; his own wording is one tap away under
+        are kept; his footnotes are not shown. Each of these translations is modernised here, in plain
+        present-day English that keeps the translator's sense; his own wording can be opened under
         each verse.
       </dd>
 

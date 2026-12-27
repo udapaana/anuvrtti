@@ -167,7 +167,7 @@ Gerundives are common in books of law and of practical instruction:
 - @deva[भोजनीयम्] = "food" (lit. "to be eaten")
 - @deva[कार्यम्] (from @deva[कृ] + @deva[ण्यत्]) = "task, affair" (lit. "to be done")
 
-**Common gerundives to memorize:**
+**Common gerundives to memorise:**
 
 | Form                                  | Root        | Meaning       |
 | ------------------------------------- | ----------- | ------------- |

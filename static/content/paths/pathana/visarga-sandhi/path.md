@@ -59,7 +59,7 @@ Before unvoiced consonants, visarga often becomes @deva[श्/ष्/स्]:
 
 ## concept - Common Patterns
 
-Memorize these frequent patterns:
+Memorise these frequent patterns:
 
 | Written | Split |
 |---------|-------|

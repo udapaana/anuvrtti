@@ -88,7 +88,7 @@
     // Nothing worked
     interpretations = [];
     normalizedInput = '';
-    customError = 'Invalid pratyahara. Try: ac, hal, aN, ik, ec, yaR, Sal';
+    customError = 'This is not a pratyāhāra. Try ac, hal, aN, ik, ec, yaR or Sal.';
   }
 
   // Check if a sound at given index is within any interpretation's range
@@ -170,20 +170,20 @@
         {/each}
       </div>
       <p class="mt-3 text-sm text-stone-500">
-        The <span class="text-red-600">red markers</span> (<Sanskrit text="इत्" />) are not pronounced but serve as end-points for pratyaharas.
+        The <span class="text-red-600">red markers</span> (<Sanskrit text="इत्" />) are not pronounced but mark the ends of the pratyāhāras.
       </p>
     </div>
 
     <!-- Pratyahara Input -->
     <div>
-      <h2 class="text-lg font-medium mb-4">Expand a Pratyahara</h2>
+      <h2 class="text-lg font-medium mb-4">Expand a pratyāhāra</h2>
 
       <div class="mb-6">
         <input
           type="text"
           bind:value={customInput}
           oninput={handleCustomInput}
-          placeholder="Enter pratyahara (e.g., ac, hal, yaR)"
+          placeholder="a pratyāhāra, such as ac, hal or yaR"
           class="w-full px-3 py-2 text-lg border border-stone-300 rounded focus:outline-none focus:ring-2 focus:ring-indigo-500"
         />
         <p class="mt-2 text-xs text-stone-400">
@@ -194,7 +194,7 @@
         {/if}
       </div>
 
-      <h3 class="text-md font-medium mb-3">Common Pratyaharas</h3>
+      <h3 class="text-md font-medium mb-3">Common pratyāhāras</h3>
       <table class="pratyahara-table">
         <tbody>
           {#each commonPratyaharas as p}

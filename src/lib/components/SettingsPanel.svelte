@@ -138,8 +138,8 @@
   <p class="eyebrow">preferences</p>
   <h1 class="title">settings</h1>
   <p class="lede">
-    Two languages share this page: the Sanskrit you are learning, and the language explaining it.
-    Set how each appears.
+    The site uses two languages: the Sanskrit you are learning, and the language that explains it.
+    Choose how each is shown.
   </p>
 
   <div class="section-head">
@@ -149,7 +149,7 @@
 
   <section class="block">
     <p class="field-label">→ sanskrit appears as</p>
-    <p class="field-help">Every passage, paradigm, and <Sanskrit text="sūtra" source="iast" /> renders in this script.</p>
+    <p class="field-help">Every passage, paradigm and <Sanskrit text="sūtra" source="iast" /> is shown in this script.</p>
 
     <div class="script-row">
       {#each primaryScripts as s}
@@ -188,8 +188,8 @@
   <section class="block">
     <p class="field-label">→ explanations appear in</p>
     <p class="field-help">
-      Glosses, vocabulary, and exercise prompts in Bālabodhini lessons.
-      Grammar-path commentary is always English.
+      This sets the language of the glosses, the vocabulary and the exercises in the Bālabodhinī.
+      The commentary on the sūtra paths is always in English.
     </p>
 
     <div class="gloss-row">
@@ -215,8 +215,8 @@
   <section class="block">
     <p class="field-label">→ explanations are written at three depths</p>
     <p class="field-help">
-      Each <Sanskrit text="sūtra" source="iast" /> carries simple, standard, and advanced
-      explanations. Pick a default here; click the dots on any sūtra page to switch.
+      Each <Sanskrit text="sūtra" source="iast" /> has a simple, a standard and an advanced
+      explanation. Choose which you see first; the dots on a sūtra page change it there.
     </p>
 
     <div class="depth-row">
@@ -242,9 +242,9 @@
   <section class="block">
     <p class="field-label">→ read without a connection</p>
     <p class="field-help">
-      Saves the readings, their grammar notes, and the derivation engine to this
-      device — enough for the reader to work on a flight. Skips the full
-      commentary library, so it stays a small download.
+      This saves the readings, their notes and the derivation engine to this device, so that the
+      reader works without a connection. The full commentaries are left out, to keep the
+      download small.
     </p>
 
     {#if $offlineStatus === 'unsupported'}
@@ -259,11 +259,11 @@
       </p>
       <div class="offline-row">
         <button class="offline-btn" onclick={saveOffline}>refresh</button>
-        <button class="offline-btn quiet" onclick={() => removeOffline()}>remove — free up space</button>
+        <button class="offline-btn quiet" onclick={() => removeOffline()}>remove, to free space</button>
       </div>
     {:else}
       {#if $offlineStatus === 'error'}
-        <p class="offline-note error">Couldn't save everything — try again.</p>
+        <p class="offline-note error">Not everything was saved. Try again.</p>
       {/if}
       <button class="offline-btn" onclick={saveOffline}>save for offline</button>
     {/if}

@@ -278,7 +278,7 @@
                 <td
                   class="{getCellClasses(cell)} {hidden ? 'cell-veiled' : 'cell-revealed'}"
                   onclick={() => hidden && revealCell(ri, ci)}
-                  title={hidden ? 'Click to reveal' : cell.tooltip}
+                  title={hidden ? 'Select to show' : cell.tooltip}
                 >
                   <span class="cell-text" class:veiled={hidden}>
                     {#if cell.sanskrit}<Sanskrit text={cell.text} />{:else}{cell.text}{/if}

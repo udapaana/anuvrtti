@@ -6,7 +6,7 @@ titleSanskrit = "समासः"
 label = "समासः"
 track = "reading"
 category = "samasa"
-description = "Recognize and split common compound types."
+description = "Recognise and split common compound types."
 difficulty = "intermediate"
 estimatedTime = "20 minutes"
 prerequisites = ["practice-5"]
@@ -16,7 +16,7 @@ prerequisites = ["practice-5"]
 
 Sanskrit loves compounds. Instead of @deva[राजस्य पुत्रः] "the king's son," Sanskrit often writes @deva[राजपुत्रः] — one word.
 
-Recognizing compounds is essential for reading fluency.
+Recognising compounds is essential for reading fluency.
 
 ---
 
@@ -34,7 +34,7 @@ The case relationship is hidden inside.
 
 ---
 
-## concept - Recognizing Tatpuruṣa
+## concept - Recognising Tatpuruṣa
 
 The **last member** determines:
 

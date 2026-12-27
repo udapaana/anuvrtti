@@ -31,7 +31,7 @@ that ending serves for the whole.
 
 The two examples differ in a way that matters. रामकृष्णौ is dual, because it
 names two people, each counted. पाणिपादम् is singular, although it names four
-things, because it names them as one collection. The grammar recognizes the
+things, because it names them as one collection. The grammar recognises the
 two senses of च as two kinds of द्वन्द्व.
 
 **Definition.** An *इतरेतरद्वन्द्व* is a द्वन्द्व in which each member is
@@ -159,7 +159,7 @@ and hot".
 **Only in the plural.** A वार्त्तिक restricts the first two lists. Fruits,
 parts of an army, trees, wild animals, birds, small creatures, grains and
 grasses make a समाहार only when each member names more than one: बदराणि च
-आमलकानि च gives बदरामलकम्, but one jujube and one myrobalan are बदरामलके; one
+आमलकानि च gives us बदरामलकम्, but one jujube and one myrobalan are बदरामलके; one
 chariot-fighter and one horseman are रथिकाश्वारोहौ.
 
 Last, two short lists fix the kind outright. गवाश्वम् "cows and horses",
@@ -227,7 +227,7 @@ changes inside compounds treats such changes in general; these belong here.
 **Kinship and priestly titles in -ऋ.** When nouns in -ऋ that name a
 relation, by blood or by learning (as between the priests of one sacrifice),
 are compounded, each member but the last ends in आ (@sutra[6.3.25]): होता च
-पोता च gives होतापोतारौ, माता च पिता च gives मातापितरौ. The same holds before पुत्र: पितापुत्रौ. The ऋ of the last
+पोता च gives us होतापोतारौ, माता च पिता च gives us मातापितरौ. The same holds before पुत्र: पितापुत्रौ. The ऋ of the last
 member stays, and is declined as in कर्तृ. In the view of the northern
 grammarians मातरपितरौ is also allowed (@sutra[6.3.32]).
 

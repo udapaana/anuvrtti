@@ -13,7 +13,7 @@ questions are asked of every stem, and they are the same two as before: which
 suffix it takes, आ, ई, ऊ or none; and what the stem becomes before it. The
 second question is answered once for all by the rule recalled from that
 chapter (@ref[306]): before ई a consonant stem takes the form it has before
-the instrumental singular, so राजन् gives राज्ञी as it gives राज्ञा. Nearly
+the instrumental singular, so राजन् gives us राज्ञी as it gives us राज्ञा. Nearly
 all of what follows is therefore an answer to the first.
 
 The suffix is added to the masculine stem, and the stem so made is declined by

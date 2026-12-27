@@ -134,7 +134,7 @@ The reader should find each of the rules at work in the next three lines.
 
 > क्षमा शत्रौ च मित्रे च यतीनाम् एव भूषणम् । अपराधिषु सत्त्वेषु नृपाणां सैव दूषणम्
 >
-> Patience toward enemy and friend alike is the ornament of ascetics; toward
+> Patience towards enemy and friend alike is the ornament of ascetics; towards
 > creatures that do wrong, in kings, that same patience is a fault. —
 > हितोपदेश 2.180. सा + एव → सैव by rule 3.
 

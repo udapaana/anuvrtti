@@ -22,7 +22,7 @@ added, when the action is prompted by someone (@sutra[3.1.26]). The one who
 prompts it is the *हेतु* (@sutra[1.4.55]); the causal is also called
 *णिजन्त*, "ending in णिच्".
 
-बुध् "wake, know" gives बोधयति "makes wake, makes know"; कृ "do" gives
+बुध् "wake, know" gives us बोधयति "makes wake, makes know"; कृ "do" gives us
 कारयति "makes do, has done"; पा "drink" gives पाययति "makes drink". Any root
 of any class may take the affix, and the root so formed is itself a root
 (@sutra[3.1.32]), to be conjugated like any other.
@@ -82,7 +82,7 @@ The last row is a tenth-class root, and its causal is the form shown. कॄ
 
 A penultimate अ that has taken वृद्धि by @sutra[7.2.116] is shortened again
 in a root that the धातुपाठ marks with the letter म्, a *मित्* root
-(@sutra[6.4.92]). So गम् gives गमयति, not गामयति. Which roots are मित् is a
+(@sutra[6.4.92]). So गम् gives us गमयति, not गामयति. Which roots are मित् is a
 matter of the list, and no sound predicts it. Two groups are common:
 
 - the roots that end in अम्, with जन्, जॄ, रञ्ज् and a few others: गमयति,

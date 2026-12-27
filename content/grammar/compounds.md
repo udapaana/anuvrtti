@@ -123,7 +123,7 @@ stems:
 The rule holds before a vowel as well, and here the compound differs
 from the declension. Before the vowel endings वाच् stays वाच्: वाचा. But as a
 first member it is a पद before a vowel as much as before a consonant: वाच् +
-ईश gives वागीश "lord of speech", not वाचीश. In the same way राजन् + इन्द्र
+ईश gives us वागीश "lord of speech", not वाचीश. In the same way राजन् + इन्द्र
 gives राजेन्द्र.
 
 **The joins are made by sandhi.** The last sound of each member, so changed,
@@ -172,7 +172,7 @@ The tradition distinguishes two विग्रहs. The one just given is the *
 विग्रह, the phrase as it would be spoken. The *अलौकिक* विग्रह is the form
 from which the rules start: each member as a stem with its case ending not yet
 joined, राजन् ङस् पुरुष सु. From it the rules of the last section, dropping the
-inner ending and treating the first member as a पद, give राजपुरुषः.
+inner ending and treating the first member as a पद, give us राजपुरुषः.
 
 **The obligatory compound.** Since compounding is optional, the विग्रह and the
 compound are both correct Sanskrit, and they mean the same. But some compounds

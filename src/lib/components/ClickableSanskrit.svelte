@@ -56,7 +56,7 @@
                {known
                  ? 'text-indigo-700 bg-indigo-50 hover:bg-indigo-100 cursor-pointer border-b border-indigo-200 hover:border-indigo-400'
                  : 'hover:bg-stone-100 cursor-pointer border-b border-transparent hover:border-stone-300'}"
-        title={known ? 'Click to look up' : 'Look up in jargon'}
+        title="Look up this word"
       >
         <Sanskrit text={word} />
       </button>

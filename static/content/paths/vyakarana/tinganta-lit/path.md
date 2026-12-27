@@ -222,4 +222,4 @@ This does not apply to @deva[शस्], @deva[दद्], roots beginning with 
 | @deva[पा]   | @deva[पपौ]      | he drank  | @deva[प] → @deva[प]   |
 | @deva[वद्] | @deva[उवाद] | he spoke | व → उ (@ref[6.1.17]) |
 
-The perfect is common in the epics. The forms above should be learnt first, for the reduplication is easier to recognize than to work out.
+The perfect is common in the epics. The forms above should be learned first, for the reduplication is easier to recognise than to work out.

@@ -67,7 +67,7 @@
         if (result) {
           prakriya = result;
         } else {
-          error = `Could not derive: ${specStr}`;
+          error = `The form could not be derived: ${specStr}`;
         }
       } else {
         // Try as subanta (noun)
@@ -75,7 +75,7 @@
         if (result) {
           prakriya = result;
         } else {
-          error = `Could not derive: ${specStr}`;
+          error = `The form could not be derived: ${specStr}`;
         }
       }
     } catch (e) {

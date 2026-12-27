@@ -100,7 +100,7 @@
       }
     } catch (e) {
       console.error('Derivation error:', e);
-      error = 'Failed to load derivation';
+      error = 'The derivation could not be loaded.';
     }
 
     loading = false;

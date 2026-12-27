@@ -87,8 +87,8 @@ decides the matter it is cited; where Kāle cites none, we say so.
 
 When a span of time or of distance is named together with the completion of
 the work done in it, the span is put in the instrumental (@sutra[2.3.6],
-अपवर्गे तृतीया): अह्ना अनुवाकः अधीतः "the section was learnt in a day", and
-क्रोशेन अनुवाकः अधीतः "the section was learnt in the course of a क्रोश". If
+अपवर्गे तृतीया): अह्ना अनुवाकः अधीतः "the section was learned in a day", and
+क्रोशेन अनुवाकः अधीतः "the section was learned in the course of a क्रोश". If
 the work is not completed, the span is in the accusative (@sutra[2.3.5]):
 मासम् अधीतः, न आयातः "he studied for a month, and did not master it".
 
@@ -121,7 +121,7 @@ The same instrumental stands where the result is only implied: अलं श्�
 ### Words of surpassing, likeness, swearing, pleasure, conveyance and price
 
 Kāle lists six groups of words that take the instrumental, and cites no
-सूत्र for them. They are learnt from usage.
+सूत्र for them. They are learned from usage.
 
 - *Surpassing*: धाम्ना अतिशाययति धाम सहस्रधाम्नः "he surpasses the sun's
   light with his own" (मुद्राराक्षस 3.17).

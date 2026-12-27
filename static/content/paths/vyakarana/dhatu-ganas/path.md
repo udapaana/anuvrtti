@@ -128,7 +128,7 @@ After removing markers (@deva[श्] and @deva[न्] are @deva[इत्]), t
 - @deva[मद्] + @deva[य] + @deva[ति] → @deva[माद्यति] "he is intoxicated" (the vowel is long by @ref[7.3.74])
 - @deva[पुष्] + @deva[य] + @deva[ति] → @deva[पुष्यति] "he flourishes"
 
-Class 4 is the "ya-class" — you can recognize its forms by the @deva[य] before the ending.
+Class 4 is the "ya-class" — you can recognise its forms by the @deva[य] before the ending.
 
 ---
 
@@ -240,7 +240,7 @@ The affix of Class 10 is @deva[णिच्], which also makes **causatives**. W
 
 ---
 
-## concept - How to Recognize the Class
+## concept - How to Recognise the Class
 
 What stands between the root and the ending shows the class:
 
@@ -301,7 +301,7 @@ The ten @deva[विकरण] stand between the root and the ending. To know th
 
 - **Reading**: @deva[जुहोति] is reduplicated and has no @deva[शप्], and so its root is of Class 3
 - **Derivation**: the class decides which rule gives the @deva[विकरण]
-- **Vocabulary**: a root learnt with its class can be conjugated in every form that takes a @deva[विकरण]
+- **Vocabulary**: a root learned with its class can be conjugated in every form that takes a @deva[विकरण]
 
 Next paths to explore:
 

@@ -154,7 +154,7 @@ rows:
 ```
 
 The reader should check the dual column against the rule for the loss of स्.
-वह् gives अवोढाम्, by the same sandhi as the participle ऊढ. वस् gives
+वह् gives us अवोढाम्, by the same sandhi as the participle ऊढ. वस् gives us
 अवात्ताम्: its स् becomes त् before the स् of the affix (@sutra[7.4.49]),
 which is then lost.
 

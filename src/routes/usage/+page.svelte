@@ -683,8 +683,8 @@
     <header class="head">
       <h1><Sanskrit text="प्रयोग" source="devanagari" /></h1>
       <p>
-        The indeclinables the readings use. An <Sanskrit text="अव्यय" source="devanagari" /> has one
-        form for life, so there is no paradigm to show — the inventory is the reference.
+        The indeclinables the readings use. An <Sanskrit text="अव्यय" source="devanagari" /> has
+        only one form, and so there is no paradigm to show. This page lists them.
       </p>
     </header>
     {#each listGroups as g (g.bheda)}
@@ -938,8 +938,8 @@
 
     {#if index?.unlemmatized}
       <p class="foot">
-        {index.unlemmatized} annotated words carry no lemma and cannot be indexed here — mostly the
-        earliest readings. They are an authoring gap, not a rendering one.
+        {index.unlemmatized} words have no dictionary form recorded, and are not listed here.
+        Most are in the earliest readings.
       </p>
     {/if}
   </Shell>

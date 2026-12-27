@@ -248,7 +248,7 @@ stems:
 ```
 
 The reader should check each stem against the present: आघ्नते, दधते,
-रुन्धते, कुर्वते give आघ्नान, दधान, रुन्धान, कुर्वाण. शयान has the गुण of
+रुन्धते, कुर्वते give us आघ्नान, दधान, रुन्धान, कुर्वाण. शयान has the गुण of
 शी that the root takes before every सार्वधातुक affix (@sutra[7.4.21]), as in
 शेते.
 

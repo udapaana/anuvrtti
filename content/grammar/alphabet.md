@@ -78,8 +78,8 @@ Three further sounds are written with signs of their own (@ref[6]).
   a vowel. It most often stands for a म् at the end of a word before a
   consonant (@sutra[8.3.23]): वनम् + गच्छति → वनं गच्छति.
 - The *अनुनासिक*, a dot in a crescent (सँ), marks that the vowel itself is
-  nasalized, said through the mouth and the nose at once (@sutra[1.1.8]).
-  Any vowel may be nasalized, so every vowel has a nasal and a plain form.
+  nasalised, said through the mouth and the nose at once (@sutra[1.1.8]).
+  Any vowel may be nasalised, so every vowel has a nasal and a plain form.
 - The *विसर्ग*, two dots after the letter (कः), is a breath after the vowel;
   in English it is called the visarga, and this book does so.
   It is not an original sound of the language: it stands only for a स् or र्
@@ -383,8 +383,8 @@ needed for classical prose.
   the tongue before क् and ख्, and with the lips before प् and फ्
   (@sutra[8.3.37]). They are written ᳵ and ᳶ, and most printed texts write an
   ordinary विसर्ग instead; @ref[6].
-- **Nasalized semivowels.** A final म् before य्, ल् or व् may become the
-  same semivowel nasalized, written with the अनुनासिक sign: य्ँ, ल्ँ, व्ँ
+- **Nasalised semivowels.** A final म् before य्, ल् or व् may become the
+  same semivowel nasalised, written with the अनुनासिक sign: य्ँ, ल्ँ, व्ँ
   (@sutra[8.4.59]). This belongs to the chapter on consonant sandhi;
   @ref[16].
 
@@ -394,5 +394,5 @@ to @ref[7] on the consonants and their classes; @ref[8] on the places;
 @ref[9] on सवर्ण; @ref[10] and @ref[11] on the consonant, the syllable and
 the names of letters; @ref[12] on the vowel signs and the conjuncts, with the
 full list; @ref[13] on punctuation and the अवग्रह; @ref[14] on prosodic
-length; @ref[15] on गुण and वृद्धि; @ref[16] on nasalized semivowels;
+length; @ref[15] on गुण and वृद्धि; @ref[16] on nasalised semivowels;
 @ref[17] on the numerals.

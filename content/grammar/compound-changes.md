@@ -294,7 +294,7 @@ The स् at the head of a final member becomes ष् in these compounds:
   सामन्", सुषेध, सुषन्धि, and सुष्ठु "well", दुष्ठु "ill".
 
 Once the स् is ष्, the dental after it becomes retroflex by the rule of the
-chapter on consonant sandhi (@sutra[8.4.41]): स्थान gives -ष्ठान, स्तोम
+chapter on consonant sandhi (@sutra[8.4.41]): स्थान gives us -ष्ठान, स्तोम
 gives -ष्टोम. The change needs the compound. The काशिका's contrast is
 ज्योतिः स्तोमं दर्शयति "the light shows the hymn", two words, where the स्
 stays.

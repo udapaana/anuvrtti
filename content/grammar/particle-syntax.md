@@ -321,7 +321,7 @@ on indeclinables, which also gave the three rules that touch them: that one
 of a single vowel, or ending in ओ, is प्रगृह्य; that धिक् takes the
 accusative; and the cases taken by स्वाहा and its like. In the sentence an
 interjection stands outside the construction, and the reader has only to
-recognize it. Kāle illustrates them with one verse of the भट्टिकाव्य, a poem
+recognise it. Kāle illustrates them with one verse of the भट्टिकाव्य, a poem
 written to exemplify the rules of grammar, in which राम, having lost सीता,
 cries out.
 

@@ -139,4 +139,4 @@ Key grammar encountered:
 | Anusvāra sandhi | @deva[पुत्रं] for @deva[पुत्रम्] | Before consonant |
 | Visarga sandhi | @deva[शक्तिश्च] | @deva[ः] + @deva[च] → @deva[श्] |
 
-Reading speed will increase once these patterns are automatic. The goal is not just to parse — it is to recognize and proceed.
+Reading speed will increase once these patterns are automatic. The goal is not just to parse — it is to recognise and proceed.

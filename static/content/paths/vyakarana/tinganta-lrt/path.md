@@ -118,7 +118,7 @@ The augment @deva[इट्] is **not** added before an affix following a monosy
 | @deva[वच्] | @deva[वक्ष्यति] | @deva[हस्] | @deva[हसिष्यति] |
 | @deva[पच्]        | @deva[पक्ष्यति]   | @deva[लिख्]      | @deva[लेखिष्यति] |
 
-Which roots are @deva[अनिट्] must be learnt.
+Which roots are @deva[अनिट्] must be learned.
 
 ---
 

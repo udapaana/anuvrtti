@@ -278,7 +278,7 @@ Try analyzing these yourself:
 
 1. @deva[बालकः गृहे पुस्तकं पठति] — "The boy reads a book at home."
 2. @deva[माता पुत्राय भोजनं ददाति] — "The mother gives food to her son."
-3. @deva[नद्याः जलं ग्रामं प्रति गच्छति] — "Water from the river goes toward the village."
+3. @deva[नद्याः जलं ग्रामं प्रति गच्छति] — "Water from the river goes towards the village."
 
 ---
 

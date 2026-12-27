@@ -34,7 +34,7 @@ The affix @deva[क्त] is pronounced @deva[त], as in @deva[कृतम्
 
 **Key Terms:** upadeSa, anunAsika, ac, it
 
-@deva[उपदेशेऽजनुनासिक इत्] — A nasalized vowel (@deva[अनुनासिक अच्]) in a grammatical teaching (@deva[उपदेश]) is @deva[इत्].
+@deva[उपदेशेऽजनुनासिक इत्] — A nasalised vowel (@deva[अनुनासिक अच्]) in a grammatical teaching (@deva[उपदेश]) is @deva[इत्].
 
 @sutra[1.3.2]
 
@@ -177,7 +177,7 @@ The rules together:
 
 | Rule | What's @deva[इत्] | Where | Exception |
 |------|-------------------|-------|-----------|
-| @ref[1.3.2] | Nasalized vowels | Anywhere in @deva[उपदेश] | — |
+| @ref[1.3.2] | Nasalised vowels | Anywhere in @deva[उपदेश] | — |
 | @ref[1.3.3] | Final consonants | Anywhere in @deva[उपदेश] | @ref[1.3.4] |
 | @ref[1.3.4] | — | @deva[विभक्ति] endings | final dentals, @deva[स्] and @deva[म्] are kept |
 | @ref[1.3.5] | Initial @deva[ञि टु डु] | Roots | — |

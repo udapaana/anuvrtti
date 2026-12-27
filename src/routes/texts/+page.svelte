@@ -80,7 +80,7 @@
 <Shell>
   <header class="head">
     <h1>Texts</h1>
-    <p>Whole works, read in order, every word annotated. Tap a word to see its analysis, its gloss and its paradigm.</p>
+    <p>These are whole works, read in order, with every word explained. Select a word to see its analysis, its gloss and its paradigm.</p>
   </header>
 
   {#if failed}

@@ -31,7 +31,7 @@
         error = 'Sutra not found';
       }
     } catch (e) {
-      error = 'Failed to load';
+      error = 'This could not be loaded.';
       console.error('RefPreview error:', e);
     }
 

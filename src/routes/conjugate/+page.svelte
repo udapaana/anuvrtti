@@ -132,7 +132,7 @@
       );
       await Promise.all(promises);
     } catch (e) {
-      error = 'Derivation failed. Check the root and gana.';
+      error = 'The form could not be derived. Check the root and its गण.';
     }
     computing = false;
   }

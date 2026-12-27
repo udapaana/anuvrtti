@@ -49,7 +49,7 @@ Take @deva[डुपचँष्]:
 - @deva[अँ] carries an accent which says that the root takes both @deva[परस्मैपद] and @deva[आत्मनेपद]
 - @deva[ष्] allows a feminine noun in @deva[आ], by @ref[3.3.104]: @deva[पचा] "cooking"
 
-In a derivation we use @deva[पच्] alone. The markers need not be learnt now.
+In a derivation we use @deva[पच्] alone. The markers need not be learned now.
 
 ---
 

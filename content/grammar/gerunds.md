@@ -36,9 +36,9 @@ with indeclinables explains, and in a compound whose first member is not the
 negative अ, क्त्वा is replaced by ल्यप् (@sutra[7.1.37]). The affix ल्यप् is
 य; its ल् and प् are markers. So:
 
-- गम् gives गत्वा, but with आ, आगम्य;
-- भू gives भूत्वा, but with अनु, अनुभूय;
-- कृ gives कृत्वा, and also अकृत्वा "not having done", because a compound with
+- गम् gives us गत्वा, but with आ, आगम्य;
+- भू gives us भूत्वा, but with अनु, अनुभूय;
+- कृ gives us कृत्वा, and also अकृत्वा "not having done", because a compound with
   the negative अ is excepted.
 
 The य is the test of the compound. Any गति does the same as a preposition:

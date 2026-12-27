@@ -84,7 +84,7 @@ When reading, mentally split compounds:
 
 ## concept - Common Sandhi Patterns
 
-Memorize these frequent combinations:
+Memorise these frequent combinations:
 
 | Pattern                                 | Example       |
 | --------------------------------------- | ------------- |
