@@ -2,8 +2,8 @@
   kind: graded
   joined: true
   segment: 125
-  sentence: "देवदत्तः यज्ञदत्तः च पुनः गच्छतः। मार्गे सर्पः अस्ति। सः अपि न एव गच्छति, सः हि मृतः। तत् च दृष्ट्वा बालौ शीघ्रम् वनम् गतौ। न इह माता वसति। वृक्षात् फलम् पतति। देवदत्तः वदति — एतत् हि तव एव फलम्, यज्ञदत्त।"
-  translation: "Devadatta and Yajñadatta go again. On the road there is a snake. It too does not move at all, for it is dead. And having seen that, the two boys went quickly to the forest. Their mother does not live here. A fruit falls from the tree. Devadatta says, \"This fruit is indeed yours, Yajñadatta.\""
+  sentence: "देवदत्तः यज्ञदत्तः च पुनः गच्छतः। मार्गे सर्पः अस्ति। तम् दृष्ट्वा देवदत्तः तिष्ठति। सः अपि न एव गच्छति, सः हि मृतः। तत् च दृष्ट्वा बालौ शीघ्रम् वनम् गच्छतः। न इह सर्पः अस्ति। वृक्षात् फलम् पतति। देवदत्तः वदति — एतत् हि तव एव फलम्, यज्ञदत्त।"
+  translation: "Devadatta and Yajñadatta go again. On the road there is a snake. Seeing it, Devadatta stops. The snake too does not move at all, for it is dead. And having seen that, the two boys go quickly to the forest. There is no snake here. A fruit falls from the tree. Devadatta says, \"This fruit is indeed yours, Yajñadatta.\""
   teaches: "the walk to the forest, joined"
   words:
   - form: देवदत्तः
@@ -59,6 +59,40 @@
   - form: अस्ति
     lemma: अस्
     gloss: "is"
+    notes:
+    - term: लट्
+      en: "present"
+  - form: तम्
+    lemma: तद्
+    gloss: "it"
+    notes:
+    - term: सर्वनाम
+      en: "pronoun"
+    - term: कर्मन्
+      en: "the object"
+    - term: द्वितीया
+      en: "accusative"
+  - form: दृष्ट्वा
+    lemma: दृश्
+    gloss: "having seen"
+    notes:
+    - term: कृदन्त
+      en: "made from a root"
+    - term: क्त्वा
+      en: "the earlier of two acts by one doer"
+    - term: अव्यय
+      en: "it never changes its form"
+  - form: देवदत्तः
+    lemma: देवदत्त
+    gloss: "Devadatta"
+    notes:
+    - term: कर्तृ
+      en: "the doer"
+    - term: प्रथमा
+      en: "nominative"
+  - form: तिष्ठति
+    lemma: स्था
+    gloss: "stops"
     notes:
     - term: लट्
       en: "present"
@@ -126,7 +160,7 @@
       en: "nominative, agreeing with its noun"
     rel:
     - kind: विशेषण
-      to: 13
+      to: 17
   - form: तत्
     lemma: तद्
     gloss: "that"
@@ -177,23 +211,12 @@
       en: "the goal: where the going ends"
     - term: द्वितीया
       en: "accusative"
-  - form: गतौ
+  - form: गच्छतः
     lemma: गम्
-    gloss: "gone"
+    gloss: "the two go"
     notes:
-    - term: कृदन्त
-      en: "made from a root"
-    - term: क्त
-      en: "past: \"gone\""
-    - term: कर्तरि
-      en: "it describes the doer"
-    - term: प्रथमा
-      en: "nominative, agreeing with its noun"
-    - term: द्विवचन
-      en: "dual"
-    rel:
-    - kind: विशेषण
-      to: 19
+    - term: लट्
+      en: "present, dual"
   - form: न
     lemma: न
     gloss: "not"
@@ -206,17 +229,17 @@
     notes:
     - term: अव्यय
       en: "the place where the speaker is"
-  - form: माता
-    lemma: मातृ
-    gloss: "the mother"
+  - form: सर्पः
+    lemma: सर्प
+    gloss: "a snake"
     notes:
     - term: कर्तृ
       en: "the doer"
     - term: प्रथमा
       en: "nominative"
-  - form: वसति
-    lemma: वस्
-    gloss: "lives"
+  - form: अस्ति
+    lemma: अस्
+    gloss: "there is"
     notes:
     - term: लट्
       en: "present"
@@ -296,7 +319,7 @@
       en: "nominative: with two nominatives and no verb, the one is the other"
     rel:
     - kind: विधेय
-      to: 32
+      to: 36
   - form: यज्ञदत्त
     lemma: यज्ञदत्त
     gloss: "Yajñadatta!"

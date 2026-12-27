@@ -1,8 +1,8 @@
 - id: ex548
   kind: graded
   segment: 170
-  sentence: "बालौ वने भ्रमतः। तत्र यज्ञदत्तः सुप्तः। यावत् सः स्वपिति, तावत् देवदत्तः फलम् आनयति। यावत् यज्ञदत्तः प्रबुद्धः पश्यति, तावत् समीपे फलम् अस्ति। देवदत्तः तत्र न अस्ति। यज्ञदत्तः वदति — कुत्र देवदत्तः? देवदत्तः वृक्षात् वदति — अहम् अत्र एव।"
-  translation: "The two boys wander in the forest. There Yajñadatta fell asleep. While he sleeps, Devadatta brings a fruit. When Yajñadatta wakes and looks, there is a fruit near him. Devadatta is not there. Yajñadatta says, \"Where is Devadatta?\" Devadatta says from the tree, \"I am right here.\""
+  sentence: "बालौ वनम् गतौ। तत्र यज्ञदत्तः सुप्तः। यावत् सः स्वपिति, तावत् देवदत्तः फलम् आनयति। यावत् यज्ञदत्तः प्रबुद्धः पश्यति, तावत् समीपे फलम् अस्ति, देवदत्तः च तत्र न अस्ति। यज्ञदत्तः अवदत् — कुत्र देवदत्तः? देवदत्तः वृक्षात् अवदत् — अहम् अत्र एव।"
+  translation: "The two boys went to the forest. There Yajñadatta fell asleep. While he slept, Devadatta brought a fruit. When Yajñadatta woke and looked, there was a fruit near him, and Devadatta was not there. Yajñadatta said, \"Where is Devadatta?\" Devadatta said from the tree, \"I am right here.\""
   teaches: "while, so long: यावत् … तावत्"
   words:
   - form: बालौ
@@ -15,20 +15,31 @@
       en: "nominative"
     - term: द्विवचन
       en: "dual"
-  - form: वने
+  - form: वनम्
     lemma: वन
-    gloss: "in the forest"
+    gloss: "to the forest"
     notes:
-    - term: अधिकरण
-      en: "the place"
-    - term: सप्तमी
-      en: "locative"
-  - form: भ्रमतः
-    lemma: भ्रम्
-    gloss: "the two wander"
+    - term: कर्मन्
+      en: "the goal: where the going ends"
+    - term: द्वितीया
+      en: "accusative"
+  - form: गतौ
+    lemma: गम्
+    gloss: "went"
     notes:
-    - term: लट्
-      en: "present"
+    - term: कृदन्त
+      en: "made from a root"
+    - term: क्त
+      en: "past: \"gone\""
+    - term: कर्तरि
+      en: "it describes the doer"
+    - term: प्रथमा
+      en: "nominative, agreeing with its noun"
+    - term: द्विवचन
+      en: "dual"
+    rel:
+    - kind: विशेषण
+      to: 0
   - form: तत्र
     lemma: तत्र
     gloss: "there"
@@ -183,6 +194,12 @@
       en: "the doer"
     - term: प्रथमा
       en: "nominative"
+  - form: च
+    lemma: च
+    gloss: "and"
+    notes:
+    - term: अव्यय
+      en: "it follows the word it adds"
   - form: तत्र
     lemma: तत्र
     gloss: "there"
@@ -209,12 +226,12 @@
       en: "the doer"
     - term: प्रथमा
       en: "nominative"
-  - form: वदति
+  - form: अवदत्
     lemma: वद्
-    gloss: "says"
+    gloss: "said"
     notes:
-    - term: लट्
-      en: "present"
+    - term: लङ्
+      en: "past"
   - form: कुत्र
     lemma: कुत्र
     gloss: "where"
@@ -245,12 +262,12 @@
       en: "the place his voice comes from"
     - term: पञ्चमी
       en: "ablative"
-  - form: वदति
+  - form: अवदत्
     lemma: वद्
-    gloss: "says"
+    gloss: "said"
     notes:
-    - term: लट्
-      en: "present"
+    - term: लङ्
+      en: "past"
   - form: अहम्
     lemma: अस्मद्
     gloss: "I"
@@ -273,4 +290,4 @@
     notes:
     - term: अव्यय
       en: "it stresses the word before it"
-  vyakhya_en: "यावत् opens one clause and तावत् answers it in the next, as यः is answered by सः. The first pair means \"while he sleeps, meanwhile\". The second is the storyteller's: when he wakes and looks, there at once is the fruit. एव stresses the word before it: अत्र एव, \"right here\"."
+  vyakhya_en: "यावत् opens one clause and तावत् answers it in the next, as यः is answered by सः. The first pair means \"while he slept, meanwhile\". The second is the storyteller's: when he woke and looked, there at once was the fruit. The story is past, but the verbs of these two sentences are in the present: स्वपिति, आनयति, पश्यति, अस्ति. Storytellers often use the present with यावत् and तावत्; English puts the past. एव stresses the word before it: अत्र एव, \"right here\"."

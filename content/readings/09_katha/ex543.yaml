@@ -1,14 +1,30 @@
 - id: ex543
   kind: graded
   segment: 180
-  sentence: "माता फलम् इच्छति। मातुः वचनम् श्रुत्वा देवदत्तः वनम् गतः। वृक्षे फलम् दृष्ट्वा सः तत्र स्थितः। फलम् गृहीत्वा सः गृहम् आगतः। माता देवदत्तम् दृष्ट्वा वदति — आगतः पुत्रः।"
-  translation: "His mother wants a fruit. Having heard his mother's words, Devadatta went to the forest. Having seen a fruit on a tree, he stopped there. Having taken the fruit, he came home. His mother, seeing Devadatta, says, \"My son has come.\""
+  sentence: "माता अवदत् — अहम् फलम् इच्छामि। मातुः वचनम् श्रुत्वा देवदत्तः वनम् गतः। वृक्षे फलम् दृष्ट्वा सः तत्र स्थितः। फलम् गृहीत्वा सः गृहम् आगतः। माता देवदत्तम् दृष्ट्वा अवदत् — आगतः पुत्रः।"
+  translation: "His mother said, \"I want a fruit.\" Having heard his mother's words, Devadatta went to the forest. Having seen a fruit on a tree, he stopped there. Having taken the fruit, he came home. His mother, seeing Devadatta, said, \"My son has come.\""
   teaches: "one act after another: श्रुत्वा, दृष्ट्वा, गृहीत्वा"
   words:
   - form: माता
     lemma: मातृ
     gloss: "the mother"
     notes:
+    - term: कर्तृ
+      en: "the doer"
+    - term: प्रथमा
+      en: "nominative"
+  - form: अवदत्
+    lemma: वद्
+    gloss: "said"
+    notes:
+    - term: लङ्
+      en: "past"
+  - form: अहम्
+    lemma: अस्मद्
+    gloss: "I"
+    notes:
+    - term: सर्वनाम
+      en: "pronoun"
     - term: कर्तृ
       en: "the doer"
     - term: प्रथमा
@@ -21,12 +37,12 @@
       en: "the object"
     - term: द्वितीया
       en: "accusative"
-  - form: इच्छति
+  - form: इच्छामि
     lemma: इष्
-    gloss: "wants"
+    gloss: "I want"
     notes:
     - term: लट्
-      en: "present"
+      en: "present, first person singular"
   - form: मातुः
     lemma: मातृ
     gloss: "his mother's"
@@ -81,9 +97,11 @@
       en: "it describes the doer"
     - term: प्रथमा
       en: "nominative, agreeing with its noun"
+    - term: एकवचन
+      en: "singular"
     rel:
     - kind: विशेषण
-      to: 6
+      to: 8
   - form: वृक्षे
     lemma: वृक्ष
     gloss: "on a tree"
@@ -138,9 +156,11 @@
       en: "it describes the doer"
     - term: प्रथमा
       en: "nominative, agreeing with its noun"
+    - term: एकवचन
+      en: "singular"
     rel:
     - kind: विशेषण
-      to: 12
+      to: 14
   - form: फलम्
     lemma: फल
     gloss: "a fruit"
@@ -191,9 +211,11 @@
       en: "it describes the doer"
     - term: प्रथमा
       en: "nominative, agreeing with its noun"
+    - term: एकवचन
+      en: "singular"
     rel:
     - kind: विशेषण
-      to: 17
+      to: 19
   - form: माता
     lemma: मातृ
     gloss: "the mother"
@@ -220,12 +242,12 @@
       en: "the earlier of two acts by one doer"
     - term: अव्यय
       en: "it never changes its form"
-  - form: वदति
+  - form: अवदत्
     lemma: वद्
-    gloss: "says"
+    gloss: "said"
     notes:
-    - term: लट्
-      en: "present"
+    - term: लङ्
+      en: "past"
   - form: आगतः
     lemma: गम्
     gloss: "come"
@@ -240,9 +262,11 @@
       en: "it describes the doer"
     - term: प्रथमा
       en: "nominative, agreeing with its noun"
+    - term: एकवचन
+      en: "singular"
     rel:
     - kind: विशेषण
-      to: 25
+      to: 27
   - form: पुत्रः
     lemma: पुत्र
     gloss: "my son"

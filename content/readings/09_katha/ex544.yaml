@@ -1,14 +1,30 @@
 - id: ex544
   kind: graded
   segment: 180
-  sentence: "माता जलम् इच्छति। देवदत्तः पात्रम् आदाय गृहात् निर्गतः। सः शीघ्रम् नदीम् गतः। नद्याः जलम् आदाय सः ग्रामम् आगतः। माता गृहात् निर्गत्य देवदत्तम् अपश्यत्। गृहम् आगत्य देवदत्तः मात्रे पात्रम् यच्छति।"
-  translation: "His mother wants water. Taking a pot, Devadatta went out of the house. He went quickly to the river. Taking water from the river, he came to the village. His mother, coming out of the house, saw Devadatta. Having come home, Devadatta gives the pot to his mother."
+  sentence: "माता अवदत् — अहम् जलम् इच्छामि। देवदत्तः पात्रम् आदाय गृहात् निर्गतः। सः शीघ्रम् नदीम् गतः। नद्याः जलम् आदाय सः ग्रामम् आगतः। माता गृहात् निर्गत्य देवदत्तम् अपश्यत्। गृहम् आगत्य देवदत्तः मात्रे पात्रम् अयच्छत्।"
+  translation: "His mother said, \"I want water.\" Taking a pot, Devadatta went out of the house. He went quickly to the river. Taking water from the river, he came to the village. His mother, coming out of the house, saw Devadatta. Having come home, Devadatta gave the pot to his mother."
   teaches: "the same, with a preverb: आदाय, निर्गत्य, आगत्य"
   words:
   - form: माता
     lemma: मातृ
     gloss: "the mother"
     notes:
+    - term: कर्तृ
+      en: "the doer"
+    - term: प्रथमा
+      en: "nominative"
+  - form: अवदत्
+    lemma: वद्
+    gloss: "said"
+    notes:
+    - term: लङ्
+      en: "past"
+  - form: अहम्
+    lemma: अस्मद्
+    gloss: "I"
+    notes:
+    - term: सर्वनाम
+      en: "pronoun"
     - term: कर्तृ
       en: "the doer"
     - term: प्रथमा
@@ -21,12 +37,12 @@
       en: "the object"
     - term: द्वितीया
       en: "accusative"
-  - form: इच्छति
+  - form: इच्छामि
     lemma: इष्
-    gloss: "wants"
+    gloss: "I want"
     notes:
     - term: लट्
-      en: "present"
+      en: "present, first person singular"
   - form: देवदत्तः
     lemma: देवदत्त
     gloss: "Devadatta"
@@ -79,9 +95,11 @@
       en: "it describes the doer"
     - term: प्रथमा
       en: "nominative, agreeing with its noun"
+    - term: एकवचन
+      en: "singular"
     rel:
     - kind: विशेषण
-      to: 3
+      to: 5
   - form: सः
     lemma: तद्
     gloss: "he"
@@ -118,9 +136,11 @@
       en: "it describes the doer"
     - term: प्रथमा
       en: "nominative, agreeing with its noun"
+    - term: एकवचन
+      en: "singular"
     rel:
     - kind: विशेषण
-      to: 8
+      to: 10
   - form: नद्याः
     lemma: नदी
     gloss: "from the river"
@@ -181,9 +201,11 @@
       en: "it describes the doer"
     - term: प्रथमा
       en: "nominative, agreeing with its noun"
+    - term: एकवचन
+      en: "singular"
     rel:
     - kind: विशेषण
-      to: 15
+      to: 17
   - form: माता
     lemma: मातृ
     gloss: "the mother"
@@ -272,10 +294,10 @@
       en: "accusative"
     - term: नपुंसकलिङ्ग
       en: "neuter"
-  - form: यच्छति
+  - form: अयच्छत्
     lemma: दा
-    gloss: "gives"
+    gloss: "gave"
     notes:
-    - term: लट्
-      en: "present"
+    - term: लङ्
+      en: "past"
   vyakhya_en: "When a word such as आ or निस् is joined to the root, \"having done\" is formed with -य instead of -त्वा. So we have गत्वा, \"having gone\", but आगत्य, \"having come\", and निर्गत्य, \"having gone out\". आदाय, \"having taken\", is made in the same way. Its root दा means \"give\", and with आ it means \"take\"."
