@@ -76,13 +76,15 @@ const poor = (cut: number, words: number) => cut > 0.04 * words;
 
 /** lay a batch out for a reader */
 function lay(id: string, name: string, parts: string[], words: number, pass: 1 | 2 | 3) {
-  const batch = parts[0];
+  const batch = parts[0], lf = path.join(TEXTS_DIR, id, 'laid.txt'), laid = fs.existsSync(lf) ? fs.readFileSync(lf, 'utf-8').trim().split(' ') : [];
   const s: State = { id, name, batch, parts, words, pass, draft: path.join(W, `${batch}-${pass}.draft.txt`), out: path.join(W, `${batch}-${pass}.txt`), brief: path.join(W, `${batch}-${pass}.brief.txt`) };
   fs.writeFileSync(s.draft, run('bun', 'scripts/read-text.ts', 'show', id, ...parts, pass === 1 ? '--first' : '--short'));
   fs.writeFileSync(s.brief, (pass === 1 ? BRIEF1 : BRIEF2)(s) + '\n');
   // the first reader's doubts, for a container that has lost that reader's lines
   if (pass > 1) { const o = s.out.replace(/-\d\.txt$/, `-${pass - 1}.txt`), d = path.join(TEXTS_DIR, id, 'doubts.txt'); if (!fs.existsSync(o)) fs.writeFileSync(o, fs.existsSync(d) ? fs.readFileSync(d, 'utf-8') : ''); }
   fs.writeFileSync(stateFile(batch), JSON.stringify(s));
+  // carry-readings.ts leaves the draft of these parts as the reader sees it
+  fs.writeFileSync(path.join(TEXTS_DIR, id, 'laid.txt'), [...new Set([...laid, ...parts])].join(' ') + '\n');
   console.log(`batch ${batch}: ${id}, parts ${parts[0]} to ${parts.at(-1)}, ${words} words, reading ${pass}\n  prompt: Follow ${s.brief} exactly.`);
 }
 

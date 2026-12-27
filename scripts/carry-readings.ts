@@ -118,6 +118,8 @@ if (evalMode) {
   const old: CarriedFile | null = fs.existsSync(carriedPath(id)) ? JSON.parse(fs.readFileSync(carriedPath(id), 'utf-8')) : null;
   const tsv = path.join(TEXTS_DIR, id, 'rounds.tsv'), un = draftParts(id);
   const begun = new Set(fs.existsSync(tsv) ? fs.readFileSync(tsv, 'utf-8').trim().split('\n').slice(1).flatMap((l) => l.split('\t')[3].split(' ')) : []);
+  const laid = path.join(TEXTS_DIR, id, 'laid.txt');
+  if (fs.existsSync(laid)) for (const p of fs.readFileSync(laid, 'utf-8').trim().split(' ')) begun.add(p);
   const kept = new Set(old ? partsOf(readText(id)).filter((p) => !un.has(p.id) || begun.has(p.id)).flatMap((p) => p.sections.map((s) => s.id)) : []);
   const index = new Map<string, Map<string, number>>();
   const how = { line: 0, word: 0, cut: 0, none: 0 };
