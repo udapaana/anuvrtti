@@ -831,7 +831,7 @@ Good advice to Rāvaṇa, and what it earned.
 | 436 | ex878 (new) | kinsmen are always glad at the misfortunes of kinsmen |
 | 437 | ex879 (new) | but fie on you |
 | 438 | ex880 (new) | he flew up with four Rākṣasas |
-| 439 | ex881 (new) | these harsh, untrue words of yours I do not bear |
+| 439 | ex881 (new) | but these harsh, untrue words of yours I do not bear |
 | 440 | ex882 (new) | the speaker and the hearer are hard to find |
 | 441 | ex883 (new) | be happy without me |
 
@@ -844,15 +844,15 @@ The enemy's brother asks for refuge: the counsel for and against, and Rāma's vo
 | | reading | what it is for |
 |--:|---|---|
 | 442 | ex884 (new) | still standing in the air |
-| 443 | ex885 (new) | I am known as Vibhīṣaṇa |
-| 444 | ex886 (new) | as a perverse man does not take his medicine |
+| 443 | ex885 (new) | I, known as Vibhīṣaṇa |
+| 444 | ex886 (new) | as a perverse man does not accept medicine |
 | 445 | ex887 (new) | I have come to Rāghava for refuge |
-| 446 | ex888 (new) | know him to be sent by Rāvaṇa |
+| 446 | ex888 (new) | know that Vibhīṣaṇa to have been sent by Rāvaṇa |
 | 447 | ex889 (new) | his coming is fitting |
 | 448 | ex890 (new) | seeking the kingdom |
 | 449 | ex891 (new) | I would not by any means forsake him |
-| 450 | ex892 (new) | an enemy who has come for refuge is to be protected |
-| 451 | ex893 (new) | to him who has come to me even once |
+| 450 | ex892 (new) | to be protected by one whose soul is trained |
+| 451 | ex893 (new) | to him who has come for refuge even once |
 | 452 | ex894 (new) | when safety had been given by Rāghava |
 | 453 | ex895 (new) | bring water from the ocean |
 | 454 | ex896 (new) | in the midst of the chief monkeys |
