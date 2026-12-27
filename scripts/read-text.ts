@@ -203,7 +203,9 @@ for (const file of rest) {
     for (const [sid, sec] of Object.entries(out)) {
       const f = [...books].find(([, b]) => b[sid])?.[0] ?? name;
       if (!books.has(f)) books.set(f, {});
-      books.get(f)[sid] = { ...(books.get(f)[sid] ?? {}), ...sec }; touched.add(f);
+      // what was said of a misprint goes when the word is mended
+      const words = new Set(wordKeys(after.get(sid) as Section));
+      books.get(f)[sid] = Object.fromEntries(Object.entries({ ...(books.get(f)[sid] ?? {}), ...sec }).filter(([k]) => words.has(k))); touched.add(f);
     }
     for (const f of touched) fs.writeFileSync(path.join(dir, f), `# ${id}: the author's decisions (scripts/read-text.ts). Format: content/texts/OVERRIDES.md.\n` + stringify(books.get(f), { lineWidth: 0, collectionStyle: 'any', defaultStringType: 'PLAIN' } as any));
     if (Object.keys(corr).length) fs.writeFileSync(path.join(TEXTS_DIR, id, 'corrections.yaml'), stringify(corr, { lineWidth: 0 }));
