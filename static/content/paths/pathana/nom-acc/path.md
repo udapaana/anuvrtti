@@ -6,7 +6,7 @@ titleSanskrit = "प्रथमाद्वितीये"
 label = "प्रथमा"
 track = "reading"
 category = "subanta"
-description = "Master the two most common cases — subject and object."
+description = "Learn the two most common cases — subject and object."
 difficulty = "beginner"
 estimatedTime = "20 minutes"
 prerequisites = ["more-verbs"]
@@ -16,7 +16,7 @@ prerequisites = ["more-verbs"]
 
 Most sentences need just two cases:
 - **Nominative** (@deva[प्रथमा]) — the subject, who acts
-- **Accusative** (@deva[द्वितीया]) — the object, what's acted upon
+- **Accusative** (@deva[द्वितीया]) — the object, what is acted upon
 
 @deva[नरः फलं खादति]
 - @deva[नरः] = nominative (the man — subject)
@@ -37,14 +37,14 @@ Most sentences need just two cases:
 
 ## concept - Neuter a-stems (फल type)
 
-Neuters use @deva[-म्] for BOTH nominative and accusative:
+Neuters use @deva[-म्] for both the nominative and the accusative:
 
 | Case | Singular | Dual | Plural |
 |------|----------|------|--------|
 | Nom. | @deva[फलम्] | @deva[फले] | @deva[फलानि] |
 | Acc. | @deva[फलम्] | @deva[फले] | @deva[फलानि] |
 
-Neuter nominative = accusative (always!)
+In the neuter the nominative and the accusative are always alike.
 
 ---
 
@@ -96,11 +96,11 @@ Parse these sentences:
 
 Two cases handle most sentences:
 - **Nominative** = subject (who does it)
-- **Accusative** = object (what's done to)
+- **Accusative** = object (what the act is done to)
 
 Key markers:
 - Nom. sg. masc.: @deva[-ः]
 - Acc. sg.: @deva[-म्]
 - Neuter: nom. = acc.
 
-**Next:** Reading practice with what you've learned!
+**Next:** Reading practice with these two cases.

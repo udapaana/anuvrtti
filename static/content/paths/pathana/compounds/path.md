@@ -14,7 +14,7 @@ prerequisites = ["practice-5"]
 
 ## concept - Why Compounds?
 
-Sanskrit loves compounds. Instead of @deva[राजस्य पुत्रः] "the king's son," Sanskrit often writes @deva[राजपुत्रः] — one word.
+Sanskrit has many compounds. Instead of @deva[राज्ञः पुत्रः], "the king's son", it often has @deva[राजपुत्रः] — one word.
 
 Recognising compounds is essential for reading fluency.
 
@@ -26,11 +26,11 @@ The most common type (@ref[2.1.22]). The first word modifies the second:
 
 | Compound          | Split                 | Meaning              |
 | ----------------- | --------------------- | -------------------- |
-| @deva[राजपुत्रः]  | @deva[राजस्य पुत्रः]  | "king's son"         |
-| @deva[ग्रामगमनम्] | @deva[ग्रामं गमनम्]   | "going to village"   |
+| @deva[राजपुत्रः]  | @deva[राज्ञः पुत्रः]  | "king's son"         |
+| @deva[ग्रामगमनम्] | @deva[ग्रामं गमनम्]   | "going to the village" |
 | @deva[विद्याधनम्] | @deva[विद्यायाः धनम्] | "wealth of learning" |
 
-The case relationship is hidden inside.
+The case relationship is not expressed.
 
 ---
 
@@ -54,7 +54,7 @@ When an adjective combines with a noun:
 | --------------- | ----------------- | ------------- |
 | @deva[महाराजः]  | @deva[महान् राजा] | "great king"  |
 | @deva[नीलकमलम्] | @deva[नीलं कमलम्] | "blue lotus"  |
-| @deva[सज्जनः]   | @deva[सत् जनः]    | "good person" |
+| @deva[सज्जनः]   | @deva[सन् जनः]    | "good person" |
 
 Both parts refer to the same thing.
 
@@ -66,17 +66,17 @@ Two or more items joined with "and" (@ref[2.2.29]):
 
 | Compound           | Split                    | Meaning             |
 | ------------------ | ------------------------ | ------------------- |
-| @deva[रामलक्ष्मणौ] | @deva[रामः च लक्ष्मणः च] | "Rama and Lakṣmaṇa" |
+| @deva[रामलक्ष्मणौ] | @deva[रामः च लक्ष्मणः च] | "Rāma and Lakṣmaṇa" |
 | @deva[सुखदुःखे]    | @deva[सुखं च दुःखं च]    | "pleasure and pain" |
 | @deva[पाणिपादम्]   | @deva[पाणी च पादौ च]     | "hands and feet"    |
 
-The compound takes dual/plural based on count.
+The compound is dual for two things and plural for more. When they are taken as one group, it is neuter singular, as @deva[पाणिपादम्] is (@ref[2.4.2]).
 
 ---
 
 ## concept - Bahuvrīhi: Possessive Compounds
 
-Describes something by what it HAS (@ref[2.2.24]). The compound is an adjective:
+A bahuvrīhi describes something by what it has (@ref[2.2.24]). The compound is an adjective:
 
 | Compound         | Meaning                   | Describes   |
 | ---------------- | ------------------------- | ----------- |
@@ -84,7 +84,7 @@ Describes something by what it HAS (@ref[2.2.24]). The compound is an adjective:
 | @deva[चक्रपाणिः] | "having a discus in hand" | Viṣṇu       |
 | @deva[पीताम्बरः] | "having yellow garments"  | Viṣṇu/Kṛṣṇa |
 
-The compound doesn't mean "great arm" but "one with great arms."
+The compound does not mean "great arm" but "one with great arms".
 
 ---
 
@@ -108,4 +108,4 @@ Four common compound types:
 3. **Dvandva**: X and Y (@deva[सुखदुःखे])
 4. **Bahuvrīhi**: "having X" (@deva[महाबाहुः])
 
-**Next:** Reading Meghadūta with complex compounds!
+**Next:** Reading Meghadūta with complex compounds.

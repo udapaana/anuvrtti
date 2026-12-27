@@ -6,7 +6,7 @@ titleSanskrit = "अभ्यासः"
 label = "अभ्यासः १"
 track = "reading"
 category = "foundation"
-description = "Apply what you've learned to read simple prose."
+description = "Apply what you have learned to read simple prose."
 difficulty = "beginner"
 estimatedTime = "15 minutes"
 prerequisites = ["simple-sentences"]
@@ -54,7 +54,7 @@ Notice the formula for starting stories in Sanskrit:
 1. @deva[अस्ति] + location + @deva[नाम] + noun — "There is in [place] a [thing] named..."
 2. @deva[तत्र] + name + @deva[नाम] + role + @deva[बभूव] — "There lived [name], a [role]"
 
-You'll see this pattern in many Sanskrit tales.
+You will see this pattern in many Sanskrit tales.
 
 ---
 
@@ -76,10 +76,10 @@ Parse:
 
 ## concept - Lesson Summary
 
-You've now read real Sanskrit! Key patterns:
+Key patterns:
 
 - Story openings with @deva[अस्ति...नाम]
 - Subject (@deva[-ः/-आ]) + Object (@deva[-म्]) + Verb (@deva[-ति])
 - Location in locative case (@deva[-ए])
 
-**Next:** We'll learn more verb forms to expand what you can read.
+**Next:** More verb forms.

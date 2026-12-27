@@ -17,7 +17,7 @@ prerequisites = ["gen-abl"]
 The locative (@deva[सप्तमी]) shows **where** or **when**:
 
 @deva[गृहे वसति] — "lives **in** the house"
-@deva[प्रातः काले] — "**at** morning time"
+@deva[प्रातः काले] — "**in** the morning"
 
 ---
 
@@ -36,7 +36,7 @@ The locative (@deva[सप्तमी]) shows **where** or **when**:
 ## concept - Locative Uses
 
 **1. Place:**
-- @deva[वने गच्छति] — "goes in the forest"
+- @deva[वने गच्छति] — "walks in the forest"
 - @deva[नगरे वसति] — "lives in the city"
 
 **2. Time:**
@@ -66,7 +66,7 @@ The locative (@deva[सप्तमी]) shows **where** or **when**:
 ## concept - Practice
 
 1. @deva[बालकः वृक्षे तिष्ठति]
-   - "The boy stands **on** the tree"
+   - "The boy stands **in** the tree"
 
 2. @deva[ग्रामेषु जनाः वसन्ति]
    - "People live **in** the villages"
@@ -78,7 +78,7 @@ The locative (@deva[सप्तमी]) shows **where** or **when**:
 
 ## concept - Lesson Summary
 
-You now know all seven cases!
+These are the seven cases:
 
 The locative (@deva[सप्तमी]):
 - Location: @deva[गृहे] "in the house"

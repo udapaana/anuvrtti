@@ -47,7 +47,7 @@ When @deva[अ/आ] meets @deva[इ/ई], @deva[उ/ऊ], or @deva[ऋ], they fo
 
 ## concept - Dissimilar Vowels: Vṛddhi
 
-When @deva[आ] meets @deva[ए/ऐ] or @deva[ओ/औ] (@ref[6.1.88]):
+When @deva[अ/आ] comes before @deva[ए/ऐ] or @deva[ओ/औ], the two become one vṛddhi vowel (@ref[6.1.88]):
 
 | Meeting | Result | Example                         |
 | ------- | ------ | ------------------------------- |
@@ -58,7 +58,7 @@ When @deva[आ] meets @deva[ए/ऐ] or @deva[ओ/औ] (@ref[6.1.88]):
 
 ## concept - i/u Become Semivowels
 
-When @deva[इ/ई] or @deva[उ/ऊ] come before a different vowel (@ref[6.1.77]):
+When @deva[इ/ई] or @deva[उ/ऊ] come before a different vowel, they become semivowels (@ref[6.1.77]):
 
 | Meeting | Result | Example                            |
 | ------- | ------ | ---------------------------------- |
@@ -71,7 +71,7 @@ When @deva[इ/ई] or @deva[उ/ऊ] come before a different vowel (@ref[6.1.77
 
 ## concept - Reading Through Sandhi
 
-When reading, mentally split compounds:
+When you read, split the joined words:
 
 | Written            | Split              | Meaning            |
 | ------------------ | ------------------ | ------------------ |
@@ -104,4 +104,4 @@ Vowel sandhi rules:
 3. **ā + e/o** → vṛddhi: ai, au
 4. **i/u + vowel** → y/v + vowel
 
-**Next:** Reading practice with sandhi!
+**Next:** Reading practice with sandhi.

@@ -14,16 +14,16 @@ prerequisites = ["participles"]
 
 ## concept - The Visarga (ः)
 
-The visarga @deva[ः] is a breath sound at word end. It changes based on what follows.
+The visarga @deva[ः] is a breath sound at the end of a word. It changes based on what follows.
 
-@deva[नरः गच्छति] — visarga stays
+@deva[नरः करोति] — visarga stays
 @deva[नरो वदति] — visarga → @deva[ओ]
 
 ---
 
 ## concept - Visarga Before Vowels
 
-Before @deva[अ], visarga often disappears and @deva[अ] lengthens:
+When @deva[अः] comes before @deva[अ], it becomes @deva[ओ], and the second @deva[अ] is dropped (@ref[6.1.113], @ref[6.1.109]):
 
 | Before | Change | Example |
 |--------|--------|---------|
@@ -35,7 +35,7 @@ The @deva[ऽ] (avagraha) shows a dropped @deva[अ].
 
 ## concept - Visarga Before Voiced Sounds
 
-Before voiced consonants and vowels (except @deva[अ]):
+Before a voiced consonant @deva[अः] becomes @deva[ओ] (@ref[6.1.114]). After @deva[इ], @deva[उ] and the vowels like them, the visarga becomes @deva[र्] before any voiced sound. @deva[पुनः] has @deva[र्] because its visarga stands for an original @deva[र्]:
 
 | Before | Change | Example |
 |--------|--------|---------|
@@ -73,7 +73,7 @@ Memorise these frequent patterns:
 
 ## concept - Reading Strategy
 
-When you see @deva[ो], @deva[र्], @deva[श्], @deva[ष्], or @deva[स्] connecting words, consider if it was originally @deva[ः]:
+When you see @deva[ो], @deva[र्], @deva[श्], @deva[ष्], or @deva[स्] where two words join, ask whether it was originally @deva[ः]:
 
 @deva[देवो वदति] ← @deva[देवः वदति]
 @deva[पुनरागच्छति] ← @deva[पुनः आगच्छति]
@@ -86,10 +86,10 @@ When you see @deva[ो], @deva[र्], @deva[श्], @deva[ष्], or @deva[�
 Split these:
 
 1. @deva[रामश्च लक्ष्मणश्च]
-   - @deva[रामः च लक्ष्मणः च] — "Rama and Lakṣmaṇa"
+   - @deva[रामः च लक्ष्मणः च] — "Rāma and Lakṣmaṇa"
 
 2. @deva[तपोवने]
-   - @deva[तपः वने] — "in the ascetic's forest"
+   - @deva[तपः वने] — "in the grove of austerities"
 
 3. @deva[मनोरथः]
    - @deva[मनः रथः] — "wish" (lit. "mind's chariot")
@@ -107,4 +107,4 @@ Visarga sandhi rules:
 3. Before @deva[च/त]: @deva[ः] → @deva[श्/स्]
 4. Before @deva[क/प]: @deva[ः] stays
 
-**Next:** Final reading practice — putting it all together!
+**Next:** The final reading practice.

@@ -42,8 +42,8 @@ The instrumental (@deva[तृतीया]) expresses:
 - @deva[वाचा वदति] — "speaks with words"
 
 **2. Cause:**
-- @deva[दुःखेन रोदिति] — "cries from sorrow"
-- @deva[भयेन पलायते] — "flees from fear"
+- @deva[दुःखेन रोदिति] — "weeps with sorrow"
+- @deva[भयेन पलायते] — "flees out of fear"
 
 **3. Accompaniment (with सह or alone):**
 - @deva[पुत्रेण सह गच्छति] — "goes with (his) son"
@@ -71,9 +71,9 @@ When you see these endings, think "by/with":
    - "The man goes **by horse**"
 
 2. @deva[बालकः पुस्तकेन पठति]
-   - "The boy reads **with a book**"
+   - "The boy reads **from a book**"
 
-3. @deva[राजा सैन्येन युध्यति]
+3. @deva[राजा सैन्येन युध्यते]
    - "The king fights **with an army**"
 
 4. @deva[कविः कलया रमते]
@@ -84,8 +84,8 @@ When you see these endings, think "by/with":
 ## concept - Lesson Summary
 
 The instrumental case (@deva[तृतीया]) shows:
-- The tool/means: @deva[हस्तेन] "with hand"
-- The cause: @deva[भयेन] "from fear"
+- The tool/means: @deva[हस्तेन] "with the hand"
+- The cause: @deva[भयेन] "out of fear"
 - Accompaniment: @deva[मित्रैः] "with friends"
 
 Endings: @deva[-एन] (sg.), @deva[-ऐः] (pl.)

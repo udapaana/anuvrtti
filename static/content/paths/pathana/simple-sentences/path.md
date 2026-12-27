@@ -33,7 +33,7 @@ For "he/she/it" actions, verbs end in @deva[-ति]:
 | @deva[पठ्] | read | @deva[पठति] |
 | @deva[वद्] | speak | @deva[वदति] |
 | @deva[खाद्] | eat | @deva[खादति] |
-| @deva[पश्] | see | @deva[पश्यति] |
+| @deva[दृश्] | see | @deva[पश्यति] |
 
 ---
 
@@ -52,7 +52,7 @@ Add an object with @deva[-म्] ending:
 
 ## concept - Word Order
 
-Sanskrit word order is flexible. These mean the same:
+Sanskrit word order is flexible. These sentences mean the same:
 
 @deva[नरः फलं खादति]
 @deva[फलं नरः खादति]
@@ -80,4 +80,4 @@ You can now read sentences with:
 - Object (@deva[-म्] ending)
 - Present tense verb (@deva[-ति] ending)
 
-**Next:** Your first reading passage!
+**Next:** A first reading passage.

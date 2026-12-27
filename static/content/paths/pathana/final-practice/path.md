@@ -6,22 +6,22 @@ titleSanskrit = "समाप्तिः"
 label = "समाप्तिः"
 track = "reading"
 category = "foundation"
-description = "Apply everything you've learned to read an extended passage."
+description = "Apply what you have learned to read an extended passage."
 difficulty = "intermediate"
 estimatedTime = "30 minutes"
 prerequisites = ["visarga-sandhi"]
 +++
 
-## concept - What You've Learned
+## concept - What You Have Learned
 
-Over 19 lessons, you've mastered:
+Over 19 lessons, you have learned:
 - All 7 cases and their meanings
 - Present and past tense verbs
 - Vowel and visarga sandhi
 - Four compound types
 - Participles and absolutives
 
-Now let's read a continuous passage.
+Here is a continuous passage.
 
 ---
 
@@ -33,11 +33,11 @@ Now let's read a continuous passage.
 
 Split:
 - @deva[तस्मिन् अद्रौ] — "on that mountain" (loc.)
-- @deva[कतिचित्] — "some" (indefinable)
-- @deva[अबला-विप्रयुक्तः] — "separated from [his] slender [wife]"
+- @deva[कतिचित्] — "some" (indefinite)
+- @deva[अबला-विप्रयुक्तः] — "separated from [his] wife"
 - @deva[सः कामी] — "that love-sick one"
 
-**Translation:** "On that mountain, that love-sick one, separated from his slender wife..."
+**Translation:** "On that mountain, that love-sick one, separated from his wife..."
 
 ---
 
@@ -93,9 +93,9 @@ Split:
 
 ## concept - The Full Verse
 
-> On that mountain, that love-sick one, separated from his slender wife, having passed some months with forearms empty from slipping bracelets, on the first day of Āṣāḍha saw a cloud embracing the peak — resembling an elephant playfully butting a rampart.
+> On that mountain, that love-sick one, separated from his wife, spent some months, his forearm bare where the golden bracelet had slipped off, and on the first day of Āṣāḍha saw a cloud embracing the peak — resembling an elephant playfully butting a rampart.
 
-This sets up the entire poem: the cloud will become the yakṣa's messenger.
+In the rest of the poem the cloud is the yakṣa's messenger.
 
 ---
 
@@ -118,16 +118,16 @@ Parse:
 
 ---
 
-## concept - Congratulations!
+## concept - What You Can Now Do
 
-You can now read Sanskrit! You've learned:
+You have learned:
 
 | Skill | You Can Now |
 |-------|-------------|
 | Cases | Identify all 7 cases by endings |
 | Verbs | Read present and past tense |
 | Sandhi | Split vowel and visarga combinations |
-| Compounds | Analyze tatpuruṣa, bahuvrīhi, etc. |
+| Compounds | Analyse tatpuruṣa, bahuvrīhi, etc. |
 | Participles | Recognise kta, śatṛ, ktvā |
 | Passages | Read Pañcatantra, Meghadūta, subhāṣitas |
 
@@ -136,8 +136,8 @@ You can now read Sanskrit! You've learned:
 ## concept - What Comes Next
 
 To continue improving:
-1. **Grammar Track** — Deep dive into systematic Pāṇinian grammar
+1. **Grammar Track** — Pāṇini's grammar, in order
 2. **More Reading** — Expand to Rāmāyaṇa, Gītā, more kāvya
 3. **Reference** — Look up any sūtra in the complete browser
 
-Your Sanskrit journey has begun. @deva[शुभमस्तु] — May it be auspicious!
+@deva[शुभमस्तु] — "May it be auspicious."

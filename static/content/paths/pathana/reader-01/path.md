@@ -14,7 +14,7 @@ prerequisites = ["nom-acc"]
 
 ## reading - बालकः पठति
 
-**Source:** Controlled prose (Level 1)
+**Source:** Written for this lesson
 
 @deva[बालकः पठति।]
 
@@ -39,7 +39,7 @@ Each word parsed:
 
 ## reading - राजा ग्रामं गच्छति
 
-**Source:** Controlled prose (Level 1)
+**Source:** Written for this lesson
 
 @deva[राजा ग्रामं गच्छति।]
 
@@ -57,9 +57,9 @@ Each word parsed:
 
 **Accusative @deva[-म्]** marks the goal of motion — where the king is going.
 
-**@deva[गच्छति]**: The root @deva[गम्] takes the special class stem @deva[गच्छ] before @deva[लट्] endings. This is listed in the @deva[भ्वादि] gaṇa with an irregular stem.
+**@deva[गच्छति]**: The root @deva[गम्] is of the @deva[भ्वादि] class. Before @deva[शप्] its @deva[म्] is replaced by @deva[छ्] (@ref[7.3.77]), which gives us the stem @deva[गच्छ].
 
-**Note on @deva[राजा]**: The stem @deva[राजन्] is a consonant stem (n-stem). In nominative singular, the @deva[-न्] is dropped and the vowel lengthens: @deva[राजन् + सु] → @deva[राजा].
+**Note on @deva[राजा]**: The stem @deva[राजन्] is a consonant stem (n-stem). In the nominative singular, the @deva[-न्] is dropped and the vowel lengthens: @deva[राजन् + सु] → @deva[राजा].
 
 ---
 

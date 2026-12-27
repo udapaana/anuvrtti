@@ -14,12 +14,12 @@ prerequisites = []
 
 ## concept - The Sanskrit Alphabet
 
-Sanskrit has 46 basic sounds organized systematically:
+Sanskrit has 46 basic sounds, arranged in a system:
 
 **Vowels (@deva[स्वराः])** — 13 sounds
 **Consonants (@deva[व्यञ्जनानि])** — 33 sounds
 
-The alphabet is called @deva[वर्णमाला] — "garland of letters."
+The alphabet is called @deva[वर्णमाला] — "garland of letters".
 
 ---
 
@@ -47,7 +47,7 @@ Compound vowels (diphthongs):
 
 ## concept - Consonants: Stops (स्पर्शाः)
 
-Organized by mouth position and voicing:
+Arranged by place in the mouth and by voicing:
 
 |  | Unvoiced | Unvoiced Aspirated | Voiced | Voiced Aspirated | Nasal |
 |--|----------|-------------------|--------|-----------------|-------|
@@ -80,6 +80,6 @@ Organized by mouth position and voicing:
 You now know:
 - The 13 vowels (short/long pairs + diphthongs)
 - The 25 stop consonants (5×5 grid)
-- Semivowels, sibilants, and special signs
+- Semivowels, sibilants and special signs
 
 **Next:** Simple sentences — putting sounds into words and words into meaning.

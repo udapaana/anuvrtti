@@ -41,7 +41,7 @@ Gerundives agree with the noun in gender, number and case (they are declined lik
 
 The affixes @deva[तव्यत्], @deva[तव्य] and @deva[अनीयर्] come after verbal roots. The final @deva[त्] of @deva[तव्यत्] and the @deva[र्] of @deva[अनीयर्] are indicatory (for accent marking).
 
-**Realized forms:**
+**Forms:**
 
 - @deva[तव्यत्] → @deva[-तव्य]
 - @deva[अनीयर्] → @deva[-अनीय]

@@ -23,21 +23,21 @@ Split the compounds:
 - @deva[कान्ताविरहगुरुणा] = @deva[कान्ता-विरह-गुरुणा]
   - @deva[कान्ता] — "beloved"
   - @deva[विरह] — "separation"
-  - @deva[गुरुणा] — "by heaviness" (inst.)
+  - @deva[गुरुणा] — "heavy" (inst.)
 - @deva[स्वाधिकारात्] = @deva[स्व-अधिकारात्] — "from his own duty"
 - @deva[प्रमत्तः] — "negligent" (past participle)
 
-**Translation:** "A certain [yakṣa], negligent of his duties, weighed down by separation from his beloved..."
+**Translation:** "A certain [yakṣa], negligent of his duty, ... [by a curse made] heavy by separation from his beloved..."
 
 ---
 
-## concept - Bahuvrīhi in Action
+## concept - An Instrumental Compound
 
-@deva[कान्ताविरहगुरुणा] is a bahuvrīhi compound:
+@deva[कान्ताविरहगुरुणा] is an instrumental tatpuruṣa, and it describes @deva[शापेन], "by a curse", in the next line:
 
-"heavy with separation from beloved" — describes the yakṣa, not the heaviness itself.
+"heavy by separation from his beloved": the separation makes the curse heavy.
 
-It answers: "What kind of yakṣa?" → "One heavy with separation."
+The yakṣa himself is in the nominative: @deva[कश्चित्], @deva[प्रमत्तः] and, in the next line, the bahuvrīhi @deva[अस्तंगमितमहिमा].
 
 ---
 
@@ -50,10 +50,10 @@ Split:
 - @deva[अस्तंगमितमहिमा] = @deva[अस्तंगमित-महिमा]
   - "eclipsed-glory" (bahuvrīhi: "whose glory was eclipsed")
 - @deva[वर्षभोग्येण] = @deva[वर्ष-भोग्येण]
-  - "to-be-experienced-for-a-year" (duration)
+  - "to be endured for a year" (inst., with @deva[शापेन])
 - @deva[भर्तुः] — "of/from the master" (gen./abl.)
 
-**Translation:** "...his glory eclipsed by a curse from his master, [lasting] a year..."
+**Translation:** "...his glory eclipsed by his master's curse, to be endured for a year..."
 
 ---
 
@@ -64,7 +64,7 @@ Split:
 Split:
 - @deva[यक्षः] — "the yakṣa" (nom.)
 - @deva[चक्रे] — "made" (perfect middle)
-- @deva[जनकतनयास्नानपुण्योदकेषु] — a long compound!
+- @deva[जनकतनयास्नानपुण्योदकेषु] — a long compound
   - @deva[जनक-तनया] — "Janaka's daughter" (= Sītā)
   - @deva[स्नान] — "bathing"
   - @deva[पुण्य] — "holy/purified"
@@ -95,7 +95,7 @@ Split:
 
 Putting it together:
 
-> A certain yakṣa, negligent of his duties due to the weight of separation from his beloved, his glory eclipsed by a year-long curse from his master, made his dwelling in the hermitages of Rāmagiri — where the waters are sanctified by Sītā's bathing, beneath trees of cool shade.
+> A certain yakṣa, negligent of his duty, his glory eclipsed by his master's curse, which was to be endured for a year and was heavy by separation from his beloved, made his dwelling in the hermitages of Rāmagiri — where the waters are sanctified by Sītā's bathing, beneath trees of cool shade.
 
 ---
 
@@ -106,13 +106,13 @@ Kāvya poetry uses **long compounds** for:
 - Sound beauty (smooth flow)
 - Multiple meanings (puns)
 
-With practice, you'll split these naturally.
+With practice these become easy to split.
 
 ---
 
 ## concept - Lesson Summary
 
-You've read real Meghadūta! Key skills:
+Key skills:
 - Splitting long compounds
 - Recognising bahuvrīhi ("whose X is Y")
 - Following poetic word order

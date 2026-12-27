@@ -16,7 +16,7 @@ prerequisites = ["practice-4"]
 
 The genitive shows **possession** or **relation** — "of":
 
-@deva[रामस्य पुत्रः] — "Rama's son" / "the son **of** Rama"
+@deva[रामस्य पुत्रः] — "Rāma's son" / "the son **of** Rāma"
 
 ---
 
@@ -71,11 +71,11 @@ The ablative shows **source**, **separation**, or **cause** — "from":
 - @deva[वृक्षात् पतति] — "falls from the tree"
 
 **2. Cause:**
-- @deva[भयात् पलायते] — "flees from fear"
-- @deva[दुःखात् रोदिति] — "cries from sorrow"
+- @deva[भयात् पलायते] — "flees out of fear"
+- @deva[दुःखात् रोदिति] — "weeps with sorrow"
 
 **3. Comparison:**
-- @deva[रामात् बलवान्] — "stronger than Rama"
+- @deva[रामात् बलवान्] — "stronger than Rāma"
 
 ---
 
@@ -84,7 +84,7 @@ The ablative shows **source**, **separation**, or **cause** — "from":
 | Genitive (षष्ठी) | Ablative (पञ्चमी) |
 |------------------|-------------------|
 | "of" — relation | "from" — source |
-| @deva[राजस्य] "of the king" | @deva[राजात्] "from the king" |
+| @deva[नृपस्य] "of the king" | @deva[नृपात्] "from the king" |
 | @deva[-स्य] ending | @deva[-आत्] ending |
 
 ---
@@ -95,7 +95,7 @@ The ablative shows **source**, **separation**, or **cause** — "from":
    - "**His** son goes to the forest"
 
 2. @deva[ग्रामात् नगरं गच्छति]
-   - "Goes **from** village to city"
+   - "He goes **from** the village to the city"
 
 3. @deva[विद्यायाः फलं सुखम्]
    - "The fruit **of** learning is happiness"

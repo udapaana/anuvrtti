@@ -14,7 +14,7 @@ prerequisites = ["practice-1"]
 
 ## concept - Person and Number
 
-Verbs change based on WHO is acting and HOW MANY:
+Verbs change based on who is acting and how many are acting:
 
 | Person | Singular | Dual | Plural |
 |--------|----------|------|--------|
@@ -26,7 +26,7 @@ Verbs change based on WHO is acting and HOW MANY:
 
 ## concept - Third Person (Most Common)
 
-You'll see third person most often in texts:
+The third person is the most common in texts:
 
 | | Singular | Dual | Plural |
 |--|----------|------|--------|
@@ -53,7 +53,7 @@ For dialogue and direct speech:
 
 ## concept - Common Verbs
 
-Master these high-frequency verbs:
+Learn these common verbs:
 
 | Root | Meaning | He/She | They |
 |------|---------|--------|------|
@@ -77,9 +77,9 @@ Master these high-frequency verbs:
 
 ## concept - Lesson Summary
 
-You now know all present tense endings:
+These are the present tense endings:
 - 3rd person: @deva[-ति/-तः/-न्ति]
 - 2nd person: @deva[-सि/-थः/-थ]
 - 1st person: @deva[-मि/-वः/-मः]
 
-**Next:** Nominative and accusative cases — the most essential noun forms.
+**Next:** Nominative and accusative cases — the most common noun forms.

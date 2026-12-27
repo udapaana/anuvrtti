@@ -59,7 +59,7 @@ The dative (@deva[चतुर्थी]) expresses:
    - "The king speaks **to the people**"
 
 3. @deva[अध्ययनाय गच्छामि]
-   - "I go **for study**"
+   - "I go **to study**"
 
 ---
 
@@ -71,4 +71,4 @@ The dative case (@deva[चतुर्थी]):
 
 Key ending: @deva[-आय] (singular)
 
-**Next:** Reading practice with instrumental and dative!
+**Next:** Reading practice with instrumental and dative.

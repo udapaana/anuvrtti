@@ -16,20 +16,20 @@ prerequisites = ["practice-6"]
 
 Participles are **verbs used as adjectives**. They describe nouns by their action:
 
-@deva[गतः नरः] — "the man **who went**" / "the **gone** man"
+@deva[गतः नरः] — "the man **who went**" (literally, "the **gone** man")
 @deva[पठन् बालकः] — "the boy **who is reading**" / "the **reading** boy"
 
 ---
 
 ## concept - Past Passive Participle (kta)
 
-The @deva[क्त] suffix creates "was X-ed" or "having X-ed":
+The @deva[क्त] suffix makes a participle such as "done" or "seen":
 
 | Root | Participle | Meaning |
 |------|------------|---------|
 | @deva[गम्] | @deva[गत] | gone |
 | @deva[कृ] | @deva[कृत] | done, made |
-| @deva[उक्त] | @deva[वच्] | said, spoken |
+| @deva[वच्] | @deva[उक्त] | said, spoken |
 | @deva[दृश्] | @deva[दृष्ट] | seen |
 | @deva[श्रु] | @deva[श्रुत] | heard |
 
@@ -40,8 +40,8 @@ These decline like @deva[देव] (masc.), @deva[फल] (neut.), @deva[कन
 ## concept - Using kta Participles
 
 **As adjectives:**
-- @deva[कृतं कर्म] — "done work"
-- @deva[गता रात्रिः] — "the gone night" / "the night that passed"
+- @deva[कृतं कर्म] — "work that has been done"
+- @deva[गता रात्रिः] — "the night that has passed"
 
 **As perfect tense:**
 - @deva[स गतः] — "he went" / "he has gone"
@@ -51,7 +51,7 @@ These decline like @deva[देव] (masc.), @deva[फल] (neut.), @deva[कन
 
 ## concept - Present Active Participle (śatṛ)
 
-The @deva[शतृ] suffix creates "-ing" (active):
+The @deva[शतृ] suffix makes a form in "-ing" (active):
 
 | Root | Participle | Meaning |
 |------|------------|---------|
@@ -60,7 +60,7 @@ The @deva[शतृ] suffix creates "-ing" (active):
 | @deva[खाद्] | @deva[खादत्] | eating |
 | @deva[वद्] | @deva[वदत्] | speaking |
 
-Stem ends in @deva[-त्]; declines like @deva[महत्].
+The stem ends in @deva[-त्]. It is declined like @deva[महत्], but without its long vowel: @deva[गच्छन्तम्], beside @deva[महान्तम्].
 
 ---
 
@@ -72,7 +72,7 @@ Stem ends in @deva[-त्]; declines like @deva[महत्].
 | Nom. pl. | @deva[गच्छन्तः] | @deva[गच्छन्ति] |
 | Acc. sg. | @deva[गच्छन्तम्] | @deva[गच्छत्] |
 
-**Example:** @deva[गच्छन् नरः पश्यति] — "The going man sees" / "The man, going, sees"
+**Example:** @deva[गच्छन् नरः पश्यति] — "The man sees as he goes"
 
 ---
 
@@ -92,12 +92,12 @@ Stem ends in @deva[-त्]; declines like @deva[महत्].
 
 ## concept - Participles in Reading
 
-Participles are everywhere in Sanskrit prose:
+Participles are common in Sanskrit prose:
 
 @deva[स तं दृष्ट्वा उक्तवान्] — "He, **having seen** him, **said**"
 
-Multiple participles can chain:
-@deva[आगत्य उपविश्य भुक्त्वा गतः] — "**Having come**, **having sat**, **having eaten**, he went"
+Several may stand in one sentence:
+@deva[आगत्य उपविश्य भुक्त्वा गतः] — "He **came**, **sat down**, **ate** and went"
 
 ---
 
@@ -106,10 +106,10 @@ Multiple participles can chain:
 Parse these:
 
 1. @deva[पठन् बालकः हसति]
-   - "The reading boy laughs"
+   - "The boy who is reading laughs"
 
 2. @deva[कृतं कार्यम्]
-   - "The done task" / "The task is done"
+   - "The task that was done" / "The task is done"
 
 3. @deva[गत्वा आगच्छति]
    - "Having gone, he comes [back]"

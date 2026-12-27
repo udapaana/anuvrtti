@@ -30,7 +30,7 @@ Sanskrit has several past tenses. The most common for narrative is @deva[लङ�
 | 2nd    | @deva[-ः]  | @deva[-तम्]  | @deva[-त]  |
 | 1st    | @deva[-म्] | @deva[-व]    | @deva[-म]  |
 
-Third person is most common in stories.
+The third person is most common in stories.
 
 ---
 
@@ -53,15 +53,15 @@ The @deva[अ-] prefix (augment, @ref[6.4.71]) signals past tense:
 - @deva[गच्छति] → @deva[अगच्छत्]
 - @deva[पठति] → @deva[अपठत्]
 
-If the verb starts with a vowel, the @deva[अ] combines by vṛddhi (@ref[6.1.90]):
+If the verb starts with a vowel, the augment is @deva[आ] (@ref[6.4.72]), and it combines with the vowel by vṛddhi (@ref[6.1.90]):
 
-- @deva[इच्छति] → @deva[ऐच्छत्] (अ + इ → ऐ)
+- @deva[इच्छति] → @deva[ऐच्छत्] (आ + इ → ऐ)
 
 ---
 
 ## concept - Reading Past Narrative
 
-When you see @deva[अ-] + verb stem + @deva[-त्], it's past tense:
+When you see @deva[अ-] + verb stem + @deva[-त्], it is past tense:
 
 @deva[राजा अगच्छत्] — "The king went"
 @deva[नरः अपश्यत्] — "The man saw"
@@ -93,4 +93,4 @@ Past tense (@deva[लङ्]):
 - Change ending: @deva[-त्] (sg.), @deva[-न्] (pl.)
 - @deva[गच्छति] → @deva[अगच्छत्] "went"
 
-**Next:** Reading practice with past tense narrative!
+**Next:** Reading practice with past tense narrative.

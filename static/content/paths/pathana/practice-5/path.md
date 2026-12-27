@@ -38,7 +38,7 @@ Parse:
 @deva[कालः सुप्तेषु जागर्ति कालो हि दुरतिक्रमः]
 
 Split:
-- @deva[कालो हि] = @deva[कालः हि] (visarga sandhi — we'll learn this)
+- @deva[कालो हि] = @deva[कालः हि] (visarga sandhi, which comes later)
 - @deva[दुरतिक्रमः] = @deva[दुः + अतिक्रमः] (compound)
 
 Parse:
@@ -68,7 +68,7 @@ The locative can express simultaneous action.
 @deva[सत्यं ब्रूयात् प्रियं ब्रूयात् न ब्रूयात् सत्यमप्रियम्]
 
 Split:
-- @deva[सत्यमप्रियम्] = @deva[सत्यम् अप्रियम्] (a + a → ā)
+- @deva[सत्यमप्रियम्] = @deva[सत्यम् अप्रियम्] (the @deva[म्] joins the vowel after it)
 
 Parse:
 - @deva[सत्यम्] — "truth" (acc.)
@@ -76,7 +76,7 @@ Parse:
 - @deva[प्रियम्] — "pleasant" (acc.)
 - @deva[अप्रियम्] — "unpleasant"
 
-**Translation:** "One should speak truth; one should speak pleasantly; one should not speak truth that is unpleasant."
+**Translation:** "One should speak truth; one should speak what is pleasant; one should not speak truth that is unpleasant."
 
 ---
 
@@ -95,7 +95,7 @@ Parse:
 - @deva[धर्मः] — "dharma"
 - @deva[सनातनः] — "eternal"
 
-**Translation:** "Nor should one speak pleasant falsehood — this is the eternal dharma."
+**Translation:** "Nor should one speak a pleasant falsehood — this is the eternal dharma."
 
 ---
 
@@ -107,13 +107,13 @@ Parse:
 - @deva[वदेत्] — "one should speak"
 - @deva[कुर्यात्] — "one should do"
 
-We'll learn this fully later.
+This comes in full later.
 
 ---
 
 ## concept - Lesson Summary
 
-You've read verses with:
+These verses have:
 - Sandhi splitting (@deva[नानृतम्] = @deva[न अनृतम्])
 - Locative absolute (@deva[सुप्तेषु])
 - Optative mood (@deva[ब्रूयात्])

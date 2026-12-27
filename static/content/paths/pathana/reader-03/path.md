@@ -6,7 +6,7 @@ titleSanskrit = "पाठः ३"
 label = "पाठः ३"
 track = "reading"
 category = "foundation"
-description = "Read a connected Pañcatantra passage with past tense, sandhi, and compound words."
+description = "Read a connected Pañcatantra passage with past tense, sandhi and compound words."
 difficulty = "intermediate"
 estimatedTime = "30 minutes"
 prerequisites = ["reader-02", "past-tense"]
@@ -22,7 +22,7 @@ prerequisites = ["reader-02", "past-tense"]
 @deva[ते मूर्खाः आसन्।]
 @deva[अतः राजा चिन्तितः अभवत्।]
 
-"There is in the Magadha region a city named Pāṭaliputra. There a king named Amaraśakti lived. He had three sons — Bahuśakti, Ugraśakti, and Anantaśakti. They were fools. So the king became troubled."
+"In the Magadha region there is a city named Pāṭaliputra. There a king named Amaraśakti lived. He had three sons — Bahuśakti, Ugraśakti and Anantaśakti. They were fools. So the king became troubled."
 
 ---
 
@@ -34,7 +34,7 @@ Before parsing, identify where words join.
 
 **@deva[अनन्तशक्तिश्च]**: @deva[अनन्तशक्तिः + च] — visarga sandhi: @deva[ः] before @deva[च] → @deva[श्]. Split: @deva[अनन्तशक्तिः] + @deva[च].
 
-**@deva[चिन्तितः अभवत्]**: Two words, no sandhi (visarga before vowel → but here it stays as @deva[ः] since it's at a word boundary in slow recitation). In connected recitation: @deva[चिन्तितो ऽभवत्] — @deva[ः] → @deva[ओ] before vowel (@ref[8.3.15]).
+**@deva[चिन्तितः अभवत्]**: The two words are given here without sandhi. Joined, they are @deva[चिन्तितो ऽभवत्]: @deva[अः] becomes @deva[ओ] before @deva[अ] (@ref[6.1.113]), and that @deva[अ] is dropped (@ref[6.1.109]).
 
 ---
 
@@ -46,9 +46,9 @@ Before parsing, identify where words join.
 |------|----------|---------|
 | @deva[अस्ति] | @deva[अस्] (root "be") + 3sg. pres. | there is |
 | @deva[मगधदेशे] | @deva[मगधदेश] + loc. sg. | in the Magadha region |
-| @deva[पाटलिपुत्रम्] | compound name + acc. sg. | Pāṭaliputra (city name) |
+| @deva[पाटलिपुत्रम्] | compound name + nom. sg. n. | Pāṭaliputra (city name) |
 | @deva[नाम] | indeclinable | named, by name |
-| @deva[नगरम्] | @deva[नगर] + acc. sg. n. | a city |
+| @deva[नगरम्] | @deva[नगर] + nom. sg. n. | a city |
 
 **@deva[नाम]** is used after a name to introduce it: "X by name" = "named X."
 
@@ -61,7 +61,7 @@ Before parsing, identify where words join.
 | @deva[राजा] | @deva[राजन्] nom. sg. | king |
 | @deva[आसीत्] | @deva[अस्] + @deva[लङ्], 3sg. | was, lived |
 
-**@deva[आसीत्]** is the past tense (imperfect @deva[लङ्]) of @deva[अस्] "to be." The augment @deva[अ-] + stem @deva[आस्] + ending @deva[-त्] → @deva[आसीत्] (with lengthening).
+**@deva[आसीत्]** is the past tense (imperfect @deva[लङ्]) of @deva[अस्] "to be." The augment @deva[आ] (@ref[6.4.72]) joins the @deva[अ] of @deva[अस्], and @deva[ई] comes before the ending @deva[त्] (@ref[7.3.96]).
 
 ---
 
@@ -120,7 +120,7 @@ Pañcatantra prose follows a formula you will see in many stories:
 3. **Situation**: details of family, problem
 4. **Resolution**: how the king acts
 
-Once you learn this frame, most Pañcatantra openings parse themselves.
+Once you learn this frame, most Pañcatantra openings are easy to read.
 
 ---
 
@@ -139,4 +139,4 @@ Key grammar encountered:
 | Anusvāra sandhi | @deva[पुत्रं] for @deva[पुत्रम्] | Before consonant |
 | Visarga sandhi | @deva[शक्तिश्च] | @deva[ः] + @deva[च] → @deva[श्] |
 
-Reading speed will increase once these patterns are automatic. The goal is not just to parse — it is to recognise and proceed.
+Reading speed will increase once these patterns are automatic.

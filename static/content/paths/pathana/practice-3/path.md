@@ -22,11 +22,11 @@ Parse:
 - @deva[विद्या] — "learning" (nom. — subject)
 - @deva[ददाति] — "gives" (present)
 - @deva[विनयम्] — "humility" (acc. — object)
-- @deva[विनयात्] — "from humility" (ablative — we'll learn this)
-- @deva[याति] — "comes"
+- @deva[विनयात्] — "from humility" (ablative, which comes later)
+- @deva[याति] — "comes to"
 - @deva[पात्रताम्] — "worthiness" (acc.)
 
-**Translation:** "Learning gives humility; from humility comes worthiness."
+**Translation:** "Learning gives humility; from humility one comes to worthiness."
 
 ---
 
@@ -55,7 +55,7 @@ This verse shows a causal chain using ablative (source):
 
 Learning → Humility → Worthiness → Wealth → Dharma → Happiness
 
-Each step flows from the previous using "from X comes Y."
+Each thing comes from the one before it, and the ablative says so.
 
 ---
 
@@ -85,7 +85,7 @@ Each step flows from the previous using "from X comes Y."
 
 ## concept - Nominal Sentences
 
-Notice: no verb in these sentences! Sanskrit often omits @deva[अस्ति] "is":
+There is no verb in these sentences. Sanskrit often omits @deva[अस्ति] "is":
 
 @deva[आपदि मित्रपरीक्षा] = @deva[आपदि मित्रपरीक्षा अस्ति]
 
@@ -95,7 +95,7 @@ Notice: no verb in these sentences! Sanskrit often omits @deva[अस्ति] 
 
 ## concept - Lesson Summary
 
-You've read real subhāṣitas! Key patterns:
+Key patterns:
 - Ablative chains showing cause/source
 - Locative showing circumstances
 - Nominal sentences (implied "is")

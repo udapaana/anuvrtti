@@ -60,7 +60,7 @@ Parse:
 
 ## concept - Participles Preview
 
-You're seeing past participles (@deva[निमग्नः], @deva[प्रस्थितः]) — verb forms used as adjectives:
+@deva[निमग्नः] and @deva[प्रस्थितः] are past participles, verb forms used as adjectives:
 
 - @deva[निमग्न] — "sunk" (from @deva[नि-मज्ज्] "to sink")
 - @deva[प्रस्थित] — "departed" (from @deva[प्र-स्था] "to set out")
@@ -97,7 +97,7 @@ It shows an action completed before the main action.
 
 ## concept - Lesson Summary
 
-You've read continuous Pañcatantra narrative! You've seen:
+In this passage you have seen:
 - Past tense verbs (@deva[बभूवतुः])
 - Past participles (@deva[निमग्नः], @deva[प्रस्थितः])
 - Absolutives (@deva[विहाय], @deva[प्राप्य])

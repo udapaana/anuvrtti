@@ -6,7 +6,7 @@ titleSanskrit = "अभ्यासः"
 label = "अभ्यासः २"
 track = "reading"
 category = "foundation"
-description = "Read narrative prose with subjects, objects, and verbs."
+description = "Read narrative prose with subjects, objects and verbs."
 difficulty = "beginner"
 estimatedTime = "20 minutes"
 prerequisites = ["nom-acc"]
@@ -19,7 +19,7 @@ prerequisites = ["nom-acc"]
 @deva[तस्य त्रयः पुत्राः परमदुर्मेधसः बभूवुः]
 
 Parse:
-- @deva[तस्य] — "his" (genitive — we'll learn this soon)
+- @deva[तस्य] — "his" (genitive, which comes later)
 - @deva[त्रयः] — "three" (nominative plural)
 - @deva[पुत्राः] — "sons" (nominative plural)
 - @deva[परमदुर्मेधसः] — "extremely dull-witted" (nominative plural)
@@ -35,7 +35,7 @@ Parse:
 
 Parse:
 - @deva[तान्] — "them" (accusative plural)
-- @deva[दृष्ट्वा] — "having seen" (absolutive — we'll learn this)
+- @deva[दृष्ट्वा] — "having seen" (absolutive, which comes later)
 - @deva[राजा] — "the king" (nominative)
 - @deva[चिन्तयामास] — "reflected/thought"
 
@@ -50,12 +50,12 @@ Parse:
 @deva[अस्ति मथुरायां वर्धमानो नाम वणिक्]
 
 - @deva[अस्ति] — "there is"
-- @deva[मथुरायाम्] — "in Mathura" (locative)
+- @deva[मथुरायाम्] — "in Mathurā" (locative)
 - @deva[वर्धमानः] — "Vardhamāna" (nominative, name)
 - @deva[नाम] — "named"
 - @deva[वणिक्] — "a merchant" (nominative)
 
-**Translation:** "In Mathura there is a merchant named Vardhamāna."
+**Translation:** "In Mathurā there is a merchant named Vardhamāna."
 
 ---
 
@@ -74,7 +74,7 @@ Parse:
 
 ---
 
-## concept - Patterns You're Seeing
+## concept - Patterns in This Passage
 
 1. **Nominative plural** in @deva[-आः]: @deva[पुत्राः], @deva[देवाः]
 2. **Accusative plural** in @deva[-आन्]: @deva[तान्] (them)
@@ -85,7 +85,7 @@ Parse:
 
 ## concept - Lesson Summary
 
-You're reading real Pañcatantra prose! You can now:
+You can now:
 - Spot nominative subjects (@deva[-ः], @deva[-आः])
 - Spot accusative objects (@deva[-म्], @deva[-आन्])
 - Recognise story opening formulas

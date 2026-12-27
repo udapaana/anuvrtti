@@ -14,16 +14,16 @@ prerequisites = ["reader-01", "vowel-sandhi"]
 
 ## reading - विद्या ददाति विनयम्
 
-**Source:** Subhāṣitaratnabhāṇḍāgāra (popular verse, attr. various)
+**Source:** Subhāṣitaratnabhāṇḍāgāra (popular verse, variously attributed)
 
 @deva[विद्या ददाति विनयम्।]
 @deva[विनयाद् याति पात्रताम्।]
 @deva[पात्रत्वात् धनमाप्नोति।]
 @deva[धनात् धर्मस् ततः सुखम्॥]
 
-*vidyā dadāti vinayam | vinayād yāti pātratām | pātrattvāt dhanam āpnoti | dhanāt dharmas tataḥ sukham*
+*vidyā dadāti vinayam | vinayād yāti pātratām | pātratvāt dhanam āpnoti | dhanāt dharmas tataḥ sukham*
 
-"Knowledge gives humility. From humility comes worthiness. From worthiness one gains wealth. From wealth comes dharma, and then happiness."
+"Knowledge gives humility. From humility one comes to worthiness. From worthiness one gains wealth. From wealth comes dharma, and then happiness."
 
 ---
 
@@ -36,11 +36,11 @@ First, identify the sandhi junctions:
 Written: @deva[धनमाप्नोति]
 Split: @deva[धनम्] + @deva[आप्नोति]
 
-How? @deva[-म्] before a vowel: @deva[म्] + @deva[आ] — this is anusvāra sandhi. The @deva[म्] stays as @deva[म्] before a vowel, written @deva[ं]. So @deva[धनं] + @deva[आप्नोति] → @deva[धनमाप्नोति] in continuous script.
+Before a consonant a final @deva[म्] becomes the anusvāra @deva[ं] (@ref[8.3.23]). Before a vowel it stays @deva[म्], and the two are written together: @deva[धनम्] + @deva[आप्नोति] → @deva[धनमाप्नोति].
 
 **Line 4:** @deva[धनात् धर्मस् ततः सुखम्]
 
-No vowel sandhi here — these are separate padas in verse.
+No vowels combine here. The @deva[ः] of @deva[धर्मः] has become @deva[स्] before @deva[त्] (@ref[8.3.34]).
 
 ---
 
@@ -103,22 +103,22 @@ This verse is a *causal chain* (each outcome becomes the cause of the next):
 
 @deva[विद्या] → @deva[विनय] → @deva[पात्रता] → @deva[धन] → @deva[धर्म] → @deva[सुख]
 
-Notice: Each ablative (@deva[-आत्]) carries the meaning "from X" — a chain of cause and effect.
+Each ablative (@deva[-आत्]) means "from X", and names the cause of the next thing.
 
-This pattern (ablative + verb + accusative) is the engine of the verse. Once you can read one line, you can read all four.
+Lines 2 and 3 have one pattern: an ablative, an accusative and a verb.
 
 ---
 
 ## concept - Lesson Summary
 
-You read a four-line subhāṣita. Key grammar encountered:
+You read a four-line subhāṣita. Its grammar:
 
 | Feature | Example | Rule |
 |---------|---------|------|
 | Ablative "from" | @deva[विनयात्] | @ref[2.3.28] |
-| Acc. "goal" | @deva[विनयम्] | @ref[2.3.2] |
-| Class 3 verb | @deva[ददाति] | @ref[3.1.91] |
-| Class 5 verb | @deva[आप्नोति] | @ref[3.1.69] |
+| Acc. object | @deva[विनयम्] | @ref[2.3.2] |
+| Class 3 verb | @deva[ददाति] | @ref[2.4.75] |
+| Class 5 verb | @deva[आप्नोति] | @ref[3.1.73] |
 | Indeclinable | @deva[ततः] | @ref[5.3.7] |
 
 **Next:** Reader 3 — a Pañcatantra narrative with past tense.
