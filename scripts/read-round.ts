@@ -4,6 +4,7 @@
  *
  *   bun scripts/read-round.ts status
  *   bun scripts/read-round.ts next <dir> [--batches 2] [--words 4000]   lays out what is to be read next, with the readers' briefs
+ *                                                         --more: besides those a reader has in hand
  *   bun scripts/read-round.ts take <dir> <batch>          takes a reader's lines in, counts them, commits and pushes;
  *                                                         after a first reading, lays out the second
  *
@@ -22,7 +23,7 @@ import { resolveText } from './build-texts';
 const PARVANS: [string, string][] = [['adi', 'Ādi'], ['sabha', 'Sabhā'], ['vana', 'Vana'], ['virata', 'Virāṭa'], ['udyoga', 'Udyoga'], ['bhisma', 'Bhīṣma'], ['drona', 'Droṇa'], ['karna', 'Karṇa'], ['shalya', 'Śalya'], ['sauptika', 'Sauptika'], ['stri', 'Strī'], ['shanti', 'Śānti'], ['anushasana', 'Anuśāsana'], ['ashvamedhika', 'Āśvamedhika'], ['ashramavasika', 'Āśramavāsika'], ['mausala', 'Mausala'], ['mahaprasthanika', 'Mahāprasthānika'], ['svargarohana', 'Svargārohaṇa']];
 const argv = process.argv.slice(2);
 const opt = (k: string) => { const i = argv.indexOf(k); return i < 0 ? undefined : argv.splice(i, 2)[1]; };
-const LIMIT = Number(opt('--words') ?? 4000), BATCHES = Number(opt('--batches') ?? 2), push = !argv.includes('--no-push');
+const LIMIT = Number(opt('--words') ?? 4000), BATCHES = Number(opt('--batches') ?? 2), push = !argv.includes('--no-push'), more = argv.includes('--more');
 const [cmd, dirArg, batchArg] = argv.filter((a) => !a.startsWith('--'));
 const usage = () => { console.error('usage: bun scripts/read-round.ts status | next <dir> [--batches n] [--words n] | take <dir> <batch> [--no-push]'); process.exit(1); };
 if (!['status', 'next', 'take'].includes(cmd) || (cmd !== 'status' && !dirArg) || (cmd === 'take' && !batchArg)) usage();
@@ -100,7 +101,8 @@ if (cmd === 'next') {
     const open = [...new Map(rows.map((r) => [r[1], r])).values()].filter((r) => r[2] === '1' || (r[2] === '2' && poor(+r[5], +r[4])));
     let n = 0;
     const taken = new Set(open.flatMap((r) => r[3].split(' ')));
-    for (const r of open.slice(0, BATCHES)) { lay(id, name, r[3].split(' '), +r[4], r[2] === '1' ? 2 : 3); n++; }
+    if (more) for (const f of fs.readdirSync(W).filter((f) => /^[\d.]+\.json$/.test(f))) { const s: State = JSON.parse(fs.readFileSync(path.join(W, f), 'utf-8')); if (s.id === id) s.parts.forEach((p) => taken.add(p)); }
+    else for (const r of open.slice(0, BATCHES)) { lay(id, name, r[3].split(' '), +r[4], r[2] === '1' ? 2 : 3); n++; }
     const fresh = left.filter((p) => !taken.has(p.id));
     while (n < BATCHES && fresh.length) {
       const parts: string[] = [];
