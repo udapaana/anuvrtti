@@ -31,7 +31,7 @@ Two more follow it, each longer, and each already retold in the reader:
 
 ## The path
 
-89 readings we had and 551 written for it, in fifty-five stages. A stage ends when its
+89 readings we had and 567 written for it, in fifty-six stages. A stage ends when its
 passages can be read, not when a date comes.
 
 By stage 10 a reader has seen 109 of the 111 words of the crab's tale. The
@@ -1152,6 +1152,31 @@ The two sides agree on the laws of the war, युधिष्ठिरः loses
 | 640 | ex1082 (new) | pleased in mind, Janārdana mounted the chariot again |
 
 **Then the verses**: Mahābhārata, Bhīṣma 45.8–59.103, condensed, Kṛṣṇa takes up the wheel. 292 words, 85% taught.
+
+### 56. The fall of Bhīṣma
+
+भीष्मः tells the sons of पाण्डुः how he may be slain, अर्जुनः remembers sitting on his lap, and on the tenth day the old man falls. He will not die until the sun goes north, and asks for a pillow fit for a hero.
+
+| | reading | what it is for |
+|--:|---|---|
+| 641 | ex1083 (new) | tell us yourself the means of slaying you |
+| 642 | ex1084 (new) | having put Śikhaṇḍin in front, let Arjuna slay me with arrows |
+| 643 | ex1085 (new) | I am not your father, I am your father's father |
+| 644 | ex1086 (new) | without slaying Gaṅgā's son there will be no victory for you |
+| 645 | ex1087 (new) | on the tenth day Bhīṣma showed his power |
+| 646 | ex1088 (new) | Arjuna, having put Śikhaṇḍin in front, ran at Bhīṣma |
+| 647 | ex1089 (new) | remembering that he had been a woman, Bhīṣma did not strike him |
+| 648 | ex1090 (new) | whatever bow Bhīṣma took, that Pārtha cut |
+| 649 | ex1091 (new) | Arjuna's are these arrows; these arrows are not Śikhaṇḍin's |
+| 650 | ex1092 (new) | so cut by Arjuna with arrows, he fell from the chariot |
+| 651 | ex1093 (new) | with Bhīṣma fell the hearts of us all |
+| 652 | ex1094 (new) | I shall hold my life until the sun goes north |
+| 653 | ex1095 (new) | having ceased from the battle, the warriors went to great-souled Bhīṣma |
+| 654 | ex1096 (new) | these are not fit for a hero's bed |
+| 655 | ex1097 (new) | with three sharp arrows he held up the head |
+| 656 | ex1098 (new) | see the pillow given me by the son of Pāṇḍu |
+
+**Then the verses**: Mahābhārata, Bhīṣma 109.34–120.52, condensed, The fall of Bhīṣma. 315 words, 86% taught.
 
 ## Rules for the path
 
