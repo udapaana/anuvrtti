@@ -23,9 +23,9 @@
  */
 import * as fs from 'fs';
 import * as path from 'path';
-import { ROOT, readText, readSnapshot, wordsOf, wordKeys, linesOf, decodeA, fmtA, carriedPath, type CarriedFile, type CarriedPada } from './lib/texts';
+import { ROOT, readText, readSnapshot, wordsOf, wordKeys, linesOf, partsOf, draftParts, TEXTS_DIR, decodeA, fmtA, carriedPath, type CarriedFile, type CarriedPada } from './lib/texts';
 import { ReadingModel, type Pada } from './lib/reading-model';
-import { loadVidyut, pausal, VIB, VIB_D, VAC, VAC_D, LING } from './build-texts';
+import { loadVidyut, resolveText, pausal, VIB, VIB_D, VAC, VAC_D, LING } from './build-texts';
 import { slp, deva } from './analyze-text';
 
 const evalMode = process.argv.includes('--eval');
@@ -51,9 +51,18 @@ const model = new ReadingModel();
 const whole = new Map<string, Pada[][]>();
 /** how often a printed word has been read, and each way it was read */
 const count = new Map<string, Map<string, number>>();
+/** the chapters already read of a parvan now being read: they teach the draft of the rest */
+function* readLines(id: string): Generator<Line> {
+  const un = draftParts(id), ids = new Set(partsOf(readText(id)).filter((p) => !un.has(p.id)).flatMap((p) => p.sections.map((s) => s.id)));
+  if (ids.size) for (const s of resolveText(id, ids).sections) for (const l of s.lines as number[][]) yield l.map((i) => s.words[i] as Line[number]);
+}
 const lineKey = (l: { surface: string }[]) => l.map((w) => w.surface).join(' ');
 // in the evaluation the condensed texts, which repeat the whole ones, would add nothing
-for (const t of evalMode ? ['ramayana', 'bhagavata'] : SETTLED) for (const l of builtLines(t)) {
+const lines = function* (): Generator<Line> {
+  for (const t of evalMode ? ['ramayana', 'bhagavata'] : SETTLED) yield* builtLines(t);
+  if (!evalMode) for (const t of args) yield* readLines(t);
+};
+for (const l of lines()) {
   model.learn(l);
   for (const w of l) if (w.padas.length) {
     const k = w.padas.map((p) => `${p.form.replace(/-$/, '')}|${p.lemma}|${p.member ? '' : p.a}`).join('+'), m = count.get(w.surface) ?? new Map<string, number>();
@@ -104,6 +113,12 @@ if (evalMode) {
   for (const [k, [n, f, c]] of Object.entries(score)) console.log(`  ${k.padEnd(18)} ${String(n).padStart(6)} words: ${((100 * c) / n).toFixed(1)}% cut as the author cut them, ${((100 * f) / n).toFixed(1)}% with every analysis the same too`);
 } else for (const id of args) {
   const out: CarriedFile = { words: {}, at: {} };
+  // A chapter a reader has been through keeps the draft that reader saw: what was passed as
+  // right stands by it. (-1: a word that had none.)
+  const old: CarriedFile | null = fs.existsSync(carriedPath(id)) ? JSON.parse(fs.readFileSync(carriedPath(id), 'utf-8')) : null;
+  const tsv = path.join(TEXTS_DIR, id, 'rounds.tsv'), un = draftParts(id);
+  const begun = new Set(fs.existsSync(tsv) ? fs.readFileSync(tsv, 'utf-8').trim().split('\n').slice(1).flatMap((l) => l.split('\t')[3].split(' ')) : []);
+  const kept = new Set(old ? partsOf(readText(id)).filter((p) => !un.has(p.id) || begun.has(p.id)).flatMap((p) => p.sections.map((s) => s.id)) : []);
   const index = new Map<string, Map<string, number>>();
   const how = { line: 0, word: 0, cut: 0, none: 0 };
   for (const s of readText(id).sections) {
@@ -114,6 +129,17 @@ if (evalMode) {
       const same = whole.get(lineKey(line));
       const got = same ? null : model.read(line.map((w) => w.surface));
       at.forEach((i, k) => {
+        const put = (w: string, spec: CarriedPada[]) => {
+          const sig = JSON.stringify(spec), m = index.get(w) ?? new Map<string, number>(); index.set(w, m);
+          if (!m.has(sig)) { m.set(sig, m.size); (out.words[w] ??= []).push(spec); }
+          const n = m.get(sig)!;
+          if (n) (out.at[s.id] ??= {})[keys[i]] = n;
+        };
+        if (kept.has(s.id)) {
+          const spec = old!.words[ws[i].surface]?.[old!.at[s.id]?.[keys[i]] ?? 0];
+          if (spec) put(ws[i].surface, spec); else (out.at[s.id] ??= {})[keys[i]] = -1;
+          return;
+        }
         const ps = same ? same[k] : got![k]?.padas;
         how[same ? 'line' : got![k]?.how ?? 'none']++;
         if (!ps) return;
@@ -124,11 +150,7 @@ if (evalMode) {
           const gloss = (same || got![k]!.how === 'word' ? own : own?.replace(/\s*\([^)]*[\u0900-\u097f][^)]*\)/g, '').trim()) || model.glossOf(p);
           return [p.form.replace(/-$/, ''), p.lemma, p.member ? 0 : p.a, ...(gloss ? [gloss] : [])] as CarriedPada;
         });
-        const w = ws[i].surface, sig = JSON.stringify(spec);
-        const m = index.get(w) ?? new Map<string, number>(); index.set(w, m);
-        if (!m.has(sig)) { m.set(sig, m.size); (out.words[w] ??= []).push(spec); }
-        const n = m.get(sig)!;
-        if (n) (out.at[s.id] ??= {})[keys[i]] = n;
+        put(ws[i].surface, spec);
       });
     });
   }
