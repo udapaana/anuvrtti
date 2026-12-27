@@ -1053,7 +1053,7 @@ The two sides agree on the laws of the war, युधिष्ठिरः loses
 | 577 | ex1019 (new) | Arjuna's chariot shines like fire |
 | 578 | ex1020 (new) | no bowman equal to him is found on the earth |
 
-**Then the verses**: Rāmāyaṇa 1.26–10, condensed, The two armies. 240 words, 92% taught.
+**Then the verses**: Mahābhārata, Bhīṣma 1.26–22.10, condensed, The two armies. 240 words, 92% taught.
 
 ## Rules for the path
 
