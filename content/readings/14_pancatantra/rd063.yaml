@@ -4,13 +4,13 @@
   source:
     text: पञ्चतन्त्र
     ref: "Pañcatantra 1.3 — whose the wealth, his the world"
-    curated: "the whole verse, word-separated (pausa forms); every form is the text's. From Ambuda's GRETIL edition (ambuda-org/gretil, sa_viSNuzarman-paJcatantra, ||Panc_1.3||)"
-  sentence: यस्य आर्यः तस्य मित्राणि यस्य अर्थाः तस्य बान्धवाः। यस्य अर्थाः सः पुमान् लोके यस्य अर्थाः सः च पण्डितः॥
-  translation: He who is noble has friends; he who has wealth has kinsmen; he who has wealth is a "man" in the world; he who has wealth passes even for learned.
+    curated: "the whole verse, word-separated (pausa forms); every form is the text's, except that the first अर्थाः stands there as आर्यः. The हितोपदेश has the same verse with अर्थाः. From Ambuda's GRETIL edition (ambuda-org/gretil, sa_viSNuzarman-paJcatantra, ||Panc_1.3||)"
+  sentence: यस्य अर्थाः तस्य मित्राणि यस्य अर्थाः तस्य बान्धवाः। यस्य अर्थाः सः पुमान् लोके यस्य अर्थाः सः च पण्डितः॥
+  translation: He who has wealth has friends; he who has wealth has kinsmen; he who has wealth is a "man" in the world; he who has wealth passes even for learned.
   teaches: |
-    the यस्य … तस्य genitive correlative — "he to whom X (belongs)… to him Y";
-    the possessive genitive that stands in for "to have"; and the irregular
-    nominative पुमान् "a man."
+    the genitive in यस्य … तस्य — "to whom this belongs, to him belongs that";
+    the genitive of possession, where English uses "to have"; and the irregular
+    nominative पुमान् "a man".
   words:
   - form: यस्य
     lemma: यद्
@@ -22,15 +22,6 @@
       en: possessive genitive — "of whom (there is)…" = "he who has"
     - term: षष्ठी
       en: genitive
-  - form: आर्यः
-    lemma: आर्य
-    gloss: noble
-    vocab: true
-    notes:
-    - term: कर्तृ
-      en: what belongs — "he to whom nobility belongs"
-    - term: प्रथमा
-      en: nominative
   - form: तस्य
     lemma: तद्
     gloss: his, to him
@@ -83,9 +74,13 @@
     vocab: true
     notes:
     - cite: '7.1.89'
-      role: पुंसोऽसुङ् — पुंस् takes the augment असुङ् in the strong cases, giving the irregular nominative singular → पुमान्
+      role: पुंसोऽसुङ् — असुङ् takes the place of the final of पुंस् in the strong cases, and so the nominative singular is irregular → पुमान्
     - term: प्रथमा
       en: nominative singular (irregular स्-stem)
+    - term: एकवचन
+      en: 'singular'
+    - term: कर्तृ
+      en: 'said of सः'
   - form: लोके
     lemma: लोक
     gloss: in the world
@@ -108,6 +103,8 @@
       en: predicate — "(passes for) learned"
     - term: प्रथमा
       en: nominative
+    - term: कर्तृ
+      en: 'said of सः'
   vyakhya: 'यत्तद्सम्बन्धप्रधानः श्लोकः। यस्य … तस्य इति षष्ठ्या सम्बन्धे ("यस्य अर्थाः सन्ति सः") — भवत्यर्थे षष्ठी। पुमान् इति पुंसः असुङि प्रथमैकवचनम् (पुंसोऽसुङ्)। मित्राणि इति नपुंसके नुम्। लोकोक्तिः अर्थमाहात्म्ये।'
   vyakhya_en: |
     Sanskrit has no verb "to have". It says यस्य अर्थाः, "of whom there is wealth",

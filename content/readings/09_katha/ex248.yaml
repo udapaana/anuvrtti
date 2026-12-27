@@ -5,12 +5,12 @@
     text: कथा (our graded retelling)
     ref: "the eager student — our own telling, in desideratives"
     curated: our simple Sanskrit; not from any single source
-  sentence: शिष्यः विद्याम् जिज्ञासते। सः गुरोः समीपम् गन्तुम् इच्छति। गुरुः अपि तम् शिक्षितुम् चिकीर्षति। एवम् द्वौ अपि ज्ञानम् इच्छतः — एकः ज्ञातुम्, अपरः ज्ञापयितुम्।
-  translation: The student wishes to learn. He wants to go to the teacher's side. The teacher too wishes to instruct him. Thus both of them want knowledge — one to know it, the other to make it known.
+  sentence: शिष्यः विद्याम् जिज्ञासते। सः गुरोः समीपम् गन्तुम् इच्छति। गुरुः अपि तम् विद्वांसम् चिकीर्षति। एवम् द्वौ अपि ज्ञानम् इच्छतः — एकः ज्ञातुम्, अपरः ज्ञापयितुम्।
+  translation: The student wishes to learn. He wants to go to the teacher. The teacher too wishes to make him learned. Thus both of them want knowledge — one to know it, the other to make it known.
   teaches: |
-    the desiderative — a verb that means "wishes to ___," built by reduplicating
-    the root and adding सन्: जिज्ञासते "wants to know" (from ज्ञा), चिकीर्षति
-    "wants to do" (from कृ).
+    the desiderative — a verb that means "wishes to do" something, made by reduplicating
+    the root and adding सन्: जिज्ञासते "wishes to know" (from ज्ञा), चिकीर्षति
+    "wishes to do" (from कृ).
   words:
   - form: शिष्यः
     lemma: शिष्य
@@ -29,7 +29,7 @@
     - term: द्वितीया
       en: accusative
     - cite: "6.1.107"
-      role: "अमि पूर्वः — अ + अम् → पूर्वरूप, every acc.sg → विद्याम्"
+      role: "अमि पूर्वः — अ + अम् → पूर्वरूप → विद्याम्"
   - form: जिज्ञासते
     lemma: ज्ञा
     gloss: wishes to know
@@ -66,7 +66,7 @@
     gloss: to the vicinity
     notes:
     - term: कर्मन्
-      en: goal — "towards the near-place"
+      en: goal — "to the place near him"
     - term: द्वितीया
       en: accusative
   - form: गन्तुम्
@@ -76,7 +76,7 @@
     - term: कृदन्त
       en: infinitive (तुमुन्) of गम्
     - term: तुमुन्
-      en: '"in order to go"'
+      en: '"to go"'
   - form: इच्छति
     lemma: इष्
     gloss: wishes, wants
@@ -106,20 +106,25 @@
     - term: सर्वनाम
       en: pronoun
     - term: कर्मन्
-      en: object of शिक्षितुम्
+      en: object of चिकीर्षति
     - term: द्वितीया
       en: accusative
-  - form: शिक्षितुम्
-    lemma: शिक्ष्
-    gloss: to instruct
+  - form: विद्वांसम्
+    lemma: विद्वस्
+    gloss: "learned"
+    vocab: true
     notes:
-    - term: कृदन्त
-      en: infinitive (तुमुन्) of शिक्ष् "teach"
-    - term: तुमुन्
-      en: '"in order to teach"'
+    - term: कर्मन्
+      en: 'what he wishes to make him'
+    - term: द्वितीया
+      en: 'accusative singular'
+    - term: एकवचन
+      en: 'singular'
+    - term: पुंलिङ्ग
+      en: 'masculine'
   - form: चिकीर्षति
     lemma: कृ
-    gloss: wishes to do
+    gloss: wishes to make
     vocab: true
     notes:
     - cite: '3.1.7'

@@ -6,19 +6,20 @@
  * order or the case of the Sanskrit brings into English.
  *
  * It reads all the English of the readings (translations, headings, glosses,
- * notes, explanations), the path's titles and notes, the patterns, the grammar
- * and the glossary. The rest of the guide needs a second reader.
+ * notes, explanations), the path's titles and notes, the patterns, the grammar,
+ * the form accounts, the glossary, the lessons, the sūtra paths and the primer.
+ * It does not read the sūtra commentary or the translations of the texts. The rest of the guide needs a second reader.
  *
  *   bun scripts/check-english.ts
  */
 import * as fs from 'fs';
-import * as path from 'path';
 
 const D = String.raw`[\u0900-\u097f]`;
 const FAULTS: [RegExp, string][] = [
   [/\b(?:honor|color|favor|splendor|neighbor|judgment|center|connexion)(?:s|ed|ing|able)?\b|\b(?:toward|learnt)\b/i, 'British spelling: honour, colour, judgement, towards, centre; and "learned"'],
-  [/\b(?:recogn|memor|nasal|modern|organ|emphas)iz(?:e|ed|es|ing)\b/i, 'British spelling: -ise'],
+  [/\b(?:recogn|memor|nasal|modern|organ|emphas|real|character|general|special)iz(?:e|ed|es|ing|ation)\b/i, 'British spelling: -ise'],
   [/(?<!\p{L})(the|a|of|to|in|is|and) \1(?!\p{L})/iu, 'a word written twice'],
+  [/\b(?:do|does|did|is|are|was|were|ca|wo|would|could|should|has|have|had)n't\b|\b(?:it|that|let|here|there)'s\b|\b(?:you|we|they)'(?:ll|ve|re)\b/i, 'no contractions'],
   [/[‘’“”]/, 'a curly quotation mark or apostrophe'],
   [/(?:^|[^a-z] ?)(?:goes|go) (?:like|as) [\u0900-\u097f]/i, 'a word does not "go": "is declined like", "is conjugated like"'],
   // two words, not two sounds: each has more than one letter
@@ -43,7 +44,7 @@ for (const r of R) {
   }
 }
 const files = ['content/path.yaml', 'content/patterns.yaml', 'static/data/jargon.yaml', 'static/data/systems.toml',
-  ...fs.readdirSync('content/grammar').filter((f) => f.endsWith('.md')).map((f) => path.join('content/grammar', f))];
+  'content/formation.yaml', ...['content/grammar/*.md', 'static/content/paths/**/*.md', 'static/data/balabodhini/**/*.toml'].flatMap((g) => [...new Bun.Glob(g).scanSync('.')])];
 for (const f of files) fs.readFileSync(f, 'utf-8').split('\n').forEach((l, i) => { if (!/^\s*(?:#|\/\/)/.test(l) || f.endsWith('.md')) src.push([`${f}:${i + 1}`, l]); });
 
 let n = 0;

@@ -3,7 +3,7 @@
   segment: 191
   order: 2
   sentence: दूरात् द्वौ वणिजौ राज्ञः नगरम् अगच्छताम्, द्वौ दुर्लभौ पक्षिणौ च आनयताम्। राजा गुणवन्तौ वणिजौ सभाम् आह्वयत्, धनवतः नागरिकान् अन्यान् राज्ञः च। सभायाम् बुद्धिमन्तः मन्त्रिणः ते राजानः च आसन्। एकः मन्त्री श्रीमते राज्ञे पक्षिणौ अदर्शयत्। राजा अवदत् — हे मन्त्रिणः, एतौ पश्यत। मन्त्रिषु एकः वृद्धः अवदत् — बुद्धिमताम् मध्ये इमौ वणिजौ श्रेष्ठौ। राजा वणिजोः कर्माणि प्राशंसत्, अवदत् च — युवयोः नामनी अमरे भविष्यतः। सः वणिग्भ्याम् मन्त्रिभ्याम् च सह भोजनम् अकरोत्।
-  translation: 'From far away two merchants went to the king''s city, and they brought two rare birds. The king summoned the two worthy merchants to the hall, along with the wealthy citizens and the neighbouring kings. In the hall were the wise ministers and those kings. One minister showed the birds to the glorious king. The king said: "Ministers, look at these two." Among the ministers an old one said: "Among the wise, these two merchants are the best." The king praised the merchants'' deeds and said: "Your two names will be immortal." He dined with the two merchants and two ministers.'
+  translation: 'From far away two merchants went to the king''s city, and they brought two rare birds. The king summoned the two worthy merchants to the hall, along with the wealthy citizens and other kings. In the hall were the wise ministers and those kings. One minister showed the birds to the glorious king. The king said: "Ministers, look at these two." An old one among the ministers said: "Among the wise, these two merchants are the best." The king praised the merchants'' deeds and said: "Your two names will be immortal." He dined with the two merchants and two ministers.'
   teaches: 'Part 6 — the court: राजानः, राज्ञः (accusative plural); the मत्/वत् stems in the plural and dual — बुद्धिमन्तः, गुणवन्तौ, धनवतः, श्रीमते, बुद्धिमताम्; मन्त्रिणः (nominative and vocative), मन्त्रिषु, मन्त्रिभ्याम्; कर्माणि, नामनी; वणिजौ, वणिजोः, वणिग्भ्याम्.'
   words:
   - form: दूरात्
@@ -26,7 +26,7 @@
       en: nominative
     - &id001
       term: संख्येय
-      en: a counted-thing numeral
+      en: the noun that is counted follows it
     - &id002
       term: कर्तृ
       en: with वणिजौ, the agents
@@ -36,20 +36,21 @@
     notes:
     - term: पुंलिङ्ग
       en: masculine
-    - term: कर्मन्
-      en: object
-    - term: द्वितीया
-      en: accusative dual
+    - term: कर्तृ
+      en: agent
+    - term: प्रथमा
+      en: nominative dual
   - form: राज्ञः
     lemma: राजन्
-    gloss: kings
+    gloss: of the king
     notes:
-    - term: पुंलिङ्ग
-      en: masculine
-    - term: कर्मन्
-      en: object
-    - term: द्वितीया
-      en: accusative plural
+    - term: षष्ठी
+      en: genitive — "of the king"
+    - cite: 2.3.50
+      role: षष्ठी शेषे → the relational genitive → राज्ञः
+    - text: राजन् + अस् (gen.sg); this is a भ weak base before a vowel ending
+    - cite: 6.4.134
+      role: अल्लोपोऽनः → in a भ stem the अ of अन् drops → राज्ञ् + अस् → राज्ञः
   - form: नगरम्
     lemma: नगर
     gloss: the city
@@ -62,7 +63,7 @@
       en: accusative
   - form: अगच्छताम्
     lemma: गम्
-    gloss: reached
+    gloss: went
     notes:
     - term: लङ्
       en: imperfect (लङ्) — narrative past, dual
@@ -74,10 +75,11 @@
       en: numeral — always dual
     - term: पुंलिङ्ग
       en: masculine
-    - term: प्रथमा
-      en: nominative
+    - term: द्वितीया
+      en: accusative
     - *id001
-    - *id002
+    - term: कर्मन्
+      en: with पक्षिणौ, the object
   - form: दुर्लभौ
     lemma: दुर्लभ
     gloss: rare
@@ -148,17 +150,17 @@
       en: accusative dual
     rel:
     - kind: विशेषण
-      to: 2
+      to: 13
   - form: वणिजौ
     lemma: वणिज्
     gloss: the merchants
     notes:
     - term: पुंलिङ्ग
       en: masculine
-    - term: कर्तृ
-      en: in apposition to तौ
-    - term: प्रथमा
-      en: nominative dual
+    - term: कर्मन्
+      en: object of आह्वयत्
+    - term: द्वितीया
+      en: accusative dual
   - form: सभाम्
     lemma: सभा
     gloss: to the hall
@@ -166,7 +168,7 @@
     - term: कर्मन्
       en: goal of motion
     - term: द्वितीया
-      en: आ-stem feminine accusative सभा → सभाम् — where the three kings go
+      en: आ-stem feminine accusative सभा → सभाम् — where the king summons them
   - form: आह्वयत्
     lemma: ह्वे
     gloss: summoned
@@ -214,18 +216,17 @@
       en: accusative plural
     rel:
     - kind: विशेषण
-      to: 3
+      to: 19
   - form: राज्ञः
     lemma: राजन्
-    gloss: of the king
+    gloss: kings
     notes:
-    - term: षष्ठी
-      en: genitive — "of the king"
-    - cite: 2.3.50
-      role: षष्ठी शेषे → the relational genitive → राज्ञः
-    - text: राजन् + अस् (gen.sg); this is a भ weak base before a vowel ending
-    - cite: 6.4.134
-      role: अल्लोपोऽनः → in a भ stem the अ of अन् drops → राज्ञ् + अस् → राज्ञः
+    - term: पुंलिङ्ग
+      en: masculine
+    - term: कर्मन्
+      en: object
+    - term: द्वितीया
+      en: accusative plural
   - form: च
     lemma: च
     gloss: and
@@ -249,7 +250,7 @@
     - term: पुंलिङ्ग
       en: masculine
     - term: विशेषण
-      en: qualifying जनाः
+      en: qualifying मन्त्रिणः
     - term: प्रथमा
       en: nominative plural
     - term: बहुवचन
@@ -262,8 +263,10 @@
     notes:
     - term: पुंलिङ्ग
       en: masculine
-    - term: सम्बोधन
-      en: vocative plural
+    - term: कर्तृ
+      en: said of ते
+    - term: प्रथमा
+      en: nominative plural
   - form: ते
     lemma: तद्
     gloss: those
@@ -380,7 +383,7 @@
     - term: प्रथमा
       en: nominative
     - cite: 2.3.46
-      role: प्रथमा for the bare prātipadika-sense
+      role: प्रथमा for the bare sense of the प्रातिपदिक
     - text: राजन् + सु; the सु drops, leaving the पद राजन्
     - cite: 8.2.7
       role: नलोपः प्रातिपदिकान्तस्य → a पद-final न् drops → राजा (with lengthening, 6.4.8)
@@ -497,7 +500,7 @@
     - term: पुंलिङ्ग
       en: masculine
     - term: कर्तृ
-      en: in apposition to तौ
+      en: with इमौ, the subject
     - term: प्रथमा
       en: nominative dual
   - form: श्रेष्ठौ
@@ -507,7 +510,7 @@
     - term: पुंलिङ्ग
       en: masculine
     - term: द्विवचन
-      en: number
+      en: dual
     - term: प्रथमा
       en: nominative — the predicate
     rel:
@@ -524,7 +527,7 @@
     - term: प्रथमा
       en: nominative
     - cite: 2.3.46
-      role: प्रथमा for the bare prātipadika-sense
+      role: प्रथमा for the bare sense of the प्रातिपदिक
     - text: राजन् + सु; the सु drops, leaving the पद राजन्
     - cite: 8.2.7
       role: नलोपः प्रातिपदिकान्तस्य → a पद-final न् drops → राजा (with lengthening, 6.4.8)
@@ -565,9 +568,9 @@
     - term: एकवचन
       en: singular
     - term: परस्मैपद
-      en: parasmaipada
+      en: "active endings"
     - term: भ्वादि
-      en: gaṇa
+      en: "the class of भू"
   - form: अवदत्
     lemma: वद्
     gloss: said
@@ -609,7 +612,7 @@
     - term: नपुंसकलिङ्ग
       en: neuter
     - term: द्विवचन
-      en: number
+      en: dual
     - term: प्रथमा
       en: nominative — the predicate
     rel:
