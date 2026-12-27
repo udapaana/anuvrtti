@@ -51,7 +51,7 @@ export function toDeva(s: string): string {
 }
 
 export type Derivation = {
-  aupadeshika: string; gana: string; preverb: string; mode: string; purusha: string; vacana: string;
+  aupadeshika: string; gana: string; preverb: string; mode: string; purusha: string; vacana: string; pada: string;
   steps: { source: string; code: string; result: string }[];
 };
 
@@ -83,7 +83,7 @@ export async function loadDeriver() {
                   });
                 } catch { continue; }
                 for (const p of res) if (p.text === want)
-                  out.push({ aupadeshika, gana, preverb, mode, purusha: PURUSHA[pu], vacana: VACANA[vc],
+                  out.push({ aupadeshika, gana, preverb, mode, purusha: PURUSHA[pu], vacana: VACANA[vc], pada: pada === 'Atmanepada' ? 'आत्मनेपद' : 'परस्मैपद',
                     steps: p.history.map((s: any) => ({ source: s.rule.source, code: s.rule.code, result: s.result.map((t: any) => t.text).filter(Boolean).join(' + ') })) });
               }
     return out;

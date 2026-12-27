@@ -224,15 +224,23 @@ for (const r of R.sequence ?? []) {
         checked++;
         if (t[dim] === said) continue;
         /*
-          The index keeps one cell for a form, but a root in two classes may
-          give the same form in two tenses: अस्फुटत् is the लङ् of the तुदादि
-          स्फुट् and the लुङ् of the भ्वादि. So vidyut is asked for the tense
-          the author wrote, and only a form it cannot derive there is a fault.
+          The index keeps one cell for a form, and a root may fill two with it:
+          अस्फुटत् is the लङ् of the तुदादि स्फुट् and the लुङ् of the भ्वादि, and
+          अशोभत is "he shone" with आत्मनेपद endings and "you all shone" with
+          परस्मैपद. So vidyut is asked for the cell the author wrote, whole, and
+          only a form it cannot derive there is a fault.
         */
-        if (dim === 'लकार') {
-          derive ??= await loadDeriver();
-          if (derive(lemma, form, said).length) continue;
-        }
+        const saidOf = (p: string[]) => [...terms].find((x) => p.includes(x));
+        const lakara = saidOf(LAK) ?? t['लकार'];
+        derive ??= await loadDeriver();
+        const fits = derive(lemma, form, lakara).some(
+          (d) =>
+            [[PUR, d.purusha], [VAC, d.vacana], [PADA, d.pada]].every(([p, got]) => {
+              const s = saidOf(p as string[]);
+              return !s || s === got;
+            })
+        );
+        if (fits) continue;
         rows.push({ reading: r.id, form, dim, said, engine: t[dim] });
       }
     }
