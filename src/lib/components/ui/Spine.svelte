@@ -42,6 +42,7 @@
         <span class="name">
           {#if item.script}<Sanskrit text={item.label} source={item.script} />{:else if item.mixed}<Mixed text={item.label} />{:else}{item.label}{/if}
         </span>
+        {#if item.note}<span class="note"><Sanskrit text={item.note} source="devanagari" /></span>{/if}
         {#if meta(item)}<span class="meta">{meta(item)}</span>{/if}
       </a>
     {:else}
@@ -49,6 +50,7 @@
         <span class="name">
           {#if item.script}<Sanskrit text={item.label} source={item.script} />{:else if item.mixed}<Mixed text={item.label} />{:else}{item.label}{/if}
         </span>
+        {#if item.note}<span class="note"><Sanskrit text={item.note} source="devanagari" /></span>{/if}
         {#if meta(item)}<span class="meta">{meta(item)}</span>{/if}
       </button>
     {/if}
@@ -66,6 +68,8 @@
     flex-wrap: wrap;
   }
   .item {
+    max-width: 100%;
+    box-sizing: border-box;
     display: flex;
     flex-direction: column;
     gap: 1px;
@@ -122,6 +126,17 @@
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
+  }
+  /* what a chapter holds, under its number: two lines of it */
+  .note {
+    font-size: 12.5px;
+    line-height: 1.4;
+    color: var(--muted);
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    overflow: hidden;
   }
   .name {
     max-width: 100%;

@@ -257,7 +257,8 @@ export function sectionAsReading(
   return {
     id: sec.id,
     chapter: partId,
-    label: shortId(sec.id, partId),
+    // a speaker's line in the Mahābhārata has no number of its own (…-8-1x)
+    label: /-\d+x$/.test(sec.id) ? '' : shortId(sec.id, partId),
     kind: sec.kind,
     segment: 1000,
     teaches: '',

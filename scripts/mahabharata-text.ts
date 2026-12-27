@@ -79,6 +79,11 @@ const clean = (s: string) =>
 
 type Sec = { id: string; lines: string[]; speaker?: boolean };
 type Part = { id: string; title: string; secs: Sec[] };
+/** chapters the TEI gives wrongly, by their verses' first ids, and what the page says of them */
+const LEFT_OUT: Record<string, string> = {
+  // chapter 22 again, with other misprints; the edition's own 21 is nowhere in the file
+  'strI-11-21': 'chapter 21 is missing from our source',
+};
 let failed = false;
 /** how many times over an id is given twice in the TEI, each time with words */
 function dupIds(p: string): number {
@@ -95,11 +100,14 @@ for (const p of want) {
   const odd = new Map<string, number>();
   let parted = 0, topicless = 0;
   let given = 0; // the edition's verses that hold any words
+  const missing: string[] = [];
   const taken = new Set<string>();
   for (const ch of chapters) {
     const ids = [...ch.matchAll(/<lg\b[^>]*xml:id="([^"]+)"/g)].map((m) => m[1]);
     const m0 = ids[0]?.match(/^([A-Za-z]+?)(B?)-(\d+)-(\d+|end)(?:-|$)/);
     if (!m0 || m0[1] !== pre) continue;
+    const gone = LEFT_OUT[m0[0].replace(/-$/, '')];
+    if (gone) { missing.push(gone); continue; }
     const id = `${num}.${m0[4]}${m0[2] ? 'b' : ''}`;
     const topics = [...ch.matchAll(/<p rend="topic">([\s\S]*?)<\/p>/g)].map((m) => strip(m[1])).join(' ');
     const topic = topics.split(/॥|।|\d/)[0].replace(/[`'’*\[\]]/g, '').trim();
@@ -168,7 +176,7 @@ for (const p of want) {
     `title: महाभारतम् · ${title}`,
     `title_en: The Mahābhārata, ${roman}parvan`,
     'work: महाभारतम्',
-    `place: the whole parvan, ${parts.length} adhyāyas (Kumbhakonam edition)`,
+    `place: the whole parvan, ${parts.filter((x) => !x.id.endsWith('.end')).length} adhyāyas (Kumbhakonam edition${missing.length ? `; ${missing.join('; ')}` : ''})`,
     'source:',
     '  edition: Mahābhārata, Kumbhakonam ed. (Southern Recension, Krishnacharya & Vyasacharya 1906-14), SARIT TEI',
     '  file: sa_mahAbhArata-kumbhakonam-sarit # data/texts.json (sha256-pinned)',

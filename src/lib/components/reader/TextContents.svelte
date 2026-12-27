@@ -203,7 +203,7 @@
   {#if meta.parts.length > 1}
     <Spine
       title="parts"
-      items={meta.parts.map((p, i) => ({ id: String(i), label: partLabel(p), script: 'devanagari' as const, sub: `${p.sections.length} sections` }))}
+      items={meta.parts.map((p, i) => ({ id: String(i), label: partLabel(p).split(' — ')[0], note: partLabel(p).split(' — ')[1], script: 'devanagari' as const, sub: `${p.sections.length} sections` }))}
       activeId={String(partIdx)}
       onpick={(i) => onpart(Number(i))}
     />

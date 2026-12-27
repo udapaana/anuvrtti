@@ -12,6 +12,8 @@ import type { Script } from '$lib/transliteration';
 
 /** One place in an ordered list: a reader chapter, a lesson, a path category. */
 export type SpineItem = {
+  /** a Sanskrit line under the label: what the chapter holds */
+  note?: string;
   id: string;
   /** The Devanagari or primary label. */
   label: string;
