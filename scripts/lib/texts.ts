@@ -253,9 +253,11 @@ function withCarried(id: string, ov: Overrides): Overrides {
   if (!fs.existsSync(f)) return ov;
   const c = JSON.parse(fs.readFileSync(f, 'utf-8')) as CarriedFile;
   for (const s of readText(id).sections) for (const k of wordKeys(s)) {
-    if (ov[s.id]?.[k]) continue;
+    const own = ov[s.id]?.[k];
+    // a word the author only wrote a note on keeps the reading it was judged to have
+    if (own && (own.split || !own.note || Object.keys(own).length > 1)) continue;
     const ps = c.words[k.replace(/#\d+$/, '')]?.[c.at[s.id]?.[k] ?? 0];
-    if (ps) (ov[s.id] ??= {})[k] = { carried: true, split: ps.map(([form, lemma, a, gloss]) => ({ form, lemma, ...(a === 0 ? { member: true } : { a }), ...(gloss ? { gloss } : {}) })) };
+    if (ps) (ov[s.id] ??= {})[k] = { ...(own ?? {}), carried: true, split: ps.map(([form, lemma, a, gloss]) => ({ form, lemma, ...(a === 0 ? { member: true } : { a }), ...(gloss ? { gloss } : {}) })) };
   }
   return ov;
 }

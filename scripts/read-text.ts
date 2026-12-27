@@ -274,7 +274,10 @@ for (const file of rest) {
       if (!books.has(f)) books.set(f, {});
       // what was said of a misprint goes when the word is mended
       const words = new Set(wordKeys(after.get(sid) as Section));
-      books.get(f)[sid] = Object.fromEntries(Object.entries({ ...(books.get(f)[sid] ?? {}), ...sec }).filter(([k]) => words.has(k))); touched.add(f);
+      const old = books.get(f)[sid] ?? {};
+      // word by word: a note leaves the word's analysis as it was, and an analysis its note
+      const both = Object.fromEntries(Object.entries(sec).map(([k, w]) => [k, { ...(old[k] ?? {}), ...(w as object) }]));
+      books.get(f)[sid] = Object.fromEntries(Object.entries({ ...old, ...both }).filter(([k]) => words.has(k))); touched.add(f);
     }
     for (const f of touched) fs.writeFileSync(path.join(dir, f), `# ${id}: the author's decisions (scripts/read-text.ts). Format: content/texts/OVERRIDES.md.\n` + stringify(books.get(f), { lineWidth: 0, collectionStyle: 'any', defaultStringType: 'PLAIN' } as any));
     if (Object.keys(corr).length) fs.writeFileSync(path.join(TEXTS_DIR, id, 'corrections.yaml'), stringify(corr, { lineWidth: 0 }));
