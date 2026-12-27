@@ -31,7 +31,7 @@ Two more follow it, each longer, and each already retold in the reader:
 
 ## The path
 
-89 readings we had and 365 written for it, in forty-three stages. A stage ends when its
+89 readings we had and 460 written for it, in forty-nine stages. A stage ends when its
 passages can be read, not when a date comes.
 
 By stage 10 a reader has seen 109 of the 111 words of the crab's tale. The
@@ -859,6 +859,155 @@ The enemy's brother asks for refuge: the counsel for and against, and Rāma's vo
 
 **Then the verses**: Rāmāyaṇa 11.1–9, condensed, One who asks for refuge. 295 words, 91% taught.
 
+### 44. The challenge
+
+Śakuni proposes a game of dice, the old king allows it, and Yudhiṣṭhira comes.
+
+| | reading | what it is for |
+|--:|---|---|
+| 455 | ex897 (new) | I do not come to peace |
+| 456 | ex898 (new) | hear from me the means of gaining it |
+| 457 | ex899 (new) | skilled at dice |
+| 458 | ex900 (new) | I shall win against him by a trick |
+| 459 | ex901 (new) | knowing the evils in gaming |
+| 460 | ex902 (new) | the door of Kali was at hand |
+| 461 | ex903 (new) | so act that because of gaming there may be no quarrel with your sons |
+| 462 | ex904 (new) | while I am near |
+| 463 | ex905 (new) | bring Yudhiṣṭhira this very day |
+| 464 | ex906 (new) | let a game of friends be held |
+| 465 | ex907 (new) | gaming is the root of evil |
+| 466 | ex908 (new) | but challenged, I never turn back |
+| 467 | ex909 (new) | when tomorrow had come |
+| 468 | ex910 (new) | in the morning they entered the lovely hall |
+
+**Then the verses**: Mahābhārata, Sabhā 76.59–83.63, condensed, The challenge. 388 words, 88% taught.
+
+### 45. The stakes
+
+Yudhiṣṭhira loses his wealth, his brothers, himself, and Draupadī.
+
+| | reading | what it is for |
+|--:|---|---|
+| 469 | ex911 (new) | when they had sat down there |
+| 470 | ex912 (new) | why do you praise gaming? |
+| 471 | ex913 (new) | I stand in the power of fate |
+| 472 | ex914 (new) | for my sake this uncle of mine, Śakuni, will play |
+| 473 | ex915 (new) | with that I play against you |
+| 474 | ex916 (new) | Śakuni said just this to Yudhiṣṭhira, "It is won" |
+| 475 | ex917 (new) | the city, the country, the land |
+| 476 | ex918 (new) | Nakula is my one stake |
+| 477 | ex919 (new) | with one who does not deserve it and is dear |
+| 478 | ex920 (new) | who in battle takes us like a boat to the far shore |
+| 479 | ex921 (new) | equal to whom in strength there is no man |
+| 480 | ex922 (new) | tell of wealth, if you have any not lost |
+| 481 | ex923 (new) | I myself would do the work |
+| 482 | ex924 (new) | while wealth was left |
+| 483 | ex925 (new) | win yourself back |
+| 484 | ex926 (new) | such a woman as a man would wish for |
+| 485 | ex927 (new) | the hall was shaken |
+| 486 | ex928 (new) | sighing like a snake |
+| 487 | ex929 (new) | Is it won? Is it won? |
+
+**Then the verses**: Mahābhārata, Sabhā 84.3–88.46, condensed, The stakes. 612 words, 90% taught.
+
+### 46. Draupadī's question
+
+Draupadī asks whether a man who has lost himself can stake another.
+
+| | reading | what it is for |
+|--:|---|---|
+| 488 | ex930 (new) | drunk with pride |
+| 489 | ex931 (new) | like a dog into the lair of lions |
+| 490 | ex932 (new) | Duryodhana has won you |
+| 491 | ex933 (new) | what prince would play with his wife as the stake? |
+| 492 | ex934 (new) | first the brothers were put down by the king |
+| 493 | ex935 (new) | yourself or me? |
+| 494 | ex936 (new) | he did not answer that Sūta, well or ill |
+| 495 | ex937 (new) | let the princess of Pañcāla speak this question |
+| 496 | ex938 (new) | what will helpless rivals do to you? |
+| 497 | ex939 (new) | she ran to where the women of the old king were |
+| 498 | ex940 (new) | he seized her by her long, dark hair |
+| 499 | ex941 (new) | and no one here blames it |
+| 500 | ex942 (new) | I am not able to decide your question rightly |
+| 501 | ex943 (new) | he would not give up dharma |
+| 502 | ex944 (new) | I do not think her won |
+
+**Then the verses**: Mahābhārata, Sabhā 89.13–90.25, condensed, Draupadī's question. 545 words, 88% taught.
+
+### 47. The cloth and the boons
+
+The cloth that has no end, and the boons that free the sons of Pāṇḍu.
+
+| | reading | what it is for |
+|--:|---|---|
+| 503 | ex945 (new) | bring here the garments |
+| 504 | ex946 (new) | having thrown down their own upper garments |
+| 505 | ex947 (new) | he began to drag away the cloth |
+| 506 | ex948 (new) | when a great calamity has come |
+| 507 | ex949 (new) | protect me, who have come for refuge |
+| 508 | ex950 (new) | another cloth of that form appeared again and again |
+| 509 | ex951 (new) | Duḥśāsana, tired and ashamed, sat down |
+| 510 | ex952 (new) | he dragged her |
+| 511 | ex953 (new) | save your daughter-in-law |
+| 512 | ex954 (new) | hold back your son |
+| 513 | ex955 (new) | on the thigh there will be death for you |
+| 514 | ex956 (new) | do no rash act |
+| 515 | ex957 (new) | a jackal cried aloud |
+| 516 | ex958 (new) | choose a boon from me |
+| 517 | ex959 (new) | let Yudhiṣṭhira be no slave |
+| 518 | ex960 (new) | Bhīmasena and Dhanañjaya, with their chariots and with their bows |
+| 519 | ex961 (new) | greed is for the ruin of dharma |
+| 520 | ex962 (new) | the good remember only good deeds |
+
+**Then the verses**: Mahābhārata, Sabhā 90.38–95.17, condensed, The cloth and the boons. 760 words, 85% taught.
+
+### 48. Kṛṣṇa asks for peace
+
+Kṛṣṇa speaks for peace, and the elders speak after him.
+
+| | reading | what it is for |
+|--:|---|---|
+| 521 | ex963 (new) | the hall that seemed to blaze with splendour |
+| 522 | ex964 (new) | when the great king was rising |
+| 523 | ex965 (new) | then all was silent |
+| 524 | ex966 (new) | I have come to ask for this |
+| 525 | ex967 (new) | having put dharma and gain behind them |
+| 526 | ex968 (new) | peace rests with you, king, and with me |
+| 527 | ex969 (new) | ready to serve, ready to fight |
+| 528 | ex970 (new) | all the kings honoured these words with their hearts |
+| 529 | ex971 (new) | but I am not my own master |
+| 530 | ex972 (new) | let it please you too |
+| 531 | ex973 (new) | do not despise the fortune that is coming |
+| 532 | ex974 (new) | do not go into the power of anger |
+| 533 | ex975 (new) | afterwards you will be sorry |
+| 534 | ex976 (new) | I do not grieve for you, Duryodhana |
+
+**Then the verses**: Mahābhārata, Udyoga 94.1–125.21, condensed, Kṛṣṇa asks for peace. 538 words, 85% taught.
+
+### 49. Not a needle's point
+
+Duryodhana will not give a needle's point of land.
+
+| | reading | what it is for |
+|--:|---|---|
+| 535 | ex977 (new) | all of you blame me alone |
+| 536 | ex978 (new) | without having bowed to the enemies |
+| 537 | ex979 (new) | as much as one would pierce with the point of a sharp needle |
+| 538 | ex980 (new) | you will get a hero's bed |
+| 539 | ex981 (new) | breathing hard, like a great snake |
+| 540 | ex982 (new) | let not the warriors perish because of you |
+| 541 | ex983 (new) | Vidura brought Gāndhārī |
+| 542 | ex991 (new) | he will lose power and life |
+| 543 | ex984 (new) | do the word of your friends |
+| 544 | ex985 (new) | we shall seize Hṛṣīkeśa by force |
+| 545 | ex986 (new) | Sātyaki soon came to know their wicked intention |
+| 546 | ex987 (new) | you think me alone, out of delusion |
+| 547 | ex988 (new) | they closed their eyes |
+| 548 | ex989 (new) | now I shall go to Yudhiṣṭhira |
+| 549 | ex990 (new) | fight by the law of kings |
+
+**Then the verses**: Mahābhārata, Udyoga 127.1–132.34, condensed, Not a needle's point. 785 words, 85% taught.
+
 ## Rules for the path
 
 1. **A word that matters comes back.** The aim is that every word of the goal tale
@@ -1026,11 +1175,13 @@ everyday words the path has missed (पृथिवी, जगत्, सेन�
 
 ## Order of work
 
-The forty-three stages are written. The crab opens from stage 10, four passages of the
+The forty-nine stages are written. The crab opens from stage 10, four passages of the
 Ayodhyākāṇḍa from stages 16 to 19, three from the last books of the Mahābhārata
 from stages 20 to 22, and two stories of the Bhāgavata, Dhruva from stages 23 to 27
 and Prahlāda from stages 28 to 36. Arjuna's choice, from the Udyogaparvan, is stage 37, and Hanūmat's coming to Sītā, from the Sundarakāṇḍa,
-stages 38 to 41. Vibhīṣaṇa's coming to Rāma, from the Yuddhakāṇḍa, is stages 42 and 43. The man and the
+stages 38 to 41. Vibhīṣaṇa's coming to Rāma, from the Yuddhakāṇḍa, is stages 42 and 43. The game of dice,
+from the Sabhāparvan, is stages 44 to 47, and Kṛṣṇa's embassy, from the Udyogaparvan,
+stages 48 and 49. The man and the
 tiger (ex257), once in stage 4, is left to the reference: it takes one noun through
 its cases, which stage 1 has done. The order is in `content/path.yaml`, and `bun
 run path` holds it to the rules (`--list` shows the new words of each reading).
