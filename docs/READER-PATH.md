@@ -31,7 +31,7 @@ Two more follow it, each longer, and each already retold in the reader:
 
 ## The path
 
-89 readings we had and 599 written for it, in fifty-eight stages. A stage ends when its
+89 readings we had and 629 written for it, in sixty stages. A stage ends when its
 passages can be read, not when a date comes.
 
 By stage 10 a reader has seen 109 of the 111 words of the crab's tale. The
@@ -1226,7 +1226,55 @@ The two sides agree on the laws of the war, युधिष्ठिरः loses
 | 687 | ex1129 (new) | so in the battle one was slain by many |
 | 688 | ex1130 (new) | this one lies alone, slain by six great chariot-warriors |
 
-**Then the verses**: Rāmāyaṇa 33.18–22, condensed, Abhimanyu. 382 words, 88% taught.
+**Then the verses**: Mahābhārata, Droṇa 33.18–49.22, condensed, Abhimanyu. 382 words, 88% taught.
+
+### 59. Arjuna’s vow
+
+Arjuna comes home to a silent camp, hears how his son died, and swears to kill Jayadratha before the next sunset; Droṇa promises to guard him.
+
+| | reading | what it is for |
+|--:|---|---|
+| 689 | ex1131 (new) | my heart is afraid, Keśava |
+| 690 | ex1132 (new) | today the drums do not sound |
+| 691 | ex1133 (new) | I do not see Abhimanyu, and you do not welcome me |
+| 692 | ex1134 (new) | and I did not teach him the way out of the army |
+| 693 | ex1135 (new) | we were not able even to look at Droṇa's army |
+| 694 | ex1136 (new) | the child entered that army as Garuḍa enters the ocean |
+| 695 | ex1137 (new) | so that tiger among men reached the world of heaven |
+| 696 | ex1138 (new) | having sighed "Oh, my son!", he fell to the ground |
+| 697 | ex1139 (new) | I promise you truly: tomorrow I shall slay Jayadratha |
+| 698 | ex1140 (new) | right here I shall enter the blazing fire |
+| 699 | ex1141 (new) | the sons of Pāṇḍu will not see me |
+| 700 | ex1142 (new) | my armies will fight for your protection |
+| 701 | ex1143 (new) | Arjuna is greater than you |
+| 702 | ex1144 (new) | I shall form that formation which Pārtha will not cross |
+
+**Then the verses**: Mahābhārata, Droṇa 72.8–74.35, condensed, Arjuna’s vow. 282 words, 91% taught.
+
+### 60. The death of Jayadratha
+
+Arjuna passes his teacher, waters his horses among the enemy, and takes Jayadratha's head by a darkness Kṛṣṇa makes; the father's curse falls on the father.
+
+| | reading | what it is for |
+|--:|---|---|
+| 703 | ex1145 (new) | stay behind all |
+| 704 | ex1146 (new) | he shone like the risen sun |
+| 705 | ex1147 (new) | by your grace I wish to enter this army |
+| 706 | ex1148 (new) | leaving Droṇa, let us go |
+| 707 | ex1149 (new) | you are my teacher, not an enemy |
+| 708 | ex1150 (new) | the horses are weary, and the king of the Sindhus is far off |
+| 709 | ex1151 (new) | he made them drink water |
+| 710 | ex1152 (new) | Kuntī's son attacked Jayadratha |
+| 711 | ex1153 (new) | he did not see an opening |
+| 712 | ex1154 (new) | at that very time you must strike |
+| 713 | ex1155 (new) | the darkness took away the light of the sun |
+| 714 | ex1156 (new) | that arrow took off the head of the king of the Sindhus |
+| 715 | ex1157 (new) | act so that this head does not fall to the ground |
+| 716 | ex1158 (new) | make this head fall in his lap |
+| 717 | ex1159 (new) | his head too burst in a hundred pieces |
+| 718 | ex1160 (new) | Yudhiṣṭhira knew that the king of the Sindhus was slain |
+
+**Then the verses**: Mahābhārata, Droṇa 87.1–147.73, condensed, The death of Jayadratha. 208 words, 89% taught.
 
 ## Rules for the path
 
