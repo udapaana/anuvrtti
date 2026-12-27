@@ -104,7 +104,7 @@ for (const p of want) {
     const topics = [...ch.matchAll(/<p rend="topic">([\s\S]*?)<\/p>/g)].map((m) => strip(m[1])).join(' ');
     const topic = topics.split(/॥|।|\d/)[0].replace(/[`'’*\[\]]/g, '').trim();
     if (!topic) topicless++;
-    const part: Part = { id, title: `अध्यायः ${DIG(+m0[4] || 0)}${m0[2] ? ' (परिशिष्टम्)' : ''}${topic ? ` · ${topic}` : ''}`, secs: [] };
+    const part: Part = { id, title: m0[4] === 'end' ? 'अन्त्याः श्लोकाः' : `अध्यायः ${DIG(+m0[4])}${m0[2] ? ' (परिशिष्टम्)' : ''}${topic ? ` — ${topic}` : ''}`, secs: [] };
     if (parts.some((x) => x.id === id)) throw new Error(`${p}: adhyāya ${id} twice`);
     const add = (sid: string, lines: string[], speaker = false) => {
       lines = lines.filter((l) => /[\u0904-\u0939]/.test(l));

@@ -119,14 +119,18 @@ function pada(at: string, t: string): P | null {
   if (an.member && !f[3]) say(at, `the member ${f[0]} has no gloss`);
   return { form: dev(f[0].replace(/-$/, '')), lemma: dev(f[1].replace(/^√|-$/g, '')), ...(an.member ? { member: true } : { a: an.a }), ...(f[3] ? { gloss: f[3] } : {}) };
 }
+/** how many letters two words differ by */
+function apart(a: string, b: string): number {
+  const d = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array(b.length).fill(0)]);
+  for (let j = 0; j <= b.length; j++) d[0][j] = j;
+  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+  return d[a.length][b.length];
+}
 /** do the padas, run together, come near the printed word? a slip of copying is caught, not a wrong cut */
 function near(at: string, surface: string, ps: P[]) {
   const bone = (s: string) => iast(s).toLowerCase().replace(/[aāiīuūṛeaiouyvrḥsśṣmṃnñṅṇ']/g, '').replace(/[kgṅ]h?/g, 'k').replace(/[cj]h?/g, 'c').replace(/[ṭḍtd]h?/g, 't').replace(/[pb]h?/g, 'p').replace(/(.)\1+/g, '$1');
   const a = bone(surface), b = bone(ps.map((p) => p.form).join(''));
-  const d = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array(b.length).fill(0)]);
-  for (let j = 0; j <= b.length; j++) d[0][j] = j;
-  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
-  if (d[a.length][b.length] > Math.max(2, ps.length)) say(at, `${ps.map((p) => iast(p.form)).join(' + ')} does not make ${iast(surface)}`);
+  if (apart(a, b) > Math.max(2, ps.length)) say(at, `${ps.map((p) => iast(p.form)).join(' + ')} does not make ${iast(surface)}`);
 }
 
 for (const file of rest) {
@@ -161,7 +165,11 @@ for (const file of rest) {
     if (/^n\s/.test(body)) { o.note = body.slice(2).trim(); continue; }
     let surface = w.surface;
     const c = body.match(/^=>\s*(\S+)\s*=\s*(.*)$/);
-    if (c) { o.to = surface = dev(c[1]); body = `= ${c[2]}`; }
+    if (c) {
+      o.to = surface = dev(c[1]); body = `= ${c[2]}`;
+      // a misprint is a letter or two
+      if (apart(w.surface, surface) > 3) say(at, `${c[1]} is too far from what is printed, ${iast(w.surface)}`);
+    }
     if (!body.startsWith('=')) { say(at, `"${body.slice(0, 40)}": neither =, =>, n, g nor a`); continue; }
     const ps = body.slice(1).split(/\s\+\s/).map((x) => pada(at, x));
     if (ps.every(Boolean)) { o.split = ps as P[]; near(at, surface, o.split); if (o.split.at(-1)!.member) say(at, 'ends in a compound member'); }

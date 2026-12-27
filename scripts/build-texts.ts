@@ -34,7 +34,8 @@ const OUT = path.join(ROOT, 'static/data/texts');
 const WASM_DIR = path.join(ROOT, 'static/wasm/vidyut-prakriya/');
 
 export const CREDIT =
-  'Meanings: Monier-Williams, A Sanskrit-English Dictionary (1899), digitised by the Cologne Digital Sanskrit Dictionaries (CDSL), CC BY-SA 4.0 — adapted (first senses only); this adaptation is CC BY-SA 4.0 too. Analysis: vidyut (MIT). Text: GRETIL, CC BY-NC-SA 4.0.';
+  'Meanings: Monier-Williams, A Sanskrit-English Dictionary (1899), digitised by the Cologne Digital Sanskrit Dictionaries (CDSL), CC BY-SA 4.0 — adapted (first senses only); this adaptation is CC BY-SA 4.0 too. Analysis: vidyut (MIT).';
+const textCredit = (licence?: string) => (/SARIT/.test(licence ?? '') ? ' Text: SARIT, CC BY-SA 3.0.' : ' Text: GRETIL, CC BY-NC-SA 4.0.');
 
 export type Source = 'vidyut' | 'pick' | 'author' | 'none';
 export type OutPada = {
@@ -520,7 +521,7 @@ if (import.meta.main) {
     const originalOf = (sid: string): string | undefined => (modern(tr[sid]) ? original(tr[sid]) : undefined);
     const adapted = Object.entries(tr).some(([k, e]) => k !== 'source' && (e as any)?.modern);
     const drafts = draftParts(id);
-    const meta = { id, title: t.title, title_en: t.title_en, work: t.work, place: t.place, source: t.source, credit: CREDIT,
+    const meta = { id, title: t.title, title_en: t.title_en, work: t.work, place: t.place, source: t.source, credit: CREDIT + textCredit((t.source as any)?.licence),
       ...(tr.source ? { translation: { ...tr.source, ...(adapted ? { adapted: true } : {}) } } : {}),
       ...(ours.source ? { translationOurs: ours.source } : {}), parts: [] as any[] };
     for (const part of parts) {

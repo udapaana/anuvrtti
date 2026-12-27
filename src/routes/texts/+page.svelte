@@ -14,8 +14,8 @@
     always has (saved copies and old links still work), read through the graded
     reader's own page, and this door lights there too.
 
-    Two shelves: works given whole, and the epics as the Natesan books condense
-    them — the poet's own verses, chosen and kept in order.
+    Three shelves: works given whole, the Mahābhārata by its parvans, and the
+    epics as the Natesan books condense them — the poet's own verses, chosen and kept in order.
   */
   type T = { id: string; title: string; title_en: string; work?: string; place?: string; sections: number; words: number; parts: number; stories?: number };
   type Story = { title: string; title_en?: string; first: string; part: string; stories?: Story[] };
@@ -67,9 +67,12 @@
   const storyHref = (id: string, s: Story) =>
     `/reader/text/${id}?part=${encodeURIComponent(s.part)}&section=${encodeURIComponent(s.first)}`;
 
+  /** the whole Mahābhārata is a text to a parvan */
+  const parvan = (t: T) => /^mahabharata-\d/.test(t.id);
   const condensed = (t: T) => t.id.endsWith('-condensed');
   const shelves = $derived([
-    { dev: 'ग्रन्थाः', label: 'whole works', items: texts.filter((t) => !condensed(t)) },
+    { dev: 'ग्रन्थाः', label: 'whole works', items: texts.filter((t) => !condensed(t) && !parvan(t)) },
+    { dev: 'महाभारतम्', label: 'whole, parvan by parvan', items: texts.filter(parvan) },
     { dev: 'संक्षेपाः', label: 'the epics, condensed', items: texts.filter(condensed) }
   ].filter((s) => s.items.length));
   const count = (n: number) => n.toLocaleString('en');

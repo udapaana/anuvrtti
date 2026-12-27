@@ -68,9 +68,9 @@
     return shortId(id, pid);
   }
 
-  /* A speaker's line ("Śuka said", 10.29.12.0) has no tile of its own: it
+  /* A speaker's line ("Śuka said", 10.29.12.0, or in the Mahābhārata 10-1-7x) has no tile of its own: it
      would nearly double the grid, and the verse it introduces stands for it. */
-  const isSpeaker = (id: string) => /\.0$/.test(id);
+  const isSpeaker = (id: string) => /\.0$|-\d+x$/.test(id);
   const tiles = $derived(sections.filter((id) => !isSpeaker(id)));
   const focusedTile = $derived.by(() => {
     if (!focusedId || !isSpeaker(focusedId)) return focusedId;
