@@ -31,7 +31,7 @@ Two more follow it, each longer, and each already retold in the reader:
 
 ## The path
 
-89 readings we had and 707 written for it, in sixty-five stages. A stage ends when its
+89 readings we had and 724 written for it, in sixty-six stages. A stage ends when its
 passages can be read, not when a date comes.
 
 By stage 10 a reader has seen 109 of the 111 words of the crab's tale. The
@@ -610,7 +610,7 @@ The boy teaches his friends.
 | 305 | ex747 (new) | what befits a man |
 | 306 | ex748 (new) | pleasure comes unsought |
 | 307 | ex749 (new) | where a childhood goes |
-| 308 | ex773 (new) | where the rest goes |
+| 308 | ex773 (new) | where the rest passes |
 | 309 | ex750 (new) | dearer than life |
 | 310 | ex751 (new) | like a silkworm |
 | 311 | ex752 (new) | a life spent on the family |
@@ -650,7 +650,7 @@ The Man-Lion, and how each word of the boon was kept.
 
 | | reading | what it is for |
 |--:|---|---|
-| 330 | ex768 (new) | "What can he do?" |
+| 330 | ex768 (new) | "What can this one do?" |
 | 331 | ex777 (new) | a moth in the fire |
 | 332 | ex769 (new) | the snake and Garuḍa |
 | 333 | ex770 (new) | as a snake seizes a mouse |
@@ -670,7 +670,7 @@ The boy's prayer.
 |--:|---|---|
 | 339 | ex781 (new) | "Child, go near him" |
 | 340 | ex782 (new) | a hand on the head |
-| 341 | ex783 (new) | a voice that stumbles for love |
+| 341 | ex783 (new) | a voice that stumbles with love |
 | 342 | ex784 (new) | who is the better |
 | 343 | ex785 (new) | one whose pride is great |
 | 344 | ex786 (new) | the face and its reflection |
@@ -712,11 +712,11 @@ From the Udyogaparvan. Arjuna and Duryodhana come to Kṛṣṇa on one day: one
 | 362 | ex804 (new) | they find him asleep |
 | 363 | ex805 (new) | one at the head, one at the feet |
 | 364 | ex806 (new) | whom he saw first |
-| 365 | ex807 (new) | why have you come? |
+| 365 | ex807 (new) | what is the reason for the coming? |
 | 366 | ex808 (new) | Duryodhana asks for help |
 | 367 | ex809 (new) | first come |
 | 368 | ex810 (new) | help for both |
-| 369 | ex811 (new) | the younger chooses first |
+| 369 | ex811 (new) | the young are to choose first |
 | 370 | ex812 (new) | a host of cowherds |
 | 371 | ex813 (new) | the other side |
 | 372 | ex814 (new) | Arjuna chooses |
@@ -754,7 +754,7 @@ What Rāma looks like, how he keeps the law, and who his messenger is.
 
 | | reading | what it is for |
 |--:|---|---|
-| 389 | ex831 (new) | how was there a coming together of monkeys and men? |
+| 389 | ex831 (new) | how did monkeys and men come together? |
 | 390 | ex832 (new) | grief may not enter me |
 | 391 | ex833 (new) | he began to describe Rāma as he truly is |
 | 392 | ex834 (new) | equal to the sun |
@@ -763,12 +763,12 @@ What Rāma looks like, how he keeps the law, and who his messenger is.
 | 395 | ex837 (new) | the maker of the bounds |
 | 396 | ex838 (new) | his brother Saumitri |
 | 397 | ex839 (new) | that grief was born of the loss of you |
-| 398 | ex840 (new) | let fall on the earth by you |
+| 398 | ex840 (new) | you let fall on the earth |
 | 399 | ex841 (new) | he laid them, beautiful to see, on his lap |
 | 400 | ex842 (new) | he will soon reach you |
 | 401 | ex843 (new) | both made an agreement |
 | 402 | ex844 (new) | the lord of the bears and monkeys |
-| 403 | ex845 (new) | know me to be Hanūmat |
+| 403 | ex845 (new) | know that I am Hanūmat |
 | 404 | ex846 (new) | to the ten quarters |
 | 405 | ex847 (new) | known in the world as Hanūmat |
 | 406 | ex848 (new) | for your trust |
@@ -832,7 +832,7 @@ Good advice to Rāvaṇa, and what it earned.
 | 437 | ex879 (new) | but fie on you |
 | 438 | ex880 (new) | he flew up with four Rākṣasas |
 | 439 | ex881 (new) | but these harsh, untrue words of yours I do not bear |
-| 440 | ex882 (new) | the speaker and the hearer are hard to find |
+| 440 | ex882 (new) | the speaker and the hearer |
 | 441 | ex883 (new) | be happy without me |
 
 **Then the verses**: Rāmāyaṇa 9.7–1, condensed, Vibhīṣaṇa speaks. 204 words, 89% taught.
@@ -847,7 +847,7 @@ The enemy's brother asks for refuge: the counsel for and against, and Rāma's vo
 | 443 | ex885 (new) | I, known as Vibhīṣaṇa |
 | 444 | ex886 (new) | as a perverse man does not accept medicine |
 | 445 | ex887 (new) | I have come to Rāghava for refuge |
-| 446 | ex888 (new) | know that Vibhīṣaṇa to have been sent by Rāvaṇa |
+| 446 | ex888 (new) | know that this Vibhīṣaṇa has been sent by Rāvaṇa |
 | 447 | ex889 (new) | his coming is fitting |
 | 448 | ex890 (new) | seeking the kingdom |
 | 449 | ex891 (new) | I would not by any means forsake him |
@@ -865,16 +865,16 @@ The enemy's brother asks for refuge: the counsel for and against, and Rāma's vo
 
 | | reading | what it is for |
 |--:|---|---|
-| 455 | ex897 (new) | I do not come to peace |
-| 456 | ex898 (new) | hear from me the means of gaining it |
+| 455 | ex897 (new) | I find no peace |
+| 456 | ex898 (new) | hear from me the means |
 | 457 | ex899 (new) | skilled at dice |
 | 458 | ex900 (new) | I shall win against him by a trick |
-| 459 | ex901 (new) | knowing the evils in gaming |
+| 459 | ex901 (new) | knowing the evils of gaming |
 | 460 | ex902 (new) | the door of Kali was at hand |
-| 461 | ex903 (new) | so act that because of gaming there may be no quarrel with your sons |
+| 461 | ex903 (new) | act so that gaming may cause no quarrel with your sons |
 | 462 | ex904 (new) | while I am near |
 | 463 | ex905 (new) | bring Yudhiṣṭhira this very day |
-| 464 | ex906 (new) | let a game of friends be held |
+| 464 | ex906 (new) | let a game among friends be held |
 | 465 | ex907 (new) | gaming is the root of evil |
 | 466 | ex908 (new) | but challenged, I never turn back |
 | 467 | ex909 (new) | when tomorrow had come |
@@ -896,10 +896,10 @@ Yudhiṣṭhira loses his wealth, his brothers, himself, and Draupadī.
 | 474 | ex916 (new) | Śakuni said just this to Yudhiṣṭhira, "It is won" |
 | 475 | ex917 (new) | the city, the country, the land |
 | 476 | ex918 (new) | Nakula is my one stake |
-| 477 | ex919 (new) | with one who does not deserve it and is dear |
-| 478 | ex920 (new) | who in battle takes us like a boat to the far shore |
-| 479 | ex921 (new) | equal to whom in strength there is no man |
-| 480 | ex922 (new) | name your wealth, if you have any not lost |
+| 477 | ex919 (new) | who does not deserve it and is dear |
+| 478 | ex920 (new) | takes us in battle like a boat to the far shore |
+| 479 | ex921 (new) | no man is his equal in strength |
+| 480 | ex922 (new) | name your wealth, if you have any that is not lost |
 | 481 | ex923 (new) | I myself would do the work |
 | 482 | ex924 (new) | while wealth was left |
 | 483 | ex925 (new) | win yourself back |
@@ -923,7 +923,7 @@ Draupadī asks whether a man who has lost himself can stake another.
 | 492 | ex934 (new) | first the brothers were put down by the king |
 | 493 | ex935 (new) | yourself or me? |
 | 494 | ex936 (new) | he did not answer that Sūta, well or ill |
-| 495 | ex937 (new) | let the princess of Pañcāla speak this question |
+| 495 | ex937 (new) | let the princess of Pañcāla ask this question |
 | 496 | ex938 (new) | what will helpless rivals do to you? |
 | 497 | ex939 (new) | she ran to where the women of the old king were |
 | 498 | ex940 (new) | he seized her by her long, dark hair |
@@ -941,22 +941,22 @@ The cloth that has no end, and the boons that free the sons of Pāṇḍu.
 | | reading | what it is for |
 |--:|---|---|
 | 503 | ex945 (new) | bring here the garments |
-| 504 | ex946 (new) | having thrown down their own upper garments |
+| 504 | ex946 (new) | threw down their own upper garments |
 | 505 | ex947 (new) | he began to drag away the cloth |
 | 506 | ex948 (new) | when a great calamity has come |
-| 507 | ex949 (new) | protect me, who have come for refuge |
+| 507 | ex949 (new) | protect me, for I have come for refuge |
 | 508 | ex950 (new) | another cloth of that form appeared again and again |
 | 509 | ex951 (new) | Duḥśāsana, tired and ashamed, sat down |
 | 510 | ex952 (new) | he dragged her |
 | 511 | ex953 (new) | save your daughter-in-law |
 | 512 | ex954 (new) | hold back your son |
-| 513 | ex955 (new) | on the thigh there will be death for you |
-| 514 | ex956 (new) | do no rash act |
+| 513 | ex955 (new) | there will be death for you on the thigh |
+| 514 | ex956 (new) | do nothing rash |
 | 515 | ex957 (new) | a jackal cried aloud |
 | 516 | ex958 (new) | choose a boon from me |
 | 517 | ex959 (new) | let Yudhiṣṭhira be no slave |
 | 518 | ex960 (new) | Bhīmasena and Dhanañjaya, with their chariots and with their bows |
-| 519 | ex961 (new) | greed is for the ruin of dharma |
+| 519 | ex961 (new) | greed leads to the ruin of dharma |
 | 520 | ex962 (new) | the good remember only good deeds |
 
 **Then the verses**: Mahābhārata, Sabhā 90.38–95.17, condensed, The cloth and the boons. 760 words, 85% taught.
@@ -968,17 +968,17 @@ Kṛṣṇa speaks for peace, and the elders speak after him.
 | | reading | what it is for |
 |--:|---|---|
 | 521 | ex963 (new) | the hall that seemed to blaze with splendour |
-| 522 | ex964 (new) | when the great king was rising |
+| 522 | ex964 (new) | as the great king rose |
 | 523 | ex965 (new) | then all was silent |
 | 524 | ex966 (new) | I have come to ask for this |
-| 525 | ex967 (new) | having put dharma and gain behind them |
+| 525 | ex967 (new) | have put dharma and gain behind them |
 | 526 | ex968 (new) | peace rests with you, king, and with me |
 | 527 | ex969 (new) | ready to serve, ready to fight |
-| 528 | ex970 (new) | all the kings honoured these words with their hearts |
+| 528 | ex970 (new) | all the kings honoured these words in their hearts |
 | 529 | ex971 (new) | but I am not my own master |
 | 530 | ex972 (new) | let it please you too |
 | 531 | ex973 (new) | do not despise the fortune that is coming |
-| 532 | ex974 (new) | do not go into the power of anger |
+| 532 | ex974 (new) | do not fall into the power of anger |
 | 533 | ex975 (new) | afterwards you will be sorry |
 | 534 | ex976 (new) | I do not grieve for you, Duryodhana |
 
@@ -998,7 +998,7 @@ Duryodhana will not give a needle's point of land.
 | 540 | ex982 (new) | let not the warriors perish because of you |
 | 541 | ex983 (new) | Vidura brought Gāndhārī |
 | 542 | ex991 (new) | he will lose power and life |
-| 543 | ex984 (new) | do the word of your friends |
+| 543 | ex984 (new) | do as your friends say |
 | 544 | ex985 (new) | we shall seize Hṛṣīkeśa by force |
 | 545 | ex986 (new) | Sātyaki soon came to know their wicked intention |
 | 546 | ex987 (new) | you think me alone, out of delusion |
@@ -1015,8 +1015,8 @@ Kṛṣṇa returns, each side chooses a commander, and the armies march out. Th
 | | reading | what it is for |
 |--:|---|---|
 | 550 | ex992 (new) | I spoke to him in the hall words that were true and good |
-| 551 | ex993 (new) | I see the fourth, punishment |
-| 552 | ex994 (new) | to Kurukṣetra they have marched out |
+| 551 | ex993 (new) | I see the fourth means, punishment |
+| 552 | ex994 (new) | have marched out to Kurukṣetra |
 | 553 | ex995 (new) | seven armies have come together for victory |
 | 554 | ex996 (new) | but let Dhṛṣṭadyumna be the commander |
 | 555 | ex997 (new) | Vāsudeva and Dhanañjaya blew two conches |
@@ -1040,7 +1040,7 @@ The two sides agree on the laws of the war, युधिष्ठिरः loses
 | 564 | ex1006 (new) | the Somakas, the Kurus and the sons of Pāṇḍu made an agreement |
 | 565 | ex1007 (new) | and those who have gone out from the middle of the army |
 | 566 | ex1008 (new) | a chariot-fighter is to be fought by a chariot-fighter |
-| 567 | ex1009 (new) | he is never to be killed |
+| 567 | ex1009 (new) | is never to be killed |
 | 568 | ex1010 (new) | king Yudhiṣṭhira fell into grief |
 | 569 | ex1011 (new) | this array cannot be broken |
 | 570 | ex1012 (new) | how can we fight with Dhṛtarāṣṭra's sons? |
@@ -1069,8 +1069,8 @@ The two sides agree on the laws of the war, युधिष्ठिरः loses
 | 584 | ex1026 (new) | I am not able to stand |
 | 585 | ex1027 (new) | I do not long for victory, Kṛṣṇa |
 | 586 | ex1028 (new) | for how, having killed our own people, should we be happy, Mādhava? |
-| 587 | ex1029 (new) | ah, a great sin have we resolved to do |
-| 588 | ex1030 (new) | having said to Govinda "I shall not fight", he became silent |
+| 587 | ex1029 (new) | ah, we have resolved to commit a great sin |
+| 588 | ex1030 (new) | said to Govinda, "I shall not fight," and became silent |
 | 589 | ex1031 (new) | having looked to your own dharma too, you ought not to waver |
 | 590 | ex1032 (new) | if you do not fight this battle, which accords with dharma |
 | 591 | ex1033 (new) | the great chariot-warriors will think you withdrew from the battle out of fear |
@@ -1088,19 +1088,19 @@ The two sides agree on the laws of the war, युधिष्ठिरः loses
 |--:|---|---|
 | 595 | ex1037 (new) | no one stays even for a moment without doing work |
 | 596 | ex1038 (new) | in the three worlds there is nothing for me to do |
-| 597 | ex1039 (new) | having laid all works on me |
+| 597 | ex1039 (new) | lay all works on me |
 | 598 | ex1040 (new) | one's own dharma, though without merit, is better than another's dharma well done |
-| 599 | ex1041 (new) | he who, not leaning on the fruit of work, does the work that is to be done |
+| 599 | ex1041 (new) | he who does the work that is to be done, not leaning on the fruit of work |
 | 600 | ex1042 (new) | I am Time, which makes an end of the worlds |
-| 601 | ex1043 (new) | even without you they all will not be |
+| 601 | ex1043 (new) | all the fighters will cease to be |
 | 602 | ex1044 (new) | be only the instrument, Savyasācin |
 | 603 | ex1045 (new) | but if out of pride you will not hear |
 | 604 | ex1046 (new) | nature will set you to the task |
-| 605 | ex1047 (new) | that you will do, even against your will |
+| 605 | ex1047 (new) | you will do, even against your will |
 | 606 | ex1048 (new) | the Lord stands in the heart of all beings |
 | 607 | ex1049 (new) | to him alone go for refuge with your whole being |
 | 608 | ex1050 (new) | I shall free you from all sins; do not grieve |
-| 609 | ex1051 (new) | I shall do your word |
+| 609 | ex1051 (new) | I shall do as you say |
 
 **Then the verses**: Mahābhārata, Bhīṣma 27.5–42.73, condensed, Kṛṣṇa's answer. 216 words, 95% taught.
 
@@ -1111,22 +1111,22 @@ The two sides agree on the laws of the war, युधिष्ठिरः loses
 | | reading | what it is for |
 |--:|---|---|
 | 610 | ex1052 (new) | the great chariot-warriors let out a great shout |
-| 611 | ex1053 (new) | on foot alone, his hands joined, he went |
+| 611 | ex1053 (new) | only on foot, his hands joined, he went |
 | 612 | ex1054 (new) | having left us, where are you going? |
 | 613 | ex1055 (new) | this king will fight after honouring all his elders |
 | 614 | ex1056 (new) | this king, afraid, is going to Bhīṣma for refuge |
 | 615 | ex1057 (new) | he went quickly to Bhīṣma |
-| 616 | ex1058 (new) | give me leave, father, and give blessings |
+| 616 | ex1058 (new) | give me leave, father, and give me your blessing |
 | 617 | ex1059 (new) | I am pleased, son; fight, win victory |
 | 618 | ex1060 (new) | a man is the slave of wealth, but wealth is no one's slave |
-| 619 | ex1061 (new) | he went toward the teacher's chariot |
-| 620 | ex1062 (new) | certain is your victory, king, whose counsellor is Hari |
+| 619 | ex1061 (new) | he went towards the teacher's chariot |
+| 620 | ex1062 (new) | your victory is certain, king, you whose counsellor is Hari |
 | 621 | ex1063 (new) | I am not to be slain; fight, win victory |
 | 622 | ex1064 (new) | having honoured his uncle too, the lord of the Madras |
 | 623 | ex1065 (new) | choose us, son of Rādhā, as long as Bhīṣma is not slain |
 | 624 | ex1066 (new) | I shall not do what displeases Dhṛtarāṣṭra's son, Keśava |
-| 625 | ex1067 (new) | whoever chooses us, him I choose for help |
-| 626 | ex1068 (new) | having left the Kauravas, he went to the army of the sons of Pāṇḍu |
+| 625 | ex1067 (new) | I choose as a helper whoever chooses us |
+| 626 | ex1068 (new) | he left the Kauravas, and went to the army of the sons of Pāṇḍu |
 
 **Then the verses**: Mahābhārata, Bhīṣma 43.6–102, condensed, Yudhiṣṭhira asks leave. 268 words, 93% taught.
 
@@ -1136,18 +1136,18 @@ The two sides agree on the laws of the war, युधिष्ठिरः loses
 
 | | reading | what it is for |
 |--:|---|---|
-| 627 | ex1069 (new) | Bhīṣma ran toward Dhanañjaya |
+| 627 | ex1069 (new) | Bhīṣma ran towards Dhanañjaya |
 | 628 | ex1070 (new) | Bhīṣma let go blazing arrows, like snakes |
 | 629 | ex1071 (new) | making Bhīṣma's arrows vain, he moved in circles |
 | 630 | ex1072 (new) | Pārtha was fighting gently |
 | 631 | ex1073 (new) | today I myself slay Bhīṣma for the sake of the sons of Pāṇḍu |
 | 632 | ex1074 (new) | he remembered the wheel Sudarśana |
-| 633 | ex1075 (new) | having leapt down from the chariot, Kṛṣṇa ran at Bhīṣma |
+| 633 | ex1075 (new) | he leapt down from the chariot and ran at Bhīṣma |
 | 634 | ex1076 (new) | having seen the god running at him, Bhīṣma was not afraid |
 | 635 | ex1077 (new) | come, come, lord of the gods; let there be homage to you |
-| 636 | ex1078 (new) | for me, even slain by you, there is good in this world and in the next |
+| 636 | ex1078 (new) | even if I am slain by you, there is good for me in this world and in the next |
 | 637 | ex1079 (new) | Pārtha too leapt down from the chariot and quickly ran after him |
-| 638 | ex1080 (new) | at the tenth step he somehow held Hari back |
+| 638 | ex1080 (new) | at the tenth step he somehow held back Hari |
 | 639 | ex1081 (new) | draw back your anger; you are the refuge of the sons of Pāṇḍu |
 | 640 | ex1082 (new) | pleased in mind, Janārdana mounted the chariot again |
 
@@ -1160,18 +1160,18 @@ The two sides agree on the laws of the war, युधिष्ठिरः loses
 | | reading | what it is for |
 |--:|---|---|
 | 641 | ex1083 (new) | tell us yourself the means of slaying you |
-| 642 | ex1084 (new) | having put Śikhaṇḍin in front, let Arjuna slay me with arrows |
+| 642 | ex1084 (new) | let Arjuna put Śikhaṇḍin in front and slay me with arrows |
 | 643 | ex1085 (new) | I am not your father, I am your father's father |
-| 644 | ex1086 (new) | without slaying Gaṅgā's son there will be no victory for you |
+| 644 | ex1086 (new) | there will be no victory for you unless you slay Gaṅgā's son |
 | 645 | ex1087 (new) | on the tenth day Bhīṣma showed his power |
 | 646 | ex1088 (new) | Arjuna, having put Śikhaṇḍin in front, ran at Bhīṣma |
-| 647 | ex1089 (new) | remembering that he had been a woman, Bhīṣma did not strike him |
-| 648 | ex1090 (new) | whatever bow Bhīṣma took, that Pārtha cut |
+| 647 | ex1089 (new) | remembering that Śikhaṇḍin had been a woman, Bhīṣma did not strike him |
+| 648 | ex1090 (new) | whatever bow Bhīṣma took, Pārtha cut |
 | 649 | ex1091 (new) | Arjuna's are these arrows; these arrows are not Śikhaṇḍin's |
 | 650 | ex1092 (new) | so cut by Arjuna with arrows, he fell from the chariot |
 | 651 | ex1093 (new) | with Bhīṣma fell the hearts of us all |
 | 652 | ex1094 (new) | I shall hold my life until the sun goes north |
-| 653 | ex1095 (new) | having ceased from the battle, the warriors went to great-souled Bhīṣma |
+| 653 | ex1095 (new) | having ceased from the battle, the warriors went to the great-souled Bhīṣma |
 | 654 | ex1096 (new) | these are not fit for a hero's bed |
 | 655 | ex1097 (new) | with three sharp arrows he held up the head |
 | 656 | ex1098 (new) | see the pillow given me by the son of Pāṇḍu |
@@ -1187,13 +1187,13 @@ The two sides agree on the laws of the war, युधिष्ठिरः loses
 | 657 | ex1099 (new) | when the night had passed, all the kings went to the grandfather |
 | 658 | ex1100 (new) | the enjoyments of men are not fit for me today |
 | 659 | ex1101 (new) | you are able to give water as it should be given, great bowman |
-| 660 | ex1102 (new) | Pārtha pierced the earth at Bhīṣma's right side |
+| 660 | ex1102 (new) | he pierced the earth at Bhīṣma's right side |
 | 661 | ex1103 (new) | from there a stream of cool water flew up |
-| 662 | ex1104 (new) | another doer of this is not found in this world |
+| 662 | ex1104 (new) | ao other doer of this is found in this world |
 | 663 | ex1105 (new) | let the war have its end in me |
 | 664 | ex1106 (new) | your son did not like it, as one about to die does not like medicine |
 | 665 | ex1107 (new) | having heard that Bhīṣma was struck down, Rādhā's son came quickly |
-| 666 | ex1108 (new) | as a father a son, he embraced him with one hand |
+| 666 | ex1108 (new) | he embraced him with one hand, as a father embraces a son |
 | 667 | ex1109 (new) | you are Kuntī's son, not Rādhā's son |
 | 668 | ex1110 (new) | but you hate the sons of Pāṇḍu without cause |
 | 669 | ex1111 (new) | go together with them, if you wish what is dear to me |
@@ -1211,8 +1211,8 @@ The two sides agree on the laws of the war, युधिष्ठिरः loses
 |--:|---|---|
 | 673 | ex1115 (new) | today I shall bring down some great chariot-warrior |
 | 674 | ex1116 (new) | the formation made by Droṇa shone like the sun |
-| 675 | ex1117 (new) | a fifth is not found |
-| 676 | ex1118 (new) | but I am not able to come out in any misfortune |
+| 675 | ex1117 (new) | no fifth is found |
+| 676 | ex1118 (new) | but I am not able to come out if any misfortune comes |
 | 677 | ex1119 (new) | a very heavy load has been put on you by the sons of Pāṇḍu |
 | 678 | ex1120 (new) | while Droṇa was looking on, Arjuna's son broke the formation |
 | 679 | ex1121 (new) | but Jayadratha alone held back the sons of Pāṇḍu |
@@ -1220,15 +1220,15 @@ The two sides agree on the laws of the war, युधिष्ठिरः loses
 | 681 | ex1123 (new) | the boy's terrible arrows cut my heart |
 | 682 | ex1124 (new) | with his bow he cannot be conquered even by gods |
 | 683 | ex1125 (new) | six great chariot-warriors covered one child with showers of arrows |
-| 684 | ex1126 (new) | having lifted a wheel, he ran at Droṇa |
+| 684 | ex1126 (new) | he lifted a wheel, and ran at Droṇa |
 | 685 | ex1127 (new) | his body full of arrows, he looked like a porcupine |
 | 686 | ex1128 (new) | with his mace he struck Subhadrā's son, who was getting up, on the head |
-| 687 | ex1129 (new) | so in the battle one was slain by many |
+| 687 | ex1129 (new) | one was slain by many |
 | 688 | ex1130 (new) | this one lies alone, slain by six great chariot-warriors |
 
 **Then the verses**: Mahābhārata, Droṇa 33.18–49.22, condensed, Abhimanyu. 382 words, 88% taught.
 
-### 59. Arjuna’s vow
+### 59. Arjuna's vow
 
 Arjuna comes home to a silent camp, hears how his son died, and swears to kill Jayadratha before the next sunset; Droṇa promises to guard him.
 
@@ -1241,15 +1241,15 @@ Arjuna comes home to a silent camp, hears how his son died, and swears to kill J
 | 693 | ex1135 (new) | we were not able even to look at Droṇa's army |
 | 694 | ex1136 (new) | the child entered that army as Garuḍa enters the ocean |
 | 695 | ex1137 (new) | so that tiger among men reached the world of heaven |
-| 696 | ex1138 (new) | having sighed "Oh, my son!", he fell to the ground |
+| 696 | ex1138 (new) | he sighed, "Oh, my son!" and fell to the ground |
 | 697 | ex1139 (new) | I promise you truly: tomorrow I shall slay Jayadratha |
 | 698 | ex1140 (new) | right here I shall enter the blazing fire |
 | 699 | ex1141 (new) | the sons of Pāṇḍu will not see me |
 | 700 | ex1142 (new) | my armies will fight for your protection |
 | 701 | ex1143 (new) | Arjuna is greater than you |
-| 702 | ex1144 (new) | I shall form that formation which Pārtha will not cross |
+| 702 | ex1144 (new) | I shall make that formation which Pārtha will not cross |
 
-**Then the verses**: Mahābhārata, Droṇa 72.8–74.35, condensed, Arjuna’s vow. 282 words, 91% taught.
+**Then the verses**: Mahābhārata, Droṇa 72.8–74.35, condensed, Arjuna's vow. 282 words, 91% taught.
 
 ### 60. The death of Jayadratha
 
@@ -1257,26 +1257,26 @@ Arjuna passes his teacher, waters his horses among the enemy, and takes Jayadrat
 
 | | reading | what it is for |
 |--:|---|---|
-| 703 | ex1145 (new) | stay behind all |
+| 703 | ex1145 (new) | stay behind them all |
 | 704 | ex1146 (new) | he shone like the risen sun |
 | 705 | ex1147 (new) | by your grace I wish to enter this army |
 | 706 | ex1148 (new) | leaving Droṇa, let us go |
 | 707 | ex1149 (new) | you are my teacher, not an enemy |
 | 708 | ex1150 (new) | the horses are weary, and the king of the Sindhus is far off |
 | 709 | ex1151 (new) | he made them drink water |
-| 710 | ex1152 (new) | Kuntī's son attacked Jayadratha |
+| 710 | ex1152 (new) | he attacked Jayadratha |
 | 711 | ex1153 (new) | he did not see an opening |
 | 712 | ex1154 (new) | at that very time you must strike |
-| 713 | ex1155 (new) | the darkness took away the light of the sun |
+| 713 | ex1155 (new) | darkness took away the light of the sun |
 | 714 | ex1156 (new) | that arrow took off the head of the king of the Sindhus |
 | 715 | ex1157 (new) | act so that this head does not fall to the ground |
 | 716 | ex1158 (new) | make this head fall in his lap |
-| 717 | ex1159 (new) | his head too burst in a hundred pieces |
+| 717 | ex1159 (new) | his head too burst into a hundred pieces |
 | 718 | ex1160 (new) | Yudhiṣṭhira knew that the king of the Sindhus was slain |
 
 **Then the verses**: Mahābhārata, Droṇa 87.1–147.73, condensed, The death of Jayadratha. 208 words, 89% taught.
 
-### 61. Karṇa’s dart
+### 61. Karṇa's dart
 
 In the night battle Ghaṭotkaca rains weapons from the sky, and Karṇa must spend on him the one weapon that could slay Arjuna.
 
@@ -1289,11 +1289,11 @@ In the night battle Ghaṭotkaca rains weapons from the sky, and Karṇa must sp
 | 723 | ex1165 (new) | it was able to slay one enemy only |
 | 724 | ex1166 (new) | he hurled it at the Rākṣasa like the tongue of Death |
 | 725 | ex1167 (new) | having pierced the Rākṣasa's heart, it went up in the night |
-| 726 | ex1168 (new) | even falling he quickly slew one akṣauhiṇī |
+| 726 | ex1168 (new) | even as he fell, he quickly slew one akṣauhiṇī |
 | 727 | ex1169 (new) | your joy is out of place |
 | 728 | ex1170 (new) | know Karṇa to be slain already |
 
-**Then the verses**: Mahābhārata, Droṇa 180.33–60, condensed, Karṇa’s dart. 114 words, 89% taught.
+**Then the verses**: Mahābhārata, Droṇa 180.33–60, condensed, Karṇa's dart. 114 words, 89% taught.
 
 ### 62. The death of Droṇa
 
@@ -1302,7 +1302,7 @@ Yudhiṣṭhira tells half a truth; Droṇa believes his son is dead, lays down 
 | | reading | what it is for |
 |--:|---|---|
 | 729 | ex1171 (new) | he cannot be conquered in battle even by the gods |
-| 730 | ex1172 (new) | if Aśvatthāman is slain, he would not fight |
+| 730 | ex1172 (new) | if Aśvatthāman were slain, Droṇa would not fight |
 | 731 | ex1173 (new) | this did not please Arjuna |
 | 732 | ex1174 (new) | knowing his son's valour, Droṇa thought it false |
 | 733 | ex1175 (new) | this does not become you, a brāhmaṇa |
@@ -1311,7 +1311,7 @@ Yudhiṣṭhira tells half a truth; Droṇa believes his son is dead, lays down 
 | 736 | ex1178 (new) | protect us from Droṇa |
 | 737 | ex1179 (new) | in this world you are famed as one of true speech |
 | 738 | ex1180 (new) | his horses touched the ground |
-| 739 | ex1181 (new) | he became hopeless of life |
+| 739 | ex1181 (new) | he lost hope of life |
 | 740 | ex1182 (new) | the wise know harmlessness as the highest dharma |
 | 741 | ex1183 (new) | I lay down my weapon |
 | 742 | ex1184 (new) | he gave all beings freedom from fear |
@@ -1322,7 +1322,7 @@ Yudhiṣṭhira tells half a truth; Droṇa believes his son is dead, lays down 
 
 ### 63. The death of Karṇa
 
-The wheel of Karṇa’s chariot sinks into the earth; he asks for the laws of battle, and Kṛṣṇa asks where his dharma had been.
+The wheel of Karṇa's chariot sinks into the earth; he asks for the laws of battle, and Kṛṣṇa asks where his dharma had been.
 
 | | reading | what it is for |
 |--:|---|---|
@@ -1330,7 +1330,7 @@ The wheel of Karṇa’s chariot sinks into the earth; he asks for the laws of b
 | 746 | ex1188 (new) | I shall slay Duryodhana also, the second beast of the sacrifice |
 | 747 | ex1189 (new) | make peace with the sons of Pāṇḍu |
 | 748 | ex1190 (new) | it is just as you say |
-| 749 | ex1191 (new) | the gods came in the sky to see their battle |
+| 749 | ex1191 (new) | the gods came into the sky to see their battle |
 | 750 | ex1192 (new) | Karṇa does not set an arrow twice |
 | 751 | ex1193 (new) | the chariot sank five fingers into the ground |
 | 752 | ex1194 (new) | dharma does not protect its devotees |
@@ -1352,24 +1352,24 @@ The wheel of Karṇa’s chariot sinks into the earth; he asks for the laws of b
 
 | | reading | what it is for |
 |--:|---|---|
-| 762 | ex1204 (new) | he who before was mild became terrible then |
-| 763 | ex1205 (new) | get today the fruit of that deed |
+| 762 | ex1204 (new) | he who was mild before became terrible then |
+| 763 | ex1205 (new) | get today the fruit of the deed |
 | 764 | ex1206 (new) | of the thousands of kings, Duryodhana alone was seen |
 | 765 | ex1207 (new) | rise, king, fight with us |
 | 766 | ex1208 (new) | this earth is yours |
-| 767 | ex1209 (new) | how do you give up the whole earth today? |
+| 767 | ex1209 (new) | how is it that you give up the whole earth today? |
 | 768 | ex1210 (new) | let one at a time come against me |
 | 769 | ex1211 (new) | having slain him, be king |
 | 770 | ex1212 (new) | he is not able to conquer me |
-| 771 | ex1213 (new) | fighting by dharma, Bhīma will not conquer |
+| 771 | ex1213 (new) | fighting by dharma, Bhīma will not win |
 | 772 | ex1214 (new) | his thighs broken, the king fell on the earth |
 | 773 | ex1215 (new) | do not touch his head with your foot |
 | 774 | ex1216 (new) | but you are not to be mourned |
 | 775 | ex1217 (new) | shame on Bhīma |
-| 776 | ex1218 (new) | victory would not be yours |
+| 776 | ex1218 (new) | victory would not have been yours |
 | 777 | ex1219 (new) | who has a better end than I? |
 | 778 | ex1220 (new) | when Kṛṣṇa had got down, Arjuna's chariot, of itself, blazed up |
-| 779 | ex1221 (new) | for good fortune's sake we should not dwell in the camp |
+| 779 | ex1221 (new) | for good fortune's sake we should not stay in the camp |
 
 **Then the verses**: Mahābhārata, Śalya 31.16–59.47, condensed, The fall of Duryodhana. 424 words, 87% taught.
 
@@ -1379,7 +1379,7 @@ Three men are left of Duryodhana's army. Aśvatthāman sees an owl kill sleeping
 
 | | reading | what it is for |
 |--:|---|---|
-| 780 | ex1222 (new) | burning with anger, got no sleep |
+| 780 | ex1222 (new) | burning with anger, he got no sleep |
 | 781 | ex1223 (new) | in that tree thousands of crows slept happily |
 | 782 | ex1224 (new) | this bird has given me advice |
 | 783 | ex1225 (new) | the slaying of the sleeping is not honoured in the world |
@@ -1398,6 +1398,32 @@ Three men are left of Duryodhana's army. Aśvatthāman sees an owl kill sleeping
 | 796 | ex1238 (new) | my heavenly eye is lost |
 
 **Then the verses**: Mahābhārata, Sauptika 1.24–9.58, condensed, The night raid. 239 words, 85% taught.
+
+### 66. The two weapons
+
+Draupadī asks for the gem on Aśvatthāman's head. He and Arjuna let go the same weapon, and only one of them can call it back.
+
+| | reading | what it is for |
+|--:|---|---|
+| 797 | ex1239 (new) | having heard that, Yudhiṣṭhira fell on the ground |
+| 798 | ex1240 (new) | we have won, and are conquered |
+| 799 | ex1241 (new) | like a plantain shaken by the wind |
+| 800 | ex1242 (new) | I shall sit here, fasting until death |
+| 801 | ex1243 (new) | when I have seen that gem on your head, I shall live |
+| 802 | ex1244 (new) | this weapon is not to be used against men |
+| 803 | ex1245 (new) | on the bank of the Gaṅgā Bhīma saw Vyāsa seated with sages |
+| 804 | ex1246 (new) | "so that there be no sons of Pāṇḍu" |
+| 805 | ex1247 (new) | let the weapon be quieted by the weapon |
+| 806 | ex1248 (new) | the two sages stood between the weapons |
+| 807 | ex1249 (new) | but Drauṇi was not able to withdraw his own weapon |
+| 808 | ex1250 (new) | give the sons of Pāṇḍu the gem which is on your head |
+| 809 | ex1251 (new) | but I shall bring him to life |
+| 810 | ex1252 (new) | for three thousand years you will wander this earth alone |
+| 811 | ex1253 (new) | while they all looked on, he went to the forest |
+| 812 | ex1254 (new) | this is your gem; the slayer of your sons is conquered |
+| 813 | ex1255 (new) | the teacher's son is as a teacher to me |
+
+**Then the verses**: Mahābhārata, Sauptika 10.1–16.32, condensed, The two weapons. 373 words, 89% taught.
 
 ## Rules for the path
 
