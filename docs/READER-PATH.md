@@ -31,7 +31,7 @@ Two more follow it, each longer, and each already retold in the reader:
 
 ## The path
 
-89 readings we had and 299 written for it, in thirty-eight stages. A stage ends when its
+89 readings we had and 365 written for it, in forty-three stages. A stage ends when its
 passages can be read, not when a date comes.
 
 By stage 10 a reader has seen 109 of the 111 words of the crab's tale. The
@@ -748,6 +748,117 @@ From the Sundarakāṇḍa. The messenger asks her who she is, and gives her the
 
 **Then the verses**: Rāmāyaṇa 5.31.1–32.6, condensed, Hanūmat finds Sītā. 174 words, 98% taught.
 
+### 39. What Rāma is like
+
+What Rāma looks like, how he keeps the law, and who his messenger is.
+
+| | reading | what it is for |
+|--:|---|---|
+| 389 | ex831 (new) | how was there a coming together of monkeys and men? |
+| 390 | ex832 (new) | grief may not enter me |
+| 391 | ex833 (new) | he began to tell of Rāma as he truly is |
+| 392 | ex834 (new) | equal to the sun |
+| 393 | ex835 (new) | in patience equal to the earth |
+| 394 | ex836 (new) | the guardian of the world of the living |
+| 395 | ex837 (new) | the maker of the bounds |
+| 396 | ex838 (new) | his brother Saumitri |
+| 397 | ex839 (new) | that grief was born of the loss of you |
+| 398 | ex840 (new) | let fall on the earth by you |
+| 399 | ex841 (new) | he laid them, beautiful to see, on his lap |
+| 400 | ex842 (new) | he will soon reach you |
+| 401 | ex843 (new) | both made an agreement |
+| 402 | ex844 (new) | the lord of the bears and monkeys |
+| 403 | ex845 (new) | know me to be Hanūmat |
+| 404 | ex846 (new) | to the ten quarters |
+| 405 | ex847 (new) | known in the world as Hanūmat |
+| 406 | ex848 (new) | for your trust |
+
+**Then the verses**: Rāmāyaṇa 5.33.2–33.75+1, condensed, What Rāma is like. 262 words, 85% taught.
+
+### 40. The ring
+
+The ring marked with his name, her questions, and how he lives without her.
+
+| | reading | what it is for |
+|--:|---|---|
+| 407 | ex849 (new) | see this ring |
+| 408 | ex850 (new) | as if she had reached her husband |
+| 409 | ex851 (new) | she praised the great monkey |
+| 410 | ex852 (new) | by you alone |
+| 411 | ex853 (new) | by good fortune Rāma is well |
+| 412 | ex854 (new) | like the fire at the end of the age |
+| 413 | ex855 (new) | but of my sorrows there is no end |
+| 414 | ex856 (new) | I hope that he will free me |
+| 415 | ex857 (new) | Rāma does not know that you are here |
+| 416 | ex858 (new) | with a great army |
+| 417 | ex859 (new) | like an elephant hurt by a lion |
+| 418 | ex860 (new) | Rāghava does not eat meat |
+| 419 | ex861 (new) | even asleep |
+
+**Then the verses**: Rāmāyaṇa 5.34.2–34.42, condensed, The ring. 237 words, 90% taught.
+
+### 41. The jewel
+
+She will not be carried; her messages, and the crest jewel.
+
+| | reading | what it is for |
+|--:|---|---|
+| 420 | ex862 (new) | climb on my back |
+| 421 | ex863 (new) | give a token |
+| 422 | ex864 (new) | what I must say to Rāghava |
+| 423 | ex865 (new) | ask him for my sake if he is happy |
+| 424 | ex866 (new) | like my father-in-law |
+| 425 | ex867 (new) | dearer than I am |
+| 426 | ex868 (new) | gentle, pure and skilful |
+| 427 | ex869 (new) | in this matter you are the authority |
+| 428 | ex870 (new) | for a month I shall keep my life |
+| 429 | ex871 (new) | she gave it to Hanūmat |
+| 430 | ex872 (new) | he put it on his finger |
+| 431 | ex873 (new) | in his heart he had gone to Rāma |
+
+**Then the verses**: Rāmāyaṇa 5.36.10–36.55, condensed, The jewel. 191 words, 90% taught.
+
+### 42. Vibhīṣaṇa speaks
+
+Good advice to Rāvaṇa, and what it earned.
+
+| | reading | what it is for |
+|--:|---|---|
+| 432 | ex874 (new) | they say it is the time for valour |
+| 433 | ex875 (new) | what wrong did Rāma do? |
+| 434 | ex876 (new) | let Maithilī be given to him |
+| 435 | ex877 (new) | one may live with a rival or an angry snake |
+| 436 | ex878 (new) | kinsmen are always glad at the misfortunes of kinsmen |
+| 437 | ex879 (new) | but fie on you |
+| 438 | ex880 (new) | he flew up with four Rākṣasas |
+| 439 | ex881 (new) | these harsh, untrue words of yours I do not bear |
+| 440 | ex882 (new) | the speaker and the hearer are hard to find |
+| 441 | ex883 (new) | be happy without me |
+
+**Then the verses**: Rāmāyaṇa 9.7–1, condensed, Vibhīṣaṇa speaks. 204 words, 89% taught.
+
+### 43. One who asks for refuge
+
+The enemy's brother asks for refuge: the counsel for and against, and Rāma's vow.
+
+| | reading | what it is for |
+|--:|---|---|
+| 442 | ex884 (new) | still standing in the air |
+| 443 | ex885 (new) | I am known as Vibhīṣaṇa |
+| 444 | ex886 (new) | as a perverse man does not take his medicine |
+| 445 | ex887 (new) | I have come to Rāghava for refuge |
+| 446 | ex888 (new) | know him to be sent by Rāvaṇa |
+| 447 | ex889 (new) | his coming is fitting |
+| 448 | ex890 (new) | seeking the kingdom |
+| 449 | ex891 (new) | I would not by any means forsake him |
+| 450 | ex892 (new) | an enemy who has come for refuge is to be protected |
+| 451 | ex893 (new) | to him who has come to me even once |
+| 452 | ex894 (new) | when safety had been given by Rāghava |
+| 453 | ex895 (new) | bring water from the ocean |
+| 454 | ex896 (new) | in the midst of the chief monkeys |
+
+**Then the verses**: Rāmāyaṇa 11.1–9, condensed, One who asks for refuge. 295 words, 91% taught.
+
 ## Rules for the path
 
 1. **A word that matters comes back.** The aim is that every word of the goal tale
@@ -915,10 +1026,11 @@ everyday words the path has missed (पृथिवी, जगत्, सेन�
 
 ## Order of work
 
-The thirty-eight stages are written. The crab opens from stage 10, four passages of the
+The forty-three stages are written. The crab opens from stage 10, four passages of the
 Ayodhyākāṇḍa from stages 16 to 19, three from the last books of the Mahābhārata
 from stages 20 to 22, and two stories of the Bhāgavata, Dhruva from stages 23 to 27
-and Prahlāda from stages 28 to 36. Arjuna's choice, from the Udyogaparvan, is stage 37, and Hanūmat's coming to Sītā, from the Sundarakāṇḍa, stage 38. The man and the
+and Prahlāda from stages 28 to 36. Arjuna's choice, from the Udyogaparvan, is stage 37, and Hanūmat's coming to Sītā, from the Sundarakāṇḍa,
+stages 38 to 41. Vibhīṣaṇa's coming to Rāma, from the Yuddhakāṇḍa, is stages 42 and 43. The man and the
 tiger (ex257), once in stage 4, is left to the reference: it takes one noun through
 its cases, which stage 1 has done. The order is in `content/path.yaml`, and `bun
 run path` holds it to the rules (`--list` shows the new words of each reading).

@@ -176,7 +176,13 @@ for (const r of R.sequence ?? []) {
         if (said && !adjectiveElsewhere && !participleElsewhere) {
           checked++;
           // a variable-gender stem may be in any gender here (see build-quiz)
-          const possible = (raw?.anyVibhaktis ?? raw?.vibhaktis)?.includes(said) ?? false;
+          // and a neuter has one form for प्रथमा and द्वितीया, so the form cannot tell which
+          const neuterPair =
+            saidGender === 'नपुंसकलिङ्ग' &&
+            ['प्रथमा', 'द्वितीया'].includes(said) &&
+            ['प्रथमा', 'द्वितीया'].includes(row);
+          const possible =
+            neuterPair || ((raw?.anyVibhaktis ?? raw?.vibhaktis)?.includes(said) ?? false);
           if (said !== row && !possible) {
             rows.push({ reading: r.id, form, dim: 'विभक्ति', said, engine: row });
           }
