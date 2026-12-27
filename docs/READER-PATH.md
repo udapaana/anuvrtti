@@ -31,7 +31,7 @@ Two more follow it, each longer, and each already retold in the reader:
 
 ## The path
 
-89 readings we had and 724 written for it, in sixty-six stages. A stage ends when its
+89 readings we had and 743 written for it, in sixty-seven stages. A stage ends when its
 passages can be read, not when a date comes.
 
 By stage 10 a reader has seen 109 of the 111 words of the crab's tale. The
@@ -1424,6 +1424,34 @@ Draupadī asks for the gem on Aśvatthāman's head. He and Arjuna let go the sam
 | 813 | ex1255 (new) | the teacher's son is as a teacher to me |
 
 **Then the verses**: Mahābhārata, Sauptika 10.1–16.32, condensed, The two weapons. 373 words, 89% taught.
+
+### 67. The women after the war
+
+The old king embraces an iron image in place of Bhīma. Gāndhārī curses Kṛṣṇa, and Kuntī tells her sons that Karṇa was their brother.
+
+| | reading | what it is for |
+|--:|---|---|
+| 814 | ex1256 (new) | the whole city was worn by grief |
+| 815 | ex1257 (new) | he heard that his old father was going out of the city |
+| 816 | ex1258 (new) | of what use is the kingdom to you? |
+| 817 | ex1259 (new) | he gave the king an iron Bhīma |
+| 818 | ex1260 (new) | thinking it the true Bhīma, he broke it |
+| 819 | ex1261 (new) | do not grieve; Bhīma has not been slain by you |
+| 820 | ex1262 (new) | but you did not listen to our words |
+| 821 | ex1263 (new) | love for my sons moved me from dharma |
+| 822 | ex1264 (new) | where dharma is, there is victory |
+| 823 | ex1265 (new) | but my heart reels with grief for my sons |
+| 824 | ex1266 (new) | why did you not leave even one? |
+| 825 | ex1267 (new) | I am the slayer of your sons; curse me |
+| 826 | ex1268 (new) | she comforted them like a mother |
+| 827 | ex1269 (new) | see the turning of time |
+| 828 | ex1270 (new) | so you too will slay your own kinsmen |
+| 829 | ex1271 (new) | there is no destroyer of the Vṛṣṇis other than me |
+| 830 | ex1272 (new) | give water to Karṇa also |
+| 831 | ex1273 (new) | for he is your eldest brother |
+| 832 | ex1274 (new) | how did you hide him, like fire with a cloth? |
+
+**Then the verses**: Rāmāyaṇa 9.8–14, condensed, The women after the war. 440 words, 88% taught.
 
 ## Rules for the path
 
