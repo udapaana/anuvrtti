@@ -3105,7 +3105,7 @@
     >
       {#if backTo}<a class="backto" href={backTo.href}>← back to {backTo.label}</a>{/if}
       {#if textMode && tPartMeta?.draft}
-        <p class="draft">The division and the meanings of the words in this chapter were made by program from the texts already read here, and no one has checked them yet. About one word in four is wrong in some respect.</p>
+        <p class="draft">The division and the meanings of the words in this chapter were made by program from the texts already read here, and no one has checked them yet. About one word in three is wrong in some respect.</p>
       {/if}
       {#each rows as row}
         {#if row.head && row.resumed}
