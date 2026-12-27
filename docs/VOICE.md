@@ -74,6 +74,9 @@ gives the number, and an act is stated or expressed.
 | Most of them tell a man's family. | Many are made from the name of an ancestor. |
 | The present tells of the past. | The present refers to the past. |
 
+One word *gives us* another: रघु gives us राघव, not "रघु gives राघव". Of sounds
+the plain verb is right: अ and इ give ए.
+
 Two sounds may meet, as two rivers do: they touch.
 
 A person may look and find: the reader, पाणिनि, the man in the story. A text may
