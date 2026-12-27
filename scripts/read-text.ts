@@ -229,7 +229,11 @@ for (const file of rest) {
     const body0 = body;
     const c = body.match(/^=>!?\s*(\S+)\s*=\s*(.*)$/);
     if (c) {
-      o.to = surface = dev(c[1]); body = `= ${c[2]}`;
+      surface = dev(c[1]); body = `= ${c[2]}`;
+      // the sandhi of the line is the print's, not the mender's: निधं → निधनं, not निधनम्
+      if (/ं$/.test(w.surface)) surface = surface.replace(/म्$/, 'ं');
+      if (/ो$/.test(w.surface)) surface = surface.replace(/ः$/, 'ो');
+      if (surface !== w.surface) o.to = surface;
       // a misprint is a letter or two; `=>!` says that more is meant
       if (!body0.startsWith('=>!') && apart(w.surface, surface) > 3) say(at, `${c[1]} is too far from what is printed, ${iast(w.surface)}`);
     }
