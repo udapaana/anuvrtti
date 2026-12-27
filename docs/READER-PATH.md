@@ -1453,6 +1453,35 @@ The old king embraces an iron image in place of Bhīma. Gāndhārī curses Kṛ�
 
 **Then the verses**: Rāmāyaṇa 9.8–14, condensed, The women after the war. 440 words, 88% taught.
 
+### 68. Yudhiṣṭhira and Bhīṣma
+
+Yudhiṣṭhira has won the war and does not want the kingdom. His brothers and Kṛṣṇa bring him to accept it, and Bhīṣma, on his bed of arrows, says how a king should rule.
+
+| | reading | what it is for |
+|--:|---|---|
+| 833 | ex1275 (new) | having slain my kinsmen I find no joy |
+| 834 | ex1276 (new) | I shall go about in the forest with the deer |
+| 835 | ex1277 (new) | as if a man, having dug a well, should turn back without getting water |
+| 836 | ex1278 (new) | surrounded by them as the moon is by the stars |
+| 837 | ex1279 (new) | the king, his grief gone, sat down on a golden seat |
+| 838 | ex1280 (new) | Kṛṣṇa anointed Kuntī's son as lord of the earth |
+| 839 | ex1281 (new) | stay under his command |
+| 840 | ex1282 (new) | by your grace we have won back the kingdom |
+| 841 | ex1283 (new) | as a lamp in a place without wind does not move, so are you |
+| 842 | ex1284 (new) | therefore my mind has gone to him |
+| 843 | ex1285 (new) | go to him and ask what you wish to know |
+| 844 | ex1286 (new) | he shone like the evening sun covered with its own rays |
+| 845 | ex1287 (new) | no one other than you is able to take away his grief |
+| 846 | ex1288 (new) | there will be for you no burning, no pain, no hunger, no thirst |
+| 847 | ex1289 (new) | I am like a young man again |
+| 848 | ex1290 (new) | ask me, dear boy; do not be afraid |
+| 849 | ex1291 (new) | without effort fate does not bring about the aims of kings |
+| 850 | ex1292 (new) | like the sun in spring let him be neither cold nor hot |
+| 851 | ex1293 (new) | in whose realm the people live without fear, like sons in their father's house |
+| 852 | ex1294 (new) | the tears of the weak burn a king's house |
+
+**Then the verses**: Rāmāyaṇa 36.27–33, condensed, The dharma of kings. 479 words, 85% taught.
+
 ## Rules for the path
 
 1. **A word that matters comes back.** The aim is that every word of the goal tale
