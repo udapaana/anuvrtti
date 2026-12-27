@@ -2,7 +2,7 @@
 
 This is a guide to the grammar and style of the English on this site, for the person who writes a line and for the person who reads it after. `docs/VOICE.md` comes first. It says how we speak of the grammar: no figures, no mind given to a word, no cheering. This guide does not repeat it. It says what makes a sentence correct English, and where a source disagrees with `docs/VOICE.md`, `docs/VOICE.md` prevails.
 
-The rules are drawn from two sources. "Strunk" is William Strunk, *The Elements of Style*, 1918, cited by rule number, or by chapter for the parts that have none. "OWL" is the Purdue Online Writing Lab, cited by the title of the page. "Site" marks a choice of our own. Most of the examples under "not" were found on the site; some are shortened.
+The rules are drawn from two sources. "Strunk" is William Strunk, *The Elements of Style*, 1918, cited by rule number, or by chapter for the parts that have none. (Copies that circulate under the names of Strunk and White often hold Strunk's text alone, without White's chapter on style. Nothing here is drawn from White.) "OWL" is the Purdue Online Writing Lab, cited by the title of the page. "Site" marks a choice of our own. Most of the examples under "not" were found on the site; some are shortened.
 
 ## Grammar
 
@@ -106,11 +106,38 @@ Of two sounds "gives" is right by itself: अ and इ give ए.
 
 20. Spell in the British way: honour, colour, metre, judgement, towards, recognise, nasalised; "practise" for the verb. Write "learned", not "learnt". (Site)
 
+21. Say what a thing is before you say what it is not. "Not" is for a denial, or for a contrast that helps the reader. (Strunk 12)
+
+| not | but |
+|---|---|
+| He did not remember the curse. | He forgot the curse. |
+| आम् is not the accusative here. | आम् is the genitive plural here, not the accusative. |
+
+A translation keeps the negative of the Sanskrit: न अजानन् is "did not know".
+
+22. Put the word that matters at the end of the sentence, and what the reader already knows at the beginning. (Strunk 18)
+
+| not | but |
+|---|---|
+| "One who has armour" is what कवची means. | कवची means "one who has armour". |
+
+23. The possessive of a singular noun is *'s*, whatever its last letter: Indra's, Charles's. A plural in *s* takes the apostrophe alone: the gods' messenger. "Its" has none. (Strunk 1)
+
+24. Some words need care. (Strunk, Chapter V; the examples are ours)
+
+- "Very" is for a word that says अति or परम. Elsewhere leave it out.
+- "Literally" stands before the plain words of the Sanskrit, and nowhere else.
+- "Certain" means "sure", or translates कश्चित्. "In certain forms" says nothing: name the forms.
+- "Due to" follows "is" or "was". Otherwise write "because of".
+- "While" is for time. For a contrast, "but" or "and" is often better.
+- "Respectively" can usually be left out if the pairs are written side by side.
+- "Case" is the case of a noun. Write "when", not "in the case where".
+
 ## Translations and glosses
 
 A literal translation must still be grammatical and idiomatic English. (Site)
 
-21. We may keep what English allows, even if it is unusual:
+25. We may keep what English allows, even if it is unusual:
 
 - one "having" to a sentence: "Having seen the snake, he went home";
 - the plain words of the original: "He went to the forest";
@@ -118,7 +145,7 @@ A literal translation must still be grammatical and idiomatic English. (Site)
 - "Whoever", "wherever" and "as … so", which keep the two clauses of the Sanskrit;
 - a passive, where the passive is being taught.
 
-22. We may not keep what English does not allow:
+26. We may not keep what English does not allow:
 
 | not | but |
 |---|---|
@@ -130,9 +157,9 @@ A literal translation must still be grammatical and idiomatic English. (Site)
 
 Where the literal words would teach something, the explanation gives them: विषादम् अगच्छत् is "went to grief", that is, "fell into grief". In the first stages a literal line may stand in the translation, if plain English follows it in brackets.
 
-23. The English says what the Sanskrit says. If a better sentence would add, drop or change something, keep the sense and look for another sentence. When a phrase is changed, change the gloss and the explanation that repeat it.
+27. The English says what the Sanskrit says. If a better sentence would add, drop or change something, keep the sense and look for another sentence. When a phrase is changed, change the gloss and the explanation that repeat it.
 
-24. A gloss is something an English speaker would say, and it has the number, tense and person of the word. (Site)
+28. A gloss is something an English speaker would say, and it has the number, tense and person of the word. (Site)
 
 | not | but |
 |---|---|
@@ -140,13 +167,13 @@ Where the literal words would teach something, the explanation gives them: व�
 
 ## The interface
 
-25. A button, a heading or a label may be a phrase; a message is a whole sentence. (Strunk 6 has no such exception.)
+29. A button, a heading or a label may be a phrase; a message is a whole sentence. (Strunk 6 has no such exception.)
 
 | not | but |
 |---|---|
 | Failed to load derivation | The derivation could not be loaded. |
 
-26. Speak of what the reader sees, not of how the site is made. Text is "shown", not "rendered". Use one word for one act: "select", for a finger and for a mouse. (Site)
+30. Speak of what the reader sees, not of how the site is made. Text is "shown", not "rendered". Use one word for one act: "select", for a finger and for a mouse. (Site)
 
 | not | but |
 |---|---|
@@ -178,10 +205,13 @@ Ask these of each line. Every answer should be yes. A "no" is reported with the 
 20. Would a person who knows no Sanskrit understand it at first reading?
 21. Does it say what the Sanskrit says, no more and no less?
 22. Do the gloss, the explanation and the translation agree?
-23. Does it keep to `docs/VOICE.md`?
+23. Does it say what a thing is, and not only what it is not?
+24. Does the sentence end with the word that matters?
+25. Does it name the forms it speaks of, instead of "certain forms"?
+26. Does it keep to `docs/VOICE.md`?
 
 ## What a script tests
 
 `bun scripts/check-english.ts`, which `bun run check` runs, fails on the faults a script can find: American spelling, a word written twice, a curly quotation mark, "goes like" said of a word, "gives" without "us" between two words, and a few phrases that only the Sanskrit brings into English. When a review finds another fault of this kind, add it there.
 
-A script cannot answer questions 3 to 5, 8, 15, 16 and 19 to 22. Those need the second reader.
+A script cannot answer questions 3 to 5, 8, 15, 16 and 19 to 25. Those need the second reader.
