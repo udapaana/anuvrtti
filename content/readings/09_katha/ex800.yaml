@@ -1,9 +1,9 @@
 - id: ex800
   kind: graded
   segment: 300
-  sentence: "लोके त्वाम् अनुव्रताः नराः मम भक्ताः भवन्ति। त्वम् खलु सर्वेषाम् मम भक्तानाम् प्रतिरूपम्। यः मयि स्निह्यति, तस्य शत्रुः न अस्ति। पितरम् मा शुचः। सः साधूनाम् लोकान् गतः इति। एतत् श्रुत्वा प्रह्रादः तम् शिरसा अनमत्।"
-  translation: "\"In this world men who follow you become my devotees. You indeed are the model of all my devotees. For the one who loves me there is no enemy. Do not grieve for your father. He has gone to the worlds of the good.\" Hearing this, Prahlāda bowed to him with his head."
-  teaches: "the model of all devotees: भक्तानाम् प्रतिरूपम्"
+  sentence: "लोके त्वाम् अनुव्रताः नराः मम भक्ताः भवन्ति। त्वम् खलु सर्वेषाम् मम भक्तानाम् प्रतिरूपम्। यः मयि स्निह्यति, सः कम् अपि प्राणिनम् न हिनस्ति। पितरम् मा शुचः। सः साधूनाम् लोकान् गमिष्यति इति। एतत् श्रुत्वा प्रह्रादः तम् शिरसा अनमत्।"
+  translation: "\"In the world men who follow you become my devotees. You indeed are the model of all my devotees. He who loves me harms no being. Do not grieve for your father. He will go to the worlds of the good.\" Hearing this, Prahlāda bowed to him with his head."
+  teaches: "the model of all my devotees: सर्वेषाम् मम भक्तानाम् प्रतिरूपम्"
   words:
   - form: लोके
     lemma: लोक
@@ -197,28 +197,48 @@
       en: "active endings"
     - term: दिवादि
       en: "the class of दिव्"
-  - form: तस्य
+  - form: सः
     lemma: तद्
-    gloss: "for him"
+    gloss: "he"
     notes:
     - term: सर्वनाम
       en: "pronoun"
-    - term: सम्बन्ध
-      en: "belongs to the noun after it"
-    - term: षष्ठी
-      en: "genitive"
-    - term: एकवचन
-      en: "singular"
-    - term: पुंलिङ्ग
-      en: "masculine"
-  - form: शत्रुः
-    lemma: शत्रु
-    gloss: "an enemy"
-    notes:
     - term: कर्तृ
       en: "the doer"
     - term: प्रथमा
       en: "nominative"
+    - term: एकवचन
+      en: "singular"
+    - term: पुंलिङ्ग
+      en: "masculine"
+  - form: कम्
+    lemma: किम्
+    gloss: "which, any"
+    notes:
+    - term: सर्वनाम
+      en: "pronoun"
+    - term: कर्मन्
+      en: "the object"
+    - term: द्वितीया
+      en: "accusative"
+    - term: एकवचन
+      en: "singular"
+    - term: पुंलिङ्ग
+      en: "masculine"
+  - form: अपि
+    lemma: अपि
+    gloss: "any"
+    notes:
+    - term: अव्यय
+      en: "with कम्: \"any\""
+  - form: प्राणिनम्
+    lemma: प्राणिन्
+    gloss: "being"
+    notes:
+    - term: कर्मन्
+      en: "the object"
+    - term: द्वितीया
+      en: "accusative"
     - term: एकवचन
       en: "singular"
     - term: पुंलिङ्ग
@@ -229,12 +249,20 @@
     notes:
     - term: अव्यय
       en: "stands before what it denies"
-  - form: अस्ति
-    lemma: अस्
-    gloss: "there is"
+  - form: हिनस्ति
+    lemma: हिंस्
+    gloss: "harms"
     notes:
     - term: लट्
       en: "present"
+    - term: प्रथमपुरुष
+      en: "third person"
+    - term: एकवचन
+      en: "singular"
+    - term: परस्मैपद
+      en: "active endings"
+    - term: रुधादि
+      en: "the class of रुध्"
   - form: पितरम्
     lemma: पितृ
     gloss: "for your father"
@@ -305,25 +333,20 @@
       en: "plural"
     - term: पुंलिङ्ग
       en: "masculine"
-  - form: गतः
+  - form: गमिष्यति
     lemma: गम्
-    gloss: "gone"
+    gloss: "will go"
     notes:
-    - term: कृदन्त
-      en: "made from a root"
-    - term: क्त
-      en: "past"
-    - term: कर्तरि
-      en: "it describes the doer"
-    - term: प्रथमा
-      en: "nominative"
+    - term: लृट्
+      en: "future"
+    - term: प्रथमपुरुष
+      en: "third person"
     - term: एकवचन
       en: "singular"
-    - term: पुंलिङ्ग
-      en: "masculine"
-    rel:
-    - kind: विशेषण
-      to: 23
+    - term: परस्मैपद
+      en: "active endings"
+    - term: भ्वादि
+      en: "the class of भू"
   - form: इति
     lemma: इति
     gloss: "thus"

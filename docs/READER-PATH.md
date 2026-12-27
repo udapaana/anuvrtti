@@ -31,7 +31,7 @@ Two more follow it, each longer, and each already retold in the reader:
 
 ## The path
 
-89 readings we had and 214 written for it, in thirty-one stages. A stage ends when its
+89 readings we had and 270 written for it, in thirty-six stages. A stage ends when its
 passages can be read, not when a date comes.
 
 By stage 10 a reader has seen 109 of the 111 words of the crab's tale. The
@@ -593,12 +593,113 @@ The father turns on the boy, and nothing can kill him.
 | 297 | ex739 (new) | from the lap to the ground |
 | 298 | ex740 (new) | the sentence |
 | 299 | ex741 (new) | "Cut! Pierce!" |
-| 300 | ex742 (new) | blows without fruit |
+| 300 | ex742 (new) | spears without fruit |
 | 301 | ex743 (new) | means of killing |
 | 302 | ex744 (new) | a long brooding |
 | 303 | ex745 (new) | the other boys |
 
 **Then the verses**: Bhāgavata 7.5.25–55, condensed, The attempts to kill him. 219 words, 90% taught.
+
+### 32. What he taught the boys
+
+The boy teaches his friends.
+
+| | reading | what it is for |
+|--:|---|---|
+| 304 | ex746 (new) | begin as a boy |
+| 305 | ex747 (new) | what befits a man |
+| 306 | ex748 (new) | pleasure comes unsought |
+| 307 | ex749 (new) | where a childhood goes |
+| 308 | ex773 (new) | where the rest goes |
+| 309 | ex750 (new) | dearer than life |
+| 310 | ex751 (new) | like a silkworm |
+| 311 | ex752 (new) | a life spent on the family |
+| 312 | ex753 (new) | go to Nārāyaṇa |
+| 313 | ex754 (new) | one alone |
+| 314 | ex755 (new) | show compassion |
+| 315 | ex756 (new) | birth and learning are not enough |
+| 316 | ex774 (new) | the rest is play-acting |
+| 317 | ex757 (new) | no one is shut out |
+| 318 | ex775 (new) | a man's highest aim |
+
+**Then the verses**: Bhāgavata 7.6.1–7.55, condensed, What he taught the boys. 296 words, 94% taught.
+
+### 33. The pillar
+
+The father asks where Hari is, and strikes the pillar.
+
+| | reading | what it is for |
+|--:|---|---|
+| 319 | ex758 (new) | the boys choose |
+| 320 | ex759 (new) | "What is your strength?" |
+| 321 | ex760 (new) | the strength of the strong |
+| 322 | ex761 (new) | he creates, he protects, he eats |
+| 323 | ex762 (new) | the only enemy |
+| 324 | ex763 (new) | "You wish to die" |
+| 325 | ex776 (new) | "Where is he?" |
+| 326 | ex764 (new) | the blow |
+| 327 | ex765 (new) | a most terrible sound |
+| 328 | ex766 (new) | to make a servant's word true |
+| 329 | ex767 (new) | neither beast nor man |
+
+**Then the verses**: Bhāgavata 7.8.1–19, condensed, The pillar. 213 words, 94% taught.
+
+### 34. The Man-Lion
+
+The Man-Lion, and how each word of the boon was kept.
+
+| | reading | what it is for |
+|--:|---|---|
+| 330 | ex768 (new) | "What can he do?" |
+| 331 | ex777 (new) | a moth in the fire |
+| 332 | ex769 (new) | the snake and Garuḍa |
+| 333 | ex770 (new) | as a snake seizes a mouse |
+| 334 | ex778 (new) | every word of the boon kept |
+| 335 | ex771 (new) | the anger that stayed |
+| 336 | ex779 (new) | a red face, a red mane |
+| 337 | ex772 (new) | a fever in the head |
+| 338 | ex780 (new) | showers of flowers |
+
+**Then the verses**: Bhāgavata 7.8.23–35, condensed, The Man-Lion. 125 words, 86% taught.
+
+### 35. What he feared
+
+The boy's prayer.
+
+| | reading | what it is for |
+|--:|---|---|
+| 339 | ex781 (new) | "Child, go near him" |
+| 340 | ex782 (new) | a hand on the head |
+| 341 | ex783 (new) | a voice that stumbles for love |
+| 342 | ex784 (new) | who is the better |
+| 343 | ex785 (new) | one whose pride is great |
+| 344 | ex786 (new) | the face and its reflection |
+| 345 | ex787 (new) | play for the world's good |
+| 346 | ex788 (new) | even a good man would rejoice |
+| 347 | ex789 (new) | "I am not afraid" |
+| 348 | ex790 (new) | what he does fear |
+| 349 | ex791 (new) | no boat for the drowning |
+| 350 | ex792 (new) | like an itch |
+| 351 | ex793 (new) | ways to release made a living |
+| 352 | ex794 (new) | service with six limbs |
+
+**Then the verses**: Bhāgavata 7.9.5–50, condensed, What he feared. 285 words, 85% taught.
+
+### 36. The boons
+
+The boons he will not take, and the one he asks for his father.
+
+| | reading | what it is for |
+|--:|---|---|
+| 353 | ex795 (new) | "Choose a boon" |
+| 354 | ex796 (new) | not a servant but a merchant |
+| 355 | ex797 (new) | the boon he chooses |
+| 356 | ex798 (new) | a boon for his father |
+| 357 | ex799 (new) | three times seven |
+| 358 | ex800 (new) | the model of all my devotees |
+| 359 | ex801 (new) | he made him lord of the Daityas |
+
+**Then the verses**: Bhāgavata 7.9.52–10.33, condensed, The boons. 133 words, 96% taught.
 
 ## Rules for the path
 
@@ -729,10 +830,10 @@ second grammar to learn, and one that no book uses.
 
 ## Order of work
 
-The thirty-one stages are written. The crab opens from stage 10, four passages of the
+The thirty-six stages are written. The crab opens from stage 10, four passages of the
 Ayodhyākāṇḍa from stages 16 to 19, three from the last books of the Mahābhārata
 from stages 20 to 22, and two stories of the Bhāgavata, Dhruva from stages 23 to 27
-and Prahlāda from stage 28. The man and the
+and Prahlāda from stages 28 to 36. The man and the
 tiger (ex257), once in stage 4, is left to the reference: it takes one noun through
 its cases, which stage 1 has done. The order is in `content/path.yaml`, and `bun
 run path` holds it to the rules (`--list` shows the new words of each reading).
