@@ -45,6 +45,12 @@ The readers run at the usual effort: at low effort the first reader used two fif
 tokens and caught 63 in 100 of the errors, not 86 (tried on Ādi 3–12).
 The snapshot is not remade each round: it is large, and only a deploy needs it.
 
+The second reader has Nīlakaṇṭha's notes beside the chapters (`scripts/nilakantha.ts`, from the
+Chitrashala edition of 1929); the first reads from the Sanskrit alone, so that the two do not
+lean on the same thing. Ādi 1–71 were read before the notes were brought in and are owed a
+pass with them. An English translation, with his notes as the Bhāgavata's has Śrīdhara's, is to
+follow later, by the `translate-text` skill.
+
 ## When a parvan is finished
 
 Remake its snapshot (`bun scripts/snapshot-text.ts <text>`), draw 45 random verses for a

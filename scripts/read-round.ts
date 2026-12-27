@@ -19,6 +19,7 @@ import { execFileSync, spawnSync } from 'child_process';
 import { parse } from 'yaml';
 import { ROOT, TEXTS_DIR, readText, partsOf, wordsOf, draftParts } from './lib/texts';
 import { resolveText } from './build-texts';
+import { notes } from './nilakantha';
 
 const PARVANS: [string, string][] = [['adi', 'Ādi'], ['sabha', 'Sabhā'], ['vana', 'Vana'], ['virata', 'Virāṭa'], ['udyoga', 'Udyoga'], ['bhisma', 'Bhīṣma'], ['drona', 'Droṇa'], ['karna', 'Karṇa'], ['shalya', 'Śalya'], ['sauptika', 'Sauptika'], ['stri', 'Strī'], ['shanti', 'Śānti'], ['anushasana', 'Anuśāsana'], ['ashvamedhika', 'Āśvamedhika'], ['ashramavasika', 'Āśramavāsika'], ['mausala', 'Mausala'], ['mahaprasthanika', 'Mahāprasthānika'], ['svargarohana', 'Svargārohaṇa']];
 const argv = process.argv.slice(2);
@@ -66,7 +67,9 @@ Write the shortest line that says it: \`a\` for an analysis, \`g\` for a gloss, 
 and mend only the lines it names. A doubt is a line \`# doubt 1-5-4 3 …\`. Do not run apply. Reply with the one word "done".`;
 const BRIEF2 = (s: State) => `You are the ${s.pass === 3 ? 'third' : 'second'} reader of a word-by-word analysis of chapters of the ${s.name}parvan of the Mahābhārata (Kumbhakonam edition). ${s.pass === 3 ? 'Two readers have corrected it, but the first was careless, so more may remain than usual.' : 'A first reader has corrected it.'} What you find is counted: find everything that is wrong and nothing that is right. ${COMMON(s)}
 
-Settle the last reader's doubts where you can: \`grep doubt ${s.out.replace(/-\d\.txt$/, `-${s.pass - 1}.txt`)}\`. Check that a word's padas make up the whole printed word, that cases, genders and verbs fit the sentence, and that each gloss is the sense here and agrees with its analysis. Differences of style are not faults.
+Settle the last reader's doubts where you can: \`grep doubt ${s.out.replace(/-\d\.txt$/, `-${s.pass - 1}.txt`)}\`. Nīlakaṇṭha's notes on these chapters are in ${s.draft.replace('.draft.', '.notes.')}; read them too, chapter by chapter. They are the machine reading of a 1929 print of the northern text: much is garbled, a chapter may be missing, some of the verses stand among the notes, and his reading may not be ours. Where he plainly explains a word of our text (how a compound is cut, what a rare word means, whom an epithet names), correct the word by him; where his reading shows ours to be a misprint, mend it. Never take anything from a garbled word you had to guess. Where he settles a sense that the words alone leave open, add a note, \`1-3-58 7 n Nīlakaṇṭha: “…”\`, one short plain English sentence; a few in a chapter at most.
+
+Check that a word's padas make up the whole printed word, that cases, genders and verbs fit the sentence, and that each gloss is the sense here and agrees with its analysis. Differences of style are not faults.
 
 Write the shortest line that says it: \`a\` for an analysis, \`g\` for a gloss, one pada (4.2) rather than the word; a pada may be given by its form alone where its usual reading is meant. Write ${s.out}, then run
   cd ${ROOT} && bun scripts/read-text.ts check ${s.id} ${s.out}
@@ -75,12 +78,14 @@ and mend only the lines it names. A doubt that remains is a line \`# doubt 1-5-4
 /** the second reader found so much that the first must have been careless: a third is wanted */
 const poor = (cut: number, words: number) => cut > 0.04 * words;
 
+let nk: ReturnType<typeof notes> | null = null;
 /** lay a batch out for a reader */
 function lay(id: string, name: string, parts: string[], words: number, pass: 1 | 2 | 3) {
   const batch = parts[0], lf = path.join(TEXTS_DIR, id, 'laid.txt'), laid = fs.existsSync(lf) ? fs.readFileSync(lf, 'utf-8').trim().split(' ') : [];
   const s: State = { id, name, batch, parts, words, pass, draft: path.join(W, `${batch}-${pass}.draft.txt`), out: path.join(W, `${batch}-${pass}.txt`), brief: path.join(W, `${batch}-${pass}.brief.txt`) };
   fs.writeFileSync(s.draft, run('bun', 'scripts/read-text.ts', 'show', id, ...parts, pass === 1 ? '--first' : '--short'));
   fs.writeFileSync(s.brief, (pass === 1 ? BRIEF1 : BRIEF2)(s) + '\n');
+  if (pass > 1) { nk ??= notes(id); fs.writeFileSync(s.draft.replace('.draft.', '.notes.'), parts.map((p) => `\n# ${p}\n${(nk!.of(p) ?? ['(not found in the scan)']).join('\n')}`).join('\n')); }
   // the first reader's doubts, for a container that has lost that reader's lines
   if (pass > 1) { const o = s.out.replace(/-\d\.txt$/, `-${pass - 1}.txt`), d = path.join(TEXTS_DIR, id, 'doubts.txt'); if (!fs.existsSync(o)) fs.writeFileSync(o, fs.existsSync(d) ? fs.readFileSync(d, 'utf-8') : ''); }
   fs.writeFileSync(stateFile(batch), JSON.stringify(s));
