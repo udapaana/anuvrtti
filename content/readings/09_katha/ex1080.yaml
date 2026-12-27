@@ -1,10 +1,40 @@
 - id: ex1080
   kind: graded
   segment: 300
-  sentence: "पादौ बलेन विष्टभ्य पार्थः कृष्टः। सः दशमे पदे हरिम् कथञ्चित् न्यगृह्णात्। कृष्णः भृशम् सरोषः आसीत्।"
-  translation: "Having planted his two feet with strength, Pārtha was drawn along. At the tenth step he somehow held Hari back. Kṛṣṇa was very angry."
-  teaches: "at the tenth step he somehow held Hari back: दशमे पदे हरिम् कथञ्चित् न्यगृह्णात्"
+  sentence: "कृष्टः पार्थः पादौ बलेन विष्टभ्य भीष्मस्य अन्तिकम् अभिधावन्तम् हरिम् दशमे पदे कथञ्चित् न्यगृह्णात्। कृष्णः सरोषः आसीत्।"
+  translation: "Drawn along, Pārtha planted his two feet with strength, and as Hari ran to the side of Bhīṣma, somehow held him back at the tenth step. Kṛṣṇa was angry."
+  teaches: "at the tenth step he somehow held Hari back: हरिम् दशमे पदे कथञ्चित् न्यगृह्णात्"
   words:
+  - form: कृष्टः
+    lemma: कृष्
+    gloss: "drawn along"
+    notes:
+    - term: कृदन्त
+      en: "made from a root"
+    - term: क्त
+      en: "past"
+    - term: कर्मणि
+      en: "it describes the one it is done to"
+    - term: कर्तृ
+      en: "it says what the doer is"
+    - term: प्रथमा
+      en: "nominative"
+    - term: एकवचन
+      en: "singular"
+    - term: पुंलिङ्ग
+      en: "masculine"
+  - form: पार्थः
+    lemma: पार्थ
+    gloss: "Pārtha"
+    notes:
+    - term: कर्तृ
+      en: "the doer"
+    - term: प्रथमा
+      en: "nominative"
+    - term: एकवचन
+      en: "singular"
+    - term: पुंलिङ्ग
+      en: "masculine"
   - form: पादौ
     lemma: पाद
     gloss: "his two feet"
@@ -41,46 +71,58 @@
       en: "the earlier of two acts by one doer"
     - term: अव्यय
       en: "it never changes its form"
-  - form: पार्थः
-    lemma: पार्थ
-    gloss: "Pārtha"
+  - form: भीष्मस्य
+    lemma: भीष्म
+    gloss: "of Bhīṣma"
     notes:
-    - term: कर्मन्
-      en: "the object"
-    - term: प्रथमा
-      en: "nominative"
+    - term: सम्बन्ध
+      en: "belongs to the noun after it"
+    - term: षष्ठी
+      en: "genitive"
     - term: एकवचन
       en: "singular"
     - term: पुंलिङ्ग
       en: "masculine"
-  - form: कृष्टः
-    lemma: कृष्
-    gloss: "drawn along"
+  - form: अन्तिकम्
+    lemma: अन्तिक
+    gloss: "to the side"
+    notes:
+    - term: कर्मन्
+      en: "where he is running to"
+    - term: द्वितीया
+      en: "accusative"
+    - term: एकवचन
+      en: "singular"
+    - term: नपुंसकलिङ्ग
+      en: "neuter"
+  - form: अभिधावन्तम्
+    lemma: धाव्
+    gloss: "running"
     notes:
     - term: कृदन्त
       en: "made from a root"
-    - term: क्त
-      en: "past"
-    - term: कर्मणि
-      en: "it describes the one it is done to"
+    - term: अभि
+      en: "the preverb अभि"
+    - term: शतृ
+      en: "one who is doing the act"
+    - term: कर्तरि
+      en: "it describes the doer"
     - term: कर्मन्
       en: "it says what the object is"
-    - term: प्रथमा
-      en: "nominative"
+    - term: द्वितीया
+      en: "accusative"
     - term: एकवचन
       en: "singular"
     - term: पुंलिङ्ग
       en: "masculine"
-  - form: सः
-    lemma: तद्
-    gloss: "he"
+  - form: हरिम्
+    lemma: हरि
+    gloss: "Hari"
     notes:
-    - term: सर्वनाम
-      en: "pronoun"
-    - term: कर्तृ
-      en: "the doer"
-    - term: प्रथमा
-      en: "nominative"
+    - term: कर्मन्
+      en: "the object"
+    - term: द्वितीया
+      en: "accusative"
     - term: एकवचन
       en: "singular"
     - term: पुंलिङ्ग
@@ -101,7 +143,7 @@
       en: "neuter"
     rel:
     - kind: विशेषण
-      to: 7
+      to: 10
   - form: पदे
     lemma: पद
     gloss: "at the step"
@@ -114,18 +156,6 @@
       en: "singular"
     - term: नपुंसकलिङ्ग
       en: "neuter"
-  - form: हरिम्
-    lemma: हरि
-    gloss: "Hari"
-    notes:
-    - term: कर्मन्
-      en: "the object"
-    - term: द्वितीया
-      en: "accusative"
-    - term: एकवचन
-      en: "singular"
-    - term: पुंलिङ्ग
-      en: "masculine"
   - form: कथञ्चित्
     lemma: कथञ्चित्
     gloss: "somehow"
@@ -162,14 +192,6 @@
       en: "singular"
     - term: पुंलिङ्ग
       en: "masculine"
-  - form: भृशम्
-    lemma: भृशम्
-    gloss: "very"
-    notes:
-    - term: अव्यय
-      en: "\"very, much\""
-    - term: क्रियाविशेषण
-      en: "it tells how the thing was done"
   - form: सरोषः
     lemma: सरोष
     gloss: "angry"
@@ -198,4 +220,4 @@
       en: "active endings"
     - term: अदादि
       en: "the class of अद्"
-  vyakhya_en: "पार्थः is अर्जुनः, and हरिः is कृष्णः, who was running to slay भीष्मः. विष्टभ्य is \"having set firm, planted\", from स्तम्भ् with वि. दशमः is \"tenth\", from दश, \"ten\". पदम् is \"a step\". कथञ्चित् is \"somehow\", that is, \"with trouble\". न्यगृह्णात् is \"held back\", from ग्रह् with नि. सरोषः is \"one who has anger with him\", from रुष्."
+  vyakhya_en: "पार्थः is अर्जुनः, and हरिः is कृष्णः, whom he had caught in his arms. विष्टभ्य is \"having set firm, planted\", from स्तम्भ् with वि. अन्तिकम् is \"nearness\", and so \"the side\" of someone. दशमः is \"tenth\", from दश, \"ten\". पदम् is \"a step\". कथञ्चित् is \"somehow\", that is, \"with trouble\". न्यगृह्णात् is \"held back\", from ग्रह् with नि. सरोषः is \"one who has anger with him\", from रुष्."
