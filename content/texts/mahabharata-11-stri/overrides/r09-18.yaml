@@ -35,6 +35,26 @@ strI-11-9-3:
         lemma: अन्तिक
         a: द्वितीया एकवचन नपुंसकलिङ्ग
         gloss: presence
+  सर्वाश्च:
+    split:
+      - form: सर्वाः
+        lemma: सर्व
+        gloss: all
+        a: द्वितीया बहुवचन स्त्रीलिङ्ग
+      - form: च
+        lemma: च
+        a: अव्यय
+        gloss: and
+  भरतस्त्रियः:
+    split:
+      - form: भरत
+        lemma: भरत
+        member: true
+        gloss: Bharata
+      - form: स्त्रियः
+        lemma: स्त्री
+        gloss: women
+        a: द्वितीया बहुवचन स्त्रीलिङ्ग
 strI-11-9-4:
   धर्मवित्तमम्:
     split:
@@ -96,11 +116,17 @@ strI-11-9-5:
       - form: स्त्रीभिः
         lemma: स्त्री
         a: तृतीया बहुवचन स्त्रीलिङ्ग
-        gloss: by women
+        gloss: (with) the women
       - form: उपाद्रवत्
         lemma: उपद्रु
         a: लङ् प्रथमपुरुष एकवचन परस्मैपद
         gloss: came running
+  कुन्त्या:
+    split:
+      - form: कुन्त्या
+        lemma: कुन्ती
+        a: तृतीया एकवचन स्त्रीलिङ्ग
+        gloss: (with) Kuntī
 strI-11-9-6:
   भृशं:
     split:
@@ -136,6 +162,16 @@ strI-11-9-6:
         lemma: ततस्
         a: अव्यय
         gloss: then; thence; therefore
+  शोकसमन्विताः:
+    split:
+      - form: शोक
+        lemma: शोक
+        member: true
+        gloss: grief
+      - form: समन्विताः
+        lemma: समन्वि
+        gloss: filled (शोकसमन्वित 'overcome with grief')
+        a: प्रथमा बहुवचन स्त्रीलिङ्ग क्त
 strI-11-9-7:
   ताभ्यश्चार्ततरः:
     split:
@@ -320,8 +356,14 @@ strI-11-9-13:
     split:
       - form: हताः
         lemma: हन्
-        a: प्रथमा बहुवचन पुंलिङ्ग क्त
         gloss: stricken
+        a: प्रथमा बहुवचन स्त्रीलिङ्ग क्त
+  प्रगृह्य:
+    split:
+      - form: प्रगृह्य
+        lemma: प्रग्रह्
+        a: अव्यय ल्यप्
+        gloss: having stretched up
 strI-11-9-14:
   शोकेनोपहतज्ञानाः:
     split:
@@ -341,14 +383,28 @@ strI-11-9-14:
     split:
       - form: कर्तव्यम्
         lemma: कर्तव्य
-        a: प्रथमा एकवचन नपुंसकलिङ्ग
         gloss: what to do
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
   प्रजज्ञिरे:
     split:
       - form: प्रजज्ञिरे
         lemma: प्रज्ञा
-        a: लिट् प्रथमपुरुष बहुवचन आत्मनेपद
         gloss: knew
+        a: लिट् प्रथमपुरुष बहुवचन आत्मनेपद
+  धावमानास्ततस्ततः:
+    split:
+      - form: धावमानाः
+        lemma: धाव्
+        a: प्रथमा बहुवचन स्त्रीलिङ्ग शानच्
+        gloss: running
+      - form: ततः
+        lemma: ततस्
+        a: अव्यय
+        gloss: here
+      - form: ततः
+        lemma: ततस्
+        a: अव्यय
+        gloss: and there
 strI-11-9-15:
   सखीनामपि:
     split:
@@ -356,6 +412,10 @@ strI-11-9-15:
         lemma: सखी
         a: षष्ठी बहुवचन स्त्रीलिङ्ग
         gloss: of their friends
+      - form: अपि
+        lemma: अपि
+        a: अव्यय
+        gloss: even
   योषितः:
     split:
       - form: योषितः
@@ -388,6 +448,12 @@ strI-11-9-15:
         lemma: भू
         a: लङ् प्रथमपुरुष बहुवचन परस्मैपद
         gloss: were
+  स्म:
+    split:
+      - form: स्म
+        lemma: स्म
+        a: अव्यय
+        gloss: indeed
 strI-11-9-16:
   सुसूक्ष्मेषु:
     split:
@@ -436,6 +502,20 @@ strI-11-9-19:
         lemma: आर्त
         a: षष्ठी बहुवचन पुंलिङ्ग
         gloss: afflicted
+  व्यथयन्भुवनान्युत:
+    split:
+      - form: व्यथयन्
+        lemma: व्यथ्
+        a: प्रथमा एकवचन पुंलिङ्ग शतृ णिच्
+        gloss: troubling, distressing
+      - form: भुवनानि
+        lemma: भुवन
+        a: द्वितीया बहुवचन नपुंसकलिङ्ग
+        gloss: worlds
+      - form: उत
+        lemma: उत
+        a: अव्यय
+        gloss: indeed
 strI-11-9-20:
   दह्यतामिव:
     split:
@@ -475,6 +555,20 @@ strI-11-10-3:
         lemma: कृ
         a: अव्यय क्त्वा
         gloss: having done
+  राजञ्शक्रलोकं:
+    split:
+      - form: राजन्
+        lemma: राजन्
+        a: सम्बोधन एकवचन पुंलिङ्ग
+        gloss: O king
+      - form: शक्र
+        lemma: शक्र
+        member: true
+        gloss: Indra
+      - form: लोकम्
+        lemma: लोक
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: world
 strI-11-10-4:
   दुर्योधनबलान्मुक्ता:
     split:
@@ -486,7 +580,7 @@ strI-11-10-4:
         lemma: बल
         a: पञ्चमी एकवचन नपुंसकलिङ्ग
         gloss: from the army
-      - form: मुक्ता
+      - form: मुक्ताः
         lemma: मुच्
         a: प्रथमा बहुवचन पुंलिङ्ग क्त
         gloss: freed
@@ -590,6 +684,12 @@ strI-11-10-7:
         lemma: आस्था
         a: अव्यय ल्यप्
         gloss: having taken on
+  भास्वरं:
+    split:
+      - form: भास्वरम्
+        lemma: भास्वर
+        gloss: shining
+        a: द्वितीया एकवचन पुंलिङ्ग
 strI-11-10-8:
   राज्ञि:
     split:
@@ -617,6 +717,22 @@ strI-11-10-8:
         lemma: प्राप्त
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: met with
+  युधि:
+    split:
+      - form: युधि
+        lemma: युध्
+        gloss: battle, fight
+        a: सप्तमी एकवचन स्त्रीलिङ्ग
+  कश्चित्कृताञ्जलिः:
+    split:
+      - form: कश्चित्
+        lemma: कश्चित्
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: anyone
+      - form: कृताञ्जलिः
+        lemma: कृताञ्जलि
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: with joined palms
 strI-11-10-9:
   पुराणाः:
     split:
@@ -624,6 +740,12 @@ strI-11-10-9:
         lemma: पुराण
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: the ancients
+  गतिम्:
+    split:
+      - form: गतिम्
+        lemma: गति
+        a: द्वितीया एकवचन स्त्रीलिङ्ग
+        gloss: goal
 strI-11-10-10:
   राज्ञि:
     split:
@@ -641,13 +763,13 @@ strI-11-10-10:
         lemma: कृ
         a: प्रथमा एकवचन नपुंसकलिङ्ग क्त
         gloss: done
+      - form: अस्माभिः
+        lemma: अस्मद्
+        a: तृतीया बहुवचन
+        gloss: by us
       - form: अश्वत्थाम
         lemma: अश्वत्थामन्
         member: true
-        gloss: Aśvatthāman
-      - form: अश्वत्थामा
-        lemma: अश्वत्थामन्
-        a: प्रथमा एकवचन पुंलिङ्ग
         gloss: Aśvatthāman
       - form: पुरोगमैः
         lemma: पुरोगम
@@ -660,6 +782,12 @@ strI-11-10-11:
         lemma: युष्मद्
         a: षष्ठी एकवचन
         gloss: your
+  सुप्तं:
+    split:
+      - form: सुप्तम्
+        lemma: सुप्त
+        gloss: asleep
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
 strI-11-10-13:
   पुत्रशत्रुगणस्य:
     split:
@@ -687,6 +815,12 @@ strI-11-10-13:
         lemma: प्रद्रु
         a: लङ् उत्तमपुरुष बहुवचन परस्मैपद
         gloss: we have fled
+  विशसनं:
+    split:
+      - form: विशसनम्
+        lemma: विशसन
+        gloss: slaughter, carnage
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
 strI-11-10-14:
   अमर्षवशमापन्ना:
     split:
@@ -820,6 +954,12 @@ strI-11-10-20:
         lemma: त्रिधा
         a: अव्यय
         gloss: in three directions
+  ते:
+    split:
+      - form: ते
+        lemma: तद्
+        a: प्रथमा बहुवचन पुंलिङ्ग
+        gloss: they
 strI-11-10-22:
   पाण्डुपुत्राणामागस्कृत्वा:
     split:
@@ -835,6 +975,12 @@ strI-11-10-22:
         lemma: कृ
         a: अव्यय क्त्वा
         gloss: having done
+  वीक्षमाणाः:
+    split:
+      - form: वीक्षमाणाः
+        lemma: वीक्ष्
+        a: प्रथमा बहुवचन पुंलिङ्ग शानच्
+        gloss: looking at
 strI-11-10-23:
   रवौ:
     split:
@@ -898,8 +1044,8 @@ strI-11-11-1:
     split:
       - form: शुश्रुवे
         lemma: श्रु
-        a: लिट् प्रथमपुरुष एकवचन आत्मनेपद
         gloss: heard of
+        a: लिट् प्रथमपुरुष एकवचन आत्मनेपद
 strI-11-11-2:
   महाराज:
     split:
@@ -961,6 +1107,20 @@ strI-11-11-5:
         lemma: सत्तम
         a: सम्बोधन एकवचन पुंलिङ्ग
         gloss: O best
+  कुररीणामिवार्तानां:
+    split:
+      - form: कुररीणाम्
+        lemma: कुररी
+        a: षष्ठी बहुवचन स्त्रीलिङ्ग
+        gloss: of ospreys
+      - form: इव
+        lemma: इव
+        a: अव्यय
+        gloss: like, as if
+      - form: आर्तानाम्
+        lemma: आर्त
+        gloss: afflicted
+        a: षष्ठी बहुवचन स्त्रीलिङ्ग
 strI-11-11-6:
   प्रियाप्रियैः:
     split:
@@ -972,6 +1132,16 @@ strI-11-11-6:
         lemma: अप्रिय
         a: तृतीया बहुवचन नपुंसकलिङ्ग
         gloss: and unkind words
+  ऊर्ध्वबाहुभिरार्ताभी:
+    split:
+      - form: ऊर्ध्वबाहुभिः
+        lemma: ऊर्ध्वबाहु
+        gloss: with arms raised
+        a: तृतीया बहुवचन स्त्रीलिङ्ग
+      - form: आर्ताभिः
+        lemma: आर्त
+        a: तृतीया बहुवचन स्त्रीलिङ्ग
+        gloss: afflicted
 strI-11-11-7:
   क्व:
     split:
@@ -1062,6 +1232,12 @@ strI-11-11-8:
         lemma: महाबाहु
         a: सम्बोधन एकवचन पुंलिङ्ग
         gloss: O mighty-armed one
+  पितामहम्:
+    split:
+      - form: पितामहम्
+        lemma: पितामह
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: grandfather
 strI-11-11-11:
   ततोऽभिवाद्य:
     split:
@@ -1260,6 +1436,12 @@ strI-11-11-25:
         lemma: विग्रहण
         a: द्वितीया एकवचन नपुंसकलिङ्ग
         gloss: grip
+  ते:
+    split:
+      - form: ते
+        lemma: युष्मद्
+        a: षष्ठी एकवचन
+        gloss: to you
 strI-11-11-26:
   यथान्तकमनुप्राप्य:
     split:
@@ -1295,13 +1477,27 @@ strI-11-11-26:
         lemma: चन
         a: अव्यय
         gloss: (after an interrogative) -ever; not even
+  जीवन्कश्चिन्न:
+    split:
+      - form: जीवन्
+        lemma: जीव्
+        a: प्रथमा एकवचन पुंलिङ्ग शतृ
+        gloss: alive
+      - form: कश्चित्
+        lemma: कश्चित्
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: anyone
+      - form: न
+        lemma: न
+        a: अव्यय
+        gloss: not
 strI-11-11-27:
   तस्मात्पुत्रेण:
     split:
       - form: तस्मात्
-        lemma: तद्
-        a: पञ्चमी एकवचन पुंलिङ्ग
-        gloss: he, that
+        lemma: तस्मात्
+        a: अव्यय
+        gloss: therefore
       - form: पुत्रेण
         lemma: पुत्र
         a: तृतीया एकवचन पुंलिङ्ग
@@ -1357,6 +1553,12 @@ strI-11-11-28:
         lemma: अपकृ
         a: प्रथमा एकवचन नपुंसकलिङ्ग क्त
         gloss: turned away
+  तेन:
+    split:
+      - form: तेन
+        lemma: तद्
+        a: तृतीया एकवचन नपुंसकलिङ्ग
+        gloss: therefore
 strI-11-11-29:
   राजन्हन्यास्त्वं:
     split:
@@ -1392,6 +1594,20 @@ strI-11-11-29:
         lemma: युष्मद्
         a: षष्ठी एकवचन
         gloss: your
+  त्वेतत्ते:
+    split:
+      - form: तु
+        lemma: तु
+        a: अव्यय
+        gloss: but
+      - form: एतत्
+        lemma: एतद्
+        a: प्रथमा एकवचन नपुंसकलिङ्ग
+        gloss: this
+      - form: ते
+        lemma: युष्मद्
+        a: षष्ठी एकवचन
+        gloss: for you
 strI-11-11-30:
   तत्सर्वं:
     split:
@@ -1403,6 +1619,34 @@ strI-11-11-30:
         lemma: सर्व
         a: द्वितीया एकवचन नपुंसकलिङ्ग
         gloss: all
+  तस्माद्यत्कृतमस्माभिर्मन्यमानैः:
+    split:
+      - form: तस्मात्
+        lemma: तस्मात्
+        a: अव्यय
+        gloss: therefore
+      - form: यत्
+        lemma: यद्
+        a: प्रथमा एकवचन नपुंसकलिङ्ग
+        gloss: which, what
+      - form: कृतम्
+        lemma: कृ
+        a: प्रथमा एकवचन नपुंसकलिङ्ग क्त
+        gloss: done
+      - form: अस्माभिः
+        lemma: अस्मद्
+        a: तृतीया बहुवचन
+        gloss: by us
+      - form: मन्यमानैः
+        lemma: मन्
+        a: तृतीया बहुवचन पुंलिङ्ग शानच्
+        gloss: thinking
+  कृथाः:
+    split:
+      - form: कृथाः
+        lemma: कृ
+        a: लुङ् मध्यमपुरुष एकवचन आत्मनेपद
+        gloss: set
 strI-11-12-1:
   एनमुपातिष्ठञ्शौचार्थं:
     split:
@@ -1496,6 +1740,24 @@ strI-11-12-3:
         lemma: बलाबल
         a: सप्तमी एकवचन नपुंसकलिङ्ग
         gloss: in strength and weakness
+  आत्मापराधात्कस्मात्त्वं:
+    split:
+      - form: आत्म
+        lemma: आत्मन्
+        member: true
+        gloss: self
+      - form: अपराधात्
+        lemma: अपराध
+        a: पञ्चमी एकवचन पुंलिङ्ग
+        gloss: through the fault
+      - form: कस्मात्
+        lemma: किम्
+        a: अव्यय
+        gloss: why
+      - form: त्वम्
+        lemma: युष्मद्
+        a: प्रथमा एकवचन
+        gloss: you
 strI-11-12-4:
   तत्कृथाः:
     split:
@@ -1506,7 +1768,17 @@ strI-11-12-4:
       - form: कृथाः
         lemma: कृ
         a: लुङ् मध्यमपुरुष एकवचन आत्मनेपद
-        gloss: do
+        gloss: you did
+  भीष्मद्रोणौ:
+    split:
+      - form: भीष्म
+        lemma: भीष्म
+        member: true
+        gloss: Bhīṣma
+      - form: द्रोणौ
+        lemma: द्रोण
+        gloss: and Droṇa
+        a: प्रथमा द्विवचन पुंलिङ्ग
 strI-11-12-5:
   नास्माकमकार्षीर्वचनं:
     split:
@@ -1544,6 +1816,12 @@ strI-11-12-5:
         lemma: बल
         a: सप्तमी एकवचन नपुंसकलिङ्ग
         gloss: in strength
+  वार्यमाणो:
+    split:
+      - form: वार्यमाणः
+        lemma: वृ
+        a: प्रथमा एकवचन पुंलिङ्ग शानच् णिच् कर्मणि
+        gloss: being held back
 strI-11-12-6:
   स्थिरप्रज्ञः:
     split:
@@ -1573,6 +1851,16 @@ strI-11-12-6:
         lemma: श्रेयस्
         a: द्वितीया एकवचन नपुंसकलिङ्ग
         gloss: good
+  दोषानवेक्षते:
+    split:
+      - form: दोषान्
+        lemma: दोष
+        a: द्वितीया बहुवचन पुंलिङ्ग
+        gloss: faults
+      - form: अवेक्षते
+        lemma: अवेक्ष्
+        a: लट् प्रथमपुरुष एकवचन आत्मनेपद
+        gloss: considers
 strI-11-12-7:
   श्रेयो:
     split:
@@ -1603,9 +1891,19 @@ strI-11-12-7:
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: he, that
       - form: अभ्येति
-        lemma: अभ्ये
+        lemma: अभी
         a: लट् प्रथमपुरुष एकवचन परस्मैपद
         gloss: goes to
+  उच्यमानस्तु:
+    split:
+      - form: उच्यमानः
+        lemma: वच्
+        gloss: being told
+        a: प्रथमा एकवचन पुंलिङ्ग शानच् कर्मणि
+      - form: तु
+        lemma: तु
+        a: अव्यय
+        gloss: but
 strI-11-12-8:
   ततोऽन्यवृत्तमात्मानं:
     split:
@@ -1684,6 +1982,16 @@ strI-11-12-9:
         lemma: अनुस्मृ
         a: अव्यय ल्यप्
         gloss: having remembered
+  तस्मात्संयच्छ:
+    split:
+      - form: तस्मात्
+        lemma: तस्मात्
+        a: अव्यय
+        gloss: therefore
+      - form: संयच्छ
+        lemma: संयम्
+        a: लोट् मध्यमपुरुष एकवचन परस्मैपद
+        gloss: hold in, restrain
 strI-11-12-10:
   पाञ्चालीमानयत्सभाम्:
     split:
@@ -1738,6 +2046,16 @@ strI-11-12-11:
         lemma: कृ
         a: प्रथमा एकवचन पुंलिङ्ग क्त
         gloss: made
+  परित्यागस्त्वया:
+    split:
+      - form: परित्यागः
+        lemma: परित्याग
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: abandonment
+      - form: त्वया
+        lemma: युष्मद्
+        a: तृतीया एकवचन
+        gloss: by you
 strI-11-12-12:
   एवमुक्तः:
     split:
@@ -1761,6 +2079,12 @@ strI-11-12-12:
         lemma: सत्य
         a: द्वितीया एकवचन नपुंसकलिङ्ग
         gloss: truth
+  कृष्णेन:
+    split:
+      - form: कृष्णेन
+        lemma: कृष्ण
+        a: तृतीया एकवचन पुंलिङ्ग
+        gloss: by Kṛṣṇa
 strI-11-12-13:
   बलवान्धर्मान्मां:
     split:
@@ -1783,20 +2107,6 @@ strI-11-12-13:
         a: लङ् प्रथमपुरुष एकवचन परस्मैपद णिच्
         gloss: moved away
 strI-11-12-14:
-  बलवान्सत्यक्त्रिमः:
-    split:
-      - form: बलवान्
-        lemma: बलवत्
-        a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: strong
-      - form: सत्य
-        lemma: सत्य
-        member: true
-        gloss: "true"
-      - form: क्त्रिमः
-        lemma: विक्रम
-        a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: valour
   त्वद्गुप्तो:
     split:
       - form: त्वत्
@@ -1821,6 +2131,20 @@ strI-11-12-14:
         lemma: कृष्ण
         a: सम्बोधन एकवचन पुंलिङ्ग
         gloss: O Kṛṣṇa
+  बलवान्सत्यविक्रमः:
+    split:
+      - form: बलवान्
+        lemma: बलवत्
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: strong
+      - form: सत्य
+        lemma: सत्य
+        member: true
+        gloss: "true"
+      - form: विक्रमः
+        lemma: विक्रम
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: valour
 strI-11-12-15:
   स्प्रष्टुमिच्छामि:
     split:
@@ -1843,6 +2167,12 @@ strI-11-12-16:
         lemma: इन्द्र
         a: सप्तमी बहुवचन पुंलिङ्ग
         gloss: chiefs
+  हतेषु:
+    split:
+      - form: हतेषु
+        lemma: हत
+        gloss: slain
+        a: सप्तमी बहुवचन पुंलिङ्ग
 strI-11-12-17:
   भीमं:
     split:
@@ -1919,6 +2249,18 @@ strI-11-13-5:
         lemma: बुध्
         a: लट् प्रथमपुरुष एकवचन परस्मैपद
         gloss: perceives
+  दिव्येन:
+    split:
+      - form: दिव्येन
+        lemma: दिव्य
+        gloss: divine, heavenly
+        a: तृतीया एकवचन नपुंसकलिङ्ग
+  भावं:
+    split:
+      - form: भावम्
+        lemma: भाव
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: feeling, disposition
 strI-11-13-6:
   कल्याणानि:
     split:
@@ -2048,6 +2390,20 @@ strI-11-13-11:
         lemma: अधिक
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: more, greater
+  पाण्डुसुतैर्युद्धे:
+    split:
+      - form: पाण्डु
+        lemma: पाण्डु
+        member: true
+        gloss: Pāṇḍu
+      - form: सुतैः
+        lemma: सुत
+        a: तृतीया बहुवचन पुंलिङ्ग
+        gloss: son
+      - form: युद्धे
+        lemma: युद्ध
+        gloss: in battle
+        a: सप्तमी एकवचन नपुंसकलिङ्ग
 strI-11-13-12:
   क्षमाशीला:
     split:
@@ -2065,6 +2421,18 @@ strI-11-13-12:
         lemma: हन्
         a: लोट् मध्यमपुरुष एकवचन परस्मैपद
         gloss: drive out
+  क्षमसे:
+    split:
+      - form: क्षमसे
+        lemma: क्षम्
+        a: लट् मध्यमपुरुष एकवचन आत्मनेपद
+        gloss: you forgive
+  यतो:
+    split:
+      - form: यतः
+        lemma: यतस्
+        a: अव्यय
+        gloss: where
 strI-11-13-13:
   परिस्मृत्य:
     split:
@@ -2167,6 +2535,12 @@ strI-11-13-17:
         lemma: च
         a: अव्यय
         gloss: and
+  पार्थो:
+    split:
+      - form: पार्थः
+        lemma: पार्थ
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: the son of Pṛthā
 strI-11-13-18:
   कौरव्याः:
     split:
@@ -2215,6 +2589,20 @@ strI-11-13-19:
         lemma: युद्ध
         a: सप्तमी एकवचन नपुंसकलिङ्ग
         gloss: in a fight
+  कर्माकरोद्भीमो:
+    split:
+      - form: कर्म
+        lemma: कर्मन्
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
+        gloss: deed
+      - form: अकरोत्
+        lemma: कृ
+        a: लङ् प्रथमपुरुष एकवचन परस्मैपद
+        gloss: did
+      - form: भीमः
+        lemma: भीम
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: Bhīma
 strI-11-13-20:
   शिक्षयाऽभ्यधिकं:
     split:
@@ -2250,6 +2638,12 @@ strI-11-13-20:
         lemma: वृध्
         a: लङ् प्रथमपुरुष एकवचन परस्मैपद णिच्
         gloss: increased
+  अधो:
+    split:
+      - form: अधः
+        lemma: अधस्
+        a: अव्यय
+        gloss: below
 strI-11-13-21:
   धर्मज्ञाः:
     split:
@@ -2269,6 +2663,26 @@ strI-11-13-21:
         lemma: कथञ्चन
         a: अव्यय
         gloss: at all
+  त्यजेयुराहवे:
+    split:
+      - form: त्यजेयुः
+        lemma: त्यज्
+        a: विधिलिङ् प्रथमपुरुष बहुवचन परस्मैपद
+        gloss: would abandon
+      - form: आहवे
+        lemma: आहव
+        a: सप्तमी एकवचन पुंलिङ्ग
+        gloss: in battle
+  प्राणहेतोः:
+    split:
+      - form: प्राण
+        lemma: प्राण
+        member: true
+        gloss: life
+      - form: हेतोः
+        lemma: हेतु
+        a: षष्ठी एकवचन पुंलिङ्ग
+        gloss: for the sake of
 strI-11-14-2:
   कृतः:
     split:
@@ -2363,6 +2777,16 @@ strI-11-14-5:
         lemma: इति
         a: अव्यय
         gloss: thus (closing a quotation or thought)
+  गदायुद्धे:
+    split:
+      - form: गदा
+        lemma: गदा
+        member: true
+        gloss: mace
+      - form: युद्धे
+        lemma: युद्ध
+        gloss: in battle
+        a: सप्तमी एकवचन नपुंसकलिङ्ग
 strI-11-14-6:
   पाञ्चालीमेकवस्त्रां:
     split:
@@ -2382,8 +2806,8 @@ strI-11-14-6:
     split:
       - form: सर्वम्
         lemma: सर्व
-        a: द्वितीया एकवचन नपुंसकलिङ्ग
         gloss: all
+        a: प्रथमा एकवचन नपुंसकलिङ्ग
       - form: उक्तवान्
         lemma: वच्
         a: प्रथमा एकवचन पुंलिङ्ग क्तवतु
@@ -2536,6 +2960,16 @@ strI-11-14-11:
         lemma: मन्यु
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: anger
+  वैरस्यास्य:
+    split:
+      - form: वैरस्य
+        lemma: वैर
+        gloss: enmity
+        a: षष्ठी एकवचन नपुंसकलिङ्ग
+      - form: अस्य
+        lemma: इदम्
+        gloss: of this one, his
+        a: षष्ठी एकवचन नपुंसकलिङ्ग
 strI-11-14-12:
   भाषसे:
     split:
@@ -2549,6 +2983,30 @@ strI-11-14-12:
         lemma: अस्मद्
         a: सप्तमी एकवचन
         gloss: to me
+  वधस्तात:
+    split:
+      - form: वधः
+        lemma: वध
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: killing, slaughter
+      - form: तात
+        lemma: तात
+        a: सम्बोधन एकवचन पुंलिङ्ग
+        gloss: dear child
+  कृतवांश्चापि:
+    split:
+      - form: कृतवान्
+        lemma: कृ
+        a: प्रथमा एकवचन पुंलिङ्ग क्तवतु
+        gloss: did
+      - form: च
+        lemma: च
+        a: अव्यय
+        gloss: and
+      - form: अपि
+        lemma: अपि
+        a: अव्यय
+        gloss: even, also
 strI-11-14-13:
   यत्तु:
     split:
@@ -2576,13 +3034,19 @@ strI-11-14-13:
         lemma: शरीरज
         a: द्वितीया एकवचन नपुंसकलिङ्ग
         gloss: from the body
+  वृषसेनेन:
+    split:
+      - form: वृषसेनेन
+        lemma: वृषसेन
+        a: तृतीया एकवचन पुंलिङ्ग
+        gloss: by Vṛṣasena (Karṇa's son)
 strI-11-14-14:
   सद्भिर्विगर्हितं:
     split:
       - form: सद्भिः
         lemma: सत्
         a: तृतीया बहुवचन पुंलिङ्ग
-        gloss: good, the virtuous; being, real
+        gloss: by the good
       - form: विगर्हितम्
         lemma: विगर्ह्
         a: द्वितीया एकवचन नपुंसकलिङ्ग क्त
@@ -2640,6 +3104,18 @@ strI-11-14-15:
         lemma: संजन्
         a: प्रथमा एकवचन पुंलिङ्ग क्त णिच्
         gloss: produced
+  वृषसेनेन:
+    split:
+      - form: वृषसेनेन
+        lemma: वृषसेन
+        a: तृतीया एकवचन पुंलिङ्ग
+        gloss: by Vṛṣasena (Karṇa's son)
+  प्रहृष्टानां:
+    split:
+      - form: प्रहृष्टानाम्
+        lemma: प्रहृष्ट
+        a: षष्ठी बहुवचन पुंलिङ्ग
+        gloss: exultant
 strI-11-14-16:
   पिबाम्यसृगरेरिति:
     split:
@@ -2685,6 +3161,26 @@ strI-11-14-16:
         lemma: शुच्
         a: लुङ् मध्यमपुरुष एकवचन परस्मैपद
         gloss: grieve
+  प्रतिज्ञामकरवं:
+    split:
+      - form: प्रतिज्ञाम्
+        lemma: प्रतिज्ञा
+        a: द्वितीया एकवचन स्त्रीलिङ्ग
+        gloss: promise
+      - form: अकरवम्
+        lemma: कृ
+        a: लङ् उत्तमपुरुष एकवचन परस्मैपद
+        gloss: I made
+  नातिचक्राम:
+    split:
+      - form: न
+        lemma: न
+        a: अव्यय
+        gloss: not
+      - form: अतिचक्राम
+        lemma: अतिक्रम्
+        a: लिट् प्रथमपुरुष एकवचन परस्मैपद
+        gloss: passed
 strI-11-14-17:
   रुधिरं:
     split:
@@ -2698,6 +3194,16 @@ strI-11-14-17:
         lemma: स्वक
         a: प्रथमा एकवचन नपुंसकलिङ्ग
         gloss: one's own
+  कश्चन:
+    split:
+      - form: कः
+        lemma: किम्
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: any
+      - form: चन
+        lemma: चन
+        a: अव्यय
+        gloss: (after an interrogative) -ever; not even
 strI-11-14-18:
   वैवस्वतो:
     split:
@@ -2814,6 +3320,16 @@ strI-11-14-19:
         lemma: ब्रू
         a: लङ् उत्तमपुरुष एकवचन परस्मैपद
         gloss: I said
+  तच्च:
+    split:
+      - form: तत्
+        lemma: तद्
+        gloss: that
+        a: प्रथमा एकवचन नपुंसकलिङ्ग
+      - form: च
+        lemma: च
+        a: अव्यय
+        gloss: and
 strI-11-14-20:
   राज्ञि:
     split:
@@ -2872,9 +3388,9 @@ strI-11-14-21:
         gloss: who had done no wrong
   ममार्हसि:
     split:
-      - form: माम्
+      - form: मम
         lemma: अस्मद्
-        a: द्वितीया एकवचन
+        a: षष्ठी एकवचन
         gloss: me
       - form: अर्हसि
         lemma: अर्ह्
@@ -2933,7 +3449,7 @@ strI-11-14-23:
       - form: तात
         lemma: तात
         a: सम्बोधन एकवचन पुंलिङ्ग
-        gloss: father; dear child (in address)
+        gloss: dear child
   वृद्धयोर्हृतराज्ययोः:
     split:
       - form: वृद्धयोः
@@ -3005,6 +3521,22 @@ strI-11-14-24:
         lemma: आचर्
         a: विधिलिङ् मध्यमपुरुष एकवचन परस्मैपद
         gloss: practise
+  तात:
+    split:
+      - form: तात
+        lemma: तात
+        a: सम्बोधन एकवचन पुंलिङ्ग
+        gloss: dear child
+  भवेदद्य:
+    split:
+      - form: भवेत्
+        lemma: भू
+        a: विधिलिङ् प्रथमपुरुष एकवचन परस्मैपद
+        gloss: would be
+      - form: अद्य
+        lemma: अद्य
+        a: अव्यय
+        gloss: today
 strI-11-15-1:
   राजेति:
     split:
@@ -3038,6 +3570,12 @@ strI-11-15-3:
         lemma: शप्
         a: लोट् मध्यमपुरुष एकवचन आत्मनेपद
         gloss: curse
+  देवि:
+    split:
+      - form: देवि
+        lemma: देवी
+        a: सम्बोधन एकवचन स्त्रीलिङ्ग
+        gloss: O queen
 strI-11-15-4:
   सुहृद्द्रुहः:
     split:
@@ -3095,19 +3633,25 @@ strI-11-15-6:
         lemma: निपत्
         a: षष्ठी एकवचन पुंलिङ्ग शतृ लृट्
         gloss: about to fall
+  दीर्घदर्शिनी:
+    split:
+      - form: दीर्घदर्शिनी
+        lemma: दीर्घदर्शिन्
+        a: प्रथमा एकवचन स्त्रीलिङ्ग
+        gloss: far-sighted
 strI-11-15-7:
   ददृशे:
     split:
       - form: ददृशे
         lemma: दृश्
-        a: लिट् प्रथमपुरुष एकवचन आत्मनेपद
         gloss: saw
+        a: लिट् प्रथमपुरुष एकवचन आत्मनेपद
   पट्टान्तरेण:
     split:
       - form: पट्ट
         lemma: पट्ट
         member: true
-        gloss: plate
+        gloss: cloth, blindfold
       - form: अन्तरेण
         lemma: अन्तर
         a: तृतीया एकवचन नपुंसकलिङ्ग
@@ -3132,6 +3676,16 @@ strI-11-15-7:
         lemma: नख
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: nails
+  अङ्गुल्यग्राणि:
+    split:
+      - form: अङ्गुलि
+        lemma: अङ्गुलि
+        member: true
+        gloss: finger
+      - form: अग्राणि
+        lemma: अग्र
+        a: द्वितीया बहुवचन नपुंसकलिङ्ग
+        gloss: tips
 strI-11-15-10:
   मातरं:
     split:
@@ -3233,6 +3787,22 @@ strI-11-15-14:
         lemma: अनिन्दित
         a: सम्बोधन एकवचन स्त्रीलिङ्ग
         gloss: O blameless one
+  किन्नु:
+    split:
+      - form: किम्
+        lemma: किम्
+        a: प्रथमा एकवचन नपुंसकलिङ्ग
+        gloss: what
+      - form: नु
+        lemma: नु
+        a: अव्यय
+        gloss: now, indeed
+  कार्यं:
+    split:
+      - form: कार्यम्
+        lemma: कार्य
+        a: प्रथमा एकवचन नपुंसकलिङ्ग
+        gloss: use, purpose
 strI-11-15-15:
   पृथुललोचना:
     split:
@@ -3261,6 +3831,16 @@ strI-11-15-16:
         lemma: अभिगम्
         a: लङ् प्रथमपुरुष एकवचन आत्मनेपद
         gloss: she went to
+  पुत्रैरनुगता:
+    split:
+      - form: पुत्रैः
+        lemma: पुत्र
+        a: तृतीया बहुवचन पुंलिङ्ग
+        gloss: sons
+      - form: अनुगता
+        lemma: अनुगम्
+        a: प्रथमा एकवचन स्त्रीलिङ्ग क्त
+        gloss: followed
 strI-11-15-17:
   पुत्रीति:
     split:
@@ -3272,6 +3852,12 @@ strI-11-15-17:
         lemma: इति
         a: अव्यय
         gloss: thus (closing a quotation or thought)
+  कुन्त्या:
+    split:
+      - form: कुन्त्या
+        lemma: कुन्ती
+        a: तृतीया एकवचन स्त्रीलिङ्ग
+        gloss: (with) Kuntī
 strI-11-15-18:
   कालपर्यायनोदितः:
     split:
@@ -3497,10 +4083,6 @@ strI-11-16-5:
         lemma: विनिकॄ
         a: द्वितीया एकवचन नपुंसकलिङ्ग क्त
         gloss: scattered over
-      - form: कम्
-        lemma: किम्
-        a: द्वितीया एकवचन पुंलिङ्ग
-        gloss: who? which?
 strI-11-16-6:
   रुधिराविलैः:
     split:
@@ -3586,8 +4168,8 @@ strI-11-16-8:
     split:
       - form: मोदनम्
         lemma: मोदन
-        a: प्रथमा एकवचन नपुंसकलिङ्ग
         gloss: delight
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
   कुरराकुलम्:
     split:
       - form: कुरर
@@ -3635,6 +4217,12 @@ strI-11-16-10:
         lemma: स्त्री
         a: द्वितीया बहुवचन स्त्रीलिङ्ग
         gloss: women
+  पार्थिवम्:
+    split:
+      - form: पार्थिवम्
+        lemma: पार्थिव
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: the king (Dhṛtarāṣṭra)
 strI-11-16-11:
   निहतेश्वराः:
     split:
@@ -3675,6 +4263,26 @@ strI-11-16-12:
         lemma: वायस
         a: तृतीया बहुवचन पुंलिङ्ग
         gloss: by crows
+  भूतैः:
+    split:
+      - form: भूतैः
+        lemma: भूत
+        a: तृतीया बहुवचन पुंलिङ्ग
+        gloss: by ghosts
+  रक्षोभिर्विविधैश्च:
+    split:
+      - form: रक्षोभिः
+        lemma: रक्षस्
+        gloss: rākṣasa
+        a: तृतीया बहुवचन नपुंसकलिङ्ग
+      - form: विविधैः
+        lemma: विविध
+        a: तृतीया बहुवचन पुंलिङ्ग
+        gloss: various
+      - form: च
+        lemma: च
+        a: अव्यय
+        gloss: and
 strI-11-16-13:
   विशसनं:
     split:
@@ -3696,8 +4304,8 @@ strI-11-16-13:
     split:
       - form: निपेतिरे
         lemma: निपत्
-        a: लिट् प्रथमपुरुष बहुवचन आत्मनेपद
         gloss: fell down
+        a: लिट् प्रथमपुरुष बहुवचन आत्मनेपद
 strI-11-16-14:
   अदृष्टपूर्वं:
     split:
@@ -3789,7 +4397,7 @@ strI-11-16-17:
       - form: पुण्डरीकाक्षम्
         lemma: पुण्डरीकाक्ष
         a: द्वितीया एकवचन पुंलिङ्ग
-        gloss: the lotus-eyed (Viṣṇu)
+        gloss: the lotus-eyed (Kṛṣṇa)
       - form: आमन्त्र्य
         lemma: आमन्त्र्
         a: अव्यय ल्यप्
@@ -3890,6 +4498,16 @@ strI-11-16-20:
         lemma: आवृ
         a: प्रथमा एकवचन नपुंसकलिङ्ग क्त
         gloss: covered
+  क्वचिच्च:
+    split:
+      - form: क्वचित्
+        lemma: क्वचित्
+        a: अव्यय
+        gloss: in places
+      - form: च
+        lemma: च
+        a: अव्यय
+        gloss: and
 strI-11-16-21:
   कर्णभीष्माभिमन्युभिः:
     split:
@@ -3958,11 +4576,11 @@ strI-11-16-23:
     split:
       - form: विविधैः
         lemma: विविध
-        a: तृतीया बहुवचन नपुंसकलिङ्ग
+        a: तृतीया बहुवचन पुंलिङ्ग
         gloss: various
       - form: तीक्ष्णैः
         lemma: तीक्ष्ण
-        a: तृतीया बहुवचन नपुंसकलिङ्ग
+        a: तृतीया बहुवचन पुंलिङ्ग
         gloss: sharp
   शरासनैः:
     split:
@@ -3970,13 +4588,23 @@ strI-11-16-23:
         lemma: शरासन
         a: तृतीया बहुवचन नपुंसकलिङ्ग
         gloss: bows
+  खड्गैश्च:
+    split:
+      - form: खड्गैः
+        lemma: खड्ग
+        a: तृतीया बहुवचन पुंलिङ्ग
+        gloss: swords
+      - form: च
+        lemma: च
+        a: अव्यय
+        gloss: and
 strI-11-16-24:
   क्वचिदाक्रीडमानैश्च:
     split:
       - form: क्वचित्
         lemma: क्वचित्
         a: अव्यय
-        gloss: sometimes
+        gloss: in places
       - form: आक्रीडमानैः
         lemma: आक्रीड्
         a: तृतीया बहुवचन पुंलिङ्ग शानच्
@@ -3985,6 +4613,24 @@ strI-11-16-24:
         lemma: च
         a: अव्यय
         gloss: and
+  सहितैः:
+    split:
+      - form: सहितैः
+        lemma: सहित
+        a: तृतीया बहुवचन पुंलिङ्ग
+        gloss: together
+  क्वचित्:
+    split:
+      - form: क्वचित्
+        lemma: क्वचित्
+        a: अव्यय
+        gloss: in places
+  क्वचित्#2:
+    split:
+      - form: क्वचित्
+        lemma: क्वचित्
+        a: अव्यय
+        gloss: in places
 strI-11-16-25:
   एतदेवंविधं:
     split:
@@ -4012,6 +4658,18 @@ strI-11-16-25:
         lemma: दह्
         a: लट् उत्तमपुरुष एकवचन परस्मैपद कर्मणि
         gloss: I burn
+  श्रावितं:
+    split:
+      - form: श्रावितम्
+        lemma: श्रावित
+        a: प्रथमा एकवचन नपुंसकलिङ्ग
+        gloss: proclaimed
+  कर्म:
+    split:
+      - form: कर्म
+        lemma: कर्मन्
+        gloss: deed
+        a: प्रथमा एकवचन नपुंसकलिङ्ग
 strI-11-16-26:
   भूतानामहं:
     split:
@@ -4023,6 +4681,26 @@ strI-11-16-26:
         lemma: अस्मद्
         a: प्रथमा एकवचन
         gloss: I
+  पञ्चानामपि:
+    split:
+      - form: पञ्चानाम्
+        lemma: पञ्चन्
+        a: षष्ठी बहुवचन नपुंसकलिङ्ग
+        gloss: five
+      - form: अपि
+        lemma: अपि
+        a: अव्यय
+        gloss: even, also
+  वधमचिन्तयम्:
+    split:
+      - form: वधम्
+        lemma: वध
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: killing, slaughter
+      - form: अचिन्तयम्
+        lemma: चिन्त्
+        a: लङ् उत्तमपुरुष एकवचन परस्मैपद
+        gloss: I thought of
 strI-11-16-27:
   कर्षयन्त्यसृगुक्षितान्:
     split:
@@ -4044,6 +4722,20 @@ strI-11-16-27:
         lemma: विग्रह्
         a: अव्यय ल्यप्
         gloss: seizing
+  तान्सुपर्णाश्च:
+    split:
+      - form: तान्
+        lemma: तद्
+        a: द्वितीया बहुवचन पुंलिङ्ग
+        gloss: they, those
+      - form: सुपर्णाः
+        lemma: सुपर्ण
+        a: प्रथमा बहुवचन पुंलिङ्ग
+        gloss: eagles, great birds
+      - form: च
+        lemma: च
+        a: अव्यय
+        gloss: and
 strI-11-16-28:
   जयद्रथस्य:
     split:
@@ -4176,6 +4868,12 @@ strI-11-16-31:
         lemma: अधिशी
         a: लट् प्रथमपुरुष बहुवचन आत्मनेपद
         gloss: lie on
+  मृदूनि:
+    split:
+      - form: मृदूनि
+        lemma: मृदु
+        a: द्वितीया बहुवचन नपुंसकलिङ्ग
+        gloss: soft
 strI-11-16-32:
   स्तुवद्भिरभिनन्दिताः:
     split:
@@ -4248,6 +4946,12 @@ strI-11-16-33:
         lemma: अद्य
         a: अव्यय
         gloss: today
+  शेरते#2:
+    split:
+      - form: शेरते
+        lemma: शी
+        a: लट् प्रथमपुरुष बहुवचन आत्मनेपद
+        gloss: lie
 strI-11-16-34:
   गृध्रगोमायुवायसाः:
     split:
@@ -4339,6 +5043,20 @@ strI-11-16-36:
         lemma: शी
         a: लट् प्रथमपुरुष बहुवचन आत्मनेपद
         gloss: lie
+  सुरूपवर्णा:
+    split:
+      - form: सु
+        lemma: सु
+        member: true
+        gloss: good, fair
+      - form: रूप
+        lemma: रूप
+        member: true
+        gloss: form
+      - form: वर्णाः
+        lemma: वर्ण
+        a: प्रथमा बहुवचन पुंलिङ्ग
+        gloss: colours
 strI-11-16-37:
   गदाः:
     split:
@@ -4468,6 +5186,20 @@ strI-11-16-41:
         lemma: शिक्ष्
         a: प्रथमा बहुवचन पुंलिङ्ग क्त
         gloss: well trained
+  परार्ध्याभिरुपचारैश्च:
+    split:
+      - form: परार्ध्याभिः
+        lemma: परार्ध्य
+        a: तृतीया बहुवचन स्त्रीलिङ्ग
+        gloss: most excellent, costly
+      - form: उपचारैः
+        lemma: उपचार
+        a: तृतीया बहुवचन पुंलिङ्ग
+        gloss: with attentions
+      - form: च
+        lemma: च
+        a: अव्यय
+        gloss: and
 strI-11-16-42:
   परिदेवन्ति:
     split:
@@ -4589,6 +5321,28 @@ strI-11-16-44:
         lemma: दुःखित
         a: प्रथमा बहुवचन स्त्रीलिङ्ग
         gloss: distressed
+  रुदित्वा:
+    split:
+      - form: रुदित्वा
+        lemma: रुद्
+        a: अव्यय क्त्वा
+        gloss: having wept
+  तेन:
+    split:
+      - form: तेन
+        lemma: तद्
+        a: तृतीया एकवचन पुंलिङ्ग
+        gloss: this way
+  तेनैव:
+    split:
+      - form: तेन
+        lemma: तद्
+        a: तृतीया एकवचन पुंलिङ्ग
+        gloss: and that way
+      - form: एव
+        lemma: एव
+        a: अव्यय
+        gloss: just, only, indeed
 strI-11-16-45:
   एतान्यादित्यवर्णानि:
     split:
@@ -4758,6 +5512,12 @@ strI-11-16-49:
         lemma: पाणि
         a: प्रथमा बहुवचन स्त्रीलिङ्ग
         gloss: hands
+  विलपन्ति:
+    split:
+      - form: विलपन्ति
+        lemma: विलप्
+        a: लट् प्रथमपुरुष बहुवचन परस्मैपद
+        gloss: lament
 strI-11-16-50:
   पतितैर्हस्तैः:
     split:
@@ -4795,6 +5555,18 @@ strI-11-16-50:
         lemma: आकॄ
         a: प्रथमा एकवचन स्त्रीलिङ्ग क्त
         gloss: strewn
+  खण्डशः:
+    split:
+      - form: खण्डशः
+        lemma: खण्डशस्
+        a: अव्यय
+        gloss: in pieces
+  भाति:
+    split:
+      - form: भाति
+        lemma: भा
+        a: लट् प्रथमपुरुष एकवचन परस्मैपद
+        gloss: looks
 strI-11-16-51:
   मुह्यन्त्यनुचिता:
     split:
@@ -4867,6 +5639,16 @@ strI-11-16-52:
         lemma: दुःखित
         a: प्रथमा बहुवचन स्त्रीलिङ्ग
         gloss: distressed
+  अपश्यन्त्योऽपरं:
+    split:
+      - form: अपश्यन्त्यः
+        lemma: दृश्
+        a: प्रथमा बहुवचन स्त्रीलिङ्ग शतृ
+        gloss: not seeing
+      - form: अपरम्
+        lemma: अपर
+        gloss: other, another
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
 strI-11-16-53:
   बाहूरुचरणानन्यान्विशिखोन्मथितान्पृथक्:
     split:
@@ -4998,6 +5780,16 @@ strI-11-16-55:
         lemma: हन्
         a: लट् प्रथमपुरुष बहुवचन परस्मैपद
         gloss: beat
+  निहतान्परैः:
+    split:
+      - form: निहतान्
+        lemma: निहन्
+        a: द्वितीया बहुवचन पुंलिङ्ग क्त
+        gloss: slain
+      - form: परैः
+        lemma: पर
+        a: तृतीया बहुवचन पुंलिङ्ग
+        gloss: by the enemy
 strI-11-16-56:
   अगम्यकल्पा:
     split:
@@ -5019,6 +5811,16 @@ strI-11-16-56:
         lemma: गतजीवित
         a: तृतीया बहुवचन पुंलिङ्ग
         gloss: whose life is gone
+  सखड्गैश्च:
+    split:
+      - form: सखड्गैः
+        lemma: सखड्ग
+        a: तृतीया बहुवचन पुंलिङ्ग
+        gloss: with swords
+      - form: च
+        lemma: च
+        a: अव्यय
+        gloss: and
 strI-11-16-57:
   दुःखेषूचिताः:
     split:
@@ -5050,17 +5852,29 @@ strI-11-16-57:
         lemma: उपाकॄ
         a: द्वितीया एकवचन स्त्रीलिङ्ग क्त
         gloss: strewn
+  पतिभिः:
+    split:
+      - form: पतिभिः
+        lemma: पति
+        a: तृतीया बहुवचन पुंलिङ्ग
+        gloss: husbands
 strI-11-16-58:
   वृन्दान्यनेकशः:
     split:
       - form: वृन्दानि
         lemma: वृन्द
-        a: प्रथमा बहुवचन नपुंसकलिङ्ग
         gloss: crowds
+        a: द्वितीया बहुवचन नपुंसकलिङ्ग
       - form: अनेकशः
         lemma: अनेकशस्
         a: अव्यय
         gloss: in many groups
+  स्नुषाणां:
+    split:
+      - form: स्नुषाणाम्
+        lemma: स्नुषा
+        a: षष्ठी बहुवचन स्त्रीलिङ्ग
+        gloss: of the daughters-in-law
 strI-11-16-59:
   यदिमाः:
     split:
@@ -5072,6 +5886,22 @@ strI-11-16-59:
         lemma: इदम्
         a: प्रथमा बहुवचन स्त्रीलिङ्ग
         gloss: these
+  इतो:
+    split:
+      - form: इतः
+        lemma: इतस्
+        a: अव्यय
+        gloss: than this
+  किन्नु:
+    split:
+      - form: किम्
+        lemma: किम्
+        a: प्रथमा एकवचन नपुंसकलिङ्ग
+        gloss: what
+      - form: नु
+        lemma: नु
+        a: अव्यय
+        gloss: now, indeed
 strI-11-16-60:
   नूनमाचरितं:
     split:
@@ -5105,6 +5935,12 @@ strI-11-16-60:
         lemma: च
         a: अव्यय
         gloss: and
+  पूर्वेषु:
+    split:
+      - form: पूर्वेषु
+        lemma: पूर्व
+        a: सप्तमी बहुवचन नपुंसकलिङ्ग
+        gloss: former
 strI-11-16-61:
   विलपती:
     split:
@@ -5125,10 +5961,10 @@ strI-11-17-1:
         lemma: छिद्
         a: प्रथमा एकवचन स्त्रीलिङ्ग क्त
         gloss: cut down
-      - form: एव
-        lemma: एव
+      - form: इव
+        lemma: इव
         a: अव्यय
-        gloss: just, only, indeed
+        gloss: like
   कदली:
     split:
       - form: कदली
@@ -5156,6 +5992,16 @@ strI-11-17-3:
         lemma: इति
         a: अव्यय
         gloss: thus (closing a quotation or thought)
+  परिष्वज्याथ:
+    split:
+      - form: परिष्वज्य
+        lemma: परिष्वञ्ज्
+        a: अव्यय ल्यप्
+        gloss: having embraced
+      - form: अथ
+        lemma: अथ
+        a: अव्यय
+        gloss: then, now
 strI-11-17-4:
   सुगूढजत्रु:
     split:
@@ -5281,17 +6127,17 @@ strI-11-17-8:
         lemma: पुत्रक
         a: सम्बोधन एकवचन पुंलिङ्ग
         gloss: dear son
-  शखजिताँल्लोकान्प्राप्स्यस्यमरवत्प्रभो:
+  शस्त्रजिताँल्लोकान्प्राप्स्यस्यमरवत्प्रभो:
     split:
-      - form: शख
+      - form: शस्त्र
         lemma: शस्त्र
         member: true
-        gloss: by arms
-      - form: जिताँ
+        gloss: arms
+      - form: जितान्
         lemma: जि
         a: द्वितीया बहुवचन पुंलिङ्ग क्त
         gloss: won
-      - form: ल्लोकान्
+      - form: लोकान्
         lemma: लोक
         a: द्वितीया बहुवचन पुंलिङ्ग
         gloss: worlds
@@ -5331,16 +6177,6 @@ strI-11-17-11:
         lemma: इदम्
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: this one
-  मूर्धावसिक्तानाये:
-    split:
-      - form: मूर्धावसिक्तानाम्
-        lemma: मूर्धावसिक्त
-        a: षष्ठी बहुवचन पुंलिङ्ग
-        gloss: of anointed kings
-      - form: आये
-        lemma: अग्र
-        a: सप्तमी एकवचन नपुंसकलिङ्ग
-        gloss: at the head
   सोऽयं:
     split:
       - form: सः
@@ -5357,6 +6193,16 @@ strI-11-17-11:
         lemma: दृश्
         a: लोट् मध्यमपुरुष एकवचन परस्मैपद
         gloss: see
+  मूर्धावसिक्तानामग्रे:
+    split:
+      - form: मूर्धावसिक्तानाम्
+        lemma: मूर्धावसिक्त
+        a: षष्ठी बहुवचन पुंलिङ्ग
+        gloss: of anointed kings
+      - form: अग्रे
+        lemma: अग्र
+        a: सप्तमी एकवचन नपुंसकलिङ्ग
+        gloss: at the head
 strI-11-17-12:
   ध्रुवं:
     split:
@@ -5364,6 +6210,16 @@ strI-11-17-12:
         lemma: ध्रुवम्
         a: अव्यय
         gloss: surely
+  वीरसेविते:
+    split:
+      - form: वीर
+        lemma: वीर
+        member: true
+        gloss: hero
+      - form: सेविते
+        lemma: सेवित
+        gloss: frequented
+        a: सप्तमी एकवचन नपुंसकलिङ्ग
 strI-11-17-13:
   पर्युपासीना:
     split:
@@ -5459,6 +6315,12 @@ strI-11-17-17:
         lemma: संमृज्
         a: अव्यय ल्यप्
         gloss: having wiped
+  कृष्ण:
+    split:
+      - form: कृष्ण
+        lemma: कृष्ण
+        a: सम्बोधन एकवचन पुंलिङ्ग
+        gloss: O Kṛṣṇa
 strI-11-17-18:
   अक्षौहिणीर्महाबाहुर्दश:
     split:
@@ -5527,6 +6389,12 @@ strI-11-17-22:
         lemma: चिरम्
         a: अव्यय
         gloss: for long
+  कृष्ण:
+    split:
+      - form: कृष्ण
+        lemma: कृष्ण
+        a: सम्बोधन एकवचन पुंलिङ्ग
+        gloss: O Kṛṣṇa
 strI-11-17-23:
   पश्याम्यन्यानुशासिताम्:
     split:
@@ -5548,6 +6416,21 @@ strI-11-17-23:
         lemma: जीव्
         a: लट् उत्तमपुरुष एकवचन परस्मैपद
         gloss: do I live
+  हस्तिगवाश्वेन:
+    split:
+      - form: हस्तिगवाश्वेन
+        lemma: हस्तिगवाश्व
+        a: तृतीया एकवचन नपुंसकलिङ्ग
+  किन्नु:
+    split:
+      - form: किम्
+        lemma: किम्
+        a: अव्यय
+        gloss: why, how
+      - form: नु
+        lemma: नु
+        a: अव्यय
+        gloss: now, indeed
 strI-11-17-24:
   पर्युपासन्ते:
     split:
@@ -5574,6 +6457,12 @@ strI-11-17-25:
         lemma: ग
         a: द्वितीया एकवचन स्त्रीलिङ्ग
         gloss: lying in
+  कृष्ण:
+    split:
+      - form: कृष्ण
+        lemma: कृष्ण
+        a: सम्बोधन एकवचन पुंलिङ्ग
+        gloss: O Kṛṣṇa
 strI-11-17-26:
   महाभुजे:
     split:
@@ -5632,6 +6521,12 @@ strI-11-17-29:
         lemma: हतपुत्र
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: whose sons are slain
+  भाति:
+    split:
+      - form: भाति
+        lemma: भा
+        a: लट् प्रथमपुरुष एकवचन परस्मैपद
+        gloss: looks, appears
 strI-11-17-30:
   पञ्चशाखाभ्यामभिहत्यायतेक्षणा:
     split:
@@ -5659,7 +6554,7 @@ strI-11-17-32:
       - form: सत्य
         lemma: सत्य
         member: true
-        gloss: truth
+        gloss: "true"
       - form: आगमाः
         lemma: आगम
         a: प्रथमा बहुवचन पुंलिङ्ग
@@ -5788,6 +6683,16 @@ strI-11-18-4:
         lemma: मत्त
         a: प्रथमा बहुवचन स्त्रीलिङ्ग
         gloss: drunk
+  चरन्त्युत:
+    split:
+      - form: चरन्ति
+        lemma: चर्
+        a: लट् प्रथमपुरुष बहुवचन परस्मैपद
+        gloss: roam
+      - form: उत
+        lemma: उत
+        a: अव्यय
+        gloss: indeed
 strI-11-18-5:
   त्वनवद्याङ्गी:
     split:
@@ -5846,6 +6751,26 @@ strI-11-18-7:
         a: प्रथमा बहुवचन स्त्रीलिङ्ग
         gloss: these
     note: The edition prints eṣāḥ where etāḥ is meant.
+  निहतान्भुवि:
+    split:
+      - form: निहतान्
+        lemma: निहन्
+        a: द्वितीया बहुवचन पुंलिङ्ग क्त
+        gloss: slain
+      - form: भुवि
+        lemma: भू
+        a: सप्तमी एकवचन स्त्रीलिङ्ग
+        gloss: on the ground
+  सुमहाभुजान्:
+    split:
+      - form: सुमहा
+        lemma: सुमहत्
+        member: true
+        gloss: very great
+      - form: भुजान्
+        lemma: भुज
+        a: द्वितीया बहुवचन पुंलिङ्ग
+        gloss: arms
 strI-11-18-8:
   मध्यमानां:
     split:
@@ -5898,14 +6823,14 @@ strI-11-18-9:
         gloss: delusion
       - form: आर्ताः
         lemma: आर्त
-        a: प्रथमा बहुवचन स्त्रीलिङ्ग
         gloss: afflicted
+        a: द्वितीया बहुवचन स्त्रीलिङ्ग
   स्थिताः:
     split:
       - form: स्थिताः
         lemma: स्था
-        a: प्रथमा बहुवचन स्त्रीलिङ्ग क्त
         gloss: standing
+        a: द्वितीया बहुवचन स्त्रीलिङ्ग क्त
 strI-11-18-10:
   चापहृतं:
     split:
@@ -5923,6 +6848,12 @@ strI-11-18-10:
         lemma: स्था
         a: लट् प्रथमपुरुष एकवचन परस्मैपद
         gloss: stands
+  कृष्ण:
+    split:
+      - form: कृष्ण
+        lemma: कृष्ण
+        a: सम्बोधन एकवचन पुंलिङ्ग
+        gloss: O Kṛṣṇa
 strI-11-18-11:
   यदिदं:
     split:
@@ -5946,6 +6877,26 @@ strI-11-18-11:
         lemma: अस्मद्
         a: षष्ठी बहुवचन
         gloss: our (people)
+  पूर्वजातिकृतं:
+    split:
+      - form: पूर्व
+        lemma: पूर्व
+        member: true
+        gloss: former
+      - form: जाति
+        lemma: जाति
+        member: true
+        gloss: birth
+      - form: कृतम्
+        lemma: कृ
+        gloss: done
+        a: द्वितीया एकवचन नपुंसकलिङ्ग क्त
+  पापं:
+    split:
+      - form: पापम्
+        lemma: पाप
+        gloss: sin
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
 strI-11-18-12:
   शुभपापयोः:
     split:
@@ -6158,8 +7109,8 @@ strI-11-18-19:
         gloss: drunk
       - form: शोणि
         lemma: शोणित
-        a: द्वितीया एकवचन नपुंसकलिङ्ग
         gloss: blood
+        a: प्रथमा एकवचन पुंलिङ्ग
 strI-11-18-20:
   द्रौपदीचोदितेन:
     split:
@@ -6185,6 +7136,22 @@ strI-11-18-22:
         lemma: अस्मद्
         a: षष्ठी बहुवचन
         gloss: our
+  सहदेवेन:
+    split:
+      - form: सहदेवेन
+        lemma: सहदेव
+        a: तृतीया एकवचन पुंलिङ्ग
+        gloss: Sahadeva
+  नकुलेनार्जुनेन:
+    split:
+      - form: नकुलेन
+        lemma: नकुल
+        a: तृतीया एकवचन पुंलिङ्ग
+        gloss: Nakula
+      - form: अर्जुनेन
+        lemma: अर्जुन
+        a: तृतीया एकवचन पुंलिङ्ग
+        gloss: Arjuna
 strI-11-18-23:
   वर्जय:
     split:
@@ -6192,6 +7159,12 @@ strI-11-18-23:
         lemma: वृज्
         a: लोट् मध्यमपुरुष एकवचन परस्मैपद
         gloss: shun
+  कृष्ण:
+    split:
+      - form: कृष्ण
+        lemma: कृष्ण
+        a: सम्बोधन एकवचन पुंलिङ्ग
+        gloss: O Kṛṣṇa
 strI-11-18-24:
   सुदुर्बुद्धिं:
     split:
@@ -6199,6 +7172,16 @@ strI-11-18-24:
         lemma: सुदुर्बुद्धि
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: very evil-minded
+  निबोधैनं:
+    split:
+      - form: निबोध
+        lemma: निबुध्
+        a: लोट् मध्यमपुरुष एकवचन परस्मैपद
+        gloss: know
+      - form: एनम्
+        lemma: एनद्
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: him
 strI-11-18-25:
   बुद्ध्यसे:
     split:
@@ -6264,6 +7247,12 @@ strI-11-18-27:
         lemma: इव
         a: अव्यय
         gloss: like
+  विपुलौ:
+    split:
+      - form: विपुलौ
+        lemma: विपुल
+        a: द्वितीया द्विवचन पुंलिङ्ग
+        gloss: broad
 strI-11-18-28:
   अत्यर्थमकरोद्रौद्रं:
     split:
@@ -6274,7 +7263,7 @@ strI-11-18-28:
       - form: अकरोत्
         lemma: कृ
         a: लङ् प्रथमपुरुष एकवचन परस्मैपद
-        gloss: made
+        gloss: did
       - form: रौद्रम्
         lemma: रौद्र
         a: द्वितीया एकवचन नपुंसकलिङ्ग

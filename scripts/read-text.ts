@@ -24,7 +24,7 @@
  *   10-1-5 4.2 vāhāḥ|vāha|1p.m|horses                                one pada of it
  *   10-1-5 4.2 g horses                                              only its gloss
  *   10-1-5 4.2 a 2p.m                                                only its analysis
- *   10-1-7 4 => bhīmena = bhīmena|bhīma|3s.m|by Bhīma                the edition's misprint, put right
+ *   10-1-7 4 => bhīmena = bhīmena|bhīma|3s.m|by Bhīma                the edition's misprint, put right (`=>!` where more than three letters change)
  *   10-1-5 4 n A note on what the word means here.                   a note for the reader
  */
 import * as fs from 'fs';
@@ -164,11 +164,12 @@ for (const file of rest) {
     }
     if (/^n\s/.test(body)) { o.note = body.slice(2).trim(); continue; }
     let surface = w.surface;
-    const c = body.match(/^=>\s*(\S+)\s*=\s*(.*)$/);
+    const body0 = body;
+    const c = body.match(/^=>!?\s*(\S+)\s*=\s*(.*)$/);
     if (c) {
       o.to = surface = dev(c[1]); body = `= ${c[2]}`;
-      // a misprint is a letter or two
-      if (apart(w.surface, surface) > 3) say(at, `${c[1]} is too far from what is printed, ${iast(w.surface)}`);
+      // a misprint is a letter or two; `=>!` says that more is meant
+      if (!body0.startsWith('=>!') && apart(w.surface, surface) > 3) say(at, `${c[1]} is too far from what is printed, ${iast(w.surface)}`);
     }
     if (!body.startsWith('=')) { say(at, `"${body.slice(0, 40)}": neither =, =>, n, g nor a`); continue; }
     const ps = body.slice(1).split(/\s\+\s/).map((x) => pada(at, x));
