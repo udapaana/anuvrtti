@@ -1,8 +1,8 @@
 - id: ex588
   kind: graded
   segment: 300
-  sentence: "सूतः राज्ञः वचनात् रामस्य गृहम् गतः। सः आह — पिता त्वाम् द्रष्टुम् इच्छति इति। रामः रथेन शीघ्रम् राज्ञः समीपम् आगतः। तत्र सः आसने निषण्णम् पितरम् ददर्श। पितुः मुखम् परिशुष्यति। रामः पूर्वम् पितुः चरणौ ववन्दे, ततः कैकेय्याः चरणौ। राजा दीनः किम् अपि वक्तुम् न अशक्नोत्।"
-  translation: "At the king's word the charioteer went to Rāma's house. He says, \"Your father wishes to see you.\" Rāma came quickly to the king in his chariot. There he saw his father sitting on a seat. His father's face is drying up. Rāma first bowed at his father's feet, and then at Kaikeyī's. The king, wretched, could not say anything."
+  sentence: "सूतः राज्ञः वचनात् रामस्य गृहम् गतः। सः आह — पिता त्वाम् द्रष्टुम् इच्छति इति। रामः रथेन शीघ्रम् राज्ञः समीपम् आगतः। तत्र सः आसने निषण्णम् पितरम् ददर्श। सः अचिन्तयत् — पितुः मुखम् परिशुष्यति इति। रामः पूर्वम् पितुः चरणौ ववन्दे, ततः कैकेय्याः चरणौ। राजा दीनः किम् अपि वक्तुम् न अशक्नोत्।"
+  translation: "At the king's word the charioteer went to Rāma's house. He says, \"Your father wishes to see you.\" Rāma came quickly to the king in his chariot. There he saw his father sitting on a seat. He thought, \"My father's face is drying up.\" Rāma first bowed at his father's feet, and then at Kaikeyī's. The king, wretched, could not say anything."
   teaches: "रामः comes to his father: निषण्णम्, ववन्दे"
   words:
   - form: सूतः
@@ -286,9 +286,29 @@
       en: "singular"
     - term: परस्मैपद
       en: "active endings"
+  - form: सः
+    lemma: तद्
+    gloss: "he"
+    notes:
+    - term: सर्वनाम
+      en: "pronoun"
+    - term: कर्तृ
+      en: "the doer"
+    - term: प्रथमा
+      en: "nominative"
+    - term: एकवचन
+      en: "singular"
+    - term: पुंलिङ्ग
+      en: "masculine"
+  - form: अचिन्तयत्
+    lemma: चिन्त्
+    gloss: "thought"
+    notes:
+    - term: लङ्
+      en: "past"
   - form: पितुः
     lemma: पितृ
-    gloss: "his father's"
+    gloss: "my father's"
     notes:
     - term: षष्ठी
       en: "the weak grade of पितृ"
@@ -318,6 +338,12 @@
       en: "singular"
     - term: परस्मैपद
       en: "active endings"
+  - form: इति
+    lemma: इति
+    gloss: "thus"
+    notes:
+    - term: अव्यय
+      en: "it closes what is said"
   - form: रामः
     lemma: राम
     gloss: "Rāma"
@@ -420,7 +446,7 @@
       en: "masculine"
     rel:
     - kind: विशेषण
-      to: 36
+      to: 39
   - form: किम्
     lemma: किम्
     gloss: "anything"
