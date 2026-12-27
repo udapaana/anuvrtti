@@ -1,9 +1,9 @@
 - id: ex1032
   kind: graded
   segment: 300
-  sentence: "यदि त्वम् इमम् सङ्ग्रामम् न करिष्यसि धर्म्यम्, ततः स्वधर्मम् कीर्तिम् च हित्वा पापम् अवाप्स्यसि।"
-  translation: "\"If you do not fight this battle, which accords with dharma, then, having abandoned your own dharma and good name, you will come to sin.\""
-  teaches: "if you do not fight this battle: यदि त्वम् इमम् सङ्ग्रामम् न करिष्यसि"
+  sentence: "यदि त्वम् इमम् धर्म्यम् सङ्ग्रामम् न करिष्यसि, ततः स्वधर्मम् कीर्तिम् च हित्वा पापम् अवाप्स्यसि।"
+  translation: "\"If you do not fight this battle, which accords with dharma, then, having abandoned your own dharma and good name, you will incur sin.\""
+  teaches: "if you do not fight this battle, which accords with dharma: यदि त्वम् इमम् धर्म्यम् सङ्ग्रामम् न करिष्यसि"
   words:
   - form: यदि
     lemma: यदि
@@ -37,6 +37,21 @@
       en: "singular"
     - term: पुंलिङ्ग
       en: "masculine"
+  - form: धर्म्यम्
+    lemma: धर्म्य
+    gloss: "according with dharma"
+    notes:
+    - term: विशेषण
+      en: "it describes a noun"
+    - term: द्वितीया
+      en: "accusative"
+    - term: एकवचन
+      en: "singular"
+    - term: पुंलिङ्ग
+      en: "masculine"
+    rel:
+    - kind: विशेषण
+      to: 4
   - form: सङ्ग्रामम्
     lemma: सङ्ग्राम
     gloss: "battle"
@@ -69,21 +84,6 @@
       en: "active endings"
     - term: तनादि
       en: "the class of तन्"
-  - form: धर्म्यम्
-    lemma: धर्म्य
-    gloss: "according with dharma"
-    notes:
-    - term: विशेषण
-      en: "it describes a noun"
-    - term: द्वितीया
-      en: "accusative"
-    - term: एकवचन
-      en: "singular"
-    - term: पुंलिङ्ग
-      en: "masculine"
-    rel:
-    - kind: विशेषण
-      to: 3
   - form: ततः
     lemma: ततस्
     gloss: "then"
@@ -146,7 +146,7 @@
       en: "neuter"
   - form: अवाप्स्यसि
     lemma: आप्
-    gloss: "you will come to"
+    gloss: "you will incur"
     notes:
     - term: अव
       en: "the preverb अव, \"down\""
@@ -160,4 +160,4 @@
       en: "active endings"
     - term: स्वादि
       en: "the class of सु"
-  vyakhya_en: "कृष्णः goes on speaking to अर्जुनः. सङ्ग्रामः is \"a battle\", and सङ्ग्रामम् करिष्यसि \"you will make battle\", that is, \"you will fight\". In a clause with यदि Sanskrit says the future, where English says \"if you do not\". कीर्तिः is \"good name, fame\". हित्वा is \"having abandoned\", from हा. अवाप्स्यसि is the लृट् of आप् with अव, \"come to, get\"."
+  vyakhya_en: "कृष्णः goes on speaking to अर्जुनः. सङ्ग्रामः is \"a battle\", and सङ्ग्रामम् करिष्यसि \"you will make battle\", that is, \"you will fight\". The clause with यदि has the future, करिष्यसि, for the thing is still to come. English says \"if you do not\". कीर्तिः is \"good name, fame\". हित्वा is \"having abandoned\", from हा. अवाप्स्यसि is the लृट् of आप् with अव, \"get, incur\"."

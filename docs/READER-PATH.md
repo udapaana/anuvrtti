@@ -31,7 +31,7 @@ Two more follow it, each longer, and each already retold in the reader:
 
 ## The path
 
-89 readings we had and 489 written for it, in fifty-one stages. A stage ends when its
+89 readings we had and 505 written for it, in fifty-two stages. A stage ends when its
 passages can be read, not when a date comes.
 
 By stage 10 a reader has seen 109 of the 111 words of the crab's tale. The
@@ -1054,6 +1054,31 @@ The two sides agree on the laws of the war, युधिष्ठिरः loses
 | 578 | ex1020 (new) | no bowman equal to him is found on the earth |
 
 **Then the verses**: Mahābhārata, Bhīṣma 1.26–22.10, condensed, The two armies. 240 words, 92% taught.
+
+### 52. Arjuna's despair
+
+अर्जुनः sees his own people in both armies and will not fight, and कृष्णः answers him. The readings keep close to the words of the गीता, and three of them are its own lines. सखि, a friend, is declined here for the first time.
+
+| | reading | what it is for |
+|--:|---|---|
+| 579 | ex1021 (new) | place my chariot in the middle of the two armies |
+| 580 | ex1022 (new) | the son of Pṛthā saw fathers and grandfathers standing there |
+| 581 | ex1023 (new) | filled with pity, losing heart, he said this |
+| 582 | ex1024 (new) | my limbs sink and my mouth dries up |
+| 583 | ex1025 (new) | Gāṇḍīva slips from the hand |
+| 584 | ex1026 (new) | I am not able to stand |
+| 585 | ex1027 (new) | I do not long for victory, Kṛṣṇa |
+| 586 | ex1028 (new) | for how, having killed our own people, should we be happy, Mādhava? |
+| 587 | ex1029 (new) | ah, a great sin have we resolved to do |
+| 588 | ex1030 (new) | having said to Govinda "I shall not fight", he became silent |
+| 589 | ex1031 (new) | having looked to your own dharma too, you ought not to waver |
+| 590 | ex1032 (new) | if you do not fight this battle |
+| 591 | ex1033 (new) | the great chariot-warriors will think you withdrew from the battle out of fear |
+| 592 | ex1034 (new) | slain, you will gain heaven; or, having conquered, you will enjoy the earth |
+| 593 | ex1035 (new) | having made pleasure and pain equal |
+| 594 | ex1036 (new) | your right is to the work alone, never to its fruits |
+
+**Then the verses**: Mahābhārata, Bhīṣma 25.26–26.47, condensed, Arjuna's despair. 235 words, 99% taught.
 
 ## Rules for the path
 
