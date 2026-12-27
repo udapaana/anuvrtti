@@ -31,7 +31,7 @@ Two more follow it, each longer, and each already retold in the reader:
 
 ## The path
 
-89 readings we had and 270 written for it, in thirty-six stages. A stage ends when its
+89 readings we had and 287 written for it, in thirty-seven stages. A stage ends when its
 passages can be read, not when a date comes.
 
 By stage 10 a reader has seen 109 of the 111 words of the crab's tale. The
@@ -828,12 +828,50 @@ second grammar to learn, and one that no book uses.
 - **The first page.** "Start here" opens the path; "Continue" returns to it.
 - **Two checks in `bun run check`:** the four returns, and the one new word in five.
 
+## How far the path carries a reader
+
+`bun scripts/audit-path.ts` counts the words and endings of every text we hold
+that the path has shown (with a text's name, by book, and its commonest unseen
+words). At 37 stages, 1,584 words:
+
+| text | running words seen | seen in 4 readings or more | endings seen | verses with every word seen |
+|---|--:|--:|--:|--:|
+| Rāmāyaṇa, whole | 67% | 51% | 98% | 1% |
+| Mahābhārata, condensed | 71% | 54% | 98% | 2% |
+| Bhāgavata, whole | 64% | 45% | 96% | 4% |
+| Pañcatantra | 71% | 58% | 98% | 16% |
+| Vetāla tale | 70% | 57% | 97% | 1% |
+
+So the grammar is nearly all there and the words are not. A verse of the
+Rāmāyaṇa has some fourteen words, and four or five of them are new. A passage a
+stage prepares stands at 80 to 97%.
+
+The count is of words seen, not of words known. Of ninety unseen words looked at
+by hand, about one in six could be guessed from words the path has (राजसुत,
+परिपूर्ण), so the true figures are a little higher.
+
+What more words would bring, taking the commonest unseen ones of the three great
+works first:
+
+| words added | Rāmāyaṇa | Mahābhārata | Bhāgavata | Pañcatantra |
+|--:|--:|--:|--:|--:|
+| 100 | 73% | 76% | 67% | 72% |
+| 500 | 79% | 84% | 73% | 77% |
+| 1,000 | 84% | 88% | 77% | 80% |
+| 2,000 | 89% | 92% | 82% | 83% |
+
+From stage 24 to stage 36, all Bhāgavata, the Bhāgavata rose from 51 to 64% and
+the Rāmāyaṇa from 59 to 66%. New episodes should be chosen, and their
+readings worded, to bring in the commonest unseen words: names of the story
+(रावण, सुग्रीव, भीष्म, द्रोण), words of war (शर, धनुस्, अस्त्र, रण), and a few
+everyday words the path has missed (पृथिवी, जगत्, सेना, वेग, स्नेह).
+
 ## Order of work
 
-The thirty-six stages are written. The crab opens from stage 10, four passages of the
+The thirty-seven stages are written. The crab opens from stage 10, four passages of the
 Ayodhyākāṇḍa from stages 16 to 19, three from the last books of the Mahābhārata
 from stages 20 to 22, and two stories of the Bhāgavata, Dhruva from stages 23 to 27
-and Prahlāda from stages 28 to 36. The man and the
+and Prahlāda from stages 28 to 36. Arjuna's choice, from the Udyogaparvan, is stage 37. The man and the
 tiger (ex257), once in stage 4, is left to the reference: it takes one noun through
 its cases, which stage 1 has done. The order is in `content/path.yaml`, and `bun
 run path` holds it to the rules (`--list` shows the new words of each reading).

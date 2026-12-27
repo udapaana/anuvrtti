@@ -17,6 +17,7 @@
 import * as fs from 'node:fs';
 import * as path from 'node:path';
 import { parse } from 'yaml';
+import { meets } from './lib/path-words';
 
 const ROOT = process.cwd();
 const file = parse(fs.readFileSync(path.join(ROOT, 'content/path.yaml'), 'utf-8'));
@@ -53,31 +54,7 @@ for (const [i, s] of stages.entries()) {
 }
 
 // ---- the tale: how many readings of the path have each of its words ----
-// The texts name a verb with its preverb (प्रस्था), the readings name the root
-// and note the preverb; and the texts take a compound apart, where a reading
-// keeps it whole. So a verb is seen with the same preverb, and a member in any
-// compound that begins or ends with it.
-const PREVERB: Record<string, string[]> = {
-  प्र: ['प्र'], आङ्: ['आ'], सम्: ['सं', 'सम्'], नि: ['नि'], निस्: ['निस्', 'निर्', 'निः'], अप: ['अप'], वि: ['वि', 'व्य'],
-  अभि: ['अभि'], अनु: ['अनु', 'अन्व'], प्रति: ['प्रति'], उप: ['उप'], उद्: ['उद्', 'उत्'], अधि: ['अधि'], अव: ['अव'], परि: ['परि']
-};
-const vowelSign: Record<string, string> = { 'ि': 'इ', 'ी': 'ई' };
-// the texts and the readings sometimes file one word under two headwords
-const ALIAS: Record<string, string> = { एनद्: 'एतद्', शीघ्र: 'शीघ्रम्', क्षिप्र: 'क्षिप्रम्', मन्द: 'मन्दम्', मधुर: 'मधुरम्', मृत: 'मृ', प्राप्: 'आप्', परीक्ष्: 'ईक्ष्', अवेक्ष्: 'ईक्ष्', उत्था: 'स्था', प्रे: 'इ', परिष्वञ्ज्: 'स्वञ्ज्' };
-const meets = (w: any, lemma: string): boolean => {
-  if (w.lemma === lemma || w.lemma === (ALIAS[lemma] ?? lemma)) return true;
-  if (!w.lemma) return false;
-  if (lemma === 'चित्') return w.lemma === 'किम्' && /[चिञ्श्]चित्$/.test(w.form);
-  const terms = (w.notes ?? []).map((n: any) => n.term ?? n.cite);
-  if (['तत्पुरुष', 'कर्मधारय', 'बहुव्रीहि', 'समास'].some((t) => terms.includes(t)))
-    return lemma.length > 1 && (w.lemma.startsWith(lemma) || w.lemma.endsWith(lemma));
-  for (const t of terms) for (const p of PREVERB[t] ?? []) {
-    if (!lemma.startsWith(p)) continue;
-    const rest = lemma.slice(p.length);
-    if (rest === w.lemma || rest.replace(/^ष्ठा/, 'स्था') === w.lemma || (vowelSign[rest[0]] ?? '') + rest.slice(1) === w.lemma) return true;
-  }
-  return false;
-};
+// (a word is seen by the rule of lib/path-words.ts)
 // `new` names the few words a short tale may bring (every other must be seen);
 // a long passage in verse gives `met` instead, the least share of its running
 // words, in percent, that the path must have taught.
