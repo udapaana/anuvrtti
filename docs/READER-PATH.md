@@ -31,7 +31,7 @@ Two more follow it, each longer, and each already retold in the reader:
 
 ## The path
 
-89 readings we had and 690 written for it, in sixty-four stages. A stage ends when its
+89 readings we had and 707 written for it, in sixty-five stages. A stage ends when its
 passages can be read, not when a date comes.
 
 By stage 10 a reader has seen 109 of the 111 words of the crab's tale. The
@@ -1372,6 +1372,32 @@ The wheel of Karṇa’s chariot sinks into the earth; he asks for the laws of b
 | 779 | ex1221 (new) | for good fortune's sake we should not dwell in the camp |
 
 **Then the verses**: Mahābhārata, Śalya 31.16–59.47, condensed, The fall of Duryodhana. 424 words, 87% taught.
+
+### 65. The night raid
+
+Three men are left of Duryodhana's army. Aśvatthāman sees an owl kill sleeping crows, and goes into the sleeping camp; Duryodhana hears of it and dies.
+
+| | reading | what it is for |
+|--:|---|---|
+| 780 | ex1222 (new) | burning with anger, got no sleep |
+| 781 | ex1223 (new) | in that tree thousands of crows slept happily |
+| 782 | ex1224 (new) | this bird has given me advice |
+| 783 | ex1225 (new) | the slaying of the sleeping is not honoured in the world |
+| 784 | ex1226 (new) | the dike of dharma had already been broken by them |
+| 785 | ex1227 (new) | that being swallowed all those weapons |
+| 786 | ex1228 (new) | he offered himself up in the fire |
+| 787 | ex1229 (new) | he who comes out is not to be let go alive |
+| 788 | ex1230 (new) | slay me with a weapon |
+| 789 | ex1231 (new) | you do not deserve death by a weapon |
+| 790 | ex1232 (new) | remembering his father's killing, he slew them all |
+| 791 | ex1233 (new) | in the darkness fathers did not know their sons |
+| 792 | ex1234 (new) | it was silent when he went out |
+| 793 | ex1235 (new) | this mace does not leave the hero, even as he goes to heaven |
+| 794 | ex1236 (new) | if you live, hear a welcome word |
+| 795 | ex1237 (new) | in heaven we shall be together again |
+| 796 | ex1238 (new) | my heavenly eye is lost |
+
+**Then the verses**: Mahābhārata, Sauptika 1.24–9.58, condensed, The night raid. 239 words, 85% taught.
 
 ## Rules for the path
 
