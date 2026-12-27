@@ -306,6 +306,7 @@ const GANA_BY_FORM: [root: string, form: RegExp, gana: string[]][] = [
   ['श्लिष्', /श्लिषन्/, ['दिवादि']],          // the poet's form, without the श्यन् of श्लिष्यन्
   ['अस्', /न्यस्त/, ['दिवादि', 'श्यन्']],         // असु क्षेपणे, "throw"; अस भुवि gives अस्ति
   ['धृ', /^ध्रियमाणे/, ['तुदादि', 'श']],      // धृङ् अवस्थाने, "hold out, live"; धृञ् is भ्वादि
+  ['दॄ', /दीर्य/, ['क्र्यादि']],                  // दॄ विदारणे, "tear"; दॄ भये is भ्वादि
   ['मृज्', /./, ['अदादि']],                    // मृजू शुद्धौ: मार्ष्टि
   ['दिव्', /दीव्य|देवितु/, ['दिवादि', 'श्यन्']], // दिवु क्रीडा…, "play at dice"; the चुरादि दिव् gives देवयति
   ['त्रै', /त्राहि/, ['भ्वादि']]                 // an irregular form, without the शप् of त्रायते
@@ -643,7 +644,7 @@ function derivedFeaturesRaw(word: any, governed: Set<number> = new Set(), wi = -
   // The row axis is विभक्ति for nominals and पुरुष for verbs. Only the latter is
   // worth adding: विभक्ति is authored by definition, and re-stating it would
   // present the author's own assertion back as a derivation.
-  if (PURUSHA_ROWS.has(rowVal) && ![...terms].some((t) => PURUSHA_SET.has(t))) {
+  if (PURUSHA_ROWS.has(rowVal) && !terms.has('कृदन्त') && ![...terms].some((t) => PURUSHA_SET.has(t))) {
     out['पुरुष'] = rowVal;
   }
   return Object.keys(out).length ? out : null;
