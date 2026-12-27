@@ -146,7 +146,7 @@ Absolutives are common in stories. For example:
 
 "Rāma, having risen in the morning, having bathed, having worshipped the gods, having eaten food, having entered the forest, having seen a deer, struck it with his bow."
 
-Six absolutives stand before the main verb @deva[विव्याध]. Each tells an earlier act of the same agent, @deva[राम].
+Six absolutives stand before the main verb @deva[विव्याध]. Each states an earlier act of the same agent, @deva[राम].
 
 ---
 

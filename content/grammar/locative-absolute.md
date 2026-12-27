@@ -167,7 +167,7 @@ The locative is the rule (@sutra[2.3.37], यस्य च भावेन भ�
 action is marked by another, the agent of the marking action is put in the
 locative. "Marked" means that the time of the known action shows the time of
 the other: गोषु दुह्यमानासु गतः, he went while the cows were being milked.
-The cows are not part of his going; their milking only tells us when it
+The cows are not part of his going; their milking only shows when it
 happened. The tradition calls this use the सति सप्तमी, the locative of
 "being", after the participle that carries it most often.
 

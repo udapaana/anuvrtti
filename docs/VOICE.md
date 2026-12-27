@@ -36,7 +36,7 @@ there was no fact behind it.
 
 | not | but |
 |---|---|
-| The परिभाषाs are the operating system under the rules. | These two rules tell how to read the others. |
+| The परिभाषाs are the operating system under the rules. | These two rules say how to read the others. |
 | A ladder built out of ablatives. Each rung names a source. | Each step of this verse is a पञ्चमी. |
 | The camera turns to Suruci. | सुरुचि sees two things, and both are in the द्वितीया. |
 | Past and future each have a split: the लकार is the verb's calendar. | There are two futures. |
@@ -63,6 +63,16 @@ Nārada meets the boy. A word is seen, found or read.
 | The word we met on the dark road. | The word we saw on the dark road. |
 | The reader will meet both in the texts. | The reader will find both in the texts. |
 | rules already met | rules already given |
+
+Nor does a word or an ending *tell*. A person tells someone something: सञ्जयः
+tells the king what he saw, and a story is told. A word says when, an ending
+gives the number, and an act is stated or expressed.
+
+| not | but |
+|---|---|
+| The सप्तमी tells when. | The सप्तमी says when. |
+| Most of them tell a man's family. | Many are made from the name of an ancestor. |
+| The present tells of the past. | The present refers to the past. |
 
 Two sounds may meet, as two rivers do: they touch.
 

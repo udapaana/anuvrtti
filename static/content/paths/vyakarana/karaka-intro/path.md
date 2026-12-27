@@ -56,7 +56,7 @@ There are seven cases and only six kārakas. The sixth case (@deva[षष्ठ�
 
 @sutra[1.4.23]
 
-The word @deva[कारक] literally means "that which brings about" (from @deva[कृ] "to do" + @deva[ण्वुल्]). Anything that participates in accomplishing an action is a @deva[कारक]. This heading rule tells us: the next set of rules defines specific types of participants.
+The word @deva[कारक] literally means "that which brings about" (from @deva[कृ] "to do" + @deva[ण्वुल्]). Anything that participates in accomplishing an action is a @deva[कारक]. This heading rule says: the next set of rules defines specific types of participants.
 
 ---
 

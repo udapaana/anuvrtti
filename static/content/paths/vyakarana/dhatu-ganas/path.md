@@ -52,7 +52,7 @@ Two important patterns:
 
 @sutra[1.3.1]
 
-This rule establishes the category. The @deva[धातुपाठ] — Pāṇini's root catalog — lists approximately 2000 roots organized into ten groups. Each root's class membership is fixed: you look up a root in the @deva[धातुपाठ], find which @deva[गण] it belongs to, and that tells you which @deva[विकरण] to use.
+This rule establishes the category. The @deva[धातुपाठ] — Pāṇini's root catalog — lists approximately 2000 roots organized into ten groups. Each root's class membership is fixed: you look up a root in the @deva[धातुपाठ], find which @deva[गण] it belongs to, and that determines which @deva[विकरण] to use.
 
 ---
 

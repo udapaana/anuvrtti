@@ -49,6 +49,8 @@ const FIGURES: [RegExp, string][] = [
   [fig(String.raw`a handful|simply|really`), 'filler'],
   // a meeting is between people; two sounds may meet, for that is only touching
   [fig(String.raw`(?:(?:we|you|readers?|learners?)(?: (?!who|he|she)[^\s.,;:]+){0,3}? (?:met|meets?)(?![a-z])(?! (?:her|his|him|their) )|(?:already|be|been|is|are|was|were|first|seldom|often|never) met|met (?:so far|with|before|again|already|earlier|elsewhere)|first meetings?)`), 'a word or a rule is seen, found or read; only people meet'],
+  // a person tells someone something; a word or an ending says it, or shows it
+  [new RegExp(String.raw`(?:${B}it|[\u0900-\u097f][,;]?|${B}(?:words?|endings?|affix(?:es)?|cases?|present|past|pair|verbs?|them)) tells? (?:when|where|how|what|who|whom|which|why|in|by|to whom|than|that|us|of|the time)${E}`, 'iu'), 'only people tell: a word "says when", an ending "gives the number"'],
   // found in the reader's older explanations: figures from engines, cameras, houses and war
   [fig(String.raw`engines?|machines?|operating system|workhorse|calendar|the doors? of|hinge|heartbeat|signature|ladder|rung|museum|toolbox|the grid|grid behind|front rank`), 'figure: name the thing'],
   [fig(String.raw`the camera|scene-?setting|the cast|new arrivals?|quietly|the gem|the sting|the knife|punch-?line|payoff|the hook|heart of|the climb|frame breaking|braids?|weav(?:es|ing)|volley|drill(?:s|ed)?|hands? off|steers?|steered|swallows?|collapses?|condens(?:es|ing)|folded into|dense(?:ly)?|crowded`), 'decorative figure: say it plainly'],

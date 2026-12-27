@@ -199,7 +199,7 @@ there is no object: युद्धाय संनह्यते "he arms hims
 
 The rule is not kept without exception. The recipient of दा is found in the
 genitive, and occasionally in the locative, and two verses later the same
-gift is told with a genitive:
+gift is stated with a genitive:
 
 > एवं तासां ददौ राजा भार्याणां पायसं पृथक्
 >

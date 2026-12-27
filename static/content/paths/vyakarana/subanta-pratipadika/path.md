@@ -199,7 +199,7 @@ Many of these endings contain @deva[इत्] letters (markers) that are delete
 | @deva[शस्] | @deva[श्] | @deva[अस्] | @deva[श्] triggers special rules             |
 | @deva[टा]  | @deva[ट्] | @deva[आ]   | @deva[ट्] marks this as a replacement target |
 
-These 21 endings attach to stems after @deva[ङी], @deva[आप्], or directly after the @deva[प्रातिपदिक] — as the previous sutra @ref[4.1.1] tells us.
+These 21 endings attach to stems after @deva[ङी], @deva[आप्], or directly after the @deva[प्रातिपदिक] — as the previous sutra @ref[4.1.1] says.
 
 ---
 
