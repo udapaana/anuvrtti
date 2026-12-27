@@ -168,7 +168,7 @@ export function resolve(
   // an indeclinable has no paradigm, whatever case-sense it carries (ग्रामतः
   // is the तस् of Kāle §130, "from the village", not an ablative form)
   // — but an adverbial accusative (समीपम्, tagged अव्यय) is a noun's own form and keeps it
-  if (terms.includes('तसिल्') || (terms.includes('अव्यय') && terms.includes('तद्धित'))) return null;
+  if (terms.includes('तसिल्') || terms.includes('तसि') || (terms.includes('अव्यय') && terms.includes('तद्धित'))) return null;
   /*
     Nor does any word that does not decline. इति, न, च, एव (tagged अव्यय,
     निपात or उपसर्ग) and the kṛt indeclinables — गत्वा, आगत्य, गन्तुम्, the

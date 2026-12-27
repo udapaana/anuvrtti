@@ -295,7 +295,7 @@ export const TADDHITA_SUFFIX = [
   // अतिशायन comparison
   'तरप्', 'तमप्', 'इष्ठन्', 'ईयसुन्',
   // संख्या-derived & adverbial
-  'डति', 'तसिल्', 'धा', 'कृत्वसुच्', 'वति', 'त्रल्', 'दा', 'था'
+  'डति', 'तसिल्', 'तसि', 'धा', 'कृत्वसुच्', 'वति', 'त्रल्', 'दा', 'था'
 ];
 
 /**
@@ -326,7 +326,7 @@ export const TADDHITA_ARTHA = [
   'समूह',         // collective — a group of
   'चातुरर्थिक',    // "the four senses" — निवास / अदूरभव / etc. (4.2.67–70)
   'संख्या',        // numeral-derived — -fold, -times
-  'अव्ययीकरण'      // adverbialising — तसिल्, धा (indeclinable result)
+  'अव्ययीकरण'      // adverbialising — तसिल्, तसि, धा (indeclinable result)
 ];
 
 /**
@@ -464,7 +464,7 @@ export const WORD_TYPES: WordType[] = [
       { name: 'कारक', values: KARAKA, source: 'authored',
         note: 'a declining तद्धित plays a कारक role — श्रेष्ठाय is the सम्प्रदान' },
       { name: 'अव्यय-भेद', values: AVYAYA_SUBTYPES, source: 'conditional',
-        note: 'some तद्धितs (तसिल्, धा) are indeclinable — ग्रामतः, द्विधा' },
+        note: 'some तद्धितs (तसि, धा) are indeclinable — ग्रामतः, द्विधा' },
       ...OVERLAY_DIMENSIONS
     ]
   },

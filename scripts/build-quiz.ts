@@ -2112,7 +2112,7 @@ async function main() {
       if (!lemma || !form || /[॒॑]/.test(w.form ?? '')) continue;
       const terms = [...(w.notes ?? []).filter((n: any) => n.term).map((n: any) => n.term), ...Object.values(w.derived ?? {})] as string[];
       const vib = terms.find((t) => VIB_DEV_SET.has(t));
-      if (!vib || terms.some((t) => LAK_KEY[t]) || terms.includes('तसिल्') || (terms.includes('अव्यय') && terms.includes('तद्धित'))) continue;
+      if (!vib || terms.some((t) => LAK_KEY[t]) || terms.includes('तसिल्') || terms.includes('तसि') || (terms.includes('अव्यय') && terms.includes('तद्धित'))) continue;
       if (resolve(idx(), lemma, form, terms)) continue;
       tried++;
       const vacTag = ['एकवचन', 'द्विवचन', 'बहुवचन'].find((t) => terms.includes(t));

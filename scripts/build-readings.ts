@@ -429,7 +429,9 @@ function derivedFeaturesRaw(word: any, governed: Set<number> = new Set(), wi = -
     const present = [...terms].some((t) => SARVADHATUKA.includes(t))
       || SARVADHATUKA.includes(tinRaw?.['लकार'] ?? '')
       || SARVADHATUKA.includes(KRTS[deaccent(word.lemma) + '|' + deaccent(String(word.form ?? ''))] ?? '');
-    if (vik && present && !derivedStem && !terms.has('विकरण') && !terms.has(vik) && !terms.has('शप्')) out['विकरण'] = vik;
+    // The future participle (भविष्यत्) is शतृ too, but it has स्य, not the विकरण.
+    const futureParticiple = (word.notes ?? []).some((n) => n.term === 'शतृ' && /about to do/.test(n.en ?? ''));
+    if (vik && present && !futureParticiple && !derivedStem && !terms.has('विकरण') && !terms.has(vik) && !terms.has('शप्')) out['विकरण'] = vik;
   }
 
   // The full तिङन्त parse from the generated index — लकार, पुरुष, वचन, पद — for
