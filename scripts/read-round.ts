@@ -74,7 +74,7 @@ and mend only the lines it names. A doubt that remains is a line \`# doubt 1-5-4
 /** the second reader found so much that the first must have been careless: a third is wanted */
 const poor = (cut: number, words: number) => cut > 0.04 * words;
 
-/** lay a batch out for a reader, and say whom to give it to */
+/** lay a batch out for a reader */
 function lay(id: string, name: string, parts: string[], words: number, pass: 1 | 2 | 3) {
   const batch = parts[0];
   const s: State = { id, name, batch, parts, words, pass, draft: path.join(W, `${batch}-${pass}.draft.txt`), out: path.join(W, `${batch}-${pass}.txt`), brief: path.join(W, `${batch}-${pass}.brief.txt`) };
@@ -83,7 +83,7 @@ function lay(id: string, name: string, parts: string[], words: number, pass: 1 |
   // the first reader's doubts, for a container that has lost that reader's lines
   if (pass > 1) { const o = s.out.replace(/-\d\.txt$/, `-${pass - 1}.txt`), d = path.join(TEXTS_DIR, id, 'doubts.txt'); if (!fs.existsSync(o)) fs.writeFileSync(o, fs.existsSync(d) ? fs.readFileSync(d, 'utf-8') : ''); }
   fs.writeFileSync(stateFile(batch), JSON.stringify(s));
-  console.log(`batch ${batch}: ${id}, parts ${parts[0]} to ${parts.at(-1)}, ${words} words, reading ${pass}\n  model: ${pass === 1 ? 'sonnet' : 'the session\'s own'}\n  prompt: Follow ${s.brief} exactly.`);
+  console.log(`batch ${batch}: ${id}, parts ${parts[0]} to ${parts.at(-1)}, ${words} words, reading ${pass}\n  prompt: Follow ${s.brief} exactly.`);
 }
 
 if (cmd === 'next') {
@@ -147,7 +147,7 @@ const line = `${s.name}parvan ${s.parts[0]} to ${s.parts.at(-1)}, reading ${s.pa
 console.log(line);
 if (mends.length) console.log(`misprints mended (${mends.length}): ${mends.join('; ')}`);
 if (s.pass > 1 && missing.length) console.log(`a pada may be missing still:\n${missing.join('\n')}`);
-if (s.pass === 2 && poor(cut, s.words)) console.log('MANY: the first reading was poor; a third is laid out here, and the first of the next batch goes to the stronger model');
+if (s.pass === 2 && poor(cut, s.words)) console.log('MANY: the first reading was poor; a third is laid out here');
 const tr = path.join(W, 'trailer.txt');
 run('git', 'add', path.relative(ROOT, dir));
 run('git', 'commit', '-qm', `Read the ${line}${fs.existsSync(tr) ? '\n\n' + fs.readFileSync(tr, 'utf-8').trim() : ''}`);

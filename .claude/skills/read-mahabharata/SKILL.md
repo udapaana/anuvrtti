@@ -27,9 +27,10 @@ says only whether the limit is near, not how much is left.
 `W` is a working directory in the scratchpad; `$W/trailer.txt` holds the commit's
 attribution lines. A new container needs `npm ci` first.
 
-1. `bun scripts/read-round.ts next $W`. It lays out two batches and prints for each the model
-   and the prompt of its reader.
-2. Start those two agents, in the background, with exactly those prompts.
+1. `bun scripts/read-round.ts next $W`. It lays out two batches and prints for each the
+   prompt of its reader.
+2. Start those two agents, in the background, with exactly those prompts and no `model`: every reader
+   is the session's own model.
 3. As each is done: `bun scripts/read-round.ts take $W <batch>` (never two at a time). It applies
    the reading, counts it, records it, commits and pushes. Look over the misprints it lists:
    a mend that is not plainly right by the sense comes out of `corrections.yaml`. After a first
@@ -37,7 +38,9 @@ attribution lines. A new container needs `npm ci` first.
 4. When both batches have been taken in twice, the round is over.
 
 If the second reader corrects more than 4 words in 100, `take` prints MANY and lays out a
-third reading: start it. The first reading of the next batch then goes to the stronger model.
+third reading: start it. First readings went to a cheaper model until Ādi 30: the second reader
+then corrected 3 to 7 words in 100, against 1 where the stronger model read first, and the
+cheaper one wrote as much or more (the owner's decision, 27 December 2026).
 The readers run at the usual effort: at low effort the first reader used two fifths fewer
 tokens and caught 63 in 100 of the errors, not 86 (tried on Ādi 3–12).
 The snapshot is not remade each round: it is large, and only a deploy needs it.
