@@ -329,3 +329,24 @@ function resolveAny(
   const shown = pkey!.split('·')[0].split('+').join(' + ');
   return { stem: shown, lakara: null, kind: 'declension', grid, row, col: c, ...(data.nounSources?.[pkey!] ? { source: data.nounSources[pkey!] } : {}) };
 }
+
+/** A form as it is compared: one spelling of the nasal, no avagraha, final म्. */
+const plain = (f: string) => sp(f.replace(/^हे\s+/, '')).replace(/ं$/, 'म्');
+
+/**
+ * Which cells of a word's table hold a form the reader has already come across:
+ * a form of the same word in a reading up to and including this one, in the
+ * order the readings are given. The test is the form, not the cell: once देवौ
+ * has been seen as a प्रथमा it is known as a form in the द्वितीया too.
+ */
+export function seenCells(
+  rows: string[][],
+  lemma: string,
+  upTo: { words?: { form?: string; lemma?: string }[] }[]
+): boolean[][] {
+  const seen = new Set<string>();
+  for (const r of upTo) for (const w of r.words ?? []) if (w.form && (w.lemma ?? '') === lemma) seen.add(plain(w.form));
+  // (सः and एषः are written स and एष before a consonant, 6.1.132)
+  for (const s of ['स', 'एष']) if (seen.has(s)) seen.add(s + 'ः');
+  return rows.map((row) => row.map((c) => c.split(' / ').some((f) => seen.has(plain(f)))));
+}

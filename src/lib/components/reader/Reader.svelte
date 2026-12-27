@@ -34,7 +34,7 @@
     partAsChapter, partLabel, type TextMeta, type PartMeta, type StoryMeta, type TextPart, type TextExtra
   } from '$lib/reader/textAsReadings';
 
-  import { paradigmIndex, resolve as resolveParadigm, PARADIGM_READING_IDS } from '$lib/reader/wordParadigm';
+  import { paradigmIndex, resolve as resolveParadigm, seenCells, PARADIGM_READING_IDS } from '$lib/reader/wordParadigm';
   import { questionsFor, drawQuestion, type Question, type Stage } from '$lib/reader/quiz';
   import { englishOf } from '$lib/usage/english';
   import { decompose, vigrahaOf, COMPOUND } from '$lib/reader/wordDecomp';
@@ -1289,6 +1289,20 @@
     return resolveParadigm(paradigms, selWord.lemma ?? '', selWord.form ?? '', termNames as string[]);
   });
 
+  /*
+    The table as it is drawn. In the graded reader the forms already seen by this
+    reading are dark and the rest pale, so a table of twenty-four forms shows how
+    few of them are yet needed. A text has no such order, and is drawn plain.
+  */
+  const paraRows = $derived.by(() => {
+    if (!selParadigm) return [];
+    const rows: string[][] = selParadigm.grid.rows.map((r: any) => r.cells);
+    const at = textMode || !selWord ? -1 : sequence.findIndex((r) => r.id === selWord.id);
+    if (at < 0) return rows;
+    const seen = seenCells(rows, selWord!.lemma, sequence.slice(0, at + 1) as any[]);
+    return rows.map((row, i) => row.map((text, j) => ({ text, seen: seen[i][j] })));
+  });
+
   /** A compound's विग्रह, shown under its meaning. */
   const selVigraha = $derived(
     selWord && !textMode && (selWord.terms ?? []).some((t: any) => COMPOUND.test(t.term)) ? vigrahaOf(selWord.notes ?? []) : null
@@ -1530,11 +1544,13 @@
   function selectToken(id: string, ti: number) {
     formedOpen = false;
     // a text's rail opened with its table, as the text page always did
-    paraOpen = textMode;
+    // …and a graded word's is open when the word is the first to show a pattern
+    const fresh = !!tokensOf(list.find((x) => x.id === id) as Reading)[ti]?.fresh;
+    paraOpen = textMode || fresh;
     if (sel && sel.id === id && sel.ti === ti) { sel = null; return; }
     sel = { id, ti };
     // on a phone the sheet opens low; an underlined word has a line to read
-    if (narrow && tokensOf(list.find((x) => x.id === id) as Reading)[ti]?.fresh) railDetent = Math.max(railDetent, 1);
+    if (narrow && fresh) railDetent = Math.max(railDetent, 1);
   }
 
   /*
@@ -2985,9 +3001,10 @@
               surface="sunken"
               colHeads={selParadigm.grid.colHeads}
               rowHeads={selParadigm.grid.rows.map((r: any) => r.label)}
-              rows={selParadigm.grid.rows.map((r: any) => r.cells)}
+              rows={paraRows}
               lit={[selParadigm.row, selParadigm.col]}
             />
+            {#if !textMode}<p class="para-key">Dark forms are those already seen in the readings up to this one.</p>{/if}
           {/if}
         </div>
       {/if}
@@ -3633,6 +3650,12 @@
     text-decoration: underline dotted color-mix(in srgb, var(--accent) 75%, transparent) 1.5px;
     text-underline-offset: 0.32em;
     text-decoration-skip-ink: none;
+  }
+  .para-key {
+    margin: 6px 0 0;
+    font-family: var(--font-prose);
+    font-size: 12px;
+    color: var(--muted);
   }
   .fresh-like {
     display: flex;

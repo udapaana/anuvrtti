@@ -1121,6 +1121,12 @@ of the grammar. The lines are in `content/patterns.yaml`, about 75 of them;
 first seen. When a stage brings a new pattern the build fails until it has a line.
 So a class of nouns or verbs can come in with a story, without a reading of its own.
 
+The word's table is open on that sheet, and folded on every other. A verb's table
+is of the लकार in the reading and no other. In any table the forms already seen,
+in the readings up to this one, are dark, and the rest are pale (`seenCells` in
+`src/lib/reader/wordParadigm.ts`): most of the twenty-four forms of a noun are not
+yet needed, and the table shows which are.
+
 There is one sign and no more. A sign for each case, gender and class would be a
 second grammar to learn, and one that no book uses.
 

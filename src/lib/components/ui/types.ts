@@ -42,6 +42,8 @@ export type SpineItem = {
 
 /** One cell of a paradigm or matrix. */
 export type Cell = {
+  /** In the reader's table: whether the form has been seen by this reading. */
+  seen?: boolean;
   text: string;
   /** Attested / reachable cells are clickable and take the accent. */
   live?: boolean;

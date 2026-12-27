@@ -81,7 +81,7 @@
           {#if script}<Sanskrit text={cell.text} source={script} />{:else}{cell.text}{/if}
         </button>
       {:else}
-        <span class="cell" class:on class:dim={cell.live === false} title={cell.title}>
+        <span class="cell" class:on class:dim={cell.live === false} class:seen={cell.seen === true} class:unseen={cell.seen === false} title={cell.title}>
           {#if script}<Sanskrit text={cell.text} source={script} />{:else}{cell.text}{/if}
         </span>
       {/if}
@@ -135,6 +135,13 @@
   }
   .cell.dim {
     color: var(--ghost);
+  }
+  /* the reader's own table: a form already seen, and one still to come */
+  .cell.seen {
+    color: var(--ink);
+  }
+  .cell.unseen {
+    color: #9a917f;
   }
   .cell.on {
     background: var(--accent-soft);
