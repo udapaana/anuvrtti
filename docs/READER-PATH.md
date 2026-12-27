@@ -31,7 +31,7 @@ Two more follow it, each longer, and each already retold in the reader:
 
 ## The path
 
-89 readings we had and 474 written for it, in fifty stages. A stage ends when its
+89 readings we had and 489 written for it, in fifty-one stages. A stage ends when its
 passages can be read, not when a date comes.
 
 By stage 10 a reader has seen 109 of the 111 words of the crab's tale. The
@@ -1030,6 +1030,30 @@ Kṛṣṇa returns, each side chooses a commander, and the armies march out. Th
 | 563 | ex1005 (new) | two armies stood face to face |
 
 **Then the verses**: Mahābhārata, Udyoga 147.1–196.1, condensed, The eve of the war. 237 words, 97% taught.
+
+### 51. The two armies
+
+The two sides agree on the laws of the war, युधिष्ठिरः loses heart at the size of the army before him, and अर्जुनः answers that victory is where धर्मः is. It has commands said to many, and विषादः, the word that names the first chapter of the गीता.
+
+| | reading | what it is for |
+|--:|---|---|
+| 564 | ex1006 (new) | the Somakas, the Kurus and the sons of Pāṇḍu made an agreement |
+| 565 | ex1007 (new) | and those who have gone out from the middle of the army |
+| 566 | ex1008 (new) | a chariot-fighter is to be fought by a chariot-fighter |
+| 567 | ex1009 (new) | he is never to be killed |
+| 568 | ex1010 (new) | king Yudhiṣṭhira fell into grief |
+| 569 | ex1011 (new) | this array cannot be broken |
+| 570 | ex1012 (new) | how can we fight with Dhṛtarāṣṭra's sons? |
+| 571 | ex1013 (new) | how a few conquer many heroes |
+| 572 | ex1014 (new) | as by truth, by mercy, by dharma and by effort |
+| 573 | ex1015 (new) | where dharma is, there is victory |
+| 574 | ex1016 (new) | where Kṛṣṇa is, there is victory |
+| 575 | ex1017 (new) | victory goes behind Kṛṣṇa |
+| 576 | ex1018 (new) | Śikhaṇḍin's division was protected by Savyasācin |
+| 577 | ex1019 (new) | Arjuna's chariot shines like fire |
+| 578 | ex1020 (new) | no bowman equal to him is found on the earth |
+
+**Then the verses**: Rāmāyaṇa 1.26–10, condensed, The two armies. 240 words, 92% taught.
 
 ## Rules for the path
 
