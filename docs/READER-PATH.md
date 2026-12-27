@@ -31,7 +31,7 @@ Two more follow it, each longer, and each already retold in the reader:
 
 ## The path
 
-89 readings we had and 287 written for it, in thirty-seven stages. A stage ends when its
+89 readings we had and 299 written for it, in thirty-eight stages. A stage ends when its
 passages can be read, not when a date comes.
 
 By stage 10 a reader has seen 109 of the 111 words of the crab's tale. The
@@ -727,6 +727,27 @@ From the Udyogaparvan. Arjuna and Duryodhana come to Kṛṣṇa on one day: one
 
 **Then the verses**: Mahābhārata, Udyoga 7.4–41, condensed, Arjuna chooses. 309 words, 91% taught.
 
+### 38. Hanūmat finds Sītā
+
+From the Sundarakāṇḍa. The messenger asks her who she is, and gives her the greeting of Rāma and Lakṣmaṇa.
+
+| | reading | what it is for |
+|--:|---|---|
+| 377 | ex819 (new) | he carried off Sītā from the forest |
+| 378 | ex820 (new) | with joined hands at his head |
+| 379 | ex821 (new) | "if you are Sītā" |
+| 380 | ex822 (new) | surely Rāma's queen |
+| 381 | ex823 (new) | gladdened by the naming of Rāma |
+| 382 | ex824 (new) | a daughter and a daughter-in-law |
+| 383 | ex825 (new) | carried off by the evil-minded one |
+| 384 | ex826 (new) | two months to live |
+| 385 | ex827 (new) | Rāma's messenger |
+| 386 | ex828 (new) | he asked if you were well |
+| 387 | ex829 (new) | hearing that the two were well |
+| 388 | ex830 (new) | joy comes to one who lives |
+
+**Then the verses**: Rāmāyaṇa 5.31.1–32.6, condensed, Hanūmat finds Sītā. 174 words, 98% taught.
+
 ## Rules for the path
 
 1. **A word that matters comes back.** The aim is that every word of the goal tale
@@ -858,19 +879,19 @@ second grammar to learn, and one that no book uses.
 
 `bun scripts/audit-path.ts` counts the words and endings of every text we hold
 that the path has shown (with a text's name, by book, and its commonest unseen
-words). At 37 stages, 1,583 words:
+words). At 38 stages, 1,621 words:
 
 | text | running words seen | seen in 4 readings or more | endings seen | verses with every word seen |
 |---|--:|--:|--:|--:|
-| Rāmāyaṇa, whole | 67% | 51% | 98% | 1% |
-| Mahābhārata, condensed | 71% | 54% | 98% | 2% |
-| Bhāgavata, whole | 64% | 45% | 96% | 4% |
-| Pañcatantra | 71% | 58% | 98% | 16% |
+| Rāmāyaṇa, whole | 69% | 51% | 98% | 1% |
+| Mahābhārata, condensed | 72% | 54% | 98% | 2% |
+| Bhāgavata, whole | 65% | 45% | 96% | 4% |
+| Pañcatantra | 71% | 58% | 98% | 17% |
 | Vetāla tale | 70% | 57% | 97% | 1% |
 
 So the grammar is nearly all there and the words are not. A verse of the
 Rāmāyaṇa has some fourteen words, and four or five of them are new. A passage a
-stage prepares stands at 80 to 97%.
+stage prepares stands at 80 to 98%.
 
 The count is of words seen, not of words known. Of ninety unseen words looked at
 by hand, about one in six could be guessed from words the path has (राजसुत,
@@ -881,10 +902,10 @@ works first:
 
 | words added | Rāmāyaṇa | Mahābhārata | Bhāgavata | Pañcatantra |
 |--:|--:|--:|--:|--:|
-| 100 | 73% | 76% | 67% | 72% |
-| 500 | 79% | 84% | 73% | 77% |
+| 100 | 73% | 77% | 67% | 73% |
+| 500 | 80% | 84% | 73% | 77% |
 | 1,000 | 84% | 88% | 77% | 80% |
-| 2,000 | 89% | 92% | 82% | 83% |
+| 2,000 | 89% | 93% | 83% | 83% |
 
 From stage 24 to stage 36, all Bhāgavata, the Bhāgavata rose from 51 to 64% and
 the Rāmāyaṇa from 59 to 66%. New episodes should be chosen, and their
@@ -894,10 +915,10 @@ everyday words the path has missed (पृथिवी, जगत्, सेन�
 
 ## Order of work
 
-The thirty-seven stages are written. The crab opens from stage 10, four passages of the
+The thirty-eight stages are written. The crab opens from stage 10, four passages of the
 Ayodhyākāṇḍa from stages 16 to 19, three from the last books of the Mahābhārata
 from stages 20 to 22, and two stories of the Bhāgavata, Dhruva from stages 23 to 27
-and Prahlāda from stages 28 to 36. Arjuna's choice, from the Udyogaparvan, is stage 37. The man and the
+and Prahlāda from stages 28 to 36. Arjuna's choice, from the Udyogaparvan, is stage 37, and Hanūmat's coming to Sītā, from the Sundarakāṇḍa, stage 38. The man and the
 tiger (ex257), once in stage 4, is left to the reference: it takes one noun through
 its cases, which stage 1 has done. The order is in `content/path.yaml`, and `bun
 run path` holds it to the rules (`--list` shows the new words of each reading).
