@@ -31,7 +31,7 @@ Two more follow it, each longer, and each already retold in the reader:
 
 ## The path
 
-89 readings we had and 629 written for it, in sixty stages. A stage ends when its
+89 readings we had and 655 written for it, in sixty-two stages. A stage ends when its
 passages can be read, not when a date comes.
 
 By stage 10 a reader has seen 109 of the 111 words of the crab's tale. The
@@ -1275,6 +1275,50 @@ Arjuna passes his teacher, waters his horses among the enemy, and takes Jayadrat
 | 718 | ex1160 (new) | Yudhiṣṭhira knew that the king of the Sindhus was slain |
 
 **Then the verses**: Mahābhārata, Droṇa 87.1–147.73, condensed, The death of Jayadratha. 208 words, 89% taught.
+
+### 61. Karṇa’s dart
+
+In the night battle Ghaṭotkaca rains weapons from the sky, and Karṇa must spend on him the one weapon that could slay Arjuna.
+
+| | reading | what it is for |
+|--:|---|---|
+| 719 | ex1161 (new) | from the sky fell a dreadful shower of weapons |
+| 720 | ex1162 (new) | the gods with Indra are slaying us |
+| 721 | ex1163 (new) | but the Sūta's son alone was not bewildered |
+| 722 | ex1164 (new) | kill this Rākṣasa quickly with the dart given by Vāsava |
+| 723 | ex1165 (new) | it was able to slay one enemy only |
+| 724 | ex1166 (new) | he hurled it at the Rākṣasa like the tongue of Death |
+| 725 | ex1167 (new) | having pierced the Rākṣasa's heart, it went up in the night |
+| 726 | ex1168 (new) | even falling he quickly slew one akṣauhiṇī |
+| 727 | ex1169 (new) | your joy is out of place |
+| 728 | ex1170 (new) | know Karṇa to be slain already |
+
+**Then the verses**: Mahābhārata, Droṇa 180.33–60, condensed, Karṇa’s dart. 114 words, 89% taught.
+
+### 62. The death of Droṇa
+
+Yudhiṣṭhira tells half a truth; Droṇa believes his son is dead, lays down his weapons, and leaves his body by yoga.
+
+| | reading | what it is for |
+|--:|---|---|
+| 729 | ex1171 (new) | he cannot be conquered in battle even by the gods |
+| 730 | ex1172 (new) | if Aśvatthāman is slain, he would not fight |
+| 731 | ex1173 (new) | this did not please Arjuna |
+| 732 | ex1174 (new) | knowing his son's valour, Droṇa thought it false |
+| 733 | ex1175 (new) | this does not become you, a brāhmaṇa |
+| 734 | ex1176 (new) | do not do a wicked deed again |
+| 735 | ex1177 (new) | is my son slain or not slain? |
+| 736 | ex1178 (new) | protect us from Droṇa |
+| 737 | ex1179 (new) | in this world you are famed as one of true speech |
+| 738 | ex1180 (new) | his horses touched the ground |
+| 739 | ex1181 (new) | he became hopeless of life |
+| 740 | ex1182 (new) | the wise know harmlessness as the highest dharma |
+| 741 | ex1183 (new) | I lay down my weapon |
+| 742 | ex1184 (new) | he gave all beings freedom from fear |
+| 743 | ex1185 (new) | bring the teacher alive |
+| 744 | ex1186 (new) | he moved in battle like one of sixteen years |
+
+**Then the verses**: Mahābhārata, Droṇa 191.5–193.54, condensed, The death of Droṇa. 452 words, 88% taught.
 
 ## Rules for the path
 
