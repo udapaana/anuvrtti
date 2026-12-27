@@ -7,9 +7,9 @@ When an affix undergoes ordinary @deva[लोप] (deletion, @ref[1.1.60]), the 
 
 **Example:** A @deva[पद] (complete word) is defined as something that ends in a case affix or verb ending. When a case affix is deleted by @deva[लोप], the word is still a @deva[पद] — because the affix's grammatical influence survives its deletion.
 
-@deva[अग्निचित्] "fire-builder" has no visible case ending, but it is still a @deva[पद] because the case affix was @deva[लोप]-elided, not removed entirely.
+@deva[अग्निचित्] "fire-builder" has no visible case ending, but it is still a @deva[पद] because the case affix was removed by @deva[लोप], which leaves its effects in place.
 
-This is what makes @deva[लोप] different from @deva[लुक्]/@deva[श्लु]/@deva[लुप्] (@ref[1.1.61]): with @deva[लोप], the affix's power lives on.
+This is what makes @deva[लोप] different from @deva[लुक्]/@deva[श्लु]/@deva[लुप्] (@ref[1.1.61]): with @deva[लोप], the operations that depend on the affix still apply.
 """
 
 standard = """
@@ -27,7 +27,7 @@ advanced = """
 
 @deva[प्रत्ययलोपे प्रत्ययलक्षणम्] — when an affix undergoes @deva[लोप], operations characterized by (@deva[लक्षण]) that affix still apply.
 
-**Scope of @deva[प्रत्ययलक्षण]:** Any rule whose trigger or condition is the presence of a specific affix. If that affix has been @deva[लोप]-elided, the rule still fires as though the affix were present.
+**Scope of @deva[प्रत्ययलक्षण]:** Any rule whose trigger or condition is the presence of a specific affix. If that affix has been @deva[लोप]-elided, the rule still applies as though the affix were present.
 
 **This is a consequence of @deva[स्थानिवद्भाव] (@ref[1.1.56]).** Since @deva[लोप] is an @deva[आदेश] (substitute, @ref[1.1.60]), the zero-substitute inherits the original affix's properties. This rule makes that consequence explicit for affix elision.
 
@@ -40,5 +40,5 @@ advanced = """
 - @deva[लोप]: affix gone, effects preserved (this rule)
 - @deva[लुक्]/@deva[श्लु]/@deva[लुप्]: affix gone, @deva[अङ्गकार्य] cancelled (@ref[1.1.63])
 
-**Why this distinction matters:** The grammar needs both behaviors. Sometimes an affix must disappear without trace (@deva[लुक्] — as when a patronymic affix vanishes in the plural, undoing @deva[वृद्धि]). Other times the affix must disappear while preserving its grammatical effects (@deva[लोप] — as when a case ending vanishes but the word must still undergo @deva[पदान्त] sandhi). This rule and @ref[1.1.63] encode that distinction.
+**Why this distinction matters:** The grammar needs both behaviours. Sometimes an affix must disappear without trace (@deva[लुक्] — as when a patronymic affix vanishes in the plural, undoing @deva[वृद्धि]). Other times the affix must disappear while preserving its grammatical effects (@deva[लोप] — as when a case ending vanishes but the word must still undergo @deva[पदान्त] sandhi). This rule and @ref[1.1.63] encode that distinction.
 """
