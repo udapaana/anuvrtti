@@ -47,8 +47,8 @@ The snapshot is not remade each round: it is large, and only a deploy needs it.
 
 The second reader has Nīlakaṇṭha's notes beside the chapters (`scripts/nilakantha.ts`, from the
 Chitrashala edition of 1929); the first reads from the Sanskrit alone, so that the two do not
-lean on the same thing. Ādi 1–71 were read before the notes were brought in and are owed a
-pass with them. An English translation, with his notes as the Bhāgavata's has Śrīdhara's, is to
+lean on the same thing. Ādi 1–71, Sauptika and Strī were read before the notes were brought in
+and are owed a pass with them: `bun scripts/read-round.ts owed $W`, then `take $W owed-<batch>`. An English translation, with his notes as the Bhāgavata's has Śrīdhara's, is to
 follow later, by the `translate-text` skill.
 
 ## When a parvan is finished
