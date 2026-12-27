@@ -603,7 +603,7 @@ be as high as about one word in 125.
 7,402 words, 26 adhyāyas. SARIT gives adhyāya 22 in the place of 21 as well, so
 21 is left out (`LEFT_OUT` in `scripts/mahabharata-text.ts`), and the page says so.
 
-**First reading.** 2,010 words corrected (27%). 149 misprints of the edition are
+**First reading.** 2,010 words corrected (27%). In all, 153 misprints of the edition are
 mended.
 
 **Second reading.** 366 corrected (5%): 169 for a wrong cut, analysis, lemma or
