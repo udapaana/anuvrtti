@@ -31,7 +31,7 @@ Two more follow it, each longer, and each already retold in the reader:
 
 ## The path
 
-89 readings we had and 505 written for it, in fifty-two stages. A stage ends when its
+89 readings we had and 520 written for it, in fifty-three stages. A stage ends when its
 passages can be read, not when a date comes.
 
 By stage 10 a reader has seen 109 of the 111 words of the crab's tale. The
@@ -1072,13 +1072,37 @@ The two sides agree on the laws of the war, युधिष्ठिरः loses
 | 587 | ex1029 (new) | ah, a great sin have we resolved to do |
 | 588 | ex1030 (new) | having said to Govinda "I shall not fight", he became silent |
 | 589 | ex1031 (new) | having looked to your own dharma too, you ought not to waver |
-| 590 | ex1032 (new) | if you do not fight this battle |
+| 590 | ex1032 (new) | if you do not fight this battle, which accords with dharma |
 | 591 | ex1033 (new) | the great chariot-warriors will think you withdrew from the battle out of fear |
-| 592 | ex1034 (new) | slain, you will gain heaven; or, having conquered, you will enjoy the earth |
+| 592 | ex1034 (new) | either, slain, you will gain heaven, or, having conquered, you will enjoy the earth |
 | 593 | ex1035 (new) | having made pleasure and pain equal |
-| 594 | ex1036 (new) | your right is to the work alone, never to its fruits |
+| 594 | ex1036 (new) | your right is to the work alone, never to the fruits |
 
 **Then the verses**: Mahābhārata, Bhīṣma 25.26–26.47, condensed, Arjuna's despair. 235 words, 99% taught.
+
+### 53. Kṛṣṇa's answer
+
+कृष्णः answers अर्जुनः: do your own work and leave its fruit, for I am Time, and these men are slain already; go to me for refuge. The readings keep close to the गीता, and say where they depart from its words.
+
+| | reading | what it is for |
+|--:|---|---|
+| 595 | ex1037 (new) | no one stays even for a moment without doing work |
+| 596 | ex1038 (new) | in the three worlds there is nothing for me to do |
+| 597 | ex1039 (new) | having laid all works on me |
+| 598 | ex1040 (new) | one's own dharma, though without merit, is better than another's dharma well done |
+| 599 | ex1041 (new) | he who, not leaning on the fruit of work, does the work that is to be done |
+| 600 | ex1042 (new) | I am Time, which makes an end of the worlds |
+| 601 | ex1043 (new) | even without you they all will not be |
+| 602 | ex1044 (new) | be only the instrument, Savyasācin |
+| 603 | ex1045 (new) | but if out of pride you will not hear |
+| 604 | ex1046 (new) | nature will set you to the task |
+| 605 | ex1047 (new) | that you will do, even against your will |
+| 606 | ex1048 (new) | the Lord stands in the heart of all beings |
+| 607 | ex1049 (new) | to him alone go for refuge with your whole being |
+| 608 | ex1050 (new) | I shall free you from all sins; do not grieve |
+| 609 | ex1051 (new) | I shall do your word |
+
+**Then the verses**: Mahābhārata, Bhīṣma 27.5–42.73, condensed, Kṛṣṇa's answer. 216 words, 95% taught.
 
 ## Rules for the path
 
