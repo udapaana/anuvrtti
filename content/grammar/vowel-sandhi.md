@@ -89,7 +89,7 @@ rule says otherwise.
    (*अवग्रह*).
    - हरे + अव → हरे ऽव; विष्णो + अव → विष्णो ऽव
 
-The six look like a great many, but they are less than they seem. Rules 2 and
+The six look like a great many, but they are fewer than they seem. Rules 2 and
 3 are one rule: after अ, a vowel is raised one grade, and a vowel already at
 the first grade is raised to the second. Rules 4 and 5 give the result one would
 get by treating ए as अ + इ, ओ as अ + उ, ऐ as आ + इ and औ as आ + उ, and applying
@@ -127,15 +127,15 @@ The reader should find each of the rules at work in the next three lines.
 
 > एवम् उक्तस् तु रामेण महर्षिर् लोकविश्रुतः । अब्रवीन् मधुरं वाक्यं हर्षेण महताप्लुतः
 >
-> So addressed by राम, the great seer, famed in the world, spoke sweet words,
-> flooded with great joy. —
+> So addressed by राम, the great seer, famed in the world and flooded with
+> great joy, spoke sweet words. —
 > रामायण [3.6.15](/reader/text/ramayana?part=3.6&section=3.6.15). महा +
 > ऋषिः → महर्षिः by rule 2; महता + आप्लुतः → महताप्लुतः by rule 1.
 
 > क्षमा शत्रौ च मित्रे च यतीनाम् एव भूषणम् । अपराधिषु सत्त्वेषु नृपाणां सैव दूषणम्
 >
-> Patience towards enemy and friend alike is the ornament of ascetics; towards
-> creatures that do wrong, in kings, that same patience is a fault. —
+> Patience towards enemy and friend alike is the ornament of ascetics; in kings that same
+> patience, towards creatures that do wrong, is a fault. —
 > हितोपदेश 2.180. सा + एव → सैव by rule 3.
 
 Rule 4 is seen most often between a preverb and its root, where the
@@ -143,7 +143,7 @@ Rule 4 is seen most often between a preverb and its root, where the
 
 > भरद्वाजो महर्षिस् तं ब्रुवन्तं भरतं तदा । प्रत्युवाच महाबुद्धिर् इदं वचनम् अर्थवत्
 >
-> The great seer भरद्वाज, wise as he was, answered भरत as he spoke, in words
+> As भरत spoke, the great and wise seer भरद्वाज answered him in words
 > full of sense. —
 > रामायण [2.86.27](/reader/text/ramayana?part=2.86&section=2.86.27). प्रति +
 > उवाच → प्रत्युवाच.
@@ -226,19 +226,19 @@ given, with its examples, in Kāle.
   होतृ + ऋकारः → होतॄकारः or होतृकारः; @ref[19] (a).
 - A final इ, उ, ऋ, ऌ before an unlike vowel may be left uncombined, and is
   then shortened if long (@sutra[6.1.127]): चक्री + अत्र → चक्र्यत्र or
-  चक्रि अत्र. Not in a compound: वापी + अश्वः → वाप्यश्वः only; @ref[23] (a).
+  चक्रि अत्र. This is not done in a compound: वापी + अश्वः → वाप्यश्वः only; @ref[23] (a).
 - A final अ, इ, उ, ऌ before a short ऋ may likewise be left uncombined
   (@sutra[6.1.128]): ब्रह्मर्षिः or ब्रह्म ऋषिः; सप्तर्षीणाम् or सप्त
   ऋषीणाम्; @ref[23] (b). Kāle cites it as VII. 1. 127, a misprint.
 - A preverb in अ before a root beginning with ऋ gives वृद्धि, not गुण
   (@sutra[6.1.91]): उप + ऋच्छति → उपार्च्छति; before a denominative,
   optionally (@sutra[6.1.92]): प्रर्षभीयति or प्रार्षभीयति; @ref[20].
-- वृद्धि in place of गुण in a few words: प्र + ऊढः → प्रौढः, प्र + ऊहः →
+- वृद्धि takes the place of गुण in a few words: प्र + ऊढः → प्रौढः, प्र + ऊहः →
   प्रौहः, अक्ष + ऊहिनी → अक्षौहिणी, स्व + ईरः → स्वैरः, स्वैरिणी, सुख +
   ऋतः → सुखार्तः (an instrumental compound only), प्र + ऋणम् → प्रार्णम्,
   ऋणार्णम्, दशार्णः; and the ऊ that replaces the व of वाह्
   (@sutra[6.1.89]): प्रष्ठौहः; @ref[20].
-- A preverb in अ before a root beginning with ए or ओ: the अ is lost
+- The अ of a preverb is lost before a root beginning with ए or ओ
   (@sutra[6.1.94]), प्र + एजते → प्रेजते, उप + ओषति → उपोषति; before a
   denominative, optionally, उपेडकीयति or उपैडकीयति. But the roots इ "go"
   and एध् "grow" take वृद्धि (@sutra[6.1.89]): उपैति, उपैधते; and प्र +
@@ -250,19 +250,19 @@ given, with its examples, in Kāle.
   wonder"; but तवैव; @ref[21] (b).
 - ओतु "cat" and ओष्ठ "lip" in a compound take वृद्धि or lose the अ:
   स्थूलोतुः or स्थूलौतुः, बिम्बोष्ठः or बिम्बौष्ठः; @ref[21] (d).
-- A list of words in which the first vowel, or a final consonant with its
-  vowel, is lost: शकन्धुः, कर्कन्धुः, कुलटा, सीमन्तः, मनीषा,
+- In a list of words the first vowel, or a final consonant with its
+  vowel is lost: शकन्धुः, कर्कन्धुः, कुलटा, सीमन्तः, मनीषा,
   पतञ्जलिः, सारङ्गः, मार्तण्डः. The list is open; Kāle gives the meanings;
   @ref[21] (e). An imitative word in -अत् before इति does the same
   (@sutra[6.1.98]): पटत् + इति → पटिति.
 - ओ and औ become अव्, आव् before a suffix beginning with य्
   (@sutra[6.1.79]): गव्यम्, नाव्यम्; in a root only when the ओ or औ is
-  itself due to the suffix (@sutra[6.1.80]): लव्यम्. गव्यूतिः, a measure of
+  itself due to the suffix (@sutra[6.1.80]): लव्यम्. So too गव्यूतिः, a measure of
   distance; क्षय्य and जय्य in the sense "able to be" (@sutra[6.1.81]),
   beside क्षेय, जेय; @ref[24] (b)–(d).
 - गो before अ may keep it, lose it, or become गव (@sutra[6.1.122],
-  @sutra[6.1.123]): गोअग्रम्, गोऽग्रम्, गवाग्रम्; before इन्द्र and अक्ष
-  always गव (@sutra[6.1.124]): गवेन्द्रः, गवाक्षः; @ref[25] (a).
+  @sutra[6.1.123]): गोअग्रम्, गोऽग्रम्, गवाग्रम्. It is always गव
+  before इन्द्र (@sutra[6.1.124]), गवेन्द्रः, and in गवाक्षः "a window"; @ref[25] (a).
 - The Vedic ए of अस्मे, युष्मे is प्रगृह्य (@sutra[1.1.13]); @ref[26].
 - The particle उ after a stop or a nasal other than ञ् may become व्
   before a vowel (@sutra[8.3.33]): किमु उक्तम् or किम्वुक्तम्; @ref[27].

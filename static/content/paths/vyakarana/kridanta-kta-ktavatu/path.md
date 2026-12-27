@@ -6,7 +6,7 @@ titleSanskrit = "क्तक्तवतू"
 label = "क्त"
 track = "grammar"
 category = "kridanta"
-description = "Derive @term[niṣṭhā] forms — @deva[क्त] (past passive) and @deva[क्तवतु] (past active). Essential @term[kṛdanta] for completed actions."
+description = "Derive @term[niṣṭhā] forms: @deva[क्त] (past passive) and @deva[क्तवतु] (past active), the @term[kṛdanta] of completed action."
 difficulty = "intermediate"
 estimatedTime = "3 hours"
 prerequisites = ["tinganta-lat", "dhatu-ganas"]
@@ -23,12 +23,12 @@ Sanskrit has two @term[niṣṭhā] @term[pratyaya]:
 | @deva[क्त]      | @term[karmaṇi] (passive) | "that which was X-ed" | @deva[कृतम्] "done/made"      |
 | @deva[क्तवतु]   | @term[kartari] (active)  | "one who has X-ed"    | @deva[कृतवान्] "one who made" |
 
-Both are @term[kṛt] @term[pratyaya] — they attach directly to the @term[dhātu] and create adjectives that decline like regular @term[subanta].
+Both are @term[kṛt] @term[pratyaya] and attach directly to the @term[dhātu] to make adjectives that are declined like any other @term[subanta].
 
 Key difference:
 
-- @deva[क्त] is usually **passive**: @deva[कृतम् कर्म] = "the work (that was) done"
-- @deva[क्तवतु] is **active**: @deva[कृतवान् रामः] = "Rāma who did (it)"
+- @deva[क्त] is usually **passive**: @deva[कृतम् कर्म] is "the work (that was) done"
+- @deva[क्तवतु] is **active**: @deva[कृतवान् रामः] is "Rāma who did (it)"
 
 ---
 
@@ -101,7 +101,7 @@ This rule would apply to @deva[कृ] and @deva[नी] before @deva[क्त]
 
 **Key Terms:** @deva[वच्], @deva[स्वप्], @deva[सम्प्रसारण]
 
-@deva[वचिस्वपियजादीनां किति] — The semivowels of @deva[वच्], @deva[स्वप्], @deva[यज्], and related roots undergo @deva[सम्प्रसारण] (vowel replacement) before @deva[कित्] affixes.
+@deva[वचिस्वपियजादीनां किति] — The semivowels of @deva[वच्], @deva[स्वप्], @deva[यज्] and related roots undergo @deva[सम्प्रसारण] (vowel replacement) before @deva[कित्] affixes.
 
 @sutra[6.1.15]
 
@@ -122,7 +122,7 @@ This rule would apply to @deva[कृ] and @deva[नी] before @deva[क्त]
 
 **Key Terms:** @deva[र], @deva[द], @deva[न]
 
-@deva[रदाभ्यां निष्ठातो नः पूर्वस्य च दः] — After @deva[र्] or @deva[द्], the @deva[त्] of @deva[निष्ठा] becomes @deva[न्]. And a preceding @deva[द्] also becomes @deva[न्].
+@deva[रदाभ्यां निष्ठातो नः पूर्वस्य च दः] — After @deva[र्] or @deva[द्], the @deva[त्] of @deva[निष्ठा] becomes @deva[न्], and a preceding @deva[द्] also becomes @deva[न्].
 
 @sutra[8.2.42]
 
@@ -146,16 +146,16 @@ This rule produces the characteristic @deva[न] in many common participles:
 
 **Key Terms:** @deva[क्त], @deva[कर्तृ], @deva[गति]
 
-@deva[गत्यर्थाकर्मक...] — With verbs of motion, intransitive roots, and specific roots like @deva[शीङ्], @deva[स्था], @deva[आस्], @deva[वस्], @deva[जन्], @deva[रुह्], the @deva[क्त] participle can denote the **agent** (not just the object).
+@deva[गत्यर्थाकर्मक...] — With verbs of motion, intransitive roots and certain roots such as @deva[शीङ्], @deva[स्था], @deva[आस्], @deva[वस्], @deva[जन्], @deva[रुह्], the @deva[क्त] participle can denote the **agent** (not just the object).
 
 @sutra[3.4.72]
 
 @deva[क्त] usually has a passive sense: @deva[पक्व] is "that which was cooked". After these roots it may have an **active** one:
 
-- @deva[गतः] = "one who went" (not "that which was gone to")
-- @deva[स्थितः] = "one who stood"
-- @deva[जातः] = "one who was born"
-- @deva[प्रविष्टः] = "one who entered"
+- @deva[गतः] is "one who went" (not "that which was gone to")
+- @deva[स्थितः] is "one who stood"
+- @deva[जातः] is "one who was born"
+- @deva[प्रविष्टः] is "one who entered"
 
 So @deva[रामो वनं गतः] is "Rāma went to the forest". @deva[गतः] describes the agent, @deva[राम].
 
@@ -186,8 +186,8 @@ Some roots take @deva[त] directly (@deva[कृतम्], @deva[गतम्]
 
 With @deva[क्त] and @deva[क्तवतु] a reader can:
 
-- Read narrative prose (which heavily uses @deva[क्त] forms in place of finite verbs)
-- Form compound adjectives: @deva[सुकृतम्] "well-done," @deva[दुरुक्तम्] "badly said"
-- Build periphrastic tenses: @deva[कृतवान् अस्ति] ≈ "he has done"
+- Read narrative prose (which often uses @deva[क्त] forms in place of finite verbs)
+- Form compound adjectives: @deva[सुकृतम्] "well done", @deva[दुरुक्तम्] "badly said"
+- Build periphrastic tenses: @deva[कृतवान् अस्ति] "he has done"
 
 Next: **@deva[क्त्वा]**, which makes forms meaning "having done".

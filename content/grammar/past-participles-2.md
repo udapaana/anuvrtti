@@ -6,13 +6,13 @@ kale: 696-708
 summary: How the past participle is declined; roots in a nasal, in व् and छ्, and दा; the past active participle in -तवत्; what the participle in त means beyond the passive past; and the roots whose participle is irregular.
 ---
 
-The chapter on the past participle in त and न made the participle: the
+The chapter on the past participle in त and न showed how to form it: the
 affix क्त, the augment इ where a root takes it, and the न that replaces त
-after certain roots. This chapter finishes the work in four parts. First, how
-the participle is declined, which needs nothing new. Second, three groups of
+after certain roots. This chapter finishes the work in four parts: first, how
+the participle is declined, which needs nothing new; second, three groups of
 roots whose stem changes before the त in a regular way: roots in a nasal,
-roots in व् or छ्, and दा. Third, the past active participle in -तवत्, made
-from the participle in त by one more affix. Fourth, the senses of the
+roots in व् or छ्, and दा; third, the past active participle in -तवत्, made
+from the participle in त by one more affix; and fourth, the senses of the
 participle in त other than the passive past. The roots whose participle must
 be learned one by one come last.
 
@@ -86,7 +86,7 @@ stems:
   - { stem: तृण्, gender: m, gloss: graze, derive: { krdanta: { dhatu: { aupadeshika: 'tfRu~^', gana: Tanadi, sanadi: [], prefixes: [] }, krt: kta } } }
 ```
 
-The two lists look alike, and nothing in the sound of a root tells which it
+The two lists look alike, and nothing in the sound of a root shows which it
 belongs to: गम् loses its nasal and क्रम् keeps it. The reader must learn
 the roots of the second list, which are few; every other root in a nasal
 that does not take इ before the त lengthens.
@@ -157,7 +157,7 @@ stems:
 ```
 
 Kāle adds that the full दत्त may stand after a prefix too, and quotes a
-verse naming the forms that are wanted: प्रदत्त, अवदत्त, सुदत्त, निदत्त.
+verse naming these full forms: प्रदत्त, अवदत्त, सुदत्त, निदत्त.
 The rule above gives only the reduced forms; the full ones rest on that
 list, not on a सूत्र.
 
@@ -209,7 +209,7 @@ copula, where it is expressed, gives the person.
 > I have heard, भार्गव, of the deed you have done. —
 > रामायण [1.75.2](/reader/text/ramayana?part=1.75&section=1.75.2)
 
-**Three participles of their own.** @sutra[3.2.103] gives सु "press" and
+**Three participles with affixes of their own.** @sutra[3.2.103] gives सु "press" and
 यज् "sacrifice" an active past participle in -वन् (the affix ङ्वनिप्):
 सुत्वन् "who has pressed the सोम", यज्वन् "who has sacrificed". They are
 declined as the stems in -अन्. @sutra[3.2.104] gives जॄ "grow old" one in
@@ -261,10 +261,10 @@ went", impersonally.
 
 > जरया पुरुषो जीर्णः किं हि कृत्वा प्रभावयेत्
 >
-> A man grown old with age, by doing what could he prevail? —
+> What could a man grown old with age do to prevail? —
 > रामायण [2.98.22](/reader/text/ramayana?part=2.98&section=2.98.22)
 
-A related use: @sutra[3.4.71] makes the participle active, of any root, when
+By a related rule, @sutra[3.4.71], the participle of any root is active when
 it means the beginning of an action: प्रकृतः कटं देवदत्तः "देवदत्त has
 begun the mat".
 
@@ -273,7 +273,7 @@ begun the mat".
 @sutra[3.4.76]: from a root meaning rest, motion or eating, the participle
 in त, neuter, may name the place of the act. The agent is then in the
 genitive (@sutra[2.3.68]): इदम् एषाम् आसितम् "this is where they sat";
-इदं यातं रमापतेः "this is the path by which लक्ष्मी's lord used to go";
+इदं यातं रमापतेः "this is the path लक्ष्मी's lord took";
 भुक्तम् एतद् अनन्तस्य "here अनन्त ate".
 
 ### The act itself
@@ -356,7 +356,7 @@ stems:
 ```
 
 **Forms given as they stand.** Some सूत्रs list the participle, often
-for one sense only. @sutra[8.2.55] gives फुल्ल "blown" (of फल्), क्षीब
+for one sense only. @sutra[8.2.55] gives फुल्ल "in bloom" (of फल्), क्षीब
 "drunk", कृश "lean" and उल्लाघ "recovered", when no prefix precedes.
 @sutra[7.2.20] gives दृढ "firm" (of दृह्) in the sense of stout or strong,
 and @sutra[7.2.21] परिवृढ "lord". @sutra[8.3.114] gives प्रतिस्तब्ध and
@@ -366,7 +366,7 @@ and @sutra[7.2.21] परिवृढ "lord". @sutra[8.3.114] gives प्रत
 cells: [N.s, N.p]
 from: 701
 stems:
-  - { stem: फल्, gender: m, gloss: blow, at: { N.s: फुल्लः, N.p: फुल्लाः } }
+  - { stem: फल्, gender: m, gloss: blossom, at: { N.s: फुल्लः, N.p: फुल्लाः } }
   - { stem: क्षीब्, gender: m, gloss: be drunk, at: { N.s: क्षीबः, N.p: क्षीबाः } }
   - { stem: कृश्, gender: m, gloss: grow lean, at: { N.s: कृशः, N.p: कृशाः } }
   - { stem: प्रति-स्तम्भ्, gender: m, gloss: stiffen, at: { N.s: प्रतिस्तब्धः, N.p: प्रतिस्तब्धाः } }

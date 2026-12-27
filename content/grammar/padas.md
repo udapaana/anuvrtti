@@ -101,7 +101,7 @@ when the fruit goes to the agent.
 
 ```verbforms
 cells: [3.s, 3.p, 1.s]
-caption: Causals of the eight roots, with no pada asked for
+caption: Causals of the eight roots, except प्रु, with no pada asked for
 rows:
   - { root: बुध्, dhatu: { aupadeshika: 'bu\Da~\', gana: Divadi, sanadi: [Ric] }, lakara: लट्, gloss: "wake, make know" }
   - { root: युध्, dhatu: { aupadeshika: 'yu\Da~\', gana: Divadi, sanadi: [Ric] }, lakara: लट्, gloss: make fight }
@@ -139,7 +139,7 @@ the eight roots.
 ## The exchange of action
 
 **Definition.** *कर्मव्यतिहार*, the exchange of action, is one agent's doing
-what belongs to another, or two agents doing the same thing to each other.
+what belongs to another, or two agents' doing the same thing to each other.
 
 A verb that expresses it takes the आत्मनेपद (@sutra[1.3.14]), and the
 prepositions वि and अति together usually mark it: ब्राह्मणः सस्यानि व्यतिलुनीते
@@ -177,7 +177,7 @@ the आत्मनेपद.
   study".
 - स्था with सम्, अव, प्र or वि (@sutra[1.3.22]): संतिष्ठते, अवतिष्ठते,
   प्रतिष्ठते "sets out", वितिष्ठते.
-- क्रीड् with अनु, सम्, परि or आ (@sutra[1.3.21]): संक्रीडते. But not when
+- क्रीड् with अनु, सम्, परि or आ (@sutra[1.3.21]): संक्रीडते. It does not do so when
   अनु governs a noun, माणवकम् अनुक्रीडति "he plays with the boy", nor when
   सम्-क्रीड् is said of a creaking wheel, संक्रीडति चक्रम्.
 - ह्वे with नि, सम्, उप or वि (@sutra[1.3.30]): उपह्वयते.
@@ -199,13 +199,13 @@ The first row has no preposition and the परस्मैपद alone; the sec
 with ञ्, takes either; after the prepositions both are fixed.
 
 Each rule belongs to its root, not to the preposition. सम् fixes the pada of
-स्था, but सम्-गम् has a rule of its own, and takes the आत्मनेपद only when intransitive (@sutra[1.3.29]), सखीभिः
+स्था, but सम्-गम् has a rule of its own, and takes the आत्मनेपद only when intransitive (@sutra[1.3.29]): सखीभिः
 संगच्छते "she meets her friends", but ग्रामं संगच्छति "he goes to the
 village".
 
 ### The preposition alone: परस्मैपद
 
-These run the other way. Each root takes the आत्मनेपद or either pada alone,
+These run the other way. By itself each root takes the आत्मनेपद, or either pada,
 and the परस्मैपद after the preposition.
 
 - कृ with अनु or परा (@sutra[1.3.79]): अनुकरोति "imitates".
@@ -281,7 +281,7 @@ earth".
 > It is no wonder that he alone, his arm as long as a city's gate-bar, rules
 > the whole earth, its border dark with the ocean. — अभिज्ञानशाकुन्तल 2.15
 
-**दा.** The third-class दा takes either pada alone, and the आत्मनेपद with आ
+**दा.** The third-class दा takes either pada by itself, and the आत्मनेपद with आ
 (@sutra[1.3.20]): धनम् आदत्ते "he takes the money". The exception is opening
 something, the mouth or a wound or a river-bank: मुखं व्याददाति "he opens
 his mouth". The exception lapses when the mouth is another's: पतङ्गस्य मुखं
@@ -306,7 +306,7 @@ the object is a limb of the agent's own body (@sutra[1.3.28]): आयच्छ�
 आहन्ति. उद् and वि with तप् follow the same pattern (@sutra[1.3.27]):
 उत्तपते पाणिम् "he warms his hand", but सुवर्णम् उत्तपति "he heats gold".
 
-**कृ.** A root with ञ्, so taking either pada by @sutra[1.3.72]. It takes the
+**कृ.** This root has ञ्, and so takes either pada by @sutra[1.3.72]. It takes the
 आत्मनेपद, whoever profits, in seven senses (@sutra[1.3.32]): informing
 against, reproving, serving, outraging, giving a thing a further quality,
 reciting, and devoting to a use. एधः उदकस्य उपकुरुते "the fuel gives the
@@ -321,7 +321,7 @@ when intransitive or when the object is a sound (@sutra[1.3.34],
 disagreeing, and coaxing. शास्त्रे वदते "he is expert in the शास्त्र";
 विवदन्ते "they quarrel". With सम्-प्र it takes the आत्मनेपद of men speaking
 together aloud (@sutra[1.3.48]): संप्रवदन्ते ब्राह्मणाः, but संप्रवदन्ति
-कुक्कुटाः "the cocks crow together". With अनु when intransitive
+कुक्कुटाः "the cocks crow together". It does so also with अनु when intransitive
 (@sutra[1.3.49]); with वि-प्र, of disputing, optionally (@sutra[1.3.50]); and
 with अप when the fruit goes to the agent (@sutra[1.3.73]).
 
@@ -338,14 +338,14 @@ and the आत्मनेपद in the senses
 of unchecked movement, energy and growth (@sutra[1.3.38]): ऋचि क्रमते बुद्धिः
 "his mind moves freely in the ऋग्वेद". In those senses it keeps the आत्मनेपद
 after उप and परा but no other preposition (@sutra[1.3.39]): पराक्रमते, but
-संक्रामति. It takes it also with आ of a heavenly body rising
+संक्रामति. The root takes the आत्मनेपद also with आ, of a heavenly body rising
 (@sutra[1.3.40]), आक्रमते सूर्यः; with वि of a graceful step
 (@sutra[1.3.41]); and with प्र and उप in the sense "begin" (@sutra[1.3.42]),
 प्रक्रमते.
 
 ```verbforms
 cells: [3.s, 3.p, 1.s]
-caption: Roots whose pada the sense decides; each shows both, and the sense chooses
+caption: Roots whose pada the sense decides; both padas of each are shown
 rows:
   - { root: स्था, dhatu: { aupadeshika: 'zWA\', gana: Bhvadi, prefixes: [ud] }, lakara: लट्, gloss: "with उद्" }
   - { root: ज्ञा, dhatu: { aupadeshika: 'jYA\', gana: Kryadi, prefixes: [prati] }, lakara: लट्, gloss: "with प्रति" }
@@ -359,10 +359,10 @@ its root, and say in which sense each form is used.
 
 ## The desiderative and the causal
 
-A desiderative takes the pada of its root (@sutra[1.3.62]), with three
-exceptions. The desideratives of ज्ञा, श्रु, स्मृ and दृश् take the
-आत्मनेपद (@sutra[1.3.57]), though the roots are परस्मैपद. ज्ञा with अनु
-does not (@sutra[1.3.58]), nor श्रु with प्रति or आ (@sutra[1.3.59]):
+A desiderative takes the pada of its root (@sutra[1.3.62]), except that the
+desideratives of ज्ञा, श्रु, स्मृ and दृश् take the आत्मनेपद
+(@sutra[1.3.57]), though the roots are परस्मैपद. The exception does not hold
+for ज्ञा with अनु (@sutra[1.3.58]), nor for श्रु with प्रति or आ (@sutra[1.3.59]):
 प्रतिशुश्रूषति.
 
 ```verbforms
@@ -414,7 +414,7 @@ in Kāle's list with an example.
   वेद".
 - कॄ with अप, of animals scratching the ground, takes स् and the
   आत्मनेपद: अपस्किरते वृषो हृष्टः (@sutra[6.1.142]).
-- तप् with अनु, by some: अनुतपते "repents". As "practise penance" it has
+- तप् with अनु, by some: अनुतपते "repents". In the sense "practise penance" it has
   the passive's form, तप्यते तपः, which Kāle describes as a fourth-class
   आत्मनेपद (@sutra[3.1.88]).
 - शप् "curse, swear", शिक्ष् "wish to learn",

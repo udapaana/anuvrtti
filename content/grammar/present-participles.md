@@ -76,7 +76,7 @@ chapter.
    पचमान. What determines a root's pada is the subject of the chapter on the two
    padas.
 2. **The base.** Both affixes are marked with श्, and so both are सार्वधातुक
-   (@sutra[3.4.113]), as the chapter on the verb defines. Before a सार्वधातुक
+   (@sutra[3.4.113]), as the chapter on the verb defines the term. Before a सार्वधातुक
    affix in the active the root takes its class affix, its विकरण, exactly as
    before the terminations of the present. The participle is therefore made
    from the present base, and from no other.
@@ -147,12 +147,12 @@ stem, which is the participle itself: भवतः, कुर्वतः.
 
 > कुर्वन्न् अपि व्यलीकानि यः प्रियः प्रिय एव सः
 >
-> One who is dear is dear still, though he does wrong. — हितोपदेश 2.132
+> He who is dear is dear still, though he does wrong. — हितोपदेश 2.132
 
-**Derived verbs.** A causal, a desiderative or a frequentative has a base in
-अ, and the rule applies to it unchanged. The frequentative that takes अत् is
-the one without य, which is परस्मैपद, as the chapter on the frequentative
-explains: चेक्षिपत्.
+**Derived verbs.** A causal or a desiderative has a base in अ, and the rule
+applies to it unchanged. The frequentative that takes अत् is the one without
+य, which is परस्मैपद, as the chapter on the frequentative explains. Its base
+does not end in अ, and अत् is added to it directly: चेक्षिपत्.
 
 ```forms
 caption: The participle in अत् from derived verbs
@@ -185,8 +185,8 @@ What remains is the feminine and the neuter dual. Both are made with ई, and
 before this ई the न् is governed by two rules of its own.
 
 1. After the class affix शप् or श्यन्, that is, in the first, fourth and
-   tenth classes and in the causal, which takes शप् after its णिच्, the न् is
-   inserted always (@sutra[7.1.81]): भवन्ती, दीव्यन्ती, चोरयन्ती.
+   tenth classes and in the causal, which takes शप् after its णिच्, the न् is always
+   inserted (@sutra[7.1.81]): भवन्ती, दीव्यन्ती, चोरयन्ती.
 2. After any other base ending in अ or आ it is inserted or not
    (@sutra[7.1.80]). This takes in the sixth class, whose affix is श, the
    roots of the second class in आ, and the future: तुदन्ती or तुदती, यान्ती or
@@ -340,7 +340,7 @@ them, and several are not replacements of लट् at all.
 - **Without difficulty.** इ "study" with अधि, an आत्मनेपद root, and the
   causal धारि "hold", take अत् when the action costs the agent no effort
   (@sutra[3.2.130]): अधीयत् "studying with ease", धारयत् "holding with ease".
-  With difficulty the finite verb is used: कृच्छ्रेण अधीते "he studies with
+  When there is difficulty the finite verb is used: कृच्छ्रेण अधीते "he studies with
   effort", कृच्छ्रेण धारयति.
 - **विद्वस्.** After विद् "know" the affix अत् is replaced by वस्
   (@sutra[7.1.36]): विद्वस् "knowing, learned". Some read the rule as

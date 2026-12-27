@@ -82,7 +82,7 @@ the chapter on consonant stems notes for its noun मुह्.
 > चेयं वशे स्थिता
 >
 > The victory is ours, सीता; be at ease, your distress gone. रावण, the
-> enemy, is killed, and this लङ्का stands in our power. —
+> enemy, is killed, and this लङ्का is in our power. —
 > रामायण [6.101.8](/reader/text/ramayana?part=6.101&section=6.101.8).
 > लब्धः is from लभ्; हतः from हन्, whose nasal the next chapter accounts
 > for; स्थिता from स्था, below.
@@ -190,8 +190,8 @@ tenses as the starting point and apply the following rules on top of it.
 1. **Roots ending in उ, ऊ, ऋ, ॠ, and श्रि.** Before a कित् affix the root
    श्रि and the roots that end in one of these vowels take no इ
    (@sutra[7.2.11]). Most roots that end in a vowel are अनिट् already; this
-   rule takes in the सेट् ones too. भू is सेट् (भविता), but भूत; श्रि is
-   सेट् (श्रयिता), but श्रित; लू, लून; ऊर्णु, ऊर्णुत.
+   rule takes in the सेट् ones too. भू is सेट् (भविता), but has भूत; श्रि is
+   सेट् (श्रयिता), but has श्रित; लू, लून; ऊर्णु, ऊर्णुत.
 2. **श्वि, and roots marked with ई.** A root that the धातुपाठ writes with a
    long ई after it takes no इ in this participle (@sutra[7.2.14]): त्रस्
    → त्रस्त, दीप् → दीप्त, मद् → मत्त, यत् → यत्त, जुष् → जुष्ट, इन्ध् →

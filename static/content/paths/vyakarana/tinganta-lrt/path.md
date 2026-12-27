@@ -34,7 +34,7 @@ prerequisites = ["tinganta-lat", "dhatu-ganas"]
 | 2nd | @deva[करिष्यसि]  | @deva[करिष्यथः]  | @deva[करिष्यथ]    |
 | 1st | @deva[करिष्यामि] | @deva[करिष्यावः] | @deva[करिष्यामः]  |
 
-The @deva[ष्] in @deva[-ष्य-] arises from @deva[स्] → @deva[ष्] by retroflexion after certain vowels and consonants.
+The @deva[ष्] in @deva[-ष्य-] arises from @deva[स्] by retroflexion after certain vowels and consonants.
 
 **Comparison with @deva[लट्]:**
 
@@ -78,7 +78,7 @@ When @deva[लृ] (covering @deva[लृट्] and @deva[लृङ्]) follow
 - @deva[भू] + @deva[स्य] + @deva[ति] → @deva[भविष्यति]
 - @deva[गम्] + @deva[स्य] + @deva[ति] → @deva[गमिष्यति]
 
-Note: @deva[स्य] is @deva[आर्धधातुक], which triggers @deva[गुण] and potentially @deva[इट्].
+@deva[स्य] is @deva[आर्धधातुक], and so the root takes @deva[गुण] before it, and @deva[स्य] takes @deva[इट्] after a @deva[सेट्] root.
 
 ---
 
@@ -134,7 +134,7 @@ A @deva[सार्वधातुक] affix not marked with @deva[प्] is t
 
 **Key Terms:** @deva[ल], @deva[आदेश]
 
-In place of @deva[ल] (the abstract @deva[लकार] marker), the actual @deva[तिङ्] endings substitute. For @deva[लृट्], the same @deva[परस्मैपद] and @deva[आत्मनेपद] endings as @deva[लट्] are used, but now they follow @deva[स्य] instead of @deva[शप्]:
+In place of @deva[ल] (the abstract @deva[लकार] marker), the @deva[तिङ्] endings are substituted. For @deva[लृट्], the same @deva[परस्मैपद] and @deva[आत्मनेपद] endings are used as for @deva[लट्], but now they follow @deva[स्य] instead of @deva[शप्]:
 
 - @deva[लट्]: root + @deva[शप्] + @deva[तिप्] → @deva[भवति]
 - @deva[लृट्]: root + (@deva[इट्]) + @deva[स्य] + @deva[तिप्] → @deva[भविष्यति]
@@ -157,10 +157,10 @@ It is not seen in @deva[करिष्यन्ति]. There @deva[न्] sta
 
 **Key Terms:** @deva[स्य], @deva[तासि], @deva[भाव], @deva[कर्मन्]
 
-Before @deva[स्य] and certain other affixes, in @deva[भाव] (impersonal) and @deva[कर्मन्] (passive) voices, special stem changes may occur. This produces passive future forms:
+Before @deva[स्य] and certain other affixes, in the impersonal (@deva[भाव]) and the passive (@deva[कर्मन्]), special stem changes may occur. This produces passive future forms:
 
 - Active: @deva[करिष्यति] "he will do"
-- Passive: @deva[कारिष्यते] "it will be done" (optional @deva[चिण्]-like treatment)
+- Passive: @deva[कारिष्यते] "it will be done" (when the root is treated as it is before @deva[चिण्], which is optional)
 
 ---
 

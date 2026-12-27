@@ -30,7 +30,7 @@ We begin with the vowels.
 
 ## concept - The Three Grades of a Vowel
 
-Sanskrit vowels have three grades: the simple vowel, @deva[गुण] and @deva[वृद्धि]. In forming words a vowel is often replaced by its @deva[गुण] or its @deva[वृद्धि]. This table shows which vowel goes to which:
+Sanskrit vowels have three grades: the simple vowel, @deva[गुण] and @deva[वृद्धि]. In forming words a vowel is often replaced by its @deva[गुण] or its @deva[वृद्धि]. This table shows what each vowel is replaced by:
 
 | Base vowel         | Guṇa (medium) | Vṛddhi (strong) |
 | ------------------ | ------------- | --------------- |
@@ -46,8 +46,8 @@ The vowel @deva[अ] is both a simple vowel and a @deva[गुण]. Its @deva[�
 
 Two examples:
 
-- @deva[उपगु] (a sage's name) → @deva[औपगवः] "son of Upagu" — the @deva[उ] became @deva[औ] (vṛddhi)
-- @deva[नी] "to lead" + @deva[अति] → @deva[नयति] "he leads" — the @deva[ई] became @deva[ए] (guṇa), then @deva[ए] → @deva[अय्] before a vowel
+- @deva[उपगु] (a sage's name) → @deva[औपगवः] "son of Upagu": the @deva[उ] becomes @deva[औ] (vṛddhi)
+- @deva[नी] "to lead" + @deva[अति] → @deva[नयति] "he leads": the @deva[ई] becomes @deva[ए] (guṇa), and this @deva[ए] becomes @deva[अय्] before a vowel
 
 The first two sūtras name these two sets of vowels.
 
@@ -57,7 +57,7 @@ The first two sūtras name these two sets of vowels.
 
 **Key Terms:** vṛddhi
 
-@deva[वृद्धिरादैच्] — The vowels @deva[आ], @deva[ऐ], and @deva[औ] are called @deva[वृद्धि].
+@deva[वृद्धिरादैच्] — The vowels @deva[आ], @deva[ऐ] and @deva[औ] are called @deva[वृद्धि].
 
 This defines a term. When a later rule prescribes @deva[वृद्धि], one of these three vowels is substituted.
 
@@ -75,7 +75,7 @@ This defines a term. When a later rule prescribes @deva[वृद्धि], one
 
 **Key Terms:** guRa
 
-@deva[अदेङ्गुणः] — The vowels @deva[अ], @deva[ए], and @deva[ओ] are called @deva[गुण].
+@deva[अदेङ्गुणः] — The vowels @deva[अ], @deva[ए] and @deva[ओ] are called @deva[गुण].
 
 This is the middle grade. When a rule prescribes @deva[गुण], one of these three is substituted.
 
@@ -95,7 +95,7 @@ The @deva[गुण] of @deva[ऋ] is @deva[अ] followed by @deva[र्], by @
 
 **Key Terms:** iK
 
-@deva[इको गुणवृद्धी] — When @deva[गुण] or @deva[वृद्धि] is prescribed without specifying where, it replaces an @deva[इक्] vowel.
+@deva[इको गुणवृद्धी] — When @deva[गुण] or @deva[वृद्धि] is prescribed and its place is not given, it replaces an @deva[इक्] vowel.
 
 @deva[इक्] means @deva[इ], @deva[उ], @deva[ऋ], @deva[ऌ] and their long forms. It is a **@deva[प्रत्याहार]**, an abbreviation for a group of sounds. How these are made is explained below.
 
@@ -114,7 +114,7 @@ Many rules prescribe @deva[गुण] without saying what it replaces. By this r
 
 Example: @deva[नी] + @deva[अति] → @deva[ने] + @deva[अति] → @deva[नयति]
 
-The @deva[ई] of @deva[नी] is an @deva[इक्] vowel, so it takes guṇa (becomes @deva[ए]).
+The @deva[ई] of @deva[नी] is an @deva[इक्] vowel, so it takes guṇa and becomes @deva[ए].
 
 ---
 
@@ -238,8 +238,8 @@ What has its ending is a **@deva[पद]**, a word.
 
 @deva[सुप्तिङन्तं पदम्] — What ends in @deva[सुप्] (a case ending) or @deva[तिङ्] (a verb ending) is called @deva[पद].
 
-**@deva[सुप्]** = the 21 case endings for nouns (nominative, accusative, etc.)
-**@deva[तिङ्]** = the 18 verb endings (third person, second person, etc.)
+**@deva[सुप्]** stands for the 21 case endings for nouns (nominative, accusative, etc.)
+**@deva[तिङ्]** stands for the 18 verb endings (third person, second person, etc.)
 
 **Examples:**
 
@@ -294,10 +294,10 @@ This change is called **@deva[संधि]**, "joining". It takes place only wh
 
 @deva[परः सन्निकर्षः संहिता] — The closest proximity [of sounds] is @deva[संहिता].
 
-When sounds are within half a mātrā of each other (essentially: no pause between them), they're in saṃhitā, and sandhi rules apply.
+When sounds are within half a mātrā of each other (in effect, with no pause between them), they are in saṃhitā, and sandhi rules apply.
 
 **In saṃhitā:** @deva[दधि] + @deva[अत्र] → @deva[दध्यत्र]
-**Not in saṃhitā:** @deva[दधि] । @deva[अत्र] (pause between = no change)
+**Not in saṃhitā:** @deva[दधि] । @deva[अत्र] (there is a pause between them, and nothing changes)
 
 ---
 
@@ -311,9 +311,9 @@ In the grammar a word usually stands for its own **form**, and not for its meani
 
 **Key Terms:** svarUpa
 
-@deva[स्वं रूपं शब्दस्याशब्दसंज्ञा] — A word [in a rule] denotes its own form, not [things with the same] meaning—except for technical terms.
+@deva[स्वं रूपं शब्दस्याशब्दसंज्ञा] — A word [in a rule] denotes its own form, not [things with the same] meaning, except for technical terms.
 
-If a rule mentions @deva[अग्नि] "fire," it applies only to the word @deva[अग्नि]—not to synonyms like @deva[पावक] or @deva[वह्नि].
+If a rule mentions @deva[अग्नि] "fire", it applies only to the word @deva[अग्नि], not to synonyms like @deva[पावक] or @deva[वह्नि].
 
 But technical terms like @deva[वृद्धि] or @deva[गुण] denote what they define, not their own letters.
 

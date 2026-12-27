@@ -6,7 +6,7 @@ titleSanskrit = "लृङ्लकारः"
 label = "लृङ्"
 track = "grammar"
 category = "tinganta"
-description = "Derive @deva[लृङ्] forms expressing \"would have\" — unrealized conditions and hypotheticals."
+description = "Derive @deva[लृङ्] forms, which express \"would have\" in unrealised conditions."
 difficulty = "intermediate"
 estimatedTime = "2 hours"
 prerequisites = ["tinganta-lrt", "tinganta-lang"]
@@ -77,7 +77,7 @@ Both clauses have @deva[लृङ्], the one with @deva[यदि] and the oth
 
 **Key Terms:** @deva[अट्], @deva[लृङ्]
 
-The augment @deva[अट्] (= @deva[अ]) with acute accent prefixes the verbal stem in three tenses: Aorist (@deva[लुङ्]), Imperfect (@deva[लङ्]), and Conditional (@deva[लृङ्]).
+The augment @deva[अट्] (@deva[अ]), which has the acute accent, is prefixed to the verbal stem in three tenses: the aorist (@deva[लुङ्]), the imperfect (@deva[लङ्]) and the conditional (@deva[लृङ्]).
 
 It is the @deva[अ] at the beginning of the conditional:
 
@@ -96,10 +96,10 @@ When the stem begins with a vowel, the augment is @deva[आट्] (@ref[6.4.72]
 
 **Key Terms:** @deva[स्य], @deva[लृ]
 
-When @deva[लृ] follows (covering both @deva[लृट्] and @deva[लृङ्]), the vikaraṇa @deva[स्य] is added. The @deva[लृ] designation unifies the simple future and the conditional — they share the same stem formation, differing only in the augment and endings:
+When @deva[लृ] follows (covering both @deva[लृट्] and @deva[लृङ्]), the vikaraṇa @deva[स्य] is added. The term @deva[लृ] covers the simple future and the conditional, which have the same stem and differ only in the augment and the endings:
 
 - @deva[लृट्]: @deva[करिष्यति] (primary endings, no augment)
-- @deva[लृङ्]: @deva[अकरिष्यत्] (secondary endings + @deva[अट्] augment)
+- @deva[लृङ्]: @deva[अकरिष्यत्] (secondary endings, with the augment @deva[अट्])
 
 ---
 
@@ -152,11 +152,11 @@ The conditional is rare. It is found mostly in:
 - @deva[यदि सः अपठिष्यत् सर्वम् अज्ञास्यत्] "If he had studied, he would have known everything"
 - @deva[यदि मेघः अवर्षिष्यत् सस्यानि अवर्धिष्यन्त] "If the cloud had rained, the crops would have grown"
 
-**2. Unrealized possibilities:**
+**2. Unrealised possibilities:**
 
-- @deva[अगमिष्यत् किन्तु न अशक्नोत्] "He would have gone but he was not able"
+- @deva[अगमिष्यत् किन्तु न अशक्नोत्] "He would have gone, but he was not able to"
 
-**3. Pattern recognition:**
+**How to recognise it:**
 To identify a conditional form, look for:
 
 - @deva[अ-] augment at the beginning

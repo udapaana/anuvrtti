@@ -62,7 +62,7 @@ Its three parts have different subjects:
 | @term[pāda] | Primary Content | Rules |
 |-------------|-----------------|-------|
 | 8.2 | Final consonants, accent, @deva[न्]-deletion | 108 |
-| 8.3 | Visarga, @deva[र्]//@deva[स्] changes, nasalization | 119 |
+| 8.3 | Visarga, @deva[र्]/@deva[स्] changes, nasalisation | 119 |
 | 8.4 | @deva[ण]-replacement, consonant assimilation, @term[sandhi] | 68 |
 
 ---
@@ -92,7 +92,7 @@ A noun stem in @deva[न्] loses it when the stem counts as a word (@deva[प�
 
 **Key Terms:** saṃyoga, anta, lopa
 
-@deva[संयोगान्तस्य लोपः] — [Final consonant] deletion of a cluster-final [word].
+@deva[संयोगान्तस्य लोपः] — The last consonant [of a word] that ends in a cluster is deleted.
 
 @sutra[8.2.23]
 
@@ -151,7 +151,7 @@ At the end of a word, and before a stop or a sibilant, a palatal becomes a velar
 
 @sutra[8.3.4]
 
-It belongs with the rules by which a final @deva[न्] becomes @deva[रु]. By @ref[8.3.7] the @deva[न्] of @deva[भवान्] is so replaced before @deva[त्], and the vowel before it is either nasal or followed by @deva[अनुस्वार]:
+This rule belongs with the rules by which a final @deva[न्] becomes @deva[रु]. By @ref[8.3.7] the @deva[न्] of @deva[भवान्] is so replaced before @deva[त्], and the vowel before it is either nasal or followed by @deva[अनुस्वार]:
 
 @deva[भवान्] + @deva[तत्र] → @deva[भवाँस्तत्र] or @deva[भवांस्तत्र]
 
@@ -233,7 +233,7 @@ Before @deva[त्] and @deva[थ्] the @deva[स्] remains. Before @deva[�
 
 **Key Terms:** aṭ, ku, pu, vyavāya
 
-@deva[अट्कुप्वाङ्नुम्व्यवायेऽपि] — Even with @pratyahara[aṭ], @pratyahara[ku], @pratyahara[pu], @deva[आङ्], or @deva[नुम्] intervening.
+@deva[अट्कुप्वाङ्नुम्व्यवायेऽपि] — [The change is made] even with @pratyahara[aṭ], @pratyahara[ku], @pratyahara[pu], @deva[आङ्] or @deva[नुम्] intervening.
 
 @sutra[8.4.2]
 
@@ -303,7 +303,7 @@ It is easily confused with @ref[8.2.39], @deva[झलां जशोऽन्�
 
 **Key Terms:** avasāna
 
-@deva[वा अवसाने] — Optionally at utterance-end.
+@deva[वा अवसाने] — [A final stop is voiceless] optionally at the end of an utterance.
 
 @sutra[8.4.56]
 

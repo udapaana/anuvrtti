@@ -14,18 +14,18 @@ prerequisites = ["karaka-intro"]
 
 ## concept - Sanskrit Compounds (@deva[समास])
 
-In a compound two or more words become one, and only the last keeps its case ending. Some are very long.
+In a compound two or more words become one, and only the last keeps its case ending. Some compounds are very long.
 
 **The four major compound types:**
 
-| Type             | Sanskrit      | Head          | Meaning pattern    | Example                                    |
+| Sanskrit         | Type          | Head          | Meaning pattern    | Example                                    |
 | ---------------- | ------------- | ------------- | ------------------ | ------------------------------------------ |
 | @deva[तत्पुरुष]  | Determinative | second member | "X's Y", "Y of X"  | @deva[राजपुरुषः] "king's man"              |
 | @deva[बहुव्रीहि] | Possessive    | external      | "having X-Y"       | @deva[नीलकण्ठः] "blue-necked one" (= Śiva) |
 | @deva[द्वन्द्व]  | Copulative    | both          | "X and Y"          | @deva[रामलक्ष्मणौ] "Rāma and Lakṣmaṇa"     |
 | @deva[अव्ययीभाव] | Adverbial     | first member  | "in relation to X" | @deva[उपकृष्णम्] "near Kṛṣṇa"              |
 
-Additional sub-types: @deva[कर्मधारय] (appositional tatpuruṣa: @deva[नीलोत्पलम्] "blue lotus"), @deva[द्विगु] (numeral: @deva[पञ्चगवम्] "five cows"), @deva[नञ्तत्पुरुष] (negative: @deva[अधर्मः] "what is not dharma, a wrong").
+There are also sub-types: @deva[कर्मधारय] (appositional tatpuruṣa: @deva[नीलोत्पलम्] "blue lotus"), @deva[द्विगु] (numeral: @deva[पञ्चगवम्] "a group of five cows"), @deva[नञ्तत्पुरुष] (negative: @deva[अधर्मः] "what is not dharma, a wrong").
 
 ---
 
@@ -80,7 +80,7 @@ The negative particle @deva[नञ्] compounds with a case-inflected word to f
 | @deva[ज्ञानम्]   | @deva[अज्ञानम्]   | non-knowledge   |
 | @deva[हिंसा]     | @deva[अहिंसा]     | non-violence    |
 
-Before a vowel, @deva[नञ्] → @deva[अन्]: @deva[अनर्थः] "harm, misfortune," @deva[अनाचारः] "misconduct."
+Before a vowel, @deva[नञ्] becomes @deva[अन्]: @deva[अनर्थः] "harm, misfortune", @deva[अनाचारः] "misconduct".
 
 ---
 
@@ -88,7 +88,7 @@ Before a vowel, @deva[नञ्] → @deva[अन्]: @deva[अनर्थः]
 
 **Key Terms:** @deva[अनेक], @deva[अन्यपदार्थ], @deva[बहुव्रीहि]
 
-Two or more words may form a compound that describes something **other than** what its members name. This is @deva[बहुव्रीहि].
+Two or more words may form a compound that describes something **other than** what its members name. This is a @deva[बहुव्रीहि].
 
 **Examples:**
 
@@ -101,7 +101,7 @@ Two or more words may form a compound that describes something **other than** wh
 | @deva[पीताम्बरः]   | @deva[पीत] + @deva[अम्बर]   | yellow-garment | one wearing yellow (= Viṣṇu)  |
 | @deva[प्राप्तोदकः] | @deva[प्राप्त] + @deva[उदक] | arrived-water  | (village) to which water came |
 
-The test is this. If the compound describes something **outside** its members, it is @deva[बहुव्रीहि].
+The test is this. If the compound describes something **outside** its members, it is a @deva[बहुव्रीहि].
 
 ---
 
@@ -121,7 +121,7 @@ When words stand in a relation expressible by "and" (@deva[च]), they form a @d
 **@deva[इतरेतरयोग] examples:**
 
 - @deva[रामकृष्णौ] "Rāma and Kṛṣṇa" (dual, two people)
-- @deva[धर्मार्थकामाः] "dharma, artha, and kāma" (plural, three things)
+- @deva[धर्मार्थकामाः] "dharma, artha and kāma" (plural, three things)
 - @deva[देवासुराः] "gods and demons" (plural)
 
 **@deva[समाहार] examples:**
@@ -151,7 +151,7 @@ An @deva[अव्यय] with a noun forms a compound in which the **first** me
 
 **Key Terms:** @deva[विशेषण], @deva[विशेष्य], @deva[कर्मधारय]
 
-An adjective optionally compounds with its substantive — this is @deva[कर्मधारय] (appositional @deva[तत्पुरुष]). Both members refer to the same entity and share the same case:
+An adjective optionally compounds with its substantive, and this is a @deva[कर्मधारय] (an appositional @deva[तत्पुरुष]). Both members refer to the same entity and share the same case:
 
 | Compound          | Members                   | Meaning      |
 | ----------------- | ------------------------- | ------------ |
@@ -172,7 +172,7 @@ Another kind of @deva[तत्पुरुष] has a numeral first. When it nam
 
 | @deva[द्विगु] compound | Meaning            |
 | -------------------- | ------------------ |
-| @deva[पञ्चगवम्]      | group of five cows |
+| @deva[पञ्चगवम्]      | a group of five cows |
 | @deva[त्रिलोकी]      | the three worlds   |
 | @deva[पञ्चपूली] | a group of five bundles |
 | @deva[चतुर्युगम्]    | the four ages      |
@@ -188,7 +188,7 @@ The case endings inside a compound are dropped:
 - @deva[राज्ञः] (Gen.) + @deva[पुरुषः] → @deva[राज] + @deva[पुरुष] → @deva[राजपुरुषः]
 - @deva[नीलम्] (Nom.) + @deva[उत्पलम्] → @deva[नील] + @deva[उत्पल] → @deva[नीलोत्पलम्]
 
-Only the last member retains its case ending (reflecting the compound's role in the sentence).
+Only the last member retains its case ending, which shows the compound's role in the sentence.
 
 ---
 
@@ -204,18 +204,18 @@ In a @deva[बहुव्रीहि] the first member keeps its own accent. T
 
 In reading, ask these questions in order:
 
-1. Does the compound mean "X **and** Y"? → @deva[द्वन्द्व]
-2. Is the first member an indeclinable, and the whole an adverb? → @deva[अव्ययीभाव]
-3. Does the compound describe something **outside** its members ("one who has...")? → @deva[बहुव्रीहि]
-4. Is the second member primary? → @deva[तत्पुरुष] (or @deva[कर्मधारय] if appositional)
+1. Does the compound mean "X **and** Y"? It is a @deva[द्वन्द्व]
+2. Is the first member an indeclinable, and the whole an adverb? It is an @deva[अव्ययीभाव]
+3. Does the compound describe something **outside** its members ("one who has...")? It is a @deva[बहुव्रीहि]
+4. Is the second member the chief one? It is a @deva[तत्पुरुष] (or a @deva[कर्मधारय] if appositional)
 
 **Practice — classify these compounds:**
 
 | Compound         | Type             | Reasoning                                        |
 | ---------------- | ---------------- | ------------------------------------------------ |
-| @deva[राजपुत्रः] | @deva[तत्पुरुष]  | "king's son" — second member primary             |
-| @deva[लम्बकर्णः] | @deva[बहुव्रीहि] | "long-eared one" — describes an external entity  |
+| @deva[राजपुत्रः] | @deva[तत्पुरुष]  | "king's son": the second member is the chief one             |
+| @deva[लम्बकर्णः] | @deva[बहुव्रीहि] | "long-eared one": it describes something outside its members  |
 | @deva[सीतारामौ]  | @deva[द्वन्द्व]  | "Sītā and Rāma"                                  |
-| @deva[यथाविधि]   | @deva[अव्ययीभाव] | "according to rule" — @deva[यथा] is indeclinable |
-| @deva[घनश्यामः] | @deva[कर्मधारय] | "dark as a cloud" — the thing compared, then the quality (@ref[2.1.55]) |
-| @deva[चक्रपाणिः] | @deva[बहुव्रीहि] | "disc-handed" — refers to Viṣṇu                  |
+| @deva[यथाविधि]   | @deva[अव्ययीभाव] | "according to rule": @deva[यथा] is indeclinable |
+| @deva[घनश्यामः] | @deva[कर्मधारय] | "dark as a cloud": what he is compared to, then the quality (@ref[2.1.55]) |
+| @deva[चक्रपाणिः] | @deva[बहुव्रीहि] | "disc-handed": it refers to Viṣṇu                  |

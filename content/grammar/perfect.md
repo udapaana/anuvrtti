@@ -16,7 +16,7 @@ governs them, strong against weak. Everything after that, the augment इ, the
 changes of the vowel, सम्प्रसारण, is a consequence of that division or a
 refinement of it.
 
-The periphrastic perfect is formed in the chapter on particular roots and the
+The periphrastic perfect is treated in the chapter on particular roots and the
 periphrastic perfect; this chapter only says which roots take it.
 
 ## Two perfects
@@ -317,7 +317,7 @@ rows:
 The reduplicative अ is lengthened (@sutra[7.4.70]), and merges with the root's
 own अ: अट् → आट. If the root ends in two consonants, न् is put after the
 long आ (@sutra[7.4.71]): अञ्ज् → आनञ्ज, अर्च् → आनर्च. अश् "pervade" takes
-it too, though it ends in one (@sutra[7.4.72]): आनशे. ऋच्छ्, which takes गुण
+the न् too, though it ends in one consonant (@sutra[7.4.72]): आनशे. ऋच्छ्, which takes गुण
 to अर्च्छ्, is treated in the same way: आनर्च्छ.
 
 ```verbforms
@@ -355,8 +355,10 @@ The conditions matter, and each one excludes something.
 - The अ must stand between single consonants. नन्द् has two after it, and
   keeps its reduplication: ननन्दुः, ननन्दिथ.
 - The first consonant must be unchanged by reduplication. कम् becomes चकम्,
-  so its weak forms keep the syllable: चकमे. So does every root that begins
-  with an aspirate, a velar or ह्.
+  so its weak forms keep the syllable: चकमे. So do roots that begin with an
+  aspirate, a velar or ह्. But भज् and फल्, and also तॄ and त्रप्, follow the
+  rule all the same (@sutra[6.4.122]): भेजुः, फेलुः, तेरुः, त्रेपे; and जॄ, भ्रम्
+  and त्रस् may (@sutra[6.4.124]): भ्रेमुः or बभ्रमुः.
 - The rule does not apply to शस्, to दद्, to roots beginning with व्, or to
   an अ that is itself a गुण substitute (@sutra[6.4.126]): शशसुः, दददे,
   ववमुः, शशरुः.
@@ -424,8 +426,8 @@ has only weak endings: ईजे, ईजाते, ईजिरे.
 > राघवश् चापि धर्मात्मा प्राप्य राज्यम् अनुत्तमम्
 > ईजे बहुविधैर् यज्ञैः ससुहृद्भ्रातृबान्धवः
 >
-> And राघव, righteous, having gained the unsurpassed kingdom, sacrificed
-> with sacrifices of many kinds, with his friends, brothers and kin. —
+> And righteous राघव, having gained the unsurpassed kingdom, offered
+> sacrifices of many kinds, with his friends, brothers and kin. —
 > रामायण [6.116.80](/reader/text/ramayana?part=6.116&section=6.116.80)
 
 ```verbforms
@@ -518,7 +520,7 @@ vowel before lengthened, जुघूढ्वे; the ह् of द्रुह
 may become घ् instead, दुद्रोग्ध beside दुद्रोढ; नश् inserts a nasal before
 a consonant (@sutra[7.1.60]), ननंष्ठ. मृज् takes वृद्धि where another root
 would take गुण (@sutra[7.2.114]), and before its weak endings that begin with
-a vowel it may take it as well: ममार्जतुः or ममृजतुः.
+a vowel it may take वृद्धि as well: ममार्जतुः or ममृजतुः.
 
 In Kāle: @ref[507] and @ref[508], with the paradigms of स्वृ, तञ्च्,
 व्रश्च्, मृज्, अञ्ज्, क्लिद्, स्यन्द्, रध्, सिध्, क्लृप्, तृप्, त्रप्,
@@ -578,7 +580,7 @@ rows:
   (@sutra[6.3.112]): उवोढ; @ref[506], footnote.
 - **ऊर्णु**, though of two syllables, reduplicates: ऊर्णुनाव; @ref[490].
 
-Three slips in Kāle's tables: the first plural of त्यज् is printed तत्यजिव
-for तत्यजिम (@ref[505]); the third dual of कुट् चुकुटथुः for चुकुटतुः
-(@ref[505]); the second dual of ज्या विज्यथुः for जिज्यथुः (@ref[506]). At
+There are three slips in Kāle's tables: the first plural of त्यज् is printed तत्यजिव
+for तत्यजिम (@ref[505]); the third dual of कुट्, चुकुटथुः for चुकुटतुः
+(@ref[505]); the second dual of ज्या, विज्यथुः for जिज्यथुः (@ref[506]). At
 @ref[500], ननन्दिथ is the second singular, not the second dual.
