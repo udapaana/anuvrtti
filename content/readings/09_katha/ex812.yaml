@@ -1,9 +1,9 @@
 - id: ex812
   kind: graded
   segment: 300
-  sentence: "मम गोपानाम् महत् अर्बुदम् अस्ति। ते बलेन मया तुल्याः। ते नारायणाः इति नाम्ना ख्याताः। ते सर्वे सङ्ग्रामे योधाः सन्ति, सङ्ग्रामे च कस्मात् अपि न बिभ्यति।"
-  translation: "\"I have a great host of cowherds, a hundred million. In strength they are equal to me. They are known by the name 'the Nārāyaṇas'. All of them are fighters in battle, and in battle they fear no one.\""
-  teaches: "a host of cowherds: गोपानाम् महत् अर्बुदम्"
+  sentence: "मम गोपानाम् महत् अर्बुदम् अस्ति। ते च बलेन मया तुल्याः। ते नारायणाः इति नाम्ना उच्यन्ते। ते सर्वे सङ्ग्रामे योधाः सन्ति।"
+  translation: "\"I have a great host of cowherds. And in strength they are equal to me. They are called by the name 'the Nārāyaṇas'. All of them are fighters in battle.\""
+  teaches: "a great host of cowherds: गोपानाम् महत् अर्बुदम्"
   words:
   - form: मम
     lemma: अस्मद्
@@ -46,7 +46,7 @@
       to: 3
   - form: अर्बुदम्
     lemma: अर्बुद
-    gloss: "a host, a hundred million"
+    gloss: "a host"
     notes:
     - term: कर्तृ
       en: "the doer"
@@ -76,6 +76,12 @@
       en: "plural"
     - term: पुंलिङ्ग
       en: "masculine"
+  - form: च
+    lemma: च
+    gloss: "and"
+    notes:
+    - term: अव्यय
+      en: "\"and\""
   - form: बलेन
     lemma: बल
     gloss: "in strength"
@@ -95,7 +101,7 @@
     - term: सर्वनाम
       en: "pronoun"
     - term: सहार्थ
-      en: "the companion"
+      en: "with तुल्य: what it is like"
     - term: तृतीया
       en: "instrumental"
     - term: एकवचन
@@ -118,8 +124,8 @@
     notes:
     - term: सर्वनाम
       en: "pronoun"
-    - term: कर्तृ
-      en: "the doer"
+    - term: कर्मन्
+      en: "the object"
     - term: प्रथमा
       en: "nominative"
     - term: बहुवचन
@@ -130,8 +136,8 @@
     lemma: नारायण
     gloss: "the Nārāyaṇas"
     notes:
-    - term: कर्तृ
-      en: "it says who or what the doer is"
+    - term: कर्मन्
+      en: "it says what the object is"
     - term: प्रथमा
       en: "nominative"
     - term: बहुवचन
@@ -156,18 +162,22 @@
       en: "singular"
     - term: नपुंसकलिङ्ग
       en: "neuter"
-  - form: ख्याताः
-    lemma: ख्यात
-    gloss: "known"
+  - form: उच्यन्ते
+    lemma: वच्
+    gloss: "are called"
     notes:
-    - term: कर्तृ
-      en: "it says what the doer is"
-    - term: प्रथमा
-      en: "nominative"
+    - term: कर्मणि
+      en: "it speaks of the thing acted on"
+    - term: लट्
+      en: "present"
+    - term: प्रथमपुरुष
+      en: "third person"
     - term: बहुवचन
       en: "plural"
-    - term: पुंलिङ्ग
-      en: "masculine"
+    - term: आत्मनेपद
+      en: "middle endings"
+    - term: अदादि
+      en: "the class of अद्"
   - form: ते
     lemma: तद्
     gloss: "they"
@@ -196,7 +206,7 @@
       en: "masculine"
     rel:
     - kind: विशेषण
-      to: 14
+      to: 15
   - form: सङ्ग्रामे
     lemma: सङ्ग्राम
     gloss: "in battle"
@@ -227,62 +237,4 @@
     notes:
     - term: लट्
       en: "present"
-  - form: सङ्ग्रामे
-    lemma: सङ्ग्राम
-    gloss: "in battle"
-    notes:
-    - term: अधिकरण
-      en: "the place"
-    - term: सप्तमी
-      en: "locative"
-    - term: एकवचन
-      en: "singular"
-    - term: पुंलिङ्ग
-      en: "masculine"
-  - form: च
-    lemma: च
-    gloss: "and"
-    notes:
-    - term: अव्यय
-      en: "\"and\""
-  - form: कस्मात्
-    lemma: किम्
-    gloss: "whom, anyone"
-    notes:
-    - term: सर्वनाम
-      en: "pronoun"
-    - term: अपादान
-      en: "what is feared"
-    - term: पञ्चमी
-      en: "ablative"
-    - term: एकवचन
-      en: "singular"
-    - term: पुंलिङ्ग
-      en: "masculine"
-  - form: अपि
-    lemma: अपि
-    gloss: "any"
-    notes:
-    - term: अव्यय
-      en: "with कस्मात्: \"anyone\""
-  - form: न
-    lemma: न
-    gloss: "not"
-    notes:
-    - term: अव्यय
-      en: "stands before what it denies"
-  - form: बिभ्यति
-    lemma: भी
-    gloss: "fear"
-    notes:
-    - term: लट्
-      en: "present"
-    - term: प्रथमपुरुष
-      en: "third person"
-    - term: बहुवचन
-      en: "plural"
-    - term: परस्मैपद
-      en: "active endings"
-    - term: जुहोत्यादि
-      en: "the class of हु"
-  vyakhya_en: "गोपः is \"a cowherd\", from गौः and पा, \"protect\". अर्बुदम् is a number, a hundred million by one count and ten million by another: here only \"a very great number\" matters. ख्याताः is \"known, famed\", from ख्या. योधः is \"a fighter\", from युध्, and सङ्ग्रामः \"a battle\". What one fears is in the पञ्चमी, and कस्मात् अपि न is \"from no one\"."
+  vyakhya_en: "गोपः is \"a cowherd\", from गौः and पा, \"protect\". अर्बुदम् is a number, a hundred million by one count and ten million by another: here only \"a very great number\" matters. उच्यन्ते is \"are called\", from वच्. योधः is \"a fighter\", from युध्, and सङ्ग्रामः \"a battle\"."

@@ -701,6 +701,32 @@ The boons he will not take, and the one he asks for his father.
 
 **Then the verses**: Bhāgavata 7.9.52–10.33, condensed, The boons. 133 words, 96% taught.
 
+### 37. Arjuna chooses
+
+From the Udyogaparvan. Arjuna and Duryodhana come to Kṛṣṇa on one day: one takes his army, the other takes him without weapons.
+
+| | reading | what it is for |
+|--:|---|---|
+| 360 | ex802 (new) | spies among the Pāṇḍavas |
+| 361 | ex803 (new) | two on one road |
+| 362 | ex804 (new) | they find him asleep |
+| 363 | ex805 (new) | one at the head, one at the feet |
+| 364 | ex806 (new) | whom he saw first |
+| 365 | ex807 (new) | why have you come? |
+| 366 | ex808 (new) | Duryodhana asks for help |
+| 367 | ex809 (new) | first come |
+| 368 | ex810 (new) | help for both |
+| 369 | ex811 (new) | the younger chooses first |
+| 370 | ex812 (new) | a host of cowherds |
+| 371 | ex813 (new) | the other side |
+| 372 | ex814 (new) | Arjuna chooses |
+| 373 | ex815 (new) | a thousand thousands |
+| 374 | ex816 (new) | Arjuna's reason |
+| 375 | ex817 (new) | "I will be your charioteer" |
+| 376 | ex818 (new) | home with Kṛṣṇa |
+
+**Then the verses**: Mahābhārata, Udyoga 7.4–41, condensed, Arjuna chooses. 309 words, 91% taught.
+
 ## Rules for the path
 
 1. **A word that matters comes back.** The aim is that every word of the goal tale
@@ -832,7 +858,7 @@ second grammar to learn, and one that no book uses.
 
 `bun scripts/audit-path.ts` counts the words and endings of every text we hold
 that the path has shown (with a text's name, by book, and its commonest unseen
-words). At 37 stages, 1,584 words:
+words). At 37 stages, 1,583 words:
 
 | text | running words seen | seen in 4 readings or more | endings seen | verses with every word seen |
 |---|--:|--:|--:|--:|

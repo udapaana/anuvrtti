@@ -165,7 +165,15 @@ for (const r of R.sequence ?? []) {
         const saidGender = [...terms].find((t) => /लिङ्ग$/.test(t));
         const adjectiveElsewhere =
           MW_ADJ.has(lemma) && !!saidGender && !!raw?.linga && saidGender !== raw.linga;
-        if (said && !adjectiveElsewhere) {
+        /*
+          A participle takes the gender of its noun, and the index files it under
+          one (krtLingas): अपहृतम् there is the neuter, whose first cell is प्रथमा,
+          and said of कृष्णम् it is the masculine द्वितीया.
+        */
+        const krtLinga = U.krtLingas?.[lemma + '|' + form];
+        const participleElsewhere =
+          terms.has('कृदन्त') && !!saidGender && !!krtLinga && saidGender !== krtLinga;
+        if (said && !adjectiveElsewhere && !participleElsewhere) {
           checked++;
           // a variable-gender stem may be in any gender here (see build-quiz)
           const possible = (raw?.anyVibhaktis ?? raw?.vibhaktis)?.includes(said) ?? false;
