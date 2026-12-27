@@ -88,6 +88,16 @@ const src = readText(id);
 const stem = src.sections[0].id.match(/^[A-Za-z]+-/)?.[0] ?? '';
 const short = (sid: string) => (sid.startsWith(stem) ? sid.slice(stem.length) : sid);
 
+/** a word's consonants, by their class: what sandhi mostly leaves alone */
+const bone = (s: string) => iast(s).toLowerCase().replace(/[kgṅ]h?/g, 'k').replace(/[cj]h?/g, 'c').replace(/[ṭḍtd]h?/g, 't').replace(/[pb]h?/g, 'p').replace(/[aāiīuūṛeouyvrlḥsśṣmṃnñṇ'\u0310\u0901]/g, '').replace(/(.)\1+/g, '$1');
+/** a consonant of the printed word that none of its padas brings: api lost from cāpyarthaḥ */
+function lost(surface: string, forms: string[]): boolean {
+  const b = bone(forms.join('')).replace(/c/g, 't');
+  let i = 0;
+  for (const c of bone(surface).replace(/c/g, 't').replace(/(.)\1+/g, '$1')) { i = b.indexOf(c, i) + 1; if (!i) return true; }
+  return false;
+}
+
 if (cmd === 'show') {
   const parts = partsOf(src).filter((p) => rest.includes(p.id));
   if (parts.length !== rest.length) { console.error(`${id} has no such part: ${rest.filter((x) => !parts.some((p) => p.id === x)).join(' ')}`); process.exit(1); }
@@ -97,7 +107,7 @@ if (cmd === 'show') {
     console.log(`# ${p.id} ${iast(p.title ?? '')}`);
     for (const s of p.sections) {
       console.log(`\n## ${short(s.id)}\n${linesOf(s).map(iast).join('\n')}`);
-      by.get(s.id)!.words.forEach((w, i) => console.log(`${i + 1} ${iast(w.surface)} = ${w.padas.map(pad).join(' + ')}`));
+      by.get(s.id)!.words.forEach((w, i) => console.log(`${i + 1} ${iast(w.surface)} = ${w.padas.map(pad).join(' + ')}${lost(w.surface, w.padas.map((p) => p.form)) ? '   ← a pada missing?' : ''}`));
     }
   }
   process.exit(0);
@@ -128,10 +138,11 @@ function apart(a: string, b: string): number {
 }
 /** do the padas, run together, come near the printed word? a slip of copying is caught, not a wrong cut */
 function near(at: string, surface: string, ps: P[]) {
-  const bone = (s: string) => iast(s).toLowerCase().replace(/[aāiīuūṛeaiouyvrḥsśṣmṃnñṅṇ']/g, '').replace(/[kgṅ]h?/g, 'k').replace(/[cj]h?/g, 'c').replace(/[ṭḍtd]h?/g, 't').replace(/[pb]h?/g, 'p').replace(/(.)\1+/g, '$1');
   const a = bone(surface), b = bone(ps.map((p) => p.form).join(''));
   if (apart(a, b) > Math.max(2, ps.length)) say(at, `${ps.map((p) => iast(p.form)).join(' + ')} does not make ${iast(surface)}`);
+  else if (lost(surface, ps.map((p) => p.form)) && !seenLost.has(at)) { seenLost.add(at); console.log(`  ? ${at}: is a pada missing from ${iast(surface)} = ${ps.map((p) => iast(p.form)).join(' + ')}`); }
 }
+const seenLost = new Set<string>();
 
 for (const file of rest) {
   const lines = fs.readFileSync(file, 'utf-8').split('\n');

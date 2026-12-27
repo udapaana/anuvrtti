@@ -48,6 +48,9 @@ const LOOSE = -4;
 
 /** a gloss without what it says of the compound it stood in */
 const bareGloss = (g: string) => g.replace(/\s*\([^)]*[\u0900-\u097f][^)]*\)/g, '').trim();
+/** how many consonants stand in a run of SLP1 letters, a doubled one counted once; semivowels, which sandhi makes, are not counted */
+const consonants = (s: string) => s.replace(/M[sSz]/g, 'M').replace(/[aAiIuUfFxXeEoOyvrl]/g, '').replace(/([kKgGN])[kKgGN]+|([cCjJY])[cCjJY]+|([wWqQR])[wWqQR]+|([tTdDn])[tTdDn]+|([pPbBm])[pPbBm]+/g, 'k').replace(/\|/g, '').length;
+
 /** what shares a gloss: a noun in any case, but a verb only in the same kind of form */
 function glossKind(p: Pada): string {
   if (p.member) return `${p.lemma}|M`;
@@ -142,7 +145,8 @@ export class ReadingModel {
       if (!best) return;
       const [m, d] = best;
       // give the seam one letter of context to its left, and one to its right
-      this.bump(this.joins, w.slice(from, from + m), `${left}|${g.slice(0, d)}`);
+      // a seam that holds a consonant neither pada brings has swallowed a word: api in cāpyarthaḥ
+      if (consonants(w.slice(from, from + m)) <= consonants(left + '|' + g.slice(0, d))) this.bump(this.joins, w.slice(from, from + m), `${left}|${g.slice(0, d)}`);
       at = from + m; cut = d;
     }
   }

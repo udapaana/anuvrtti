@@ -10,6 +10,9 @@ passage. An author reads every line and corrects them. This is how.
     bun scripts/read-text.ts check <id> <file>          what is malformed in your lines
     bun scripts/read-text.ts apply <id> <file>          takes them in (one person does this)
 
+A word marked `← a pada missing?` holds a consonant that none of its padas has:
+either a word was lost (अपि from चाप्यर्थः) or the print is wrong.
+
 The notation is described at the head of `scripts/read-text.ts`. Write a line for
 each word that is wrong, and nothing for a word that is right.
 

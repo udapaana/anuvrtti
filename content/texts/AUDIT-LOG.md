@@ -591,5 +591,34 @@ be as high as about one word in 125.
 **Doubts left as printed.** स्थिता 10.1.13 (स्थित्वा?), पातयामास 10.1.39, देवम्
 10.2.8 (दैवम्?), निकृत्या 10.3.31 (निकृत्य?), अनयः 10.5.6, देवीम् 10.7.59
 (वेदीम्?), कृतः 10.7.64, वः 10.8.128, अनयत् 10.8.136 (अनयन्?), निरायन्तम्
-10.9.5, 10.10.5 (no verb), शोष्यते 10.10.25, रतः for मतः 10.15.34, आलोकात्
+10.9.5, 10.10.5 (no verb), शोष्यते 10.10.25, मतः 10.15.34 (रतः?), आलोकात्
 10.16.14, हृष्टाम् 10.16.20 (कृष्णाम्?).
+
+**Lost words.** A later test (below) found four words that had lost an अपि
+(10.8.97, 10.12.6, 10.17.21) or were a misprint nobody had mended (नादं for नाहं,
+10.4.27). All are corrected; the blind sample's 45 verses had missed them.
+
+## 2026-12-27 · mahabharata-11-stri, read through twice
+
+7,402 words, 26 adhyāyas. SARIT gives adhyāya 22 in the place of 21 as well, so
+21 is left out (`LEFT_OUT` in `scripts/mahabharata-text.ts`), and the page says so.
+
+**First reading.** 2,010 words corrected (27%). 149 misprints of the edition are
+mended.
+
+**Second reading.** 366 corrected (5%): 169 for a wrong cut, analysis, lemma or
+letter and 197 for the gloss alone.
+
+**Blind sample.** 45 verses at random, 407 words: three wrong analyses and no
+wrong gloss, about one word in 135. One was a lost अपि (अथाप्यमानिनः, 11.4.15).
+
+**Lost words.** The drafting model had learnt a join that swallows अपि after च or
+अथ. `read-text.ts show` now marks a word when a consonant of the print is in none
+of its padas. Run over both parvans it found this fault in three more words of the
+Strīparvan (11.7.22, 11.16.15, 11.17.29), now corrected; over every other text on the site it
+found no word of ours that had lost one. The model no longer learns such joins.
+
+**Doubts left as printed.** सम्परिष्वक्तः 11.5.8, अवलम्बिनः 11.5.16, ते 11.6.6,
+अधर्मे 11.13.12, अभि 11.17.12, परिविंशम् 11.19.15, मनः 11.25.8 (a compound's
+first member printed apart), आलक्षाणाम् 11.26.10, सङ्कर्षणा लोकाः 11.26.23,
+अन्वशासत 11.26.39.
