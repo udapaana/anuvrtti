@@ -46,7 +46,7 @@ if (cmd === 'status') {
 const W = path.resolve(dirArg);
 fs.mkdirSync(W, { recursive: true });
 const stateFile = (batch: string) => path.join(W, `${batch}.json`);
-type State = { id: string; name: string; batch: string; parts: string[]; words: number; pass: 1 | 2; draft: string; out: string; brief: string };
+type State = { id: string; name: string; batch: string; parts: string[]; words: number; pass: 1 | 2 | 3; draft: string; out: string; brief: string };
 
 const COMMON = (s: State) => `Work alone; do not start agents. Work only from your own knowledge of Sanskrit: open no files but those named here, no translations, no web, and edit nothing in the repository.
 
@@ -63,22 +63,25 @@ Word numbers that are left out are words the program is sure of; a second reader
 Write the shortest line that says it: \`a\` for an analysis, \`g\` for a gloss, one pada (4.2) rather than the word; and in a new cut give a pada by its form alone (ca, api, śrānta-) or as form|gloss where its usual reading is meant. Write the file ${s.out} in one or two goes, without deliberating at length over any word, then run
   cd ${ROOT} && bun scripts/read-text.ts check ${s.id} ${s.out}
 and mend only the lines it names. A doubt is a line \`# doubt 1-5-4 3 …\`. Do not run apply. Reply with the one word "done".`;
-const BRIEF2 = (s: State) => `You are the second reader of a word-by-word analysis of chapters of the ${s.name}parvan of the Mahābhārata (Kumbhakonam edition). A first reader has corrected it. What you find is counted: find everything that is wrong and nothing that is right. ${COMMON(s)}
+const BRIEF2 = (s: State) => `You are the ${s.pass === 3 ? 'third' : 'second'} reader of a word-by-word analysis of chapters of the ${s.name}parvan of the Mahābhārata (Kumbhakonam edition). ${s.pass === 3 ? 'Two readers have corrected it, but the first was careless, so more may remain than usual.' : 'A first reader has corrected it.'} What you find is counted: find everything that is wrong and nothing that is right. ${COMMON(s)}
 
-Settle the first reader's doubts where you can: \`grep doubt ${s.out.replace(/-2\.txt$/, '-1.txt')}\`. Check that a word's padas make up the whole printed word, that cases, genders and verbs fit the sentence, and that each gloss is the sense here and agrees with its analysis. Differences of style are not faults.
+Settle the last reader's doubts where you can: \`grep doubt ${s.out.replace(/-\d\.txt$/, `-${s.pass - 1}.txt`)}\`. Check that a word's padas make up the whole printed word, that cases, genders and verbs fit the sentence, and that each gloss is the sense here and agrees with its analysis. Differences of style are not faults.
 
 Write the shortest line that says it: \`a\` for an analysis, \`g\` for a gloss, one pada (4.2) rather than the word; a pada may be given by its form alone where its usual reading is meant. Write ${s.out}, then run
   cd ${ROOT} && bun scripts/read-text.ts check ${s.id} ${s.out}
 and mend only the lines it names. A doubt that remains is a line \`# doubt 1-5-4 3 …\`. Do not run apply. Reply with the one word "done".`;
 
+/** the second reader found so much that the first must have been careless: a third is wanted */
+const poor = (cut: number, words: number) => cut > 0.04 * words;
+
 /** lay a batch out for a reader, and say whom to give it to */
-function lay(id: string, name: string, parts: string[], words: number, pass: 1 | 2) {
+function lay(id: string, name: string, parts: string[], words: number, pass: 1 | 2 | 3) {
   const batch = parts[0];
   const s: State = { id, name, batch, parts, words, pass, draft: path.join(W, `${batch}-${pass}.draft.txt`), out: path.join(W, `${batch}-${pass}.txt`), brief: path.join(W, `${batch}-${pass}.brief.txt`) };
   fs.writeFileSync(s.draft, run('bun', 'scripts/read-text.ts', 'show', id, ...parts, pass === 1 ? '--first' : '--short'));
   fs.writeFileSync(s.brief, (pass === 1 ? BRIEF1 : BRIEF2)(s) + '\n');
   // the first reader's doubts, for a container that has lost that reader's lines
-  if (pass === 2) { const o = s.out.replace(/-2\.txt$/, '-1.txt'), d = path.join(TEXTS_DIR, id, 'doubts.txt'); if (!fs.existsSync(o)) fs.writeFileSync(o, fs.existsSync(d) ? fs.readFileSync(d, 'utf-8') : ''); }
+  if (pass > 1) { const o = s.out.replace(/-\d\.txt$/, `-${pass - 1}.txt`), d = path.join(TEXTS_DIR, id, 'doubts.txt'); if (!fs.existsSync(o)) fs.writeFileSync(o, fs.existsSync(d) ? fs.readFileSync(d, 'utf-8') : ''); }
   fs.writeFileSync(stateFile(batch), JSON.stringify(s));
   console.log(`batch ${batch}: ${id}, parts ${parts[0]} to ${parts.at(-1)}, ${words} words, reading ${pass}\n  model: ${pass === 1 ? 'sonnet' : 'the session\'s own'}\n  prompt: Follow ${s.brief} exactly.`);
 }
@@ -90,12 +93,12 @@ if (cmd === 'next') {
     const un = draftParts(id), left = partsOf(readText(id)).filter((p) => un.has(p.id)).map((p) => ({ id: p.id, n: p.sections.reduce((a, s) => a + wordsOf(s).length, 0) }));
     if (!left.length) continue;
     const tsv = path.join(TEXTS_DIR, id, 'rounds.tsv');
-    // a batch read once is finished before another is begun
+    // a batch not yet read through is finished before another is begun
     const rows = fs.existsSync(tsv) ? fs.readFileSync(tsv, 'utf-8').trim().split('\n').slice(1).map((l) => l.split('\t')) : [];
-    const open = rows.filter((r) => r[2] === '1' && !rows.some((q) => q[1] === r[1] && q[2] === '2'));
+    const open = [...new Map(rows.map((r) => [r[1], r])).values()].filter((r) => r[2] === '1' || (r[2] === '2' && poor(+r[5], +r[4])));
     let n = 0;
     const taken = new Set(open.flatMap((r) => r[3].split(' ')));
-    for (const r of open.slice(0, BATCHES)) { lay(id, name, r[3].split(' '), +r[4], 2); n++; }
+    for (const r of open.slice(0, BATCHES)) { lay(id, name, r[3].split(' '), +r[4], r[2] === '1' ? 2 : 3); n++; }
     const fresh = left.filter((p) => !taken.has(p.id));
     while (n < BATCHES && fresh.length) {
       const parts: string[] = [];
@@ -134,18 +137,21 @@ else {
   const own = new RegExp(`^#\\s*doubt\\s+(?:${[...new Set([...secs].map((x) => x.replace(/^[A-Za-z]+-/, '')))].join('|')})\\b`);
   const kept = (fs.existsSync(df) ? fs.readFileSync(df, 'utf-8').split('\n') : []).filter((l) => l && !own.test(l));
   if (kept.length || doubts.length || fs.existsSync(df)) fs.writeFileSync(df, [...kept, ...doubts].map((l) => l + '\n').join(''));
+  if (s.pass === 3 || !poor(cut, s.words)) {
   const rf = path.join(dir, 'read.yaml'), had = (parse(fs.readFileSync(rf, 'utf-8')) ?? []) as string[];
   fs.writeFileSync(rf, `# The chapters read, each by two readers.\n${[...new Set([...had.map(String), ...s.parts])].map((p) => `- '${p}'\n`).join('')}`);
+  }
 }
 const pc = (n: number) => `${((100 * n) / s.words).toFixed(1)}%`;
 const line = `${s.name}parvan ${s.parts[0]} to ${s.parts.at(-1)}, reading ${s.pass}: ${cut} words corrected in cut or analysis (${pc(cut)}), ${gloss} in the gloss alone (${pc(gloss)})`;
 console.log(line);
 if (mends.length) console.log(`misprints mended (${mends.length}): ${mends.join('; ')}`);
-if (s.pass === 2 && missing.length) console.log(`a pada may be missing still:\n${missing.join('\n')}`);
-if (s.pass === 2 && cut > 0.04 * s.words) console.log('MANY: the first reading was poor; give the next to the stronger model');
+if (s.pass > 1 && missing.length) console.log(`a pada may be missing still:\n${missing.join('\n')}`);
+if (s.pass === 2 && poor(cut, s.words)) console.log('MANY: the first reading was poor; a third is laid out here, and the first of the next batch goes to the stronger model');
 const tr = path.join(W, 'trailer.txt');
 run('git', 'add', path.relative(ROOT, dir));
 run('git', 'commit', '-qm', `Read the ${line}${fs.existsSync(tr) ? '\n\n' + fs.readFileSync(tr, 'utf-8').trim() : ''}`);
 if (push) run('git', 'push', '-q', 'origin', 'HEAD');
 console.log(`committed${push ? ' and pushed' : ''} ${run('git', 'log', '-1', '--format=%h').trim()}`);
 if (s.pass === 1) lay(s.id, s.name, s.parts, s.words, 2);
+else if (s.pass === 2 && poor(cut, s.words)) lay(s.id, s.name, s.parts, s.words, 3);

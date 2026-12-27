@@ -36,7 +36,8 @@ attribution lines. A new container needs `npm ci` first.
    reading it lays out the second and prints the prompt; start that agent at once.
 4. When both batches have been taken in twice, the round is over.
 
-If `take` prints MANY, the first reading of the next batch goes to the stronger model.
+If the second reader corrects more than 4 words in 100, `take` prints MANY and lays out a
+third reading: start it. The first reading of the next batch then goes to the stronger model.
 The readers run at the usual effort: at low effort the first reader used two fifths fewer
 tokens and caught 63 in 100 of the errors, not 86 (tried on Ādi 3–12).
 The snapshot is not remade each round: it is large, and only a deploy needs it.
