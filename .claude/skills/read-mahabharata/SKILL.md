@@ -45,3 +45,10 @@ in doubt.
 `bun scripts/import-mw-gloss.ts` once in a container); `build-texts.ts`, wait for it to end;
 `carry-readings.ts <text>`; `snapshot-text.ts` again. The draft is made once, before the
 readers begin. A chapter given twice in the source goes into `LEFT_OUT`.
+
+## Redrafting within a long parvan
+
+The chapters read teach the draft of the rest. After every 15,000 words or so newly read
+in a parvan, remake it, between rounds and never during one: `snapshot-text.ts <text>`,
+`carry-readings.ts <text>`, `snapshot-text.ts <text>`, one after another, about 20 minutes
+for the Ādiparvan, in the background. A chapter already read keeps its readings. Commit the result.
