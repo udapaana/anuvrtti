@@ -897,7 +897,9 @@
               br: !!g.br,
               focal: parts.some((t: any) => t.focal),
               fresh: parts.some((t: any) => t.fresh),
-              firstGloss: parts.map((t: any) => t.firstGloss).filter(Boolean).join(' · '),
+              // श्वासीत् is श्वा and आसीत्: a meaning under it says whose it is
+              firstGloss: parts.filter((t: any) => t.firstGloss)
+                .map((t: any) => (parts.filter((p: any) => p.isWord).length > 1 ? `${t.text.replace(/[।॥,;:!?"'—-]/g, '')}: ${t.firstGloss}` : t.firstGloss)).join(' · '),
               gloss: parts.filter((t: any) => t.isWord).map((t: any) => t.gloss).filter(Boolean).join(' · ')
             };
           })

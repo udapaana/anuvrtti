@@ -146,7 +146,7 @@ issues:
 - id: bare-root-nouns
   kind: input
   title: a root noun given as a bare stem misses the rules its root and affix bring
-  rule: "8.2.76 र्वोरुपधाया दीर्घ इकः (गीः), 8.2.32 दादेर्धातोर्घः (कामधुक्), 8.3.59 आदेशप्रत्यययोः (दीर्घायुषौ) — each needs the root or the affix to be known"
+  rule: "8.2.76 र्वोरुपधाया दीर्घ इकः (गीः), 8.2.32 दादेर्धातोर्घः (कामधुक्), 8.3.59 आदेशप्रत्यययोः (दीर्घायुषौ), 8.2.36 व्रश्चभ्रस्जसृजमृजयजराजभ्राजच्छशां षः (सम्राट्) — each needs the root or the affix to be known"
   note: >
     Give the derivation instead: गिर् and पुर् as gF/pF + kvip, धुर् as DurvI~ +
     kvip; आशिस् as AN +
@@ -155,7 +155,8 @@ issues:
     is an affix's and so becomes ष्. content/paradigms-constructed.yaml
     derives आशिष् and कामदुह् this way.
   workaround:
-    - content/paradigms-constructed.yaml (आशिष् and कामदुह् derived from root + क्विप्; दीर्घायुस्)
+    - content/paradigms-constructed.yaml (आशिष् and कामदुह् derived from root + क्विप्)
+    - scripts/lib/mend-subantas.ts (every stem in -इस् and -उस्, आशिस्, and -राज्, for the tables of the reader and the texts)
     - content/grammar/irregular-nouns.md (दोस्, typed with from: 129)
     - content/grammar/compound-finals.md (धुर् derived as DurvI~ + kvip)
   reported: null
@@ -176,6 +177,19 @@ issues:
       gender: m
       cells:
         N.d: { got: [दीर्घायुसौ], want: [दीर्घायुषौ] }
+    - input: { basic: Ayus }
+      gender: n
+      cells:
+        I.s: { got: [आयुसा], want: [आयुषा] }
+    - input: { basic: jyotis }
+      gender: n
+      cells:
+        L.s: { got: [ज्योतिसि], want: [ज्योतिषि] }
+    - input: { basic: samrAj }
+      gender: m
+      cells:
+        N.s: { got: [सम्राक्, सम्राग्], want: [सम्राट्, सम्राड्] }
+        I.p: { got: [सम्राग्भिः], want: [सम्राड्भिः] }
     - input: { basic: Bagavat }
       gender: m
       cells:

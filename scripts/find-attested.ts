@@ -21,6 +21,7 @@
  * undergoes (मनः → मनो / मनस् / मनश्; -म् → -ं), since the texts print words
  * separated but sandhi applied.
  */
+import { mendSubantas } from './lib/mend-subantas';
 import * as fs from 'fs';
 import * as path from 'path';
 import { readTei, cite } from './lib/tei';
@@ -101,7 +102,7 @@ function search(dev: string): Verse[] {
 const W = '/static/wasm/vidyut-prakriya/';
 const raw = await import(path.join(ROOT, W, 'vidyut_prakriya.js'));
 await raw.default({ module_or_path: await Bun.file(path.join(ROOT, W, 'vidyut_prakriya_bg.wasm')).arrayBuffer() });
-const V = raw.Vidyut.init();
+const V = mendSubantas(raw.Vidyut.init());
 const VIB_EN: Record<string, string> = { 'प्रथमा': 'Prathama', 'द्वितीया': 'Dvitiya', 'तृतीया': 'Trtiya', 'चतुर्थी': 'Caturthi', 'पञ्चमी': 'Panchami', 'षष्ठी': 'Sasthi', 'सप्तमी': 'Saptami', 'सम्बोधन': 'Sambodhana' };
 const VAC_EN: Record<string, string> = { 'एकवचन': 'Eka', 'द्विवचन': 'Dvi', 'बहुवचन': 'Bahu' };
 const LIN_EN: Record<string, string> = { 'पुंलिङ्ग': 'Pum', 'स्त्रीलिङ्ग': 'Stri', 'नपुंसकलिङ्ग': 'Napumsaka' };

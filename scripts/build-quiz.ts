@@ -48,6 +48,7 @@
  *
  * Emits a cache so the reader build does not pay the WASM cost on every run.
  */
+import { mendSubantas } from './lib/mend-subantas';
 import * as fs from 'fs';
 import * as path from 'path';
 import { deaccent, phraseAround } from '../src/lib/usage/normalize';
@@ -240,7 +241,7 @@ async function loadVidyut() {
   const raw = await import(WASM_DIR + 'vidyut_prakriya.js');
   const bytes = await Bun.file(WASM_DIR + 'vidyut_prakriya_bg.wasm').arrayBuffer();
   await raw.default({ module_or_path: bytes });
-  return raw.Vidyut.init();
+  return mendSubantas(raw.Vidyut.init());
 }
 
 async function main() {

@@ -20,6 +20,7 @@
  * Read by readings-ledger.ts, which reports each under-taught rule's exhibit
  * count beside its encounter count. Generated, not committed.
  */
+import { mendSubantas } from './lib/mend-subantas';
 import * as fs from 'fs';
 import * as path from 'path';
 import { deaccent } from '../src/lib/usage/normalize';
@@ -83,7 +84,7 @@ async function main() {
   console.error = () => {};
   const raw = await import(WASM_DIR + 'vidyut_prakriya.js');
   await raw.default({ module_or_path: await Bun.file(WASM_DIR + 'vidyut_prakriya_bg.wasm').arrayBuffer() });
-  const v = raw.Vidyut.init();
+  const v = mendSubantas(raw.Vidyut.init());
 
   const byRule = new Map<string, Set<string>>();
   const byRuleWords = new Map<string, [string, number, string][]>();

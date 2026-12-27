@@ -19,6 +19,7 @@
  *   bun scripts/build-texts.ts            build, and report the author's fixes by kind
  *   bun scripts/build-texts.ts --report   the report only, written nowhere
  */
+import { mendSubantas } from './lib/mend-subantas';
 import { readStories, resolveStories } from './lib/stories';
 import * as fs from 'fs';
 import * as path from 'path';
@@ -309,7 +310,7 @@ export async function loadVidyut() {
   console.error = () => {};
   const raw = await import(WASM_DIR + 'vidyut_prakriya.js');
   await raw.default({ module_or_path: await Bun.file(WASM_DIR + 'vidyut_prakriya_bg.wasm').arrayBuffer() });
-  const v = raw.Vidyut.init();
+  const v = mendSubantas(raw.Vidyut.init());
   console.error = quiet;
   return v;
 }
