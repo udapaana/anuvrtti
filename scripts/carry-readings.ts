@@ -33,8 +33,10 @@ const args = process.argv.slice(2).filter((a) => !a.startsWith('--'));
 if (!evalMode && !args.length) { console.error('usage: bun scripts/carry-readings.ts <id> […] | --eval [<part> …]'); process.exit(1); }
 
 /** The texts whose every word an author has read. */
-const SETTLED = ['ramayana', 'bhagavata', 'ramayana-condensed', 'bhagavata-condensed', 'mahabharata-condensed'];
 const BUILT = path.join(ROOT, 'static/data/texts');
+/** a parvan of the Mahābhārata, once every part of it is read */
+const finished = (id: string) => /^mahabharata-\d/.test(id) && !args.includes(id) && !JSON.parse(fs.readFileSync(path.join(BUILT, id, 'index.json'), 'utf-8')).parts.some((p: { draft?: boolean }) => p.draft);
+const SETTLED = ['ramayana', 'bhagavata', 'ramayana-condensed', 'bhagavata-condensed', 'mahabharata-condensed', ...fs.readdirSync(BUILT).filter((d) => fs.existsSync(path.join(BUILT, d, 'index.json')) && finished(d))];
 type Line = { surface: string; padas: Pada[] }[];
 function* builtLines(id: string, parts?: string[]): Generator<Line> {
   for (const f of fs.readdirSync(path.join(BUILT, id)).sort()) {
