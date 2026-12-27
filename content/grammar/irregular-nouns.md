@@ -154,7 +154,7 @@ before it, and not before -भिस्. The feminine जरा has no -ऐस�
 जराभिः.
 
 अजर is declined as निर्जर in the masculine. In the neuter its nominative and
-accusative are अजरम्, अजरे or अजरसी, अजराणि or अजरांसि; the rest as the
+accusative are अजरम्, अजरे or अजरसी, अजराणि or अजरांसि; the rest is as in the
 masculine.
 
 In Kāle: @ref[128].
@@ -164,8 +164,8 @@ In Kāle: @ref[128].
 Sixteen nouns take a shorter stem, optionally, in every case from the
 accusative plural on (@sutra[6.1.63], and a वार्त्तिक for the last three).
 For a masculine or feminine these are exactly the weak and the middle cases.
-For a neuter they are the same less the nominative and accusative singular
-and dual, which come before the accusative plural in the list, and with the
+For a neuter they are the same, but without the nominative and accusative singular
+and dual, which come before the accusative plural in the list, and with the addition of the
 accusative plural itself, which is strong.
 
 | noun | gender | meaning | substitute |

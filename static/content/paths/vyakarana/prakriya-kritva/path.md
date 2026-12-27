@@ -6,7 +6,7 @@ titleSanskrit = "कृत्वाप्रक्रिया"
 label = "प्र॰कृत्वा"
 track = "grammar"
 category = "prakriya"
-description = "Trace the derivation of कृत्वा \"having done\" — the absolutive form showing kṛt suffix attachment."
+description = "Trace the derivation of कृत्वा \"having done\", the absolutive, which is made with a kṛt suffix."
 difficulty = "intermediate"
 estimatedTime = "30 minutes"
 prerequisites = ["prakarana-it-samjna", "kridanta-ktva"]
@@ -14,7 +14,7 @@ prerequisites = ["prakarana-it-samjna", "kridanta-ktva"]
 
 ## concept - कृत्वा, "Having Done"
 
-The form in @deva[क्त्वा] says that one action is over before another: "having done X, he did Y."
+The form in @deva[क्त्वा] says that one action is over before another: "having done X, he did Y".
 
 @deva[भोजनं कृत्वा गच्छति] — "Having taken his meal, he goes."
 
@@ -54,7 +54,7 @@ If the agents were different, @deva[क्त्वा] could not be used.
 
 **Key Terms:** laśaku, ataddhita, it
 
-@deva[लशक्वतद्धिते] — In non-@term[taddhita] affixes, initial @deva[ल्], @deva[श्], or gutturals are @term[it].
+@deva[लशक्वतद्धिते] — In non-@term[taddhita] affixes, initial @deva[ल्], @deva[श्] or gutturals are @term[it].
 
 @deva[क्त्वा] is a @deva[कृत्] affix and not a @deva[तद्धित], and its first sound @deva[क्] is a guttural. So the @deva[क्] is an @deva[इत्]:
 
@@ -68,12 +68,12 @@ An affix with this marker is called @deva[कित्], and the next rule speak
 
 **Key Terms:** kit, ṅit, guṇa
 
-@deva[क्ङिति च] — @term[guṇa] and @term[vṛddhi] do NOT apply when the affix is @term[kit] or @term[ṅit].
+@deva[क्ङिति च] — @term[guṇa] and @term[vṛddhi] do not apply when the affix is @term[kit] or @term[ṅit].
 
 By @ref[7.3.84] the @deva[ऋ] of @deva[कृ] would take @deva[गुण] before @deva[त्वा]. This rule forbids it, for @deva[क्त्वा] is @deva[कित्]. Compare:
 
-- @deva[कृ] + @deva[क्त्वा] → @deva[कृत्वा] (no guṇa, kit blocks it)
-- @deva[कृ] + @deva[तव्य] → @deva[कर्तव्य] (guṇa applies, no kit)
+- @deva[कृ] + @deva[क्त्वा] → @deva[कृत्वा] (no guṇa, for the affix is kit)
+- @deva[कृ] + @deva[तव्य] → @deva[कर्तव्य] (guṇa applies, for the affix is not kit)
 
 ---
 
@@ -95,7 +95,7 @@ The @deva[क्] is gone, but the affix is still @deva[कित्], and the @
 
 **Key Terms:** तुक्, पित्
 
-@deva[ह्रस्वस्य पिति कृति तुक्] — Before a @deva[कृत्] affix marked with @deva[प्], a root in a short vowel takes the augment @deva[तुक्] (= @deva[त्]).
+@deva[ह्रस्वस्य पिति कृति तुक्] — Before a @deva[कृत्] affix marked with @deva[प्], a root in a short vowel takes the augment @deva[तुक्] (that is, @deva[त्]).
 
 @deva[क्त्वा] is not marked with @deva[प्], and the rule does not apply to it. @deva[कृ] and @deva[त्वा] are joined without change:
 
@@ -109,7 +109,7 @@ But @deva[ल्यप्], which replaces @deva[क्त्वा] after a pre
 
 **Key Terms:** ktvā, avyaya
 
-@deva[क्त्वातोसुन्कसुनः] — [Words ending in] @deva[क्त्वा], @deva[तोसुन्], or @deva[कसुन्] are @term[avyaya].
+@deva[क्त्वातोसुन्कसुनः] — [Words ending in] @deva[क्त्वा], @deva[तोसुन्] or @deva[कसुन्] are @term[avyaya].
 
 So @deva[कृत्वा] is an indeclinable, and takes no case ending that can be heard. It goes with the main verb.
 
@@ -148,7 +148,7 @@ Three other roots with the same affix:
 
 @prakriya[bhU + ktvA]{collapsed}
 
-@deva[भू] → @deva[भूत्वा] "having become" (no guṇa because @term[kit])
+@deva[भू] → @deva[भूत्वा] "having become" (no guṇa, because the affix is @term[kit])
 
 @prakriya[gam + ktvA]{collapsed}
 
@@ -172,7 +172,7 @@ The rule is @ref[7.1.37], @deva[समासेऽनञ्पूर्वे �
 
 ---
 
-## concept - What's Next
+## concept - What Comes Next
 
 Three other affixes that are added to a root:
 

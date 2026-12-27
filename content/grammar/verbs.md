@@ -286,7 +286,8 @@ differ in every special tense, form their futures in the same way.
 
 **The augment इ.** One effect of the division is needed now. An
 आर्धधातुक affix that begins with a consonant other than य् takes the augment
-इ before it (@sutra[7.2.35]); a सार्वधातुक one never does. That is the इ of
+इ before it (@sutra[7.2.35]); a सार्वधातुक one does not, except
+after रुद् and four other roots (@sutra[7.2.76]). That is the इ of
 भविष्यति and भविता, which the special tenses lack. Which roots do not take it is
 the subject of the chapter on the general tenses and the augment इ.
 

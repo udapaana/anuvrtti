@@ -171,7 +171,7 @@ it is found.
   like a board".
 - **नौ** "boat" at the end of a द्विगु, and after अर्ध (@sutra[5.4.99],
   @sutra[5.4.100]): द्विनावम् "two boats together", अर्धनावम् "half a boat".
-  As with गो, not when a तद्धित has been dropped: पञ्चनौः "bought for five
+  As with गो, the अ is not added when a तद्धित has been dropped: पञ्चनौः "bought for five
   boats".
 - **खारी** (a measure of grain) under the same conditions, optionally
   (@sutra[5.4.101]): द्विखारम् or द्विखारि. **अञ्जलि** after द्वि and त्रि,
@@ -196,7 +196,7 @@ member is the negative particle नञ् (@sutra[5.4.71]). न राजा, "n
 itself is.
 
 पथिन् "road" is the exception: after नञ् it takes the अ or not
-(@sutra[5.4.72]), and so gives अपथम् or अपन्थाः, "no road, a wrong road". In
+(@sutra[5.4.72]), and so has अपथम् or अपन्थाः, "no road, a wrong road". In
 the form with अ the compound is neuter (@sutra[2.4.30]). The बहुव्रीहि अपथः
 (देशः), "a pathless (region)", is a different compound, and is not affected.
 

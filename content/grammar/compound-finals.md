@@ -47,7 +47,7 @@ ends in a consonant, so nothing is lost before the suffix except the -इन् 
 
 - **ऋच्** "a verse of the ऋग्वेद": अर्धर्चः "half a verse".
 - **पुर्** "town": विष्णुपुरम् "the town of विष्णु". The compound is
-  neuter; Kāle quotes the सिद्धान्तकौमुदी, that the gender is learned from
+  neuter; Kāle quotes the सिद्धान्तकौमुदी, which says that the gender is learned from
   usage.
 - **अप्** "water": विमलापं सरः "a lake of clear water".
 - **धुर्** "yoke, burden": राज्यधुरा "the burden of a kingdom", the cares of
@@ -136,7 +136,7 @@ the suffix only after particular words.
   palace of two storeys".
 - **नदी** "river" and **गोदावरी**, after a numeral (a वार्त्तिक): पञ्चनदम्
   "the land of five rivers", सप्तगोदावरम्.
-- **नाभि** "navel", in पद्मनाभः "lotus-naveled", विष्णु. Here there is no
+- **नाभि** "navel", in पद्मनाभः "lotus-navelled", विष्णु. Here there is no
   rule that names the word. The सिद्धान्तकौमुदी obtains the suffix by reading
   the first word of @sutra[5.4.75], अच्, as a rule by itself, which would
   allow it anywhere. Kāle warns that this is a device to explain words found
@@ -184,12 +184,12 @@ In Kāle: @ref[283].
 
 One rule, @sutra[5.4.77], gives twenty-five compounds already formed, each
 with the added अ. They are of every class, and that is the reason to list them
-together here. The eleven द्वन्द्वs among them, स्त्रीपुंसौ, वाङ्मनसे,
+together here. Eleven द्वन्द्वs among them, स्त्रीपुंसौ, वाङ्मनसे,
 अहर्दिवम् and the rest, are given in the chapter on the द्वन्द्व; the others
 are these.
 
-- बहुव्रीहि: अचतुरः "without four", विचतुरः, सुचतुरः. The चतुर् of the
-  first member is not lost, since it ends in a consonant: चतुर् + अ.
+- बहुव्रीहि: अचतुरः "without four", विचतुरः, सुचतुरः. Nothing is lost
+  from चतुर्, since it ends in a consonant: चतुर् + अ.
 - अव्ययीभाव: सरजसम् "with the dust", उपशुनम् "near the dog". As a
   बहुव्रीहि, without the suffix, सरजः "dusty".
 - तत्पुरुष: निःश्रेयसम् "final bliss", पुरुषायुषम् "the span of a man's
@@ -219,7 +219,7 @@ so excluded are mostly those of the chapter on changes at the end of a
 तत्पुरुष, such as the अ of राजन् and गो.
 
 - सुराजा "a good king", अतिराजा "a supreme king", अतिगौः "an excellent
-  bull", अतिश्वा. But परमराजः, since परम is not सु or अति (a वार्त्तिक
+  bull", अतिश्वा. But we say परमराजः, since परम is not सु or अति (a वार्त्तिक
   restricts the rule to these two); and अतिगवः "having passed the bull",
   since there अति does not praise.
 - किंराजा "a bad king", किंसखा "a bad friend". But किंराजः "whose king?",

@@ -345,7 +345,7 @@ With these concepts, you can start reading the Aṣṭādhyāyī. The next paths
 
 ---
 
-## concept - What's Next?
+## concept - What Comes Next
 
 You're ready to see the system in action. Recommended next steps:
 

@@ -6,15 +6,15 @@ titleSanskrit = "लोट्लकारः"
 label = "लोट्"
 track = "grammar"
 category = "tinganta"
-description = "Derive @deva[लोट्] forms for commands, invitations, and blessings."
+description = "Derive @deva[लोट्] forms for commands, invitations and blessings."
 difficulty = "beginner"
 estimatedTime = "2-3 hours"
 prerequisites = ["tinganta-lat"]
 +++
 
-## concept - Commands, Requests, and Blessings
+## concept - Commands, Requests and Blessings
 
-@deva[लोट्] expresses commands, requests, invitations, and blessings — any situation where the speaker wants the action to happen:
+@deva[लोट्] expresses commands, requests, invitations and blessings, wherever the speaker wants the action to happen:
 
 - **Command**: @deva[गच्छ] "go!" @deva[पठ] "read!"
 - **Polite request**: @deva[भवान् आगच्छतु] "please come"
@@ -27,7 +27,7 @@ prerequisites = ["tinganta-lat"]
 
 ## concept - The @deva[लोट्] Paradigm
 
-Here's @deva[भू] "to be" in @deva[लोट्]:
+Here is @deva[भू] "to be" in @deva[लोट्]:
 
 **@deva[परस्मैपद]:**
 | | Singular | Dual | Plural |
@@ -89,8 +89,8 @@ This is the first difference from @deva[लट्]:
 
 In the second person singular, @deva[सि] is replaced by @deva[हि]:
 
-- @deva[लुनीहि] "cut!" — Class 9
-- @deva[इहि] "go!" — from the root @deva[इ], Class 2
+- @deva[लुनीहि] "cut!", Class 9
+- @deva[इहि] "go!", from the root @deva[इ], Class 2
 
 This @deva[हि] has no @deva[प्], so it is @deva[ङित्] by @ref[1.2.4], and there is no @deva[गुण] before it. After many stems it is dropped, as the next rule says.
 
@@ -111,7 +111,7 @@ So most verbs of Class 1 have no ending in the second person singular:
 - @deva[गच्छ] + @deva[हि] → @deva[गच्छ] "go!"
 - @deva[पठ] + @deva[हि] → @deva[पठ] "read!"
 
-After other vowels @deva[हि] stays, but for two exceptions:
+After other vowels @deva[हि] stays, as in the first form below. The other two are exceptions:
 
 - @deva[लुनीहि] "cut!" (Class 9): @deva[हि] stays after @deva[ई]
 - @deva[कुरु] "do!" (Class 8): @deva[हि] is dropped after the @deva[उ] of the class affix, by @ref[6.4.106]
@@ -152,13 +152,13 @@ In a blessing @deva[तु] and @deva[हि] are optionally replaced by @deva[�
 
 ## concept - Prohibition With मा
 
-@deva[मा] with @deva[लोट्] forbids:
+@deva[मा] with @deva[लोट्] forbids an act:
 
-Negative commands use @deva[मा] + imperative:
 
-- @deva[मा गच्छ] "don't go!"
+
+- @deva[मा गच्छ] "do not go!"
 - @deva[मा भवतु] "let it not be"
-- @deva[मा कुरु] "don't do (it)!"
+- @deva[मा कुरु] "do not do (it)!"
 
 @ref[3.3.175] prescribes @deva[लुङ्] with @deva[माङ्], and then the augment is dropped: @deva[मा गमः] "do not go".
 
@@ -166,7 +166,7 @@ Negative commands use @deva[मा] + imperative:
 
 ## concept - Common Imperative Forms
 
-Forms you'll encounter most often:
+The forms found most often:
 
 | Root               | 3sg           | 2sg         | 3pl              |
 | ------------------ | ------------- | ----------- | ---------------- |
@@ -179,7 +179,7 @@ Forms you'll encounter most often:
 
 ---
 
-## concept - What's Next
+## concept - What Comes Next
 
 Two other forms take the same @deva[विकरण] as @deva[लट्] and @deva[लोट्]:
 

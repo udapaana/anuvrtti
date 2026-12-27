@@ -37,8 +37,8 @@ gender: m
 gender: n
 ```
 
-Which form a stem with more than one takes is fixed by this classification, and
-by nothing else. राजन् shows all three: राजानम् (strong), राजभिः (middle),
+When a stem has more than one form, this classification fixes which it takes, and
+nothing else does. राजन् shows all three: राजानम् (strong), राजभिः (middle),
 राज्ञा (weak). Every table below is shaded by grade, so that the reader can see
 at a glance where a stem changes and where it does not.
 
@@ -67,8 +67,8 @@ according to the following rules.
    (@sutra[8.2.39], @sutra[8.4.56]). Before the भ् of -भ्याम्, -भिः, -भ्यः it
    is voiced instead: ग्, ड्, द्, ब्. Before the स् of -सु it is unvoiced.
 3. च् and ज् become velars (@sutra[8.2.30]): वाच् → वाक्, वाग्भिः.
-4. श् and ष्, and the ज् of a few roots (राज्, यज्, सृज्, मृज्, भ्राज्, भ्रस्ज्,
-   व्रश्च्), become retroflex, and so ट् or ड् (@sutra[8.2.36]): विश् → विट्,
+4. श् and ष्, and the ज् of a few roots (राज्, यज्, सृज्, मृज्, भ्राज्, भ्रस्ज्)
+   and the च् of व्रश्च्, become retroflex, and so ट् or ड् (@sutra[8.2.36]): विश् → विट्,
    द्विष् → द्विट्, राज् → राट्. But the श् of दिश्, दृश् and स्पृश् becomes क्
    (@sutra[8.2.62]): दिक्, दृक्.
 5. ह् becomes ढ्, and so ट् or ड् (@sutra[8.2.31]): मधुलिह् → मधुलिट्. In a
@@ -100,7 +100,7 @@ one place.
 | स् after इ, उ | ः | र् | ः or ष् | हविः हविर्भिः हविःषु |
 | र् | ः | र् | र् | गीः गीर्भिः गीर्षु |
 
-Two refinements, which the tables below do not show. At the end of a sentence the
+There are two refinements, which the tables below do not show. At the end of a sentence the
 voiced stop is allowed as well (वाग्, मरुद्); the tables give only the
 unvoiced. And before -सु a ट् may take a त्: विट्सु or विट्त्सु (§ 94 d).
 
@@ -219,7 +219,7 @@ after आ a final स् is lost before भ् altogether: भाभिः.
 
 > धनुर् वंशविशुद्धो ऽपि निर्गुणः किं करिष्यति
 >
-> A bow, though of clean bamboo, what will it do without a string? —
+> What will a bow do without a string, though it is of clean bamboo? —
 > हितोपदेश, introduction 23. वंश is both "bamboo" and "family", गुण both
 > "string" and "virtue".
 
@@ -283,7 +283,7 @@ The neuter is regular: धीमत्, धीमती, धीमन्ति; 
 ### Present participles in -अत्
 
 These are declined as the possessives, with one difference: the nominative
-singular masculine is not lengthened. गच्छन्, not -आन्.
+singular masculine is not lengthened. It is गच्छन्, not -आन्.
 
 ```paradigm
 stem: गच्छत्
@@ -416,7 +416,7 @@ stems:
 > हितोपदेश 1.61
 
 **Three that lengthen only in the nominative.** पूषन्, अर्यमन् and the nouns
-in -हन् have the long vowel in the nominative singular alone, and in the
+in -हन् have the long vowel only in the nominative singular and in the
 neuter plural (@sutra[6.4.12], @sutra[6.4.13]): पूषा but पूषणम्. In -हन् the
 weak stem is -घ्न् (@sutra[7.3.54]): वृत्रघ्नः.
 
@@ -458,7 +458,7 @@ only: '^vid(v|u)'
 > What good is a son, once born, who is neither learned nor good? —
 > हितोपदेश, introduction 12
 
-The neuter: विद्वत्, विदुषी, विद्वांसि.
+The neuter has विद्वत्, विदुषी, विद्वांसि.
 
 ### Nouns from अञ्च्
 

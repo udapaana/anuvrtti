@@ -268,7 +268,7 @@ where it may not.
   God", बहुनदीकः देशः "a land of many rivers", रूपवद्वधूकः "whose bride is
   beautiful". A word in ई or ऊ that takes इय् or उव् before a vowel is not a
   नदी (@sutra[1.4.4]), and so सुधी takes no क here. स्त्री is excepted by
-  name from that rule, and so is a नदी: बहुस्त्रीकः, सस्त्रीकः.
+  name from that rule, and is therefore a नदी: बहुस्त्रीकः, सस्त्रीकः.
 - After अर्थ preceded by the negative (a वार्त्तिक): अनर्थकः "useless".
   After any other word it may take क: अपार्थम् or अपार्थकम् "meaningless".
 

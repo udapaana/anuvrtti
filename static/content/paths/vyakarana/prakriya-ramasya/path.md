@@ -35,7 +35,7 @@ Our inputs:
 3. **Number**: singular (@deva[एकवचन])
 4. **Gender**: masculine (@deva[पुंलिङ्ग])
 
-The Aṣṭādhyāyī classifies @deva[राम] as a @deva[प्रातिपदिक] by @ref[1.2.45] — it's a meaningful unit that isn't a root and doesn't have a case ending yet.
+The Aṣṭādhyāyī classifies @deva[राम] as a @deva[प्रातिपदिक] by @ref[1.2.45]: it is a meaningful unit that is not a root and has no case ending yet.
 
 ---
 
@@ -55,7 +55,7 @@ The genitive is used for a relation that no other case expresses, such as that o
 
 @deva[स्वौजसमौट्...] — The 21 @deva[सुप्] endings are added after a @deva[प्रातिपदिक].
 
-This is the nominal parallel to @ref[3.4.78] (which lists verbal endings). The 21 endings organize as 7 cases × 3 numbers:
+This is the nominal parallel to @ref[3.4.78] (which lists verbal endings). The 21 endings are arranged in 7 cases and 3 numbers:
 
 | Case | Singular | Dual | Plural |
 |------|----------|------|--------|
@@ -67,7 +67,7 @@ This is the nominal parallel to @ref[3.4.78] (which lists verbal endings). The 2
 | 6th | @deva[ङस्] | @deva[ओस्] | @deva[आम्] |
 | 7th | @deva[ङि] | @deva[ओस्] | @deva[सुप्] |
 
-For genitive singular, the ending is @deva[ङस्]:
+For the genitive singular, the ending is @deva[ङस्]:
 
 > @deva[राम] + @deva[ङस्]
 
@@ -91,13 +91,13 @@ The marker @deva[ङ्] has its use in other stems. By @ref[7.3.111] a stem in 
 
 **Key Terms:** Tasya, syaH
 
-@deva[टाङसिङसामिनात्स्याः] — For stems ending in @deva[अ], the endings @deva[टा], @deva[ङसि], @deva[ङस्] are replaced by @deva[इन], @deva[आत्], @deva[स्य] respectively.
+@deva[टाङसिङसामिनात्स्याः] — For stems ending in @deva[अ], the endings @deva[टा], @deva[ङसि] and @deva[ङस्] are replaced by @deva[इन], @deva[आत्] and @deva[स्य] respectively.
 
 After a stem in @deva[अ] the genitive ending is @deva[स्य] in place of @deva[ङस्]:
 
 > @deva[राम] + @deva[अस्] → @deva[राम] + @deva[स्य]
 
-This explains why a-stem genitives look different from other declensions. Compare:
+This explains why the genitives of a-stems look different from those of other stems. Compare:
 - @deva[रामस्य] (a-stem, with @deva[स्य])
 - @deva[अग्नेः] (i-stem, with @deva[अस्] → visarga)
 
@@ -138,15 +138,15 @@ Three other cases of the same stem:
 
 @prakriya[rAma + wA + pum]{collapsed}
 
-In @deva[रामः] the @deva[स्] of @deva[सु] becomes @deva[विसर्ग] by @ref[8.2.66] and @ref[8.3.15]. In @deva[रामम् अ] + @deva[अम्] is @deva[अम्] by @ref[6.1.107]. In @deva[रामेण] the ending @deva[टा] is replaced by @deva[इन], by @ref[7.1.12], and the @deva[न्] becomes @deva[ण्] by @ref[8.4.2].
+In @deva[रामः] the @deva[स्] of @deva[सु] becomes @deva[विसर्ग] by @ref[8.2.66] and @ref[8.3.15]. In @deva[रामम्], @deva[अ] + @deva[अम्] is @deva[अम्] by @ref[6.1.107]. In @deva[रामेण] the ending @deva[टा] is replaced by @deva[इन], by @ref[7.1.12], and the @deva[न्] becomes @deva[ण्] by @ref[8.4.2].
 
 ---
 
-## concept - What's Next
+## concept - What Comes Next
 
 Verbs and nouns compared:
 
-| Feature | Tinanta (verbs) | Subanta (nouns) |
+| Feature | Tiṅanta (verbs) | Subanta (nouns) |
 |---------|----------------|-----------------|
 | Starting unit | @deva[धातु] (root) | @deva[प्रातिपदिक] (stem) |
 | Endings | 18 @deva[तिङ्] | 21 @deva[सुप्] |

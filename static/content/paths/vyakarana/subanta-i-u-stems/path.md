@@ -6,7 +6,7 @@ titleSanskrit = "इकारोकारान्तम्"
 label = "इकारोकारान्तम्"
 track = "grammar"
 category = "subanta"
-description = "Decline @deva[इ]/@deva[उ]-stems (@deva[अग्नि], @deva[गुरु]). Important patterns with @term[guṇa] and @term[yaṇ] changes."
+description = "Decline @deva[इ]/@deva[उ]-stems (@deva[अग्नि], @deva[गुरु]), with their @term[guṇa] and @term[yaṇ] changes."
 difficulty = "intermediate"
 estimatedTime = "3 hours"
 prerequisites = ["subanta-pratipadika"]
@@ -113,7 +113,7 @@ Before a vowel of another kind, @deva[इ], @deva[उ], @deva[ऋ] and @deva[ऌ
 
 **Key Terms:** @deva[अस्थि], @deva[दधि], @deva[अनङ्]
 
-The substitute @deva[अन्] (@deva[अनङ्]) replaces the finals of four special neuter stems — @deva[अस्थि] (bone), @deva[दधि] (curd), @deva[सक्थि] (thigh), @deva[अक्षि] (eye) — before endings from Instrumental onward that begin with a vowel.
+The substitute @deva[अन्] (@deva[अनङ्]) replaces the last sound of four neuter stems, @deva[अस्थि] (bone), @deva[दधि] (curd), @deva[सक्थि] (thigh) and @deva[अक्षि] (eye), before the endings from the instrumental onward that begin with a vowel.
 
 | Stem         | Nom.         | Inst.          | Loc.                           |
 | ------------ | ------------ | -------------- | ------------------------------ |
@@ -139,7 +139,7 @@ Before an ending that begins with a vowel, @deva[इ] becomes @deva[इय्] a
 
 **Key Terms:** @deva[उगित्], @deva[सर्वनामस्थान], @deva[नुम्]
 
-Stems with indicatory @deva[उ], @deva[ऋ] or @deva[ऌ], and stems in @deva[अञ्च्], take the augment @deva[नुम्] in the strong cases. So @deva[भवत्] "you", and stems with the affix @deva[ईयस्]:
+Stems with indicatory @deva[उ], @deva[ऋ] or @deva[ऌ], and stems in @deva[अञ्च्], take the augment @deva[नुम्] in the strong cases. So do @deva[भवत्] "you" and the stems with the affix @deva[ईयस्]:
 
 - @deva[भवान्], @deva[भवन्तौ], @deva[भवन्तः]
 - @deva[श्रेयान्], @deva[श्रेयांसौ], @deva[श्रेयांसः]

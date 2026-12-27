@@ -65,7 +65,7 @@ quotes in his own note says the dative. We follow the वार्त्ति�
 > right, self-controlled. —
 > रामायण [1.6.2](/reader/text/ramayana?part=1.6&section=1.6.2)
 
-One restriction. A preposition that governs a case, a कर्मप्रवचनीय
+There is one restriction. A preposition that governs a case, a कर्मप्रवचनीय
 (@sutra[1.4.83]), is not compounded with its noun: वृक्षं प्रति "towards the
 tree" stays two words.
 
@@ -100,9 +100,9 @@ not नमःकृत्य. That of तिरस् may do so or not (@sutra[8
 > यो हि धर्मं पुरस्कृत्य हित्वा भर्तुः प्रियाप्रिये
 > अप्रियाण्य् आह पथ्यानि तेन राजा सहायवान्
 >
-> He who puts the right first, sets aside what his master likes and dislikes,
-> and tells him unwelcome things that are good for him: with him a king has an
-> ally. — हितोपदेश 4.22
+> A king has an ally in the man who puts the right first, sets aside what his
+> master likes and dislikes, and tells him unwelcome things that are good for
+> him. — हितोपदेश 4.22
 
 ### The गतिs, by condition
 
@@ -174,7 +174,7 @@ made, what it was not before, and the verb is कृ, भू or अस् (@sutr
 The suffix itself leaves nothing behind (@sutra[6.1.67]); what shows that it was
 there is the change it makes in the stem.
 
-- A final अ or आ becomes ई (@sutra[7.4.32]): कृष्ण, कृष्णीकरोति "he makes
+- A final अ or आ becomes ई (@sutra[7.4.32]): कृष्ण, कृष्णीकरोति "he makes it
   black"; ब्रह्मन्, with the न् dropped, ब्रह्मीभवति "he becomes ब्रह्मन्".
 - Another final vowel is lengthened (@sutra[7.4.26]): शुचि, शुचीभवति; पटु,
   पटूस्यात्. A final ऋ becomes री (@sutra[7.4.27]): मातृ, मात्रीभवति.
@@ -227,7 +227,7 @@ same reason the compound has no विग्रह in its own words. कुम�
 explained as कुम्भं करोतीति, with the verb in place of कार: it is one of the
 compounds that the chapter on the general rules calls obligatory.
 
-A few of the conditions, and the compounds they give:
+Here are a few of the conditions, and the compounds they give:
 
 - कर्मण्यण्, @sutra[3.2.1]: an object, अण्. कुम्भकार "potter", भारहार
   "carrier of a load".
@@ -297,8 +297,9 @@ In Kāle: @ref[235], with its N. B.
 A gerund is an indeclinable, and an उपपद compounds with an indeclinable only
 when it ends in अम् (@sutra[2.2.20]). The gerund in अम्, the suffix the grammar
 calls णमुल्, is therefore the one gerund that takes an उपपद freely:
-स्वादुंकारं भुङ्क्ते "he eats, having sweetened [his food]" (@sutra[3.4.26]),
-अग्रेभोजम् "having eaten first" (@sutra[3.4.24]). For the उपपदs named from
+स्वादुंकारं भुङ्क्ते "he eats, having sweetened [his food]" (@sutra[3.4.26]).
+But where the same rule teaches क्त्वा beside णमुल् the words stay apart: अग्रे भोजम्
+"having eaten first" (@sutra[3.4.24]). For the उपपदs named from
 @sutra[3.4.47] onwards, the first of which is in the instrumental, the compound
 is optional (@sutra[2.2.21]): मूलकोपदंशं भुङ्क्ते or मूलकेन उपदंशं भुङ्क्ते
 "he eats with a radish for a relish". The chapter on the gerund in अम् gives these

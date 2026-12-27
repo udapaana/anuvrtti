@@ -30,7 +30,7 @@ The @deva[अष्टाध्यायी] begins with two definitions, both o
 
 **Key Terms:** vṛddhi, āt, aic
 
-@deva[वृद्धिः आत् ऐच्] — The sounds @deva[आ], @deva[ऐ], and @deva[औ] are called @term[vṛddhi].
+@deva[वृद्धिः आत् ऐच्] — The sounds @deva[आ], @deva[ऐ] and @deva[औ] are called @term[vṛddhi].
 
 @sutra[1.1.1]
 
@@ -43,7 +43,7 @@ The @deva[अष्टाध्यायी] begins with two definitions, both o
 | @deva[उ/ऊ] | @deva[ओ] | @deva[औ] |
 | @deva[ऋ/ॠ] | @deva[अर्] | @deva[आर्] |
 
-@term[vṛddhi] appears in causatives (@deva[भू] → @deva[भावयति]), certain derivations, and specific rule environments.
+@term[vṛddhi] appears in causatives (@deva[भू] → @deva[भावयति]), certain derivations and specific rule environments.
 
 ---
 
@@ -51,7 +51,7 @@ The @deva[अष्टाध्यायी] begins with two definitions, both o
 
 **Key Terms:** guṇa, at, eṅ
 
-@deva[अत् एङ् गुणः] — The sounds @deva[अ], @deva[ए], and @deva[ओ] are called @term[guṇa].
+@deva[अत् एङ् गुणः] — The sounds @deva[अ], @deva[ए] and @deva[ओ] are called @term[guṇa].
 
 @sutra[1.1.2]
 
@@ -82,11 +82,11 @@ This is an interpretive rule. When @deva[गुण] or @deva[वृद्धि]
 
 **Key Terms:** kit, ṅit
 
-@deva[क्ङिति च] — [Guṇa and vṛddhi do NOT apply] when the affix is @term[kit] or @term[ṅit].
+@deva[क्ङिति च] — [Guṇa and vṛddhi do not apply] when the affix is @term[kit] or @term[ṅit].
 
 @sutra[1.1.5]
 
-So @deva[कृ] + @deva[क्त] is @deva[कृत], and not \*@deva[कर्त]. The @deva[क्] of @deva[क्त] is an it, and the affix is called kit. Before an affix marked with @deva[क्] or @deva[ङ्] there is no @deva[गुण] or @deva[वृद्धि].
+So @deva[कृ] + @deva[क्त] is @deva[कृत], and not \*@deva[कर्त]. The @deva[क्] of @deva[क्त] is an @term[it], and the affix is called @term[kit]. Before an affix marked with @deva[क्] or @deva[ङ्] there is no @deva[गुण] or @deva[वृद्धि].
 
 This is why most past participles keep the vowel of the root.
 
@@ -148,7 +148,7 @@ Many rules of sandhi use the term.
 
 **Key Terms:** ac, hal
 
-@deva[न अच् हलौ] — A vowel and a consonant are NOT @term[savarṇa] [with each other].
+@deva[न अच् हलौ] — A vowel and a consonant are not @term[savarṇa] [with each other].
 
 @sutra[1.1.10]
 
@@ -166,7 +166,7 @@ Rules 1.1.11 to 1.1.19 define pragṛhya, the vowels that do not take part in sa
 
 **Key Terms:** pragṛhya, dvivacana
 
-@deva[ईत् ऊत् एत् द्विवचनम् प्रगृह्यम्] — Dual endings in @deva[ई], @deva[ऊ], or @deva[ए] are @term[pragṛhya].
+@deva[ईत् ऊत् एत् द्विवचनम् प्रगृह्यम्] — Dual endings in @deva[ई], @deva[ऊ] or @deva[ए] are @term[pragṛhya].
 
 @sutra[1.1.11]
 
@@ -280,7 +280,7 @@ avyaya ("indeclinable") words do not change for case. Their case endings are dro
 
 **Key Terms:** taddhita, avyaya
 
-@deva[तद्धितः च असर्वविभक्तिः] — A @term[taddhita] derivative that doesn't take all cases is @term[avyaya].
+@deva[तद्धितः च असर्वविभक्तिः] — A @term[taddhita] derivative that does not take all cases is @term[avyaya].
 
 @sutra[1.1.38]
 
@@ -292,7 +292,7 @@ Some taddhita affixes make indeclinables. @deva[तत्र] "there", from @dev
 
 **Key Terms:** ktvā, tosun, kasun, avyaya
 
-@deva[क्त्वा तोसुन् कसुन्] — [Words ending in] @deva[क्त्वा], @deva[तोसुन्], and @deva[कसुन्] are @term[avyaya].
+@deva[क्त्वा तोसुन् कसुन्] — [Words ending in] @deva[क्त्वा], @deva[तोसुन्] and @deva[कसुन्] are @term[avyaya].
 
 @sutra[1.1.40]
 
@@ -326,13 +326,13 @@ Where a rule has the word @deva[विभाषा], the operation is optional, 
 
 @sutra[1.1.45]
 
-@term[samprasāraṇa] is when semivowels become their corresponding vowels:
+@term[samprasāraṇa] is the change of a semivowel to its corresponding vowel:
 - @deva[य्] → @deva[इ]
 - @deva[व्] → @deva[उ]
 - @deva[र्] → @deva[ऋ]
 - @deva[ल्] → @deva[ऌ]
 
-This occurs in certain root modifications, like @deva[वच्] → @deva[उक्त] (the @deva[व्] becomes @deva[उ]).
+This occurs in certain forms of roots, as in @deva[उक्त] from @deva[वच्], where the @deva[व्] becomes @deva[उ].
 
 ---
 
@@ -351,8 +351,8 @@ Rules 1.1.46 to 1.1.55 are paribhāṣā, rules that say how other rules are to 
 @sutra[1.1.46]
 
 When the grammar adds an @term[āgama] (augment):
-- If the augment is @term[ṭit] (has @deva[ट्] as @term[it]), it goes at the START
-- If @term[kit] (has @deva[क्] as @term[it]), it goes at the END
+- If the augment is @term[ṭit] (has @deva[ट्] as @term[it]), it goes at the start
+- If it is @term[kit] (has @deva[क्] as @term[it]), it goes at the end
 
 Example: @deva[अट्] (the past tense augment) is @term[ṭit], so it attaches at the beginning: @deva[अट्] + @deva[भवत्] → @deva[अभवत्].
 
@@ -386,7 +386,7 @@ When a word in a rule is in the genitive and no other relation is stated, the su
 
 **Key Terms:** sthāna, antaratama
 
-@deva[स्थाने अन्तरतमः] — In substitution, the closest [sound] applies.
+@deva[स्थाने अन्तरतमः] — In substitution, the closest [sound] is substituted.
 
 @sutra[1.1.50]
 
@@ -440,11 +440,11 @@ lopa is the absence of something that would otherwise be there. The rules may st
 
 **Key Terms:** luk, ślu, lup, pratyaya
 
-@deva[प्रत्ययस्य लुक् श्लु लुपः] — For affixes, [the types of deletion are] @term[luk], @term[ślu], and @term[lup].
+@deva[प्रत्ययस्य लुक् श्लु लुपः] — For affixes, [the types of deletion are] @term[luk], @term[ślu] and @term[lup].
 
 @sutra[1.1.61]
 
-Three specific deletion types for affixes:
+There are three types of deletion for affixes:
 - luk
 - ślu: before it the root is reduplicated (@ref[6.1.10]), as in @deva[जुहोति]
 - lup: the word keeps the gender and number of its base (@ref[1.2.51])
@@ -497,7 +497,7 @@ The next rules say how other rules are to be read.
 
 @sutra[1.1.66]
 
-A word in the locative names what follows. The operation is on what stands immediately BEFORE it.
+A word in the locative names what follows. The operation is on what stands immediately before it.
 
 ---
 
@@ -509,7 +509,7 @@ A word in the locative names what follows. The operation is on what stands immed
 
 @sutra[1.1.67]
 
-A word in the ablative names what precedes. The operation is on what comes AFTER it.
+A word in the ablative names what precedes. The operation is on what comes after it.
 
 ---
 
@@ -570,11 +570,11 @@ The later books use these terms without defining them again.
 
 Here @deva[गुण] is prescribed, and replaces an ik vowel:
 
-**@deva[भवति]** — Uses @term[guṇa] (1.1.2), @term[lopa] of @term[it] letters:
+**@deva[भवति]** — has @term[guṇa] (1.1.2) and the @term[lopa] of the @term[it] letters:
 
 @prakriya[bhU + laT + tip]{highlight=1.1.2}
 
-**@deva[कृतम्]** — The @term[niṣṭhā] suffix @deva[क्त] (1.1.26), blocked @term[guṇa] by @term[kit] (1.1.5):
+**@deva[कृतम्]** — has the @term[niṣṭhā] suffix @deva[क्त] (1.1.26), and no @term[guṇa], because @deva[क्त] is @term[kit] (1.1.5):
 
 @prakriya[kR + kta]{highlight=1.1.5}
 

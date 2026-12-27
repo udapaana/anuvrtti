@@ -6,7 +6,7 @@ titleSanskrit = "अकारान्तपुंनपुंसकम्"
 label = "अकारान्तपुंनपुंसकम्"
 track = "grammar"
 category = "subanta"
-description = "Learn the @deva[अकारान्त] @term[prātipadika] — @term[puṃliṅga] and @term[napuṃsakaliṅga] stems like @deva[देव], @deva[फल]."
+description = "Learn the @deva[अकारान्त] @term[prātipadika]: @term[puṃliṅga] and @term[napuṃsakaliṅga] stems like @deva[देव] and @deva[फल]."
 difficulty = "beginner"
 estimatedTime = "3 hours"
 prerequisites = ["subanta-pratipadika"]
@@ -53,9 +53,9 @@ Here is the complete declension of @deva[देव] "god" (masculine a-stem):
 
 **Things to notice:**
 
-- The dual forms for Dat./Abl./Ins. are all @deva[देवाभ्याम्] — one form for three cases
-- Genitive and Locative dual share @deva[देवयोः]
-- Dative and Ablative plural share @deva[देवेभ्यः]
+- The dual forms for Dat./Abl./Ins. are all @deva[देवाभ्याम्], one form for three cases
+- The genitive and locative dual share @deva[देवयोः]
+- The dative and ablative plural share @deva[देवेभ्यः]
 - The stem @deva[अ] becomes @deva[आ] or @deva[ए] before certain endings, or joins with the ending as @deva[ऐ] or @deva[औ]
 
 The rules follow, beginning with the nominative.
@@ -99,7 +99,7 @@ In the accusative, @deva[अ] + @deva[अम्] is @deva[अम्] by @ref[6.1
 
 @deva[अतोऽम्] — After a neuter stem ending in @deva[अ], the ending @deva[अम्] substitutes for @deva[सु] (N.sg) and @deva[अम्] (A.sg).
 
-This is why neuter a-stems look different from masculine in the Nominative:
+This is why neuter a-stems look different from masculine ones in the nominative:
 
 **Masculine:** @deva[देव] + @deva[सु] = @deva[देवः] (visarga ending)
 
@@ -136,7 +136,7 @@ Here is the complete declension of @deva[वन] "forest" (neuter a-stem):
 | Genitive (@deva[षष्ठी])      | @deva[वनस्य] | @deva[वनयोः]     | @deva[वनानाम्] |
 | Locative (@deva[सप्तमी])     | @deva[वने]   | @deva[वनयोः]     | @deva[वनेषु]   |
 
-**Key difference from masculine:** Only Nominative and Accusative forms differ. Cases 3 through 7 are **identical** to the masculine pattern.
+**The difference from the masculine:** Only the nominative and accusative forms differ. Cases 3 through 7 are **identical** to the masculine pattern.
 
 |        | Masculine @deva[देव] | Neuter @deva[वन] |
 | ------ | -------------------- | ---------------- |
@@ -164,13 +164,13 @@ Without the rule we should have \*@deva[देवेभिः], which is in fact
 1. **Start:** @deva[देव] + @deva[भिस्]
 2. **Apply @ref[7.1.9]:** @deva[ऐस्] replaces @deva[भिस्]
 3. @deva[अ] + @deva[ऐ] → @deva[ऐ] by @ref[6.1.88]: @deva[देवैस्]
-4. **@deva[स्] → @deva[ः] at pause:** @deva[देवैः]
+4. **@deva[स्] → @deva[ः] before a pause:** @deva[देवैः]
 
 **More examples:**
 
 - @deva[वृक्षैः] "by the trees"
 - @deva[नरैः] "by the men"
-- @deva[फलैः] "by the fruits" (neuter — same form!)
+- @deva[फलैः] "by the fruits" (neuter, with the same form)
 - @deva[अश्वैः] "by the horses"
 
 ---
@@ -183,7 +183,7 @@ Without the rule we should have \*@deva[देवेभिः], which is in fact
 1. **Start:** @deva[देव] + @deva[ओस्]
 2. **Apply @ref[7.3.104]:** @deva[देवे] + @deva[ओस्]
 3. **@deva[ए] before a vowel becomes @deva[अय्], by @ref[6.1.78]:** @deva[देवयोस्]
-4. **@deva[स्] → @deva[ः] at pause:** @deva[देवयोः]
+4. **@deva[स्] → @deva[ः] before a pause:** @deva[देवयोः]
 
 **More examples:**
 
@@ -204,7 +204,7 @@ A @deva[भ्] or a @deva[स्] is a @deva[झल्] consonant. So the rule 
 **Dative/Ablative plural:**
 
 1. @deva[देव] + @deva[भ्यस्]
-2. @deva[भ्] is @deva[झल्]-initial, and the ending is plural
+2. The ending is plural, and begins with @deva[भ्], a @deva[झल्]
 3. @deva[अ] → @deva[ए]: @deva[देवेभ्यस्]
 4. Final @deva[स्] → @deva[ः]: @deva[देवेभ्यः]
 
@@ -250,7 +250,7 @@ The locative singular @deva[वने] and the nominative dual @deva[वने] 
 
 @deva[नपुंसकाच्च] — After a neuter stem, @deva[ई] substitutes for the dual endings @deva[औ] and @deva[औट्] (Nominative dual and Accusative dual).
 
-In the masculine, N./A. dual is @deva[देवौ] (with @deva[औ]). But for neuters:
+In the masculine the N./A. dual is @deva[देवौ] (with @deva[औ]). But in the neuter:
 
 1. **Start:** @deva[वन] + @deva[औ]
 2. **Apply @ref[7.1.19]:** @deva[ई] replaces @deva[औ]
@@ -370,7 +370,7 @@ The masculine again, with the chief rule for each form:
 | G. | @deva[देवस्य] | @ref[7.1.12] | @deva[देवयोः] | @ref[7.3.104] | @deva[देवानाम्] | @ref[7.1.54], @ref[6.4.3] |
 | L. | @deva[देवे] | @ref[6.1.87] | @deva[देवयोः] | @ref[7.3.104] | @deva[देवेषु] | @ref[7.3.103] |
 
-And the neuter, showing only the cells that differ from masculine:
+The neuter, with only the cells that differ from the masculine:
 
 | Case  | Singular            | Rule         | Dual       | Rule         | Plural       | Rule                        |
 | ----- | ------------------- | ------------ | ---------- | ------------ | ------------ | --------------------------- |
@@ -381,18 +381,18 @@ And the neuter, showing only the cells that differ from masculine:
 **The rules to remember:**
 
 - @ref[6.1.102] — the nominative and accusative plural
-- @ref[7.1.24] — Neuter @deva[अम्] for N./A. singular
+- @ref[7.1.24] — @deva[अम्] for the neuter N./A. singular
 - @ref[7.1.9] — @deva[ऐस्] for @deva[भिस्] (I.pl)
 - @ref[7.1.12] — @deva[इन], @deva[आत्] and @deva[स्य] for the instrumental, ablative and genitive singular
 - @ref[7.3.104] — @deva[ए] before @deva[ओस्] in the dual
-- @ref[7.3.103] — @deva[ए] before @deva[झल्] in plural (D./Ab./L.pl)
-- @ref[7.1.19] — @deva[ई] for neuter dual
-- @ref[7.1.20] — @deva[शि] for neuter plural
-- @ref[7.1.72] — @deva[नुम्] augment for neuter plural
+- @ref[7.3.103] — @deva[ए] before @deva[झल्] in the plural (D./Ab./L.pl)
+- @ref[7.1.19] — @deva[ई] for the neuter dual
+- @ref[7.1.20] — @deva[शि] for the neuter plural
+- @ref[7.1.72] — the augment @deva[नुम्] for the neuter plural
 
 ---
 
-## concept - What's Next
+## concept - What Comes Next
 
 The other declensions differ from this one in some endings and agree with it in many.
 

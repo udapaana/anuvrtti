@@ -396,7 +396,9 @@ roots in a table; each irregularity has its rule.
 
 - ऊर्णु doubles नु, not र्णु, since न्, द् and र् are not doubled at the head
   of a conjunct (@sutra[6.1.3]): ऊर्णोनूयते.
-- कु "sound": कोकूयते, by the lengthening of the previous section and गुण.
+- कु "sound": कोकूयते, by the lengthening of the section on the base in य, and गुण.
+  The क् of the अभ्यास does not become च् (@sutra[7.4.63]); this is the कु of the
+  first class, कवते.
 - खन्, जन् and सन् may change their न् to आ before य (@sutra[6.4.43]):
   चाखायते beside चङ्खन्यते, सासायते beside संसन्यते. Their परस्मैपद is
   regular: चङ्खनीति or चङ्खन्ति, जञ्जनीति, संसनीति.

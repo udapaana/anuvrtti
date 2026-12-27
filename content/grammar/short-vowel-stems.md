@@ -115,7 +115,7 @@ gloss: the goddess of fortune
 derive: { nyap: ramA }
 ```
 
-The vocative is in ए, and the dual is in ए, so रमे answers to three cells; in
+The vocative is in ए, and the dual is in ए, so रमे answers to four cells; in
 a text the context decides. Three words for "mother", अम्बा, अक्का and अल्ला,
 shorten the आ in the vocative instead (@sutra[7.3.107]): अम्ब, अक्क, अल्ल.
 

@@ -6,7 +6,7 @@ titleSanskrit = "विसर्गसन्धिः"
 label = "विसर्गसन्धिः"
 track = "grammar"
 category = "sandhi"
-description = "Learn @term[visarga] @term[sandhi] rules. How final @deva[-स्] and @deva[-र्] transform at @term[pada] junctions."
+description = "The rules of @term[visarga] @term[sandhi]: how final @deva[-स्] and @deva[-र्] change where one @term[pada] meets another."
 difficulty = "intermediate"
 estimatedTime = "2-3 hours"
 prerequisites = ["sandhi-vowel"]
@@ -26,7 +26,7 @@ The rules for these changes are few, and nearly every sentence uses one of them.
 - When @deva[रु] surfaces as visarga @deva[ः]
 - When it becomes @deva[ओ], when it remains @deva[र्], and when it is lost
 - When it becomes @deva[श्], @deva[ष्] or @deva[स्]
-- How final @deva[म्] becomes @[anusvāra] and then a homorganic nasal
+- How final @deva[म्] becomes @term[anusvāra] and then a homorganic nasal
 
 ---
 
@@ -86,7 +86,7 @@ Before @deva[च], @deva[ट], @deva[त] and their aspirates, and before the si
 | @deva[वायुस्] + @deva[प्रवहति] | @deva[प] (voiceless) | @deva[वायुः प्रवहति] |
 | @deva[रामस्] + (pause)         | sentence-end         | @deva[रामः]          |
 
-From the Rāmāyaṇa: @deva[रामः कमलपत्राक्षः] — "Rāma, whose eyes are like lotus petals". The @deva[ः] remains before @deva[क].
+From the Rāmāyaṇa: @deva[रामः कमलपत्राक्षः], "Rāma, whose eyes are like lotus petals". The @deva[ः] remains before @deva[क].
 
 ---
 
@@ -194,7 +194,7 @@ Before @deva[क], @deva[ख], @deva[प], @deva[फ] the @deva[विसर्�
 
 **Key Terms:** @deva[वा], @deva[शर्], @deva[विसर्ग]
 
-@deva[वा शरि] — Before the sibilants @deva[श], @deva[ष], @deva[स] themselves (the @deva[शर्] pratyahara), visarga may **optionally** remain unchanged, or it may assimilate to the following sibilant.
+@deva[वा शरि] — Before the sibilants @deva[श], @deva[ष], @deva[स] themselves (the @deva[शर्] pratyahara), visarga may remain unchanged, or it may be assimilated to the following sibilant.
 
 Here the sibilant itself follows. When @deva[च], @deva[ट] or @deva[त] follows, @ref[8.3.34] applies and there is no choice.
 
@@ -214,7 +214,7 @@ Printed texts usually keep the @deva[विसर्ग].
 
 @deva[मोऽनुस्वारः] — At word-end, @deva[म्] becomes anusvara @deva[ं] before any consonant.
 
-This is not a rule of @deva[विसर्ग], but it stands near them in the grammar and is needed as often. A final @deva[म्] becomes @deva[अनुस्वार] before any consonant.
+This is not a rule of @deva[विसर्ग], but it stands near those rules in the grammar and is needed as often. A final @deva[म्] becomes @deva[अनुस्वार] before any consonant.
 
 The rule is for the end of a word. Inside a word @ref[8.3.24] makes the same change, but only before a stop or a sibilant.
 
@@ -226,7 +226,7 @@ The rule is for the end of a word. Inside a word @ref[8.3.24] makes the same cha
 | @deva[सत्यम्] + @deva[वद]    | @deva[सत्यं वद]    |
 | @deva[धर्मम्] + @deva[चर]    | @deva[धर्मं चर]    |
 
-From the Taittirīya Upaniṣad: @deva[सत्यं वद। धर्मं चर।] — "Speak the truth. Practise dharma." Both words show the rule.
+From the Taittirīya Upaniṣad: @deva[सत्यं वद। धर्मं चर।], "Speak the truth. Practise dharma." Both @deva[सत्यम्] and @deva[धर्मम्] show the rule.
 
 Before a vowel @deva[म्] remains: @deva[फलम् अस्ति], written @deva[फलमस्ति].
 
@@ -303,14 +303,14 @@ The changes in one table:
 
 ---
 
-## concept - What's Next?
+## concept - What Comes Next
 
 This path has treated:
 
 - final @deva[स्], which becomes @deva[रु], and then @deva[ः], @deva[ओ], @deva[र्], a sibilant or nothing
 - final @deva[म्], which becomes @deva[ं] before a consonant
 
-Next paths to explore:
+The next paths are:
 
 - **Consonant Sandhi** (@deva[हल्सन्धिः]) — how stops change beside other consonants
 - **Vowel Sandhi** (@deva[अच्सन्धिः]) — how two vowels combine

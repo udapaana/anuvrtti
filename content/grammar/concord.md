@@ -61,12 +61,12 @@ of in the dual: हस्तौ "the hands", नेत्रे "the eyes", प�
 
 **The plural of respect.** A person of rank may be spoken of in the plural:
 इति श्रीशंकराचार्याः "so says the revered शंकराचार्य". A speaker or a
-writer may say "we" of himself: इति तु वयम् "but this is our opinion", where
+writer may say "we" for "I": इति तु वयम् "but this is our opinion", where
 one writer is meant. The second is a rule of the grammar: अस्मद् may be
 plural when it means one or two (@sutra[1.2.59]). For the first, the
 अष्टाध्यायी gives no rule; it is usage.
 
-**Words used only in the plural.** दाराः "wife", अक्षताः "unhusked grain",
+**Words used only in the plural.** दाराः "wife", अक्षताः "unbroken rice",
 सिकताः "sand", आपः "water", प्राणाः "breath, life", लाजाः "parched grain"
 are plural whatever they mean; some of them name a single thing. They must be
 learned as words.
@@ -115,7 +115,7 @@ some of its gender, number, case and person.
 The verb agrees with its subject in person and number, and the grammar says
 why. The ending of a verb stands for the agent in the active and for the
 object in the passive (@sutra[3.4.69]), as the chapter on the verb set out.
-Its number is then fixed as any number is, by how many the agents are
+Its number is then fixed as any number is, by how many agents there are
 (@sutra[1.4.22], @sutra[1.4.21]); and its person by the word that names them:
 the मध्यम person when that word is युष्मद् "thou" (@sutra[1.4.105]), the
 उत्तम when it is अस्मद् "I" (@sutra[1.4.107]), and the प्रथम otherwise
@@ -248,7 +248,7 @@ In the second sentence कुक्कुरः "the dog" is the subject of the 
 
 When such a passive participle has a predicate noun of another gender or
 number, the participle still agrees with the subject: कृताः शरव्यं हरिणा तव
-असुराः "the demons were made by हरि the target of your arrows", where कृताः
+असुराः "the demons were made the target of your arrows by हरि", where कृताः
 is masculine plural with असुराः, and शरव्यम् "target" neuter singular.
 
 In Kāle: @ref[785] on the participle, the adjective and the noun as predicate;
@@ -321,7 +321,7 @@ of the wicked", with यत् neuter like परगुणासहिष्ण�
 
 The neuter singular यत् may introduce a clause, as English "that" does, and
 the correlative then takes the gender of the noun it goes with: सत्यः अयं
-जनप्रवादः यत् सम्पत् सम्पदम् अनुबध्नाति इति "true is the saying that one
+जनप्रवादः यत् सम्पत् सम्पदम् अनुबध्नाति इति "the saying is true that one
 fortune follows another", with अयम् masculine like जनप्रवादः.
 
 The antecedent may be left out, and must then be supplied from the gender and

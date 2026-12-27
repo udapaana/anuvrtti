@@ -134,16 +134,16 @@ The reader may pass over this subsection on a first reading.
 A derivative from a compound normally takes वृद्धि in its first vowel, as any
 other stem does. Some compounds behave otherwise.
 
-- After a compound ending in हृद् or भग, both members take वृद्धि
+- In a compound ending in हृद् or भग, both members take वृद्धि
   (@sutra[7.3.19]): सुहृद् → सौहार्द "friendship", सुभग → सौभाग्य "good
-  fortune". So does a द्वन्द्व of the names of gods (@sutra[7.3.21]):
+  fortune". So do the members of a द्वन्द्व of the names of gods (@sutra[7.3.21]):
   आग्निमारुत "offered to अग्नि and the मरुत्s".
-- After a compound whose first member means a part and whose second names a
+- In a compound whose first member means a part and whose second names a
   season, only the second member takes it (@sutra[7.3.11]): पूर्ववार्षिक
   "belonging to the earlier part of the rains". Kāle's सुपाञ्चालक "of good
   पञ्चाल" has its वृद्धि in the second member too, by a rule of its own
   (@sutra[7.3.12]).
-- When the first vowel is preceded by the य् or व् of a word ending in इ or उ,
+- When the first vowel is preceded by a य् or व् made from the final इ or उ of a word,
   that vowel does not take वृद्धि; instead ऐ or औ is put before the य् or व्
   (@sutra[7.3.3]): वि-आकरण → वैयाकरण "grammarian", सु-अश्व → सौवश्व "a son of
   स्वश्व", नि-आय → नैयायिक "a logician".
@@ -182,9 +182,9 @@ Three other suffixes take the place of अण् for particular stems.
   In the plural the suffix is dropped (@sutra[2.4.64]), गर्गाः, as the
   chapter on stems in अ, आ, इ and उ explains.
 - एय (ढक्) after a feminine (@sutra[4.1.120]): विनता → वैनतेय "the son of
-  विनता", that is गरुड; भगिनी → भागिनेय "a sister's son". Also after a word of
+  विनता", that is गरुड; भगिनी → भागिनेय "a sister's son"; also after a word of
   two syllables in इ, unless its इ is the suffix इञ् (@sutra[4.1.122]): अत्रि →
-  आत्रेय. And after शुभ्र and a list of others (@sutra[4.1.123]): शौभ्रेय.
+  आत्रेय; and after शुभ्र and a list of others (@sutra[4.1.123]): शौभ्रेय.
 
 ```forms
 cells: [N.s]
@@ -229,24 +229,25 @@ another in some way, and the way is given by the rule. अ (अण्) is again 
 suffix used when no other is taught, and it serves for nearly every relation:
 
 - *dyed with* (@sutra[4.2.1]): हारिद्र "dyed with turmeric", from हरिद्रा;
-- *made of* (@sutra[4.3.134]): दैवदारव "made of pine", from देवदारु;
+- *made of* (@sutra[4.3.134]): दैवदारव "made of pine", from देवदारु,
+  where the suffix is अञ् (@sutra[4.3.139]);
 - *belonging to* (@sutra[4.3.120]): दैव "divine", शैव "of शिव", ग्रैष्म "of
   the hot season", नैश "nocturnal", सांवत्सर "yearly";
 - *lord of* (@sutra[5.1.42]): पार्थिव "king", from पृथिवी "earth", where
   the suffix is अञ् (@sutra[5.1.41]), which here acts as अण् does;
 - *a collection of* (@sutra[4.2.37]): काक "a flock of crows", मायूर "a
-  gathering of peacocks", and भैक्ष "a collection of alms" (@sutra[4.2.38]);
+  gathering of peacocks", with अञ् (@sutra[4.2.44]), and भैक्ष "a collection of alms" (@sutra[4.2.38]);
 - *studying* (@sutra[4.2.59]): वैयाकरण "a student of grammar".
 
 Of the other suffixes, each has a small group of senses or a small group of
 stems.
 
 - इक (ठक्) is the general suffix for "by means of": a man who lives by, works
-  with, crosses by or fights with the thing named (@sutra[4.4.1]). धार्मिक
+  with, crosses by or fights with the thing named (@sutra[4.4.1]): धार्मिक
   "who practises the law" (@sutra[4.4.41]), वैतनिक "who lives on wages"
   (@sutra[4.4.12]); नाविक "boatman" has इक as ठन् (@sutra[4.4.7]), and its आ
   is the औ of नौ before a vowel, not a वृद्धि. Kāle lists twenty-three
-  senses. Before इक a stem in -इस् or -उस् takes क for इक (@sutra[7.3.51]): धनुस् → धानुष्क "archer". इक
+  senses. After a stem in -इस् or -उस् the suffix is क, not इक (@sutra[7.3.51]): धनुस् → धानुष्क "archer". इक
   also means "who studies" after वेद, न्याय and the names of treatises:
   वैदिक, नैयायिक, and सांग्रहसूत्रिक after a word ending in सूत्र
   (@sutra[4.2.60]). आस्तिक and नास्तिक, "who holds that there
@@ -278,7 +279,7 @@ from: 340
 caption: "Words of belonging, nominative singular."
 stems:
   - { stem: हरिद्रा, gender: n, gloss: "अण्", derive: { taddhitanta: { stem: haridrA, taddhita: aR } } }
-  - { stem: देवदारु, gender: m, gloss: "अण्", derive: { taddhitanta: { stem: devadAru, taddhita: aR } } }
+  - { stem: देवदारु, gender: m, gloss: "अञ्", derive: { taddhitanta: { stem: devadAru, taddhita: aY } } }
   - { stem: पृथिवी, gender: m, gloss: "अञ्", derive: { taddhitanta: { stem: pfTivI, taddhita: aY } } }
   - { stem: काक, gender: n, gloss: "अण्", derive: { taddhitanta: { stem: kAka, taddhita: aR } } }
   - { stem: भिक्षा, gender: n, gloss: "अण्", derive: { taddhitanta: { stem: BikzA, taddhita: aR } } }
@@ -306,7 +307,7 @@ In Kāle: @ref[340], under अ, अक, इक, इय, ईन, ईय, एय, 
 ## Abstract nouns
 
 An abstract noun names the quality or state that a word implies: पटु
-"clever", पटुत्व or पटिमा "cleverness". Four suffixes make them.
+"clever", पटुत्व or पटिमा "cleverness". Five suffixes make them.
 
 - त्व (neuter) and ता (तल्, feminine) after any noun (@sutra[5.1.119]): गोत्व
   "cowhood", प्रभुत्व "lordship", सत्यता "truthfulness". Kāle notes that ता
@@ -320,9 +321,9 @@ An abstract noun names the quality or state that a word implies: पटु
   गरिमन्, दीर्घ → द्राघिमन्. The derivative is masculine: प्रथिमा "breadth",
   महिमा "greatness".
 - य (ष्यञ्), with वृद्धि, after words of colour, दृढ and others
-  (@sutra[5.1.123]), and after an adjective of quality and ब्राह्मण and its
+  (@sutra[5.1.123]), and after an adjective of quality, and after ब्राह्मण and its
   list (@sutra[5.1.124]): पाण्डित्य "learning", ब्राह्मण्य "the state of a
-  ब्राह्मण". With यक् after a word ending in पति and a few others
+  ब्राह्मण"; and, with यक्, after a word ending in पति and a few others
   (@sutra[5.1.128]): सैनापत्य "generalship", पौरोहित्य.
 - अ (अण्), with वृद्धि, after युवन् and its list (@sutra[5.1.130]), and after
   a stem in इ or उ with a light vowel before it (@sutra[5.1.131]): यौवन
@@ -496,13 +497,13 @@ in -इनी, and after the name of a water-plant it makes the name of the plac
 where it grows: पद्मिनी "a lotus pond", पुष्करिणी, कुमुदिनी. The declension
 of इन् is in the chapter on consonant stems.
 
-**विन्.** After a stem in -अस्, and after माया, मेधा and स्रज्, विन् (विनि)
+**विन्.** After a stem in -अस्, and after माया, मेधा and स्रज्, विन् (विनि) is added
 (@sutra[5.2.121]): तेजस्विन् "brilliant", यशस्विन्, मायाविन् "magician",
 मेधाविन् "intelligent", स्रग्विन् "garlanded". Its declension is that of
 इन्.
 
 **ग्मिन्, आट, आल.** वाच् "speech" takes ग्मिन् (@sutra[5.2.124]): वाग्मिन्
-"eloquent". When the speaker talks too much, आट or आल (@sutra[5.2.125]):
+"eloquent". When the speaker talks too much, it takes आट or आल (@sutra[5.2.125]):
 वाचाट, वाचाल "garrulous".
 
 ```forms
@@ -532,7 +533,7 @@ rules.
   "mighty" (@sutra[5.2.114]).
 - व (@sutra[5.2.109]): केशव "long-haired"; and अर्णव "the sea", from अर्णस्.
 - श (@sutra[5.2.100]): लोमश "hairy".
-- र (@sutra[5.2.107]): मधुर "sweet", पाण्डुर "pale". उर in दन्तुर "with
+- र (@sutra[5.2.107]): मधुर "sweet", पाण्डुर "pale"; उर in दन्तुर "with
   projecting teeth".
 - इत (इतच्), "in which it has appeared" (@sutra[5.2.36]): तारकित "starry",
   पुष्पित "in flower", फलित "in fruit", and so सुखित, दुःखित.
@@ -544,7 +545,7 @@ rules.
   it": शीतालु "who cannot bear the cold".
 - ऊल, "who cannot bear it": बलूल, वातूल "who cannot bear the wind"; वातूल is
   also "a whirlwind".
-- वत् (ड्मतुप्), after कुमुद्, नड्, वेतस् (@sutra[4.2.87]): कुमुद्वत्
+- वत् (ड्मतुप्), after कुमुद, नड, वेतस (@sutra[4.2.87]): कुमुद्वत्
   "abounding in lotuses", नड्वत् "full of reeds", वेतस्वत्.
 - य (यप्) (@sutra[5.2.120]): रूप्य "stamped, beautiful". Kāle adds हिम्य
   "snowy" and गुण्य "virtuous".
@@ -606,11 +607,11 @@ reduces to ashes". It also means "made over to": राजसात्करो�
 the king". A word with सात् is not a गति, and so its gerund is in त्वा:
 अग्निसात्कृत्वा.
 
-**आ (डाच्).** After an imitative word of more than one syllable, doubled,
-with कृ, भू or अस् (@sutra[5.4.57]): पटपटाकरोति "he goes पटत् पटत्". And
+**आ (डाच्).** This is added after an imitative word of more than one syllable, doubled,
+with कृ, भू or अस् (@sutra[5.4.57]): पटपटाकरोति "he goes पटत् पटत्". It is added also
 after सुख, प्रिय, दुःख, शूल and सत्य in particular senses
 (@sutra[5.4.63]–@sutra[5.4.66]): सुखाकरोति "he pleases", दुःखाकरोति "he
-pains", शूलाकरोति मांसम् "he roasts the meat on a spit", सत्याकरोति भाण्डं
+gives pain", शूलाकरोति मांसम् "he roasts the meat on a spit", सत्याकरोति भाण्डं
 वणिक् "the merchant settles the price of the goods".
 
 **Adverbs of time.** One rule lists a set of adverbs as ready-made
@@ -628,8 +629,8 @@ the following under @ref[340].
 
 - इ with अक् before it, after व्यास, निषाद, चण्डाल and a few others
   (@sutra[4.1.97]): वैयासकि "the son of व्यास".
-- इन in the sense "who has done before": कृतपूर्वी कटम् "who has once made a
-  mat"; and श्राद्धी "who has eaten at a श्राद्ध". With the feminine ई, a
+- इन् (इनि) in the sense "who has done before": कृतपूर्वी कटम् "who has once made a
+  mat"; and श्राद्धी "who has eaten at a श्राद्ध". With the feminine ई it names a
   collection: खलिनी "a number of threshing floors", कुडुम्बिनी.
 - ईक (ईकक्), "who strikes with": शाक्तीक "spearman", याष्टीक.
 - एण्य: प्रावृषेण्य "of the rains".

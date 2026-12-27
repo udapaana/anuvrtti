@@ -17,7 +17,7 @@ peculiarities" (@ref[965]), and on the whole he is right; most of them are used 
 plain sense, and a dictionary is enough. A few are exceptions, and they
 are among the commonest words in the language. We take first the case forms
 that serve as adverbs, since they are the one part of the subject with a
-construction of its own. Then च, which has more uses than any other
+construction of its own. Then comes च, which has more uses than any other
 conjunction, and with it तथा; then the three other words that may not begin
 a sentence, तु, हि and वा; then the conditional यदि and चेत्, which govern the
 mood of their clause. अथ and इति, which open and close what is said, come next, and the
@@ -146,8 +146,8 @@ In Kāle: @ref[966].
 > अनागतविधाता च प्रत्युत्पन्नमतिस् तथा ।
 > द्वाव् एव सुखम् एधेते यद्भविष्यो विनश्यति ॥
 >
-> He who provides for what is coming, and likewise he who is quick in the
-> moment: these two alone prosper. "What will be, will be" perishes. —
+> Only two prosper: he who provides for what is coming, and likewise he who is
+> quick in the moment. "What will be, will be" perishes. —
 > हितोपदेश 4.6. The three are fish in a pond, named for their characters.
 
 सुखम् in the second line is the adverbial neuter of the first section.

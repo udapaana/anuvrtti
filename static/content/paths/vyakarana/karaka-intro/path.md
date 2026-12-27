@@ -27,7 +27,7 @@ Every noun in that sentence plays a role:
 | @deva[दात्रेण]  | The chief means (instrument) | 3rd (@deva[तृतीया])   | @deva[करण]    |
 | @deva[ग्रामे]   | Where it happens (location)  | 7th (@deva[सप्तमी])   | @deva[अधिकरण] |
 
-Pāṇini defines **six kārakas** — six ways a noun can relate to the verb's action. The kāraka determines which case ending the noun gets.
+Pāṇini defines **six kārakas**, six ways in which a noun can relate to the verb's action. The kāraka determines which case ending the noun gets.
 
 ---
 
@@ -56,7 +56,7 @@ There are seven cases and only six kārakas. The sixth case (@deva[षष्ठ�
 
 @sutra[1.4.23]
 
-The word @deva[कारक] literally means "that which brings about" (from @deva[कृ] "to do" + @deva[ण्वुल्]). Anything that participates in accomplishing an action is a @deva[कारक]. This heading rule says: the next set of rules defines specific types of participants.
+The word @deva[कारक] literally means "that which brings about" (from @deva[कृ] "to do" and the affix @deva[ण्वुल्]). Anything that participates in accomplishing an action is a @deva[कारक]. This heading rule says: the next set of rules defines specific types of participants.
 
 ---
 
@@ -72,7 +72,7 @@ The agent is whoever the speaker treats as the **independent, self-motivated sou
 
 - @deva[देवदत्तः पचति] "Devadatta cooks" — Devadatta is the agent
 - @deva[स्थाली पचति] "The pot cooks" — the pot is treated as the agent
-- @deva[देवदत्तेन ओदनः पच्यते] "Rice is cooked by Devadatta" — in passive, Devadatta is still the @deva[कर्ता], but now takes 3rd case (instrumental) instead of 1st
+- @deva[देवदत्तेन ओदनः पच्यते] "Rice is cooked by Devadatta" — in the passive, Devadatta is still the @deva[कर्ता], but now takes the 3rd case (instrumental) instead of the 1st
 
 @deva[कर्ता] is the name of a part in the action, not of a case. The case depends on whether the verb is active or passive.
 
@@ -86,7 +86,7 @@ The agent is whoever the speaker treats as the **independent, self-motivated sou
 
 @sutra[1.4.49]
 
-The object is what the action aims at — the thing most affected or most desired:
+The object is what the action aims at, the thing most affected or most desired:
 
 - @deva[ओदनं पचति] "he cooks rice" — rice is what he wants cooked
 - @deva[ग्रामं गच्छति] "he goes to the village" — the village is the goal
@@ -110,7 +110,7 @@ The instrument is the chief means, the thing that the speaker regards as helping
 
 - @deva[दात्रेण लुनाति] "he cuts with a sickle" — the sickle is the chief means
 - @deva[परशुना छिनत्ति] "he chops with an axe" — the axe is the means
-- @deva[चक्षुषा पश्यति] "he sees with his eyes" — eyes are the instrument of seeing
+- @deva[चक्षुषा पश्यति] "he sees with his eyes" — the eyes are the instrument of seeing
 
 @deva[साधकतम] means "most instrumental", and only the chief means is @deva[करण]. If one cuts grass with a sickle, holding it with the hand, and the sickle is regarded as the chief means, it is the sickle that is @deva[करण].
 
@@ -143,7 +143,7 @@ What counts is the intention of the giver. The gift need not arrive for the pers
 
 The source is the fixed reference point that something moves away from:
 
-- @deva[ग्रामादागच्छति] "he comes from the village" — the village is fixed, he departs
+- @deva[ग्रामादागच्छति] "he comes from the village" — the village is fixed, and he departs from it
 - @deva[वृक्षात् पत्रं पतति] "a leaf falls from the tree" — the tree is fixed
 - @deva[पर्वतादवरोहति] "he descends from the mountain" — the mountain stays
 
@@ -162,7 +162,7 @@ The source is the fixed reference point that something moves away from:
 
 @sutra[1.4.45]
 
-The locus is where or when the action happens — the spatial, temporal, or abstract container:
+The locus is where or when the action happens. The container may be spatial, temporal or abstract:
 
 - @deva[कटे आस्ते] "he sits on the mat" — spatial locus
 - @deva[स्थाल्यां पचति] "he cooks in the pot" — spatial container
@@ -187,7 +187,7 @@ The six definitions do not say which **case** expresses each kāraka. The rules 
 
 **Key Terms:** @deva[अनभिहित], @deva[कारक]
 
-@deva[अनभिहिते] — Case endings apply when the kāraka meaning is "not otherwise expressed."
+@deva[अनभिहिते] — Case endings apply when the kāraka meaning is "not otherwise expressed".
 
 @sutra[2.3.1]
 
@@ -195,8 +195,8 @@ A case ending expresses a kāraka only when nothing else has expressed it (@deva
 
 So the agent is in the first case in the active and in the third in the passive:
 
-- Active: @deva[रामः पचति] — @deva[ति] expresses the agent, so @deva[राम] gets default 1st case
-- Passive: @deva[रामेण पच्यते] — @deva[ते] expresses the object, so the agent needs 3rd case to be expressed
+- Active: @deva[रामः पचति] — @deva[ति] expresses the agent, so @deva[राम] takes the 1st case by default
+- Passive: @deva[रामेण पच्यते] — @deva[ते] expresses the object, so the agent is expressed by the 3rd case
 
 ---
 
@@ -208,9 +208,9 @@ So the agent is in the first case in the active and in the third in the passive:
 
 @sutra[2.3.2]
 
-- @deva[कटं करोति] "he makes a mat" — @deva[कटम्] is 2nd case (accusative)
-- @deva[ग्रामं गच्छति] "he goes to the village" — @deva[ग्रामम्] is 2nd case
-- @deva[रामं पश्यति] "he sees Rāma" — @deva[रामम्] is 2nd case
+- @deva[कटं करोति] "he makes a mat" — @deva[कटम्] is in the 2nd case (accusative)
+- @deva[ग्रामं गच्छति] "he goes to the village" — @deva[ग्रामम्] is in the 2nd case
+- @deva[रामं पश्यति] "he sees Rāma" — @deva[रामम्] is in the 2nd case
 
 ---
 
@@ -218,14 +218,14 @@ So the agent is in the first case in the active and in the third in the passive:
 
 **Key Terms:** @deva[कर्तृ], @deva[करण], @deva[तृतीया]
 
-@deva[कर्तृकरणयोस्तृतीया] — The 3rd case (@deva[तृतीया]) expresses agent and instrument.
+@deva[कर्तृकरणयोस्तृतीया] — The 3rd case (@deva[तृतीया]) expresses the agent and the instrument.
 
 @sutra[2.3.18]
 
 The third case expresses both @deva[करण] (the instrument) and @deva[कर्ता] (the agent in the passive):
 
 - @deva[दात्रेण लुनाति] "he cuts with a sickle" — instrument
-- @deva[रामेण कृतम्] "done by Rāma" — agent in passive
+- @deva[रामेण कृतम्] "done by Rāma" — agent in the passive
 
 The sense shows which is meant. In a passive sentence the third case may be either: @deva[रामेण बाणेन हतः] "killed by Rāma with an arrow".
 
@@ -239,9 +239,9 @@ The sense shows which is meant. In a passive sentence the third case may be eith
 
 @sutra[2.3.28]
 
-- @deva[ग्रामादागच्छति] "he comes from the village" — @deva[ग्रामात्] is 5th case
-- @deva[वृक्षात् पतति] "he falls from the tree" — @deva[वृक्षात्] is 5th case
-- @deva[गुरोः अधीते] "he studies from the teacher" — @deva[गुरोः] is 5th case
+- @deva[ग्रामादागच्छति] "he comes from the village" — @deva[ग्रामात्] is in the 5th case
+- @deva[वृक्षात् पतति] "he falls from the tree" — @deva[वृक्षात्] is in the 5th case
+- @deva[गुरोः अधीते] "he studies with the teacher" — @deva[गुरोः] is in the 5th case
 
 ---
 
@@ -253,9 +253,9 @@ The sense shows which is meant. In a passive sentence the third case may be eith
 
 @sutra[2.3.36]
 
-- @deva[कटे आस्ते] "he sits on the mat" — @deva[कटे] is 7th case
-- @deva[स्थाल्यां पचति] "he cooks in the pot" — @deva[स्थाल्याम्] is 7th case
-- @deva[ग्रामे वसति] "he lives in the village" — @deva[ग्रामे] is 7th case
+- @deva[कटे आस्ते] "he sits on the mat" — @deva[कटे] is in the 7th case
+- @deva[स्थाल्यां पचति] "he cooks in the pot" — @deva[स्थाल्याम्] is in the 7th case
+- @deva[ग्रामे वसति] "he lives in the village" — @deva[ग्रामे] is in the 7th case
 
 ---
 
@@ -274,7 +274,7 @@ Take a whole sentence:
 | @deva[वृक्षात्] | 5th  | @deva[अपादान] — fixed point of separation | @ref[1.4.24] → @ref[2.3.28] |
 | @deva[वने]      | 7th  | @deva[अधिकरण] — the locus of action       | @ref[1.4.45] → @ref[2.3.36] |
 
-Try analyzing these yourself:
+Try analysing these yourself:
 
 1. @deva[बालकः गृहे पुस्तकं पठति] — "The boy reads a book at home."
 2. @deva[माता पुत्राय भोजनं ददाति] — "The mother gives food to her son."
@@ -290,23 +290,23 @@ The six and their cases:
 | ---------------- | --------------- | ------------ | ---- | -------------------------- |
 | @deva[कर्ता]     | @ref[1.4.54]    | —            | 1st  | Active voice               |
 | @deva[कर्ता]     | @ref[1.4.54]    | @ref[2.3.18] | 3rd  | Passive voice              |
-| @deva[कर्म]      | @ref[1.4.49]    | @ref[2.3.2]  | 2nd  | When not expressed by verb |
+| @deva[कर्म]      | @ref[1.4.49]    | @ref[2.3.2]  | 2nd  | When not expressed by the verb |
 | @deva[करण]       | @ref[1.4.42]    | @ref[2.3.18] | 3rd  | When not already expressed                      |
 | @deva[सम्प्रदान] | @ref[1.4.32]    | @ref[2.3.13] | 4th  | When not already expressed                      |
 | @deva[अपादान]    | @ref[1.4.24]    | @ref[2.3.28] | 5th  | When not already expressed                      |
 | @deva[अधिकरण]    | @ref[1.4.45]    | @ref[2.3.36] | 7th  | When not already expressed                      |
 | — (relation)     | —               | @ref[2.3.50] | 6th  | Not a kāraka               |
 
-The 1st case (@deva[प्रथमा]) has no specific kāraka assignment — it's the default when no other case applies (@ref[2.3.46]).
+The 1st case (@deva[प्रथमा]) has no kāraka of its own. It is the default when no other case applies (@ref[2.3.46]).
 
 ---
 
-## concept - What's Next
+## concept - What Comes Next
 
 In this path we have seen:
 
-- The six semantic roles and how they're defined
-- The @deva[अनभिहित] principle: case endings fill what the verb doesn't express
+- The six semantic roles and how they are defined
+- The @deva[अनभिहित] principle: a case ending expresses what the verb does not
 - How each kāraka maps to a specific @deva[विभक्ति]
 
 Next paths to explore:

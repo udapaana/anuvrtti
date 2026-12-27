@@ -99,7 +99,7 @@ Each vowel and its semivowel are made in the same place in the mouth.
 
 **Key Terms:** @deva[आत्], @deva[गुण]
 
-@deva[आद्गुणः] — @term[guṇa] replaces @deva[अ]/@deva[आ] + a following @pratyahara[ik] vowel.
+@deva[आद्गुणः] — @term[guṇa] replaces @deva[अ] or @deva[आ] together with a following @pratyahara[ik] vowel.
 
 @sutra[6.1.87]
 
@@ -118,7 +118,7 @@ Each vowel and its semivowel are made in the same place in the mouth.
 
 **Key Terms:** @deva[वृद्धि], @deva[एच्]
 
-@deva[वृद्धिरेचि] — @term[vṛddhi] replaces @deva[अ]/@deva[आ] + a following @pratyahara[ec] diphthong.
+@deva[वृद्धिरेचि] — @term[vṛddhi] replaces @deva[अ] or @deva[आ] together with a following @pratyahara[ec] diphthong.
 
 @sutra[6.1.88]
 
@@ -137,7 +137,7 @@ Each vowel and its semivowel are made in the same place in the mouth.
 
 **Key Terms:** @deva[अक्], @deva[सवर्ण], @deva[दीर्घ]
 
-@deva[अकः सवर्णे दीर्घः] — When an @pratyahara[ak] vowel is followed by a @term[savarṇa] (homogeneous) vowel, @term[dīrgha] (lengthening) replaces both.
+@deva[अकः सवर्णे दीर्घः] — When an @pratyahara[ak] vowel is followed by a @term[savarṇa] (homogeneous) vowel, a @term[dīrgha] (long vowel) replaces both.
 
 @sutra[6.1.101]
 
@@ -150,7 +150,7 @@ Two vowels of the same kind together become one long vowel:
 | @deva[इ + इ] | @deva[ई] | @deva[गिरि इव] → @deva[गिरीव] |
 | @deva[उ + उ] | @deva[ऊ] | @deva[साधु उक्तम्] → @deva[साधूक्तम्] |
 
-@term[savarṇa] means "same class" — @deva[अ] and @deva[आ] are @term[savarṇa] to each other, as are @deva[इ] and @deva[ई], etc.
+@term[savarṇa] means "of the same class". @deva[अ] and @deva[आ] are @term[savarṇa] to each other, and so are @deva[इ] and @deva[ई].
 
 ---
 
@@ -158,7 +158,7 @@ Two vowels of the same kind together become one long vowel:
 
 **Key Terms:** @deva[एङ्], @deva[पदान्त], @deva[अति]
 
-@deva[एङः पदान्तादति] — @deva[ए] or @deva[ओ] at @term[pada] end, when followed by @deva[अ], remains unchanged (the @deva[अ] is deleted).
+@deva[एङः पदान्तादति] — @deva[ए] or @deva[ओ] at the end of a @term[pada], when followed by @deva[अ], remains unchanged (the @deva[अ] is deleted).
 
 @sutra[6.1.109]
 
@@ -177,7 +177,7 @@ The @deva[अ] is written @deva[ऽ] (@deva[अवग्रह]). The rule is fo
 
 Where two of the rules could apply, the narrower one prevails:
 
-1. **@term[savarṇa] lengthening** (@ref[6.1.101]) — Same-class vowels merge to long
+1. **@term[savarṇa] lengthening** (@ref[6.1.101]) — Same-class vowels merge into a long vowel
 2. **@term[guṇa]/@term[vṛddhi]** (@ref[6.1.87]–@ref[6.1.88]) — @deva[अ/आ] + other vowel
 3. **@pratyahara[yaṇ] substitution** (@ref[6.1.77]) — @pratyahara[ik] + vowel → semivowel
 4. **The absorption of @deva[अ]** (@ref[6.1.109]) — an exception to @ref[6.1.78]

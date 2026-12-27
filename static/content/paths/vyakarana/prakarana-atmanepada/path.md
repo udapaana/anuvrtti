@@ -42,7 +42,7 @@ The default is @term[parasmaipada] (rule 1.3.78). The rules in this section spec
 
 ## concept - The Meaning of the Two Names
 
-The traditional explanation: @term[parasmaipada] ("word for another") is used when the action benefits someone else; @term[ātmanepada] ("word for oneself") when it benefits the agent.
+The traditional explanation is this: @term[parasmaipada] ("word for another") is used when the action benefits someone else; @term[ātmanepada] ("word for oneself") when it benefits the agent.
 
 @deva[पचति] "he cooks [for others]" vs. @deva[पचते] "he cooks [for himself]"
 
@@ -84,7 +84,7 @@ In the passive and the impersonal every root takes ātmanepada:
 - @deva[ग्रामो गम्यते] "the village is gone to" (passive of @deva[गम्])
 - @deva[अत्र स्थीयते] "there is standing here" (impersonal)
 
-So a root that is otherwise parasmaipadin takes it as well.
+So a root that is otherwise parasmaipadin takes ātmanepada here.
 
 ---
 
@@ -129,7 +129,7 @@ Many of the rules are for a root with a particular prefix.
 
 **Key Terms:** ni, viś
 
-@deva[नेः विशः] — @deva[नि] + @deva[विश्] takes [ātmanepada].
+@deva[नेः विशः] — @deva[विश्] after @deva[नि] takes [ātmanepada].
 
 @sutra[1.3.17]
 
@@ -143,7 +143,7 @@ The same root @deva[विश्] without @deva[नि] follows its default (@te
 
 **Key Terms:** pari, vi, ava, krī
 
-@deva[परिव्यवेभ्यः क्रियः] — @deva[परि/वि/अव] + @deva[क्री] takes [ātmanepada].
+@deva[परिव्यवेभ्यः क्रियः] — @deva[क्री] after @deva[परि], @deva[वि] or @deva[अव] takes [ātmanepada].
 
 @sutra[1.3.18]
 
@@ -157,7 +157,7 @@ The same root @deva[विश्] without @deva[नि] follows its default (@te
 
 **Key Terms:** sam, ava, pra, vi, sthā
 
-@deva[समवप्रविभ्यः स्थः] — @deva[सम्/अव/प्र/वि] + @deva[स्था] takes [ātmanepada].
+@deva[समवप्रविभ्यः स्थः] — @deva[स्था] after @deva[सम्], @deva[अव], @deva[प्र] or @deva[वि] takes [ātmanepada].
 
 @sutra[1.3.22]
 
@@ -178,7 +178,7 @@ But @deva[तिष्ठति] (without these preverbs) is @term[parasmaipada]
 
 @sutra[1.3.29]
 
-Several roots together, after @deva[सम्]:
+Four of these roots, after @deva[सम्]:
 - @deva[संगच्छते] "meets, agrees" (@deva[सम्] + @deva[गम्])
 - @deva[समृच्छते] "comes together" (@deva[सम्] + @deva[ऋच्छ्])
 - @deva[संपृच्छते] "asks" (@deva[सम्] + @deva[प्रच्छ्])
@@ -241,7 +241,7 @@ In its ordinary sense, when the result is for another, it is @deva[करोत�
 
 **Key Terms:** san, jñā, śru, smṛ, dṛś
 
-@deva[ज्ञाश्रुस्मृदृशां सनः] — The desiderative (@deva[सन्]) of @deva[ज्ञा], @deva[श्रु], @deva[स्मृ], and @deva[दृश्] takes [ātmanepada].
+@deva[ज्ञाश्रुस्मृदृशां सनः] — The desiderative (@deva[सन्]) of @deva[ज्ञा], @deva[श्रु], @deva[स्मृ] and @deva[दृश्] takes [ātmanepada].
 
 @sutra[1.3.57]
 
@@ -267,7 +267,7 @@ This is the rule for the ubhayapadin roots. Many roots are marked with @deva[ञ
 - @deva[पचति] "cooks [for others]" — fruit goes to someone else
 - @deva[पचते] "cooks [for oneself]" — fruit stays with the agent
 
-It depends on whom the result of the action is for:
+The choice depends on whom the result of the action is for.
 
 ---
 
@@ -275,7 +275,7 @@ It depends on whom the result of the action is for:
 
 **Key Terms:** śeṣa, kartṛ, parasmaipada
 
-@deva[शेषात् कर्तरि परस्मैपदम्] — In the remaining [cases], in active voice, @term[parasmaipada] [applies].
+@deva[शेषात् कर्तरि परस्मैपदम्] — In the remaining [cases], in the active voice, @term[parasmaipada] [applies].
 
 @sutra[1.3.78]
 
@@ -287,7 +287,7 @@ This rule covers all that remains. Where none of the rules from 1.3.12 to 1.3.77
 
 **Key Terms:** ṇi, budh, yudh, naś
 
-@deva[बुधयुधनशजनेङ्प्रुद्रुस्रुभ्यो णेः] — The causatives (@deva[णिच्]) of @deva[बुध्], @deva[युध्], @deva[नश्], @deva[जन्], @deva[इङ्], @deva[प्रु], @deva[द्रु], and @deva[स्रु] take parasmaipada.
+@deva[बुधयुधनशजनेङ्प्रुद्रुस्रुभ्यो णेः] — The causatives (@deva[णिच्]) of @deva[बुध्], @deva[युध्], @deva[नश्], @deva[जन्], @deva[इङ्], @deva[प्रु], @deva[द्रु] and @deva[स्रु] take parasmaipada.
 
 @sutra[1.3.86]
 
@@ -340,11 +340,11 @@ The rules give three classes of roots:
 - Example: @deva[गम्] → @deva[गच्छति]
 
 **@term[ātmanepadin]** — Marked @term[anudātta] or @term[ṅit] (1.3.12)
-- Take ONLY @term[ātmanepada] in active voice
+- Take only @term[ātmanepada] in the active voice
 - Example: @deva[शीङ्] → @deva[शेते] (never *@deva[शेति])
 
 **@term[ubhayapadin]** — Marked @term[ñit] or @term[svarita] (1.3.72)
-- Take EITHER voice depending on meaning
+- Take either set depending on meaning
 - Example: @deva[पच्] → @deva[पचति]//@deva[पचते]
 
 ---
@@ -357,11 +357,11 @@ The choice of endings in each:
 
 @prakriya[pac + laT + ta]{highlight=1.3.72}
 
-**@deva[शेते]** — Inherently @term[ātmanepadin] root:
+**@deva[शेते]** — an inherently @term[ātmanepadin] root:
 
 @prakriya[shING + laT + ta]{highlight=1.3.12}
 
-**@deva[गम्यते]** — Passive always takes @term[ātmanepada]:
+**@deva[गम्यते]** — the passive always takes @term[ātmanepada]:
 
 @prakriya[gam + laT + ta]{highlight=1.3.13}
 

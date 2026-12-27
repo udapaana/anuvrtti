@@ -119,7 +119,7 @@ Before @deva[सिच्] in @deva[परस्मैपद], @deva[वृद�
 
 **Key Terms:** @deva[सिच्], @deva[लुक्], @deva[गा]
 
-@deva[सिच्] is **deleted** (@deva[लुक्]) in @deva[परस्मैपद] after @deva[गा], @deva[स्था], @deva[घु]-verbs (@deva[दा], @deva[धा]), @deva[पा], and @deva[भू]. This produces the **root aorist** (Type 1):
+@deva[सिच्] is **deleted** (@deva[लुक्]) in @deva[परस्मैपद] after @deva[गा], @deva[स्था], @deva[घु]-verbs (@deva[दा], @deva[धा]), @deva[पा] and @deva[भू]. This produces the **root aorist** (Type 1):
 
 | Root        | Aorist 3rd sg. | Meaning   |
 | ----------- | -------------- | --------- |
@@ -136,7 +136,7 @@ Before @deva[सिच्] in @deva[परस्मैपद], @deva[वृद�
 
 **Key Terms:** @deva[क्स], @deva[शल्], @deva[इक्]
 
-After a verb ending in @deva[शल्] (= @deva[श], @deva[ष], @deva[स], @deva[ह]) with @deva[इक्] penultimate and @deva[अनिट्], @deva[क्स] substitutes for @deva[च्लि]. This is the @deva[क्स]-aorist:
+After a root that ends in @deva[शल्] (= @deva[श], @deva[ष], @deva[स], @deva[ह]), has @deva[इक्] before its last sound and is @deva[अनिट्], @deva[क्स] substitutes for @deva[च्लि]. This is the @deva[क्स]-aorist:
 
 - @deva[दिश्] → @deva[अदिक्षत्]
 - @deva[लिह्] → @deva[अलिक्षत्]
@@ -147,11 +147,11 @@ After a verb ending in @deva[शल्] (= @deva[श], @deva[ष], @deva[स], @
 
 **Key Terms:** @deva[चङ्], @deva[णि], @deva[श्रि]
 
-After causative (@deva[णि]) roots and after @deva[श्रि], @deva[द्रु], @deva[स्रु], @deva[चङ्] substitutes for @deva[च्लि]. This creates the **reduplicated aorist** (Type 3):
+After causative (@deva[णि]) roots and after @deva[श्रि], @deva[द्रु] and @deva[स्रु], @deva[चङ्] substitutes for @deva[च्लि]. This creates the **reduplicated aorist** (Type 3):
 
-- @deva[गम्] (causal) → @deva[अजीगमत्] "he made go"
-- @deva[पठ्] (causal) → @deva[अपीपठत्] "he made read"
-- @deva[कृ] (causal) → @deva[अचीकरत्] "he made do"
+- @deva[गम्] (causal) → @deva[अजीगमत्] "he made (someone) go"
+- @deva[पठ्] (causal) → @deva[अपीपठत्] "he made (someone) read"
+- @deva[कृ] (causal) → @deva[अचीकरत्] "he made (someone) do"
 
 The @deva[ङ्] of @deva[चङ्] prevents @deva[गुण] and @deva[वृद्धि].
 
@@ -161,7 +161,7 @@ The @deva[ङ्] of @deva[चङ्] prevents @deva[गुण] and @deva[वृ
 
 **Key Terms:** @deva[अङ्], @deva[अस्], @deva[वच्]
 
-After @deva[अस्] "to throw," @deva[वच्] "to speak," and @deva[ख्या] "to tell," @deva[अङ्] substitutes for @deva[च्लि]:
+After @deva[अस्] "to throw", @deva[वच्] "to speak" and @deva[ख्या] "to tell", @deva[अङ्] substitutes for @deva[च्लि]:
 
 - @deva[वच्] → @deva[अवोचत्] "he spoke"
 
@@ -171,7 +171,7 @@ After @deva[अस्] "to throw," @deva[वच्] "to speak," and @deva[ख्
 
 **Key Terms:** @deva[अङ्], @deva[पुष्], @deva[द्युत्]
 
-@deva[अङ्] also substitutes after @deva[पुष्]-class, @deva[द्युत्]-class, and @deva[ऌदित्] roots in @deva[परस्मैपद]. This creates the **@deva[अ]-aorist** (Type 2):
+@deva[अङ्] also substitutes after @deva[पुष्]-class, @deva[द्युत्]-class and @deva[ऌदित्] roots in @deva[परस्मैपद]. This creates the **@deva[अ]-aorist** (Type 2):
 
 - @deva[गम्] → @deva[अगमत्] "he went"
 - @deva[पुष्] → @deva[अपुषत्] "he nourished"
@@ -183,7 +183,7 @@ After @deva[अस्] "to throw," @deva[वच्] "to speak," and @deva[ख्
 
 **Key Terms:** @deva[अस्ति], @deva[सिच्], @deva[ईट्]
 
-A single-consonant @deva[सार्वधातुक] affix gets the augment @deva[ईट्] after @deva[अस्] and after @deva[सिच्]. This produces the characteristic @deva[-ईत्] ending of the sigmatic aorist:
+A single-consonant @deva[सार्वधातुक] affix takes the augment @deva[ईट्] after @deva[अस्] and after @deva[सिच्]. This produces the characteristic @deva[-ईत्] ending of the sigmatic aorist:
 
 - @deva[अकार्ष्] + @deva[ईत्] → @deva[अकार्षीत्]
 - @deva[अनैष्] + @deva[ईत्] → @deva[अनैषीत्]
@@ -194,7 +194,7 @@ A single-consonant @deva[सार्वधातुक] affix gets the augment 
 
 **Key Terms:** @deva[चिण्], @deva[लुक्]
 
-Personal endings are deleted after @deva[चिण्] — the passive aorist 3rd singular. This creates the distinctive passive aorist form:
+Personal endings are deleted after @deva[चिण्], the affix of the 3rd singular of the passive aorist. This creates the distinctive passive aorist form:
 
 - @deva[अकारि] "it was done" (from @deva[कृ])
 - @deva[अहारि] "it was taken" (from @deva[हृ])

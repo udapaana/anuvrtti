@@ -6,7 +6,7 @@ titleSanskrit = "लुट्लकारः"
 label = "लुट्"
 track = "grammar"
 category = "tinganta"
-description = "Derive @deva[लुट्] (@term[anadyatana] @term[bhaviṣyat]) forms using @deva[तासि]. Agent-noun based future formation."
+description = "Derive @deva[लुट्] (@term[anadyatana] @term[bhaviṣyat]) forms with @deva[तासि], a future that resembles the agent noun."
 difficulty = "intermediate"
 estimatedTime = "2 hours"
 prerequisites = ["tinganta-lrt"]
@@ -58,7 +58,7 @@ This is what separates it from @deva[लृट्], which is the general future:
 
 - @deva[श्वः कर्ता] "He will do (it) tomorrow"
 - @deva[श्वो भोक्ता] "He will eat tomorrow"
-- @deva[परश्वः गन्ता] "He will go day after tomorrow"
+- @deva[परश्वः गन्ता] "He will go the day after tomorrow"
 
 @deva[लृट्] is much the commoner. @deva[लुट्] is used mostly with a word for a later day, such as @deva[श्वः] "tomorrow".
 
@@ -68,7 +68,7 @@ This is what separates it from @deva[लृट्], which is the general future:
 
 **Key Terms:** @deva[तासि], @deva[लुट्]
 
-When @deva[लुट्] follows, the suffix @deva[तासि] is added after the root (while @deva[लृट्] gets @deva[स्य]).
+When @deva[लुट्] follows, the suffix @deva[तासि] is added after the root (while @deva[लृट्] has @deva[स्य]).
 
 The @deva[इ] of @deva[तासि] is a marker. In the third person the end of @deva[तास्] is lost before the endings of @ref[2.4.85], and @deva[ता] remains:
 
@@ -85,7 +85,7 @@ The @deva[इ] of @deva[तासि] is a marker. In the third person the end o
 
 **Key Terms:** @deva[लुट्], @deva[प्रथम], @deva[डा]
 
-@deva[डा], @deva[रौ], and @deva[रस्] replace the three 3rd-person endings of @deva[लुट्]:
+@deva[डा], @deva[रौ] and @deva[रस्] replace the three 3rd-person endings of @deva[लुट्]:
 
 | Original ending       | Replacement | Result         |
 | --------------------- | ----------- | -------------- |
@@ -128,7 +128,7 @@ The usual @deva[तिङ्] endings are substituted for @deva[ल]. In the sec
 
 ## concept - @deva[लुट्] in Literature
 
-@deva[लुट्] is rare in Classical Sanskrit:
+@deva[लुट्] is rare in Classical Sanskrit.
 
 **1. Definite future with time adverbs:**
 

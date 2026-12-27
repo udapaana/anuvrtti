@@ -66,7 +66,7 @@ This is a heading (@deva[अधिकार]). The rules under it say what repla
 
 @deva[तिप्तस्झि...] — The @deva[ल] is replaced by one of 18 @deva[तिङ्] endings.
 
-For third person singular @deva[परस्मैपद], the ending is @deva[तिप्]:
+For the third person singular @deva[परस्मैपद], the ending is @deva[तिप्]:
 
 > @deva[भू] + @deva[तिप्]
 
@@ -90,7 +90,7 @@ The @deva[प्] of @deva[तिप्] is a marker by @ref[1.3.3]. What is pro
 
 @deva[कर्तरि शप्] — The affix @deva[शप्] comes between a root and a @deva[सार्वधातुक] ending when the agent is expressed.
 
-@deva[शप्] is the class affix (@deva[विकरण]) for Class 1 (@deva[भ्वादि]) roots. After removing the marker letters @deva[श्] and @deva[प्], the affix is just @deva[अ]:
+@deva[शप्] is the class affix (@deva[विकरण]) for Class 1 (@deva[भ्वादि]) roots. When the marker letters @deva[श्] and @deva[प्] are removed, the affix is @deva[अ]:
 
 > @deva[भू] + @deva[अ] + @deva[ति]
 
@@ -160,9 +160,9 @@ The rules in order:
 | 4 | @ref[3.1.68] | Inserts @deva[शप्] (= @deva[अ]) as class affix |
 | 5 | @ref[7.3.84] | Guṇa: @deva[ऊ] → @deva[ओ] |
 | 6 | @ref[6.1.78] | Sandhi: @deva[ओ] + @deva[अ] → @deva[अव] |
-| 7 | @ref[1.3.3] + @ref[1.3.9] | Delete all marker letters |
+| 7 | @ref[1.3.3] + @ref[1.3.9] | Deletes all marker letters |
 
-The result: **@deva[भवति]** — "he is, he becomes."
+The result: **@deva[भवति]** — "he is, he becomes".
 
 The rules come from four different books, 1, 3, 6 and 7. A derivation does not follow the order of the text.
 
@@ -182,11 +182,11 @@ The derivation is the same but for the ending.
 
 ---
 
-## concept - What's Next
+## concept - What Comes Next
 
 Other derivations:
 
-- **Different endings**: The same root + tense with different person/number
-- **Different roots**: @deva[नी] "to lead" → @deva[नयति] has the same rule, @ref[6.1.78], for @deva[ए] → @deva[अय्]
+- **Different endings**: the same root and tense, with a different person or number
+- **Different roots**: @deva[नी] "to lead" → @deva[नयति] has the same rule, @ref[6.1.78], by which @deva[ए] becomes @deva[अय्]
 - **Different tenses**: @deva[भू] + @deva[लिट्] → @deva[बभूव] requires reduplication (@ref[6.1.8])
-- **Nouns**: @deva[राम] + @deva[ङस्] → @deva[रामस्य] uses entirely different rule sets
+- **Nouns**: @deva[राम] + @deva[ङस्] → @deva[रामस्य] is made by entirely different rules

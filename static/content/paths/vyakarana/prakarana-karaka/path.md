@@ -31,7 +31,7 @@ Rules 1.4.23 to 1.4.55 define six kinds of participant in an action, called @dev
 | @term[apādāna]    | Source         | @term[pañcamī] (abl.)  |
 | @term[adhikaraṇa] | Locus          | @term[saptamī] (loc.)  |
 
-Note: @term[sambandha] (genitive relation) is NOT a @term[kāraka] — it expresses possession and other relations outside the action structure.
+Note: @term[sambandha] (genitive relation) is not a @term[kāraka]. It expresses possession and other relations outside the action structure.
 
 ---
 
@@ -43,13 +43,13 @@ Note: @term[sambandha] (genitive relation) is NOT a @term[kāraka] — it expres
 
 @sutra[1.4.23]
 
-This @term[adhikāra] (governing rule) sets up the section. Everything from here through 1.4.55 defines @term[kāraka] roles.
+This @term[adhikāra] (governing rule) sets up the section. Everything from here to 1.4.55 defines @term[kāraka] roles.
 
 ---
 
 ## concept - Apādāna: The Source
 
-The first @term[kāraka] defined is @term[apādāna] — the fixed point from which separation occurs.
+The first @term[kāraka] defined is @term[apādāna], the fixed point from which separation occurs.
 
 ---
 
@@ -61,10 +61,10 @@ The first @term[kāraka] defined is @term[apādāna] — the fixed point from wh
 
 @sutra[1.4.24]
 
-This is the core definition. @term[apādāna] is the SOURCE from which something moves away:
+This is the core definition. @term[apādāna] is the source from which something moves away:
 
-@deva[ग्रामाद् आगच्छति] "comes FROM the village"
-@deva[वृक्षात् पत्रं पतति] "a leaf falls FROM the tree"
+@deva[ग्रामाद् आगच्छति] "comes from the village"
+@deva[वृक्षात् पत्रं पतति] "a leaf falls from the tree"
 
 The village and the tree are "fixed" because the separation is reckoned from them. The thing itself may be moving: @deva[रथात् पतितः] "fallen from a chariot".
 
@@ -74,14 +74,14 @@ The village and the tree are "fixed" because the separation is reckoned from the
 
 **Key Terms:** bhī, trā, bhayahetu, apādāna
 
-@deva[भीत्रार्थानां भयहेतुः] — For verbs meaning "fear" or "protect," the cause of fear is @term[apādāna].
+@deva[भीत्रार्थानां भयहेतुः] — For verbs meaning "fear" or "protect", the cause of fear is @term[apādāna].
 
 @sutra[1.4.25]
 
 Extended use of @term[apādāna]:
 
-@deva[व्याघ्राद् बिभेति] "fears FROM the tiger"
-@deva[चोराद् रक्षति] "protects FROM the thief"
+@deva[व्याघ्राद् बिभेति] "is afraid of the tiger"
+@deva[चोराद् रक्षति] "protects from the thief"
 
 Nothing moves here. But the tiger, or the thief, is what one is afraid of or kept from, and the rule makes it apādāna.
 
@@ -91,7 +91,7 @@ Nothing moves here. But the tiger, or the thief, is what one is afraid of or kep
 
 **Key Terms:** parāji, asah, apādāna
 
-@deva[पराजेः असोढः] — With @deva[परा] + @deva[जि] in the sense "find too much to bear", what cannot be borne is apādāna.
+@deva[पराजेः असोढः] — With @deva[जि] after @deva[परा], in the sense of "find too much to bear", what cannot be borne is apādāna.
 
 @sutra[1.4.26]
 
@@ -105,11 +105,11 @@ Study is what cannot be borne, and so is apādāna.
 
 **Key Terms:** vāraṇa, īpsita, apādāna
 
-@deva[वारणार्थानाम् ईप्सितः] — For verbs meaning "prevent," the desired thing is @term[apādāna].
+@deva[वारणार्थानाम् ईप्सितः] — For verbs meaning "keep away", the desired thing is @term[apādāna].
 
 @sutra[1.4.27]
 
-@deva[ग्रामाद् गां वारयति] "prevents the cow FROM the village"
+@deva[ग्रामाद् गां वारयति] "keeps the cow away from the village"
 
 The cow wishes to reach the village, and is kept from it.
 
@@ -123,7 +123,7 @@ The cow wishes to reach the village, and is kept from it.
 
 @sutra[1.4.30]
 
-@deva[मृदः घटो जायते] "a pot is born FROM clay"
+@deva[मृदः घटो जायते] "a pot is born from clay"
 
 The clay is that from which the pot comes.
 
@@ -143,9 +143,9 @@ The next rules define @deva[सम्प्रदान], the one for whom somet
 
 @sutra[1.4.32]
 
-This is the core definition. @term[sampradāna] is the RECIPIENT — where the object is headed:
+This is the core definition. @term[sampradāna] is the recipient, the one to whom the object goes:
 
-@deva[विप्राय गां ददाति] "gives a cow TO the brahmin"
+@deva[विप्राय गां ददाति] "gives a cow to the brahmin"
 
 The brahmin is the one whom the giver wishes to reach with the cow, and so is sampradāna.
 
@@ -155,12 +155,12 @@ The brahmin is the one whom the giver wishes to reach with the cow, and so is sa
 
 **Key Terms:** ruc, prī, sampradāna
 
-@deva[रुच्यर्थानां प्रीयमाणः] — For verbs meaning "please," the pleased one is @term[sampradāna].
+@deva[रुच्यर्थानां प्रीयमाणः] — For verbs meaning "please", the pleased one is @term[sampradāna].
 
 @sutra[1.4.33]
 
-@deva[रामाय रोचते] "is pleasing TO Rāma"
-@deva[तस्मै स्वदते मोदकः] "the sweet tastes good TO him"
+@deva[रामाय रोचते] "is pleasing to Rāma"
+@deva[तस्मै स्वदते मोदकः] "the sweet tastes good to him"
 
 The experiencer of pleasure is @term[sampradāna].
 
@@ -185,12 +185,12 @@ The one whom the agent wishes to know of the act is sampradāna.
 
 **Key Terms:** krudh, druh, īrṣ, asūy, sampradāna
 
-@deva[क्रुधद्रुहेर्ष्याऽसूयार्थानां यं प्रति कोपः] — For verbs meaning "be angry/harm/envy/blame," the target of the emotion is @term[sampradāna].
+@deva[क्रुधद्रुहेर्ष्याऽसूयार्थानां यं प्रति कोपः] — For verbs meaning "be angry", "harm", "envy" or "blame", the target of the emotion is @term[sampradāna].
 
 @sutra[1.4.37]
 
-@deva[रामाय क्रुध्यति] "is angry AT Rāma"
-@deva[तस्मै द्रुह्यति] "bears malice TOWARD him"
+@deva[रामाय क्रुध्यति] "is angry with Rāma"
+@deva[तस्मै द्रुह्यति] "bears malice towards him"
 
 The one at whom the anger is directed is sampradāna, and not karman.
 
@@ -210,10 +210,10 @@ One rule defines @deva[करण], the means.
 
 @sutra[1.4.42]
 
-Of all that helps to accomplish the action, karaṇa is what helps MOST:
+Of all that helps to accomplish the action, karaṇa is what helps most:
 
-@deva[कुठारेण वृक्षं छिनत्ति] "cuts the tree WITH an axe"
-@deva[चक्षुषा पश्यति] "sees WITH the eyes"
+@deva[कुठारेण वृक्षं छिनत्ति] "cuts the tree with an axe"
+@deva[चक्षुषा पश्यति] "sees with the eyes"
 
 The axe and the eyes are here the chief means.
 
@@ -243,14 +243,14 @@ One rule defines @deva[अधिकरण], the place, and the rules after it ma
 
 **Key Terms:** ādhāra, adhikaraṇa
 
-@deva[आधारः अधिकरणम्] — The container/locus is @term[adhikaraṇa].
+@deva[आधारः अधिकरणम्] — The container or locus is @term[adhikaraṇa].
 
 @sutra[1.4.45]
 
 @term[adhikaraṇa] is where the action takes place:
 
-@deva[कटे आस्ते] "sits ON the mat"
-@deva[ग्रामे वसति] "lives IN the village"
+@deva[कटे आस्ते] "sits on the mat"
+@deva[ग्रामे वसति] "lives in the village"
 
 The mat and the village are ādhāra, "that which supports".
 
@@ -273,7 +273,7 @@ The next rules define @deva[कर्म], the object.
 This is the chief definition. karman is what the agent most wishes to reach by the action:
 
 @deva[ओदनं पचति] "cooks rice"
-@deva[ग्रामं गच्छति] "goes TO the village"
+@deva[ग्रामं गच्छति] "goes to the village"
 
 ---
 
@@ -287,7 +287,7 @@ This is the chief definition. karman is what the agent most wishes to reach by t
 
 @deva[विषं खादति] "eats poison" (which one does not want)
 
-Even if not desired, if something undergoes the action the same way, it's @term[karman].
+Even if it is not desired, a thing that undergoes the action in the same way is @term[karman].
 
 ---
 
@@ -299,9 +299,9 @@ Even if not desired, if something undergoes the action the same way, it's @term[
 
 @sutra[1.4.51]
 
-This catches secondary objects in double-accusative constructions:
+This covers the second object in double-accusative constructions:
 
-@deva[गां दोग्धि पयः] "milks the cow [of] milk"
+@deva[गां दोग्धि पयः] "milks milk from the cow"
 
 Both are karman. The milk is what the agent most desires, and is karman by @ref[1.4.49]. The cow is akathita, not named as any other kāraka, and is karman by this rule.
 
@@ -315,7 +315,7 @@ Both are karman. The milk is what the agent most desires, and is karman by @ref[
 
 @sutra[1.4.52]
 
-With a causative of certain verbs, the original agent becomes the object:
+With the causative of certain verbs, the original agent becomes the object:
 
 @deva[देवदत्तः गच्छति] → @deva[देवदत्तं गमयति] "makes Devadatta go"
 
@@ -415,7 +415,7 @@ The case of each noun depends on its kāraka, and on whether the verb already ex
 
 ## quiz - Check Your Understanding
 
-**Question:** In @deva[विप्राय गां ददाति] "he gives a cow to the brahmin," which @term[kāraka] is @deva[विप्राय]?
+**Question:** In @deva[विप्राय गां ददाति] "he gives a cow to the brahmin", which @term[kāraka] is @deva[विप्राय]?
 
 **Options:**
 
@@ -424,13 +424,13 @@ The case of each noun depends on its kāraka, and on whether the verb already ex
 - [x] @term[sampradāna] — the recipient
 - [ ] @term[apādāna] — the source
 
-**Explanation:** The brahmin (@deva[विप्र]) is the recipient towards whom the cow moves. By @ref[1.4.32], the one whom the agent approaches through the @term[karman] is @term[sampradāna]. This takes @term[caturthī] (dative), giving @deva[विप्राय].
+**Explanation:** The brahmin (@deva[विप्र]) is the recipient towards whom the cow moves. By @ref[1.4.32], the one whom the agent approaches through the @term[karman] is @term[sampradāna]. A @term[sampradāna] takes @term[caturthī] (dative), and so we have @deva[विप्राय].
 
 ---
 
 ## quiz - Identify the Kārakas
 
-**Question:** In @deva[कुठारेण वृक्षं छिनत्ति] "he cuts the tree with an axe," which @term[kāraka] is @deva[कुठारेण]?
+**Question:** In @deva[कुठारेण वृक्षं छिनत्ति] "he cuts the tree with an axe", which @term[kāraka] is @deva[कुठारेण]?
 
 **Options:**
 
@@ -439,4 +439,4 @@ The case of each noun depends on its kāraka, and on whether the verb already ex
 - [ ] @term[karman] — the object
 - [ ] @term[adhikaraṇa] — the locus
 
-**Explanation:** The axe is the most effective means (@term[sādhakatama]) for accomplishing the cutting. By @ref[1.4.42], this makes it @term[karaṇa], which takes @term[tṛtīyā] (instrumental).
+**Explanation:** The axe is the most effective means (@term[sādhakatama]) of accomplishing the cutting. By @ref[1.4.42], this makes it @term[karaṇa], which takes @term[tṛtīyā] (instrumental).

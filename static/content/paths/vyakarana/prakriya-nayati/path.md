@@ -50,7 +50,7 @@ The @deva[ई] of the root changes twice: first by @deva[गुण], and then by
 
 > @deva[नी] + @deva[तिप्]
 
-After @term[it]-deletion, @deva[तिप्] → @deva[ति].
+When its @term[it] is dropped, @deva[तिप्] becomes @deva[ति].
 
 ---
 
@@ -58,13 +58,13 @@ After @term[it]-deletion, @deva[तिप्] → @deva[ति].
 
 **Key Terms:** śap, kartari
 
-@deva[कर्तरि शप्] — The affix @deva[शप्] comes between root and ending.
+@deva[कर्तरि शप्] — The affix @deva[शप्] comes between the root and the ending.
 
-@deva[नी] is Class 1 (@deva[भ्वादि]), so it takes @deva[शप्]:
+@deva[नी] is of Class 1 (@deva[भ्वादि]), so it takes @deva[शप्]:
 
 > @deva[नी] + @deva[शप्] + @deva[ति]
 
-After @term[it]-deletion (@deva[श्] and @deva[प्] are markers), @deva[शप्] → @deva[अ]:
+The @deva[श्] and @deva[प्] are markers. When they are dropped, @deva[शप्] becomes @deva[अ]:
 
 > @deva[नी] + @deva[अ] + @deva[ति]
 
@@ -76,7 +76,7 @@ After @term[it]-deletion (@deva[श्] and @deva[प्] are markers), @deva[�
 
 @deva[सार्वधातुकार्धधातुकयोः] — An @pratyahara[ik] vowel of the stem takes @term[guṇa] before @term[sārvadhātuka] or @term[ārdhadhātuka] affixes.
 
-The root vowel @deva[ई] is @pratyahara[ik]. The following @deva[शप्] is @term[sārvadhātuka]. So guṇa applies:
+The root vowel @deva[ई] is an @pratyahara[ik] vowel. The following @deva[शप्] is @term[sārvadhātuka]. So guṇa applies:
 
 > @deva[ई] → @deva[ए] (guṇa of @deva[ई])
 
@@ -84,7 +84,7 @@ Our form is now:
 
 > @deva[ने] + @deva[अ] + @deva[ति]
 
-Compare with @deva[भू]: there @deva[ऊ] → @deva[ओ]. Here @deva[ई] → @deva[ए]. Both are guṇa of @pratyahara[ik] vowels.
+Compare @deva[भू]: there @deva[ऊ] becomes @deva[ओ], and here @deva[ई] becomes @deva[ए]. Both are guṇa of @pratyahara[ik] vowels.
 
 ---
 
@@ -92,7 +92,7 @@ Compare with @deva[भू]: there @deva[ऊ] → @deva[ओ]. Here @deva[ई] →
 
 **Key Terms:** ec, ayavāyāv
 
-@deva[एचोऽयवायावः] — An @pratyahara[ec] vowel followed by a vowel becomes its ayavāyāv equivalent.
+@deva[एचोऽयवायावः] — An @pratyahara[ec] vowel followed by a vowel becomes @deva[अय्], @deva[अव्], @deva[आय्] or @deva[आव्].
 
 Before a vowel the four diphthongs become:
 
@@ -103,7 +103,7 @@ Before a vowel the four diphthongs become:
 | @deva[ऐ] | @deva[आय्] |
 | @deva[औ] | @deva[आव्] |
 
-So @deva[ए] → @deva[अय्]:
+So @deva[ए] becomes @deva[अय्]:
 
 > @deva[ने] + @deva[अ] + @deva[ति] → @deva[नय्] + @deva[अ] + @deva[ति] = @deva[नयति]
 
@@ -168,7 +168,7 @@ In each, @ref[7.3.84] gives a diphthong, and @ref[6.1.78] changes it before the 
 
 @prakriya[nI + laT + Jhi]{collapsed}
 
-@deva[नयन्ति] — "they lead" (3pl uses same stem)
+@deva[नयन्ति] — "they lead" (the 3pl has the same stem)
 
 ---
 
@@ -178,10 +178,10 @@ In a verb of Class 1 a @deva[य] or @deva[व] before the ending may come from 
 
 ---
 
-## concept - What's Next
+## concept - What Comes Next
 
 These paths treat related forms:
 
 - **Class 10 verbs**: @deva[णिच्] is added to the root first, and then @deva[शप्]: @deva[चुर्] → @deva[चोरि] → @deva[चोरयति]
-- **Passive**: @deva[नीयते] — how does the passive affix change things?
-- **Causative**: @deva[नाययति] — adds another layer of derivation
+- **Passive**: @deva[नीयते], which is made with the passive affix
+- **Causative**: @deva[नाययति], which has the causative affix as well

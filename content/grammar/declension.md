@@ -92,7 +92,7 @@ In Kāle: @ref[54].
 
 ## The eight cases
 
-A noun has seven cases, and an eighth form, the vocative, used to address.
+A noun has seven cases, and an eighth form, the vocative, used in address.
 Their English names come from Latin; the Sanskrit names are the ordinals,
 "first" to "seventh", in the order in which पाणिनि lists the endings.
 
@@ -159,7 +159,7 @@ Two of the markers will be seen again. The ट् of औट् closes the list �
 the first five endings, which in the masculine and feminine are the strong
 endings, सर्वनामस्थान (@sutra[1.1.43]), defined below. And the ङ् of ङे,
 ङसिँ, ङस्, ङि marks the four before which certain stems take a form of their own: हरि has हरये,
-हरेः, with गुण of the इ (@sutra[7.3.111]), before them alone. The name सुप् is itself built
+हरेः, with गुण of the इ (@sutra[7.3.111]). The name सुप् is itself built
 from the list, its first ending सु and the last marker प् (@sutra[1.1.71]),
 and so means all twenty-one.
 
@@ -201,8 +201,8 @@ stems:
 ```
 
 The reader can find the endings of the table in each row: ज्ञान-म्, ज्ञान-ई
-(which sandhi makes ज्ञाने), ज्ञान-इ, with a न् inserted and the vowel before
-it lengthened (@sutra[7.1.72], @sutra[6.4.8]), ज्ञानानि; and मनः with no ending
+(which sandhi makes ज्ञाने), and ज्ञान-इ (which, with a न् inserted and the vowel before
+it lengthened, is ज्ञानानि: @sutra[7.1.72], @sutra[6.4.8]); and मनः with no ending
 at all.
 
 **The three grades.** A stem may have more than one form, and when it does the
@@ -259,8 +259,8 @@ stems:
   - { stem: देव, gender: m, gloss: god }
 ```
 
-सरिता, सरिते, सरितः, सरिताम् are the endings as listed. देवेन, देवाय, देवात्,
-देवस्य, देवानाम् are the replacements. Kāle, for this reason, does not derive
+सरिता, सरिते, सरितः, सरिताम् have the endings as listed. देवेन, देवाय, देवात्,
+देवस्य, देवानाम् have the replacements. Kāle, for this reason, does not derive
 the vowel stems from the endings at all; he gives the forms and asks the
 student to learn them as models (@ref[60]). We do the same, but with the
 rules that make them, where the rules are few.
@@ -342,14 +342,14 @@ in a consonant, and the two endings need not look alike:
 > समुद्रम् इव दुर्घर्षं नृपं भाग्यम् अतः परम्॥
 >
 > Learning alone, though it keeps low company, brings a man to a king hard to
-> approach, as a river, though it runs low, reaches the sea; fortune comes
+> approach, as a river, though it runs low, brings him to the sea; fortune comes
 > after that. — हितोपदेश, introduction 5
 
 नीचगा "going low" is feminine, with विद्या and सरित्; दुर्घर्षम् "hard to
 approach" is masculine accusative, with नृपम्. सरित् and नीचगा agree,
 though one stem ends in a consonant and the other in आ.
 
-Two things the reader must learn word by word. The feminine of an adjective is
+There are two things the reader must learn word by word. The feminine of an adjective is
 not always in आ: some take ई, as धीमती, कर्त्री, गच्छन्ती, and the chapters on
 the stems say which. And a small class of adjectives, सर्व "all", अन्य
 "other", पूर्व "prior" and their like, is declined as pronouns are, सर्वस्मै

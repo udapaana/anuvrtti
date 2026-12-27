@@ -19,7 +19,7 @@ The first pāda of the @deva[अष्टाध्यायी] defines terms (@
 It treats:
 - **Vowel grades**: @deva[वृद्धि] and @deva[गुण] — the two levels of vowel strengthening
 - **Sound classes**: @deva[प्रत्याहार] abbreviations that group sounds
-- **Substitution rules**: How one sound replaces another
+- **Substitution rules**: how one sound replaces another
 - **Order**: which rule applies when two might
 
 The sūtras are read here in their own order.
@@ -356,7 +356,7 @@ This pāda contains **75 sūtras** (1.1.1–1.1.75).
 
 **Anuvṛtti:** @deva[सर्वादीनि] (from @ref[1.1.27]), @deva[सर्वनामानि] (from @ref[1.1.27]), @deva[न] (from @ref[1.1.29])
 
-**Full reading:** @deva[सर्वादीनि तृतीयसमासे न सर्वनामानि]
+**Full reading:** @deva[सर्वादीनि तृतीयासमासे न सर्वनामानि]
 
 @sutra[1.1.30]
 

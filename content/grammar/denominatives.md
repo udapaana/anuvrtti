@@ -355,7 +355,7 @@ both roots and nouns. As roots they take the affix यक् before the terminat
 (@sutra[3.1.27]), and what is added is य. Its क् is a marker, so the vowel
 before it takes no गुण, and a final इ or उ is lengthened (@sutra[7.4.25]):
 वल्गु → वल्गूयति. The pada is the root's own: कण्डूञ् has the ञ् of both
-padas (@sutra[1.3.72]), so कण्डूयति and कण्डूयते, and महीङ् and हृणीङ् the ङ्
+padas (@sutra[1.3.72]), so कण्डूयति and कण्डूयते; महीङ् and हृणीङ् have the ङ्
 of the आत्मनेपद.
 
 ```conjugation

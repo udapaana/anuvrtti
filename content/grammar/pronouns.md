@@ -126,7 +126,7 @@ stems:
 
 > यस्य नास्ति स्वयं प्रज्ञा शास्त्रं तस्य करोति किम्
 >
-> He who has no understanding of his own, what will learning do for him? —
+> What will learning do for a man who has no understanding of his own? —
 > हितोपदेश 3.121
 
 In Kāle: @ref[135] on एतद्, @ref[138] on यद्, @ref[139] on किम्.
@@ -168,7 +168,7 @@ the masculine.
 ### अदस् "that, yonder"
 
 The nominative singular is असौ in the masculine and the feminine alike: the
-स् of अस् becomes औ and the ending is dropped (@sutra[7.2.107]), and the द्
+स् of अदस् becomes औ and the ending is dropped (@sutra[7.2.107]), and the द्
 becomes स् (@sutra[7.2.106]). The neuter has अदः.
 
 Every other form is made in two steps. First the stem is declined as if it
@@ -310,17 +310,17 @@ rules for their use.
    comes between (@sutra[8.1.73]): हरे दयालो नः पाहि "merciful हरि,
    protect us".
 4. It is used only within a clause of one verb. शालीनां ते ओदनं दास्यामि "I
-   will give you boiled rice", but ओदनं पच, तव भविष्यति "cook the rice, it
+   will give you boiled rice", but ओदनं पच, तव भविष्यति "cook the rice; it
    will be yours".
 5. Within these limits it is optional, except in अन्वादेश, where it is
    required: तस्मै ते नमः "to thee, the one just praised, homage".
 
-The fourth and fifth rules are not in the अष्टाध्यायी; they come from the
-वार्त्तिक, and Kāle cites them (@ref[134]).
+The fourth and fifth rules are not in the अष्टाध्यायी; they come from
+वार्त्तिकs, and Kāle cites them (@ref[134]).
 
 > अहं ते प्रतिजानामि हतौ तौ विद्धि राक्षसौ
 >
-> I promise you: know that those two रक्षस् are as good as slain. —
+> I promise you: know that those two राक्षसs are as good as slain. —
 > रामायण [1.18.13](/reader/text/ramayana?part=1.18&section=1.18.13)
 
 अहम् begins the line, and so must be the full form; ते follows it, unaccented.

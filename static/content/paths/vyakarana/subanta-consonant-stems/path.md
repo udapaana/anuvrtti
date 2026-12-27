@@ -6,7 +6,7 @@ titleSanskrit = "हलन्तम्"
 label = "हलन्तम्"
 track = "grammar"
 category = "subanta"
-description = "Decline @term[hal]-ending @term[prātipadika] — complex patterns with @term[sandhi] and strong/weak alternation."
+description = "Decline @term[hal]-ending @term[prātipadika], with their @term[sandhi] and their alternation of strong and weak stems."
 difficulty = "advanced"
 estimatedTime = "4 hours"
 prerequisites = ["subanta-i-u-stems"]
@@ -87,7 +87,7 @@ Before vowel-initial endings, the original consonant appears unchanged.
 
 **Key Terms:** @deva[उगित्], @deva[अञ्च्], @deva[नुम्]
 
-Stems with indicatory @deva[उ] and @deva[अञ्च्]-type stems receive @deva[नुम्] augment in strong cases (@deva[सर्वनामस्थान]):
+Stems with indicatory @deva[उ] and stems of the @deva[अञ्च्] type take the augment @deva[नुम्] in the strong cases (@deva[सर्वनामस्थान]):
 
 | Stem            | Weak          | Strong (@deva[नुम्]) | Forms                                       |
 | --------------- | ------------- | -------------------- | ------------------------------------------- |
@@ -101,14 +101,14 @@ Stems with indicatory @deva[उ] and @deva[अञ्च्]-type stems receive @
 
 **Key Terms:** @deva[सर्वनामस्थान], @deva[दीर्घ]
 
-In a stem ending in @deva[न्], the preceding vowel is lengthened in strong cases except Vocative singular:
+In a stem ending in @deva[न्], the preceding vowel is lengthened in the strong cases, except in the vocative singular:
 
 - @deva[राजन्] → @deva[राजान्] → @deva[राजा] (Nom. Sg., with @deva[न्]-drop)
 - @deva[राजन्] → @deva[राजानम्] (Acc. Sg.)
 - @deva[राजन्] → @deva[राजानौ] (Nom./Acc. Du.)
 - @deva[राजन्] → @deva[राजानः] (Nom. Pl.)
 
-But Vocative: @deva[हे राजन्] (no lengthening).
+But the vocative is @deva[हे राजन्], with no lengthening.
 
 So the stem @deva[राजन्] has three shapes: @deva[राजान्], @deva[राजन्] and @deva[राज्ञ्].
 
@@ -118,7 +118,7 @@ So the stem @deva[राजन्] has three shapes: @deva[राजान्], 
 
 **Key Terms:** @deva[न], @deva[लोप], @deva[पद]
 
-The @deva[न्] at the end of a nominal stem is elided when the word is a @deva[पद] (complete word-form):
+The @deva[न्] at the end of a nominal stem is elided when the word is a @deva[पद] (a complete word):
 
 - @deva[राजन्] → @deva[राजा] (Nom.; @deva[स्] is dropped first by @ref[6.1.68], and then @deva[न्] at the end of the word)
 - @deva[राजन्] + @deva[भ्याम्] → @deva[राजभ्याम्] (@deva[न्] drops before @deva[भ्])
@@ -135,7 +135,7 @@ But @deva[न्] is retained before vowel-initial endings:
 
 **Key Terms:** @deva[झल्], @deva[चर्], @deva[खर्]
 
-Before a voiceless consonant (@deva[खर्]), a voiced stop (@deva[झल्]) is replaced by its voiceless unaspirated counterpart (@deva[चर्]):
+Before a voiceless consonant (@deva[खर्]), a consonant other than a nasal or a semivowel (@deva[झल्]) is replaced by its voiceless unaspirated counterpart (@deva[चर्]):
 
 - @deva[वेद्] + @deva[ता] → @deva[वेत्ता] "one who knows" (@deva[द्] → @deva[त्])
 - @deva[भेद्] + @deva[ता] → @deva[भेत्ता]

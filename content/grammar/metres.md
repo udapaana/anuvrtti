@@ -88,8 +88,8 @@ given as Kāle gives it, as the lengths of the pieces: 4.7, 6.11.
 eight syllables each.
 
 It is the commonest of all the metres: the रामायण and the महाभारत are
-written in it, and so are most of the पुराणs, the हितोपदेश's verses for the
-most part, and the first canto of the रघुवंश. Unlike the metres that follow,
+written in it, and so are most of the पुराणs, most of the verses of the
+हितोपदेश and the first canto of the रघुवंश. Unlike the metres that follow,
 it fixes only a few of its syllables. Kāle gives one rule: the fifth syllable
 of each quarter is light. The usual practice fixes two more: the sixth is
 heavy in every quarter, and the seventh is heavy in the first and third
@@ -179,8 +179,8 @@ and is an उपेन्द्रवज्रा. A single half-verse shows the
 
 > श्रियः कुरूणामधिपस्य पालनीं प्रजासु वृत्तिं यमयुङ्क्त वेदितुम्
 >
-> He whom (युधिष्ठिर) had set to learn how the lord of the कुरुs behaved
-> towards his subjects, the conduct that kept his fortune for him. —
+> He whom [युधिष्ठिर] had set to learn how the lord of the कुरुs behaved
+> towards his subjects, the conduct that kept his fortune for him … —
 > किरातार्जुनीय 1.1
 
 श्रि⏑ यः– कु⏑ रू– णा– म⏑ धि⏑ प– स्य⏑ पा– ल⏑ नीं–
@@ -189,7 +189,7 @@ That is ज त ज र, a वंशस्थ. The प of अधिपस्य 
 
 > अधिगतं विधिवद्यदपालयत् प्रकृतिमण्डलमात्मकुलोचितम्
 >
-> The realm of subjects he had duly received he guarded as became his line. —
+> He guarded, as became his line, the realm of subjects that he had duly received. —
 > रघुवंश 9.2
 
 अ⏑ धि⏑ ग⏑ तं– वि⏑ धि⏑ व– द्य⏑ द⏑ पा– ल⏑ यत्
@@ -242,7 +242,7 @@ The र of प्रारभ्यते has a short vowel and is heavy before 
 
 स⏑ र⏑ सि⏑ ज⏑ म⏑ नु⏑ वि– द्धं– शै– व⏑ ले– ना– पि⏑ र– म्यम्
 
-Six light syllables, then the heavy run that the pause after the eighth
+The quarter has six light syllables, then the heavy run that the pause after the eighth
 divides.
 
 ### शिखरिणी
@@ -267,7 +267,7 @@ The line is the one the chapter on the elements of prosody used for the यत�
 
 क– श्चि– त्का– न्ता– वि⏑ र⏑ ह⏑ गु⏑ रु⏑ णा– स्वा– धि⏑ का– र– प्र⏑ म– त्तः–
 
-Four heavy syllables, five light, then the rest; the pauses fall after
+There are four heavy syllables, five light, then the rest; the pauses fall after
 कश्चित्कान्ता and after विरहगुरुणा, as the definition's अम्बुधिरसनगैः,
 4.6.7, requires. The whole of the मेघदूत is in this metre.
 
@@ -292,7 +292,7 @@ The pause after the twelfth syllable falls after हृदयं.
 
 या– सृ– ष्टिः– स्र– ष्टु⏑ रा– द्या– व⏑ ह⏑ ति⏑ वि⏑ धि⏑ हु⏑ तं– या– ह⏑ वि– र्या– च⏑ हो– त्री–
 
-Three pieces of seven syllables, as त्रिमुनि in the definition says: या
+There are three pieces of seven syllables, as त्रिमुनि in the definition says: या
 सृष्टिः स्रष्टुराद्या, वहति विधिहुतं, या हविर्या च होत्री.
 
 ## Alternate quarters
@@ -319,7 +319,7 @@ The even quarter is in each case one syllable longer than the odd.
 
 अ⏑ वि⏑ वे– कः– प⏑ र⏑ मा– प⏑ दां– प⏑ दम्
 
-A वियोगिनी, and Kāle's own example. The न of the first quarter is heavy
+This is a वियोगिनी, and is Kāle's own example. The न of the first quarter is heavy
 because the क्रि of क्रियाम् follows it.
 
 > अथ मदनवधूरुपप्लवान्तं व्यसनकृशा परिपालयां बभूव
@@ -331,7 +331,7 @@ because the क्रि of क्रियाम् follows it.
 
 व्य⏑ स⏑ न⏑ कृ⏑ शा– प⏑ रि⏑ पा– ल⏑ यां– ब⏑ भू– व
 
-A पुष्पिताग्रा, again Kāle's example. The last syllable, व, is light, and
+This is a पुष्पिताग्रा, again Kāle's example. The last syllable, व, is light, and
 counts as heavy because it ends the quarter.
 
 Kāle gives five more, which the reader will see seldom: the उपचित्र

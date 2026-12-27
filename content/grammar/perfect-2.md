@@ -28,8 +28,8 @@ recall them.
   and before थ when it takes इ (@sutra[6.4.121]): पच्, पेचुः, पेचिथ
   (@ref[500]).
 
-The first accounts for the roots of the next section; the second is what
-the roots of the section after it are given by name.
+The first accounts for the roots of the next section; the roots of the
+section after it take the second because the grammar names them.
 
 ## Roots that lose a sound in the weak forms
 
@@ -115,7 +115,7 @@ rows:
 
 > भरतो नाम कैकेय्यां जज्ञे सत्यपराक्रमः
 >
-> Of कैकेयी was born the one named भरत, whose valour was true. —
+> The one named भरत, whose valour was true, was born of कैकेयी. —
 > रामायण [1.17.8](/reader/text/ramayana?part=1.17&section=1.17.8)
 
 घस् is rare in the present; its perfect serves as the perfect of अद् "eat",
@@ -250,9 +250,9 @@ rows:
   - { root: दी, dhatu: { aupadeshika: 'dI\N', gana: Divadi }, lakara: लिट्, gloss: perish }
 ```
 
-ऊर्णु "cover" begins with a vowel, and reduplicates its second syllable. Of
-र्णु the र् is not repeated, as the first of a cluster (@sutra[6.1.3]), and so
-ऊर्णुनाव, ऊर्णुनुवुः. Before इ its vowel may take no गुण (@sutra[1.2.3]):
+ऊर्णु "cover" begins with a vowel, and reduplicates its second syllable. The र् of
+र्णु is not repeated, since it is the first of a cluster (@sutra[6.1.3]), and so
+ऊर्णुनाव, ऊर्णुनुवुः. Before इ the गुण of its vowel is optional (@sutra[1.2.3]):
 ऊर्णुनुविथ or ऊर्णुनविथ.
 
 ### The augment इ before थ

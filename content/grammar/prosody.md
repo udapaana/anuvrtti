@@ -65,13 +65,13 @@ should count them in a verse from the हितोपदेश:
 > Things are done by effort, not by wishes; deer do not walk into the mouth
 > of a sleeping lion. — हितोपदेश, introduction 36
 
-The first quarter divides उ-द्य-मे-न-हि-सि-ध्यन्-ति, eight syllables; so does
+The first quarter divides उ-द्य-मे-न-हि-सि-ध्य-न्ति, eight syllables; so does
 each of the other three. Two points of the division should be noticed. A
 conjunct goes wholly with the vowel after it: उ-द्य, not उद्-य. And sandhi
 joins the words of a half-verse, so that a consonant at the end of one word
 is counted with the vowel that begins the next: मुखे मृगाः is
 divided as it stands, but the श्रुतेर् इवार्थं of a verse below is divided
-श्रु-ते-रि-वार्-थं.
+श्रु-ते-रि-वा-र्थं.
 
 ## Heavy and light
 
@@ -79,7 +79,7 @@ The chapter on the alphabet called a syllable heavy or light in two cases.
 Prosody adds a third, and we restate the definition in full.
 
 **Definition.** A syllable is *light*, लघु, if its vowel is short and
-nothing follows it within the syllable but a single consonant or none. Every
+is not followed by a conjunct, an अनुस्वार or a visarga. Every
 other syllable is *heavy*, गुरु (@ref[976]).
 
 A syllable is therefore heavy in three cases.
@@ -104,12 +104,12 @@ scans as follows.
 
 | quarter | syllables | scheme | मात्राs |
 |---|---|---|---|
-| उद्यमेन हि सिध्यन्ति | उ द्य मे न हि सि ध्यन् ति | – ⏑ – ⏑ ⏑ – – ⏑ | 12 |
+| उद्यमेन हि सिध्यन्ति | उ द्य मे न हि सि ध्य न्ति | – ⏑ – ⏑ ⏑ – – ⏑ | 12 |
 | कार्याणि न मनोरथैः | का र्या णि न म नो र थैः | – – ⏑ ⏑ ⏑ – ⏑ – | 12 |
 
 The reader should check every mark against the three cases. उ is heavy
 though short, because द्य follows; द्य is light, for only one consonant, म्,
-follows it; ध्यन् is heavy because न्त follows.
+follows it; ध्य is heavy because न्त follows.
 
 **The last syllable of a quarter.** One more rule belongs to prosody alone.
 The last syllable of a quarter counts as heavy or as light, whichever the
@@ -149,8 +149,8 @@ single consonant (@ref[978]):
 
 The table pairs each गण with its opposite, and the pairs make the eight easy
 to keep. म is all heavy and न all light. भ, ज and स each have one heavy
-syllable, first, in the middle and last; य, र and त each have one light
-syllable, first, in the middle and last. Kāle gives the verse that states
+syllable, which stands first, in the middle and last in turn; य, र and त each have one light
+syllable, in the same order. Kāle gives the verse that states
 this, and a shorter one that the reader may find easier to remember:
 
 > आदिमध्यावसानेषु यरता यान्ति लाघवम् ।

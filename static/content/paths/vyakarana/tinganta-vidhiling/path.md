@@ -6,7 +6,7 @@ titleSanskrit = "विधिलिङ्"
 label = "विधिलिङ्"
 track = "grammar"
 category = "tinganta"
-description = "Derive @deva[विधिलिङ्] forms expressing commands, wishes, and possibilities."
+description = "Derive @deva[विधिलिङ्] forms expressing commands, wishes and possibilities."
 difficulty = "beginner"
 estimatedTime = "2-3 hours"
 prerequisites = ["tinganta-lat"]
@@ -48,7 +48,7 @@ In the @deva[परस्मैपद] the ending takes the augment @deva[या
 
 **Key Terms:** @deva[विधि], @deva[लिङ्], @deva[निमन्त्रण]
 
-@deva[लिङ्] comes after a verb for six functions:
+@deva[लिङ्] comes after a verb in six senses:
 
 | Function         | Sanskrit    | Meaning          | Example                                      |
 | ---------------- | ----------- | ---------------- | -------------------------------------------- |
@@ -82,7 +82,7 @@ The process for @deva[कृ] + @deva[लिङ्] + @deva[तिप्]:
 
 **Key Terms:** @deva[लिङ्], @deva[आशिष्], @deva[आर्धधातुक]
 
-In benediction (@deva[आशीर्लिङ्]), @deva[लिङ्] substitutes are @deva[आर्धधातुक]. This creates a distinct set of forms used exclusively for blessings.
+In a benediction (@deva[आशीर्लिङ्]) the substitutes for @deva[लिङ्] are @deva[आर्धधातुक]. This creates a distinct set of forms used exclusively for blessings.
 
 **@deva[विधिलिङ्] vs. @deva[आशीर्लिङ्] comparison:**
 
@@ -92,7 +92,7 @@ In benediction (@deva[आशीर्लिङ्]), @deva[लिङ्] substit
 | @deva[कृ]   | @deva[कुर्यात्] "should do" | @deva[क्रियात्] "may he do!"   | blessing |
 | @deva[जीव्] | @deva[जीवेत्] "should live" | @deva[जीव्यात्] "may he live!" | blessing |
 
-@deva[विधिलिङ्] is @deva[सार्वधातुक], and takes a @deva[विकरण]. @deva[आशीर्लिङ्] is @deva[आर्धधातुक], and has none. In the @deva[परस्मैपद] it has no @deva[इट्] either, because @deva[यास्] begins with @deva[य्]. In the @deva[आत्मनेपद इट्] may stand before @deva[सीय्], as in @deva[लविषीष्ट].
+@deva[विधिलिङ्] is @deva[सार्वधातुक], and takes a @deva[विकरण]. @deva[आशीर्लिङ्] is @deva[आर्धधातुक], and has none. In the @deva[परस्मैपद] it has no @deva[इट्] either, because @deva[यास्] begins with @deva[य्]. In the @deva[आत्मनेपद] the augment @deva[इट्] may stand before @deva[सीय्], as in @deva[लविषीष्ट].
 
 ---
 
@@ -100,7 +100,7 @@ In benediction (@deva[आशीर्लिङ्]), @deva[लिङ्] substit
 
 **Key Terms:** @deva[कित्], @deva[आशिष्], @deva[यासुट्]
 
-In benediction, @deva[यासुट्] is treated as @deva[कित्] (having indicatory @deva[क्]). Both @deva[ङित्] (from @ref[3.4.103]) and @deva[कित्] block @deva[गुण] and @deva[वृद्धि], but they differ in other effects.
+In a benediction, @deva[यासुट्] is treated as @deva[कित्] (having indicatory @deva[क्]). Both @deva[ङित्] (from @ref[3.4.103]) and @deva[कित्] block @deva[गुण] and @deva[वृद्धि], but they differ in other effects.
 
 - In @deva[विधिलिङ्]: @deva[वच्] → @deva[वच्यात्] (no @deva[सम्प्रसारण] because not @deva[कित्])
 - In @deva[आशीर्लिङ्]: @deva[वच्] → @deva[उच्यात्] (@deva[सम्प्रसारण] applies because @deva[कित्])
@@ -123,7 +123,7 @@ In benediction, @deva[यासुट्] is treated as @deva[कित्] (hav
 
 **Key Terms:** @deva[इट्], @deva[अत्], @deva[आत्मनेपद]
 
-Short @deva[अ] replaces @deva[इ] of @deva[आत्मनेपद] 1st singular in @deva[लिङ्]:
+Short @deva[अ] replaces the @deva[इ] of the @deva[आत्मनेपद] 1st singular in @deva[लिङ्]:
 
 - @deva[पचेय] (not \*@deva[पचेयि])
 - @deva[कुर्वीय]
@@ -135,7 +135,7 @@ Short @deva[अ] replaces @deva[इ] of @deva[आत्मनेपद] 1st sing
 
 **Key Terms:** @deva[लिङ्], @deva[सलोप], @deva[अनन्त्य]
 
-In @deva[सार्वधातुक] @deva[लिङ्] (@deva[विधिलिङ्]), non-final @deva[स्] (from @deva[यासुट्], @deva[सीयुट्] or @deva[सुट्]) is elided.
+In @deva[सार्वधातुक] @deva[लिङ्] (@deva[विधिलिङ्]), a non-final @deva[स्] (from @deva[यासुट्], @deva[सीयुट्] or @deva[सुट्]) is elided.
 
 @deva[यासुट्] = @deva[यास्]. The @deva[स्] is non-final, so it drops:
 
@@ -150,7 +150,7 @@ In @deva[आशीर्लिङ्], @deva[स्] is retained: @deva[क्�
 
 **Key Terms:** @deva[सीयुट्], @deva[लिङ्]
 
-The endings of @deva[लिङ्] take the augment @deva[सीयुट्]. In the @deva[परस्मैपद यासुट्] comes instead, and so @deva[सीयुट्] is found in the @deva[आत्मनेपद]. In @deva[विधिलिङ्] its @deva[स्] is dropped by @ref[7.2.79], and @deva[ईय्] remains. The @deva[य्] is dropped before a consonant by @ref[6.1.66]:
+The endings of @deva[लिङ्] take the augment @deva[सीयुट्]. In the @deva[परस्मैपद] the augment @deva[यासुट्] comes instead, and so @deva[सीयुट्] is found in the @deva[आत्मनेपद]. In @deva[विधिलिङ्] its @deva[स्] is dropped by @ref[7.2.79], and @deva[ईय्] remains. The @deva[य्] is dropped before a consonant by @ref[6.1.66]:
 
 - @deva[कुर्वीत] (3rd sg. Ā.)
 - @deva[कुर्वीथाः] (2nd sg. Ā.)
@@ -179,7 +179,7 @@ The optative is common everywhere, and especially in:
 
 **4. Rules of conduct:**
 
-- @deva[धर्मं चरेत्] "One should practice dharma"
+- @deva[धर्मं चरेत्] "One should practise dharma"
 - @deva[सत्सङ्गं सेवेत] "One should keep good company"
 
 **Common optative forms:**

@@ -54,8 +54,8 @@ before it as it would before the affix (भो-इ-ता → भविता). 
 begins with a vowel or with य्, such as the passive -य, takes no augment:
 भूयते.
 
-That is the rule; most of this chapter is its exceptions. A root that takes
-the augment is not free to take it or leave it, and roots fall into three
+That is the rule; most of this chapter is its exceptions. It is fixed for each
+root whether it takes the augment, and roots fall into three
 kinds.
 
 **Definition.** A root is *सेट्* ("with इट्") if it takes the augment before
@@ -82,7 +82,7 @@ sound meets the affix directly, and the rules of consonant sandhi apply:
 
 > सर्वे ह्य् अनुगृहीताः स्म यन् नो रामो महीपतिः । चिराय भविता गोप्ता
 >
-> We are all favoured, that राम will be our king, and our protector for
+> We are all favoured, since राम will be our king, and our protector for
 > long. — रामायण [2.6.22](/reader/text/ramayana?part=2.6&section=2.6.22).
 > भविता is the first future of भू, with the augment; गोप्ता, "protector", is
 > the agent noun of गुप्, made without it (see below).
@@ -131,7 +131,7 @@ Most of these are अनिट्; the सेट् ones are few enough to list.
 "Of roots of one syllable ending in a vowel, all are counted unaccented,
 except those ending in ऊ and ॠ, and यु, रु, क्ष्णु, शी, स्नु, नु, क्षु, श्वि,
 डी, श्रि, and वृ in its two forms." The roots in long ऊ and long ॠ are
-therefore सेट् (लू, लविता; तॄ, तरिता), and the twelve named; every other root
+therefore सेट् (लू, लविता; तॄ, तरिता), and so are the twelve named; every other root
 ending in a vowel is अनिट् (नी, नेता; कृ, कर्ता; श्रु, श्रोता).
 
 ```verbforms
@@ -167,7 +167,7 @@ The list closes with its own count, अनुदात्ता हलन्त�
 roots end only in क्, च्, छ्, ज्, द्, ध्, न्, प्, भ्, म्, श्, ष्, स् and ह्.
 A root of one syllable that ends in any other consonant, such as कुट्, पठ्,
 जीव् or चल्, is therefore सेट् without further inquiry. Among those that end in
-the fourteen, a sample of the अनिट्:
+the fourteen, here is a sample of the अनिट्:
 
 - in च्, ज्: पच्, मुच्, वच्, सिच्; त्यज्, भज्, यज्, युज्, सृज्;
 - in द्, ध्: अद्, छिद्, भिद्, पद्, सद्; क्रुध्, बुध्, युध्, रुध्, बन्ध्;
@@ -264,8 +264,8 @@ in the general tenses, with गुण, as -अय्: चुर्, चोरय
 root undergoes before it the same changes as in the present. The causal is
 made with the same affix, and its base is kept in the same way.
 
-**Seven roots that may keep their present base.** गुप्, धूप्, विच्छ्, पण्,
-पन् form their present with -आय (@sutra[3.1.28]): गोपायति. ऋत् forms it with
+**Seven roots that may keep their present base.** गुप्, धूप्, विच्छ्, पण्
+and पन् form their present with -आय (@sutra[3.1.28]): गोपायति. ऋत् forms it with
 -ईय (@sutra[3.1.29]): ऋतीयते. कम् forms it with -अय (@sutra[3.1.30]):
 कामयते. In the general tenses these affixes are optional (@sutra[3.1.31]),
 so each root has two bases there. गुप् has three forms, since it is also an
@@ -288,7 +288,7 @@ rows:
 Two roots of the second class are replaced in the general tenses. अस् "be"
 becomes भू (@sutra[2.4.52]), and ब्रू "speak" becomes वच् (@sutra[2.4.53]);
 both सूत्रs say "before an आर्धधातुक affix". So अस् has no first future of
-its own: "he will be" is भविता, from भू. And ब्रू's is वक्ता, from वच्, which
+its own: "he will be" is भविता, from भू. The first future of ब्रू is वक्ता, from वच्, which
 is अनिट्.
 
 Roots ending in ए, ऐ or ओ are treated as ending in आ (@sutra[6.1.45]): ध्यै
@@ -358,7 +358,7 @@ and is not marked with क्
 
 > लक्ष्मणं मां च सीतां च द्रक्ष्यसि क्षिप्रम् आगतान्
 >
-> You will see लक्ष्मण, me and सीता soon come back. —
+> You will soon see लक्ष्मण, me and सीता come back. —
 > रामायण [2.46.22](/reader/text/ramayana?part=2.46&section=2.46.22)
 
 **विज् "tremble"** (of the sixth and seventh classes, commonly with उद्):

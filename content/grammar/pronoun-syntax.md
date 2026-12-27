@@ -11,7 +11,7 @@ it is short, because most of what is peculiar in their use was settled with
 their forms: the short forms of अस्मद् and युष्मद्, अन्वादेश, and which
 demonstrative is used for what is near and what is far are all in the chapter
 on pronouns, and are not repeated here; Kāle, too, refers back to his chapter
-on their forms (@ref[881]). What remains are four habits: the
+on their forms (@ref[881]). Four habits remain: the
 person of भवत्, the senses of तद्, एक and अन्य in the plural, and तद् joined to
 another pronoun. The second part is about the cases that go with a comparison.
 The chapter on comparison named them; here we give the rule that determines each,
@@ -136,7 +136,7 @@ what has been said of the person: सो ऽहम् "I, being such", स त�
 art such", ते वयम् "we, being such". In English it is usually best left
 untranslated, or rendered by "so" at the head of the clause. Kāle's examples
 (@ref[886]) include सो ऽहं रघूणाम् अन्वयं वक्ष्ये "I, such as I am, will
-tell of the race of the रघु", and ते वयं दमयन्त्यर्थे चरामः पृथिवीम् इमाम्
+tell of the race of the रघुs", and ते वयं दमयन्त्यर्थे चरामः पृथिवीम् इमाम्
 "so we roam this earth for the sake of दमयन्ती".
 
 The verb agrees with अस्मद् or युष्मद्, not with तद्: वक्ष्ये and चरामः are in
@@ -182,7 +182,7 @@ Sometimes the comparative takes the instrumental instead: प्राणैः 
 > प्राणैः प्रियतरो नित्यं तस्य चासीत् तथा प्रियः
 >
 > And शत्रुघ्न, लक्ष्मण's younger brother, was ever dearer to भरत than his
-> own life, and as dear. — रामायण
+> own life, and भरत was as dear to him. — रामायण
 > [1.17.19](/reader/text/ramayana?part=1.17&section=1.17.19)
 
 **The superlative** takes the genitive or the locative of the group within
@@ -202,7 +202,7 @@ In the same way वर "best" and प्रवर "foremost", which carry the se
 superlative without its suffix, take the genitive or the locative (@ref[890]):
 पुत्रः स्पर्शवतां वरः "a son is the best of things that can be touched";
 चतुष्पदां गौः प्रवरा, लोहानां काञ्चनं वरम् "the cow is the best of
-four-footed beasts, gold of metals".
+four-footed beasts, and gold of metals".
 
 ### वरम् … न
 

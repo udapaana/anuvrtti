@@ -6,8 +6,8 @@ kale: 761-777
 summary: The second gerund, in अम्, and its many compounds; the infinitive in तुम्, made as the first future is made; and Kāle's list of the कृत् affixes that make nouns.
 ---
 
-This chapter finishes the forms made from a root by a कृत् affix that are not
-declined. There are two of them. The *gerund in अम्*, नायम् "having led", has
+This chapter finishes the account of the forms made by a कृत् affix that are not
+declined. Two of them remain. The *gerund in अम्*, नायम् "having led", has
 the meaning of the gerund in त्वा, but it is used in a narrower set of
 constructions, nearly all of them compounds. The *infinitive*, नेतुम् "to lead",
 is the form a verb takes when it depends on another verb, as in English "he
@@ -112,8 +112,9 @@ after creeper".
 
 The sense of repetition is not always present. When अग्रे, प्रथमम् or पूर्वम्
 stands before the verb, either gerund may be used for an action done first,
-with no repetition at all (@sutra[3.4.24]): अग्रेभोजं व्रजति or अग्रे भुक्त्वा
-व्रजति "he eats first and goes"; so प्रथमंभोजम्, पूर्वभोजम्.
+with no repetition at all (@sutra[3.4.24]): अग्रे भोजं व्रजति or अग्रे भुक्त्वा
+व्रजति "he eats first and goes"; so प्रथमं भोजम्, पूर्वं भोजम्. The two words
+are not compounded.
 
 In Kāle: @ref[763]–@ref[765].
 
@@ -262,7 +263,7 @@ the affix does.
 
 - **The markers.** ण् or ञ् brings वृद्धि, as in पाक (घञ्), कुम्भकार
   (अण्), पाचक (ण्वुल्), ग्राहिन् (णिनि). क् or ङ् forbids गुण: कृति
-  (क्तिन्), प्रज्ञ (क). ख् makes a preceding word in a vowel take म्
+  (क्तिन्), प्रज्ञ (क). ख् makes a preceding word that ends in a vowel take म्
   (@sutra[6.3.67]): प्रियंवद (खच्), मितंपच (खश्). An affix with none of
   these takes गुण: कर्तृ (तृच्), स्तव (अप्), भोजन (ल्युट्).
 - **यु and वु.** These are not sounds that survive: यु is replaced by अन and
@@ -362,7 +363,7 @@ to @sutra[3.4.45], the main verb repeats the root (@sutra[3.4.46]).
   युध्यन्ते (@sutra[3.4.52], @sutra[3.4.53]). @ref[772].
 - **A part of the body**, @sutra[3.4.54]–@sutra[3.4.55], one whose loss is not
   fatal: भ्रूविक्षेपं कथयति "he speaks with a frown"; but शिर उत्क्षिप्य, never
-  शिरउत्क्षेपम्. Or one wholly afflicted: उरःपेषं युध्यन्ते. @ref[773].
+  शिरउत्क्षेपम्. The part may also be one that is wholly afflicted: उरःपेषं युध्यन्ते. @ref[773].
 - **Pervasion**, @sutra[3.4.56]: विश्, पत्, पद्, स्कन्द्: गेहानुप्रवेशम्
   आस्ते "he goes into house after house", so गेहानुप्रपातम्, गेहानुस्कन्दम्.
   @ref[774].

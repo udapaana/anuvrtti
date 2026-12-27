@@ -18,7 +18,7 @@ double the root, and they all begin from the rules given here. We therefore
 take reduplication first, by itself, and then the third class that uses it.
 The roots of the third class are few, but several of the commonest verbs in
 the language are among them (दा "give", धा "put", हा "leave", भी "fear"), and
-most of them are irregular; they take the middle of the chapter. The seventh
+most of them are irregular; they take up the middle of the chapter. The seventh
 class comes last, and is the simpler of the two.
 
 ## Strong and weak terminations
@@ -66,8 +66,8 @@ itself is left as it was, and takes गुण or not according to the terminatio
 that follows.
 
 Six rules for one syllable look like a great many, but four of them say the
-same thing: the अभ्यास is made as plain as it can be. One consonant, not two;
-unaspirated, not aspirated; a palatal, not a guttural; a short vowel, not a
+same thing: the अभ्यास is made as plain as it can be. It has one consonant, not two;
+an unaspirated sound, not an aspirate; a palatal, not a guttural; a short vowel, not a
 long one. The grammar gives no reason for this, and none is
 offered here. Rules 2 and 6 are the two to watch.
 
@@ -378,8 +378,8 @@ before a stop, the nasal of the stop's row (@sutra[8.4.58]). So युञ्ज�
 र् or ऋ the strong न becomes ण (@sutra[8.4.2]): रुणद्धि, तृणेढि.
 
 **A nasal already in the root is dropped** after श्नम् (@sutra[6.4.23]).
-अञ्ज् "anoint" makes अनक्ति, भञ्ज् "break" भनक्ति, हिंस् "injure" हिनस्ति,
-इन्ध् "kindle" इनधै. In the weak forms the result looks like the root itself:
+अञ्ज् "anoint" has अनक्ति, भञ्ज् "break" has भनक्ति, हिंस् "injure" has हिनस्ति,
+and इन्ध् "kindle" has इनधै. In the weak forms the result looks like the root itself:
 अञ्ज्मः, इन्धे.
 
 The terminations are those of the second class, and the third plural keeps
@@ -451,7 +451,7 @@ rows:
 > A crow too lives long, and eats the offerings. — हितोपदेश 2.43
 
 भुङ्क्ते is the आत्मनेपद of भुज्, in the weak base भुञ्ज्; ज् becomes क्
-before the त् of -ते, and the nasal becomes ङ् before it.
+before the त् of -ते, and the nasal becomes ङ् before the क्.
 
 The imperative of the class, in brief: रुणद्धु, रुन्द्धि, रुणधानि; युनक्तु,
 युङ्ग्धि, युनजानि; हिनस्तु, हिन्धि, where the स् is lost before ध्
@@ -468,7 +468,7 @@ The reader may pass over this section on a first reading.
 - **तृह् "kill".** Before a strong termination that begins with a consonant
   the base तृणह् takes इ, and becomes तृणेह् (@sutra[7.3.92]): तृणेढि,
   तृणेक्षि, तृणेह्मि; but तृणहानि, before a vowel. Its ह् is treated as the
-  ह् of लिह् in the second class: तृण्ढः, तृंहन्ति. Kāle @ref[456] (b).
+  ह् of लिह् in the second class: तृण्ढः, तृंहन्ति. In Kāle: @ref[456] (b).
 - **उन्द् "wet"**, **कृत् "cut"**, **क्षुद् "pound"**, **तृद् "kill"**, **खिद्
   "suffer"** and **छृद् "shine"** are conjugated as भिद्: उनत्ति, कृणत्ति,
   क्षुणत्ति. उन्द् drops its own nasal and has an imperfect in औ: औनत्.

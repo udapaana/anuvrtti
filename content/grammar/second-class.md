@@ -16,8 +16,8 @@ forms; and every final consonant of a root meets every initial consonant of a
 termination, so the rules of sandhi work in nearly every form.
 
 We take the general rules first: the two grades of the base, and the sandhi at the
-join. Then the regular roots, those in vowels before those in consonants.
-Then the irregular roots, which in this class are many and common: अस् "be",
+join. Then come the regular roots, those in vowels before those in consonants.
+Last come the irregular roots, which in this class are many and common: अस् "be",
 ब्रू "speak", हन् "kill", इ "go", विद् "know".
 
 ## The general rules
@@ -129,8 +129,8 @@ And beside याहि and यातु the imperative has यातात्, 
 replaces -हि and -तु when the imperative expresses a wish for someone
 (@sutra[7.1.35]). The tables of later sections leave it out.
 
-So are conjugated ख्या "tell", पा "protect", भा "shine", स्ना "bathe", वा
-"blow" and the rest of Kāle's list.
+ख्या "tell", पा "protect", भा "shine", स्ना "bathe", वा
+"blow" and the rest of Kāle's list are conjugated in the same way.
 
 ### Roots in इ, उ and ऋ
 
@@ -164,7 +164,7 @@ In Kāle: @ref[420] on roots in आ; @ref[421] on वी, नु and जाग�
 
 ## Roots in consonants
 
-The table of द्विष् "hate" shows every rule of the first section at once: गुण in
+The table of द्विष् "hate" shows several rules of the first section at once: गुण in
 the strong cells, rule 4 in द्वेक्षि, rule 5 in द्वेष्टि and द्विष्ठः, and
 the third plural -अन्ति added to the bare weak root.
 
@@ -184,12 +184,12 @@ pada: A
 gloss: hate
 ```
 
-In the आत्मनेपद the second plural is द्विड्ढ्वे: ष् before ध् is ड् at the
+In the आत्मनेपद the second plural is द्विड्ढ्वे: ष् becomes ड् before ध्, as at the
 end of a word, and the ध् becomes ढ् after it. द्विष् may also take -उस् in
 the third plural of the imperfect (@sutra[3.4.112]): अद्विषन् or अद्विषुः.
 
 The roots in ह् and in palatals add rules 3 and 4. The reader should work
-each cell of the next table before reading it.
+out each cell of the next table before reading it.
 
 ```verbforms
 cells: [3.s, 3.d, 2.s, 3.p]
@@ -358,7 +358,7 @@ bases serve.
 ### इ "go"
 
 इ has गुण in the strong forms, एति, and becomes य् before a weak vowel
-(@sutra[6.4.81]): यन्ति, not इयन्ति. The augment and the root combine to ऐ
+(@sutra[6.4.81]): यन्ति, not इयन्ति. The augment and the root combine into ऐ
 (@sutra[6.1.90]): ऐत्, ऐम, but आयन् and आयम् before a vowel.
 
 ```verbforms
@@ -486,8 +486,8 @@ rows:
   वार्त्तिक, optionally before a weak vowel: मार्जन्ति or मृजन्ति. @ref[433].
 - वश् "wish" changes व to उ before a weak termination (@sutra[6.1.16]):
   वष्टि, उष्टः, उशन्ति; imperfect औष्टाम्. @ref[435].
-- शी "lie" has गुण before every termination (@sutra[7.4.21]), and the third
-  plural, outside the potential, takes र् before it (@sutra[7.1.6]): शेते,
+- शी "lie" has गुण before every termination (@sutra[7.4.21]), and in the third
+  plural, outside the potential, र् is put before the ending (@sutra[7.1.6]): शेते,
   शेरते, अशेरत. @ref[438].
 - सू "give birth" never takes गुण (@sutra[7.3.88]): सूते, सुवै.
   @ref[439].

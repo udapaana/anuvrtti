@@ -13,7 +13,7 @@ little to learn about their form; what has to be learned is which words they
 are, and what a few of them do to the words beside them.
 
 We need one definition first, that of the अव्यय, because the grammar decides
-by it, and not by meaning, which words are left without endings. Then the
+by it, and not by meaning, which words are left without endings. Then come the
 prepositions, which do more to a sentence than any other indeclinable: they
 are joined to the verb, and change its meaning and sometimes its sounds. The
 adverbs come next, and with them the case forms that serve as adverbs. The
@@ -398,7 +398,7 @@ aorist (@sutra[3.3.175]), without the augment (@sutra[6.4.74]): मा गमः
 go". With मा स्म the imperfect is allowed beside the aorist
 (@sutra[3.3.176]), again without the augment. Kāle's example has the aorist:
 मा स्म शोके मनः कृथाः "do not set your mind on grief". The poets use मा स्म
-with the optative too, for which the rules make no provision:
+with the potential too, for which the rules make no provision:
 
 > निरुत्साहं निरानन्दं निर्वीर्यम् अरिनन्दनम् । मा स्म सीमन्तिनी काचिज्
 > जनयेत् पुत्रम् ईदृशम्

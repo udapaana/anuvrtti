@@ -22,8 +22,8 @@ added, when the action is prompted by someone (@sutra[3.1.26]). The one who
 prompts it is the *हेतु* (@sutra[1.4.55]); the causal is also called
 *णिजन्त*, "ending in णिच्".
 
-बुध् "wake, know" gives us बोधयति "makes wake, makes know"; कृ "do" gives us
-कारयति "makes do, has done"; पा "drink" gives पाययति "makes drink". Any root
+बुध् "wake, know" gives us बोधयति "wakes someone, makes someone know"; कृ "do" gives us
+कारयति "makes someone do, has something done"; पा "drink" gives us पाययति "makes someone drink". Any root
 of any class may take the affix, and the root so formed is itself a root
 (@sutra[3.1.32]), to be conjugated like any other.
 
@@ -124,9 +124,11 @@ rows:
   - { root: ज्वल्, dhatu: { aupadeshika: 'jvala~', gana: Bhvadi, sanadi: [Ric] }, lakara: लट्, pada: P, gloss: kindle }
 ```
 
-Kāle's rule on यम् reverses the धातुपाठ. The धातुपाठ makes यम् मित्
-except in the sense "serve food" (यमोऽपरिवेषणे): so नियमयति "restrains",
-but यामयति "serves food".
+The धातुपाठ denies the name मित् to यम्, except in the sense "serve food"
+(यमोऽपरिवेषणे); the काशिका reads the rule so on @sutra[1.3.89]. So यामयति, and
+with आ, आयामयते "stretches", keep the long vowel, and यमयति "serves food" has
+the short one. नियमयति "restrains" has a short vowel too, and the grammarians
+derive it not from the causal but from the noun नियम.
 
 In Kāle: @ref[602] on the base, @ref[603] on the मित् roots, with the
 घटादि list in its note.

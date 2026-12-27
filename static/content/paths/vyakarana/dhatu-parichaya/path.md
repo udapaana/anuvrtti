@@ -20,7 +20,7 @@ A root is not a word, and cannot be used alone. For "he cooks" we take the root 
 
 This path shows you:
 - What a dhātu looks like and how to read it
-- How the ~2000 roots are organized into ten classes
+- How the roots, about 2000, are organised into ten classes
 - How a verb is derived, in outline
 
 ---
@@ -40,8 +40,8 @@ The rule names a class. Whatever stands in the list that begins with @deva[भ�
 A root is listed with letters called @deva[इत्], markers. They are not pronounced, but each says something about the root.
 
 Take @deva[भू]:
-- Just @deva[भ्] + @deva[ऊ]. No markers.
-- It is a root in a long vowel.
+- It is made of @deva[भ्] and @deva[ऊ], and has no markers.
+- It ends in a long vowel.
 
 Take @deva[डुपचँष्]:
 - @deva[डु] allows the affix @deva[क्त्रि], by @ref[3.3.88]: @deva[पक्त्रिम] "ripened by cooking"
@@ -55,7 +55,7 @@ In a derivation we use @deva[पच्] alone. The markers need not be learned n
 
 ## concept - The Ten Classes
 
-The ~2000 roots are organized into ten groups called @deva[गण] (gaṇa — class). Each class is named after its first root:
+The roots, about 2000, are organised into ten groups, each called @deva[गण], "class". Each class is named after its first root:
 
 | Class | Named after    | Called        |
 |-------|---------------|---------------|
@@ -70,7 +70,7 @@ The ~2000 roots are organized into ten groups called @deva[गण] (gaṇa — c
 | 9     | @deva[क्री]   | @deva[क्र्यादि] |
 | 10    | @deva[चुर्]   | @deva[चुरादि] |
 
-The class decides what stands between the root and the ending. This affix is called @deva[विकरण]. @deva[भवति] and @deva[तुदति] are both third person singular of the present, but @deva[भू] is of Class 1 and takes @deva[शप्], and @deva[तुद्] is of Class 6 and takes @deva[श].
+The class decides which affix stands between the root and the ending. This affix is called @deva[विकरण]. @deva[भवति] and @deva[तुदति] are both third person singular of the present, but @deva[भू] is of Class 1 and takes @deva[शप्], and @deva[तुद्] is of Class 6 and takes @deva[श].
 
 ---
 
@@ -118,7 +118,7 @@ Step 5 — @deva[ओ] stands before @deva[अ], and becomes @deva[अव्]:
 @deva[ओ] + @deva[अ] → @deva[अव] (before a vowel, @deva[ओ] becomes @deva[अव्])
 @deva[भव] + @deva[ति] = @deva[भवति] ✓
 
-Many verbs are derived by these steps: **root → @deva[विकरण] → ending**.
+Many verbs are derived by these steps: first the **root**, then the @deva[विकरण], then the **ending**.
 
 In one view:
 
@@ -152,8 +152,8 @@ Some of these are related to English words: @deva[भू] to "be", and @deva[स
 In short:
 
 - A @deva[धातु] is a root, and every verb is built from one
-- ~2000 roots are grouped into 10 classes (@deva[गण])
+- About 2000 roots are grouped into 10 classes (@deva[गण])
 - Each class has its @deva[विकरण], which stands before the ending
-- Derivation: root + class marker + ending, with phonological adjustments
+- A form is derived from the root, the class marker and the ending, with changes of sound
 
 The next path, on the present tense, gives the rule for each step of @deva[भवति].

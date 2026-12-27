@@ -6,7 +6,7 @@ titleSanskrit = "शतृशानचौ"
 label = "शतृ"
 track = "grammar"
 category = "kridanta"
-description = "Derive @term[sat] (@deva[शतृ] and @deva[शानच्]) @term[kṛdanta]. Verbal adjectives for ongoing action."
+description = "Derive the @term[sat] @term[kṛdanta] (@deva[शतृ] and @deva[शानच्]), verbal adjectives for ongoing action."
 difficulty = "intermediate"
 estimatedTime = "3 hours"
 prerequisites = ["tinganta-lat", "dhatu-ganas"]
@@ -44,16 +44,16 @@ The @deva[शतृ] stem ends in -@deva[अत्] (weak) or -@deva[अन्�
 
 **Key Terms:** @deva[लट्], @deva[शतृ], @deva[शानच्]
 
-The affixes @deva[शतृ] and @deva[शानच्] substitute for @deva[लट्] when the participle agrees with a word **not** in the Nominative case (i.e., when it serves as an adjective in oblique cases).
+The affixes @deva[शतृ] and @deva[शानच्] substitute for @deva[लट्] when the participle agrees with a word that is **not** in the nominative case, that is, when it describes a noun in an oblique case.
 
-**Key point:** The participle replaces the finite verb when describing a noun in a non-nominative role:
+**Key point:** The participle replaces the finite verb when it describes a noun in a case other than the nominative:
 
 - @deva[पचन्तं देवदत्तं पश्य] "Behold Devadatta **who is cooking**" (Acc.)
 - @deva[पचता कृतम्] "Done **by one who is cooking**" (Inst.)
 - @deva[गच्छन्तं बालं रक्ष] "Protect the child **who is going**" (Acc.)
 - @deva[हसतः नरस्य] "Of the man **who is laughing**" (Gen.)
 
-Without the participle, you'd need a relative clause: @deva[यः पचति तं देवदत्तं पश्य].
+Without the participle, you would need a relative clause: @deva[यः पचति तं देवदत्तं पश्य].
 
 ---
 
@@ -61,7 +61,7 @@ Without the participle, you'd need a relative clause: @deva[यः पचति 
 
 **Key Terms:** @deva[शतृ], @deva[शानच्], @deva[सम्बोधन]
 
-@deva[शतृ] and @deva[शानच्] substitute for @deva[लट्] even with Nominative case when in Vocative address.
+@deva[शतृ] and @deva[शानच्] substitute for @deva[लट्] even with the nominative case, when it is used in address.
 
 - @deva[हे पचन्] "O thou who art cooking"
 - @deva[हे पचमान] "O thou who art cooking" (middle)
@@ -73,7 +73,7 @@ Without the participle, you'd need a relative clause: @deva[यः पचति 
 
 **Key Terms:** @deva[शतृ], @deva[परस्मैपद]
 
-The substitutes of @deva[ल] are called @deva[परस्मैपद]. @deva[शतृ] creates **active** participles and is used with @deva[परस्मैपद] verbs:
+The substitutes for @deva[ल] are called @deva[परस्मैपद]. @deva[शतृ] creates **active** participles and is used with @deva[परस्मैपद] verbs:
 
 - @deva[भू] (P.) → @deva[भवत्] "being"
 - @deva[गम्] (P.) → @deva[गच्छत्] "going"
@@ -93,7 +93,7 @@ Affixes ending in @deva[आन] (@deva[शानच्] and @deva[कानच�
 - @deva[कृ] (U.) → @deva[कुर्वाणः] "doing" (Ā. participle)
 - @deva[मन्] (Ā.) → @deva[मन्वानः] "thinking"
 
-The @deva[शानच्] participle always ends in @deva[-मान] / @deva[-आन] and declines like a regular @deva[अ]-stem adjective.
+The @deva[शानच्] participle always ends in @deva[-मान] / @deva[-आन] and is declined like a regular @deva[अ]-stem adjective.
 
 ---
 
@@ -101,9 +101,9 @@ The @deva[शानच्] participle always ends in @deva[-मान] / @deva[-
 
 **Key Terms:** @deva[शतृ], @deva[शानच्], @deva[सत्]
 
-These two — @deva[शतृ] and @deva[शानच्] — are collectively called @deva[सत्]. This technical name allows other rules to refer to both participles together.
+These two, @deva[शतृ] and @deva[शानच्], are collectively called @deva[सत्]. This technical name allows other rules to refer to both participles together.
 
-They replace not only Present tense but sometimes **Future** too:
+They replace not only the present tense but sometimes the **future** too:
 
 - Present: @deva[कुर्वन्] "doing (now)"
 - Future: @deva[करिष्यन्] "about to do, going to do"
@@ -130,7 +130,7 @@ The vowel of @deva[गम्], @deva[हन्], @deva[जन्], @deva[खन�
 
 **Key Terms:** @deva[गुण], @deva[शतृ]
 
-@deva[गुण] replaces a final @deva[इक्] vowel of a stem before @deva[सार्वधातुक] and @deva[आर्धधातुक] affixes. @deva[शतृ] and @deva[शानच्] are @deva[सार्वधातुक], and so @deva[शप्] stands between the root and the affix, and the @deva[गुण] is before @deva[शप्]:
+@deva[गुण] replaces a final @deva[इक्] vowel of a stem before @deva[सार्वधातुक] and @deva[आर्धधातुक] affixes. @deva[शतृ] and @deva[शानच्] are @deva[सार्वधातुक], and so the class affix stands between the root and them, @deva[शप्] in the first two examples and @deva[उ] in the third. The @deva[गुण] is before the class affix:
 
 - @deva[भू] + @deva[शतृ] → @deva[भो] → @deva[भवत्] (by @deva[गुण] and @deva[अवादेश])
 - @deva[नी] + @deva[शतृ] → @deva[ने] → @deva[नयत्] (by @deva[गुण] and @deva[अयादेश])
@@ -140,7 +140,7 @@ The vowel of @deva[गम्], @deva[हन्], @deva[जन्], @deva[खन�
 
 ## concept - Declension of @deva[शतृ] Participles
 
-The @deva[शतृ] participle declines like a consonant stem with strong/weak alternation:
+The @deva[शतृ] participle is declined like a consonant stem, with strong and weak forms:
 
 **@deva[भवत्] "being" — Masculine:**
 
@@ -172,15 +172,15 @@ Prose uses participles where English would often have a clause with "who" or "wh
 
 **1. Adjectival use:**
 
-- @deva[गच्छन् नरः पतति] "The **going** man falls" (= "The man who is going falls")
+- @deva[गच्छन् नरः पतति] "The **going** man falls" (that is, "The man who is going falls")
 - @deva[हसन्ती बाला खेलति] "The **laughing** girl plays"
 
 **2. Circumstantial (absolute) use:**
 
-- @deva[पठन् जानाति] "**While reading**, he knows" (= "He learns by reading")
+- @deva[पठन् जानाति] "**While reading**, he learns" (that is, "He learns by reading")
 - @deva[गच्छन् पश्यति] "**While going**, he sees"
 
-**3. With @deva[सति] (locative absolute):**
+**3. The locative absolute:**
 
 - @deva[सूर्ये उदयति] "**When the sun is rising**" (locative participle)
 - @deva[राजनि गच्छति] "**When the king is going**"

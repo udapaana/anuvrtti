@@ -18,7 +18,7 @@ that each member is still a पद.
 ## Five formations
 
 **Definition.** A *वृत्ति* is a formation that says in one word what would
-otherwise need several, and which must therefore be expounded by a phrase.
+otherwise need several, and that must therefore be expounded by a phrase.
 Kāle counts five.
 
 - कृद्वृत्ति: a word made from a root by a primary suffix, as कर्तृ "doer"
@@ -70,8 +70,8 @@ compound, it is taken apart one join at a time.
 > fortune to you, increaser of the house of इक्ष्वाकु. —
 > रामायण [1.41.21](/reader/text/ramayana?part=1.41&section=1.41.21)
 
-The verse has four compounds. In इक्ष्वाकुकुलवर्धन the first member,
-इक्ष्वाकुकुल "the house of इक्ष्वाकु", is itself a compound. The other three
+The verse has three compounds. In इक्ष्वाकुकुलवर्धन the first member,
+इक्ष्वाकुकुल "the house of इक्ष्वाकु", is itself a compound. The other two
 show the rules of the next section: मनोरथ is मनस् + रथ, महारथ is महत् + रथ.
 
 In Kāle: @ref[180], and the note on the word समास "thrown together".
@@ -177,7 +177,7 @@ inner ending and treating the first member as a पद, give us राजपु�
 **The obligatory compound.** Since compounding is optional, the विग्रह and the
 compound are both correct Sanskrit, and they mean the same. But some compounds
 have no विग्रह in their own words. The सिद्धान्तकौमुदी's definition, which
-Kāle quotes: अविग्रहो नित्यसमासः अस्वपदविग्रहो वा, "an obligatory compound is
+Kāle quotes, is अविग्रहो नित्यसमासः अस्वपदविग्रहो वा, "an obligatory compound is
 one with no विग्रह, or one whose विग्रह is not in its own words." Two of
 Kāle's examples:
 

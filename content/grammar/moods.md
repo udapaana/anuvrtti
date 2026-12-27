@@ -165,7 +165,7 @@ three more.
   (@sutra[3.3.169]): त्वं कन्यां वहेः, त्वं कन्याया वोढा, or त्वया कन्या
   वोढव्या "you are fit to marry the girl".
 - **Ability.** When a person is able to do it, the potential or the
-  potential participle (@sutra[3.3.172]): भारं त्वं वहेः or भारस् त्वया
+  potential participle may be used (@sutra[3.3.172]): भारं त्वं वहेः or भारस् त्वया
   वोढव्यः "you can carry the load".
 - **After an hour.** When the act is to be done after a मुहूर्त, about an
   hour, the potential, the imperative or the potential participle may be used
@@ -209,7 +209,7 @@ the same person, the infinitive is used (@sutra[3.3.158]), भोक्तुम
 
 **Hope.** When the speaker makes known his desire, the potential is used
 (@sutra[3.3.153]): कामो मे भुञ्जीत भवान् "it is my wish that your honour
-should eat". Not with कच्चित्, which the same सूत्र excludes: कच्चित्
+should eat". It is not used with कच्चित्, which the same सूत्र excludes: कच्चित्
 जीवति "I hope he is alive", with the present.
 
 **Expectation.** With a verb meaning "think likely", the potential or the
@@ -220,15 +220,15 @@ honour will eat". With यद्, Kāle gives the potential: सम्भाव�
 
 **The time has come.** With काल, समय or वेला, "time", the infinitive is
 used (@sutra[3.3.167]): कालो भोक्तुम् "it is time to eat". But if the clause
-is introduced by यद्, the potential (@sutra[3.3.168]): कालः, समयः or वेला
+is introduced by यद्, the potential is used (@sutra[3.3.168]): कालः, समयः or वेला
 यद् भुञ्जीत भवान् "it is time that your honour ate".
 
 **Censure and wonder.** With a word made from किम्, where blame is meant,
-the potential or the second future (@sutra[3.3.144]): को हरिं निन्देत् or
+the potential or the second future is used (@sutra[3.3.144]): को हरिं निन्देत् or
 निन्दिष्यति "who would speak ill of हरि?" Where wonder is meant, the second
-future, unless यदि is used (@sutra[3.3.151]): आश्चर्यम् अन्धो नाम कृष्णं
-द्रक्ष्यति "a wonder, that a blind man should see कृष्ण!", but आश्चर्यं यदि
-साधु अधीयीत "a wonder, if he studies well". The chapter on the tenses has
+future is used, unless the clause has यदि (@sutra[3.3.151]): आश्चर्यम् अन्धो नाम कृष्णं
+द्रक्ष्यति "it is a wonder that a blind man should see कृष्ण!", but आश्चर्यं यदि
+साधु अधीयीत "it will be a wonder if he studies well". The chapter on the tenses has
 both rules with the future in view.
 
 In Kāle: @ref[952], @ref[954], @ref[955], @ref[956], @ref[957], and @ref[958]
@@ -279,7 +279,7 @@ Wherever the potential could be used for a condition and its consequence,
 the conditional is used instead if the act did not, or will not, take place
 (@sutra[3.3.139]): सुवृष्टिश् चेद् अभविष्यत् तदा सुभिक्षम् अभविष्यत् "if
 there had been good rain, there would have been plenty of food". The
-सिद्धान्तकौमुदी explains that the rule is of the future; @sutra[3.3.140]
+सिद्धान्तकौमुदी explains that the rule concerns the future; @sutra[3.3.140]
 extends it to the past. So the conditional names no time of its own: it
 names an act that did not happen, at whatever time the sentence is about.
 Kāle adds that it is used in both clauses, the condition and the
@@ -300,12 +300,12 @@ the particular rules of the last section, and the potential is still allowed
 (@sutra[3.3.141]). Kāle gives three cases.
 
 - In a question of reproach: कथं नाम तत्रभवान् धर्मम् अत्यक्ष्यत् or
-  त्यजेत् "how could your honour have abandoned your duty?"
+  त्यजेत् "how could his honour have abandoned his duty?"
 - With उत, अपि and जातु. Kāle quotes two verses of the भट्टिकाव्य (21.3–4)
   in which the conditional follows जातु again and again: क्रूरं जातु
   अवदिष्यत् "would he ever have spoken harshly?"
 - In wonder, with यच्च, यत्र or यदि, when the act did not take place
-  (@sutra[3.3.150]): आश्चर्यं यत्र स्त्री कृच्छ्रे अवर्त्स्यत् "a wonder,
+  (@sutra[3.3.150]): आश्चर्यं यत्र स्त्री कृच्छ्रे अवर्त्स्यत् "it is a wonder
   that a woman should have lived in hardship" (भट्टिकाव्य 21.8).
 
 In Kāle: @ref[961] and @ref[962].

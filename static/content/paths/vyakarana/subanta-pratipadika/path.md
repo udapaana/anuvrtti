@@ -6,7 +6,7 @@ titleSanskrit = "प्रातिपदिकम्"
 label = "प्रातिपदिकम्"
 track = "grammar"
 category = "subanta"
-description = "Understand @term[prātipadika] before adding @term[sup]. What qualifies as a @term[prātipadika] and how stems are classified."
+description = "What qualifies as a @term[prātipadika], to which @term[sup] is added, and how stems are classified."
 difficulty = "beginner"
 estimatedTime = "2 hours"
 prerequisites = ["introduction"]
@@ -23,7 +23,7 @@ In English the word "king" is used as it stands: "The king rules." The Sanskrit 
 | @deva[राज्ञा]  | @term[tṛtīyā] @term[ekavacana]   | "by the king"        |
 | @deva[राज्ञः]  | @term[ṣaṣṭhī] @term[ekavacana]   | "of the king"        |
 
-The bare form — the part that carries the meaning before any ending is attached — is called @term[prātipadika] (nominal stem).
+The bare form, the part that carries the meaning before any ending is attached, is called @term[prātipadika] (nominal stem).
 
 When the ending has been added it is a @deva[पद], a word.
 
@@ -82,11 +82,11 @@ A meaningful form (@deva[अर्थवत्]) that is neither a verbal root (
 
 There are three conditions, and all must hold:
 
-| Condition       | Meaning      | Why it's needed                                                                            |
+| Condition       | Meaning      | Why it is needed                                                                            |
 | --------------- | ------------ | ------------------------------------------------------------------------------------------ |
 | @deva[अर्थवत्]  | Has meaning  | Excludes meaningless sound sequences                                                       |
-| @deva[अधातु]    | Not a root   | Excludes @deva[भू], @deva[पच्], @deva[गम्] etc. — roots get verb endings, not case endings |
-| @deva[अप्रत्यय] | Not an affix | Excludes @deva[ति], @deva[सु], @deva[क्त्वा] etc. — affixes are parts, not stems           |
+| @deva[अधातु]    | Not a root   | Excludes @deva[भू], @deva[पच्], @deva[गम्] etc. Roots take verb endings, not case endings |
+| @deva[अप्रत्यय] | Not an affix | Excludes @deva[ति], @deva[सु], @deva[क्त्वा] etc. Affixes are parts, not stems           |
 
 **Examples of @deva[प्रातिपदिक]:**
 
@@ -100,13 +100,13 @@ There are three conditions, and all must hold:
 | @deva[गुरु]  | teacher | Meaningful, not a root, not an affix |
 | @deva[पितृ]  | father  | Meaningful, not a root, not an affix |
 
-**What does NOT qualify:**
+**What does not qualify:**
 
 | Form          | Why not                          |
 | ------------- | -------------------------------- |
-| @deva[भू]     | It's a @deva[धातु] (verbal root) |
-| @deva[ति]     | It's a @deva[प्रत्यय] (affix)    |
-| @deva[क्त्वा] | It's a @deva[प्रत्यय] (affix)    |
+| @deva[भू]     | It is a @deva[धातु] (verbal root) |
+| @deva[ति]     | It is a @deva[प्रत्यय] (affix)    |
+| @deva[क्त्वा] | It is a @deva[प्रत्यय] (affix)    |
 | random noise  | Not @deva[अर्थवत्] (no meaning)  |
 
 This covers the simple stems. The next sūtra covers those made with @deva[कृत्] affixes, with @deva[तद्धित] affixes, and by compounding.
@@ -117,7 +117,7 @@ This covers the simple stems. The next sūtra covers those made with @deva[क�
 
 **Key Terms:** @deva[कृत्], @deva[तद्धित], @deva[समास], @deva[प्रातिपदिक]
 
-Forms ending in @deva[कृत्] affixes, @deva[तद्धित] affixes, or compounds (@deva[समास]) are also called @deva[प्रातिपदिक].
+Forms that end in @deva[कृत्] or @deva[तद्धित] affixes, and compounds (@deva[समास]), are also called @deva[प्रातिपदिक].
 
 The word @deva[च], "and", adds these to the stems of @ref[1.2.45]. A @deva[कृत्] form contains an affix, and the whole is nevertheless a stem.
 
@@ -199,7 +199,7 @@ Many of these endings contain @deva[इत्] letters (markers) that are delete
 | @deva[शस्] | @deva[श्] | @deva[अस्] | @deva[श्] triggers special rules             |
 | @deva[टा]  | @deva[ट्] | @deva[आ]   | @deva[ट्] marks this as a replacement target |
 
-These 21 endings attach to stems after @deva[ङी], @deva[आप्], or directly after the @deva[प्रातिपदिक] — as the previous sutra @ref[4.1.1] says.
+These 21 endings come after @deva[ङी] or @deva[आप्], or directly after the @deva[प्रातिपदिक], as the previous sūtra, @ref[4.1.1], says.
 
 ---
 
@@ -207,7 +207,7 @@ These 21 endings attach to stems after @deva[ङी], @deva[आप्], or direc
 
 **Key Terms:** @deva[ङी], @deva[आप्], @deva[प्रातिपदिक]
 
-The @deva[सुप्] endings (and the operations taught from this point forward) come after @deva[ङी], @deva[आप्], or directly after a @deva[प्रातिपदिक].
+The @deva[सुप्] endings (and the operations taught from this point forward) come after @deva[ङी] or @deva[आप्], or directly after a @deva[प्रातिपदिक].
 
 This is an @deva[अधिकार], a heading. The affixes taught under it, in Books 4 and 5, come after a @deva[प्रातिपदिक].
 
@@ -221,11 +221,11 @@ Some stems first take a feminine affix:
 | @deva[बाल] "boy"    | @deva[टाप्] → @deva[आ] | @deva[बाला] "girl"           | @deva[बाला] + @deva[सु] = @deva[बाला]       |
 | @deva[कर्तृ] "doer" | @deva[ङीप्] → @deva[ई] | @deva[कर्त्री] "female doer" | @deva[कर्त्री] + @deva[सु] = @deva[कर्त्री] |
 
-The @deva[आप्] group includes @deva[टाप्], @deva[डाप्], and @deva[चाप्] — three feminine suffixes that all reduce to @deva[आ] after their marker letters are deleted.
+The @deva[आप्] group includes @deva[टाप्], @deva[डाप्] and @deva[चाप्], three feminine suffixes that all reduce to @deva[आ] after their marker letters are deleted.
 
 **The order is:**
 
-@deva[प्रातिपदिक] → (optionally add @deva[ङी]/@deva[आप्]) → add @deva[सुप्] ending → apply sound changes → @deva[पद]
+First comes the @deva[प्रातिपदिक], then @deva[ङी] or @deva[आप्] if there is one, and then the @deva[सुप्] ending. The sound changes are made, and the result is a @deva[पद].
 
 ---
 
@@ -315,17 +315,17 @@ Each class of stem has its own path. Those in @deva[अ] are the commonest, and 
 
 ---
 
-## concept - What's Next?
+## concept - What Comes Next
 
 In this path we have seen:
 
 | Concept           | What you learned                                                     |
 | ----------------- | -------------------------------------------------------------------- |
-| @deva[प्रातिपदिक] | The nominal stem — a meaningful form that is not a root or affix     |
+| @deva[प्रातिपदिक] | The nominal stem, a meaningful form that is not a root or affix     |
 | Three sources     | @deva[कृत्], @deva[तद्धित], @deva[समास] (plus basic underived stems) |
 | @deva[सुप्]       | The 21 case endings (7 cases x 3 numbers)                            |
 | @deva[विभक्ति]    | The technical name for case endings                                  |
-| @deva[पद]         | A complete word — stem + ending                                      |
+| @deva[पद]         | A complete word, a stem with its ending                                      |
 | Stem classes      | Stems classified by final sound determine declension patterns        |
 
 The next path is the **A-stem Declension**, with @deva[देव] and @deva[वन]. After it come the feminine stems in @deva[आ], the stems in @deva[इ] and @deva[उ], and the stems in a consonant.

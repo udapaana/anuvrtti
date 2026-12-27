@@ -39,7 +39,7 @@ Whether the linking vowel @deva[इ] (@deva[इट्]) appears depends on the r
 
 **Key Terms:** @deva[तुमुन्], @deva[क्रिया], @deva[क्रियार्था]
 
-The affixes @deva[तुमुन्] and @deva[ण्वुल्] are placed after a verbal root when the word in construction is another verb denoting an action performed **for the sake of** that future action.
+The affixes @deva[तुमुन्] and @deva[ण्वुल्] are placed after a verbal root to express a future action, when the word in construction is another verb denoting an action performed **for the sake of** that action.
 
 **Examples:**
 
@@ -47,7 +47,7 @@ The affixes @deva[तुमुन्] and @deva[ण्वुल्] are placed a
 - @deva[पठितुं गच्छति] "he goes **to study**"
 - @deva[जीवितुं खादति] "he eats **to live**"
 
-With a verb of wishing the affix is by @ref[3.3.158], @deva[द्रष्टुम् इच्छति] "he wishes to see", and with "be able" by @ref[3.4.65], @deva[कर्तुं शक्नोति] "he is able to do".
+With a verb of wishing the affix comes by @ref[3.3.158], as in @deva[द्रष्टुम् इच्छति] "he wishes to see", and with "be able" by @ref[3.4.65], as in @deva[कर्तुं शक्नोति] "he is able to do".
 
 The main verb expresses the actual action; the infinitive expresses its goal or purpose.
 
@@ -57,7 +57,7 @@ The main verb expresses the actual action; the infinitive expresses its goal or 
 
 **Key Terms:** @deva[तुमुन्], @deva[शक्], @deva[अर्ह्]
 
-The affix @deva[तुमुन्] is added to a verb when another verb with the following meanings governs it:
+The affix @deva[तुमुन्] is added to a verb when another verb with one of the following meanings governs it:
 
 | Governing verb | Meaning  | Example                                      |
 | -------------- | -------- | -------------------------------------------- |
@@ -78,9 +78,9 @@ With @deva[अर्ह्] it often makes a polite request: @deva[क्षन�
 
 **Key Terms:** @deva[आर्धधातुक], @deva[इट्]
 
-An @deva[आर्धधातुक] affix beginning with a consonant of @deva[वल्] (every consonant except @deva[य्]) gets the augment @deva[इट्] (= @deva[इ]).
+An @deva[आर्धधातुक] affix beginning with a consonant of @deva[वल्] (every consonant except @deva[य्]) gets the augment @deva[इट्] (that is, @deva[इ]).
 
-Since @deva[तुमुन्] begins with @deva[त्] (a @deva[वल्] consonant) and is @deva[आर्धधातुक], it receives @deva[इट्] for most roots:
+Since @deva[तुमुन्] begins with @deva[त्] (a @deva[वल्] consonant) and is @deva[आर्धधातुक], it receives @deva[इट्] after most roots:
 
 | Root        | + @deva[इट्] + @deva[तुम्] | Result                            |
 | ----------- | -------------------------- | --------------------------------- |
@@ -89,7 +89,7 @@ Since @deva[तुमुन्] begins with @deva[त्] (a @deva[वल्] co
 | @deva[भू]   | @deva[भू + इ + तुम्]       | @deva[भवितुम्] (after @deva[गुण]) |
 | @deva[जीव्] | @deva[जीव्] + @deva[इ] + @deva[तुम्] | @deva[जीवितुम्] |
 
-But certain roots are @deva[अनिट्] (see next rule) and do **not** take @deva[इट्].
+But certain roots are @deva[अनिट्] (see the next rule) and do **not** take @deva[इट्].
 
 ---
 
@@ -132,9 +132,9 @@ Whether a root is @deva[सेट्] or @deva[अनिट्] must be learned 
 
 **Key Terms:** @deva[वच्], @deva[स्वप्], @deva[सम्प्रसारण]
 
-The semi-vowels of @deva[वच्], @deva[स्वप्], and @deva[यजादि] verbs are vocalized (@deva[सम्प्रसारण]) when followed by an affix with indicatory @deva[क्].
+The semivowels of @deva[वच्], @deva[स्वप्] and @deva[यजादि] verbs are vocalised (@deva[सम्प्रसारण]) when followed by an affix with an indicatory @deva[क्].
 
-Since @deva[तुमुन्] does not have indicatory @deva[क्], @deva[सम्प्रसारण] does not apply here. So @deva[वच्] → @deva[वक्तुम्] (not \*@deva[उक्तुम्]). Compare with @deva[क्त]: @deva[वच्] → @deva[उक्त] (where @deva[क्] triggers @deva[सम्प्रसारण]).
+Since @deva[तुमुन्] does not have an indicatory @deva[क्], @deva[सम्प्रसारण] does not apply here. So @deva[वच्] gives us @deva[वक्तुम्], and not \*@deva[उक्तुम्]. Compare @deva[क्त]: @deva[वच्] gives us @deva[उक्त], where the @deva[क्] triggers @deva[सम्प्रसारण].
 
 ---
 
@@ -142,7 +142,7 @@ Since @deva[तुमुन्] does not have indicatory @deva[क्], @deva[�
 
 **Key Terms:** @deva[घु], @deva[मा], @deva[स्था]
 
-For @deva[घु] roots (@deva[दा], @deva[धा]) and @deva[मा], @deva[स्था], @deva[गा], @deva[पा], @deva[हा], @deva[सा] — @deva[ई] substitutes for the root vowel before a consonant-initial @deva[आर्धधातुक] affix with indicatory @deva[क्] or @deva[ङ्].
+For @deva[घु] roots (@deva[दा], @deva[धा]) and @deva[मा], @deva[स्था], @deva[गा], @deva[पा], @deva[हा] and @deva[सा], @deva[ई] substitutes for the root vowel before a consonant-initial @deva[आर्धधातुक] affix with an indicatory @deva[क्] or @deva[ङ्].
 
 @deva[तुमुन्] is not marked with @deva[क्] or @deva[ङ्], and so this rule does not apply to it. The @deva[आ] stays:
 
@@ -159,9 +159,9 @@ Compare the passive, where the affix @deva[यक्] is marked with @deva[क�
 
 **Key Terms:** @deva[स्वृ], @deva[सू], @deva[इट्]
 
-A @deva[वलादि] @deva[आर्धधातुक] affix **optionally** takes @deva[इट्] after certain roots: @deva[स्वृ], @deva[सू], @deva[धूञ्], and roots with indicatory long @deva[ऊ].
+A @deva[वलादि] @deva[आर्धधातुक] affix **optionally** takes @deva[इट्] after certain roots: @deva[स्वृ], @deva[सू], @deva[धूञ्] and roots with an indicatory long @deva[ऊ].
 
-This creates **optional forms** — both with and without @deva[इट्] are correct:
+This creates **optional forms**, with and without @deva[इट्], and both are correct:
 
 - @deva[स्वृ]: @deva[स्वर्तुम्] or @deva[स्वरितुम्]
 
@@ -174,7 +174,7 @@ The infinitive is used in these ways:
 **1. Purpose ("in order to"):**
 
 - @deva[ग्रामं गन्तुं व्रजति] "He goes in order to go to the village"
-- @deva[विद्यां ज्ञातुं पठति] "He studies in order to know the knowledge"
+- @deva[विद्यां ज्ञातुं पठति] "He studies in order to know the science"
 
 **2. Complement of ability/permission:**
 

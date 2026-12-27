@@ -27,7 +27,7 @@ reliability.
 After these come two matters of number and gender together: the words used
 only in the plural, and the words that have two genders.
 
-One preliminary. The अष्टाध्यायी does not teach the gender of most nouns; it
+One thing must be said first. The अष्टाध्यायी does not teach the gender of most nouns; it
 takes the gender as known. A few of its rules name the gender of what they
 make, and where one does we cite it. For the rest the tradition keeps
 separate lists of genders, and Kāle's hints are of that kind. Where we cite no
@@ -281,7 +281,7 @@ agrees with दाराः. (Before इति the visarga is lost: पितृ
 
 > इमाः स्फीतगुणा वर्षाः सुग्रीवः सुखम् अश्नुते
 >
-> These rains, so rich in their gifts, सुग्रीव enjoys at his ease. —
+> सुग्रीव enjoys at his ease these rains, so rich in their gifts. —
 > रामायण [4.27.37](/reader/text/ramayana?part=4.27&section=4.27.37)
 
 And a single line of the रामायण holds two more of them, in a list of the
@@ -315,7 +315,7 @@ gives three lists.
   ऊर्मि "wave", and about twenty more. रज्जु "rope" is one of them only at the
   end of a compound; alone it is feminine.
 - **Masculine and neuter** (@ref[360]): the longest list, some two hundred
-  words. Among them घृत "ghee", भूत "being", शृङ्ग "horn", अर्ध "half",
+  words. Among them are घृत "ghee", भूत "being", शृङ्ग "horn", अर्ध "half",
   आयुध "weapon", दण्ड "staff", गृह "house", देह "body", कमण्डलु "water-pot",
   पुस्तक "book", तोरण "arch", तृण "grass", आसन "seat", स्थान "place",
   विमान, आश्रम, चक्र "wheel", वज्र "thunderbolt", विष "poison", मास
@@ -338,7 +338,7 @@ In Kāle: @ref[359]–@ref[361].
 
 The reader may pass over this section on a first reading. Kāle closes each of
 his three main parts with a list of words whose gender follows no hint at all.
-They are given here only in sample; the dictionary gives each word's gender.
+They are given here only as a sample; the dictionary gives each word's gender.
 
 - **Masculine** (@ref[349]), some ninety words: मरुत् "wind", ऋत्विज्
   "priest", ऋषि, मुनि, राशि "heap", ग्रन्थि "knot", बलि "offering", रवि
@@ -361,7 +361,7 @@ They are given here only in sample; the dictionary gives each word's gender.
   "offspring", मूल्य "price", दुःख "pain", दधि "curds", अक्षि "eye", सक्थि
   "thigh".
 
-Two cautions. The gender of a compound is not that of these lists but is
+Two cautions are needed. The gender of a compound is not that of these lists but is
 decided by the kind of compound; the chapters on compounds give it, and in
 particular the chapter on the changes at the end of a तत्पुरुष. And an adjective has no
 gender of its own: it takes that of the noun it qualifies.

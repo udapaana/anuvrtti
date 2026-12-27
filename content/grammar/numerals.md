@@ -122,7 +122,7 @@ they form a class of their own: the rules for them, below, are stated for
 These two are declined like pronouns, and they are treated in the chapter on
 words declined like pronouns. It is enough here to note the forms: एकः, एका,
 एकम्; द्वौ (masculine), द्वे (feminine and neuter), द्वाभ्याम्, द्वयोः. द्वि
-takes the अ of the pronouns in every case (@sutra[7.2.102]), and so declines
+takes the अ of the pronouns in every case (@sutra[7.2.102]), and so is declined
 as if its stem were द्व. एक is singular, though it has a plural in the sense
 "some"; द्वि is dual alone.
 
@@ -202,7 +202,7 @@ stems:
 
 The reader should check the table against the three rules: the first column
 shows rule 1, the fifth rule 2, and the rest rule 3. The locative षट्त्सु
-beside षट्सु is the त् that may be inserted after a final ड् before स्, by
+beside षट्सु has the त् that may be inserted after a final ड् before स्, by
 a rule of the chapter on consonant sandhi (@sutra[8.3.29]). Kāle's table prints अष्टन् as the nominative
 of अष्टन्, a slip for अष्टौ or अष्ट.
 
@@ -253,7 +253,7 @@ beside it in the same case, in the plural, or is put in the genitive:
 
 The dual and plural are used when the numeral is itself counted, as a unit:
 द्वे शते नारीणाम् "two hundreds of women", ब्राह्मणानां विंशतयः "many
-twenties of ब्राह्मण".
+twenties of ब्राह्मणs".
 
 > एकः शतं योधयति प्राकारस्थो धनुर्धरः
 > शतं शतसहस्राणि तस्माद् दुर्गं विशिष्यते

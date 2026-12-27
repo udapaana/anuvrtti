@@ -182,7 +182,7 @@ Some roots take @deva[त] directly (@deva[कृतम्], @deva[गतम्]
 
 ---
 
-## concept - What's Next
+## concept - What Comes Next
 
 With @deva[क्त] and @deva[क्तवतु] a reader can:
 

@@ -168,7 +168,7 @@ the chapter before this one says.
 
 - यज्, याच्, रुच्, प्रवच् and ऋच् keep their palatal (@sutra[7.3.66]): याज्य,
   याच्य, रोच्य, प्रवाच्य, अर्च्य.
-- वच् keeps it unless the word means a kind of word (@sutra[7.3.67]): वाच्य
+- वच् keeps it unless the participle is a name for something spoken (@sutra[7.3.67]): वाच्य
   "to be said", but वाक्य "a sentence". The table above gives both.
 - वञ्च् keeps it when it means "go" (@sutra[7.3.63]): वञ्च्य.
 - युज् keeps it with प्र and नि in the sense "able to be" (@sutra[7.3.68]):

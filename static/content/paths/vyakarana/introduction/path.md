@@ -339,7 +339,7 @@ The next paths use these terms to derive verbs, nouns and compounds.
 
 ---
 
-## concept - What's Next?
+## concept - What Comes Next
 
 Three paths may follow this one:
 

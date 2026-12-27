@@ -1036,6 +1036,6 @@ This pāda contains **93 sūtras** (1.3.1–1.3.93).
 
 ## concept - Summary
 
-This is the end of the third pāda, 93 sūtras.
+This is the end of the third pāda, which has 93 sūtras.
 
 Each has a short, a middle and a long explanation. The page of a sūtra shows the rules that it depends on.

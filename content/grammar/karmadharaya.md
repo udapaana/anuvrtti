@@ -110,7 +110,7 @@ out" and does not praise, there is no compound: उत्कृष्टो ग�
 > Lions, good men and elephants leave their place and go; crows, cowards and
 > deer meet their end where they are. — हितोपदेश 1.104
 
-**Words placed last by praise.** Before वृन्दारक, नाग and कुञ्जर, the words
+**Words placed last by praise.** Before वृन्दारक, नाग and कुञ्जर, which mean
 "eminent" (literally "chief", "elephant", "elephant"), the person praised
 comes first (@sutra[2.1.62]): नृपवृन्दारकः "an eminent king",
 तापसकुञ्जरः, पुरुषनागः. So too before मतल्लिका, मचर्चिका, प्रकाण्ड, उद्ध
@@ -160,7 +160,7 @@ grammarians", चरमराजः "the last king". By a वार्त्त�
 पश्चार्धः "the hinder part".
 
 When two of these words are compounded with each other, the second सूत्र applies,
-because of two rules in conflict the later prevails (@sutra[1.4.2]). So वीर
+because when two rules conflict the later prevails (@sutra[1.4.2]). So वीर
 comes first and एक second: वीरैकः. एकवीरः, which good authors use, is accounted for
 by the बहुलम् of @sutra[2.1.57].
 
@@ -309,8 +309,8 @@ king", ग्रामान्तरम्; चिन्मात्रम् "
 "boasting". यदृच्छा "chance" and कान्दिशीक "put to flight" are of the same
 list. There is no rule to learn here; the words are learned one by one.
 
-**मध्यमपदलोपी.** In some compounds the last member of a first member that is
-itself a compound is dropped. शाकपार्थिवः "a king (fond) of vegetables"
+**मध्यमपदलोपी.** In some compounds the first member is itself a
+compound, and its last member is dropped. शाकपार्थिवः "a king (fond) of vegetables"
 stands for शाकप्रियः पार्थिवः, and देवब्राह्मणः "a ब्राह्मण (who worships) the
 gods" for देवपूजको ब्राह्मणः. A वार्त्तिक on @sutra[2.1.60] allows the loss.
 The dropped word is the last of the first member, not the middle of the

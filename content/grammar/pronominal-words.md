@@ -127,7 +127,7 @@ and relates them to nothing; and उत्तराः कुरवः, the nort
 (@sutra[1.1.35]); **अन्तर** is one when it means "outer", or "a garment worn
 outside" (@sutra[1.1.36]). Both have the same three optional cells as
 पूर्व (@sutra[7.1.16]): स्वे or स्वाः "one's own people"; but स्वाः alone for
-"kinsmen". अन्तरे or अन्तराः गृहाः "the outer houses". A वार्त्तिक excepts
+"kinsmen"; and अन्तरे or अन्तराः गृहाः "the outer houses". A वार्त्तिक excepts
 अन्तर when it qualifies पुर् "town": अन्तरायां पुरि.
 
 ```forms
@@ -219,7 +219,7 @@ head; it loses it in the cases below, and is then declined like राम.
   संज्ञोपसर्जनीभूतास्तु न सर्वादयः). So also अतिकतरम् कुलम्, not -कतरत्.
 - When the compound is an instrumental तत्पुरुष (@sutra[1.1.30]):
   मासपूर्वाय "earlier by a month", not -पूर्वस्मै. Kāle adds that the
-  uncompounded phrase follows it: मासेन पूर्वाय.
+  uncompounded phrase follows the same rule: मासेन पूर्वाय.
 - When the compound is a द्वन्द्व (@sutra[1.1.31]): वर्णाश्रमेतराणाम् "of the
   castes, the orders, and the rest". In the nominative plural of a द्वन्द्व,
   however, the pronominal ending is allowed as an option (@sutra[1.1.32]):
@@ -293,8 +293,8 @@ what kind". The forms in -दृश are declined like राम, with the femini
 > परोक्षे कार्य-हन्तारं प्रत्यक्षे प्रिय-वादिनम् । वर्जयेत् तादृशं मित्रं
 > विष-कुम्भं पयोमुखम्
 >
-> One who spoils your work behind your back and speaks sweetly to your face:
-> shun a friend like that, a jar of poison with milk on top. — हितोपदेश 1.78
+> Shun the kind of friend who spoils your work behind your back and speaks
+> sweetly to your face: a jar of poison with milk on top. — हितोपदेश 1.78
 
 **"How many".** किम् takes the suffix -अति in the sense of number
 (@sutra[5.2.41]): कति "how many". Kāle adds तति "so many" and यति "as many",
@@ -388,7 +388,7 @@ The irregular cells each have a rule.
   as well.
 - Before र् इदम् becomes एत, and before थ्, इत (@sutra[5.3.4]): एतर्हि
   "now" (@sutra[5.3.16]), and with -थम् in place of -था (@sutra[5.3.24],
-  @sutra[5.3.25]), इत्थम् "thus", कथम् "how".
+  @sutra[5.3.25]), इत्थम् "thus"; किम् too takes -थम्, कथम् "how".
 - सर्व may become स before -दा (@sutra[5.3.6]): सदा "always".
 - तद् has तदानीम् beside तदा (@sutra[5.3.19]). Of a time not today,
   तद्, यद्, किम् may take -र्हि (@sutra[5.3.21]): तर्हि "then, therefore",
@@ -402,7 +402,7 @@ place, time and direction.
 - -अस्तात् (@sutra[5.3.27]), before which the same three may be cut the same
   way (@sutra[5.3.40]): पुरस्तात् "in front", अधस्तात् or अधरस्तात् "below",
   अवस्तात् or अवरस्तात् "behind".
-- -आत् to उत्तर, अधर, दक्षिण (@sutra[5.3.34]): उत्तरात्, अधरात्, दक्षिणात्.
+- -आत्, with उत्तर, अधर, दक्षिण (@sutra[5.3.34]): उत्तरात्, अधरात्, दक्षिणात्.
   दक्षिण takes -आ as well (@sutra[5.3.36]), and so does उत्तर
   (@sutra[5.3.38]); of what is far, both take -आहि (@sutra[5.3.37]):
   दक्षिणा, उत्तरा; दक्षिणाहि, उत्तराहि "far to the south, far to the north".

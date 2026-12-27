@@ -18,7 +18,7 @@ Most of the rules that change a first member stand in one part of
 पाणिनि's grammar: @sutra[6.3.1] opens a long section in which a following
 final member, an उत्तरपद, is the condition for each change. The rest are
 found among the rules of sandhi, where the sound they insert or change is
-treated. What the rules share is only that. Each names its
+treated. The rules share nothing more than this condition. Each names its
 own words, or its own meanings, and none of them extends to a word it does not
 name. So the chapter is a set of lists, and it is arranged by the kind of
 change: sounds inserted; स for सह and समान; the lengthened vowel; ष् and ण्
@@ -70,7 +70,7 @@ not for the case.
 
 **रात्रि.** Before a word made with a कृत् suffix, रात्रि takes the nasal or
 not (@sutra[6.3.72]): रात्रिंचर or रात्रिचर "night-rover, a demon",
-रात्रिमट or रात्र्यट. Before a suffix marked with ख्, such as खच्, it takes it always,
+रात्रिमट or रात्र्यट. Before a suffix marked with ख्, such as खच्, रात्रि always takes the nasal,
 by the general rule: रात्रिंमन्य "taking it for night".
 
 ### The स्
@@ -231,10 +231,10 @@ in every root noun from a root that ends in one (@sutra[6.1.71]). नीरु�
 > on, working their magic. —
 > रामायण [1.29.10](/reader/text/ramayana?part=1.29&section=1.29.10)
 
-**Before a suffix, in names.** Before the suffix वल, in a name
-(@sutra[6.3.118]): कृषीवल "farmer". Before मत् or वत् (@sutra[6.3.119]), when
+**Before a suffix, in names.** The vowel is lengthened before the suffix वल, in a name
+(@sutra[6.3.118]): कृषीवल "farmer"; and before मत् or वत् (@sutra[6.3.119]), when
 the first member has more than two vowels and the whole is a name: अमरावती,
-the city of इन्द्र, and इरावती, a river. But अजिरवती, since अजिर, खदिर,
+the city of इन्द्र, and इरावती, a river. But the vowel stays short in अजिरवती, since अजिर, खदिर,
 पुलिन, हंस, कारण्डव and चक्रवाक are excepted; व्रीहिमती, since व्रीहि has
 two vowels; and वलयवती "wearing bracelets", since it is not a name. शर, वंश,
 धूम, अहि, कपि, मुनि, शुचि and हनु lengthen though they have fewer vowels
@@ -251,12 +251,12 @@ is meant: प्रासाद "palace", प्राकार "rampart", besid
 
 **A prefix before काश.** A prefix ending in इ or उ lengthens it before काश
 (@sutra[6.3.123]): नीकाश "like", वीकाश "brightness", अनूकाश. प्र does not
-end in इ or उ, and so प्रकाश. The काशिका observes that this काश is made with
+end in इ or उ, and so we have प्रकाश. The काशिका observes that this काश is made with
 the suffix अच्, not with घञ्, and so falls outside the rule before it.
 
-**In names of persons.** अष्टन् before a final member in a name
+**In names.** अष्टन् lengthens its vowel before a final member in a name
 (@sutra[6.3.125]): अष्टापद "gold; a spider", but अष्टपुत्र "having eight
-sons". विश्व before नर, in a name (@sutra[6.3.129]): विश्वानर. विश्व before
+sons". So does विश्व before नर, in a name (@sutra[6.3.129]): विश्वानर; and also before
 मित्र, when a seer is meant (@sutra[6.3.130]): विश्वामित्र; but
 विश्वमित्र, of a boy who is not the seer. The विश्वा- of विश्वाराट्, seen in
 the chapter on consonant stems, is made by the सूत्र between these two
@@ -325,7 +325,7 @@ Three other words change their न् in the same way.
   "इन्द्र's vehicle", which belongs to him and is not carried.
 - पान "drink", when the compound names a people (@sutra[8.4.9]):
   सुरापाणाः "wine-drinkers", the easterners, क्षीरपाणाः "milk-drinkers", the
-  उशीनरs. When it means the drinking, or the vessel, optionally
+  उशीनरs. When it means the drinking, or the vessel, the change is optional
   (@sutra[8.4.10]): क्षीरपाण or क्षीरपान.
 - By a वार्त्तिक on the same सूत्र, गिरिणदी or गिरिनदी "mountain stream",
   चक्रणदी or चक्रनदी, चक्रणितम्बा or चक्रनितम्बा, and their like.

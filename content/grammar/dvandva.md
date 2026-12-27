@@ -81,7 +81,7 @@ stems:
 > passing away: whatever of this kind befalls anyone, is it not the work of
 > fate? — रामायण [2.19.20](/reader/text/ramayana?part=2.19&section=2.19.20)
 
-Four duals in one line. सुखदुःखे is neuter because दुःख is; the other three
+The first line has four duals. सुखदुःखे is neuter because दुःख is; the other three
 are masculine because क्रोध, अलाभ and अभव are. The reader will see in the
 next section that the poet could have made each of these a समाहार instead.
 
@@ -131,7 +131,7 @@ singular: समग्रयवम्, अच्छिद्रम्, वर्
 When a द्वन्द्व must be a समाहार, and when it may be, the grammar states
 in three lists.
 
-**Always a समाहार.** The द्वन्द्व of
+**Always a समाहार.** This is the rule for the द्वन्द्व of
 
 - parts of the body of a living being: पाणिपादम् (@sutra[2.4.2]);
 - players of instruments: मार्दङ्गिकपाणविकम् "drummers on the मृदङ्ग and
@@ -142,7 +142,7 @@ in three lists.
   are not things, and so रूपरसौ "form and flavour" is an इतरेतर;
 - rivers and countries, when their names differ in gender (@sutra[2.4.7]):
   गङ्गाशोणम् "the गङ्गा and the शोण", कुरुकुरुक्षेत्रम्. But गङ्गायमुने,
-  both feminine; and villages are excluded, जाम्बवशालूकिन्यौ;
+  with two feminines, is an इतरेतर; and villages are excluded, जाम्बवशालूकिन्यौ;
 - small creatures (@sutra[2.4.8]): यूकालिक्षम्;
 - creatures between which there is a natural enmity (@sutra[2.4.9]):
   अहिनकुलम्.
@@ -209,7 +209,7 @@ grammar supplies three others.
    seasons and lunar mansions in their order in the year (हेमन्तशिशिरवसन्ताः,
    कृत्तिकारोहिण्यौ).
 
-Two further वार्त्तिकs: the four castes in their order, ब्राह्मणक्षत्रियविट्शूद्राः,
+Two further वार्त्तिकs put the four castes in their order, ब्राह्मणक्षत्रियविट्शूद्राः,
 and brothers by age, the eldest first, युधिष्ठिरार्जुनौ.
 
 The words of the list राजदन्त and its fellows reverse the order these rules
@@ -326,7 +326,7 @@ form to be learned; Kāle lists them as irregular.
   वाङ्मनसे, अक्षिभ्रुवम्, दारगवम्, ऊर्वष्ठीवम्, पदष्ठीवम्, and three words
   for "day and night", नक्तंदिवम्, रात्रिंदिवम्, अहर्दिवम्; @ref[196] (c),
   @ref[192] (b). In ऋक्सामे the न् of सामन् is lost with the added अ. The
-  rest of the list, which is not of द्वन्द्वs, is in the chapter on the added
+  rest of the list, nearly all of other classes, is in the chapter on the added
   अ and other finals.
 - स्त्रीकुमारम्, उष्ट्रखरम्, उष्ट्रशशम्, दर्भशरम्, तृणोलपम्: further
   members of the list of fixed समाहारs (@sutra[2.4.11]); @ref[192] (a).

@@ -325,8 +325,8 @@ rows:
 तुद् is in the table to show a root the rule does not apply to: it ends in a
 consonant and is not one of the three, and has the ordinary form only.
 
-The rule does not apply to the perfect, whose endings are not among the four
-affixes it names, nor the special tenses, which have यक्.
+The rule applies neither to the perfect, whose endings are not among the four
+affixes it names, nor to the special tenses, which have यक्.
 
 In Kāle: @ref[596] (b). His footnote adds that नू and धू take वृद्धि here
 (नाविताहे, धाविताहे), though the chapter on the general tenses denies it to
@@ -376,9 +376,10 @@ rows:
 > Why is this medicine, which kills the poison of worry, not drunk? —
 > हितोपदेश, introduction 29
 
-अभावि is the impersonal aorist of भू, "it came to be", with the वृद्धि of
-rule 1; पीयते is the present passive of पा "drink", with the ई of the
-passive base.
+पीयते is the present passive of पा "drink", with the ई of the passive base.
+अभावि looks like the impersonal aorist of भू, "it came to be", but is not: it
+is the neuter of अभाविन् "what is not to be", as the भावि after it is of भाविन्
+"what is to be". Only the sense of the line decides.
 
 > अघानि ताडका तेन लज्जाभयविभूषणा
 >

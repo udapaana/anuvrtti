@@ -166,7 +166,7 @@ In the second and third singular of the imperative a second form in -तात�
 stands beside the plain one (सुनुतात्), used in a blessing
 (@sutra[7.1.35]); the tables give both.
 
-Roots in a consonant always have the conjunct before the उ, and so never
+Roots of the fifth class in a consonant always have the conjunct before the उ, and so never
 drop it. The next table sets them beside सु and चि.
 
 ```verbforms
@@ -217,9 +217,9 @@ The उ of the eighth class is not a शित् affix, and so it is आर्�
 1. Before a weak ending the अ of कर् becomes उ (@sutra[6.4.110]): कुरुतः,
    कुरुते.
 2. The उ of the sign is always dropped before व् and म् (@sutra[6.4.108]),
-   where सु only may drop it: कुर्वः, कुर्मः.
+   whereas after सु it may be kept: कुर्वः, कुर्मः.
 3. It is dropped before य् as well (@sutra[6.4.109]), and so the whole
-   परस्मैपद potential is on कुर्: कुर्यात्.
+   परस्मैपद potential is made on कुर्: कुर्यात्.
 4. The उ of कुर् is not lengthened before र् and a consonant
    (@sutra[8.2.79]), as it would be in a noun: कुर्वः, not कूर्वः.
 

@@ -26,7 +26,7 @@ The affix @deva[क्त] is pronounced @deva[त], as in @deva[कृतम्
 
 - An affix marked with @deva[क्] is called @deva[कित्].
 - By @ref[1.1.5] there is no @deva[गुण] or @deva[वृद्धि] before it.
-- So @deva[कृ] + @deva[क्त] gives @deva[कृत], while @deva[कृ] + @deva[तव्य], which has no such marker, gives @deva[कर्तव्य].
+- So @deva[कृ] + @deva[क्त] gives us @deva[कृत], while @deva[कृ] + @deva[तव्य], which has no such marker, gives us @deva[कर्तव्य].
 
 ---
 
@@ -42,7 +42,7 @@ Many roots are listed with such a vowel. @deva[गम्] is listed as @deva[ग
 
 Which vowel it is matters:
 - A root marked with @deva[इ] takes a nasal by @ref[7.1.58]: @deva[टुनदि] is @deva[नन्द्], as in @deva[नन्दति] "he rejoices".
-- A root marked with @deva[ऌ] takes @deva[अङ्] in the aorist by @ref[3.1.55]: @deva[गमॢ] gives @deva[अगमत्] "he went".
+- A root marked with @deva[ऌ] takes @deva[अङ्] in the aorist by @ref[3.1.55]: @deva[गमॢ] gives us @deva[अगमत्] "he went".
 
 ---
 
@@ -81,7 +81,7 @@ This is an exception to @ref[1.3.3]. Without it @deva[तस्] (third person d
 
 **Key Terms:** Adi, Ji, Tu, Du
 
-@deva[आदिर्ञिटुडवः] — The syllables @deva[ञि], @deva[टु], and @deva[डु] at the beginning of a term are @deva[इत्].
+@deva[आदिर्ञिटुडवः] — The syllables @deva[ञि], @deva[टु] and @deva[डु] at the beginning of a term are @deva[इत्].
 
 @sutra[1.3.5]
 
@@ -105,7 +105,7 @@ These markers stand at the beginning of a root, and each allows a particular aff
 
 An example is @deva[ष्वुन्], which makes the word for one who practises an art. The @deva[ष्] and the @deva[न्] are markers, and @deva[वु] is replaced by @deva[अक]: @deva[नर्तक] "dancer".
 
-The marker @deva[ष्] says how the feminine is made. By @ref[4.1.41] it is in @deva[ङीष्], which is @deva[ई]: @deva[नर्तकी].
+The marker @deva[ष्] says how the feminine is made. By @ref[4.1.41] it is made with @deva[ङीष्], which is @deva[ई]: @deva[नर्तकी].
 
 ---
 
@@ -119,10 +119,10 @@ The marker @deva[ष्] says how the feminine is made. By @ref[4.1.41] it is in
 
 This is why @deva[ण्वुल्] has no @deva[ण्] when it is pronounced. (Its @deva[वु] is replaced by @deva[अक], as in @deva[कारक].) Two of these markers cause @deva[वृद्धि]:
 
-- @deva[णित्], marked with @deva[ण्]: @deva[ण्वुल्] after @deva[कृ] gives @deva[कारक], by @ref[7.2.115]
-- @deva[ञित्], marked with @deva[ञ्]: @deva[ञ्य] after @deva[शण्डिक] gives @deva[शाण्डिक्य], by @ref[7.2.117]
+- @deva[णित्], marked with @deva[ण्]: @deva[ण्वुल्] after @deva[कृ] gives us @deva[कारक], by @ref[7.2.115]
+- @deva[ञित्], marked with @deva[ञ्]: @deva[ञ्य] after @deva[शण्डिक] gives us @deva[शाण्डिक्य], by @ref[7.2.117]
 
-A final @deva[ञ्], as in @deva[घञ्], is a marker by @ref[1.3.3], and has the same effect: @deva[पच्] gives @deva[पाक], by @ref[7.2.116].
+A final @deva[ञ्], as in @deva[घञ्], is a marker by @ref[1.3.3], and has the same effect: @deva[पच्] gives us @deva[पाक], by @ref[7.2.116].
 
 ---
 
@@ -130,7 +130,7 @@ A final @deva[ञ्], as in @deva[घञ्], is a marker by @ref[1.3.3], and h
 
 **Key Terms:** la, Sa, ku, ataddhita
 
-@deva[लशक्वतद्धिते] — In non-@deva[तद्धित] affixes, initial @deva[ल्], @deva[श्], and gutturals (@deva[क् ख् ग् घ् ङ्]) are @deva[इत्].
+@deva[लशक्वतद्धिते] — In non-@deva[तद्धित] affixes, initial @deva[ल्], @deva[श्] and gutturals (@deva[क् ख् ग् घ् ङ्]) are @deva[इत्].
 
 @sutra[1.3.8]
 
@@ -161,13 +161,13 @@ The seven rules before this one say which letters are @deva[इत्]. This one
 **Complete example — @deva[शप्]:**
 
 1. @ref[1.3.8]: The initial @deva[श्] is @deva[इत्]
-2. @ref[1.3.3]: Final @deva[प्] is @deva[इत्] (final consonant)
-3. @ref[1.3.9]: Both are deleted → @deva[अ] remains
+2. @ref[1.3.3]: The final @deva[प्] is @deva[इत्] (final consonant)
+3. @ref[1.3.9]: Both are deleted, and @deva[अ] remains
 
 **Complete example — @deva[तिप्]:**
 
-1. @ref[1.3.3]: Final @deva[प्] is @deva[इत्]
-2. @ref[1.3.9]: Deleted → @deva[ति] remains
+1. @ref[1.3.3]: The final @deva[प्] is @deva[इत्]
+2. @ref[1.3.9]: It is deleted, and @deva[ति] remains
 
 ---
 
@@ -175,7 +175,7 @@ The seven rules before this one say which letters are @deva[इत्]. This one
 
 The rules together:
 
-| Rule | What's @deva[इत्] | Where | Exception |
+| Rule | What is @deva[इत्] | Where | Exception |
 |------|-------------------|-------|-----------|
 | @ref[1.3.2] | Nasalised vowels | Anywhere in @deva[उपदेश] | — |
 | @ref[1.3.3] | Final consonants | Anywhere in @deva[उपदेश] | @ref[1.3.4] |
@@ -205,11 +205,11 @@ A marker saves a separate statement. Pāṇini need not list the affixes before 
 
 The markers are dropped in both of these:
 
-**@deva[भवति]** — @deva[शप्] loses @deva[श्] and @deva[प्], @deva[तिप्] loses @deva[प्]:
+**@deva[भवति]** — @deva[शप्] loses @deva[श्] and @deva[प्], and @deva[तिप्] loses @deva[प्]:
 
 @prakriya[bhU + laT + tip]{highlight=1.3.9}
 
-**@deva[गच्छति]** — Same pattern, different root:
+**@deva[गच्छति]** — the same pattern, with a different root:
 
 @prakriya[gam + laT + tip]{highlight=1.3.3}
 

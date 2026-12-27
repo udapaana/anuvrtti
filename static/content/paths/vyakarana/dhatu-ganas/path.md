@@ -14,17 +14,17 @@ prerequisites = ["tinganta-lat"]
 
 ## concept - Why Ten Classes?
 
-In the @deva[लट्] path, you learned that the @term[pratyaya] @deva[शप्] (= @deva[अ]) goes between @term[dhātu] and ending: @deva[भू] + @deva[अ] + @deva[ति] = @deva[भवति]. This works for Class 1 @term[dhātu]. But Sanskrit has **ten classes**, and each class uses a different @term[pratyaya] in that slot.
+In the @deva[लट्] path, you learned that the @term[pratyaya] @deva[शप्], which is @deva[अ], goes between the @term[dhātu] and the ending: @deva[भू] + @deva[अ] + @deva[ति] = @deva[भवति]. This works for a @term[dhātu] of Class 1. But Sanskrit has **ten classes**, and each class uses a different @term[pratyaya] in that slot.
 
 This affix is called @deva[विकरण], and it is what distinguishes the classes. @deva[भू] takes @deva[शप्], which is @deva[अ]. @deva[तुद्] takes @deva[श], which is also @deva[अ] but allows no @deva[गुण]. @deva[तन्] takes @deva[उ], and @deva[क्री] takes @deva[श्ना], which is @deva[ना].
 
-Pāṇini groups all ~2000 roots in the @deva[धातुपाठ] (root catalog) into ten lists. The first root of each list names the class: @deva[भू] starts Class 1 → @deva[भ्वादि], @deva[अद्] starts Class 2 → @deva[अदादि], etc.
+Pāṇini groups the roots of the @deva[धातुपाठ], the list of roots, into ten lists. There are about 2000 roots in all. The first root of each list names the class: @deva[भू] begins Class 1, which is called @deva[भ्वादि], and @deva[अद्] begins Class 2, which is called @deva[अदादि].
 
 ---
 
 ## concept - The Ten Classes at a Glance
 
-| Class | @deva[गण]         | @deva[विकरण]         | Realized as          | Example       | Result          |
+| Class | @deva[गण]         | @deva[विकरण]         | Realised as          | Example       | Result          |
 | ----- | ----------------- | -------------------- | -------------------- | ------------- | --------------- |
 | 1     | @deva[भ्वादि]     | @deva[शप्]           | @deva[अ]             | @deva[भू] →   | @deva[भवति]     |
 | 2     | @deva[अदादि]      | (none — @deva[लुक्]) | —                    | @deva[अद्] →  | @deva[अत्ति]    |
@@ -39,8 +39,8 @@ Pāṇini groups all ~2000 roots in the @deva[धातुपाठ] (root catal
 
 Two important patterns:
 
-- Classes 1, 4, 6, 10 add a **vowel** (@deva[अ] or @deva[य]) — these are the "thematic" classes
-- Classes 2, 3, 5, 7, 8, 9 add nothing (2, 3), add @deva[नु], @deva[उ] or @deva[ना] (5, 8, 9), or put @deva[न] inside the root (7) — these are the "athematic" classes
+- Classes 1, 4, 6, 10 add an affix that ends in **@deva[अ]** (@deva[अ], @deva[य] or @deva[अय]): these are the "thematic" classes
+- Classes 2, 3, 5, 7, 8, 9 add nothing (2, 3), add @deva[नु], @deva[उ] or @deva[ना] (5, 8, 9), or put @deva[न] inside the root (7): these are the "athematic" classes
 
 ---
 
@@ -48,11 +48,11 @@ Two important patterns:
 
 **Key Terms:** @deva[भू], @deva[धातु], @deva[गण]
 
-@deva[भूवादयो धातवः] — Words beginning with @deva[भू] that denote action are called @deva[धातु] (verbal roots).
+@deva[भूवादयो धातवः] — The words of the list that begins with @deva[भू], which denote action, are called @deva[धातु] (verbal roots).
 
 @sutra[1.3.1]
 
-This rule establishes the category. The @deva[धातुपाठ] — Pāṇini's root catalog — lists approximately 2000 roots organized into ten groups. Each root's class membership is fixed: you look up a root in the @deva[धातुपाठ], find which @deva[गण] it belongs to, and that determines which @deva[विकरण] to use.
+This rule establishes the category. The @deva[धातुपाठ], Pāṇini's list of roots, has about 2000 roots, organised into ten groups. Each root's class membership is fixed: you look up a root in the @deva[धातुपाठ], find which @deva[गण] it belongs to, and that determines which @deva[विकरण] to use.
 
 ---
 
@@ -64,13 +64,13 @@ This rule establishes the category. The @deva[धातुपाठ] — Pāṇi
 
 @sutra[3.1.68]
 
-@deva[शप्] is the general rule, and applies wherever no other does. Its @deva[श्] and @deva[प्] are @deva[इत्], and the affix is @deva[अ].
+The rule for @deva[शप्] is the general one, and applies wherever no other does. The @deva[श्] and @deva[प्] of @deva[शप्] are @deva[इत्], and the affix is @deva[अ].
 
 This @deva[अ] triggers @deva[गुण] of the root vowel (@ref[7.3.84]):
 
 - @deva[भू] + @deva[अ] + @deva[ति] → @deva[भो] + @deva[अ] + @deva[ति] → @deva[भवति] "he becomes"
 - @deva[नी] + @deva[अ] + @deva[ति] → @deva[ने] + @deva[अ] + @deva[ति] → @deva[नयति] "he leads"
-- @deva[पच्] + @deva[अ] + @deva[ति] → @deva[पचति] "he cooks" (no vowel change — @deva[अ] is already guṇa)
+- @deva[पच्] + @deva[अ] + @deva[ति] → @deva[पचति] "he cooks" (the vowel does not change, for @deva[अ] is not an @pratyahara[ik] vowel)
 
 @prakriya[bhU + laT + tip]
 
@@ -86,12 +86,12 @@ This @deva[अ] triggers @deva[गुण] of the root vowel (@ref[7.3.84]):
 
 There is no @deva[विकरण], and the ending is joined to the root itself. When the root ends in a consonant, two consonants meet:
 
-- @deva[अद्] + @deva[ति] → @deva[अत्ति] "he eats" (the @deva[द्] + @deva[ति] undergoes consonant sandhi)
+- @deva[अद्] + @deva[ति] → @deva[अत्ति] "he eats" (@deva[द्] undergoes consonant sandhi before @deva[ति])
 - @deva[हन्] + @deva[ति] → @deva[हन्ति] "he kills"
 - @deva[द्विष्] + @deva[ति] → @deva[द्वेष्टि] "he hates"
 - @deva[अस्] + @deva[ति] → @deva[अस्ति] "he is"
 
-Class 2 includes some of the most common verbs in Sanskrit: @deva[अस्] "to be," @deva[हन्] "to kill," @deva[शीङ्] "to lie down."
+Class 2 includes some of the most common verbs in Sanskrit: @deva[अस्] "to be", @deva[हन्] "to kill", @deva[शीङ्] "to lie down".
 
 ---
 
@@ -103,7 +103,7 @@ Class 2 includes some of the most common verbs in Sanskrit: @deva[अस्] "to
 
 @sutra[2.4.75]
 
-Like Class 2, @deva[शप्] is deleted. But @deva[श्लु] (unlike @deva[लुक्]) triggers **reduplication** of the root — the root syllable is doubled:
+As in Class 2, @deva[शप्] is deleted. But @deva[श्लु] (unlike @deva[लुक्]) triggers **reduplication** of the root, so that the root syllable is doubled:
 
 - @deva[हु] → @deva[जुहु] + @deva[ति] → @deva[जुहोति] "he sacrifices"
 - @deva[भी] → @deva[बिभी] + @deva[ति] → @deva[बिभेति] "he fears"
@@ -121,14 +121,14 @@ The rules that say which consonant and which vowel are copied are those of the p
 
 @sutra[3.1.69]
 
-After removing markers (@deva[श्] and @deva[न्] are @deva[इत्]), the affix is @deva[य]. This @deva[य] goes between root and ending:
+When the markers @deva[श्] and @deva[न्] are removed, the affix is @deva[य]. This @deva[य] goes between the root and the ending:
 
 - @deva[दिव्] + @deva[य] + @deva[ति] → @deva[दीव्यति] "he plays, gambles"
 - @deva[नृत्] + @deva[य] + @deva[ति] → @deva[नृत्यति] "he dances"
 - @deva[मद्] + @deva[य] + @deva[ति] → @deva[माद्यति] "he is intoxicated" (the vowel is long by @ref[7.3.74])
 - @deva[पुष्] + @deva[य] + @deva[ति] → @deva[पुष्यति] "he flourishes"
 
-Class 4 is the "ya-class" — you can recognise its forms by the @deva[य] before the ending.
+Class 4 is the "ya-class": you can recognise its forms by the @deva[य] before the ending.
 
 ---
 
@@ -140,7 +140,7 @@ Class 4 is the "ya-class" — you can recognise its forms by the @deva[य] befo
 
 @sutra[3.1.73]
 
-The affix is @deva[नु] (after removing @deva[श्]). Before strong endings, @deva[नु] → @deva[नो] by guṇa:
+The affix is @deva[नु], for its @deva[श्] is a marker. Before strong endings @deva[नु] becomes @deva[नो] by guṇa:
 
 - @deva[सु] + @deva[नु] + @deva[ति] → @deva[सु] + @deva[नो] + @deva[ति] → @deva[सुनोति] "he presses out (soma)"
 - @deva[शक्] + @deva[नु] + @deva[ति] → @deva[शक्नोति] "he is able"
@@ -160,7 +160,7 @@ The alternation @deva[नो]//@deva[नु] (strong//weak) is characteristic of
 
 The affix is @deva[अ], as in Class 1. But @deva[शप्] is marked with @deva[प्] and @deva[श] is not, and by @ref[1.2.4] there is no @deva[गुण] before a @deva[सार्वधातुक] affix without this marker. So the roots of Class 6 keep their vowel:
 
-- @deva[तुद्] + @deva[अ] + @deva[ति] → @deva[तुदति] "he strikes" (no guṇa — contrast with Class 1)
+- @deva[तुद्] + @deva[अ] + @deva[ति] → @deva[तुदति] "he strikes" (no guṇa, unlike Class 1)
 - @deva[लिख्] + @deva[अ] + @deva[ति] → @deva[लिखति] "he writes"
 - @deva[विश्] + @deva[अ] + @deva[ति] → @deva[विशति] "he enters"
 - @deva[मुच्] + @deva[अ] + @deva[ति] → @deva[मुञ्चति] "he releases"
@@ -190,11 +190,11 @@ The @deva[म्] of @deva[श्नम्] is a marker. By @ref[1.1.47] it plac
 
 **Key Terms:** @deva[उ], @deva[तनादि]
 
-@deva[तनादिकृञ्भ्य उः] — The affix @deva[उ] comes after Class 8 roots and the root @deva[कृ] "to make."
+@deva[तनादिकृञ्भ्य उः] — The affix @deva[उ] comes after Class 8 roots and the root @deva[कृ] "to make".
 
 @sutra[3.1.79]
 
-The affix @deva[उ] → @deva[ओ] by guṇa before strong endings:
+The affix @deva[उ] becomes @deva[ओ] by guṇa before strong endings:
 
 - @deva[तन्] + @deva[उ] + @deva[ति] → @deva[तन्] + @deva[ओ] + @deva[ति] → @deva[तनोति] "he stretches"
 - @deva[कृ] + @deva[उ] + @deva[ति] → @deva[करोति] "he makes, does"
@@ -213,7 +213,7 @@ The affix @deva[उ] → @deva[ओ] by guṇa before strong endings:
 
 @sutra[3.1.81]
 
-The affix is @deva[ना] (strong) // @deva[नी] (weak). It appears between root and ending:
+The affix is @deva[ना], or @deva[नी] before weak endings. It appears between the root and the ending:
 
 - @deva[क्री] + @deva[ना] + @deva[ति] → @deva[क्रीणाति] "he buys"
 - @deva[ज्ञा] + @deva[ना] + @deva[ति] → @deva[जानाति] "he knows"
@@ -232,7 +232,7 @@ Two verbs of this class are seen constantly: @deva[ज्ञा] "to know" and @
 
 @sutra[3.1.25]
 
-The affix of Class 10 is @deva[णिच्], which also makes **causatives**. What remains of it is @deva[इ], and after it comes @deva[शप्] (= @deva[अ]). Its @deva[ण्] causes @deva[वृद्धि] of a final vowel (@ref[7.2.115]) and of an @deva[अ] before the last consonant (@ref[7.2.116]). A short @deva[इ], @deva[उ] or @deva[ऋ] in that place takes @deva[गुण] (@ref[7.3.86]), and so @deva[चोरयति]. @deva[कथ] and @deva[गण] are listed with a final @deva[अ]. It is dropped, and there is no @deva[वृद्धि]:
+The affix of Class 10 is @deva[णिच्], which also makes **causatives**. What remains of it is @deva[इ], and after it comes @deva[शप्], which is @deva[अ]. The @deva[ण्] of @deva[णिच्] causes @deva[वृद्धि] of a final vowel (@ref[7.2.115]) and of an @deva[अ] before the last consonant (@ref[7.2.116]). A short @deva[इ], @deva[उ] or @deva[ऋ] in that place takes @deva[गुण] (@ref[7.3.86]), and so we have @deva[चोरयति]. @deva[कथ] and @deva[गण] are listed with a final @deva[अ]. It is dropped, and there is no @deva[वृद्धि]:
 
 - @deva[चुर्] + @deva[णिच्] + @deva[शप्] + @deva[ति] → @deva[चोरयति] "he steals"
 - @deva[कथ] + @deva[णिच्] + @deva[शप्] + @deva[ति] → @deva[कथयति] "he tells"
@@ -244,7 +244,7 @@ The affix of Class 10 is @deva[णिच्], which also makes **causatives**. W
 
 What stands between the root and the ending shows the class:
 
-| If you see...                             | It's likely...    | Class |
+| If you see                                | It is probably    | Class |
 | ----------------------------------------- | ----------------- | ----- |
 | Root + @deva[अ] + ending (with guṇa)      | @deva[भ्वादि]     | 1     |
 | Root directly + ending (no vowel between) | @deva[अदादि]      | 2     |
@@ -263,39 +263,39 @@ What stands between the root and the ending shows the class:
 
 Some common roots of each class:
 
-**Class 1** (@deva[भ्वादि]) — largest class:
-@deva[भू] "be," @deva[गम्] "go," @deva[पच्] "cook," @deva[नी] "lead," @deva[पठ्] "read," @deva[वद्] "speak," @deva[नम्] "bow," @deva[हस्] "laugh"
+**Class 1** (@deva[भ्वादि]), the largest class:
+@deva[भू] "be", @deva[गम्] "go", @deva[पच्] "cook", @deva[नी] "lead", @deva[पठ्] "read", @deva[वद्] "speak", @deva[नम्] "bow", @deva[हस्] "laugh"
 
 **Class 2** (@deva[अदादि]):
-@deva[अस्] "be," @deva[हन्] "kill," @deva[द्विष्] "hate," @deva[शीङ्] "lie down," @deva[ब्रू] "say"
+@deva[अस्] "be", @deva[हन्] "kill", @deva[द्विष्] "hate", @deva[शीङ्] "lie down", @deva[ब्रू] "say"
 
 **Class 3** (@deva[जुहोत्यादि]):
-@deva[हु] "sacrifice," @deva[दा] "give," @deva[धा] "place," @deva[भी] "fear," @deva[मा] "measure"
+@deva[हु] "sacrifice", @deva[दा] "give", @deva[धा] "place", @deva[भी] "fear", @deva[मा] "measure"
 
 **Class 4** (@deva[दिवादि]):
-@deva[दिव्] "play," @deva[नृत्] "dance," @deva[मद्] "rejoice," @deva[पुष्] "nourish," @deva[तुष्] "be satisfied"
+@deva[दिव्] "play", @deva[नृत्] "dance", @deva[मद्] "rejoice", @deva[पुष्] "nourish", @deva[तुष्] "be satisfied"
 
 **Class 5** (@deva[स्वादि]):
-@deva[सु] "press soma," @deva[शक्] "be able," @deva[आप्] "obtain," @deva[श्रु] "hear"
+@deva[सु] "press soma", @deva[शक्] "be able", @deva[आप्] "obtain", @deva[श्रु] "hear"
 
 **Class 6** (@deva[तुदादि]):
-@deva[तुद्] "strike," @deva[विश्] "enter," @deva[लिख्] "write," @deva[मुच्] "release," @deva[कृष्] "drag"
+@deva[तुद्] "strike", @deva[विश्] "enter", @deva[लिख्] "write", @deva[मुच्] "release", @deva[कृष्] "drag"
 
 **Class 7** (@deva[रुधादि]):
-@deva[रुध्] "obstruct," @deva[भिद्] "split," @deva[छिद्] "cut," @deva[युज्] "join," @deva[भुज्] "enjoy"
+@deva[रुध्] "obstruct", @deva[भिद्] "split", @deva[छिद्] "cut", @deva[युज्] "join", @deva[भुज्] "enjoy"
 
 **Class 8** (@deva[तनादि]):
-@deva[तन्] "stretch," @deva[कृ] "do/make," @deva[सन्] "gain"
+@deva[तन्] "stretch", @deva[कृ] "do/make", @deva[सन्] "gain"
 
 **Class 9** (@deva[क्र्यादि]):
-@deva[क्री] "buy," @deva[ज्ञा] "know," @deva[ग्रह्] "seize," @deva[प्री] "please," @deva[पू] "purify"
+@deva[क्री] "buy", @deva[ज्ञा] "know", @deva[ग्रह्] "seize", @deva[प्री] "please", @deva[पू] "purify"
 
 **Class 10** (@deva[चुरादि]):
-@deva[चुर्] "steal," @deva[कथ्] "tell," @deva[गण्] "count," @deva[चिन्त्] "think"
+@deva[चुर्] "steal", @deva[कथ्] "tell", @deva[गण्] "count", @deva[चिन्त्] "think"
 
 ---
 
-## concept - What's Next
+## concept - What Comes Next
 
 The ten @deva[विकरण] stand between the root and the ending. To know them is of use in three ways:
 

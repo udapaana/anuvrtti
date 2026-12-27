@@ -73,8 +73,8 @@ rows:
   - { root: चुर्, dhatu: { aupadeshika: 'cura~', gana: Curadi }, lakara: लट्, pada: P, gloss: steal }
 ```
 
-The same three columns behave alike in all four rows, and that is the point
-of the group. The next section explains them.
+The columns behave alike in all four rows, and that is what makes one group
+of the four classes. The next section explains the endings.
 
 In Kāle: @ref[388] on the first class, @ref[389] on the fourth, @ref[390] on
 the sixth, @ref[391] on the tenth.
@@ -140,9 +140,9 @@ gloss: know, wake
 ```
 
 A root that begins with a vowel takes आ instead (@sutra[6.4.72]), and the आ
-makes वृद्धि with the vowel that follows (@sutra[6.1.90]). So ईक्ष् gives
-ऐक्षत, उक्ष् औक्षत्, ऊह् औहत, ऋच्छ् आर्च्छत्, and इष्, whose base is इच्छ
-(see below), ऐच्छत्.
+makes वृद्धि with the vowel that follows (@sutra[6.1.90]). So ईक्ष् has
+ऐक्षत, उक्ष् has औक्षत्, ऊह् has औहत, ऋच्छ् has आर्च्छत्, and इष्, whose base is इच्छ
+(see below), has ऐच्छत्.
 
 ```conjugation
 root: ईक्ष्
@@ -256,11 +256,11 @@ penultimate ॠ is treated the same way (@sutra[7.1.101]): कॄत्, tenth c
 has कीर्तयति.
 
 **A penultimate इ or उ before र् or व्.** It is lengthened when a consonant
-follows (@sutra[8.2.76], @sutra[8.2.77]). In the first class the गुण of शप्
+follows (@sutra[8.2.77]). In the first class the गुण of शप्
 leaves no इ or उ for the rule; in the fourth the य of श्यन् supplies the consonant. So
-दिव्, fourth class, has दीव्यति, and सिव् "sew" सीव्यति. A few first-class
-roots have no short vowel to take गुण, and lengthen it instead: ऊर्दते from
-उर्द् "play", मूर्छति from मुर्छ् "faint".
+दिव्, fourth class, has दीव्यति, and सिव् "sew" has सीव्यति. A few first-class
+roots have a short vowel that is not the penultimate; it does not take गुण, and is lengthened: ऊर्दते from
+उर्द् "play", मूर्छति from मुर्छ् "faint" (@sutra[8.2.78]).
 
 ```verbforms
 cells: [3.s, 3.p, 1.s]
@@ -282,7 +282,7 @@ meet the अ of श. A final इ or उ, short or long, becomes इय् or उ
 (@sutra[6.4.77]): रि → रियति, धू → धुवति. A final ऋ becomes रि
 (@sutra[7.4.28]): मृ → म्रियते, which is आत्मनेपद in the special tenses
 (@sutra[1.3.61]). A final ॠ becomes इर्, as the last section showed: किरति,
-and गॄ "swallow" गिरति, or गिलति with ल् for र् (@sutra[8.2.21]).
+and गॄ "swallow" has गिरति, or गिलति with ल् for र् (@sutra[8.2.21]).
 
 ```verbforms
 cells: [3.s, 3.p, 1.s]
@@ -300,8 +300,8 @@ rows:
 कथ् "tell", गणयति from गण् "count", रचयति, स्पृहयति, मृगयते. The धातुपाठ
 gives these roots with a final अ, कथ, गण, and the अ is dropped before णिच्
 (@sutra[6.4.48]). A vowel so dropped still counts as present for an operation
-on what precedes it (@sutra[1.1.57]); the थ् of कथ् is therefore not
-penultimate, and the अ before it does not take वृद्धि.
+on what precedes it (@sutra[1.1.57]); the अ of कथ् is therefore not
+the penultimate, and does not take वृद्धि.
 
 ```verbforms
 cells: [3.s, 3.p, 1.s]
@@ -327,8 +327,8 @@ belongs to roots of every class: a root given in the धातुपाठ with 
 **The पद.** A root ending in णिच् takes the आत्मनेपद when the fruit of the
 action goes to the agent (@sutra[1.3.74]), and the परस्मैपद otherwise; so
 most tenth-class roots have both, चोरयति and चोरयते. A few take the
-आत्मनेपद alone, whoever profits: अर्थयते "ask", मन्त्रयते "take counsel",
-मृगयते "seek", and some forty more that Kāle lists. The धातुपाठ marks
+आत्मनेपद alone, whoever profits: अर्थयते "asks", मन्त्रयते "takes counsel",
+मृगयते "seeks", and some forty more that Kāle lists. The धातुपाठ marks
 them; no सूत्र predicts which they are.
 
 In Kāle: @ref[391], @ref[400] on the roots that keep their vowel, @ref[401] on
@@ -445,7 +445,7 @@ one (@sutra[6.1.108]): व्यध् → विध्, not विअध्.
   (@sutra[7.3.71]): श्यति, छ्यति, स्यति, द्यति.
 - व्यध् "pierce" takes सम्प्रसारण before an affix marked ङ् (@sutra[6.1.16]),
   and श्यन् is one: विध्यति.
-- भ्रंश् "fall" and रञ्ज् "be dyed" lose their nasal before it. A root not
+- भ्रंश् "fall" and रञ्ज् "be dyed" lose their nasal before श्यन्. A root not
   marked with इ in the धातुपाठ loses a penultimate nasal before an affix marked
   क् or ङ् (@sutra[6.4.24]): भ्रश्यति, रज्यति.
 - मिद् "be unctuous" takes गुण in spite of the sign (@sutra[7.3.82]):
@@ -543,7 +543,7 @@ The reader may pass over this section on a first reading.
 - Seven roots form their present like a desiderative, in a particular
   sense (@sutra[3.1.5], @sutra[3.1.6]): चिकित्सति "treats" from कित्,
   जुगुप्सते "loathes" from गुप्, तितिक्षते "endures" from तिज्, बीभत्सते
-  "abhors" from बध्, and मीमांसते "reflects" from मान्, with दान् and शान्.
+  "abhors" from बध्, and मीमांसते "reflects" from मान्; the other two are दान् and शान्.
   In other senses they are regular: केतति "desires". The chapter on the
   desiderative explains the reduplication; @ref[396].
 - A few roots take a nasal before the last consonant, always (भिन्दति from

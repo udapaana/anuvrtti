@@ -169,7 +169,7 @@ Against the first rule, some roots take the augment all the same.
 
 - स्मि, पू (आत्मनेपद), ऋ "go", अञ्ज् and अश् (@sutra[7.2.74]):
   सिस्मयिषते, पिपविषते, अरिरिषति.
-- कॄ "scatter", गॄ "swallow", दृ "respect", धृ "hold" (the आत्मनेपद roots),
+- कॄ "scatter", गॄ "swallow", the आत्मनेपद roots दृ "respect" and धृ "hold",
   and प्रच्छ् (@sutra[7.2.75]): चिकरिषति, दिदरिषते. The इ of कॄ and गॄ is
   not lengthened.
 
@@ -421,8 +421,8 @@ sense it is common.
 > यस्मै दद्यात् पिता त्व् एनां भ्राता वानुमते पितुः ।
 > तं शुश्रूषेत जीवन्तं संस्थितं च न लङ्घयेत् ॥
 >
-> Whomever her father gives her to, or her brother with the father's
-> consent, him she should serve while he lives, and not transgress when he
+> She should serve the man to whom her father gives her, or her brother with
+> the father's consent, while he lives, and not be unfaithful to him when he
 > is dead. — हितोपदेश 3.32
 
 वृत्, वृध्, शृध्, स्यन्द् and क्लृप्, आत्मनेपदी in the primitive, may take

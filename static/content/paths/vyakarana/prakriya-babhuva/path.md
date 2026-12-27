@@ -139,8 +139,6 @@ This rule is for @deva[भू] alone. Other roots in @deva[उ] keep it: @deva[�
 
 ---
 
----
-
 ## concept - The Complete Rule Chain
 
 | # | Rule | Operation |
@@ -175,11 +173,11 @@ Four roots, with the @deva[अभ्यास] after each kind of change:
 
 @prakriya[kR + liT + Nal]{collapsed}
 
-@deva[कृ] → @deva[चकार] "he did" (note: guttural @deva[क्] → palatal @deva[च्] in abhyāsa)
+@deva[कृ] → @deva[चकार] "he did" (the guttural @deva[क्] becomes the palatal @deva[च्] in the abhyāsa)
 
 @prakriya[gam + liT + Nal]{collapsed}
 
-@deva[गम्] → @deva[जगाम] "he went" (guttural → palatal; vṛddhi of root vowel)
+@deva[गम्] → @deva[जगाम] "he went" (the guttural becomes a palatal, and the root vowel takes vṛddhi)
 
 @prakriya[pat + liT + Nal]{collapsed}
 
@@ -200,7 +198,7 @@ The three languages have inherited it from a common ancestor.
 
 ---
 
-## concept - What's Next
+## concept - What Comes Next
 
 These paths treat related forms:
 

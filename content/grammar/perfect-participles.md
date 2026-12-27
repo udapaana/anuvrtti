@@ -31,7 +31,7 @@ And both affixes carry the marker क्, so before neither does the root take �
 or वृद्धि (@sutra[1.1.5]); an ending of the perfect before which this is so is
 what the chapter on the perfect calls *weak*. Any weak ending of the perfect would
 show the base; Kāle takes the third person plural, -उः, which every reader
-knows. Hence the working rule.
+knows. The working rule follows from this.
 
 **The base.** A perfect participle is made from the base that the perfect has
 before -उः: नी, निन्युः, निनीवस्; पच्, पेचुः, पेचिवस्; वच्, ऊचुः, ऊचिवस्.
@@ -39,8 +39,8 @@ before -उः: नी, निन्युः, निनीवस्; पच्,
 The vowel of the root is therefore not strengthened, and a nasal before the
 root's last consonant is generally lost (@sutra[6.4.24]): अञ्ज् has आजिवस्.
 The perfect आनञ्ज keeps the ञ्, because after two consonants its endings
-are not weak (@sutra[1.2.5]); वस् is weak by its own marker, and so loses
-it. The न् of आनञ्ज is lost too. It is the augment नुट्, which @sutra[7.4.71]
+are not weak (@sutra[1.2.5]); before वस्, which is weak by its own marker, the ञ् is
+lost. The न् of आनञ्ज is lost too. It is the augment नुट्, which @sutra[7.4.71]
 gives only to a root with two consonants, and once the nasal has gone, अज्
 has one.
 
@@ -227,7 +227,7 @@ these participles only from सद्, वस् and श्रु (@sutra[3.2.10
 them the three ready-made forms उपेयिवस्, अनाश्वस्, अनूचान (@sutra[3.2.109]).
 
 The poets did not keep to the list. स्था is not in it, and तस्थिवान् is in
-the रामायण, as above; श्रु is:
+the रामायण, as above; श्रु is in the list, and its participle is found too:
 
 > इति हृदयमनोविदारणं मुनिवचनं तद् अतीव शुश्रुवान्
 > नरपतिर् अगमद् भयं महद् व्यथितमनाः प्रचचाल चासनात्

@@ -80,7 +80,7 @@ In the last row the palatal comes first: the न् of the suffix becomes ञ्
 ज्ञ is ज् + ञ्. What happens to the visarga of रामः before च् is a matter of
 the स् that underlies it, and belongs to the chapter on visarga sandhi.
 
-One exception: a dental after श् is not changed (@sutra[8.4.44]). प्रश्नः,
+There is one exception: a dental after श् is not changed (@sutra[8.4.44]), as in प्रश्नः,
 not प्रश्ञः.
 
 > यस्माच् च येन च यथा च यदा च यच् च
@@ -89,9 +89,9 @@ not प्रश्ञः.
 > तावच् च तत्र च विधातृवशाद् उपैति ॥
 >
 > From whatever cause, by whatever means, in whatever way, at whatever time,
-> whatever and however much and wherever one's own deed, good or bad, was
-> done: from that cause, by those means, in that way, at that time, that and
-> that much and there it comes back, at the will of fate. — हितोपदेश 1.40
+> of whatever kind and measure, and wherever, one's own deed, good or bad, was
+> done: from that cause, by those means, in that way, at that time, of that
+> kind and measure, and there, it comes back, at the will of fate. — हितोपदेश 1.40
 
 Every -त् before च in the verse is the rule at work: यस्मात् + च → यस्माच्च.
 
@@ -237,13 +237,13 @@ need to make it.
 
 ### Between a nasal and a sibilant
 
-- After a final ङ् or ण्, before a sibilant, क् or ट् may be inserted
+- After a final ङ् or ण् and before a sibilant, a क् or a ट् may be inserted
   (@sutra[8.3.28]): प्राङ् + षष्ठः → प्राङ्षष्ठः or प्राङ्क्षष्ठः; सुगण् +
   षष्ठः → सुगण्षष्ठः or सुगण्ट्षष्ठः.
-- After a final ड्, before स्, ध् may be inserted (@sutra[8.3.29]), and is
+- After a final ड् and before स्, a ध् may be inserted (@sutra[8.3.29]), and is
   unvoiced to त्: षड् + सन्तः → षट्सन्तः or षट्त्सन्तः. After a final न्
-  the same (@sutra[8.3.30]): सन् + सः → सन्सः or सन्त्सः.
-- After a final न्, before श्, त् may be inserted (@sutra[8.3.31]).
+  the same happens (@sutra[8.3.30]): सन् + सः → सन्सः or सन्त्सः.
+- After a final न् and before श्, a त् may be inserted (@sutra[8.3.31]).
 
 The last combines with rules already given, and the reader should follow it
 through once. सन् + शम्भुः: insert त्, सन्त् + शम्भुः; श् may become छ्
@@ -295,7 +295,7 @@ doubled nasal; @ref[40] on न् before श्; @ref[43] on स् after न्
 
 ## Three finals in full
 
-Most of the junctions the reader will see end in त्, न् or म्. Here are
+Most of the junctions the reader will see begin with a final त्, न् or म्. Here are
 their outcomes in one place, by the rules above. Where a rule is optional, the
 form the texts mostly show is given first.
 
@@ -419,7 +419,7 @@ beginners omit most of § 43.
   108 spellings; @ref[43].
 - पुम्, before an unvoiced stop that is followed by a voiced sound, does the
   same (@sutra[8.3.6]): पुंस्कोकिलः "male cuckoo", पुंस्पुत्रः. But
-  पुंक्षीरम्, पुंदासः, where the condition fails, and पुंख्यानम् by a
+  पुंक्षीरम् and पुंदासः take no स्, since the condition fails, nor does पुंख्यानम्, by a
   वार्त्तिक; @ref[43].
 - नॄन् before प् may become नॄंः or नॄँः (@sutra[8.3.10]): नॄंः पाहि or नॄन्
   पाहि; @ref[43].

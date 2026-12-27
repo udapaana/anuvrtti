@@ -40,8 +40,8 @@ The thing that is surpassed stands in the ablative when there is one of it:
 stands in the genitive or the locative (@sutra[2.3.41]): जयतां श्रेष्ठः "best of
 victors". When one group is set against another, the second is in the ablative
 (@sutra[2.3.42]); the काशिका's example is माथुराः पाटलिपुत्रकेभ्यः आढ्यतराः,
-"the people of मथुरा are richer than the people of पाटलिपुत्र". The syntax of
-the cases belongs to Kāle's part on syntax, not to this book; here it is
+"the people of मथुरा are richer than the people of पाटलिपुत्र". The syntax
+of the cases has chapters of its own, in the part on syntax; here it is
 enough to recognise these three.
 
 > न हि रामात् प्रियतरो ममास्ति भुवि कश् चन
@@ -136,7 +136,7 @@ Two further rules change the stem.
 - The possessive suffixes -वत्, -मत् and -विन्, and the agent suffix तृ, are
   dropped first (@sutra[5.3.65], @sutra[6.4.154]): मतिमत् "wise" → मतीयस्,
   मतिष्ठ; मेधाविन् "intelligent" → मेधीयस्; कर्तृ "doer" → करीयस्; स्तोतृ "one
-  who praises" → स्तवीयस्. When what is left has a single vowel, it keeps it
+  who praises" → स्तवीयस्. When what is left has a single vowel, that vowel stays
   (@sutra[6.4.163]): स्रग्विन् "garlanded" → स्रज् → स्रजीयस्, स्रजिष्ठ.
 
 ```forms
@@ -209,7 +209,7 @@ replacement is a rule of the grammar, and the list is short.
 2. स्थूल, दूर, युवन्, ह्रस्व, क्षिप्र and क्षुद्र lose everything from their
    य्, र्, ल् or व् onward, and the vowel before it takes गुण (@sutra[6.4.156]):
    स्थूल → स्थो → स्थवीयस्; दूर → दवीयस्; क्षिप्र → क्षेपीयस्.
-3. Five are replaced whole (@sutra[5.3.60]–@sutra[5.3.64]): प्रशस्य
+3. Six are replaced whole (@sutra[5.3.60]–@sutra[5.3.64]): प्रशस्य
    "praiseworthy" by श्र or ज्य, वृद्ध "old" by ज्य (beside वर्षि), अन्तिक "near"
    by नेद, बाढ "firm" by साध, and युवन् "young" and अल्प "little" optionally by
    कन्. After ज्य the ई of ईयस् becomes आ (@sutra[6.4.160]): ज्यायस्, but
@@ -293,7 +293,7 @@ The reader may pass over this section on a first reading. A comparative or a
 superlative may itself take तर or तम, when excess is claimed among things that
 already excel: श्रेष्ठतम "the very best", श्रेष्ठतर, पापीयस्तर. The काशिका, on
 @sutra[5.3.55], gives this reason, and quotes युधिष्ठिरः श्रेष्ठतमः कुरूणाम्,
-"युधिष्ठिर, the very best of the कुरु". The stem before तर is a पद, so the स्
+"युधिष्ठिर, the very best of the कुरुs". The stem before तर is a पद, so the स्
 of ईयस् is treated as at the end of a word: it becomes visarga, and visarga
 becomes स् again before त (@sutra[8.3.34]), as the chapter on visarga sandhi
 sets out. Hence पापीयस्तर.

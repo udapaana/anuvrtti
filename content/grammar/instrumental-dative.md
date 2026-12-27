@@ -53,7 +53,7 @@ the forms). In the active the verb's ending expresses the agent, and the
 agent stands in the nominative. One sentence of Kāle's shows both
 instrumentals:
 
-- रामेण बाणेन हतो वाली — वाली was killed by राम with an arrow. रामेण is the
+- रामेण बाणेन हतो वाली "वाली was killed by राम with an arrow". रामेण is the
   agent, बाणेन the करण.
 
 A passive sentence may thus carry two instrumentals of different kinds, and
@@ -90,7 +90,7 @@ the work done in it, the span is put in the instrumental (@sutra[2.3.6],
 अपवर्गे तृतीया): अह्ना अनुवाकः अधीतः "the section was learned in a day", and
 क्रोशेन अनुवाकः अधीतः "the section was learned in the course of a क्रोश". If
 the work is not completed, the span is in the accusative (@sutra[2.3.5]):
-मासम् अधीतः, न आयातः "he studied for a month, and did not master it".
+मासम् अधीतः, न आयातः "it was studied for a month, and was not mastered".
 
 ### The defective limb and the mark
 
@@ -234,7 +234,7 @@ likes it is in the dative: हरये रोचते भक्तिः, "dev
 
 > यद् एव रोचते यस्मै भवेत् तत् तस्य सुन्दरम्
 >
-> Whatever pleases a man, that is beautiful to him. — हितोपदेश 2.53
+> Whatever pleases a man is beautiful to him. — हितोपदेश 2.53
 
 **श्लाघ् and the rest.** The dative names the person to whom the agent wishes
 to make a feeling known (ज्ञीप्स्यमान): गोपी कृष्णाय श्लाघते, "the
@@ -346,10 +346,10 @@ is named by its own सूत्र, and each is rare.
 
 - राध् and ईक्ष्, in the sense "examine the fortune of": the person whose
   fortune is examined is सम्प्रदान (@sutra[1.4.39]): कृष्णाय राध्यति, ईक्षते,
-  said of the astrologer गर्ग asked about कृष्ण's fortune; @ref[824].
+  said of the astrologer गर्ग when he is asked about कृष्ण's fortune; @ref[824].
 - प्रति-श्रु and आ-श्रु, "promise": the one who asked is सम्प्रदान
   (@sutra[1.4.40]): विप्राय गां प्रतिशृणोति "he promises the brahmin a cow",
   at the brahmin's asking; @ref[825].
-- परि-क्री, "hire for a fixed time": the price is सम्प्रदान or करण at choice
+- परि-क्री, "hire for a fixed time": the price is सम्प्रदान or करण, as one chooses
   (@sutra[1.4.44]): शताय परिक्रीतः or शतेन परिक्रीतः, "hired for a hundred";
   @ref[826].

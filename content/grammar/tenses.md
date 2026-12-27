@@ -140,7 +140,7 @@ future stands: कः ग्रामं गमिष्यति "who will go t
 > On one side the king's trust is lost, on the other a friend. What am I to
 > do, where am I to go, fallen into a sea of sorrow? — हितोपदेश 2.155
 
-**A condition and its reward.** When an action is the means and the other its
+**A condition and its reward.** When one action is the means and the other its
 hoped-for result, both may be in the present for the future
 (@sutra[3.3.7]): यो ऽन्नं ददाति स स्वर्गं याति "whoever gives food goes to
 heaven", for दास्यति … यास्यति.
@@ -166,7 +166,7 @@ cleanly, and in the oldest language they were kept apart. In the classical
 language they are not. Kāle's own judgement is that once Sanskrit ceased to
 be spoken the distinctions were lost sight of, and any of the three came to be
 used for the past (@ref[925]). The reader should know the rules, because the
-grammar states them; but he should expect to see the three side by side in
+grammar states them, but should expect to see the three side by side in
 one passage, with no difference of meaning.
 
 > रम्यम् आवसथं कृत्वा रममाणा वने त्रयः।
@@ -204,8 +204,8 @@ past, and the commonest past tense of the epic: तां ताटकाख्�
 "राम killed her whose name was ताटका".
 
 It follows that the perfect is not used in the उत्तम person, since a speaker
-witnesses his own acts. There are two exceptions, and both depend on the
-definition. A speaker may use it of what he did while out of his mind, and so
+witnesses their own acts. There are two exceptions, and both depend on the
+definition. A speaker may use it of what they did while out of their mind, and so
 did not witness: बहु जगद पुरस्तात् तस्य मत्ता किलाहम् "I prattled much
 before him, they say, being drunk" (शिशुपालवध 11.39). And a वार्त्तिक on
 @sutra[3.2.115] allows it in an outright denial: कलिङ्गेष्व् अवात्सीः किम् —
@@ -249,7 +249,7 @@ the aorist अगमः with its augment dropped; श्वः गन्ता�
 a time not today, as the next section explains.
 
 Two departures are found in the older poets. The augment is sometimes kept, as
-in the first verse of the रामायण: मा निषाद प्रतिष्ठां त्वम् अगमः शाश्वतीः
+in the first श्लोक that वाल्मीकि uttered, in the रामायण: मा निषाद प्रतिष्ठां त्वम् अगमः शाश्वतीः
 समाः "may you, hunter, find no rest for endless years". And after a prefix
 it is sometimes kept (मा मन्युवशम् अन्वगाः) and sometimes dropped
 (मावमंस्थाः स्वम् आत्मानम्). Kāle reports that some explain these by taking
@@ -279,7 +279,7 @@ the aorist's above.
   अवरं कौशाम्ब्याः तत्र सक्तून् पास्यामः "on the part of the road to
   पाटलिपुत्र this side of कौशाम्बी we shall drink barley-water", not
   पातास्मः.
-- The same when the limit is a division of time, unless it is counted in days
+- The same holds when the limit is a division of time, unless it is counted in days
   and nights (@sutra[3.3.137]): with a period in -रात्र the first future is
   allowed again, अध्येतास्महे.
 
@@ -302,19 +302,19 @@ seen in a text.
   present or the second future may be used in both clauses for the future
   (@sutra[3.3.132]): देवश् चेद् अवर्षीत् (or वर्षति, वर्षिष्यति) धान्यम्
   अवाप्स्म (or वपामः, वप्स्यामः) "if it rains, we shall sow the corn". With
-  क्षिप्रम् "quickly" or a word of that sense, only the second future
+  क्षिप्रम् "quickly" or a word of that sense, only the second future may be used
   (@sutra[3.3.133]): वृष्टिश् चेत् क्षिप्रं यास्यति शीघ्रं वप्स्यामः; @ref[937],
   @ref[939].
 - **Remembering.** With a verb meaning "remember" the second future stands
   for the imperfect (@sutra[3.2.112]): स्मरसि कृष्ण गोकुले वत्स्यामः "do you
-  remember, कृष्ण, that we lived in गोकुल?" Not if यत् is used
-  (@sutra[3.2.113]): then the imperfect, यद् अवसाम; @ref[940].
+  remember, कृष्ण, that we lived in गोकुल?" This does not hold if यत् is used
+  (@sutra[3.2.113]); the imperfect then stands: यद् अवसाम; @ref[940].
 - **Disbelief and indignation.** After a word made from किम्, where the
   potential would be used, the second future may be used instead
   (@sutra[3.3.144]): कः हरिं निन्देत् or निन्दिष्यति "who would speak ill of
-  हरि?" The same without किम् when the speaker does not believe or will not
+  हरि?" The same holds without किम् when the speaker does not believe or will not
   bear the thing (@sutra[3.3.145]): न मर्षये भवान् हरिं निन्देत् or
-  निन्दिष्यति. With किंकिल, or a verb meaning "be", only the second future
+  निन्दिष्यति. With किंकिल, or a verb meaning "be", only the second future is used
   (@sutra[3.3.146]): अस्ति भवान् वृषलं याजयिष्यति; @ref[941].
 - **Wonder.** Where wonder is expressed, without यच्च, यत्र or यदि, the
   second future is used (@sutra[3.3.151]): आश्चर्यम् अन्धो नाम कृष्णं

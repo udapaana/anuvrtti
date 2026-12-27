@@ -45,8 +45,8 @@ it most often with "while":
 
 @sutra[3.2.124] gives the participle only where it agrees with a word not in
 the nominative: पचन्तं देवदत्तं पश्य "see देवदत्त cooking". The next rule but
-one, @sutra[3.2.126], gives it in every case where the participle's action is
-the *mark* (लक्षण) or the *cause* (हेतु) of the other. Then the participle
+one, @sutra[3.2.126], gives it wherever the participle's action is
+the *mark* (लक्षण) or the *cause* (हेतु) of the main action. Then the participle
 may stand in the nominative, beside the subject.
 
 - **Mark, or manner.** The participle says how the act is done, or by what it

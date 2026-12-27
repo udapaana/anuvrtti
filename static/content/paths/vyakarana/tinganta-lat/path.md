@@ -6,20 +6,20 @@ titleSanskrit = "लट्लकारः"
 label = "लट्"
 track = "grammar"
 category = "tinganta"
-description = "Derive @deva[लट्] (present tense) verb forms — the most common @deva[तिङन्त] forms you'll encounter."
+description = "Derive @deva[लट्] (present tense) verb forms, the commonest of the @deva[तिङन्त] forms."
 difficulty = "beginner"
 estimatedTime = "3-4 hours"
 prerequisites = ["introduction", "dhatu-parichaya"]
 +++
 
-## concept - What You'll Learn
+## concept - What You Will Learn
 
 @deva[लट्] is the present tense, and the commonest form of the verb. This path treats:
 
 - How @deva[भू] becomes @deva[भवति] "he is"
 - How @deva[पच्] becomes @deva[पचति] "he cooks"
-- The 18 personal endings and how they organize
-- When to use @term[parasmaipada]{परस्मैपद} vs @term[ātmanepada]{आत्मनेपद}
+- The 18 personal endings and how they are arranged
+- When to use @term[parasmaipada]{परस्मैपद} and when @term[ātmanepada]{आत्मनेपद}
 
 The derivation that it explains:
 
@@ -35,7 +35,7 @@ We begin with the rule for the present.
 
 @deva[वर्तमाने लट्] — @deva[लट्] comes after a root when the action is happening now (@deva[वर्तमान]).
 
-@deva[वर्तमान] means "begun but not yet ended." It covers:
+@deva[वर्तमान] means "begun but not yet ended". It covers:
 
 - **Ongoing actions**: @deva[पचति] "he cooks / he is cooking"
 - **Habitual actions**: @deva[गच्छति] "he goes (regularly)"
@@ -62,7 +62,7 @@ There are ten affixes called @deva[लकार]: @deva[लट्], @deva[लि
 | @deva[लुङ्]      | @term[bhūta] (aorist)             | @deva[अभूत्]     |
 | @deva[लृङ्]      | conditional                       | @deva[अभविष्यत्] |
 
-The @deva[ल] in each is replaced by personal endings. That's what the next rules establish.
+The @deva[ल] in each is replaced by personal endings. The next rules say how.
 
 ---
 
@@ -104,7 +104,7 @@ Some of these have markers, as @deva[तिप्], @deva[सिप्] and @dev
 
 **Key Terms:** parasmEpadam
 
-@deva[लः परस्मैपदम्] — The first nine endings (@deva[ति] through @deva[मस्]) are called @deva[परस्मैपद] "word for another."
+@deva[लः परस्मैपदम्] — The first nine endings (@deva[ति] through @deva[मस्]) are called @deva[परस्मैपद] "word for another".
 
 This set is used when the action benefits someone other than the agent, or as the default.
 
@@ -114,9 +114,9 @@ This set is used when the action benefits someone other than the agent, or as th
 
 **Key Terms:** Atmanepadam
 
-@deva[तङानावात्मनेपदम्] — The nine endings under @deva[तङ्] (@deva[त] through @deva[महिङ्]), and the affixes in @deva[आन], are called @deva[आत्मनेपद] "word for oneself."
+@deva[तङानावात्मनेपदम्] — The nine endings under @deva[तङ्] (@deva[त] through @deva[महिङ्]), and the affixes in @deva[आन], are called @deva[आत्मनेपद] "word for oneself".
 
-Used when the action benefits the agent, or with certain roots by convention.
+This set is used when the action benefits the agent, or with certain roots by convention.
 
 ---
 
@@ -129,7 +129,7 @@ Each set of nine endings is arranged by person and by number. The next two sūtr
 
 **Key Terms:** praTama, maDyama, uttama
 
-@deva[तिङस्त्रीणि त्रीणि प्रथममध्यमोत्तमाः] — The @deva[तिङ्] endings group in threes:
+@deva[तिङस्त्रीणि त्रीणि प्रथममध्यमोत्तमाः] — The @deva[तिङ्] endings are grouped in threes:
 
 - @deva[प्रथम] (3rd person): he/she/it/they
 - @deva[मध्यम] (2nd person): you
@@ -147,13 +147,13 @@ Each set of nine endings is arranged by person and by number. The next two sūtr
 - @deva[द्विवचन] (dual): two
 - @deva[बहुवचन] (plural): three or more
 
-So @deva[भवति] is 3rd person singular, @deva[भवतः] is 3rd person dual, @deva[भवन्ति] is 3rd person plural.
+So @deva[भवति] is 3rd person singular, @deva[भवतः] is 3rd person dual, and @deva[भवन्ति] is 3rd person plural.
 
 ---
 
 ## concept - Adding the विकरण
 
-Between the root and the ending, most present-tense forms need a "class marker" (@deva[विकरण]). For the largest class (Class 1), this is @deva[शप्], which becomes @deva[अ]:
+Between the root and the ending, most present-tense forms have a "class marker" (@deva[विकरण]). For the largest class (Class 1), this is @deva[शप्], which becomes @deva[अ]:
 
 @deva[भू] + @deva[अ] + @deva[ति] = @deva[भवति]
 
@@ -167,10 +167,10 @@ Between the root and the ending, most present-tense forms need a "class marker" 
 
 @deva[शप्] = @deva[अ] (the @deva[श्] and @deva[प्] are markers)
 
-This @deva[अ] triggers important changes:
+Two things are to be known of this @deva[अ]:
 
-- @deva[गुण] of the root vowel (@ref[7.3.84])
-- It is found in all the forms called "thematic", those with @deva[अ] before the ending
+- Before it the root vowel takes @deva[गुण] (@ref[7.3.84])
+- The forms that have @deva[अ] before the ending are called "thematic"
 
 ---
 
@@ -180,11 +180,11 @@ This @deva[अ] triggers important changes:
 
 @deva[सार्वधातुकार्धधातुकयोः] — @term[guṇa]{गुण} replaces the final @pratyahara[ik] vowel of an @deva[अङ्ग] before @term[sārvadhātuka]{सार्वधातुक} or @term[ārdhadhātuka]{आर्धधातुक} affixes.
 
-This is why:
+For example:
 
 - @deva[भू] → @deva[भो] → @deva[भव्] (before the @deva[अ] of @deva[शप्])
 - @deva[नी] → @deva[ने] → @deva[नय्]
-- But @deva[तुद्], of Class 6, has no @deva[गुण]: @deva[तुदति]. Its affix @deva[श] is not marked with @deva[प्].
+- But @deva[तुद्], of Class 6, has no @deva[गुण]: @deva[तुदति]. Its @deva[उ] would take it by @ref[7.3.86], but its affix @deva[श] is not marked with @deva[प्], and prevents it.
 
 The derivation, with this rule marked:
 
@@ -204,7 +204,7 @@ Most roots take @deva[परस्मैपद] in the active.
 - @deva[पचति] "he cooks"
 - @deva[भवति] "he is"
 
-In passive voice, switch to @deva[आत्मनेपद]: @deva[पच्यते] "it is cooked."
+In the passive the @deva[आत्मनेपद] is used: @deva[पच्यते] "it is cooked".
 
 ---
 
@@ -245,7 +245,7 @@ This also applies inside verb forms when stems end in these vowels.
 3. Replace @deva[ल] with @deva[तिप्] (3sg P): @deva[भू] + @deva[ति]
 4. Add @deva[शप्] (= @deva[अ]) as विकरण: @deva[भू] + @deva[अ] + @deva[ति]
 5. गुण of @deva[ऊ] → @deva[ओ]: @deva[भो] + @deva[अ] + @deva[ति]
-6. @deva[ओ] + @deva[अ] = @deva[अव्] by @ref[6.1.78]: @deva[भव्] + @deva[अ] + @deva[ति]
+6. @deva[ओ] before @deva[अ] becomes @deva[अव्], by @ref[6.1.78]: @deva[भव्] + @deva[अ] + @deva[ति]
 7. Final: @deva[भवति]
 
 ---
@@ -262,7 +262,7 @@ Try working through these:
 | @deva[कृ]  | do      | @deva[करोति]  | @deva[कुर्वन्ति] |
 | @deva[दा]  | give    | @deva[ददाति]  | @deva[ददति]      |
 
-Note: @deva[गम्], @deva[कृ], and @deva[दा] have special treatment (different @term[vikaraṇa]{विकरण} or irregular stems).
+Note: @deva[गम्], @deva[कृ] and @deva[दा] have special treatment (different @term[vikaraṇa]{विकरण} or irregular stems).
 
 Try the derivation yourself, then expand to check:
 
@@ -270,16 +270,16 @@ Try the derivation yourself, then expand to check:
 
 ---
 
-## concept - What's Next?
+## concept - What Comes Next
 
 The present is formed thus:
 
-- @deva[लट्] marks present tense
-- 18 @deva[तिङ्] endings (9 परस्मैपद + 9 आत्मनेपद)
+- @deva[लट्] marks the present tense
+- There are 18 @deva[तिङ्] endings, 9 of the परस्मैपद and 9 of the आत्मनेपद
 - @deva[शप्] (= @deva[अ]) stands between root and ending in Class 1
 - The final vowel of the root takes @deva[गुण] before it
 
-Next paths explore:
+The next paths treat:
 
 - **Imperative** (@deva[लोट्]) — commands
 - **Imperfect** (@deva[लङ्]) — past tense

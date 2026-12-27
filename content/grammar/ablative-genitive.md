@@ -65,7 +65,7 @@ ablative follows only because the name has been given.
 1. With words of fear and of protection, the cause of the fear
    (@sutra[1.4.25]): चोराद् बिभेति "he is afraid of the thief"; त्रायते महतो
    भयात् "it saves from great fear".
-2. With words of keeping off, the thing one wishes to keep from
+2. With words of keeping off, the thing one wishes to keep another from
    (@sutra[1.4.27]): यवेभ्यो गां वारयति "he keeps the cow from the barley";
    पापान् निवारयति "he keeps him from sin".
 3. With परा-जि in the sense "find unbearable", the thing not borne
@@ -151,7 +151,7 @@ reader should learn the words; there is no single sense that unites them.
   north of the village"; चैत्रात् पूर्वः फाल्गुनः "फाल्गुन comes before
   चैत्र". Not, however, when they name a part of the body: पूर्वं कायस्य
   "the front of the body" has a genitive.
-- Words whose last member is अञ्च्, like the nouns from अञ्च् of the
+- Words whose last member is अञ्च्, like the nouns from अञ्च् in the
   chapter on consonant stems: प्राक् प्रत्यग् वा ग्रामात् "east or west of the village"; प्राक्
   प्रभातात् "before dawn".
 - Words in -आ and -आहि: उत्तरा समुद्रात् "north of the sea"; दक्षिणाहि
@@ -220,7 +220,7 @@ a hundred", ऋणाद् बद्ध इव "bound, as it were, by a debt". 
 as a cause is in the ablative or the instrumental, so long as the word is not
 feminine (@sutra[2.3.25]): जाड्याद् बद्धः or जाड्येन बद्धः "bound by his
 dullness". So मौनान् मूर्खो गण्यते "he is counted a fool for his silence".
-The cause of a feminine word is in the instrumental alone: बुद्ध्या मुक्तः
+A cause named by a feminine word is in the instrumental alone: बुद्ध्या मुक्तः
 "freed by his understanding".
 
 The same ablative gives the reason in an argument: पर्वतो वह्निमान् धूमात्
@@ -361,8 +361,9 @@ The reader may pass over this list on a first reading.
 
 - Verbs of illness, used impersonally or with the illness as subject, take
   the genitive of the sufferer (@sutra[2.3.54]): चौरस्य ज्वरस्य रुजा "the
-  thief suffers from fever"; पुरुषस्य रुजयत्य् अतिसारः "dysentery pains the man". Not with ज्वर
-  and संताप, by a वार्त्तिक: तं रुजयति ज्वरः "fever pains him"; @ref[851].
+  thief suffers from fever"; पुरुषस्य रुजयत्य् अतिसारः "dysentery pains the man". The सूत्र
+  excepts the verb ज्वर्, and a वार्त्तिक adds संताप्; these take the accusative:
+  चौरं ज्वरयति ज्वरः "the fever makes the thief feverish"; @ref[851].
 - नाथ् in the sense "wish for", in a blessing (@sutra[2.3.55]): सर्पिषो
   नाथते "he wishes for ghee"; @ref[852].
 - In the sense "injure", जासि (the causal of जस्), नि-हन् and प्र-हन्, नाटि

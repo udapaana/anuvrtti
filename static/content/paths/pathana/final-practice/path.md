@@ -133,7 +133,7 @@ You can now read Sanskrit! You've learned:
 
 ---
 
-## concept - What's Next?
+## concept - What Comes Next
 
 To continue improving:
 1. **Grammar Track** — Deep dive into systematic Pāṇinian grammar

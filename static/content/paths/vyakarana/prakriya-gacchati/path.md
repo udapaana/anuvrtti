@@ -1,6 +1,7 @@
 +++
 id = "prakriya-gacchati"
 order = 53
+title = "Prakriyā: Derive गच्छति"
 titleSanskrit = "गच्छतिप्रक्रिया"
 label = "प्र॰गच्छति"
 track = "grammar"
@@ -41,7 +42,7 @@ The @deva[ऌ] of @deva[गमॢ] is an @deva[इत्] by @ref[1.3.2]. It has
 
 @deva[वर्तमाने लट्] — The affix @deva[लट्] comes after a root when the action is in the present.
 
-Same as the @deva[भवति] derivation:
+This step is the same as in the derivation of @deva[भवति]:
 
 > @deva[गम्] + @deva[लट्]
 
@@ -53,7 +54,7 @@ Same as the @deva[भवति] derivation:
 
 @deva[तिप्तस्झि...] — The @deva[ल] is replaced by one of 18 @deva[तिङ्] endings.
 
-For third person singular @deva[परस्मैपद]:
+For the third person singular @deva[परस्मैपद]:
 
 > @deva[गम्] + @deva[तिप्]
 
@@ -89,7 +90,7 @@ The @deva[म्] of @deva[गम्] is replaced by @deva[छ्]:
 
 **Key Terms:** tuk, Che
 
-@deva[छे च] — A short vowel takes the augment @deva[तुक्] (= @deva[त्]) before @deva[छ्].
+@deva[छे च] — A short vowel takes the augment @deva[तुक्] (that is, @deva[त्]) before @deva[छ्].
 
 > @deva[गछ्] → @deva[गत्छ्]
 
@@ -124,12 +125,12 @@ By this rule the @deva[प्] of @deva[तिप्] and of @deva[शप्] is
 | 1 | @ref[3.2.123] | Adds @deva[लट्] (present tense) |
 | 2 | @ref[3.4.78] | Replaces @deva[ल] with @deva[तिप्] (3sg parasmaipada) |
 | 3 | @ref[3.1.68] | Inserts @deva[शप्] (= @deva[अ]) as class affix |
-| 4 | @ref[7.3.77] | Replaces @deva[म्] with @deva[छ] for root @deva[गम्] |
+| 4 | @ref[7.3.77] | Replaces @deva[म्] with @deva[छ] for the root @deva[गम्] |
 | 5 | @ref[6.1.73] | Inserts @deva[त्] before @deva[छ्] → @deva[गत्छ्] |
 | 6 | @ref[8.4.40] | @deva[त्] → @deva[च्] before @deva[छ्] |
-| 7 | @ref[1.3.3] + @ref[1.3.9] | Delete marker letters |
+| 7 | @ref[1.3.3] + @ref[1.3.9] | Deletes marker letters |
 
-The result: **@deva[गच्छति]** — "he goes."
+The result: **@deva[गच्छति]** — "he goes".
 
 Compare this with @deva[भवति]:
 
@@ -154,7 +155,7 @@ Two other forms of the same root:
 
 ---
 
-## concept - What's Next
+## concept - What Comes Next
 
 Three derivations compared:
 

@@ -6,7 +6,7 @@ titleSanskrit = "अण्ठक्"
 label = "अण्ठक्"
 track = "grammar"
 category = "taddhita"
-description = "Derive relational @term[taddhita] expressing @term[apatya], origin, or connection. Patronymics, place-derivatives."
+description = "Derive relational @term[taddhita] that express @term[apatya], origin or connection, such as patronymics and names from places."
 difficulty = "intermediate"
 estimatedTime = "2-3 hours"
 prerequisites = ["introduction"]
@@ -14,7 +14,7 @@ prerequisites = ["introduction"]
 
 ## concept - Relational Derivation with @deva[अण्] and @deva[ठक्]
 
-The suffixes @deva[अण्] (= @deva[अ] with @deva[वृद्धि]) and @deva[ठक्] (= @deva[इक]) are the primary @deva[तद्धित] affixes for expressing relationships — "belonging to X," "descended from X," "coming from X," or "relating to X."
+The suffixes @deva[अण्] (= @deva[अ] with @deva[वृद्धि]) and @deva[ठक्] (= @deva[इक]) are the primary @deva[तद्धित] affixes for expressing relationships: "belonging to X", "descended from X", "coming from X" or "relating to X".
 
 **How they are formed:** the first vowel of the noun takes @deva[वृद्धि], and the affix is added.
 
@@ -29,7 +29,7 @@ The suffixes @deva[अण्] (= @deva[अ] with @deva[वृद्धि]) and 
 | Relation | @deva[नौ] (boat) | @deva[ठन्] | @deva[नाविकः] | boatman |
 | Relation | @deva[इतिहास] | @deva[ठक्] | @deva[ऐतिहासिकः] | historical |
 
-The first vowel shows the affix: @deva[अ] has become @deva[आ], @deva[इ ऐ], and @deva[उ औ].
+The first vowel shows the affix: @deva[अ] has become @deva[आ], @deva[इ] has become @deva[ऐ], and @deva[उ] has become @deva[औ].
 
 ---
 
@@ -39,7 +39,7 @@ The first vowel shows the affix: @deva[अ] has become @deva[आ], @deva[इ ऐ
 
 This is an @deva[अधिकार], a heading. In the rules before @ref[4.4.2] the affix is @deva[अण्] unless another is named.
 
-@deva[अण्] has indicatory @deva[ण्], which triggers @deva[वृद्धि] of the first vowel (by @ref[7.2.117]). The realized form is just @deva[अ]:
+@deva[अण्] has indicatory @deva[ण्], which triggers @deva[वृद्धि] of the first vowel (by @ref[7.2.117]). What remains is @deva[अ]:
 
 - @deva[शिव] + @deva[अण्] = @deva[शैवः] "relating to Śiva"
 - @deva[विष्णु] + @deva[अण्] = @deva[वैष्णवः] "relating to Viṣṇu"
@@ -105,13 +105,13 @@ Multiple patronymic suffixes exist; which one applies depends on the stem ending
 
 **Key Terms:** @deva[इदम्], @deva[अण्]
 
-After a word in the Genitive case, an affix comes in the sense of "this belongs to him" or "this relates to him."
+After a word in the Genitive case, an affix comes in the sense of "this belongs to him" or "this relates to him".
 
 This covers **possessive/relational** (not patronymic) derivatives:
 
 - @deva[उपगोः इदम्] = @deva[औपगवम्] "belonging to Upagu"
 - @deva[शिवस्य इदम्] = @deva[शैवम्] "of/relating to Śiva"
-- @deva[राज्ञः इदम्] = @deva[राजकीयम्] "royal, of the king"
+- @deva[राज्ञः इदम्] = @deva[राजकीयम्] "royal, of the king", with @deva[छ] by @ref[4.2.140]
 
 ---
 
@@ -119,13 +119,13 @@ This covers **possessive/relational** (not patronymic) derivatives:
 
 **Key Terms:** @deva[भव], @deva[ठक्]
 
-An affix comes after a word in the Locative case in the sense of "who stays/originates there." This produces **place-of-origin derivatives**.
+An affix comes after a word in the Locative case in the sense of "who is there". This produces **words for one who belongs to a place**.
 
 **Examples:**
 
 - @deva[स्रुघ्ने भवः] = @deva[स्रौघ्नः] "one from Srughna"
 - @deva[मथुरायां भवः] = @deva[माथुरः] "one from Mathura"
-- @deva[पाटलिपुत्रे भवः] = @deva[पाटलिपुत्रकः] "one from Pātaliputra"
+- @deva[पाटलिपुत्रे भवः] = @deva[पाटलिपुत्रकः] "one from Pāṭaliputra"
 - @deva[मगधेषु भवः] = @deva[मागधकः] "one from Magadha", with @deva[वुञ्] by @ref[4.2.125]
 
 ---
@@ -166,10 +166,10 @@ Several affixes end as @deva[इक]. These words have one of them:
 
 When reading Sanskrit, you can identify @deva[अण्] / @deva[ठक्] derivatives by:
 
-1. **@deva[वृद्धि] in the first syllable** — a long vowel (@deva[आ], @deva[ऐ], @deva[औ]) where you'd expect a short one
-2. **Ending in @deva[-अ] or @deva[-इक]** — the realized suffix
+1. **@deva[वृद्धि] in the first syllable**: a long vowel (@deva[आ], @deva[ऐ], @deva[औ]) where we should expect a short one
+2. **@deva[-अ] or @deva[-इक] at the end**: what remains of the suffix
 
-**Practice — identify the base:**
+**Practice: identify the base.**
 
 | Derivative      | Base          | Suffix     | Meaning              |
 | --------------- | ------------- | ---------- | -------------------- |

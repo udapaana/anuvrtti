@@ -294,7 +294,7 @@ may be ई, except in the perfect, the आत्मनेपद benedictive and 
 aorist (@sutra[7.2.38]): वरिता or वरीता, स्तरिष्यति or स्तरीष्यति.
 
 **A change of pada.** वृत्, वृध्, शृध् and स्यन्द्, which are आत्मनेपदी, may
-take the परस्मैपद endings before स्य (@sutra[1.3.92]), and when they do they
+take the परस्मैपद endings before स्य (@sutra[1.3.92]), and then they
 do not take इ (@sutra[7.2.59]): वर्तिष्यते or वर्त्स्यति. कॢप् does the same before
 स्य, and also before तास् (@sutra[1.3.93], @sutra[7.2.60]): कल्पिता or
 कल्प्ता in the आत्मनेपद, कल्प्तास्मि in the परस्मैपद.
@@ -389,8 +389,8 @@ outside the perfect (@sutra[7.1.62]): so रधिता or रद्धा, र
 
 ## Rarer forms
 
-- Roots in ए, ऐ, ओ are treated as ending in आ, and मि, मी, दी take आ, ली
-  optionally, as the chapter on the general tenses explains: दाता from दो,
+- Roots in ए, ऐ, ओ are treated as ending in आ, and मि, मी, दी take आ, and ली
+  does so optionally, as the chapter on the general tenses explains: दाता from दो,
   मास्यति, लेष्यति or लास्यति; @ref[487].
 - गुप्, धूप्, विच्छ्, कम् and ऋत् may keep their present base: गोपायिता beside
   गोपिता and गोप्ता; कामयिता beside कमिता; @ref[487].

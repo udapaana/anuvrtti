@@ -33,8 +33,8 @@ allowed where the chapter on stems in अ, आ, इ and उ allows them.
 An adjective in उ that names a quality may take ई (@sutra[4.1.44]): मृद्वी
 or मृदुः "soft", पट्वी or पटुः "clever". The उ becomes व् before it, by the
 rule for vowels before a vowel. A वार्त्तिक on the rule forbids ई when a
-conjunct consonant stands before the उ, and to खरु: so पाण्डुः "pale", never
-पाण्ड्वी. A noun in उ is not a quality, and takes nothing: आखुः "a female
+conjunct consonant stands before the उ, and after खरु: so पाण्डुः "pale", never
+पाण्ड्वी. A noun in उ does not name a quality, and takes nothing: आखुः "a female
 mouse".
 
 बहु "much" and the words listed with it take ई on their own account
@@ -59,9 +59,9 @@ has no य् before the उ: कुरूः "a woman of the कुरु peopl
 stems that name no living kind, except रज्जु "rope" and हनु "jaw": अलाबूः "a
 gourd", कर्कन्धूः "a jujube", but रज्जुः, हनुः.
 
-Two more take it by name. A compound in बाहु "arm" that is a proper name
+Two more take it by name. One is a compound in बाहु "arm" that is a proper name
 (@sutra[4.1.67]): भद्रबाहूः, the name of a woman, but वृत्तबाहुः "a woman with
-rounded arms", which describes. And पङ्गु "lame" (@sutra[4.1.68]): पङ्गूः.
+rounded arms", which is a description. The other is पङ्गु "lame" (@sutra[4.1.68]): पङ्गूः.
 
 ### ऊरु "thigh"
 
@@ -100,8 +100,8 @@ A stem in ऋ or न् takes ई (@sutra[4.1.5]), and the stem before it is the
 stem: कर्तृ, कर्त्री "a doer"; दण्डिन्, दण्डिनी "having a staff"; राजन्,
 राज्ञी "a queen"; श्वन्, शुनी "a bitch".
 
-Two kinds take nothing (@sutra[4.1.10]). The numerals in -न्, as the chapter
-on numerals explains: पञ्च कन्याः "five girls". And स्वसृ, दुहितृ, ननान्दृ,
+Two kinds take nothing (@sutra[4.1.10]). One is the numerals in -न्, as the chapter
+on numerals explains: पञ्च कन्याः "five girls". The other is स्वसृ, दुहितृ, ननान्दृ,
 यातृ, मातृ, and the numeral stems तिसृ and चतसृ, which are feminine already.
 
 **युवन्** "young" does not take ई. The suffix is ति, and the न् is dropped
@@ -193,7 +193,7 @@ also when the first member is a numeral or an indeclinable (@sutra[4.1.26]):
 
 After a numeral, a बहुव्रीहि in दामन् "rope" or हायन "year" takes ई
 (@sutra[4.1.27]): द्विदाम्नी "tied with two ropes", द्विहायनी "two years
-old". हायन does so only when it speaks of age: द्विहायना शाला "a hall built
+old". हायन does so only when it refers to age: द्विहायना शाला "a hall built
 two years ago". After त्रि and चतुर्, and only with ई, the न becomes ण:
 त्रिहायणी, चतुर्हायणी बाला, but चतुर्हायना शाला.
 
@@ -223,7 +223,7 @@ Several rules then add to the choice or take it away.
 
 - **Always both.** नासिका, उदर, ओष्ठ, जङ्घा, दन्त, कर्ण and शृङ्ग
   (@sutra[4.1.55]), and by वार्त्तिकs अङ्ग, गात्र, कण्ठ and पुच्छ, allow
-  both even where the last rule would not, for a conjunct or for length:
+  both even where the last rule would not, because of a conjunct or of the length of the word:
   तुङ्गनासिका or -की "with a high nose", कृशोदरा or -री "slender-waisted",
   बिम्बोष्ठा or -ष्ठी "with lips red as the बिम्ब fruit", स्वङ्गा or -ङ्गी
   "fair of body".
@@ -278,8 +278,8 @@ army of three divisions".
 
 A तद्धित suffix added to a द्विगु is often dropped (@sutra[4.1.88]):
 पञ्चाश्व "bought for five horses", पञ्चभिः अश्वैः क्रीत, has lost the suffix
-that means "bought with". Such a द्विगु does not take ई when its last member is not a measure, and also for
-the measures विस्त, आचित and कम्बल्य (@sutra[4.1.22]): पञ्चाश्वा,
+that means "bought with". Such a द्विगु does not take ई when its last member is not a measure, nor when it is one of
+विस्त, आचित and कम्बल्य (@sutra[4.1.22]): पञ्चाश्वा,
 द्विविस्ता स्थाली "a pot that cooks two विस्तs", द्व्याचिता, द्विकम्बल्या.
 Another measure takes ई: द्विकाण्डी रज्जुः "a rope two काण्डs long". But
 काण्ड does not take it when a field is meant (@sutra[4.1.23]): द्विकाण्डा
@@ -296,7 +296,7 @@ A suffix whose marker is उ or ऋ makes a stem that takes ई (@sutra[4.1.6]).
 The present and future participles in -अत् (शतृ), the possessives in -मत्
 and -वत् (मतुप्), the comparatives in -ईयस् (ईयसुन्) and the perfect
 participles in -वस् (वसु) are all of this kind, and so is महत्. Their
-feminine is in ई, before the weak stem: महती, धीमती, श्रेयसी, विदुषी.
+feminine is in ई, and the stem before it is the weak one: महती, धीमती, श्रेयसी, विदुषी.
 
 The participle in -अत् may take a nasal before the त्, and the stem is then
 the one the neuter dual has, set out in the chapter on consonant stems. The

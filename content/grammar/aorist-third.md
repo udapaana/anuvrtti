@@ -14,7 +14,7 @@ What is new is the base. The root is reduplicated, as in the third class and
 the perfect, and the अभ्यास is then altered by two further rules that depend on
 the weight of the syllables around it.
 
-We take the matter in this order. First the affix and the roots that take it;
+We take the matter in this order: first the affix and the roots that take it;
 then the few primitive roots that take it, where the reduplication is plain;
 then the causal and the tenth class, which are the substance of the chapter.
 The rest of the chapter is exceptions: roots that begin with a vowel, roots
@@ -139,7 +139,7 @@ conjunct, and light otherwise. The condition of step 4 is on the syllable of the
 अभ्यास, as step 2 has left it; step 5 requires besides that the अभ्यास itself be
 light.
 
-Now the examples.
+The three examples follow.
 
 - कृ, causal कारि-: कार्, कर्; doubled च-कर्; the next syllable क is light,
   so the अ becomes इ, चि-कर्; चि is light, so it is lengthened, ची-कर्;
@@ -151,7 +151,7 @@ Now the examples.
   next syllable ख is light, so चि-स्खल्; but चि itself stands before the
   conjunct स्ख्, so it is heavy, and step 5 does not apply: अचिस्खलत्.
 
-And one where steps 4 and 5 do not apply: स्पन्द् "throb", causal स्पन्दि-,
+In a fourth word steps 4 and 5 do not apply: स्पन्द् "throb", causal स्पन्दि-,
 doubled प-स्पन्द्. Its next syllable पन् is heavy, so the अ stays:
 अपस्पन्दत्.
 
@@ -210,9 +210,9 @@ is a conjunct.
 > प्रवृद्धमन्युस् तु खरः खरस्वनो रिपोर् वधार्थं त्वरितो यथान्तकः
 > अचूचुदत् सारथिम् उन्नदन् पुनर् महाबलो मेघ इवाश्मवर्षवान्
 >
-> But खर, his anger grown, harsh-voiced, hurrying like Death to kill his
-> enemy, roaring again, urged on his charioteer: mighty, like a cloud that
-> rains stones. — रामायण
+> But the mighty खर, harsh-voiced, his anger grown, hurrying like Death to kill his
+> enemy and roaring again like a cloud that rains stones, urged on his
+> charioteer. — रामायण
 > [3.21.26](/reader/text/ramayana?part=3.21&section=3.21.26)
 
 अचूचुदत् is the causal of चुद् "urge": चोदि-, चोद्, चुद्, चु-चुद्, चू-चुद्.
@@ -311,8 +311,8 @@ step 4 does not apply, and the अभ्यास keeps its अ: कथ् → �
 अररचत्, स्पृह् → अपस्पृहत्. Step 2 is blocked by the same loss
 (@sutra[7.4.2]), so सूच् keeps its long vowel: असुसूचत्.
 
-Roots of this kind that begin with a vowel have अ, not इ, in the अभ्यास
-of the last section. अङ्क "mark" loses its अ before the णि, but for
+Roots of this kind that begin with a vowel have अ, not इ, in the अभ्यास described
+in the last section. अङ्क "mark" loses its अ before the णि, but for
 doubling the lost vowel counts as present (@sutra[1.1.59]), so the second
 syllable is क, not कि: आञ्चकत्. So also अङ्ग "move", अन्ध "be blind", अंस
 "divide", अर्थ "ask" (आत्मनेपद) and ऊन "lessen": आञ्जगत्, आन्दधत्,
@@ -321,7 +321,7 @@ syllable is क, not कि: आञ्चकत्. So also अङ्ग "move",
 Seven more roots keep the अ though they lose no vowel (@sutra[7.4.95]):
 स्मृ "remember", दॄ "fear", त्वर् "hurry", प्रथ् "spread", म्रद् "crush",
 स्तॄ "spread" and स्पश् "touch". वेष्ट् "surround" and चेष्ट् "move" may
-keep their इ or take अ (@sutra[7.4.96]). गण् "count", of the first kind,
+keep their इ or take अ (@sutra[7.4.96]). गण् "count", one of the roots in अ,
 may also take ई (@sutra[7.4.97]): अजगणत् or अजीगणत्.
 
 ```verbforms

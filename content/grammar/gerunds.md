@@ -54,8 +54,8 @@ seen (@sutra[6.1.86]), and the result is अधीत्य, not अधीय. S
 > नन्दिग्रामे जटां हित्वा भ्रातृभिः सहितो ऽनघः ।
 > रामः सीताम् अनुप्राप्य राज्यं पुनर् अवाप्तवान् ॥
 >
-> In नन्दिग्राम, having put off his matted hair, the blameless राम, with
-> his brothers, having recovered सीता, regained the kingdom. —
+> In नन्दिग्राम the blameless राम, with his brothers, put off his matted hair
+> and, having recovered सीता, regained the kingdom. —
 > रामायण [1.1.70](/reader/text/ramayana?part=1.1&section=1.1.70).
 > हित्वा is हा "leave" with त्वा; अनुप्राप्य is आप् with two prepositions,
 > and so with य.
@@ -130,7 +130,7 @@ The working rule has three exceptions, and the reader should know them.
 > इत्य् उक्त्वा मृगं बन्धनात् मोचयित्वा पाशान् संवरीतुं सत्वरो बभूव ।
 > ततः ... स मृगः काकस्य शब्दं श्रुत्वा सत्वरम् उत्थाय पलायितः ।
 >
-> Having said this, and having freed the deer from the snare, he hurried to
+> Having said this, he freed the deer from the snare and hurried to
 > gather up the nets. Then the deer, having heard the crow's call, sprang up
 > at once and ran. — हितोपदेश 1, the prose after verse 83. उक्त्वा and
 > श्रुत्वा are वच् and श्रु; मोचयित्वा is the causal of मुच्, with the
@@ -306,7 +306,7 @@ differs. The table sets them side by side.
 
 शयित्वा has the augment and गुण; प्रशय्य has neither, and its अय् is a
 substitute for ई before a कित् य (@sutra[7.4.22]). गृहीत्वा has the
-augment, lengthened for ग्रह् alone (@sutra[7.2.37]); विगृह्य does not. दत्त्वा and स्थित्वा
+augment, lengthened for ग्रह् alone (@sutra[7.2.37]); विगृह्य has none. दत्त्वा and स्थित्वा
 come from rules that apply before त्; before य the root stays दा, स्था.
 जग्ध् replaces अद् before य too, since @sutra[2.4.36] names ल्यप्.
 
@@ -369,7 +369,7 @@ The causal of आप् may keep it or drop it (@sutra[6.4.57]): प्राप
 > अभिवाद्य ततो रामो वसिष्ठ प्रमुखान् ऋषीन् ।
 > पितरं विह्वलं दृष्ट्वा प्रोवाच रघुनन्दनः ॥
 >
-> Then राम, having saluted the seers led by वसिष्ठ, and having seen his
+> Then राम saluted the seers led by वसिष्ठ and, having seen his
 > father distressed, spoke. —
 > रामायण [1.76.2](/reader/text/ramayana?part=1.76&section=1.76.2).
 > अभिवाद्य is the causal of वद् with अभि; the वा before the affix is heavy,

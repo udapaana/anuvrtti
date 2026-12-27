@@ -71,7 +71,7 @@ Three smaller facts complete the account.
 - In the accusative singular and plural the ending's vowel merges with the
   stem's (@sutra[6.1.107], @sutra[6.1.102]): नदीम्, नदीः. In a masculine the
   plural ends in न् (@sutra[6.1.103]): हूहून्. A stem that takes इय् or उव्,
-  and the compounds of the section after next, keep their semivowel here as
+  and the compounds of root nouns treated below, keep their semivowel here as
   before any other vowel: धियः, ग्रामण्यः.
 - Before a consonant ending nothing happens: नदीभिः, भूषु.
 

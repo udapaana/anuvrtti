@@ -20,13 +20,13 @@ Where English says "having done X" or "after doing X", Sanskrit uses one word, t
 - @deva[स्नात्वा पूजयति] "having bathed, he worships"
 - @deva[गत्वा पश्यति] "having gone, he sees"
 
-The absolutive is formed with @deva[क्त्वा] (for simple @term[dhātu]) or @deva[ल्यप्] (for @term[dhātu] with @term[upasarga]). Both produce @term[avyaya] forms — they don't change for @term[liṅga], @term[vacana], or @term[vibhakti].
+The absolutive is formed with @deva[क्त्वा] (for a simple @term[dhātu]) or @deva[ल्यप्] (for a @term[dhātu] with an @term[upasarga]). Both produce @term[avyaya] forms, which do not change for @term[liṅga], @term[vacana] or @term[vibhakti].
 
 **Key properties:**
 
 - The @term[kartṛ] of the absolutive must be the **same** as the @term[kartṛ] of the main verb
 - The absolutive action happens **before** the main verb's action
-- You can chain multiple: @deva[स्नात्वा पीत्वा भुक्त्वा गच्छति] "having bathed, drunk, and eaten, he goes"
+- Several may stand in one sentence: @deva[स्नात्वा पीत्वा भुक्त्वा गच्छति] "having bathed, drunk and eaten, he goes"
 
 ---
 
@@ -34,7 +34,7 @@ The absolutive is formed with @deva[क्त्वा] (for simple @term[dhātu
 
 **Key Terms:** @deva[समानकर्तृक], @deva[पूर्वकाल], @deva[क्त्वा]
 
-@deva[समानकर्तृकयोः पूर्वकाले] — When two actions share the same agent, @deva[क्त्वा] comes after the verb that takes place first.
+@deva[समानकर्तृकयोः पूर्वकाले] — When two actions share the same agent, @deva[क्त्वा] comes after the verb whose action takes place first.
 
 @sutra[3.4.21]
 
@@ -46,7 +46,7 @@ Two conditions must hold:
 If the agents differ, @deva[क्त्वा] cannot be used:
 
 - Correct: @deva[रामः भुक्त्वा गच्छति] "Rāma, having eaten, goes" (same agent)
-- Wrong: \*@deva[रामेण भुक्त्वा सीता गच्छति] (Rāma ate, but Sītā goes — different agents)
+- Wrong: \*@deva[रामेण भुक्त्वा सीता गच्छति] (Rāma ate, but Sītā goes: the agents differ)
 
 ---
 
@@ -54,11 +54,11 @@ If the agents differ, @deva[क्त्वा] cannot be used:
 
 **Key Terms:** @deva[क्त्वा], @deva[अव्यय]
 
-@deva[क्त्वातोसुन्कसुनः] — Words formed with @deva[क्त्वा], @deva[तोसुन्], and @deva[कसुन्] are @deva[अव्यय] (indeclinable).
+@deva[क्त्वातोसुन्कसुनः] — Words formed with @deva[क्त्वा], @deva[तोसुन्] and @deva[कसुन्] are @deva[अव्यय] (indeclinable).
 
 @sutra[1.1.40]
 
-This means absolutives don't decline — they stay the same regardless of the subject's gender, number, or case:
+This means that absolutives are not declined. They stay the same whatever the gender, number or case of the subject:
 
 - @deva[रामः भुक्त्वा गच्छति] (masc. sg.)
 - @deva[सीता भुक्त्वा गच्छति] (fem. sg.)
@@ -68,9 +68,9 @@ This means absolutives don't decline — they stay the same regardless of the su
 
 ## concept - Forming the Absolutive: क्त्वा
 
-The affix @deva[क्त्वा] attaches to the root the same way @deva[क्त] does:
+The affix @deva[क्त्वा] is attached to the root in the same way as @deva[क्त]:
 
-- The @deva[क्] is @deva[इत्] (by @ref[1.3.8]) → blocks guṇa (just like @deva[क्त])
+- The @deva[क्] is @deva[इत्] by @ref[1.3.8], and so there is no guṇa, as with @deva[क्त]
 - What remains is @deva[त्वा]
 
 | Root        | + @deva[क्त्वा] | Meaning       |
@@ -93,7 +93,7 @@ These changes are the same as before @deva[क्त]. But by @ref[1.2.18] @deva
 
 **Key Terms:** @deva[उदित्], @deva[इट्], @deva[क्त्वा]
 
-@deva[उदितो वा] — After roots with indicatory @deva[उ] (short), @deva[इट्] is optionally inserted before @deva[क्त्वा].
+@deva[उदितो वा] — After roots with an indicatory short @deva[उ], @deva[इट्] is optionally inserted before @deva[क्त्वा].
 
 @sutra[7.2.56]
 
@@ -110,7 +110,7 @@ In the form without @deva[इट्] the vowel before the nasal becomes long, by
 
 ## concept - With Prefixes: ल्यप् Replaces क्त्वा
 
-When the root is compounded with a prefix (@deva[उपसर्ग]) or another indeclinable, but not with @deva[नञ्], @deva[क्त्वा] is replaced by @deva[ल्यप्] (= @deva[य]), by @ref[7.1.37]:
+When the root is compounded with a prefix (@deva[उपसर्ग]) or another indeclinable, but not with @deva[नञ्], @deva[क्त्वा] is replaced by @deva[ल्यप्], which is @deva[य], by @ref[7.1.37]:
 
 | Without prefix                 | With prefix                                                     |
 | ------------------------------ | --------------------------------------------------------------- |
@@ -119,7 +119,7 @@ When the root is compounded with a prefix (@deva[उपसर्ग]) or another
 | @deva[भुक्त्वा] "having eaten" | @deva[उपभुज्य] "having enjoyed"                                 |
 | @deva[दृष्ट्वा] "having seen" | @deva[सन्दृश्य] "having seen" |
 
-The @deva[य] ending is also indeclinable and follows all the same rules about same agent and prior action.
+The form in @deva[य] is also indeclinable, and follows the same rules about the agent and the earlier action.
 
 ---
 
@@ -127,7 +127,7 @@ The @deva[य] ending is also indeclinable and follows all the same rules about 
 
 **Key Terms:** @deva[ह्रस्व], @deva[पित्], @deva[तुक्]
 
-@deva[ह्रस्वस्य पिति कृति तुक्] — A root ending in a short vowel gets the augment @deva[तुक्] (= @deva[त्]) before a @deva[कृत्] affix with @deva[प्] as @deva[इत्].
+@deva[ह्रस्वस्य पिति कृति तुक्] — A root ending in a short vowel gets the augment @deva[तुक्] (that is, @deva[त्]) before a @deva[कृत्] affix with @deva[प्] as @deva[इत्].
 
 @sutra[6.1.71]
 
@@ -144,13 +144,13 @@ Absolutives are common in stories. For example:
 
 > @deva[रामः प्रातरुत्थाय स्नात्वा देवान् पूजयित्वा भोजनं कृत्वा वनं प्रविश्य मृगं दृष्ट्वा धनुषा विव्याध]
 
-"Rāma, having risen in the morning, having bathed, having worshipped the gods, having eaten food, having entered the forest, having seen a deer, struck it with his bow."
+"Rāma rose in the morning, bathed, worshipped the gods, ate his food, entered the forest, saw a deer and struck it with his bow."
 
 Six absolutives stand before the main verb @deva[विव्याध]. Each states an earlier act of the same agent, @deva[राम].
 
 ---
 
-## concept - What's Next
+## concept - What Comes Next
 
 Sanskrit prose uses three such forms constantly:
 

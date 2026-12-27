@@ -154,8 +154,8 @@ particular suffixes takes ई.
 
 A stem takes the ई of the rules from here on only if it is not उपसर्जन
 (@sutra[4.1.14]): not subordinate to another member of a compound, as the first
-member of a तत्पुरुष is, or as every member of a बहुव्रीहि is to the noun the
-compound describes. The chapter on the general rules of compounds gave the
+member of a तत्पुरुष is, or to the noun a compound describes, as every member
+of a बहुव्रीहि is. The chapter on the general rules of compounds gave the
 term.
 
 This explains a pair Kāle gives. कुरुचर "one who wanders in the कुरु land"
@@ -244,7 +244,7 @@ that begins with लोहित and ends with कत, this second form is the o
 (@sutra[4.1.18]): लौहित्यायनी, कात्यायनी.
 
 **Four more suffixes, and two words.** A वार्त्तिक on @sutra[4.1.15] adds
-the तद्धित suffixes नञ् and स्नञ्, ईकक् and the कृत् suffix ख्युन्, and the
+the तद्धित suffixes नञ्, स्नञ् and ईकक्, the कृत् suffix ख्युन्, and the
 words तरुण and तलुन: स्त्रैणी "womanly", पौंस्नी "manly", शाक्तीकी
 "armed with a spear", आढ्यंकरणी "making rich", तरुणी, तलुनी.
 
@@ -291,9 +291,9 @@ through a man there is no ई: देवदत्ता, a woman's name.
 
 Two वार्त्तिकs limit the rule. A word in -पालक does not take it: गोपालक,
 गोपालिका "the cowherd's wife", with the इ of @sutra[7.3.44], though
-गोपाल has गोपाली. And सूर्य has सूर्या of the sun's divine wife, with the
-suffix चाप्, but सूरी of a mortal one, the य lost by @sutra[6.4.149]; Kāle
-names कुन्ती.
+गोपाल has गोपाली. And सूर्य has सूर्या for the sun's divine wife, with the
+suffix चाप्, but सूरी for a mortal one, the य lost by @sutra[6.4.149]; Kāle
+names कुन्ती as the mortal wife.
 
 ### The augment आन्
 
@@ -314,7 +314,7 @@ rule of the chapter on consonant sandhi (@sutra[8.4.2]).
   @sutra[8.4.2] by a वार्त्तिक; but आचार्या "a woman who teaches".
 - मातुल and उपाध्याय take the augment optionally: मातुलानी or मातुली "the
   maternal uncle's wife", उपाध्यायानी or उपाध्यायी "the preceptor's wife". A
-  woman who teaches herself is उपाध्याया or उपाध्यायी.
+  woman who is herself the teacher is उपाध्याया or उपाध्यायी.
 
 ```forms
 cells: [N.s]
@@ -434,8 +434,8 @@ stems:
 > अश्वः शस्त्रं शास्त्रं वीणा वाणी नरश् च नारी च
 > पुरुषविशेषं प्राप्ता भवन्त्य् अयोग्याश् च योग्याश् च
 >
-> A horse, a weapon, learning, a lute, speech, a man and a woman: as the man
-> is into whose hands they come, so they turn out useless or useful. —
+> A horse, a weapon, learning, a lute, speech, a man and a woman turn out
+> useless or useful according to the man into whose hands they come. —
 > हितोपदेश 2.75
 
 **Kinship.** The feminine of a word of kinship is usually another word:
@@ -458,8 +458,8 @@ list it is obligatory (@sutra[4.1.35]): सपत्नी "co-wife" (समा�
 > दर्पान् निराकृता पूर्वं त्वया सौभाग्यवत्तया
 > राममाता सपत्नी ते कथं वैरं न यातयेत्
 >
-> राम's mother, your co-wife, whom you once slighted in the pride of your
-> good fortune, how should she not pay back the grudge? —
+> How should राम's mother, your co-wife, whom you once slighted in the pride of your
+> good fortune, not pay back the grudge? —
 > रामायण [2.8.26](/reader/text/ramayana?part=2.8&section=2.8.26)
 
 **अन्तर्वत्नी, पतिवत्नी.** अन्तर्वत् and पतिवत् are stems in the suffix

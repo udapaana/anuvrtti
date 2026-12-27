@@ -6,7 +6,7 @@ titleSanskrit = "अच्सन्धिः"
 label = "स्वरसन्धिः"
 track = "grammar"
 category = "sandhi"
-description = "The rules for @term[ac] (vowel) @term[sandhi] rules. When @term[svara] meet at @term[pada] boundaries, these rules apply."
+description = "The rules of @term[ac] (vowel) @term[sandhi], which apply when one @term[svara] meets another at the boundary of a @term[pada]."
 difficulty = "intermediate"
 estimatedTime = "3 hours"
 prerequisites = ["introduction"]
@@ -46,7 +46,7 @@ The rules name groups of vowels by @deva[प्रत्याहार]:
 | @deva[एच्]      | @deva[ए ओ ऐ औ]                            | Diphthongs                    |
 | @deva[एङ्]      | @deva[ए ओ]                                | Simple diphthongs             |
 
-And the vowel grades you learned in the introduction path:
+The introduction path gave these grades of the vowels:
 
 | Base (@pratyahara[ik]) | Guna       | Vrddhi     |
 | ---------------------- | ---------- | ---------- |
@@ -124,7 +124,7 @@ Here @deva[आ] + @deva[उ] = @deva[ओ] (guna).
 
 This rule goes with @ref[6.1.87]. That one is for @deva[अ] or @deva[आ] before a simple vowel, and this one for @deva[अ] or @deva[आ] before a diphthong.
 
-The vrddhi vowels are @deva[आ], @deva[ऐ], and @deva[औ]—defined by @ref[1.1.1] (@deva[वृद्धिरादैच्]).
+The vrddhi vowels are @deva[आ], @deva[ऐ] and @deva[औ], by the definition in @ref[1.1.1] (@deva[वृद्धिरादैच्]).
 
 | First      | Second   | Vrddhi result | Example                                            |
 | ---------- | -------- | ------------- | -------------------------------------------------- |
@@ -143,8 +143,8 @@ Here @deva[अ] + @deva[औ] is @deva[औ].
 
 Look at what follows @deva[अ] or @deva[आ]:
 
-- Simple vowel (@deva[इ उ ऋ ऌ] or their long forms) → guna (@ref[6.1.87])
-- Diphthong (@deva[ए ओ ऐ औ]) → vrddhi (@ref[6.1.88])
+- Before a simple vowel (@deva[इ उ ऋ ऌ] or their long forms) we have guna (@ref[6.1.87]).
+- Before a diphthong (@deva[ए ओ ऐ औ]) we have vrddhi (@ref[6.1.88]).
 
 ---
 
@@ -177,7 +177,7 @@ An @deva[इ], @deva[उ], @deva[ऋ] or @deva[ऌ], long or short, before a vow
 
 The @deva[इ] of @deva[दधि] becomes @deva[य्] before @deva[अ].
 
-**Important:** This rule does NOT apply when the following vowel is savarna. @deva[दधि] + @deva[इदम्] follows @ref[6.1.101] instead (producing @deva[दधीदम्]).
+**Important:** This rule does not apply when the following vowel is savarna. @deva[दधि] + @deva[इदम्] follows @ref[6.1.101] instead, and becomes @deva[दधीदम्].
 
 ---
 
@@ -226,9 +226,9 @@ The first vowel (@deva[पूर्वरूप]) stands for both. The mark @dev
 
 It is an exception to @ref[6.1.78], by which @deva[ए] would have become @deva[अय्]. It applies only when:
 
-- The first vowel must be @deva[ए] or @deva[ओ] (not @deva[ऐ] or @deva[औ])
-- The first vowel must be @deva[पदान्त] (word-final, i.e., at the end of a @deva[पद])
-- The second vowel must be short @deva[अ] only (not @deva[आ])
+- the first vowel is @deva[ए] or @deva[ओ] (not @deva[ऐ] or @deva[औ])
+- the first vowel is @deva[पदान्त] (word-final, that is, at the end of a @deva[पद])
+- the second vowel is short @deva[अ] (not @deva[आ])
 
 | First word   | Second word | Result           | Note                   |
 | ------------ | ----------- | ---------------- | ---------------------- |
@@ -239,7 +239,7 @@ It is an exception to @ref[6.1.78], by which @deva[ए] would have become @deva[
 
 **From the Bhagavad Gītā (15.13):**
 
-@deva[गाम् आविश्य च भूतानि धारयामि अहम् ओजसा] — here @deva[धारयामि] + @deva[अहम्] is @deva[धारयाम्यहम्] by @ref[6.1.77], for the first vowel is @deva[इ] and not @deva[ए].
+@deva[गाम् आविश्य च भूतानि धारयामि अहम् ओजसा]. Here @deva[धारयामि] + @deva[अहम्] is @deva[धारयाम्यहम्] by @ref[6.1.77], for the first vowel is @deva[इ] and not @deva[ए].
 
 But in @deva[सः] + @deva[अहम्], "that am I", the @deva[ः] first becomes @deva[ओ], and then this rule gives @deva[सोऽहम्].
 
@@ -269,7 +269,7 @@ This is found chiefly in the Veda. Classical prose and verse use the semivowel, 
 
 **Key Terms:** @deva[प्रगृह्य], @deva[द्विवचन], @deva[ई], @deva[ऊ], @deva[ए]
 
-@deva[ईदूदेद्द्विवचनं प्रगृह्यम्] — Dual endings @deva[ई], @deva[ऊ], and @deva[ए] are called @deva[प्रगृह्य] ("held apart").
+@deva[ईदूदेद्द्विवचनं प्रगृह्यम्] — The dual endings @deva[ई], @deva[ऊ] and @deva[ए] are called @deva[प्रगृह्य] ("held apart").
 
 A @deva[प्रगृह्य] vowel is left as it is before another vowel. The rule that says so is @ref[6.1.125], @deva[प्लुतप्रगृह्या अचि नित्यम्].
 
@@ -300,7 +300,7 @@ To read Sanskrit we must also divide what has been joined. Take this line:
 
 The first half is one unbroken word on the page:
 
-1. @deva[कर्मण्ये]: a @deva[ण्य] before a vowel may be @deva[इ] before that vowel. So @deva[कर्मणि] + @deva[ए]…, by @ref[6.1.77].
+1. @deva[कर्मण्ये]: a @deva[य्] before a vowel may have been @deva[इ]. So @deva[कर्मणि] + @deva[ए]…, by @ref[6.1.77].
 2. @deva[वा]: a long @deva[आ] may be @deva[अ] + @deva[अ]. So @deva[एव] + @deva[अधिकारः], by @ref[6.1.101].
 3. @deva[स्ते]: a @deva[स्] before @deva[त] may be @deva[विसर्ग]. So @deva[अधिकारः] + @deva[ते].
 
@@ -340,12 +340,12 @@ When two vowels meet, apply the first matching rule:
 
 **In brief:**
 
-- **Same meets same** → long (@ref[6.1.101])
-- **@deva[अ] meets simple** → guna (@ref[6.1.87])
-- **@deva[अ] meets diphthong** → vrddhi (@ref[6.1.88])
-- **@deva[इ/उ/ऋ/ऌ] meets different** → semivowel (@ref[6.1.77])
-- **Diphthong meets vowel** → splits (@ref[6.1.78])
-- **Word-final @deva[ए/ओ] meets @deva[अ]** → avagraha (@ref[6.1.109])
+- **A simple vowel before its like:** the long vowel (@ref[6.1.101])
+- **@deva[अ] before another simple vowel:** guna (@ref[6.1.87])
+- **@deva[अ] before a diphthong:** vrddhi (@ref[6.1.88])
+- **@deva[इ/उ/ऋ/ऌ] before a different vowel:** the semivowel (@ref[6.1.77])
+- **A diphthong before a vowel:** @deva[अय्/आय्/अव्/आव्] (@ref[6.1.78])
+- **A word-final @deva[ए/ओ] before @deva[अ]:** the @deva[अ] is lost, and avagraha is written (@ref[6.1.109])
 
 ---
 
@@ -389,19 +389,19 @@ When two vowels meet, apply the first matching rule:
 
 ---
 
-## concept - What's Next?
+## concept - What Comes Next
 
-You now understand the core vowel sandhi rules of the Ashtadhyayi:
+These are the chief rules of vowel sandhi in the Aṣṭādhyāyī:
 
-- @ref[6.1.101] — savarna-dirgha (like merges to long)
-- @ref[6.1.87] — guna (@deva[अ/आ] + simple vowel)
-- @ref[6.1.88] — vrddhi (@deva[अ/आ] + diphthong)
-- @ref[6.1.77] — yan (vowel becomes semivowel)
+- @ref[6.1.101] — savarna-dirgha (two like vowels become one long vowel)
+- @ref[6.1.87] — guna (@deva[अ/आ] before a simple vowel)
+- @ref[6.1.88] — vrddhi (@deva[अ/आ] before a diphthong)
+- @ref[6.1.77] — yan (a vowel becomes a semivowel)
 - @ref[6.1.78] — diphthong resolution
-- @ref[6.1.109] — purva-rupa (word-final @deva[ए/ओ] + @deva[अ])
+- @ref[6.1.109] — purva-rupa (word-final @deva[ए/ओ] before @deva[अ])
 
 Recommended next steps:
 
 1. **Visarga Sandhi** — What happens when @deva[ः] meets consonants and vowels
-2. **Consonant Sandhi** — How stops, nasals, and sibilants change at boundaries
-3. **Noun Declensions** (@deva[सुबन्त]) — See sandhi in action within paradigms
+2. **Consonant Sandhi** — How stops, nasals and sibilants change at boundaries
+3. **Noun Declensions** (@deva[सुबन्त]) — How the sandhi rules apply within the paradigms

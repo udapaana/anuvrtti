@@ -10,7 +10,7 @@ The other three classes of compound are nouns or adjectives, and are declined.
 The compound of this chapter is not: it is an indeclinable, and it is used
 almost always as an adverb. That one fact settles its form, and we take it
 first, with the definition. Then we take the form itself: the ending it keeps,
-the vowel it shortens, and the अ it adds to certain stems. Then the meanings,
+the vowel it shortens, and the अ it adds to certain stems. Then come the meanings,
 which are the meanings of the indeclinable that stands first; then the
 compounds the grammar allows but does not require; then the few in which the
 noun comes first. The irregular compounds, which the grammar lists and does
@@ -84,7 +84,7 @@ that take it.
 1. Any stem in -अन्, which then loses its अन् before the अ (@sutra[5.4.108],
    @sutra[6.4.144]): राजन् → उपराजम् "near the king", आत्मन् → अध्यात्मम् "on
    the self". For a neuter in -अन् the अ is optional (@sutra[5.4.109]):
-   उपचर्मम् or उपचर्म "on the skin", the second with the न् lost as at the end
+   उपचर्मम् or उपचर्म "near the skin", the second with the न् lost as at the end
    of any word.
 2. नदी, पौर्णमासी "the full-moon day" and आग्रहायणी "the full moon of
    मार्गशीर्ष", optionally (@sutra[5.4.110]): उपनदम् or उपनदि,
@@ -143,7 +143,7 @@ the commoner compounds can be recognised. Kāle's examples, in पाणिन�
 | entirety (साकल्य) | सतृणम् | तृणम् अप्य् अपरित्यज्य | grass and all |
 | as far as the end (अन्त) | साग्नि | अग्निग्रन्थपर्यन्तम् | down to the book on fire |
 
-Some notes on the table.
+Some notes on the table follow.
 
 - In सहरि, सचक्रम्, सतृणम् and साग्नि the indeclinable is सह, which becomes स
   in an अव्ययीभाव unless the final member names a time (@sutra[6.3.81]).
@@ -192,15 +192,15 @@ this section the phrase it stands for is equally correct.
 - अभि and प्रति, meaning "towards", with the noun that marks the direction
   (@sutra[2.1.14]): अभ्यग्नि शलभाः पतन्ति or अग्निम् अभि "the moths fly towards
   the fire"; प्रत्यग्नि or अग्निं प्रति.
-- अनु, with the noun "near which" (@sutra[2.1.15]): अनुवनम् अशनिर् गतः "the
+- अनु, meaning "near", with a noun (@sutra[2.1.15]): अनुवनम् अशनिर् गतः "the
   lightning struck near the forest"; and with a noun whose length is meant
   (@sutra[2.1.16]): अनुगङ्गं वाराणसी "वाराणसी stretches along the गङ्गा".
 
 Some indeclinables that mean much the same are never compounded: समया and
 निकषा "near", आरात् "near, far", अभितः and परितः "around", पश्चात् "behind".
 No rule of the अव्ययीभाव names them, and the noun stays in its own case:
-समया ग्रामम् "near the village", निकषा लङ्काम् "near लङ्का". Why that case
-is the accusative the chapter on the accusative explains.
+समया ग्रामम् "near the village", निकषा लङ्काम् "near लङ्का". The chapter on
+the accusative explains why these two take that case.
 
 In Kāle: @ref[274]; @ref[278] on the words not compounded.
 

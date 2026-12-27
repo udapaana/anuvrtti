@@ -29,7 +29,7 @@ Two features distinguish @deva[लङ्] from @deva[लट्]:
 
 ## concept - The @deva[लङ्] Paradigm
 
-Here's @deva[भू] "to be" in @deva[लङ्]:
+Here is @deva[भू] "to be" in @deva[लङ्]:
 
 **@deva[परस्मैपद]:**
 | | Singular | Dual | Plural |
@@ -68,7 +68,7 @@ Two things mark it. @deva[अ] stands before the root, and most of the endings a
 
 **Key Terms:** @deva[अट्], @deva[उदात्त], @deva[लङ्]
 
-@deva[लुङ्लङ्लृङ्क्ष्वडुदात्तः] — The augment @deva[अट्] (= @deva[अ]) is prefixed to the verb in @deva[लुङ्], @deva[लङ्], and @deva[लृङ्].
+@deva[लुङ्लङ्लृङ्क्ष्वडुदात्तः] — The augment @deva[अट्] (= @deva[अ]) is prefixed to the verb in @deva[लुङ्], @deva[लङ्] and @deva[लृङ्].
 
 @sutra[6.4.71]
 
@@ -124,7 +124,7 @@ So several forms of the imperfect end in a consonant: @deva[अभवत्], @d
 
 **Key Terms:** @deva[तस्], @deva[थस्], @deva[थ], @deva[मिप्]
 
-@deva[तस्थस्थमिपां तांतंतामः] — For @deva[ल] marked with @deva[ङ्], @deva[ताम्], @deva[तम्], @deva[त], @deva[अम्] replace @deva[तस्], @deva[थस्], @deva[थ], @deva[मिप्].
+@deva[तस्थस्थमिपां तांतंतामः] — When the @deva[ल] is marked with @deva[ङ्], the endings @deva[तस्], @deva[थस्], @deva[थ] and @deva[मिप्] are replaced by @deva[ताम्], @deva[तम्], @deva[त] and @deva[अम्].
 
 @sutra[3.4.101]
 
@@ -137,7 +137,7 @@ Additional ending replacements for @deva[लङ्]:
 | @deva[थ]          | @deva[त]          | 2nd plural    |
 | @deva[मिप्]       | @deva[अम्]        | 1st singular  |
 
-So: @deva[अभवताम्] "they two were," @deva[अभवतम्] "you two were," @deva[अभवत] "you all were," @deva[अभवम्] "I was."
+So we have @deva[अभवताम्] "they two were", @deva[अभवतम्] "you two were", @deva[अभवत] "you all were" and @deva[अभवम्] "I was".
 
 ---
 
@@ -174,7 +174,7 @@ But after a reduplicated stem, and after @deva[विद्] "know", @deva[झ�
 
 ## concept - Reading Imperfect in Context
 
-The epics and the story books use it constantly:
+The epics and the story books use the imperfect constantly:
 
 > @deva[अथ रामः वनम् अगच्छत्। तत्र सीतां अपश्यत्। स ताम् अभाषत।]
 
@@ -184,7 +184,7 @@ Every main verb is @deva[लङ्]: @deva[अगच्छत्], @deva[अप�
 
 ---
 
-## concept - What's Next
+## concept - What Comes Next
 
 Three of the four @deva[सार्वधातुक] forms have now been treated:
 

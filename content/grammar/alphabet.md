@@ -45,7 +45,7 @@ Two gaps in the table should be noticed. ऌ has no long form, and it occurs in
 practice only in the root क्लृप्. The diphthongs have no short form: ए, ऐ, ओ
 and औ are always long. The protracted vowels, written with a figure ३ after
 the vowel (आ३, ए३), belong to calling from a distance and to the Veda; the
-reader will seldom see them, and they are set aside to the last section.
+reader will seldom see them, and they are left to the last section.
 
 ### Consonants
 
@@ -81,9 +81,9 @@ Three further sounds are written with signs of their own (@ref[6]).
   nasalised, said through the mouth and the nose at once (@sutra[1.1.8]).
   Any vowel may be nasalised, so every vowel has a nasal and a plain form.
 - The *विसर्ग*, two dots after the letter (कः), is a breath after the vowel;
-  in English it is called the visarga, and this book does so.
+  in English it is called the visarga, and this book calls it that.
   It is not an original sound of the language: it stands only for a स् or र्
-  at the end of a word. रामस् → रामः, पुनर् → पुनः. What it becomes before the
+  at the end of a word: रामस् → रामः, पुनर् → पुनः. What it becomes before the
   next word is the subject of the chapter on visarga sandhi.
 
 ## Places and efforts

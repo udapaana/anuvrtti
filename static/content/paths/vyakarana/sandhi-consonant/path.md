@@ -26,7 +26,7 @@ There are three main dimensions of consonant change:
 | **Place**   | Dental vs. palatal vs. retroflex | @deva[तत्] + @deva[शिवः] = @deva[तच्छिवः] (dental → palatal)         |
 | **Manner**  | Stop vs. nasal                   | @deva[वाक्] + @deva[नयति] = @deva[वाङ्नयति] (stop → nasal, optional) |
 
-To follow these rules, you need to know Panini's sound-groups:
+To follow these rules, you need to know Pāṇini's sound-groups:
 
 - @deva[झल्] = all non-nasal stops and @deva[श ष स ह] (the "obstruents")
 - @deva[जश्] = the five voiced unaspirated stops: @deva[ज ब ग ड द]
@@ -161,7 +161,7 @@ So @deva[छिद्] + @deva[ता] is @deva[छेत्ता] "one who cut
 
 **Key Terms:** @deva[स्तु], @deva[श्चु]
 
-@deva[स्तोः श्चुना श्चुः] -- When a dental (@deva[स्तु] = @deva[स त थ द ध न]) comes in contact with a palatal (@deva[श्चु] = @deva[श च छ ज झ ञ]), the dental becomes the corresponding palatal.
+@deva[स्तोः श्चुना श्चुः] -- When a dental (@deva[स्तु] = @deva[स त थ द ध न]) comes into contact with a palatal (@deva[श्चु] = @deva[श च छ ज झ ञ]), the dental becomes the corresponding palatal.
 
 A dental beside a palatal becomes the palatal that corresponds to it:
 
@@ -187,7 +187,7 @@ The order does not matter. The dental may come before the palatal or after it, a
 
 In @deva[सच्चिदानन्दः], "being, consciousness, bliss", the @deva[त्] of @deva[सत्] has become @deva[च्] before @deva[चित्].
 
-Similarly, the common phrase @deva[रामश्च] "and Rama" comes from @deva[रामस्] + @deva[च] → the @deva[स्] becomes @deva[श्] before the palatal @deva[च्].
+Similarly, the common phrase @deva[रामश्च] "and Rama" comes from @deva[रामस्] + @deva[च]: the @deva[स्] becomes @deva[श्] before the palatal @deva[च्].
 
 ---
 
@@ -195,7 +195,7 @@ Similarly, the common phrase @deva[रामश्च] "and Rama" comes from @de
 
 **Key Terms:** @deva[ष्टु]
 
-@deva[ष्टुना ष्टुः] -- When a dental (@deva[स्तु]) comes in contact with a retroflex (@deva[ष्टु] = @deva[ष ट ठ ड ढ ण]), the dental becomes the corresponding retroflex.
+@deva[ष्टुना ष्टुः] -- When a dental (@deva[स्तु]) comes into contact with a retroflex (@deva[ष्टु] = @deva[ष ट ठ ड ढ ण]), the dental becomes the corresponding retroflex.
 
 A dental beside a retroflex becomes a retroflex. The rule is the same as the last, with another class of sounds:
 
@@ -229,7 +229,7 @@ In both rules it is the dental that changes.
 
 ---
 
-## 8.4.45 - Optional Nasalization
+## 8.4.45 - Optional Nasalisation
 
 **Key Terms:** @deva[यर्], @deva[अनुनासिक], @deva[वा]
 
@@ -249,7 +249,7 @@ The nasal substitute matches the place of the original stop:
 
 **Examples:**
 
-| Before      | + After        | Without nasalization | With nasalization |
+| Before      | + After        | Without nasalisation | With nasalisation |
 | ----------- | -------------- | -------------------- | ----------------- |
 | @deva[वाक्] | @deva[नयति]    | @deva[वाग्नयति]      | @deva[वाङ्नयति]   |
 | @deva[तत्]  | @deva[मित्रम्] | @deva[तद्मित्रम्]    | @deva[तन्मित्रम्] |
@@ -278,11 +278,11 @@ A dental, a palatal, a retroflex, @deva[ल्], @deva[श्] or @deva[स्] 
 | ---------------- | ------------------------------------------------------------------------- | -------------------------------------------------------- |
 | @deva[ब्राह्मणः] | @deva[र्] ... आ ... @deva[ह्] ... @deva[म्] ... अ ... @deva[न] → @deva[ण] | vowels, @deva[ह्] and @deva[म्] may stand between |
 | @deva[करणम्]     | @deva[र्] ... @deva[अ] ... @deva[न] → @deva[ण]                            | @deva[र्] triggers, vowel is transparent                 |
-| @deva[नारायणः]   | @deva[र्] ... @deva[आ] ... @deva[य्] ... @deva[अ] ... @deva[न] → @deva[ण] | @deva[य्] is transparent                                 |
+| @deva[सूर्येण]     | @deva[र्] ... @deva[य्] ... @deva[ए] ... @deva[न] → @deva[ण] | @deva[य्] is transparent                                 |
 | @deva[रामानुजः] | No @deva[ण] | @deva[र्] is in @deva[राम] and @deva[न्] in @deva[अनुज], two members of a compound |
 | @deva[कर्तनम्]   | No @deva[ण]                                                               | @deva[त्] intervenes (blocks retroflexion)               |
 
-This is why many words have @deva[ण]: @deva[कारण], @deva[भूषण], @deva[रामायण]. In each there is an @deva[र्] or @deva[ष्] before it.
+This is why many words have @deva[ण]: @deva[कारण], @deva[भूषण], @deva[रामेण]. In each there is an @deva[र्] or @deva[ष्] before it.
 
 ---
 
@@ -306,13 +306,13 @@ Before a vowel it remains @deva[म्]. The rule is also given in the path on v
 | @deva[रामम्]   | @deva[पश्यति] | @deva[रामं पश्यति]                          |
 | @deva[फलम्]    | @deva[अस्ति]  | @deva[फलमस्ति] (no change -- vowel follows) |
 
-The anusvara is often further assimilated to the class-nasal of the following stop by @ref[8.4.58]: @deva[सं] + @deva[गमः] → @deva[सङ्गमः]. But @deva[अनुस्वार] remains as @deva[ं] before sibilants and @deva[ह्]: @deva[संस्कृतम्], @deva[संहिता].
+The anusvara is often further assimilated to the class-nasal of the following stop by @ref[8.4.58]: @deva[सं] + @deva[गमः] → @deva[सङ्गमः]. But @deva[अनुस्वार] remains as @deva[ं] before sibilants and @deva[ह्]: @deva[संसारः], @deva[संहिता].
 
 ---
 
 ## concept - Putting It Together
 
-Three compounds will show several rules at work.
+Three examples will show several rules at work.
 
 **Example: @deva[सच्चिदानन्दः]** (being-consciousness-bliss)
 
@@ -347,7 +347,7 @@ Step 1: @deva[षष्] at word-end
 Step 2: @deva[षड्] + @deva[मासाः]
 
 - @deva[ड्] stands before the nasal @deva[म्]
-- By @ref[8.4.45] (optional nasalization), @deva[ड्] → @deva[ण्]
+- By @ref[8.4.45] (optional nasalisation), @deva[ड्] → @deva[ण्]
 - Result: @deva[षण्मासाः]
 
 All these rules belong to the last three pādas of the @deva[अष्टाध्यायी], where rules are applied in the order in which they stand.
@@ -360,13 +360,13 @@ The rules of this path:
 
 | Type                               | Rule         | What happens                                                     |
 | ---------------------------------- | ------------ | ---------------------------------------------------------------- |
-| **Word-final neutralization**      | @ref[8.2.39] | All obstruents become voiced unaspirate (@deva[जश्]) at word-end |
+| **Word-final neutralisation**      | @ref[8.2.39] | All obstruents become voiced and unaspirated (@deva[जश्]) at word-end |
 | **Palatal → velar** | @ref[8.2.30] | Palatals become velars before a stop or sibilant, and at word-end |
 | **Voicing assimilation**           | @ref[8.4.53] | Voice before voiced                                              |
 | **Devoicing assimilation**         | @ref[8.4.55] | Devoice before voiceless                                         |
 | **Place assimilation (palatal)**   | @ref[8.4.40] | Dentals become palatals before palatals                          |
 | **Place assimilation (retroflex)** | @ref[8.4.41] | Dentals become retroflexes before retroflexes                    |
-| **Optional nasalization**          | @ref[8.4.45] | Stop optionally becomes class-nasal before nasal                 |
+| **Optional nasalisation**          | @ref[8.4.45] | Stop optionally becomes class-nasal before nasal                 |
 | **@deva[ण]-retroflexion**          | @ref[8.4.2]  | @deva[न्] → @deva[ण्] after @deva[र्] or @deva[ष्]               |
 | **Anusvara**                       | @ref[8.3.23] | @deva[म्] → @deva[ं] before consonants                           |
 
@@ -374,13 +374,13 @@ In reading, the work is the reverse. We see @deva[सद्गुरुः] and 
 
 ---
 
-## concept - What's Next?
+## concept - What Comes Next
 
 There are three kinds of sandhi, each with its path:
 
 1. **Vowel Sandhi** (@deva[अच्सन्धिः]) -- how vowels merge
-2. **Visarga Sandhi** (@deva[विसर्गसन्धिः]) -- how final @deva[स्] and @deva[र्] transform
-3. **Consonant Sandhi** (@deva[हल्सन्धिः]) -- how stops, nasals, and sibilants assimilate
+2. **Visarga Sandhi** (@deva[विसर्गसन्धिः]) -- how final @deva[स्] and @deva[र्] change
+3. **Consonant Sandhi** (@deva[हल्सन्धिः]) -- how stops, nasals and sibilants are assimilated
 
 These paths make use of the rules:
 

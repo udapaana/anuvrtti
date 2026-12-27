@@ -6,7 +6,7 @@ titleSanskrit = "त्वतलौ"
 label = "त्वतलौ"
 track = "grammar"
 category = "taddhita"
-description = "Derive abstract @term[taddhita] with @deva[त्व] and @deva[तल्]. Create \"-ness/-ity\" forms like @deva[गुरुत्व], @deva[गुरुता]."
+description = "Derive abstract @term[taddhita] with @deva[त्व] and @deva[तल्]. Create \"-ness/-ity\" forms like @deva[गुरुत्व] and @deva[गुरुता]."
 difficulty = "intermediate"
 estimatedTime = "2 hours"
 prerequisites = ["introduction"]
@@ -47,7 +47,7 @@ The construction: @deva[X-स्य भावः] = @deva[X-त्वम्] or 
 - @deva[पुरुषस्य भावः] = @deva[पुरुषत्वम्] or @deva[पुरुषता] "manhood"
 - @deva[ब्राह्मणस्य भावः] = @deva[ब्राह्मण्यम्] (by a different suffix) or @deva[ब्राह्मणत्वम्] "brahmanhood"
 
-Note: @deva[भाव] here means "abstract state" — the essential nature or condition of being something.
+Note: @deva[भाव] here means "abstract state", the essential nature or condition of being something.
 
 ---
 

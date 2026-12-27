@@ -133,10 +133,10 @@ gloss: lead
 The final consonant of the root meets the स् by the rules of consonant
 sandhi, as the chapter on consonant sandhi gives them: च् and ज् become क्
 (अपाक्षीत्, अयौक्षीत्), श्, ष् and ह् become क् before स् (अद्राक्षीत्,
-अधाक्षीत्), and द् and ध् become त् (अभैत्सीत्, अरौत्सीत्). In the dual and
-plural of the second and third persons the स् is lost between two
-consonants, so the ending meets the root itself: अपाक्ताम्, अरौद्धाम्,
-अदाग्धाम्.
+अधाक्षीत्), and द् and ध् become त् (अभैत्सीत्, अरौत्सीत्). In the
+second and third persons of the dual, and in the second of the plural, the स् is
+lost between two consonants (@sutra[8.2.26]), so the ending meets the root itself:
+अपाक्ताम्, अरौद्धाम्, अदाग्धाम्.
 
 ```verbforms
 cells: [3.s, 3.d, 3.p, 1.s]
@@ -159,7 +159,7 @@ The reader should check the dual column against the rule for the loss of स्.
 which is then lost.
 
 सृज् and दृश् insert अ after the ऋ before a consonant, as the chapter on
-the futures explains (@sutra[6.1.58]), and कृष्, मृश्, स्पृश् and तृप्, दृप् may do so
+the futures explains (@sutra[6.1.58]), and कृष्, मृश्, स्पृश्, तृप् and दृप् may do so
 (@sutra[6.1.59]); with वृद्धि the inserted vowel is आ: अस्राक्षीत्,
 अद्राक्षीत्, अक्राक्षीत् or अकार्क्षीत्.
 
@@ -228,7 +228,7 @@ sibilant, and न् again before ध्: अमन्ध्वम्.
 
 ### Which roots take it
 
-All अनिट् roots that take no other form, and the वेट् roots in their
+This form is taken by all अनिट् roots that take no other form, and by the वेट् roots in their
 अनिट् forms. Besides these, a few roots that are otherwise सेट् take the
 fourth form in the आत्मनेपद only:
 
@@ -282,10 +282,10 @@ the rules must be taken one at a time.
    (@sutra[7.2.3], which names them): अवादीत्, अव्राजीत्.
 4. Any other अ that is light and follows a consonant may take वृद्धि or not
    (@sutra[7.2.7]): पठ् → अपाठीत् or अपठीत्.
-5. None of this applies to roots ending in ह्, म् or य्, to क्षण्, श्वस्,
-   जागृ, श्वि, or to the roots the धातुपाठ marks with ए (@sutra[7.2.5]). They
-   keep their अ, and जागृ takes गुण: अग्रहीत्, अक्रमीत्, अश्वसीत्,
-   अजागरीत्.
+5. None of this applies to roots ending in ह्, म् or य्, to क्षण्, श्वस्, जागृ
+   or श्वि, or to the roots the धातुपाठ marks with ए (@sutra[7.2.5]). A
+   short अ stays short, and जागृ and श्वि take गुण: अग्रहीत्, अक्रमीत्, अश्वसीत्,
+   अजागरीत्, अश्वयीत्.
 
 ```verbforms
 cells: [3.s, 3.p, 1.s]
@@ -315,7 +315,7 @@ The vowel takes गुण, as before any आर्धधातुक affix begin
 
 ### Which roots take it
 
-Every root to which no earlier rule applies; in effect, every सेट् root, and
+This form is taken by every root to which no earlier rule applies; in effect, by every सेट् root, and by
 the वेट् roots in their सेट् forms: गुह्, अगूहीत् beside अघुक्षत्; गाह्,
 अगाहिष्ट beside अगाढ. Four roots that are अनिट् or वेट् elsewhere take इ before
 the aorist's स्, and so the fifth form: स्तु, सु and धू in the परस्मैपद
@@ -377,7 +377,7 @@ rows:
 > रामायण [2.66.21](/reader/text/ramayana?part=2.66&section=2.66.21).
 > अयासिषम् is the first person singular of या.
 
-Two exclusions. The roots in आ that take the first form in the परस्मैपद, दा,
+There are two exclusions. The roots in आ that take the first form in the परस्मैपद, दा,
 धा, स्था, पा "drink" and their like (@sutra[2.4.77]), and those that take the
 second, such as ख्या, do not take this one; that is the first rule of the
 order above. And in the आत्मनेपद, where this form does not exist, यम्, रम्
@@ -457,13 +457,15 @@ gloss: milk
 
 ### Which roots take it
 
-Only those @sutra[3.1.45] describes, with four qualifications.
+This form is taken only by the roots that @sutra[3.1.45] describes, with four qualifications.
 
 - दृश् is excluded (@sutra[3.1.47]), and takes the fourth form:
   अद्राक्षीत्, not अदृक्षत्.
 - श्लिष् takes this form only when it means "embrace" (@sutra[3.1.46]).
-- स्पृश्, मृश्, कृष्, तृप् and दृप् may take it or the fourth (a वार्त्तिक
-  on @sutra[3.1.44]): अस्पृक्षत् or अस्प्राक्षीत्, अकृक्षत् or अकार्क्षीत्.
+- स्पृश्, मृश् and कृष् may take it or the fourth (a वार्त्तिक
+  on @sutra[3.1.44]): अस्पृक्षत् or अस्प्राक्षीत्, अकृक्षत् or अकार्क्षीत्. The
+  वार्त्तिक names तृप् and दृप् too, but these take the second or the fourth:
+  अतृपत् or अत्राप्सीत्.
 - A वेट् root that would take this form when अनिट् takes the fifth when
   सेट्: गुह्, अघुक्षत् or अगूहीत्; क्लिश्, अक्लिक्षत् or अक्लेशीत्.
 
@@ -505,7 +507,7 @@ The same option holds for यम् when it means "marry" (उप-यम्,
 always (@sutra[1.2.15]).
 
 **पद्, बुध् and five more.** In the third person singular आत्मनेपद, पद्
-takes the affix चिण् in place of च्लि (@sutra[3.1.60]), whose sound is इ; the
+takes, in place of च्लि, the affix चिण् (@sutra[3.1.60]), whose sound is इ; the
 ending after it is lost (@sutra[6.4.104]), and the root takes वृद्धि:
 अपादि. Six more roots may do the same (@sutra[3.1.61]): दीप्, जन्, बुध्
 (fourth class), पूर्, ताय् and प्याय्. So अदीपि or अदीपिष्ट, अजनि or
@@ -534,7 +536,7 @@ rows:
 
 > प्रहस्तम् अवधीन् नीलः कुम्भकर्णं तु राघवः
 >
-> नील killed प्रहस्त, and राघव कुम्भकर्ण. —
+> नील killed प्रहस्त, and राघव killed कुम्भकर्ण. —
 > रामायण [6.114.42](/reader/text/ramayana?part=6.114&section=6.114.42)
 
 > प्राज्ञवाक्यान्य् अवामंस्थाः मूर्खवाक्येष्व् अवास्थिथाः ।

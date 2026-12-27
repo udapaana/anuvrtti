@@ -6,7 +6,7 @@ titleSanskrit = "आकारान्तस्त्री"
 label = "आकारान्तस्त्री"
 track = "grammar"
 category = "subanta"
-description = "Decline @term[strīliṅga] @deva[आ]-stems like @deva[सेना], @deva[विद्या], @deva[कन्या]. The primary feminine pattern."
+description = "Decline @term[strīliṅga] @deva[आ]-stems like @deva[सेना], @deva[विद्या] and @deva[कन्या], the chief feminine pattern."
 difficulty = "beginner"
 estimatedTime = "2-3 hours"
 prerequisites = ["subanta-pratipadika"]
@@ -46,7 +46,7 @@ Stems ending in @deva[आ] form the largest class of @term[strīliṅga] (femini
 
 **Key Terms:** @deva[ओस्], @deva[आ], @deva[ए]
 
-Before the case-ending @deva[ओस्] (Gen./Loc. dual) and before @deva[आ] of the Instrumental singular, @deva[ए] substitutes for the final @deva[आ] of the feminine stem.
+Before the case-ending @deva[ओस्] (Gen./Loc. dual) and before the @deva[आ] of the instrumental singular, @deva[ए] substitutes for the final @deva[आ] of the feminine stem.
 
 These are the forms in -@deva[अया] and -@deva[अयोः]:
 
@@ -61,7 +61,7 @@ These are the forms in -@deva[अया] and -@deva[अयोः]:
 
 **Key Terms:** @deva[सम्बुद्धि], @deva[आ]
 
-In Vocative singular, @deva[ए] substitutes for the final @deva[आ]:
+In the vocative singular, @deva[ए] substitutes for the final @deva[आ]:
 
 - @deva[हे सेने] "O army!"
 - @deva[हे विद्ये] "O knowledge!"

@@ -49,7 +49,7 @@ prerequisites = ["tinganta-vidhiling"]
 
 **Key Terms:** @deva[आशीस्], @deva[लिङ्]
 
-The affixes @deva[लिङ्] and @deva[लोट्] come after a verb when benediction (@deva[आशीस्]) is intended. @deva[आशीस्] means a blessing or solemn wish for the good of others.
+The affixes @deva[लिङ्] and @deva[लोट्] come after a verb when a benediction (@deva[आशीस्]) is intended. @deva[आशीस्] means a blessing or a solemn wish for the good of others.
 
 **Examples of benedictions:**
 
@@ -58,7 +58,7 @@ The affixes @deva[लिङ्] and @deva[लोट्] come after a verb when b
 - @deva[क्रियात् सुकृतम्] "May he do good deeds!"
 - @deva[स्वस्ति भूयात्] "May there be well-being!"
 
-When @deva[लोट्] (imperative) is used instead, the sense is similar but less formal: @deva[जीवतु] "let him live" vs. @deva[जीव्यात्] "may he live."
+When @deva[लोट्] (imperative) is used instead, the sense is similar but less formal: @deva[जीवतु] "let him live", but @deva[जीव्यात्] "may he live".
 
 ---
 
@@ -76,7 +76,7 @@ In @deva[आशीर्लिङ्] it gives the forms in -@deva[यात्]
 
 **Key Terms:** @deva[सीयुट्], @deva[आत्मनेपद]
 
-The @deva[तिङ्] endings of @deva[लिङ्] take the augment @deva[सीयुट्]. In the @deva[परस्मैपद यासुट्] comes instead, by @ref[3.4.103], and so @deva[सीयुट्] is found only in the @deva[आत्मनेपद]:
+The @deva[तिङ्] endings of @deva[लिङ्] take the augment @deva[सीयुट्]. In the @deva[परस्मैपद] the augment @deva[यासुट्] comes instead, by @ref[3.4.103], and so @deva[सीयुट्] is found only in the @deva[आत्मनेपद]:
 
 - @deva[कृ] + @deva[सीयुट्] + @deva[त] → @deva[कृषीष्ट] "may he do" (Ā.)
 - @deva[लू] + @deva[सीयुट्] + @deva[त] → @deva[लविषीष्ट] "may he cut" (Ā.)
@@ -96,8 +96,8 @@ In a benediction @deva[यासुट्] is treated as @deva[कित्], ma
    - @deva[आशीर्लिङ्]: @deva[उच्यात्] (@deva[सम्प्रसारण]: @deva[व] → @deva[उ])
 
 2. Being @deva[कित्] blocks @deva[गुण], by @ref[1.1.5], as @deva[ङित्] does in @deva[विधिलिङ्]:
-   - @deva[भू] → @deva[भूयात्] (not \*@deva[भोयात्] — no @deva[गुण])
-   - @deva[कृ] → @deva[क्रियात्] (not \*@deva[करियात्] — no @deva[गुण])
+   - @deva[भू] → @deva[भूयात्] (not \*@deva[भोयात्], for there is no @deva[गुण])
+   - @deva[कृ] → @deva[क्रियात्] (not \*@deva[करियात्], for there is no @deva[गुण])
 
 ---
 
@@ -105,11 +105,11 @@ In a benediction @deva[यासुट्] is treated as @deva[कित्], ma
 
 **Key Terms:** @deva[लिङ्], @deva[आशीस्], @deva[आर्धधातुक]
 
-In a benediction the endings that replace @deva[लिङ्] are @deva[आर्धधातुक]. This separates it from @deva[विधिलिङ्]:
+In a benediction the endings that replace @deva[लिङ्] are @deva[आर्धधातुक]. This separates @deva[आशीर्लिङ्] from @deva[विधिलिङ्]:
 
 **Consequences of @deva[आर्धधातुक] status:**
 
-1. No vikaraṇa (@deva[शप्]) is added — the root directly takes the endings
+1. No vikaraṇa (@deva[शप्]) is added, and the root takes the endings directly
 2. @deva[इट्] may stand before @deva[सीयुट्] (by @ref[7.2.35]), but not before @deva[यासुट्], which begins with @deva[य्]
 3. The root appears in a more primitive form
 
@@ -138,7 +138,7 @@ Compare:
 
 **Key Terms:** @deva[स्], @deva[लोप], @deva[लिङ्]
 
-In @deva[सार्वधातुक] @deva[लिङ्] (@deva[विधिलिङ्]), non-final @deva[स्] of @deva[यासुट्] is elided. But in @deva[आशीर्लिङ्], the @deva[स्] is **retained** because the endings are @deva[आर्धधातुक]:
+In @deva[सार्वधातुक] @deva[लिङ्] (@deva[विधिलिङ्]), the non-final @deva[स्] of @deva[यासुट्] is elided. But in @deva[आशीर्लिङ्], the @deva[स्] is **retained** because the endings are @deva[आर्धधातुक]:
 
 - @deva[विधिलिङ्]: @deva[कुर्यात्] (@deva[स्] deleted)
 - @deva[आशीर्लिङ्]: @deva[क्रियास्ताम्] (@deva[स्] retained)
@@ -149,7 +149,7 @@ In @deva[सार्वधातुक] @deva[लिङ्] (@deva[विधि
 
 **Key Terms:** @deva[अत्], @deva[इय्], @deva[या]
 
-After a stem ending in short @deva[अ], @deva[इय्] substitutes for @deva[या] of @deva[यासुट्] in @deva[सार्वधातुक] @deva[लिङ्] (@deva[विधिलिङ्]). This does **not** apply to @deva[आशीर्लिङ्]:
+After a stem ending in short @deva[अ], @deva[इय्] substitutes for the @deva[या] of @deva[यासुट्] in @deva[सार्वधातुक] @deva[लिङ्] (@deva[विधिलिङ्]). This does **not** apply to @deva[आशीर्लिङ्]:
 
 - @deva[विधिलिङ्]: @deva[पच्] + @deva[अ] + @deva[यास्] → @deva[पच्] + @deva[इय्] + ... → @deva[पचेत्]
 - @deva[आशीर्लिङ्]: @deva[पच्] + @deva[यास्] + @deva[त्] → @deva[पच्यात्]

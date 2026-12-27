@@ -6,7 +6,7 @@ titleSanskrit = "तव्यानीययाः"
 label = "तव्य"
 track = "grammar"
 category = "kridanta"
-description = "Derive @term[kṛtya] (@deva[तव्य], @deva[अनीय], @deva[य]) expressing necessity or obligation. Essential for @term[vidhi]."
+description = "Derive the @term[kṛtya] forms (@deva[तव्य], @deva[अनीय], @deva[य]), which express necessity or obligation. They are essential for @term[vidhi]."
 difficulty = "intermediate"
 estimatedTime = "2-3 hours"
 prerequisites = ["tinganta-lat", "dhatu-ganas"]
@@ -31,7 +31,7 @@ A @deva[कृत्य] form (gerundive) expresses necessity, obligation or fit
 
 All three convey the same meaning, and @deva[तव्य] and @deva[अनीय] are the most common. Which of the affixes in @deva[य] is used depends on the root.
 
-Gerundives agree with the noun in gender, number, and case (they decline like @deva[अ]-stem adjectives): @deva[कर्तव्यम्] (n.), @deva[कर्तव्यः] (m.), @deva[कर्तव्या] (f.).
+Gerundives agree with the noun in gender, number and case (they are declined like @deva[अ]-stem adjectives): @deva[कर्तव्यम्] (n.), @deva[कर्तव्यः] (m.), @deva[कर्तव्या] (f.).
 
 ---
 
@@ -39,14 +39,14 @@ Gerundives agree with the noun in gender, number, and case (they decline like @d
 
 **Key Terms:** @deva[तव्य], @deva[अनीयर्]
 
-The affixes @deva[तव्यत्], @deva[तव्य], and @deva[अनीयर्] come after verbal roots. The final @deva[त्] of @deva[तव्यत्] and the @deva[र्] of @deva[अनीयर्] are indicatory (for accent marking).
+The affixes @deva[तव्यत्], @deva[तव्य] and @deva[अनीयर्] come after verbal roots. The final @deva[त्] of @deva[तव्यत्] and the @deva[र्] of @deva[अनीयर्] are indicatory (for accent marking).
 
 **Realized forms:**
 
 - @deva[तव्यत्] → @deva[-तव्य]
 - @deva[अनीयर्] → @deva[-अनीय]
 
-Both are @deva[आर्धधातुक] (see @ref[3.4.114]), which means @deva[गुण] and @deva[इट्] rules apply.
+Both are @deva[आर्धधातुक] (see @ref[3.4.114]), and so the rules for @deva[गुण] and @deva[इट्] apply.
 
 **Formation examples:**
 
@@ -76,7 +76,7 @@ A @deva[यत्] form may become a noun with a meaning of its own: @deva[प�
 
 **Key Terms:** @deva[आर्धधातुक], @deva[तव्य]
 
-Affixes other than @deva[तिङ्] and those marked @deva[शित्] are @deva[आर्धधातुक]. Since @deva[तव्य], @deva[अनीय], and @deva[यत्] fall in this category, the @deva[इट्] augment and @deva[गुण] substitution rules apply to them.
+Affixes other than @deva[तिङ्] and those marked @deva[शित्] are @deva[आर्धधातुक]. Since @deva[तव्य], @deva[अनीय] and @deva[यत्] fall into this category, the @deva[इट्] augment and @deva[गुण] substitution rules apply to them.
 
 ---
 
@@ -84,7 +84,7 @@ Affixes other than @deva[तिङ्] and those marked @deva[शित्] are 
 
 **Key Terms:** @deva[आर्धधातुक], @deva[इट्], @deva[तव्य]
 
-An @deva[आर्धधातुक] affix beginning with a @deva[वल्] consonant gets @deva[इट्] (= @deva[इ]).
+An @deva[आर्धधातुक] affix beginning with a @deva[वल्] consonant gets @deva[इट्] (that is, @deva[इ]).
 
 @deva[तव्य] begins with @deva[त्] (a @deva[वल्] consonant), so @deva[सेट्] roots take @deva[इट्]:
 
@@ -152,7 +152,7 @@ Gerundives are common in books of law and of practical instruction:
 
 **2. Necessity / inevitability:**
 
-- @deva[तेन तथा भवितव्यम्] "That must happen so"
+- @deva[तेन तथा भवितव्यम्] "That must be so"
 - @deva[मर्तव्यम्] "One must die" (from @deva[मृ])
 
 **3. Worth / fitness:**
@@ -161,7 +161,7 @@ Gerundives are common in books of law and of practical instruction:
 - @deva[श्रवणीयम्] "worth hearing"
 - @deva[पूजनीयः] "worthy of worship"
 
-**4. Lexicalized nouns:**
+**4. Lexicalised nouns:**
 
 - @deva[पानीयम्] (from @deva[पा] + @deva[अनीय]) = "water" (lit. "to be drunk")
 - @deva[भोजनीयम्] = "food" (lit. "to be eaten")

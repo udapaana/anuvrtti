@@ -6,7 +6,7 @@ kale: 579-588
 summary: आशीर्लिङ्, the mood of blessing — its two sets of endings, the weak परस्मैपद and the strong आत्मनेपद, and what each does to the root.
 ---
 
-The benedictive (आशीर्लिङ्) is the last of the general tenses, and the
+The benedictive (आशीर्लिङ्) is the last of the general tenses, and
 one of the simplest. It is लिङ्, the same लकार as the potential, used for a blessing or a
 wish (@sutra[3.3.173]): भूयात् "may he be", जीयात् "may he conquer". What
 sets it apart from the potential is that its endings are आर्धधातुक
@@ -16,7 +16,7 @@ of the fourth class and a verb of the ninth make their benedictives alike.
 
 Two facts govern the whole chapter, and we state them now. The परस्मैपद
 endings are weak, and the root before them takes no गुण; the आत्मनेपद endings
-are strong, and the root before them does. The two padas therefore have to
+are strong, and the root before them takes it. The two padas therefore have to
 be taken separately, and the rules of the one say nothing about the other.
 We give the endings first, then the root before each set, and last the few
 roots that put another form in place of their own.
@@ -59,7 +59,7 @@ persons singular. यास् + अम् gives यासम्, यास् +
 gives यात्. It is a help to memory, and it gives every form correctly.
 
 **The augment इ.** यास् begins with य्, and so the augment इ is never put
-before a परस्मैपद ending (@sutra[7.2.35]): every root, सेट् or not, has
+before a परस्मैपद ending (@sutra[7.2.35]): no root, सेट् or not, has it:
 भूयात्. सीय् begins with स्, and so in the आत्मनेपद the augment is taken
 according as the root is सेट्, अनिट् or वेट्, as the chapter on the general
 tenses describes: एध् is सेट्, एधिषीष्ट; नी is अनिट्, नेषीष्ट.
@@ -140,8 +140,8 @@ rows:
 > श्रीमान्धवलचन्द्रो ऽसौ जीयान् माण्डलिको रिपून्
 > येनायं सङ्ग्रहो यत्नाल् लेखयित्वा प्रचारितः
 >
-> May this fortunate prince, धवलचन्द्र, conquer his enemies, by whom this
-> collection was carefully written out and made known. — हितोपदेश 4.143.
+> May the fortunate prince धवलचन्द्र, by whom this collection was carefully
+> written out and made known, conquer his enemies. — हितोपदेश 4.143.
 > जीयान् is जीयात् before a nasal.
 
 > प्रियेषु यैः पार्थ विनोपपत्तेर् विचिन्त्यमानैः क्लमम् एति चेतः
@@ -316,9 +316,9 @@ rows:
 ```
 
 The reader should notice that nothing of the परस्मैपद is left in this table.
-दा has दासीष्ट, with its आ, not देयात्'s ए; वप् and यज् have no सम्प्रसारण.
+दा has दासीष्ट, with its आ, not the ए of देयात्; वप् and यज् have no सम्प्रसारण.
 These were rules for a कित् affix beginning with य्, and the आत्मनेपद ending
-is neither.
+is not कित् after these three roots, and does not begin with य्.
 
 > वर्धिषीष्टाः स्वजातेषु वध्यास् त्वं रिपुसंहतीः
 > भूयास् त्वं गुणिनां मान्यस् तेषां स्थेया व्यवस्थितौ
@@ -344,7 +344,7 @@ persons of some twenty roots, every one of which the rules above account for.
 
 The reader may pass over this section on a first reading.
 
-- हन् "kill" puts वध for itself in the benedictive (@sutra[2.4.42]), and the
+- हन् "kill" is replaced by वध in the benedictive (@sutra[2.4.42]), and the
   अ of वध is dropped before the ending (@sutra[6.4.48]): वध्यात्; with आ in the
   आत्मनेपद, आवधिषीष्ट; @ref[587].
 - इ "go", which Kāle quotes as ई, lengthens its vowel by the first rule of the

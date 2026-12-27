@@ -13,7 +13,7 @@ it does not. We state both first. Then we take the nominative, which is
 short, and the accusative, which is long: its plain use as the object, the
 nouns of space, time and goal that it also marks, the places that the grammar
 makes objects, the words that govern it, the verbs that take two objects, and
-last the causal, whose sentence has two agents, and the case of one of them
+last the causal, whose sentence has two agents, the case of one of which
 must be settled.
 
 The genitive is mentioned here only to be set aside. It is not a कारक case,
@@ -31,7 +31,7 @@ begins at @sutra[1.4.23].
 | कर्ता | @sutra[1.4.54] | the one acting on its own | instrumental | देवदत्तेन ओदनः पच्यते |
 | कर्म | @sutra[1.4.49] | what the agent most wants to reach by the action | accusative | ग्रामं गच्छति |
 | करण | @sutra[1.4.42] | the chief means of the action | instrumental | दात्रेण लुनाति |
-| सम्प्रदान | @sutra[1.4.32] | the one the agent intends by the object | dative | विप्राय गां ददाति |
+| सम्प्रदान | @sutra[1.4.32] | the one for whom the agent intends the object | dative | विप्राय गां ददाति |
 | अपादान | @sutra[1.4.24] | the fixed point a thing moves away from | ablative | ग्रामात् आयाति |
 | अधिकरण | @sutra[1.4.45] | the place, the support of the action | locative | कटे आस्ते |
 
@@ -85,8 +85,8 @@ required by a word in the sentence, an indeclinable for instance, is an
 *उपपदविभक्ति*.
 
 नमः "homage"
-takes the dative (@sutra[2.3.16]), मुनये नमः "homage to the sage". When the
-two meet, the grammarians hold, the कारक case is the stronger (उपपदविभक्तेः
+takes the dative (@sutra[2.3.16]), मुनये नमः "homage to the sage". When
+both kinds of case would apply, the grammarians hold, the कारक case is the stronger (उपपदविभक्तेः
 कारकविभक्तिर्बलीयसी). In मुनित्रयं नमस्कृत्य "having paid homage to the three
 sages" नमः is joined to कृ, and the three sages are the कर्म of the verb
 नमस्कृ; so they take the accusative, although नमः alone would give them the
@@ -224,8 +224,8 @@ by a कारक.
 अध्यधि "over", govern the accusative by a वार्त्तिक: उभयतः कृष्णं गोपाः "the
 cowherds are on both sides of कृष्ण", उपर्युपरि लोकं हरिः "हरि is high above
 the world". A second वार्त्तिक adds अभितः and परितः "around", समया and निकषा
-"near", हा "alas for", and प्रति "towards": ग्रामं समया व्रजति "he goes near
-the village", नगरगमनं प्रति "towards going to the town". अन्तरा "between" and
+"near", हा "alas for", and प्रति "towards, with regard to": ग्रामं समया व्रजति "he goes near
+the village", नगरगमनं प्रति "with regard to going to the town". अन्तरा "between" and
 अन्तरेण "without, regarding" are given by @sutra[2.3.4]: अन्तरा त्वां मां हरिः
 "हरि is between you and me", हरिम् अन्तरेण न सुखम् "there is no happiness
 without हरि".
@@ -294,9 +294,9 @@ The verbs are sixteen, and the grammarians list them in a verse.
 Verbs of the same meaning take two objects as well: माणवकं धर्मं भाषते,
 बलिं वसुधां भिक्षते.
 
-**In the passive** one of the two objects is expressed by the verb, goes into
-the nominative, and the other stays in the accusative. Which one does is a
-matter of the verb. With the first twelve it is the secondary object; with
+**In the passive** one of the two objects is expressed by the verb and goes into
+the nominative; the other stays in the accusative. Which of the two goes into the nominative
+depends on the verb. With the first twelve it is the secondary object; with
 नी, हृ, कृष् and वह् it is the principal:
 
 - धेनुः पयः दुह्यते "the cow is milked of her milk";

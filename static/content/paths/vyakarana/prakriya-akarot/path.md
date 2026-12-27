@@ -84,7 +84,7 @@ This is why the present has @deva[ति] and the imperfect @deva[त्].
 
 **Key Terms:** luṅ, laṅ, lṛṅ, aṭ
 
-@deva[लुङ्लङ्लृङ्क्ष्वडुदात्तः] — Before @deva[लुङ्], @deva[लङ्], and @deva[लृङ्], the augment @deva[अट्] (= @deva[अ]) is added with @term[udātta] accent.
+@deva[लुङ्लङ्लृङ्क्ष्वडुदात्तः] — Before @deva[लुङ्], @deva[लङ्] and @deva[लृङ्], the augment @deva[अट्] (that is, @deva[अ]) is added with @term[udātta] accent.
 
 The @deva[ट्] shows where the augment goes. By @ref[1.1.46] an augment marked with @deva[ट्] stands at the beginning:
 
@@ -98,9 +98,9 @@ The forms made with @deva[लुङ्], @deva[लङ्] and @deva[लृङ्
 
 **Key Terms:** tana, u
 
-@deva[तनादिकृञ्भ्य उः] — The roots @deva[तन्], etc., and @deva[कृ] take @deva[उ] as class affix.
+@deva[तनादिकृञ्भ्य उः] — The roots of the list that begins with @deva[तन्], and @deva[कृ], take @deva[उ] as their class affix.
 
-@deva[कृ] is Class 8 (@deva[तनादि]), so it takes @deva[उ] (not @deva[शप्]):
+@deva[कृ] is of Class 8 (@deva[तनादि]), so it takes @deva[उ] (not @deva[शप्]):
 
 > @deva[अ] + @deva[कृ] + @deva[उ] + @deva[त्]
 
@@ -110,7 +110,7 @@ The forms made with @deva[लुङ्], @deva[लङ्] and @deva[लृङ्
 
 **Key Terms:** guṇa, sārvadhātuka
 
-@deva[सार्वधातुकार्धधातुकयोः] — An @pratyahara[ik] vowel takes @term[guṇa] before @term[sārvadhātuka] affixes.
+@deva[सार्वधातुकार्धधातुकयोः] — An @pratyahara[ik] vowel takes @term[guṇa] before @term[sārvadhātuka] and @term[ārdhadhātuka] affixes.
 
 @deva[उ] is an affix of the class called @deva[आर्धधातुक], and it causes @deva[गुण] as well. The @deva[गुण] of @deva[ऋ] is @deva[अ], and by @ref[1.1.51] it is followed by @deva[र्]:
 
@@ -189,7 +189,7 @@ Several of the secondary endings are the primary ones without their final @deva[
 
 @prakriya[gam + laN + t]{collapsed}
 
-@deva[अगच्छत्] — "he went" (with class affix changes)
+@deva[अगच्छत्] — "he went" (the @deva[म्] of the root becomes @deva[छ्] by @ref[7.3.77])
 
 @prakriya[kR + laN + sip]{collapsed}
 
@@ -215,11 +215,11 @@ The ἐ of Greek has the same origin and marks the past in the same way.
 
 ---
 
-## concept - What's Next
+## concept - What Comes Next
 
 These paths treat related forms:
 
-- **Aorist** (@deva[लुङ्]): Multiple formation types, same augment
-- **Conditional** (@deva[लृङ्]): "Would have" — augment + future stem
-- **Prohibitive** (@deva[माङ्योगे लुङ्]): @deva[मा] + aorist for negative commands
+- **Aorist** (@deva[लुङ्]): formed in several ways, with the same augment
+- **Conditional** (@deva[लृङ्]): "would have", with the augment and the future stem
+- **Prohibitive** (@deva[माङ्योगे लुङ्]): @deva[मा] with the aorist, for negative commands
 

@@ -49,10 +49,10 @@ The affix @deva[लिट्] comes after the verb in the sense of past action t
 
 **Usage context:**
 
-- @deva[लिट्] for events the speaker did not witness: @deva[रामः रावणं जघान] "Rāma slew Rāvaṇa" (narrator was not present)
+- @deva[लिट्] for events the speaker did not witness: @deva[रामः रावणं जघान] "Rāma slew Rāvaṇa" (the narrator was not present)
 - @deva[लङ्] for events the speaker witnessed: @deva[अपश्यम्] "I saw"
 
-In Classical Sanskrit, this distinction is often relaxed, and @deva[लिट्] is used freely for narrative past.
+In Classical Sanskrit, this distinction is often relaxed, and @deva[लिट्] is used freely for the past in narrative.
 
 ---
 
@@ -136,9 +136,9 @@ In the reduplicate, gutturals (@deva[क्], @deva[ख्], @deva[ग्], @dev
 
 **Key Terms:** @deva[णल्], @deva[अतुस्], @deva[थल्]
 
-Special @deva[परस्मैपद] endings substitute in @deva[लिट्]:
+In @deva[लिट्] the @deva[परस्मैपद] endings are replaced by these:
 
-| Person/Number | Ending       | Realized    |
+| Person/Number | Ending       | Remains     |
 | ------------- | ------------ | ----------- |
 | 3rd sg.       | @deva[णल्]   | @deva[अ]    |
 | 3rd du.       | @deva[अतुस्] | @deva[अतुः] |
@@ -150,7 +150,7 @@ Special @deva[परस्मैपद] endings substitute in @deva[लिट्
 | 1st du.       | @deva[व]     | @deva[व]    |
 | 1st pl.       | @deva[म]     | @deva[म]    |
 
-Note: 1st and 3rd singular share the same ending @deva[णल्] (= @deva[अ]), so @deva[चकार] can mean "he did" or "I did."
+Note: the 1st and 3rd singular share the same ending @deva[णल्] (= @deva[अ]), so @deva[चकार] can mean "he did" or "I did".
 
 ---
 
@@ -183,7 +183,7 @@ In @deva[लिट्] @deva[आत्मनेपद], @deva[एश्] (= @dev
 
 **Key Terms:** @deva[अत्], @deva[एकहल्], @deva[लिट्]
 
-@deva[ए] substitutes for short @deva[अ] when it stands between two single consonants before @deva[कित्] endings of @deva[लिट्], provided no substitution occurred at the beginning. When @deva[ए] is substituted, the reduplicate is dropped:
+@deva[ए] substitutes for a short @deva[अ] that stands between two single consonants before @deva[कित्] endings of @deva[लिट्], provided no substitution occurred at the beginning. When @deva[ए] is substituted, the reduplicate is dropped:
 
 - @deva[पच्] → @deva[पपच्] → @deva[पेच्] (in weak forms: @deva[पेचतुः], @deva[पेचुः])
 
@@ -193,7 +193,7 @@ In @deva[लिट्] @deva[आत्मनेपद], @deva[एश्] (= @dev
 
 **Key Terms:** @deva[न], @deva[शस्], @deva[लिट्]
 
-This does not apply to @deva[शस्], @deva[दद्], roots beginning with @deva[व्], or an @deva[अ] that comes from @deva[गुण]:
+The last rule does not apply to @deva[शस्], @deva[दद्], roots beginning with @deva[व्], or an @deva[अ] that comes from @deva[गुण]:
 
 - @deva[शस्] → @deva[शशसतुः] (not \*@deva[शेसतुः])
 - @deva[दद्] → @deva[दददे]

@@ -87,7 +87,7 @@ assimilated; before क् and प् and at a pause it is visarga.
 >
 > राम is righteousness in bodily form, good, of true valour. —
 > रामायण [3.35.13](/reader/text/ramayana?part=3.35&section=3.35.13). The
-> visarga of साधुः stays before the स् of सत्य; the रामो is the subject of
+> visarga of साधुः stays before the स् of सत्य; the ओ of रामो is the subject of
 > the next section.
 
 ## Before a vowel or a voiced consonant
@@ -237,17 +237,17 @@ instead in particular words. The sibilant is स् after अ and ष् after �
 - After a word in -इः or -उः whose visarga does not belong to a suffix, the
   sibilant is required (@sutra[8.3.41]). This takes in the prefixes निस्,
   दुस्, आविस्, प्रादुस्: निः + प्रत्यूहम् → निष्प्रत्यूहम् "without
-  obstacle", दुष्कृतम् "a bad deed", आविष्कृतम् "disclosed". Not मुहुः:
-  मुहुः कृतम्. Not where the visarga belongs to an ending: अग्निः करोति,
-  मातुः कृपा. But भ्रातुष्पुत्रः "brother's son".
+  obstacle", दुष्कृतम् "a bad deed", आविष्कृतम् "disclosed". The change does not occur in मुहुः:
+  मुहुः कृतम्, or where the visarga belongs to an ending: अग्निः करोति,
+  मातुः कृपा. But भ्रातुष्पुत्रः "brother's son" has it.
 - नमस् and पुरस् before a verb: पुरस्करोति "puts in front", always; नमस्करोति
-  or नमःकरोति "bows" (@sutra[8.3.40]). Not when they are nouns: पुरः
+  or नमःकरोति "bows" (@sutra[8.3.40]). The sibilant does not occur when they are nouns: पुरः
   प्रवेष्टव्याः "towns to be entered", from पुर्.
 - तिरस्, optionally (@sutra[8.3.42]): तिरस्करोति or तिरःकरोति "hides,
   scorns".
 - द्विस्, त्रिस्, चतुस् "twice, thrice, four times", optionally
   (@sutra[8.3.43]): द्विष्करोति or द्विःकरोति "does twice". But चतुष्कपालम्
-  "having four parts", where चतुर् is not the adverb.
+  "having four parts" always has ष्, since चतुर् there is not the adverb.
 - A noun in -इस् or -उस् before a word that completes its sense, optionally
   (@sutra[8.3.44]): सर्पिष्करोति or सर्पिःकरोति "turns into ghee", धनुष्करोति
   "makes a bow"; and always as the first member of a compound
@@ -255,8 +255,8 @@ instead in particular words. The sibilant is स् after अ and ष् after �
   pot of fine ghee", where सर्पिस् is not the first member.
 - A noun in -अस् as the first member of a compound, before a derivative of
   कृ or कम्, or before कंस, कुम्भ, पात्र, कुशा, कर्णी (@sutra[8.3.46]):
-  अयस्कारः "smith", अयस्कामः "wanting iron", अयस्पात्रम् "iron vessel". Not
-  an indeclinable (स्वःकामः "wanting heaven"), not a र् (गीःकारः), not outside
+  अयस्कारः "smith", अयस्कामः "wanting iron", अयस्पात्रम् "iron vessel". The rule excludes
+  an indeclinable (स्वःकामः "wanting heaven"), a र् (गीःकारः), and a noun outside
   a compound (यशः करोति).
 - अधस् and शिरस् before पद in a compound (@sutra[8.3.47]): अधस्पदम्,
   शिरस्पदम्.

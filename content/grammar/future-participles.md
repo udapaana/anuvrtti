@@ -69,7 +69,7 @@ stems:
   - { stem: चोरयिष्यमाण, gender: m, gloss: about to steal, derive: { krdanta: { dhatu: { aupadeshika: 'cura~', gana: Curadi, sanadi: [], prefixes: [] }, krt: SAnac, lakara: Lrt } } }
 ```
 
-जि, श्रु and गम् are परस्मैपद roots; with वि, and with सम्, they take the
+जि, श्रु and गम् are परस्मैपद roots; जि with वि, and the other two with सम्, take the
 आत्मनेपद (@sutra[1.3.19], @sutra[1.3.29]), and so have a participle in
 -स्यमान only with the prefix. Kāle gives संगमिष्यमाण. But गम् takes the
 augment इ in the future only in the परस्मैपद (@sutra[7.2.58]), and the
@@ -230,7 +230,7 @@ the futures will expect it.
   सर्जनीय, दर्शनीय.
 - मृज् takes वृद्धि, not गुण (@sutra[7.2.114]): मार्ष्टव्य, मार्जनीय. Being
   ऊदित्, it may also take इ (@sutra[7.2.44]): मार्जितव्य.
-- भ्रस्ज् may replace its र् and the vowel before it with रम्
+- भ्रस्ज् may replace its र् and its penultimate स् with रम्
   (@sutra[6.4.47]): भर्ष्टव्य or भ्रष्टव्य, भर्जनीय or भ्रज्जनीय.
 - गुह् lengthens its उ instead of taking गुण before a vowel
   (@sutra[6.4.89]): गूहनीय, and with the optional augment गूहितव्य; without
@@ -271,7 +271,7 @@ stems:
   - { stem: बोधनीय, gender: n, gloss: "to be made to know (causal)", derive: { krdanta: { dhatu: { aupadeshika: 'buDa~', gana: Bhvadi, sanadi: [Ric], prefixes: [] }, krt: anIyar } } }
   - { stem: बोबुधनीय, gender: n, gloss: "to be known often (frequentative)", derive: { krdanta: { dhatu: { aupadeshika: 'buDa~', gana: Bhvadi, sanadi: [yaN], prefixes: [] }, krt: anIyar } } }
   - { stem: बोभूयनीय, gender: n, gloss: "to be often (frequentative)", derive: { krdanta: { dhatu: { aupadeshika: 'BU', gana: Bhvadi, sanadi: [yaN], prefixes: [] }, krt: anIyar } } }
-  - { stem: बुबोधिषणीय, gender: n, gloss: "to be wished to know (desiderative)", derive: { krdanta: { dhatu: { aupadeshika: 'buDa~', gana: Bhvadi, sanadi: [san], prefixes: [] }, krt: anIyar } } }
+  - { stem: बुबोधिषणीय, gender: n, gloss: "what one should wish to know (desiderative)", derive: { krdanta: { dhatu: { aupadeshika: 'buDa~', gana: Bhvadi, sanadi: [san], prefixes: [] }, krt: anIyar } } }
 ```
 
 The desiderative of बुध् is बुबोधिष or बुबुधिष (@sutra[1.2.26]), and the
@@ -391,7 +391,7 @@ rest; @ref[717] on गद्, मद्, चर्, यम्; @ref[722] on ह�
 
 The reader may pass over this section on a first reading. Each word in it is
 taught by the grammar as a ready-made form (निपातन), in one meaning; in any
-other the root takes ण्यत् or क्यप् like any other, which the next chapter
+other the root takes ण्यत् or क्यप्, which the next chapter
 explains. Kāle gives the contrasting forms beside each.
 
 - अवद्य "blameworthy", पण्य "saleable", वर्या "to be chosen" (of a girl whom
@@ -401,13 +401,13 @@ explains. Kāle gives the contrasting forms beside each.
 - वह्य "a vehicle", that by which one carries (@sutra[3.1.102]); otherwise
   वाह्य "to be carried". अर्य "a master, a वैश्य" (@sutra[3.1.103]); otherwise
   आर्य "to be approached, honourable"; @ref[719].
-- उपसर्या "a cow in season", of conception (@sutra[3.1.104]); otherwise
+- उपसर्या "a cow in season", that is, ready to conceive (@sutra[3.1.104]); otherwise
   उपसार्या "to be approached", as काशी; @ref[720].
 - चर् with आ takes यत् unless the word means a teacher: आचर्यो देशः "a country
   to be visited", but आचार्यः "a teacher"; @ref[717].
 - अजर्य "unageing", only of friendship (@sutra[3.1.105]): अजर्यं संगतम्.
   Kāle cites भट्टिकाव्य 6.53 and रघुवंश 18.7, where संगत is understood. Of
-  anything else, the agent noun अजरिता; @ref[721].
+  anything else the agent noun अजरिता is used; @ref[721].
 
 ```forms
 cells: [N.s]

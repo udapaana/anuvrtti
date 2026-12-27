@@ -268,7 +268,7 @@ The locative is compounded in four ways.
 
 1. With शौण्ड "addicted to", धूर्त, कितव "rogue", प्रवीण, निपुण, पटु,
    पण्डित, कुशल "skilled in", चपल "fickle in", संवीत "clothed in", अन्तर
-   "within", अधि "over" (@sutra[2.1.40]); and with सिद्ध, शुष्क, पक्व and
+   "within" and अधि "over" (@sutra[2.1.40]); and with सिद्ध, शुष्क, पक्व and
    बन्ध (@sutra[2.1.41]). अक्षेषु शौण्डः → अक्षशौण्डः, given to dice;
    आतपशुष्कः, dried in the sun; स्थालीपक्वः, cooked in a pot. The compound
    with अधि always takes the suffix ईन (@sutra[5.4.7]): ईश्वरे अधि →
@@ -305,8 +305,8 @@ under the heading @sutra[6.3.1], "there is no dropping before a last member",
 and each names the case, the first member and, often, the last.
 
 The rule of the first section, that a first member loses its case ending, is
-the rule; the अलुक् compounds are the exceptions, and they are learned by
-example. Nothing in the sound of the word decides it. What follows is
+the general one; the अलुक् compounds are the exceptions, and they are learned by
+example. Nothing in the sound of a word shows that it is one of them. What follows is
 arranged by case.
 
 An अलुक् compound is still one word, and it is declined only at its end. The
@@ -328,7 +328,7 @@ blind from birth. मनस् keeps it in a name (@sutra[6.3.4]) and before आ
 (@sutra[6.3.5]): मनसागुप्ता as a name, but मनोगुप्ता otherwise. आत्मन् keeps
 it before an ordinal (@sutra[6.3.6]): आत्मनापञ्चमः, the fifth with oneself.
 
-**The dative.** Only in a grammarian's term (@sutra[6.3.7], @sutra[6.3.8]):
+**The dative.** It keeps its ending only in a grammarian's term (@sutra[6.3.7], @sutra[6.3.8]):
 आत्मनेपदम्, परस्मैपदम्, and so आत्मनेभाषा, परस्मैभाषा. The chapter on the
 two padas uses the first two words throughout.
 

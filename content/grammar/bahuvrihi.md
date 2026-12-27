@@ -105,8 +105,8 @@ apposition to the other.
 **Definition.** A बहुव्रीहि is *व्यधिकरण* when its members stand in different
 cases in the विग्रह.
 
-Nearly every बहुव्रीहि is समानाधिकरण, and there are six kinds of it, as the
-यद् of the विग्रह stands in one of the six oblique cases. Kāle gives an
+Nearly every बहुव्रीहि is समानाधिकरण, and there are six kinds of it, since the
+यद् of the विग्रह may stand in any of the six oblique cases. Kāle gives an
 example of each.
 
 | यद् in the | compound | विग्रह | meaning |
@@ -130,7 +130,7 @@ genitive or the locative of the विग्रह.
   सः. So शस्त्रपाणि, गदापाणि, शशिशेखर "having the moon on the crest".
 - चन्द्रकान्तिः "having the beauty of the moon": चन्द्रस्य इव कान्तिः यस्य
   सः. So पद्मगन्धि "smelling of the lotus".
-- But पञ्चभिः भुक्तम् अस्य, "he of whom it is eaten by five", gives no
+- But पञ्चभिः भुक्तम् अस्य, "one whose food five have eaten", gives no
   compound पञ्चभुक्त: the instrumental is not allowed.
 
 No सूत्र allows the व्यधिकरण kind in so many words. @sutra[2.2.35] says
@@ -174,7 +174,7 @@ The negative अ, अन् before a vowel (@sutra[6.3.73], @sutra[6.3.74]), and
 prepositions form बहुव्रीहि compounds with nouns. The विग्रह supplies a
 participle that the compound leaves out.
 
-- अपुत्रः "sonless": अविद्यमानः पुत्रः यस्य सः, "whose son is not".
+- अपुत्रः "sonless": अविद्यमानः पुत्रः यस्य सः, "whose son does not exist".
 - निर्घृणः "ruthless": निर्गता घृणा यस्य सः, "whose pity has gone".
 - प्रपर्णः "leafless", of a tree: प्रपतितानि पर्णानि यस्य सः.
 - उत्कन्धरः "with the neck raised": उद्गता कन्धरा यस्य सः.

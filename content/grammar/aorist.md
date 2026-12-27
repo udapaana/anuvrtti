@@ -8,8 +8,8 @@ summary: The aorist (लुङ्) and its seven forms; the first, in which the 
 
 The aorist is the last of the general tenses and the most varied. The
 futures have one affix each, and the perfect one set of terminations; the
-aorist has seven ways of joining the root to its terminations, and a root
-must be known to take one or more of them. This chapter sets up what the
+aorist has seven ways of joining the root to its terminations, and the reader
+must know which of them each root takes. This chapter sets up what the
 seven share, then takes the two that have no sibilant: the first, in which
 the root takes the terminations with nothing between, and the second, in
 which it takes अ. Both are made with the terminations of the imperfect,
@@ -57,8 +57,8 @@ rows:
 ```
 
 The reader should notice that the first three rows end like an imperfect,
-in -त्, -न्, -म् after a vowel, and the next three in -ईत्, -उः, -अम् after a
-sibilant. The seventh has a sibilant and yet ends like the second. The first
+in -त्, -न्, -म् after a vowel, and the next three in -ईत्, -उः, -अम्, with a
+sibilant before the ending, though the fifth form loses it before -ईत्. The seventh has a sibilant and yet ends like the second. The first
 three forms are the subject of this chapter and the next (the third, with its
 reduplication, has a chapter to itself); the four sibilant forms, the
 seventh among them, come after.
@@ -126,8 +126,8 @@ rows:
 > इदं च पुरुषव्याघ्रः श्रीमान् दाशरथिः स्वयम् ।
 > अङ्गुलीयम् अभिज्ञानम् अदात् तुभ्यं यशस्विनि ॥
 >
-> And this ring, as a token, the glorious son of दशरथ, a tiger among men,
-> gave you with his own hand, glorious lady. —
+> And the glorious son of दशरथ, a tiger among men, gave you this ring
+> with his own hand as a token, glorious lady. —
 > रामायण [5.56.81](/reader/text/ramayana?part=5.56&section=5.56.81)
 
 ### भू
@@ -156,7 +156,7 @@ gloss: be, become
 
 @sutra[2.4.77] drops सिच् only before a परस्मैपद termination; the first form
 has no आत्मनेपद. Where these roots take the आत्मनेपद, सिच् stays, and they
-take the fourth form. Of स्था and the घु roots the final becomes इ
+take the fourth form. The final of स्था and of the घु roots becomes इ
 (@sutra[1.2.17]): अस्थित, अदित, अधित. भू, where it takes the आत्मनेपद,
 takes the fifth form, and अधि-इ "study" the fourth: अध्यगीष्ट. The
 sibilant forms are the subject of a later chapter.
@@ -197,7 +197,7 @@ gloss: go
 > Hearing this, संजीवक fell into deep despair. — हितोपदेश 2, the prose
 > after verse 155
 
-The objection is that if the second form looks like an imperfect, the two
+The reader may object that if the second form looks like an imperfect, the two
 must often be confused. They are not, because the affix differs from the
 class sign in one respect. The ङ् of अङ् marks it ङित्, and before a ङित्
 affix the root takes neither गुण nor वृद्धि (@sutra[1.1.5]). The imperfect
@@ -377,7 +377,7 @@ rows:
 ```
 
 श्वि has three forms, the second, the third (@sutra[3.1.49]) and the
-fifth: अश्वत्, अशिश्वियत्, अश्वयीत्. Of the third the next chapter speaks.
+fifth: अश्वत्, अशिश्वियत्, अश्वयीत्. The next chapter describes the third.
 
 ### आत्मनेपद roots that take it in the परस्मैपद
 
