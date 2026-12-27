@@ -31,7 +31,7 @@ Two more follow it, each longer, and each already retold in the reader:
 
 ## The path
 
-89 readings we had and 655 written for it, in sixty-two stages. A stage ends when its
+89 readings we had and 672 written for it, in sixty-three stages. A stage ends when its
 passages can be read, not when a date comes.
 
 By stage 10 a reader has seen 109 of the 111 words of the crab's tale. The
@@ -1319,6 +1319,32 @@ Yudhiṣṭhira tells half a truth; Droṇa believes his son is dead, lays down 
 | 744 | ex1186 (new) | he moved in battle like one of sixteen years |
 
 **Then the verses**: Mahābhārata, Droṇa 191.5–193.54, condensed, The death of Droṇa. 452 words, 88% taught.
+
+### 63. The death of Karṇa
+
+The wheel of Karṇa’s chariot sinks into the earth; he asks for the laws of battle, and Kṛṣṇa asks where his dharma had been.
+
+| | reading | what it is for |
+|--:|---|---|
+| 745 | ex1187 (new) | with which hand did you drag Kṛṣṇā's hair? |
+| 746 | ex1188 (new) | I shall slay Duryodhana also, the second beast of the sacrifice |
+| 747 | ex1189 (new) | make peace with the sons of Pāṇḍu |
+| 748 | ex1190 (new) | it is just as you say |
+| 749 | ex1191 (new) | the gods came in the sky to see their battle |
+| 750 | ex1192 (new) | Karṇa does not set an arrow twice |
+| 751 | ex1193 (new) | the chariot sank five fingers into the ground |
+| 752 | ex1194 (new) | dharma does not protect its devotees |
+| 753 | ex1195 (new) | son of Pṛthā, wait a moment |
+| 754 | ex1196 (new) | heroes do not slay one who has laid down his weapons or one who has come for refuge |
+| 755 | ex1197 (new) | the low, sunk in calamities, blame fate, not their own wicked deed |
+| 756 | ex1198 (new) | where had your dharma gone then? |
+| 757 | ex1199 (new) | many great chariot-warriors surrounded the boy Abhimanyu and slew him |
+| 758 | ex1200 (new) | bowed with shame, Karṇa gave no answer |
+| 759 | ex1201 (new) | by this truth let the arrow slay Karṇa |
+| 760 | ex1202 (new) | the light that came out from his body entered the Sun |
+| 761 | ex1203 (new) | Savitṛ, looking at his fallen son, went slowly to his house |
+
+**Then the verses**: Mahābhārata, Karṇa 97.20–98.50, condensed, The death of Karṇa. 467 words, 85% taught.
 
 ## Rules for the path
 
