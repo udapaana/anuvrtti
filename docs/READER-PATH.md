@@ -31,7 +31,7 @@ Two more follow it, each longer, and each already retold in the reader:
 
 ## The path
 
-89 readings we had and 583 written for it, in fifty-seven stages. A stage ends when its
+89 readings we had and 599 written for it, in fifty-eight stages. A stage ends when its
 passages can be read, not when a date comes.
 
 By stage 10 a reader has seen 109 of the 111 words of the crab's tale. The
@@ -1186,7 +1186,7 @@ The two sides agree on the laws of the war, युधिष्ठिरः loses
 |--:|---|---|
 | 657 | ex1099 (new) | when the night had passed, all the kings went to the grandfather |
 | 658 | ex1100 (new) | the enjoyments of men are not fit for me today |
-| 659 | ex1101 (new) | you are able to give water as it should be given |
+| 659 | ex1101 (new) | you are able to give water as it should be given, great bowman |
 | 660 | ex1102 (new) | Pārtha pierced the earth at Bhīṣma's right side |
 | 661 | ex1103 (new) | from there a stream of cool water flew up |
 | 662 | ex1104 (new) | another doer of this is not found in this world |
@@ -1195,13 +1195,38 @@ The two sides agree on the laws of the war, युधिष्ठिरः loses
 | 665 | ex1107 (new) | having heard that Bhīṣma was struck down, Rādhā's son came quickly |
 | 666 | ex1108 (new) | as a father a son, he embraced him with one hand |
 | 667 | ex1109 (new) | you are Kuntī's son, not Rādhā's son |
-| 668 | ex1110 (new) | you hate the sons of Pāṇḍu without cause |
+| 668 | ex1110 (new) | but you hate the sons of Pāṇḍu without cause |
 | 669 | ex1111 (new) | go together with them, if you wish what is dear to me |
 | 670 | ex1112 (new) | I was cast off by Kuntī and brought up by a charioteer |
 | 671 | ex1113 (new) | permit me, father; I will fight |
 | 672 | ex1114 (new) | where dharma is, there is victory |
 
-**Then the verses**: Mahābhārata, Bhīṣma 121.18–122.39, condensed, Water for Bhīṣma. 476 words, 89% taught.
+**Then the verses**: Mahābhārata, Bhīṣma 121.18–122.39, condensed, Water for Bhīṣma. 476 words, 90% taught.
+
+### 58. Abhimanyu
+
+द्रोणः sets his army in a wheel, and अर्जुनः is drawn away. His young son अभिमन्युः can break the wheel but cannot come out of it. जयद्रथः holds the others back, and six great warriors kill the boy.
+
+| | reading | what it is for |
+|--:|---|---|
+| 673 | ex1115 (new) | today I shall bring down some great chariot-warrior |
+| 674 | ex1116 (new) | the formation made by Droṇa shone like the sun |
+| 675 | ex1117 (new) | a fifth is not found |
+| 676 | ex1118 (new) | but I am not able to come out in any misfortune |
+| 677 | ex1119 (new) | a very heavy load has been put on you by the sons of Pāṇḍu |
+| 678 | ex1120 (new) | while Droṇa was looking on, Arjuna's son broke the formation |
+| 679 | ex1121 (new) | but Jayadratha alone held back the sons of Pāṇḍu |
+| 680 | ex1122 (new) | six chariot-warriors surrounded him |
+| 681 | ex1123 (new) | the boy's terrible arrows cut my heart |
+| 682 | ex1124 (new) | with his bow he cannot be conquered even by gods |
+| 683 | ex1125 (new) | six great chariot-warriors covered one child with showers of arrows |
+| 684 | ex1126 (new) | having lifted a wheel, he ran at Droṇa |
+| 685 | ex1127 (new) | his body full of arrows, he looked like a porcupine |
+| 686 | ex1128 (new) | with his mace he struck Subhadrā's son, who was getting up, on the head |
+| 687 | ex1129 (new) | so in the battle one was slain by many |
+| 688 | ex1130 (new) | this one lies alone, slain by six great chariot-warriors |
+
+**Then the verses**: Rāmāyaṇa 33.18–22, condensed, Abhimanyu. 382 words, 88% taught.
 
 ## Rules for the path
 
