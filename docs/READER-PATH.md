@@ -31,7 +31,7 @@ Two more follow it, each longer, and each already retold in the reader:
 
 ## The path
 
-89 readings we had and 743 written for it, in sixty-seven stages. A stage ends when its
+89 readings we had and 763 written for it, in sixty-eight stages. A stage ends when its
 passages can be read, not when a date comes.
 
 By stage 10 a reader has seen 109 of the 111 words of the crab's tale. The
@@ -1451,7 +1451,7 @@ The old king embraces an iron image in place of Bhīma. Gāndhārī curses Kṛ�
 | 831 | ex1273 (new) | for he is your eldest brother |
 | 832 | ex1274 (new) | how did you hide him, like fire with a cloth? |
 
-**Then the verses**: Rāmāyaṇa 9.8–14, condensed, The women after the war. 440 words, 88% taught.
+**Then the verses**: Mahābhārata, Strī 9.8–27.14, condensed, The women after the war. 440 words, 88% taught.
 
 ### 68. Yudhiṣṭhira and Bhīṣma
 
@@ -1480,7 +1480,7 @@ Yudhiṣṭhira has won the war and does not want the kingdom. His brothers and 
 | 851 | ex1293 (new) | in whose realm the people live without fear, like sons in their father's house |
 | 852 | ex1294 (new) | the tears of the weak burn a king's house |
 
-**Then the verses**: Rāmāyaṇa 36.27–33, condensed, The dharma of kings. 479 words, 85% taught.
+**Then the verses**: Mahābhārata, Śānti 36.27–56.33, condensed, The dharma of kings. 479 words, 85% taught.
 
 ## Rules for the path
 
