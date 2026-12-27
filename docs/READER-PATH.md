@@ -31,7 +31,7 @@ Two more follow it, each longer, and each already retold in the reader:
 
 ## The path
 
-89 readings we had and 520 written for it, in fifty-three stages. A stage ends when its
+89 readings we had and 537 written for it, in fifty-four stages. A stage ends when its
 passages can be read, not when a date comes.
 
 By stage 10 a reader has seen 109 of the 111 words of the crab's tale. The
@@ -1103,6 +1103,32 @@ The two sides agree on the laws of the war, युधिष्ठिरः loses
 | 609 | ex1051 (new) | I shall do your word |
 
 **Then the verses**: Mahābhārata, Bhīṣma 27.5–42.73, condensed, Kṛṣṇa's answer. 216 words, 95% taught.
+
+### 54. Yudhiṣṭhira asks leave
+
+युधिष्ठिरः lays down his arms, walks through the enemy's army to भीष्मः, द्रोणः, कृपः and शल्यः, and asks their leave to fight them; कृष्णः makes an offer to कर्णः; युयुत्सुः comes over. The लृङ् is seen here for the first time on the path.
+
+| | reading | what it is for |
+|--:|---|---|
+| 610 | ex1052 (new) | the great chariot-warriors let out a great shout |
+| 611 | ex1053 (new) | on foot alone, his hands joined, he went |
+| 612 | ex1054 (new) | having left us, where are you going? |
+| 613 | ex1055 (new) | this king will fight after honouring all his elders |
+| 614 | ex1056 (new) | this king, afraid, is going to Bhīṣma for refuge |
+| 615 | ex1057 (new) | he went quickly to Bhīṣma |
+| 616 | ex1058 (new) | give me leave, father, and give blessings |
+| 617 | ex1059 (new) | I am pleased, son; fight, win victory |
+| 618 | ex1060 (new) | a man is the slave of wealth, but wealth is no one's slave |
+| 619 | ex1061 (new) | he went toward the teacher's chariot |
+| 620 | ex1062 (new) | certain is your victory, king, whose counsellor is Hari |
+| 621 | ex1063 (new) | I am not to be slain; fight, win victory |
+| 622 | ex1064 (new) | having honoured his uncle too, the lord of the Madras |
+| 623 | ex1065 (new) | choose us, son of Rādhā, as long as Bhīṣma is not slain |
+| 624 | ex1066 (new) | I shall not do what displeases Dhṛtarāṣṭra's son, Keśava |
+| 625 | ex1067 (new) | whoever chooses us, him I choose for help |
+| 626 | ex1068 (new) | having left the Kauravas, he went to the army of the sons of Pāṇḍu |
+
+**Then the verses**: Mahābhārata, Bhīṣma 43.6–102, condensed, Yudhiṣṭhira asks leave. 268 words, 93% taught.
 
 ## Rules for the path
 
