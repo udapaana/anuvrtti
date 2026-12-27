@@ -31,7 +31,7 @@ Two more follow it, each longer, and each already retold in the reader:
 
 ## The path
 
-89 readings we had and 460 written for it, in forty-nine stages. A stage ends when its
+89 readings we had and 474 written for it, in fifty stages. A stage ends when its
 passages can be read, not when a date comes.
 
 By stage 10 a reader has seen 109 of the 111 words of the crab's tale. The
@@ -1007,6 +1007,29 @@ Duryodhana will not give a needle's point of land.
 | 549 | ex990 (new) | fight by the law of kings |
 
 **Then the verses**: Mahābhārata, Udyoga 127.1–132.34, condensed, Not a needle's point. 785 words, 85% taught.
+
+### 50. The eve of the war
+
+Kṛṣṇa returns, each side chooses a commander, and the armies march out. The words of war come in here: सेनापति, अस्त्र, धनुस्, महारथ, विजय; and duals and the plural you, which the stories before it have few of.
+
+| | reading | what it is for |
+|--:|---|---|
+| 550 | ex992 (new) | I spoke to him in the hall words that were true and good |
+| 551 | ex993 (new) | I see the fourth, punishment |
+| 552 | ex994 (new) | to Kurukṣetra they have marched out |
+| 553 | ex995 (new) | seven armies have come together for victory |
+| 554 | ex996 (new) | but let Dhṛṣṭadyumna be the commander |
+| 555 | ex997 (new) | Vāsudeva and Dhanañjaya blew two conches |
+| 556 | ex998 (new) | without a commander even a great army is torn apart in battle |
+| 557 | ex999 (new) | go before us, sir |
+| 558 | ex1000 (new) | as you are to me, just so are the sons of Pāṇḍu |
+| 559 | ex1001 (new) | but the sons of Pāṇḍu are not to be destroyed by me |
+| 560 | ex1002 (new) | let Karṇa fight first, or let me |
+| 561 | ex1003 (new) | while Gaṅgā's son lives I shall in no way fight |
+| 562 | ex1004 (new) | in the clear dawn |
+| 563 | ex1005 (new) | two armies stood face to face |
+
+**Then the verses**: Mahābhārata, Udyoga 147.1–196.1, condensed, The eve of the war. 237 words, 97% taught.
 
 ## Rules for the path
 
