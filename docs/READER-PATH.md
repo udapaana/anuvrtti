@@ -991,8 +991,8 @@ Duryodhana will not give a needle's point of land.
 | | reading | what it is for |
 |--:|---|---|
 | 535 | ex977 (new) | all of you blame me alone |
-| 536 | ex978 (new) | without having bowed to the enemies |
-| 537 | ex979 (new) | as much as one would pierce with the point of a sharp needle |
+| 536 | ex978 (new) | without having bowed to the enemies at all |
+| 537 | ex979 (new) | as much of the land as one would pierce with the point of a sharp needle |
 | 538 | ex980 (new) | you will get a hero's bed |
 | 539 | ex981 (new) | breathing hard, like a great snake |
 | 540 | ex982 (new) | let not the warriors perish because of you |

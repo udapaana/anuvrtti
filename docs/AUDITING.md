@@ -89,3 +89,4 @@ well over a hundred errors in them.
 | Dec 2026 | Draupadī's question | 15 readings, before release | 25 | not sampled; a second reader read every line. Six were headings; न्यस्त had been given the class of अस् "be" |
 | Dec 2026 | The cloth and the boons | 18 readings and 1 note on a pattern, before release | 26 | not sampled; a second reader read every line. Two speeches named no speaker, and "the king" was two different men in neighbouring readings |
 | Dec 2026 | Kṛṣṇa asks for peace | 14 readings, before release | 25 | not sampled; a second reader read every line. Two followed the old English where the Sanskrit says something else |
+| Dec 2026 | Not a needle's point | 15 readings and 2 notes on patterns, before release | 22 | not sampled; a second reader read every line. Seven readings did not say who spoke or was spoken to, or left out a step of the story; ध्रियमाण "living" had been marked as a passive |
