@@ -4,7 +4,7 @@
  * drafted (scripts/carry-readings.ts): a part to read, and the author's
  * corrections taken back in.
  *
- *   bun scripts/read-text.ts show <id> <part> […]
+ *   bun scripts/read-text.ts show <id> <part> […] [--short | --first]
  *   bun scripts/read-text.ts check <id> <file>     what is wrong with the corrections, nothing written
  *   bun scripts/read-text.ts apply <id> <file> […] → overrides/<file's name>.yaml, corrections.yaml
  *
@@ -18,9 +18,22 @@
  * (lit.3s) and P or A; or ind; or - for a compound member; then its suffixes
  * (kta, śatṛ, ktvā, ṇic, san …) and karmaṇi or bhāve for a passive.
  *
+ * With --short, what need not be read is left out:
+ *   3 kṛpaḥ 1s.m Kṛpa + tataḥ (tatas) ind then
+ *   4 śrānta- tired + vāhāḥ 1p.m horses
+ * the lemma stands in parentheses only where the form does not show it, a compound
+ * member ends in a hyphen, and the numbers left out are indeclinables read as usual
+ * (ca, eva, tu …) and speakers' lines.
+ *
+ * With --first, for a first reading, the words are left out too that the texts already read
+ * have twenty times and always with one reading; the second reader sees them.
+ *
  * What the author writes, one line for each word that is wrong, and nothing
  * for a word that is right:
  *   10-1-5 4 = śrānta|śrānta|-|tired + vāhāḥ|vāha|1p.m|horses        the whole word again
+ *   10-1-5 4 = śrānta-|tired + vāhāḥ                                 the same, shorter: a pada given by its
+ *                                                                    form alone, or form|gloss, has the lemma
+ *                                                                    and analysis it has most often elsewhere
  *   10-1-5 4.2 vāhāḥ|vāha|1p.m|horses                                one pada of it
  *   10-1-5 4.2 g horses                                              only its gloss
  *   10-1-5 4.2 a 2p.m                                                only its analysis
@@ -30,11 +43,12 @@
 import * as fs from 'fs';
 import * as path from 'path';
 import { stringify } from 'yaml';
-import { TEXTS_DIR, readText, readSourceText, readCorrections, correctText, readOverrides, partsOf, wordsOf, wordKeys, linesOf, T, GANAS, SANADI, type Section } from './lib/texts';
+import { TEXTS_DIR, carriedPath, type CarriedFile, readText, readSourceText, readCorrections, correctText, readOverrides, partsOf, wordsOf, wordKeys, linesOf, T, GANAS, SANADI, type Section } from './lib/texts';
 import { resolveText } from './build-texts';
 import { tr } from './analyze-text';
 
-const [cmd, id, ...rest] = process.argv.slice(2);
+const first = process.argv.includes('--first'), short_ = first || process.argv.includes('--short');
+const [cmd, id, ...rest] = process.argv.slice(2).filter((a) => a !== '--short' && a !== '--first');
 if (!['show', 'check', 'apply'].includes(cmd) || !id || !rest.length) { console.error('usage: bun scripts/read-text.ts show <id> <part>… | check <id> <file> | apply <id> <file>…'); process.exit(1); }
 const iast = (s: string) => tr(s, 'devanagari', 'iast').replace(/ṁ/g, 'ṃ').replace(/’/g, "'");
 const dev = (s: string) => tr(s.trim().replace(/ṁ/g, 'ṃ').replace(/[’']/g, "'"), 'iast', 'devanagari').replace(/['’]/g, 'ऽ');
@@ -98,14 +112,30 @@ function lost(surface: string, forms: string[]): boolean {
   return false;
 }
 
+/** the indeclinables whose reading is not in question, with the glosses they usually have */
+const QUIET = new Set('ca eva api iti tu na hi vā iva atha tathā yathā tatra yatra tadā yadā tataḥ punaḥ mā iha adya evam saha vinā sadā khalu he bho aho bhoḥ kila nanu'.split(' '));
+const quiet = (p: any) => !p.member && p.a === 'अव्यय' && QUIET.has(iast(p.form));
+/** does the form show its lemma? */
+const plainLemma = (f: string, l: string, a: string) => f === l || (/^[1-8][sdp]\.[mfn]$/.test(a) && (/a$/.test(l) ? /[mn]$/.test(a) : /[āī]$/.test(l) ? /f$/.test(a) : /[iu]$/.test(l)) && f.startsWith(l.slice(0, -1)) && f.length <= l.length + 4);
+function padShort(p: any): string {
+  const f = iast(p.form).replace(/-$/, ''), l = iast(p.lemma), a = brief(p.a, p.member);
+  return p.member ? `${f}-${f === l ? '' : ` (${l})`} ${p.gloss ?? '?'}` : `${f}${plainLemma(f, l, a) ? '' : ` (${l})`} ${a} ${p.gloss ?? '?'}`;
+}
+
 if (cmd === 'show') {
+  const sure = new Set<string>(first && fs.existsSync(carriedPath(id)) ? (JSON.parse(fs.readFileSync(carriedPath(id), 'utf-8')) as CarriedFile).sure ?? [] : []);
   const parts = partsOf(src).filter((p) => rest.includes(p.id));
   if (parts.length !== rest.length) { console.error(`${id} has no such part: ${rest.filter((x) => !parts.some((p) => p.id === x)).join(' ')}`); process.exit(1); }
   const r = resolveText(id, new Set(parts.flatMap((p) => p.sections.map((s) => s.id))));
   const by = new Map(r.sections.map((s) => [s.id, s]));
   for (const p of parts) {
     console.log(`# ${p.id} ${iast(p.title ?? '')}`);
-    for (const s of p.sections) {
+    if (short_) for (const s of p.sections) {
+      const ws = by.get(s.id)!.words, last = ws.at(-1)!;
+      if (/^(उवाच|ऊचुः|ऊचतुः)$/.test(last.padas.at(-1)?.form ?? '') && ws.length <= 2 && ws.flatMap((w) => w.padas).slice(0, -1).every((q: any) => q.member || q.a.startsWith('प्रथमा'))) continue;
+      console.log(`\n## ${short(s.id)}\n${linesOf(s).map(iast).join('\n')}`);
+      ws.forEach((w, i) => { if (!w.padas.length || !w.padas.every(quiet) || lost(w.surface, w.padas.map((q) => q.form))) if (!(first && sure.has(w.surface) && w.padas.every((q: any) => q.carried))) console.log(`${i + 1} ${w.padas.map(padShort).join(' + ')}${lost(w.surface, w.padas.map((q) => q.form)) ? ' ← a pada missing?' : ''}`); });
+    } else for (const s of p.sections) {
       console.log(`\n## ${short(s.id)}\n${linesOf(s).map(iast).join('\n')}`);
       by.get(s.id)!.words.forEach((w, i) => console.log(`${i + 1} ${iast(w.surface)} = ${w.padas.map(pad).join(' + ')}${lost(w.surface, w.padas.map((p) => p.form)) ? '   ← a pada missing?' : ''}`));
     }
@@ -120,8 +150,28 @@ const say = (at: string, m: string) => problems.push(`${at}: ${m}`);
 const ids = new Map(src.sections.map((s) => [short(s.id), s]));
 const existing = readOverrides(id);
 
+/** the reading a form has most often in this text's draft; `-` after it: as a compound member */
+let usualOf: Map<string, Map<string, [number, CarriedFile['words'][string][number][number]]>> | null = null;
+function usual(form: string, member: boolean) {
+  if (!usualOf) {
+    usualOf = new Map();
+    const c: CarriedFile = fs.existsSync(carriedPath(id)) ? JSON.parse(fs.readFileSync(carriedPath(id), 'utf-8')) : { words: {}, at: {} };
+    for (const specs of Object.values(c.words)) for (const spec of specs) for (const p of spec) {
+      const k = p[0] + (p[2] ? '' : '-'), m = usualOf.get(k) ?? new Map(); usualOf.set(k, m);
+      const sig = `${p[1]}|${p[2]}`, e = m.get(sig) ?? [0, p]; e[0]++; if (!e[1][3]) e[1] = p; m.set(sig, e);
+    }
+  }
+  return [...(usualOf.get(form + (member ? '-' : '')) ?? new Map()).values()].sort((a, b) => b[0] - a[0])[0]?.[1];
+}
 function pada(at: string, t: string): P | null {
   const f = t.split('|').map((x) => x.trim());
+  if (f.length < 3 && f[0]) {
+    const member = f[0].endsWith('-'), form = dev(f[0].replace(/-$/, '')), u = usual(form, member);
+    if (!u) { say(at, `${f[0]} is not known: give it as form|lemma|analysis|gloss`); return null; }
+    const gloss = f[1] || u[3];
+    if (member && !gloss) say(at, `the member ${f[0]} has no gloss`);
+    return { form, lemma: u[1], ...(u[2] ? { a: String(u[2]) } : { member: true }), ...(gloss ? { gloss } : {}) };
+  }
   if (f.length < 3 || f.length > 4) { say(at, `"${t}" is not form|lemma|analysis|gloss`); return null; }
   const an = full(f[2]);
   if (an.bad) { say(at, an.bad); return null; }
@@ -170,7 +220,7 @@ for (const file of rest) {
       if (!ps[i]) { say(at, 'no such pada'); continue; }
       if (/^g\s/.test(body)) ps[i].gloss = body.slice(2).trim();
       else if (/^a\s/.test(body)) { const f = full(body.slice(2)); if (f.bad) say(at, f.bad); else { delete ps[i].a; delete ps[i].member; Object.assign(ps[i], f); } }
-      else { const p = pada(at, body); if (p) { ps[i] = p; near(at, w.surface, ps); } }
+      else { const p = pada(at, body.replace(/^=\s*/, '')); if (p) { ps[i] = p; near(at, w.surface, ps); } }
       continue;
     }
     if (/^n\s/.test(body)) { o.note = body.slice(2).trim(); continue; }

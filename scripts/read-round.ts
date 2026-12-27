@@ -1,0 +1,137 @@
+#!/usr/bin/env bun
+/**
+ * read-round.ts — everything in a round of reading the Mahābhārata but the reading.
+ *
+ *   bun scripts/read-round.ts status
+ *   bun scripts/read-round.ts next <dir> [--words 4000]   lays out what is to be read next, with the reader's brief
+ *   bun scripts/read-round.ts take <dir>                  takes the reader's lines in, counts them, commits and pushes
+ *
+ * The parvans go in order and their parts in order. A batch is read twice: `next`
+ * gives the first reading, and once that is taken in the second. content/texts/<id>/rounds.tsv
+ * keeps the count, read.yaml the parts read. `--no-push` commits only.
+ * See .claude/skills/read-mahabharata/SKILL.md.
+ */
+import * as fs from 'fs';
+import * as path from 'path';
+import { execFileSync, spawnSync } from 'child_process';
+import { parse } from 'yaml';
+import { ROOT, TEXTS_DIR, readText, partsOf, wordsOf, draftParts } from './lib/texts';
+import { resolveText } from './build-texts';
+
+const PARVANS: [string, string][] = [['adi', 'Ādi'], ['sabha', 'Sabhā'], ['vana', 'Vana'], ['virata', 'Virāṭa'], ['udyoga', 'Udyoga'], ['bhisma', 'Bhīṣma'], ['drona', 'Droṇa'], ['karna', 'Karṇa'], ['shalya', 'Śalya'], ['sauptika', 'Sauptika'], ['stri', 'Strī'], ['shanti', 'Śānti'], ['anushasana', 'Anuśāsana'], ['ashvamedhika', 'Āśvamedhika'], ['ashramavasika', 'Āśramavāsika'], ['mausala', 'Mausala'], ['mahaprasthanika', 'Mahāprasthānika'], ['svargarohana', 'Svargārohaṇa']];
+const argv = process.argv.slice(2);
+const opt = (k: string) => { const i = argv.indexOf(k); return i < 0 ? undefined : argv.splice(i, 2)[1]; };
+const LIMIT = Number(opt('--words') ?? 4000), push = !argv.includes('--no-push');
+const [cmd, dirArg] = argv.filter((a) => !a.startsWith('--'));
+const usage = () => { console.error('usage: bun scripts/read-round.ts status | next <dir> [--words n] | take <dir> [--no-push]'); process.exit(1); };
+if (!['status', 'next', 'take'].includes(cmd) || (cmd !== 'status' && !dirArg)) usage();
+const idOf = (i: number) => `mahabharata-${String(i + 1).padStart(2, '0')}-${PARVANS[i][0]}`;
+const run = (...a: string[]) => execFileSync(a[0], a.slice(1), { cwd: ROOT, encoding: 'utf-8', maxBuffer: 1 << 28 });
+
+if (cmd === 'status') {
+  let all = 0, done = 0;
+  for (let i = 0; i < PARVANS.length; i++) {
+    const id = idOf(i);
+    if (!fs.existsSync(path.join(TEXTS_DIR, id, 'text.yaml'))) { console.log(`${id}: not imported`); continue; }
+    const un = draftParts(id), ps = partsOf(readText(id)).map((p) => ({ id: p.id, n: p.sections.reduce((a, s) => a + wordsOf(s).length, 0) }));
+    const n = ps.reduce((a, p) => a + p.n, 0), l = ps.filter((p) => un.has(p.id)), left = l.reduce((a, p) => a + p.n, 0);
+    all += n; done += n - left;
+    console.log(`${id}: ${n - left} of ${n} words read, ${l.length} of ${ps.length} parts left`);
+  }
+  console.log(`${done} words read of the ${all} imported`);
+  process.exit(0);
+}
+
+const W = path.resolve(dirArg);
+fs.mkdirSync(W, { recursive: true });
+const stateFile = path.join(W, 'round.json');
+type State = { id: string; name: string; batch: string; parts: string[]; words: number; pass: 1 | 2; draft: string; out: string; brief: string };
+
+const COMMON = (s: State) => `Work alone; do not start agents. Work only from your own knowledge of Sanskrit: open no files but those named here, no translations, no web, and edit nothing in the repository.
+
+Read ${ROOT}/docs/READING-A-TEXT.md, then lines 1 to 50 of ${ROOT}/scripts/read-text.ts (the notation). Then read every verse of ${s.draft}, in as few and as large pieces as you can.`;
+const BRIEF1 = (s: State) => `You are reading chapters of the ${s.name}parvan of the Mahābhārata (Kumbhakonam edition), correcting a word-by-word analysis drafted by program. ${COMMON(s)}
+
+Word numbers that are left out are words the program is sure of; a second reader checks them. Write a line for every wrong cut, case, number, gender, tense, lemma or gloss, and nothing for a word that is right. Easily missed:
+- a pada dropped from a word: together they must make up the whole;
+- a plural in -ā (its visarga lost before a voiced sound) read as a feminine singular; a feminine plural in -āḥ read as a masculine; te "your" read as "they";
+- a causative without its ṇic, a passive without its karmaṇi;
+- a gloss from another passage, a dictionary's string of senses, or a letter of the alphabet as a lemma: there the cut is wrong;
+- a misprint, mended with \`=>\`, which must keep the whole printed word.
+
+Write the shortest line that says it: \`a\` for an analysis, \`g\` for a gloss, one pada (4.2) rather than the word; and in a new cut give a pada by its form alone (ca, api, śrānta-) or as form|gloss where its usual reading is meant. Write the file ${s.out} in one or two goes, without deliberating at length over any word, then run
+  cd ${ROOT} && bun scripts/read-text.ts check ${s.id} ${s.out}
+and mend only the lines it names. A doubt is a line \`# doubt 1-5-4 3 …\`. Do not run apply. Reply with the one word "done".`;
+const BRIEF2 = (s: State) => `You are the second reader of a word-by-word analysis of chapters of the ${s.name}parvan of the Mahābhārata (Kumbhakonam edition). A first reader has corrected it. What you find is counted: find everything that is wrong and nothing that is right. ${COMMON(s)}
+
+Settle the first reader's doubts where you can: \`grep doubt ${s.out.replace(/-2\.txt$/, '-1.txt')}\`. Check that a word's padas make up the whole printed word, that cases, genders and verbs fit the sentence, and that each gloss is the sense here and agrees with its analysis. Differences of style are not faults.
+
+Write the shortest line that says it: \`a\` for an analysis, \`g\` for a gloss, one pada (4.2) rather than the word; a pada may be given by its form alone where its usual reading is meant. Write ${s.out}, then run
+  cd ${ROOT} && bun scripts/read-text.ts check ${s.id} ${s.out}
+and mend only the lines it names. A doubt that remains is a line \`# doubt 1-5-4 3 …\`. Do not run apply. Reply with the one word "done".`;
+
+if (cmd === 'next') {
+  for (let i = 0; i < PARVANS.length; i++) {
+    const id = idOf(i);
+    if (!fs.existsSync(path.join(TEXTS_DIR, id, 'text.yaml'))) { console.log(`NEW PARVAN: ${id} is to be imported first (see the skill)`); process.exit(0); }
+    const un = draftParts(id), left = partsOf(readText(id)).filter((p) => un.has(p.id)).map((p) => ({ id: p.id, n: p.sections.reduce((a, s) => a + wordsOf(s).length, 0) }));
+    if (!left.length) continue;
+    const tsv = path.join(TEXTS_DIR, id, 'rounds.tsv');
+    // a batch read once is finished before another is begun
+    const rows = fs.existsSync(tsv) ? fs.readFileSync(tsv, 'utf-8').trim().split('\n').slice(1).map((l) => l.split('\t')) : [];
+    const open = rows.find((r) => r[2] === '1' && !rows.some((q) => q[1] === r[1] && q[2] === '2'));
+    let parts: string[] = [], words = 0;
+    if (open) { parts = open[3].split(' '); words = +open[4]; }
+    else for (const p of left) { if (parts.length && words + p.n > LIMIT) break; parts.push(p.id); words += p.n; }
+    const batch = parts[0], pass = open ? 2 : 1;
+    const s: State = { id, name: PARVANS[i][1], batch, parts, words, pass, draft: path.join(W, `${batch}-${pass}.draft.txt`), out: path.join(W, `${batch}-${pass}.txt`), brief: path.join(W, `${batch}-${pass}.brief.txt`) };
+    // the first reader's lines, for a container that has lost them
+    fs.writeFileSync(s.draft, run('bun', 'scripts/read-text.ts', 'show', id, ...parts, pass === 1 ? '--first' : '--short'));
+    fs.writeFileSync(s.brief, (pass === 1 ? BRIEF1 : BRIEF2)(s) + '\n');
+    if (pass === 2) { const o = s.out.replace(/-2\.txt$/, '-1.txt'), d = path.join(TEXTS_DIR, id, 'doubts.txt'); if (!fs.existsSync(o)) fs.writeFileSync(o, fs.existsSync(d) ? fs.readFileSync(d, 'utf-8') : ''); }
+    fs.writeFileSync(stateFile, JSON.stringify(s));
+    console.log(`${id}: parts ${parts[0]} to ${parts.at(-1)}, ${words} words, reading ${pass}; ${left.length - parts.length} parts left after these\nmodel: ${pass === 1 ? 'sonnet' : 'the session\'s own'}\nprompt: Follow ${s.brief} exactly.`);
+    process.exit(0);
+  }
+  console.log('Every parvan is read.');
+  process.exit(0);
+}
+
+// ── take ─────────────────────────────────────────────────────────────────────
+const s: State = JSON.parse(fs.readFileSync(stateFile, 'utf-8'));
+if (!fs.existsSync(s.out)) { console.error(`no reading yet: ${s.out}`); process.exit(1); }
+const secs = new Set(partsOf(readText(s.id)).filter((p) => s.parts.includes(p.id)).flatMap((p) => p.sections.map((x) => x.id)));
+const snap = () => new Map(resolveText(s.id, secs).sections.flatMap((x) => x.words.map((w, i) => [`${x.id} ${i}`, { w: w.surface, a: w.padas.map((p) => `${p.form.replace(/-$/, '')}|${p.lemma}|${p.member ? '' : p.a}`).join('+'), g: w.padas.map((p) => p.gloss).join('+') }] as const)));
+const before = snap();
+const r = spawnSync('bun', ['scripts/read-text.ts', 'apply', s.id, s.out], { cwd: ROOT, encoding: 'utf-8' });
+if (r.status) { console.error(r.stdout + r.stderr); process.exit(1); }
+// a second process: the overrides are read once in each
+const after = new Map(JSON.parse(run('bun', '-e', `import {resolveText} from './scripts/build-texts'; const r=resolveText(${JSON.stringify(s.id)}, new Set(${JSON.stringify([...secs])})); console.log(JSON.stringify(r.sections.flatMap((x)=>x.words.map((w,i)=>[x.id+' '+i,{w:w.surface,a:w.padas.map((p)=>p.form.replace(/-$/,'')+'|'+p.lemma+'|'+(p.member?'':p.a)).join('+'),g:w.padas.map((p)=>p.gloss).join('+')}]))))`)) as [string, { w: string; a: string; g: string }][]);
+let cut = 0, gloss = 0;
+const mends: string[] = [];
+for (const [k, b] of before) { const a = after.get(k)!; if (a.w !== b.w) mends.push(`${k}: ${b.w} → ${a.w}`); if (a.a !== b.a || a.w !== b.w) cut++; else if (a.g !== b.g) gloss++; }
+const dir = path.join(TEXTS_DIR, s.id), tsv = path.join(dir, 'rounds.tsv');
+if (!fs.existsSync(tsv)) fs.writeFileSync(tsv, 'date\tbatch\treading\tparts\twords\tcut or analysis\tgloss only\n');
+fs.appendFileSync(tsv, [new Date().toISOString().slice(0, 10), s.batch, s.pass, s.parts.join(' '), s.words, cut, gloss].join('\t') + '\n');
+const doubts = fs.readFileSync(s.out, 'utf-8').split('\n').filter((l) => /^#\s*doubt/.test(l)), df = path.join(dir, 'doubts.txt');
+if (s.pass === 1) { if (doubts.length) fs.appendFileSync(df, doubts.join('\n') + '\n'); }
+else {
+  // the second reader's doubts take the place of the first's
+  const own = new RegExp(`^#\\s*doubt\\s+(?:${[...new Set([...secs].map((x) => x.replace(/^[A-Za-z]+-/, '')))].join('|')})\\b`);
+  const kept = (fs.existsSync(df) ? fs.readFileSync(df, 'utf-8').split('\n') : []).filter((l) => l && !own.test(l));
+  if (kept.length || doubts.length || fs.existsSync(df)) fs.writeFileSync(df, [...kept, ...doubts].map((l) => l + '\n').join(''));
+  const rf = path.join(dir, 'read.yaml'), had = (parse(fs.readFileSync(rf, 'utf-8')) ?? []) as string[];
+  fs.writeFileSync(rf, `# The chapters read, each by two readers.\n${[...new Set([...had.map(String), ...s.parts])].map((p) => `- '${p}'\n`).join('')}`);
+}
+const pc = (n: number) => `${((100 * n) / s.words).toFixed(1)}%`;
+const line = `${s.name}parvan ${s.parts[0]} to ${s.parts.at(-1)}, reading ${s.pass}: ${cut} words corrected in cut or analysis (${pc(cut)}), ${gloss} in the gloss alone (${pc(gloss)})`;
+console.log(line);
+if (mends.length) console.log(`misprints mended (${mends.length}): ${mends.join('; ')}`);
+const missing = run('bun', 'scripts/read-text.ts', 'show', s.id, ...s.parts, '--short').split('\n').filter((l) => l.includes('← a pada missing?'));
+if (s.pass === 2 && missing.length) console.log(`a pada may be missing still:\n${missing.join('\n')}`);
+if (s.pass === 2 && cut > 0.04 * s.words) console.log('MANY: the first reading was poor; give the next to the stronger model');
+const tr = path.join(W, 'trailer.txt');
+run('git', 'add', path.relative(ROOT, dir));
+run('git', 'commit', '-qm', `Read the ${line}${fs.existsSync(tr) ? '\n\n' + fs.readFileSync(tr, 'utf-8').trim() : ''}`);
+if (push) run('git', 'push', '-q', 'origin', 'HEAD');
+console.log(`committed${push ? ' and pushed' : ''} ${run('git', 'log', '-1', '--format=%h').trim()}`);

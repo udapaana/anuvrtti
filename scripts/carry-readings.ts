@@ -49,10 +49,16 @@ function* builtLines(id: string, parts?: string[]): Generator<Line> {
 const t0 = performance.now();
 const model = new ReadingModel();
 const whole = new Map<string, Pada[][]>();
+/** how often a printed word has been read, and each way it was read */
+const count = new Map<string, Map<string, number>>();
 const lineKey = (l: { surface: string }[]) => l.map((w) => w.surface).join(' ');
 // in the evaluation the condensed texts, which repeat the whole ones, would add nothing
 for (const t of evalMode ? ['ramayana', 'bhagavata'] : SETTLED) for (const l of builtLines(t)) {
   model.learn(l);
+  for (const w of l) if (w.padas.length) {
+    const k = w.padas.map((p) => `${p.form.replace(/-$/, '')}|${p.lemma}|${p.member ? '' : p.a}`).join('+'), m = count.get(w.surface) ?? new Map<string, number>();
+    count.set(w.surface, m); m.set(k, (m.get(k) ?? 0) + 1);
+  }
   if (l.length > 1 && l.every((w) => w.padas.length && w.padas.every((p) => p.source !== 'none'))) whole.set(lineKey(l), l.map((w) => w.padas));
 }
 const targets = evalMode ? ['mahabharata-condensed'] : args;
@@ -126,10 +132,15 @@ if (evalMode) {
       });
     });
   }
+  // a word read twenty times and always so: of these one in a hundred is wrong in a new text
+  out.sure = Object.keys(out.words).filter((w) => {
+    const ns = [...(count.get(w)?.entries() ?? [])].sort((a, b) => b[1] - a[1]), n = ns.reduce((a, x) => a + x[1], 0);
+    return n >= 20 && ns[0][1] >= 0.97 * n && out.words[w].length === 1 && out.words[w][0].map((p) => `${p[0]}|${p[1]}|${p[2] || ''}`).join('+') === ns[0][0];
+  }).sort();
   const f = carriedPath(id);
   fs.mkdirSync(path.dirname(f), { recursive: true });
   const J = JSON.stringify;
-  fs.writeFileSync(f, `{\n "words": {\n${Object.keys(out.words).sort().map((w) => `  ${J(w)}: ${J(out.words[w])}`).join(',\n')}\n },\n "at": {\n${Object.entries(out.at).map(([s, x]) => `  ${J(s)}: ${J(x)}`).join(',\n')}\n }\n}\n`);
+  fs.writeFileSync(f, `{\n "words": {\n${Object.keys(out.words).sort().map((w) => `  ${J(w)}: ${J(out.words[w])}`).join(',\n')}\n },\n "at": {\n${Object.entries(out.at).map(([s, x]) => `  ${J(s)}: ${J(x)}`).join(',\n')}\n },\n "sure": ${J(out.sure)}\n}\n`);
   const n = how.line + how.word + how.cut + how.none;
   console.log(`${id}: ${n} words — ${how.line} in lines we have read, ${how.word} seen as printed, ${how.cut} cut by the model, ${how.none} left to vidyut (${Math.round((performance.now() - t0) / 1000)} s)`);
 }

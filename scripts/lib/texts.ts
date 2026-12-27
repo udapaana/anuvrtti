@@ -246,7 +246,7 @@ export function readOverrides(id: string): Overrides {
  * override decides the word, and each word it gives is marked `carried`.
  */
 export type CarriedPada = [form: string, lemma: string, a: string | 0, gloss?: string]; // a: 0 for a compound member
-export type CarriedFile = { words: Record<string, CarriedPada[][]>; at: Record<string, Record<string, number>> };
+export type CarriedFile = { words: Record<string, CarriedPada[][]>; at: Record<string, Record<string, number>>; sure?: string[] };
 export const carriedPath = (id: string) => path.join(ROOT, 'data/carried', `${id}.json`);
 function withCarried(id: string, ov: Overrides): Overrides {
   const f = carriedPath(id);
