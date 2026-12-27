@@ -569,3 +569,27 @@ is why so few changed.
 I checked 80 changes against the verses in four samples; all held. A few
 Bhāgavata verses stay uncertain and are left as vidyut reads them: 12.13.5–8,
 यत् in 12.12.49 and 64, 6.9.11, कति in 11.15.2, and 11.16.2.
+
+## 2026-12-27 · mahabharata-10-sauptika, read through twice
+
+The first parvan of the whole Mahābhārata: 7,272 words, cut and analysed by
+program from the texts already read here (`docs/READING-A-TEXT.md`), then
+corrected by readers.
+
+**First reading.** Every word of every chapter: 2,208 corrected (30%), most of
+them a gloss. The edition's misprints are in `corrections.yaml`.
+
+**Second reading.** Another reader took every word again: 294 corrected (4%),
+160 for a wrong cut or analysis and 134 for the gloss alone. 21 of the 160 were
+only a missing णिच् or कर्मणि.
+
+**Blind sample.** 45 verses drawn at random, 380 words, by a reader who saw
+neither list: no wrong cut or analysis and one wrong gloss (यदु in 10.12.15,
+corrected). With none found in 380, the true rate of wrong analyses may still
+be as high as about one word in 125.
+
+**Doubts left as printed.** स्थिता 10.1.13 (स्थित्वा?), पातयामास 10.1.39, देवम्
+10.2.8 (दैवम्?), निकृत्या 10.3.31 (निकृत्य?), अनयः 10.5.6, देवीम् 10.7.59
+(वेदीम्?), कृतः 10.7.64, वः 10.8.128, अनयत् 10.8.136 (अनयन्?), निरायन्तम्
+10.9.5, 10.10.5 (no verb), शोष्यते 10.10.25, रतः for मतः 10.15.34, आलोकात्
+10.16.14, हृष्टाम् 10.16.20 (कृष्णाम्?).
