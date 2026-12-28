@@ -222,7 +222,7 @@
       <dt>The Rāmāyaṇa's two commentaries</dt>
       <dd>
         the translation under the whole Rāmāyaṇa's verses is the site's own, and is being made a book at a time;
-        the first three books, to the end of the Araṇyakāṇḍa, are done. It was read with Rāma's commentary, the <i>Tilaka</i> (Nirnaya Sagar,
+        the first four books, to the end of the Kiṣkindhākāṇḍa, are done. It was read with Rāma's commentary, the <i>Tilaka</i> (Nirnaya Sagar,
         Bombay, 1888), and with Govindarāja's, the <i>Bhūṣaṇa</i>, edited by T. R. Krishnacharya and T. R.
         Vyasacharya (Nirnaya Sagar, Bombay, 1911–13), from the scans on archive.org (<a
           href="https://archive.org/details/ramayanaofvalmik01valm"
