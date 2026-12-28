@@ -9,6 +9,7 @@ everything below.
 
 1. This brief, to the end.
 2. The model: `work/translate/ramayana/out/3.41.yaml` — the part written first and approved. Match it.
+   Then `out/3.8.yaml` and `out/3.9.yaml`, which are in the same manner.
    Then read twenty entries of the Bhāgavata, X.8, in
    `content/texts/bhagavata/translation.ours.yaml`: that is the house manner
    every text on the site shares.
@@ -120,7 +121,9 @@ A note is for what the reader of the Sanskrit needs and cannot see. Three kinds:
    construction that the English had to rearrange, a word with two senses that
    the verse plays on.
 
-Not notes: a bare list of synonyms; a gloss that only repeats the English; a
+Not notes: a plain misprint of our Sanskrit (जनामि for जानामि, a compound printed as two
+words): translate what is meant, and list it in your report, for it will be corrected in
+the text; a bare list of synonyms; a gloss that only repeats the English; a
 summary of the story; a sermon.
 
 Leave out Govindarāja's theology of surrender and the hidden second senses, unless
