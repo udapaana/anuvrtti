@@ -8,7 +8,7 @@
  *   bun scripts/nilakantha.ts ramayana 3.41 --with govindaraja
  *
  * The Rāmāyaṇa is read the same way with Rāma's Tilaka (Nirṇaya Sāgara, Bombay, 1888), and with
- * Govindarāja's Bhūṣaṇa (Krishnacharya, 1913), which quotes others under his own notes.
+ * Govindarāja's Bhūṣaṇa (Krishnacharya, 1911–13), which quotes others under his own notes.
  *
  * The edition (Chitrashala, Poona, 1929) prints the northern text with the notes under it, and
  * its chapters are not numbered as ours are. So a chapter is found by its verses: each line of
