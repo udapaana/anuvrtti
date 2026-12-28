@@ -178,7 +178,8 @@ export function draftSections(id: string): Set<string> {
   return new Set(d.size ? partsOf(readText(id)).filter((p) => d.has(p.id)).flatMap((p) => p.sections.map((x) => x.id)) : []);
 }
 
-export function resolveText(id: string, only?: Set<string>): Resolved {
+/** `mending`: a chapter already read is being mended, so a word just put right stands by its reader's cut, as in a draft. */
+export function resolveText(id: string, only?: Set<string>, mending = false): Resolved {
   const t = readText(id);
   const parts = only ? new Set(partsOf(t).filter((p) => p.sections.some((x) => only.has(x.id))).map((p) => p.id)) : undefined;
   const snap = readSnapshot(id, parts);
@@ -205,7 +206,7 @@ export function resolveText(id: string, only?: Set<string>): Resolved {
       const sw = ss.words[wi];
       const o = sov[keys[wi]];
       // in a chapter still being read, a misprint just mended stands by the reader's own cut until the snapshot is remade
-      if (!sw || (sw.surface !== w.surface && !(draft.has(s.id) && o?.split))) { problems.push(`${s.id}/${w.surface}: the snapshot has ${sw?.surface ?? 'nothing'} here — rerun snapshot-text.ts`); return; }
+      if (!sw || (sw.surface !== w.surface && !((mending || draft.has(s.id)) && o?.split))) { problems.push(`${s.id}/${w.surface}: the snapshot has ${sw?.surface ?? 'nothing'} here — rerun snapshot-text.ts`); return; }
       if (o) used.add(`${s.id}/${keys[wi]}`);
       const pool = sw.padas.flatMap((p) => p.alts.map(decodeA));
       const kinds = new Set<FixKind>();

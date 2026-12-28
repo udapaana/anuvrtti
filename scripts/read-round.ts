@@ -150,12 +150,12 @@ if (cmd === 'owed') {
 const s: State = JSON.parse(fs.readFileSync(stateFile(batchArg), 'utf-8'));
 if (!fs.existsSync(s.out)) { console.error(`no reading yet: ${s.out}`); process.exit(1); }
 const secs = new Set(partsOf(readText(s.id)).filter((p) => s.parts.includes(p.id)).flatMap((p) => p.sections.map((x) => x.id)));
-const snap = () => new Map(resolveText(s.id, secs).sections.flatMap((x) => x.words.map((w, i) => [`${x.id} ${i}`, { w: w.surface, a: w.padas.map((p) => `${p.form.replace(/-$/, '')}|${p.lemma}|${p.member ? '' : p.a}`).join('+'), g: w.padas.map((p) => p.gloss).join('+') }] as const)));
+const snap = () => new Map(resolveText(s.id, secs, true).sections.flatMap((x) => x.words.map((w, i) => [`${x.id} ${i}`, { w: w.surface, a: w.padas.map((p) => `${p.form.replace(/-$/, '')}|${p.lemma}|${p.member ? '' : p.a}`).join('+'), g: w.padas.map((p) => p.gloss).join('+') }] as const)));
 const before = snap();
 const r = spawnSync('bun', ['scripts/read-text.ts', 'apply', s.id, s.out], { cwd: ROOT, encoding: 'utf-8' });
 if (r.status) { console.error(r.stdout + r.stderr); process.exit(1); }
 // a second process: the overrides are read once in each
-const after = new Map(JSON.parse(run('bun', '-e', `import {resolveText} from './scripts/build-texts'; const r=resolveText(${JSON.stringify(s.id)}, new Set(${JSON.stringify([...secs])})); console.log(JSON.stringify(r.sections.flatMap((x)=>x.words.map((w,i)=>[x.id+' '+i,{w:w.surface,a:w.padas.map((p)=>p.form.replace(/-$/,'')+'|'+p.lemma+'|'+(p.member?'':p.a)).join('+'),g:w.padas.map((p)=>p.gloss).join('+')}]))))`)) as [string, { w: string; a: string; g: string }][]);
+const after = new Map(JSON.parse(run('bun', '-e', `import {resolveText} from './scripts/build-texts'; const r=resolveText(${JSON.stringify(s.id)}, new Set(${JSON.stringify([...secs])}), true); console.log(JSON.stringify(r.sections.flatMap((x)=>x.words.map((w,i)=>[x.id+' '+i,{w:w.surface,a:w.padas.map((p)=>p.form.replace(/-$/,'')+'|'+p.lemma+'|'+(p.member?'':p.a)).join('+'),g:w.padas.map((p)=>p.gloss).join('+')}]))))`)) as [string, { w: string; a: string; g: string }][]);
 let cut = 0, gloss = 0;
 const mends: string[] = [];
 for (const [k, b] of before) { const a = after.get(k)!; if (a.w !== b.w) mends.push(`${k}: ${b.w} → ${a.w}`); if (a.a !== b.a || a.w !== b.w) cut++; else if (a.g !== b.g) gloss++; }
