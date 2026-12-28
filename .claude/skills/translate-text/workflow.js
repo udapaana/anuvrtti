@@ -24,7 +24,16 @@ const REPORT = {
     sanskrit: {
       type: 'array',
       description: 'Places where OUR Sanskrit (the verses file) looks wrong: a misprint, a dropped or doubled word, a verse that differs from the commentary\'s. Not corrected; reported.',
-      items: { type: 'object', properties: { id: { type: 'string' }, what: { type: 'string' } }, required: ['id', 'what'] },
+      items: {
+        type: 'object',
+        properties: {
+          id: { type: 'string' },
+          printed: { type: 'string', description: 'The word exactly as the verses file prints it, from space to space, joined neighbours and all; for a compound printed as two words, both, with the space' },
+          to: { type: 'string', description: 'The same word corrected, still one word from space to space. Leave empty when you are not certain, or when ours may be a true variant' },
+          what: { type: 'string', description: 'Why: the grammar or metre that needs it, or whose commentary has it' },
+        },
+        required: ['id', 'printed', 'to', 'what'],
+      },
     },
     doubts: {
       type: 'array',

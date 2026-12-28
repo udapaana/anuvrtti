@@ -5,7 +5,10 @@
  *   bun scripts/nilakantha.ts mahabharata-01-adi            how many chapters are found, and which are not
  *   bun scripts/nilakantha.ts mahabharata-01-adi 1.3 …      the notes on these chapters
  *
- * The Rāmāyaṇa is read the same way with Rāma's Tilaka (Nirṇaya Sāgara, Bombay, 1888).
+ *   bun scripts/nilakantha.ts ramayana 3.41 --with govindaraja
+ *
+ * The Rāmāyaṇa is read the same way with Rāma's Tilaka (Nirṇaya Sāgara, Bombay, 1888), and with
+ * Govindarāja's Bhūṣaṇa (Krishnacharya, 1911–13), which quotes others under his own notes.
  *
  * The edition (Chitrashala, Poona, 1929) prints the northern text with the notes under it, and
  * its chapters are not numbered as ours are. So a chapter is found by its verses: each line of
@@ -18,12 +21,12 @@ import * as path from 'path';
 import { ROOT, readText, partsOf, wordsOf } from './lib/texts';
 
 /** the scan each work is read with: Nīlakaṇṭha for the Mahābhārata, Rāma's Tilaka for the Rāmāyaṇa */
-const OCR = (id: string) => path.join(ROOT, 'data/sources/ocr', id.startsWith('ramayana') ? 'ramayana-tilaka-1888.txt' : 'mahabharata-nilakantha-1929.txt');
+const OCR = (id: string, by?: string) => path.join(ROOT, 'data/sources/ocr', by === 'govindaraja' ? 'ramayana-govindaraja-1913.txt' : id.startsWith('ramayana') ? 'ramayana-tilaka-1888.txt' : 'mahabharata-nilakantha-1929.txt');
 const letters = (s: string) => s.replace(/[^\u0904-\u0939\u093e-\u094c]/g, '');
 const runs = (t: string) => { const out = new Set<string>(); for (let i = 0; i + 4 <= t.length; i++) out.add(t.slice(i, i + 4)); return out; };
 
-export function notes(id: string): { of: (part: string) => string[] | null; parts: string[] } {
-  const L = fs.readFileSync(OCR(id), 'utf-8').split('\n'), parts = partsOf(readText(id));
+export function notes(id: string, by?: string): { of: (part: string) => string[] | null; parts: string[] } {
+  const L = fs.readFileSync(OCR(id, by), 'utf-8').split('\n'), parts = partsOf(readText(id));
   const verse: number[] = [], total: number[] = [], index = new Map<string, number[]>();
   parts.forEach((p, pi) => {
     total[pi] = 0;
@@ -42,7 +45,7 @@ export function notes(id: string): { of: (part: string) => string[] | null; part
   // the Rāmāyaṇa's scan has a whole verse on a line, and ours are half verses
   const whole = id.startsWith('ramayana');
   L.forEach((l, j) => {
-    for (const half of whole ? l.split(/[।|]/) : [l]) {
+    for (const half of whole ? l.split(/[।॥|]+/) : [l]) {
       const t = letters(half);
       if (t.length < 14) continue;
       const rs = runs(t), n = new Map<number, number>();
@@ -68,7 +71,8 @@ export function notes(id: string): { of: (part: string) => string[] | null; part
 }
 
 if (import.meta.main) {
-  const [id, ...want] = process.argv.slice(2), n = notes(id);
+  const args = process.argv.slice(2), at = args.indexOf('--with'), by = at < 0 ? undefined : args.splice(at, 2)[1];
+  const [id, ...want] = args, n = notes(id, by);
   if (want.length) for (const p of want) console.log(`\n# ${p}\n${(n.of(p) ?? ['(not found in the scan)']).join('\n')}`);
   else { const none = n.parts.filter((p) => !n.of(p)); console.log(`${id}: notes for ${n.parts.length - none.length} of ${n.parts.length} chapters; none for ${none.join(' ') || '—'}; ${n.parts.reduce((a, p) => a + (n.of(p)?.join('').length ?? 0), 0)} letters`); }
 }

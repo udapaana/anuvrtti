@@ -2,10 +2,11 @@
 /**
  * merge.ts — the drafters' per-part files, joined into the translation.
  *
- *   bun scripts/translate/merge.ts <text id> [--partial] [--out <file>]
+ *   bun scripts/translate/merge.ts <text id> [--partial] [--only 1.,3.] [--out <file>]
  *
  * Reads work/translate/<id>/out/<part>.yaml (a mapping, section id → {text,
  * note?}) in the text's own order and writes content/texts/<id>/translation.ours.yaml.
+ * With --only, just the parts whose ids begin so (the books that are finished).
  * The header — the comment that says how the translation was made, and the
  * `source:` block the reader credits — comes from work/translate/<id>/header.yaml,
  * or, failing that, from the translation already in content/.
@@ -22,8 +23,9 @@ import { parse as parseYaml, parseDocument } from 'yaml';
 import { readParts, workDir, arg, ROOT } from './lib';
 
 const id = process.argv[2];
-if (!id || id.startsWith('--')) { console.error('usage: bun scripts/translate/merge.ts <text id> [--partial] [--out <file>]'); process.exit(1); }
-const partial = process.argv.includes('--partial');
+if (!id || id.startsWith('--')) { console.error('usage: bun scripts/translate/merge.ts <text id> [--partial] [--only 1.,3.] [--out <file>]'); process.exit(1); }
+const only = arg('--only')?.split(',');
+const partial = !!only || process.argv.includes('--partial');
 const home = path.join(ROOT, 'content/texts', id, 'translation.ours.yaml');
 const target = arg('--out') ?? home;
 const work = workDir(id);
@@ -49,7 +51,7 @@ const key = (sid: string) => (parseDocument(`${sid}: x`).toJS() as any)?.[sid] =
 let done = 0, notes = 0, missing = 0;
 for (const p of readParts(id)) {
   const f = path.join(work, 'out', `${p.id}.yaml`);
-  if (!fs.existsSync(f)) { missing += p.sections.length; if (!partial) faults.push(`${p.id}: no out/${p.id}.yaml`); continue; }
+  if (!fs.existsSync(f) || (only && !only.some((x) => p.id.startsWith(x)))) { missing += p.sections.length; if (!partial) faults.push(`${p.id}: no out/${p.id}.yaml`); continue; }
   let m: any;
   try {
     const doc = parseDocument(fs.readFileSync(f, 'utf-8'), { uniqueKeys: true });

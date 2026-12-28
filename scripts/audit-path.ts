@@ -2,6 +2,7 @@
  * How far does the path carry a reader into a whole text?
  *
  *   bun scripts/audit-path.ts            every text we hold
+ *   bun scripts/audit-path.ts ramayana --to "The sandals"   what is known at the end of that stage
  *   bun scripts/audit-path.ts ramayana   one text, by part, with its commonest unseen words
  *
  * For each text it counts, over running words (a compound's members apart):
@@ -22,10 +23,13 @@ import * as path from 'node:path';
 import { parse } from 'yaml';
 import { meets, spell } from './lib/path-words';
 
+// `--to "The sandals"`: as the reader stands at the end of that stage
+const at = process.argv.indexOf('--to'), to = at > 0 ? process.argv.splice(at, 2)[1] : null;
 const only = process.argv[2];
 const json = (p: string) => JSON.parse(fs.readFileSync(p, 'utf-8'));
 const corpus = new Map((json('static/data/readings.json').sequence as any[]).map((r) => [r.id, r]));
 const stages = parse(fs.readFileSync('content/path.yaml', 'utf-8')).stages as any[];
+if (to) { const i = stages.findIndex((s) => s.title === to); if (i < 0) throw new Error(`no stage called ${to}`); stages.length = i + 1; }
 
 // each distinct word of the path, with the readings that have it
 type Known = { w: any; ids: Set<string> };
