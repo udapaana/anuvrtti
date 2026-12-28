@@ -878,6 +878,10 @@ gerunds were left unmarked where the same word is marked elsewhere, and 39 words
 lemma in -इ; these are corrected. So are ten glosses in this parvan, most of them "by" for "with"
 beside सह.
 
+**A second search.** Each printed word was compared with its analysis put together again. It showed 87
+misprints which the readers had read past to the right word and nobody had corrected in the line
+(यवं for वयम्), and six words cut or analysed wrongly. All are corrected.
+
 **Doubts.** 37 lines, in `content/texts/mahabharata-06-bhisma/doubts.txt`.
 
 ## 2026-12-28 · The Ādiparvan in our own translation
