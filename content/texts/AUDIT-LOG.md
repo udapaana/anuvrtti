@@ -899,3 +899,15 @@ see that; they are taken out, here and in the Rāmāyaṇa.
 **Our Sanskrit.** The two passes reported some 720 places. 281 were plain misprints and are corrected,
 with their analyses. The rest are words printed without a space, half-verses printed without a break,
 and readings that differ from Nīlakaṇṭha's and may be right; these stand as printed.
+
+## 2026-12-28 · The parvans already published, searched again
+
+The search that found 87 misprints in the Bhīṣmaparvan was made on the seven parvans published before
+it (Ādi, Sabhā, Vana, Virāṭa, Udyoga, Sauptika, Strī). It showed 272 misprints which the readers had
+read past to the right word and nobody had corrected in the line: 115 in the Vana, 57 in the Udyoga,
+42 in the Sabhā, 30 in the Virāṭa, 19 in the Ādi, 8 in the Strī and one in the Sauptika. It also
+showed 45 words analysed wrongly, most of them because a च that belongs to the next word was counted
+in this one, or a च or a vocative was left out. All are corrected.
+
+The search is now a step in finishing a parvan. Words whose spelling differs from ours but is an
+accepted one are left as printed.

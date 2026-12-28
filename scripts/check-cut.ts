@@ -3,21 +3,24 @@
  * check-cut.ts — misprints a text's readers saw but did not report: words whose padas, joined
  * again, do not give the word as we show it.
  *
- *   bun scripts/check-cut.ts <text id> [<section prefix>]
+ *   bun scripts/check-cut.ts <text id> [<section prefix>] [--all]
  *
  * The word and its padas come from the built text (static/data/texts/<id>/). Both are reduced to
  * what sandhi leaves alone (no visarga, no avagraha, one nasal before a consonant) and compared;
  * each word that differs is printed with its padas, the padas joined, and the number of letters
  * between the two. One letter is sometimes a sandhi this does not know; read the verse before
- * correcting anything.
+ * correcting anything. The differences known to be sandhi or spelling are left out unless --all is
+ * given: a final sound, a nasal, a doubled letter, and vowels that the joiner leaves apart.
  */
 import * as fs from 'fs';
 import * as path from 'path';
 import { ROOT } from './lib/texts';
 import { samhitaOf } from './lib/sandhi';
+import { tr } from './analyze-text';
 
-const [id, prefix = ''] = process.argv.slice(2);
-if (!id) { console.error('usage: bun scripts/check-cut.ts <text id> [<section prefix>]'); process.exit(1); }
+const all = process.argv.includes('--all');
+const [id, prefix = ''] = process.argv.slice(2).filter((a) => !a.startsWith('--'));
+if (!id) { console.error('usage: bun scripts/check-cut.ts <text id> [<section prefix>] [--all]'); process.exit(1); }
 
 const plain = (s: string) => s
   .replace(/[ँं]ल्ल/g, 'ल्ल').replace(/ः(?=[कपतस])/g, 'ष्').replace(/स्(?=[कप])/g, 'ष्').replace(/द्ह/g, 'द्ध').replace(/महद(?=[ुो])/g, 'महा').replace(/([ा])उ/g, 'ो').replace(/[ऽःँ\s-]/g, '').replace(/[ङञणनम]्(?=[क-भशषसहयरलव])/g, 'ं').replace(/म्$|न्$|ं$/, '')
@@ -36,6 +39,16 @@ function apart(a: string, b: string): number {
   return m[b.length];
 }
 
+const latin = (s: string) => tr(s, 'devanagari', 'iast').normalize('NFC').replace(/[\s'’:\-]/g, '').replace(/ṁ/g, 'ṃ').replace(/r̥/g, 'ṛ');
+/** the word with every sound that sandhi or the scribe may change made alike */
+const consonants = (s: string) => latin(s).replace(/śrṛ/g, 'śṛ').replace(/kṣudhp/, 'kṣutp')
+  .replace(/([tdcjnṃñṅm])(?=[cjśkgpbtdnmṭḍlsṣ])/g, 'T').replace(/T+/g, 'T').replace(/dh(?=ṛ)/g, 'gh').replace(/ch/g, 'ś').replace(/ddh/g, 'Th')
+  .replace(/ḥ/g, '').replace(/[mṃ]$/, '').replace(/[sṣ]/g, 's');
+const bare = (s: string) => consonants(s).replace(/[aāiīuūeoṛṝyvr]/g, '');
+const HIATUS = /.[अआइईउऊऋएऐओऔ]/;
+/** true where the two differ only as sandhi or spelling may make them differ */
+const allowed = (a: string, b: string) => consonants(a) === consonants(b) || (bare(a) === bare(b) && HIATUS.test(b) && !HIATUS.test(a));
+
 const dir = path.join(ROOT, 'static/data/texts', id);
 const seen = new Map<string, string>();
 let n = 0;
@@ -53,7 +66,7 @@ for (const f of fs.readdirSync(dir).filter((x) => x.startsWith(prefix) && x.ends
       seen.set(key, whole);
     }
     const k = least(w.surface, whole);
-    if (!k) continue;
+    if (!k || (!all && allowed(w.surface, whole))) continue;
     n++;
     console.log(`${s.id}\t${k}\t${w.surface}\t${whole}\t${forms.join(' + ')}`);
   }

@@ -56,7 +56,17 @@ follow later, by the `translate-text` skill.
 Remake its snapshot (`bun scripts/snapshot-text.ts <text>`), draw 45 random verses for a
 blind reader (`bun scripts/read-round.ts sample $W <text>`; `docs/AUDITING.md`), correct what it finds. Read through
 `bun scripts/read-round.ts slips $W <text>`, which lists the faults that recur, such as a gloss on
-the wrong pada; most of the list is sound, and the few faults in it are corrected too. Log the parvan in
+the wrong pada; most of the list is sound, and the few faults in it are corrected too.
+
+Then compare each printed word with its analysis: `bun scripts/build-texts.ts`, and
+`bun scripts/check-cut.ts <text>`. It lists the misprints a reader read past to the right word,
+and the words given a pada too many or too few (a च that belongs to the next word). Look at the
+verse before correcting. A corrected word goes into `corrections.yaml`; remake the snapshot,
+enter the analyses with `read-text.ts apply`, and remake it again. A word accepted from the
+draft has no entry in `overrides/`, and loses its reading when its spelling changes, so write its
+analysis out. While this goes on, run nothing that reads all the texts.
+
+Log the parvan in
 `content/texts/AUDIT-LOG.md`. Build and check in a clean clone, look at a page on a desk and
 a phone screen, and deploy. Tell the owner what was read, what was measured, and what is
 in doubt.
