@@ -63,6 +63,7 @@ Word numbers that are left out are words the program is sure of; a second reader
 - a plural in -ā (its visarga lost before a voiced sound) read as a feminine singular; a feminine plural in -āḥ read as a masculine; te "your" read as "they";
 - a causative without its ṇic, a passive without its karmaṇi;
 - a gloss from another passage, a dictionary's string of senses, or a letter of the alphabet as a lemma: there the cut is wrong;
+- a word governed by saha or sārdham glossed "by" where it is "with"; te or tava beside a verb of telling or giving glossed "your" where it is "to you" (te is then 4s);
 - a misprint, mended with \`=>\`, which must keep the whole printed word.
 
 Write the shortest line that says it: \`a\` for an analysis, \`g\` for a gloss, one pada (4.2) rather than the word; and in a new cut give a pada by its form alone (ca, api, śrānta-) or as form|gloss where its usual reading is meant. Write the file ${s.out} in one or two goes, without deliberating at length over any word, then run
