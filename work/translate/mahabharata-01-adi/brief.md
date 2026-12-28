@@ -98,6 +98,8 @@ Render these the same way throughout:
 | itihāsa, purāṇa, ākhyāna | itihāsa and purāṇa kept; story |
 | parvan, adhyāya | parvan; chapter |
 | brahman (neuter); Brahmā | brahman; Brahmā or, for pitāmaha, the Grandfather |
+| sadasya; ṛtvij; hotṛ, adhvaryu, udgātṛ | member of the assembly; officiating priest; kept |
+| Takṣaka's kind: nāga, pannaga, uraga, bhujaṃga, sarpa | nāga; snake |
 | ātman; mokṣa; yoga; guṇa | self; release; yoga; quality |
 | ārya; āryaputra | noble one; noble husband |
 | tāta | dear one (or "father", by the sense) |
@@ -122,7 +124,8 @@ A note is for what the reader of the Sanskrit needs and cannot see. Three kinds:
    whenever the sense you give is his. Only what is in the slice. Never invent or improve
    on him; if the slice is too garbled to be sure, leave it out: a gloss half read and
    filled in by guess is the fault most often found in our work. Do not run your own
-   remark and his together.
+   remark and his together: the verifiers have corrected this in every
+   batch so far. Give your remark first and end with "N. — …", or put a gloss of his last.
 2. **Our text** — where it will not construe, or a commentator's reading changes the
    sense: say what each has.
 3. **Grammar worth stopping for** — an unusual form, a compound's analysis, a
