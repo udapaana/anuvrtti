@@ -149,6 +149,22 @@ there is, for a look in the reader before the end).
 A condensed book drawn from the text needs no translation of its own: its
 `translation.ours.yaml` is the one line `from: <id>`.
 
+## 6a. Our Sanskrit's misprints
+
+The two passes report where our printed Sanskrit seems wrong, and those places are corrected in
+`content/texts/<id>/corrections.yaml`, a book at a time, once the book is translated:
+
+1. `bun scripts/translate/misprints.ts <id> <book>. --add <hand list>` lists what the reports give
+   and what it could not place; rerun with `--write`. Correct what is plainly a misprint, and leave
+   a reading that only differs from the commentator's to the note.
+2. `bun scripts/settle-corrections.ts <id> <book>.`, on the text **as built before** the
+   corrections. Read the lines marked `?`: there the analysis may still be the misprint's. Read
+   the verse and its translation, write the mends (its header gives the form), and rerun with
+   `--mends <file>` until only sandhi is left; then `--write`.
+3. `bun scripts/apply-corrections.ts <id>`, which must print no line marked `!`; then
+   `bun scripts/snapshot-text.ts <id>`.
+4. Take out the notes that only report a misprint now corrected, and merge again.
+
 ## 7. Finish
 
 - If the text had a borrowed translation (`translation.yaml`) that ours
