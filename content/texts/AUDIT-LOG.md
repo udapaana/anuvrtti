@@ -818,3 +818,12 @@ five awkward or unclear sentences, now rewritten.
 **Our Sanskrit.** 246 misprints corrected, as for the other books. A second check, on the ending of
 each corrected word, found 29 in the first two books whose analysis still followed the misprint;
 these are corrected too.
+
+## 2026-12-28 · The Sundarakāṇḍa in our own translation
+
+2,487 verses in 66 chapters, made in the same two passes with the same two commentaries.
+
+**Blind sample.** 80 verses at random, read by someone who saw neither pass: no fault, and
+five awkward sentences or unclear notes, now rewritten.
+
+**Our Sanskrit.** 367 misprints corrected, as for the other books.
