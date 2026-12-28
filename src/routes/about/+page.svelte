@@ -199,16 +199,6 @@
         ślokas they translate.
       </dd>
 
-      <dt>Dutt's Rāmāyaṇa</dt>
-      <dd>
-        the translation under the condensed Rāmāyaṇa's verses is adapted from Manmatha Nath Dutt,
-        <i>The Ramayana, translated into English prose</i> (Calcutta, 1891–94), read from the
-        <a href="https://archive.org/details/thermyanavolumeo57265gut" target="_blank" rel="noopener noreferrer"
-          >Project Gutenberg text</a
-        > and archive.org scans; public domain. Dutt translated the vulgate, and our text follows
-        the critical edition; a verse he has no sentence for is left without one.
-      </dd>
-
       <dt>Śrīdhara's Bhāgavata</dt>
       <dd>
         the translation under the Bhāgavata's verses, whole and condensed, is the site's own: made from the
@@ -221,8 +211,8 @@
 
       <dt>The Rāmāyaṇa's two commentaries</dt>
       <dd>
-        the translation under the whole Rāmāyaṇa's verses is the site's own, and is being made a book at a time;
-        the first five books, to the end of the Sundarakāṇḍa, are done. It was read with Rāma's commentary, the <i>Tilaka</i> (Nirnaya Sagar,
+        the translation under the Rāmāyaṇa's verses, whole and condensed, is the site's own: made from the
+        Sanskrit, kept close to it, with words it supplies in brackets. It was read with Rāma's commentary, the <i>Tilaka</i> (Nirnaya Sagar,
         Bombay, 1888), and with Govindarāja's, the <i>Bhūṣaṇa</i>, edited by T. R. Krishnacharya and T. R.
         Vyasacharya (Nirnaya Sagar, Bombay, 1911–13), from the scans on archive.org (<a
           href="https://archive.org/details/ramayanaofvalmik01valm"
@@ -230,7 +220,7 @@
         >,
         <a href="https://archive.org/details/Valmiki.Ramayana.with.the.Commentary.by.Sri.Govindaraja.Sanskrit"
           target="_blank" rel="noopener noreferrer">Govindarāja</a
-        >). A note marked T. under a verse gives the first's reading, and one marked G. the second's.
+        >). A note marked T. under a verse gives the first's reading, and one marked G. the second's. The last book, the Uttarakāṇḍa, was read with the <i>Tilaka</i> alone.
       </dd>
 
       <dt>Ryder's Pañcatantra</dt>
