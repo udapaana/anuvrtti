@@ -201,7 +201,7 @@
 
       <dt>Dutt's Rāmāyaṇa</dt>
       <dd>
-        the translation under the Rāmāyaṇa's verses is adapted from Manmatha Nath Dutt,
+        the translation under the condensed Rāmāyaṇa's verses is adapted from Manmatha Nath Dutt,
         <i>The Ramayana, translated into English prose</i> (Calcutta, 1891–94), read from the
         <a href="https://archive.org/details/thermyanavolumeo57265gut" target="_blank" rel="noopener noreferrer"
           >Project Gutenberg text</a
@@ -217,6 +217,20 @@
         <a href="https://archive.org/details/shrimad-bhagavata-maha-purana-bhavartha-dipika-by-shridhar-swami-by-vyasa-edited"
           target="_blank" rel="noopener noreferrer">its scan on archive.org</a
         >; a note marked Ś. under a verse gives his reading.
+      </dd>
+
+      <dt>The Rāmāyaṇa's two commentaries</dt>
+      <dd>
+        the translation under the whole Rāmāyaṇa's verses is the site's own, and is being made a book at a time;
+        the Bālakāṇḍa and the Araṇyakāṇḍa are done. It was read with Rāma's commentary, the <i>Tilaka</i> (Nirnaya Sagar,
+        Bombay, 1888), and with Govindarāja's, the <i>Bhūṣaṇa</i>, edited by T. R. Krishnacharya and T. R.
+        Vyasacharya (Nirnaya Sagar, Bombay, 1911–13), from the scans on archive.org (<a
+          href="https://archive.org/details/ramayanaofvalmik01valm"
+          target="_blank" rel="noopener noreferrer">Tilaka</a
+        >,
+        <a href="https://archive.org/details/Valmiki.Ramayana.with.the.Commentary.by.Sri.Govindaraja.Sanskrit"
+          target="_blank" rel="noopener noreferrer">Govindarāja</a
+        >). A note marked T. under a verse gives the first's reading, and one marked G. the second's.
       </dd>
 
       <dt>Ryder's Pañcatantra</dt>
