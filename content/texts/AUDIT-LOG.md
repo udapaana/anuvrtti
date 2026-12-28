@@ -860,3 +860,22 @@ text were translated in the same two passes, with both commentaries, which have 
 **Blind sample.** 60 of the 219 at random, read by someone who saw neither pass: two with a fault
 (a word left out, and an adverb joined to the wrong verb), and seven awkward sentences or unclear
 notes. All nine are corrected.
+
+## 2026-12-28 · mahabharata-06-bhisma, read through twice
+
+The whole parvan: 52,846 words in 122 adhyāyas. Both readers had Nīlakaṇṭha's notes where we found them.
+
+**Second reading.** No batch had more than 1.0% of its words corrected in cut or analysis, nor more
+than 4.3% in the gloss alone.
+
+**Blind sample.** 45 verses at random, 398 words. The reader was sure of four faults: a causative
+not marked, twice; a lemma without its final न्; and a dative read as a genitive. All are corrected.
+
+**What a search showed.** Each fault was looked for in all the parvans we have read. The causative
+was a fault of ours and not of the readers: the program that writes out the analysis of an
+indeclinable dropped the णिच् they had marked, in some 1,100 gerunds. It no longer does. 369 more
+gerunds were left unmarked where the same word is marked elsewhere, and 39 words in -इन् had the
+lemma in -इ; these are corrected. So are ten glosses in this parvan, most of them "by" for "with"
+beside सह.
+
+**Doubts.** 37 lines, in `content/texts/mahabharata-06-bhisma/doubts.txt`.
