@@ -67,6 +67,8 @@ its order, nothing else:
   another. Do not leave a row of participles hanging between commas: make a clause.
 - Not English, and found in the first draft: "hearing her words so", "spoken to so",
   "went to wonder", "how on earth" for pṛthivyām, "delighted" loose at the end.
+- A speech that runs over the end of a chapter is left open there, and opens again with
+  a quotation mark in the next.
 - Where the Sanskrit names a speaker or doer only by "he" and the English would be
   unclear, name him in [brackets].
 
