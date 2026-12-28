@@ -176,6 +176,10 @@
       2: { gloss: "approached" }
 
 '6.102.35':
+  पतिदेवता:
+    split:
+      - { form: "पतिदेवता", lemma: "पतिदेवता", a: "प्रथमा एकवचन स्त्रीलिङ्ग शतृ", gloss: "one whose husband is her god" }
+    note: "epic: परिदेवता read as the present participle of परिदेव् (for परिदेवन्ती); doubtful."
   विस्मयाच्च:
     fix:
       1: { gloss: "from wonder" }
@@ -185,11 +189,6 @@
   स्नेहाच्च:
     fix:
       1: { gloss: "from love" }
-  परिदेवता:
-    split:
-      - { form: पति, lemma: पति, member: true, gloss: "husband" }
-      - { form: देवता, lemma: देवता, a: प्रथमा एकवचन स्त्रीलिङ्ग, gloss: "deity (पतिदेवता 'she whose god is her husband')" }
-    note: The text prints परिदेवता, which gives no sense; read पतिदेवता, the reading of the critical edition and the usual epithet of a devoted wife.
   उदैक्षत:
     fix:
       1: { gloss: "gazed up at" }
@@ -373,6 +372,9 @@
       1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "exceedingly (adverbial)" }
 
 '6.103.19':
+  तेजस्वी:
+    split:
+      - { form: "तेजस्वी", lemma: "तेजस्विन्", a: "प्रथमा एकवचन पुंलिङ्ग", gloss: "proud, spirited" }
   कः:
     fix:
       1: { gloss: "what (man)?" }
@@ -394,10 +396,6 @@
       - { form: पर, lemma: पर, member: true, gloss: "another (man)" }
       - { form: गृह, lemma: गृह, member: true, gloss: "a house" }
       - { form: उषिताम्, lemma: वस्, a: द्वितीया एकवचन स्त्रीलिङ्ग क्त, gloss: "who has lived (in)" }
-  तेजस्वि:
-    fix:
-      1: { form: तेजस्वी, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "a man of spirit, proud" }
-    note: The text prints तेजस्वि; the sense needs the nominative तेजस्वी, with पुमान्, as other editions read.
   पुनरादद्यात्सुहृल्लेखेन:
     fix:
       2: { gloss: "would take (back)" }
@@ -1100,18 +1098,15 @@
       2: { gloss: "you recognize" }
 
 '6.106.3':
+  तथारूपां:
+    split:
+      - { form: "तथा", lemma: "तथा", a: "अव्यय", gloss: "so, thus" }
+      - { form: "रूपाम्", lemma: "रूप", a: "द्वितीया एकवचन स्त्रीलिङ्ग", gloss: "form" }
   अक्लिष्टमाल्याभरणां:
     split:
       - { form: अक्लिष्ट, lemma: अक्लिष्ट, member: true, gloss: "unfaded, unharmed" }
       - { form: माल्य, lemma: माल्य, member: true, gloss: "a garland" }
       - { form: आभरणाम्, lemma: आभरण, a: द्वितीया एकवचन स्त्रीलिङ्ग, gloss: "ornaments (a बहुव्रीहि: 'whose garlands and ornaments were unfaded')" }
-  तथा:
-    fix:
-      1: { gloss: "so, just (as before)" }
-  रूपां:
-    fix:
-      1: { lemma: रूप, a: द्वितीया एकवचन स्त्रीलिङ्ग, gloss: "having form (तथारूपा 'looking as before')" }
-    note: तथा रूपाम् stands for the बहुव्रीहि तथारूपाम्, "of the same appearance", as other editions write it.
   मनस्विनीम्:
     fix:
       1: { lemma: मनस्विन्, gloss: "high-minded, noble" }
@@ -1925,16 +1920,16 @@
       - { form: उपनिमन्त्रय, lemma: उपनिमन्त्र्, a: लोट् मध्यमपुरुष एकवचन परस्मैपद, gloss: "invite, treat (to)" }
 
 '6.109.6':
+  कैकयीपुत्रं:
+    split:
+      - { form: "कैकयी", lemma: "कैकयी", member: true, gloss: "Kaikeyī" }
+      - { form: "पुत्रम्", lemma: "पुत्र", a: "द्वितीया एकवचन पुंलिङ्ग", gloss: "son" }
   तं:
     fix:
       1: { gloss: "him" }
   विना:
     fix:
       1: { lemma: विना, a: अव्यय, gloss: "without" }
-  कैकेयीपुत्रं:
-    split:
-      - { form: कैकेयी, lemma: कैकेयी, member: true, gloss: "Kaikeyī" }
-      - { form: पुत्रम्, lemma: पुत्र, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "son" }
   भरतं:
     fix:
       1: { gloss: "Bharata" }
@@ -2216,6 +2211,9 @@
       - { form: वासिनम्, lemma: वासिन्, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "dwelling (in)" }
 
 '6.113.29':
+  चातुर्वर्ण्यस्य:
+    split:
+      - { form: "चातुर्वर्ण्यस्य", lemma: "चातुर्वर्ण्य", a: "षष्ठी एकवचन नपुंसकलिङ्ग", gloss: "of the four classes" }
   पादुके:
     fix:
       1: { a: द्वितीया द्विवचन स्त्रीलिङ्ग, gloss: "the (two) sandals" }
@@ -2234,9 +2232,6 @@
   वसुंधराम्:
     split:
       - { form: वसुंधराम्, lemma: वसुंधरा, a: द्वितीया एकवचन स्त्रीलिङ्ग, gloss: "the earth" }
-  चतुर्वर्ण्यस्य:
-    split:
-      - { form: चतुर्वर्ण्यस्य, lemma: चतुर्वर्ण्य, a: षष्ठी एकवचन पुंलिङ्ग, gloss: "of the four classes" }
   लोकस्य:
     fix:
       1: { gloss: "of the people" }
@@ -2251,6 +2246,12 @@
       1: { gloss: "danger, fear" }
 
 '6.113.32':
+  देहवन्तमिवापरम्:
+    split:
+      - { form: "देहवन्तम्", lemma: "देहवत्", a: "द्वितीया एकवचन पुंलिङ्ग", gloss: "having a body" }
+      - { form: "इव", lemma: "इव", a: "अव्यय", gloss: "like, as if" }
+      - { form: "अपरम्", lemma: "अपर", a: "द्वितीया एकवचन पुंलिङ्ग", gloss: "second, other" }
+    note: "देववन्तम् is taken as the proper name Devavant (a royal sage) in the simile 'like a second Devavant'; the exact figure is not certain."
   तं:
     fix:
       1: { gloss: "him" }
@@ -2260,11 +2261,6 @@
   धर्मज्ञं:
     fix:
       1: { gloss: "knower of right" }
-  देववन्तमिवापरम्:
-    fix:
-      1: { gloss: "godlike" }
-      3: { gloss: "another, a second" }
-    note: "'Like a second godlike being'; other editions read देवम् इव अपरम्."
   उवाच:
     fix:
       1: { gloss: "spoke" }
@@ -2750,6 +2746,10 @@
     note: The sentence runs on into 6.116.76, "…were honoured by Rāma".
 
 '6.116.76':
+  पुष्कलैः:
+    split:
+      - { form: "पुष्कलैः", lemma: "पुष्कल", a: "तृतीया बहुवचन नपुंसकलिङ्ग", gloss: "abundant" }
+    note: "a plain slip in the edition: पुष्कलैर् for पुष्कलैः (the pāda-end visarga printed as र्); the corrected pada is given."
   यथार्हं:
     fix:
       1: { lemma: यथार्हम्, a: अव्यय, gloss: "as each deserved" }
@@ -2765,10 +2765,6 @@
   रत्नैश्च:
     fix:
       1: { gloss: "with jewels" }
-  पुष्कलैर्:
-    split:
-      - { form: पुष्कलैः, lemma: पुष्कल, a: तृतीया बहुवचन नपुंसकलिङ्ग, gloss: "abundant" }
-    note: "The text ends the line with पुष्कलैर्, a stray र्; before the next line's प्र… the visarga stays, so read पुष्कलैः."
   प्रहृष्टमनसः:
     split:
       - { form: प्रहृष्ट, lemma: प्रहृष्ट, member: true, gloss: "delighted" }
