@@ -13,7 +13,9 @@
  * "section corrected-word pada-number form|lemma|analysis|gloss" lines (an empty field
  * keeps what is there; `member` as the analysis makes it a member; the form `-` takes the pada
  * out, and the number after the last adds one) that puts those right; a dropped piece's own
- * padas are named by ~ and the whole word.
+ * padas are named by ~ and the whole word. The words to look at come last, each marked ?: a
+ * pada nearer the misprint than the correction, or a word that ends otherwise than its last
+ * pada. Some of those are only sandhi; the rest want a mend.
  */
 import * as fs from 'fs';
 import * as path from 'path';
@@ -32,6 +34,31 @@ if (mendFile) for (const l of fs.readFileSync(mendFile, 'utf-8').split('\n').fil
   mends.set(`${m[1]} ${m[2]} ${m[3]}`, m[4].split('|'));
 }
 const used = new Set<string>();
+
+/** The fewest letters to change for `p` to stand somewhere in `t`. */
+function within(p: string, t: string): number {
+  let m = new Array(t.length + 1).fill(0);
+  for (let i = 1; i <= p.length; i++) {
+    const q = m; m = [i];
+    for (let j = 1; j <= t.length; j++) m.push(Math.min(q[j] + 1, m[j - 1] + 1, q[j - 1] + (p[i - 1] === t[j - 1] ? 0 : 1)));
+  }
+  return Math.min(...m);
+}
+/** Whether an analysis may still be the misprint's: `was` as printed, `to` as corrected. */
+function doubtful(was: string, to: string, padas: { form: string; a?: string; member: boolean }[]): boolean {
+  const anusvara = (s: string) => s.replace(/म्$/, 'ं');
+  if (!padas.length) return false;
+  if (padas.some((p) => {
+    const forms = [p.form, anusvara(p.form), p.form.replace(/ः$/, 'ो'), p.form.replace(/ः$/, '')];
+    const near = (t: string) => Math.min(...forms.map((f) => within(f, t)));
+    return near(was) < near(to) || (!p.member && !p.a);
+  })) return true;
+  const last = anusvara(padas[padas.length - 1].form), t = anusvara(to), bare = last.replace(/ः$/, '');
+  if (t.endsWith(last) || last.slice(-2) === t.slice(-2)) return false;
+  return !(last !== bare && ['', 'ो', 'श्', 'र्', 'स्'].some((x) => t.endsWith(bare + x)));
+}
+type Row = { sid: string; was: string; to: string; padas: any[]; line: string };
+const rows: Row[] = [];
 
 const built = new Map<string, any>();
 const dir = path.join(ROOT, 'static/data/texts', id);
@@ -67,7 +94,12 @@ for (const [sid, words] of Object.entries(cor)) {
       padas.push({ form, lemma, a: an, gloss, member: an === 'member', note: undefined });
     }
     padas.splice(0, padas.length, ...padas.filter((p: any) => p.form !== '-'));
-    console.log(`${sid} ${k} → ${c.to || `(${whole})`}: ${padas.map((p: any) => `${p.form}|${p.lemma ?? ''}|${p.member ? 'member' : p.a ?? ''}|${p.gloss ?? ''}`).join('  +  ')}`);
+    const line = `${sid} ${k} → ${c.to || `(${whole})`}: ${padas.map((p: any) => `${p.form}|${p.lemma ?? ''}|${p.member ? 'member' : p.a ?? ''}|${p.gloss ?? ''}`).join('  +  ')}`;
+    console.log(line);
+    const row = { sid, was: k.replace(/#\d+$/, ''), to: c.to, padas: [...padas], line }, before = rows[rows.length - 1];
+    // a dropped piece belongs to the word before it
+    if (!c.to && before?.sid === sid) { before.was += row.was; before.padas.push(...row.padas); before.line += `\n    ${line}`; }
+    else rows.push(row);
     const at = L.findIndex((l) => l === `'${sid}':` || l === `${sid}:` || l === `"${sid}":`);
     let end = at + 1; while (end < L.length && !/^\S/.test(L[end])) end++;
     let from = -1, to = -1, note = '';
@@ -82,6 +114,7 @@ for (const [sid, words] of Object.entries(cor)) {
     n++;
   }
 }
+for (const r of rows) if (doubtful(r.was, r.to, r.padas)) console.error(`? ${r.line}`);
 for (const k of mends.keys()) if (!used.has(k)) console.error(`! mend for no word: ${k}`);
 if (write) for (const [f, l] of text) fs.writeFileSync(f, l.join('\n'));
 console.error(`${n} words ${write ? 'written out' : 'would be written out'}`);

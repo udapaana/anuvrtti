@@ -807,3 +807,14 @@ were corrected. Sixteen of them are lines naming Sanatsujāta as speaker, glosse
 speakers and genders.
 
 **Doubts.** 29 lines, in `content/texts/mahabharata-05-udyoga/doubts.txt`.
+
+## 2026-12-28 · The Kiṣkindhākāṇḍa in our own translation
+
+1,987 verses in 66 chapters, made in the same two passes with the same two commentaries.
+
+**Blind sample.** 80 verses at random, read by someone who saw neither pass: no fault, and
+five awkward or unclear sentences, now rewritten.
+
+**Our Sanskrit.** 246 misprints corrected, as for the other books. A second check, on the ending of
+each corrected word, found 29 in the first two books whose analysis still followed the misprint;
+these are corrected too.
