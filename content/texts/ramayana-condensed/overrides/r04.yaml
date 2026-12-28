@@ -139,6 +139,10 @@
       - { form: सत्कृतः, lemma: सत्कृ, a: प्रथमा एकवचन पुंलिङ्ग क्त, gloss: "honoured (राजसत्कृत 'honoured by the king')" }
 
 '2.14.11':
+  त्वां:
+    split:
+      - { form: "त्वाम्", lemma: "युष्मद्", a: "द्वितीया एकवचन", gloss: "you" }
+    note: "a typing slip: the edition prints त्वं for त्वां, the object of द्रष्टुम्."
   पिता:
     fix:
       1: { gloss: "father" }
@@ -159,10 +163,6 @@
   देव:
     fix:
       1: { gloss: "my lord, prince" }
-  त्वं:
-    split:
-      - { form: त्वाम्, lemma: युष्मद्, a: द्वितीया एकवचन, gloss: "you" }
-    note: 'The edition prints त्वं, but त्वम् cannot be the object of द्रष्टुम्; the southern text reads त्वां ("your father wishes to see you"). Read as त्वाम्.'
   महिष्या:
     fix:
       1: { gloss: "the queen" }
@@ -782,6 +782,11 @@
       3: { gloss: "said" }
 
 '2.16.28':
+  त्वितः:
+    split:
+      - { form: "तु", lemma: "तु", a: "अव्यय", gloss: "but, indeed" }
+      - { form: "इतः", lemma: "इतस्", a: "अव्यय", gloss: "from here" }
+    note: "a typing slip: the edition prints त्वतः for त्वितः (तु + इतः)."
   एवमस्तु:
     fix:
       1: { gloss: "so" }
@@ -796,10 +801,6 @@
     fix:
       1: { lemma: वस्, a: अव्यय तुमुन्, gloss: "to live" }
       2: { gloss: "I" }
-  त्वतः:
-    fix:
-      2: { gloss: "from here" }
-    note: 'तु अतः, "but from here" — the critical text''s tv ataḥ.'
   जटाचीरधरो:
     split:
       - { form: जटा, lemma: जटा, member: true, gloss: "matted hair" }
@@ -1381,6 +1382,9 @@
       3: { gloss: "childless" }
 
 '2.17.21':
+  मानसः:
+    split:
+      - { form: "मानसः", lemma: "मानस", a: "प्रथमा एकवचन पुंलिङ्ग", gloss: "of the mind" }
   भवति:
     fix:
       1: { gloss: "is" }
@@ -1393,10 +1397,6 @@
   शोको:
     fix:
       1: { gloss: "grief" }
-  मानवः:
-    fix:
-      1: { gloss: "human, a mortal's" }
-    note: 'मानवः agrees with शोकः: "a barren woman has but one human grief".'
   अप्रजास्मीति:
     split:
       - { form: अप्रजा, lemma: अप्रज, a: प्रथमा एकवचन स्त्रीलिङ्ग, gloss: "childless" }
@@ -2528,6 +2528,9 @@
       - { form: वत्सला, lemma: वत्सल, a: प्रथमा एकवचन स्त्रीलिङ्ग, gloss: "loving (पुत्रवत्सला 'devoted to her son')" }
 
 '2.21.16':
+  वन्यां:
+    split:
+      - { form: "वन्याम्", lemma: "वन्य", a: "द्वितीया एकवचन स्त्रीलिङ्ग", gloss: "wild" }
   आसां:
     fix:
       1: { gloss: "these" }
@@ -2561,10 +2564,6 @@
   वनं:
     fix:
       1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "to the forest" }
-  वन्यं:
-    fix:
-      1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "wild" }
-    note: 'वन्यम् agrees with वनम्, "into the wild forest"; मृगीं यथा "like a doe".'
   मृगीं:
     fix:
       1: { gloss: "a doe" }

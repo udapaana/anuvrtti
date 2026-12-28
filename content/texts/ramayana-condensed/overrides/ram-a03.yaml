@@ -69,16 +69,13 @@
     note: "प्रजा इव is प्रजाः इव (the visarga drops before इ): he spoke to those subjects as to his own children (स्वाः प्रजाः), accusative plural like ताः प्रजाः."
 
 '2.46.1':
+  पृथुवक्षा:
+    split:
+      - { form: "पृथु", lemma: "पृथु", member: true, gloss: "broad" }
+      - { form: "वक्षाः", lemma: "वक्षस्", a: "प्रथमा एकवचन पुंलिङ्ग", gloss: "chest (पृथुवक्षस् 'broad-chested')" }
   प्रभातायां:
     fix:
       1: { lemma: प्रभात, a: सप्तमी एकवचन स्त्रीलिङ्ग, gloss: "dawned" }
-  पृथु:
-    split:
-      - { form: पृथु, lemma: पृथु, member: true, gloss: "broad" }
-  वृक्षा:
-    fix:
-      1: { form: वक्षाः, lemma: वक्षस्, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "broad-chested" }
-    note: "The book prints वृक्षा, but the verse's epithet of Rāma is पृथुवक्षाः, 'broad-chested' (Vālmīki's पृथुवक्षा); the pada is given here as that, with पृथु its first member."
   उवाच:
     fix:
       1: { gloss: "spoke" }
@@ -295,6 +292,9 @@
       - { form: लक्ष्मणौ, lemma: लक्ष्मण, a: प्रथमा द्विवचन पुंलिङ्ग, gloss: "and Lakṣmaṇa" }
 
 '2.91.4':
+  नु:
+    split:
+      - { form: "नु", lemma: "नु", a: "अव्यय", gloss: "(in a question) ever" }
   विप्रियं:
     fix:
       1: { a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "an unpleasant deed" }
@@ -321,6 +321,11 @@
       1: { gloss: "Bharata" }
 
 '2.93.24':
+  राममासीनं:
+    split:
+      - { form: "रामम्", lemma: "राम", a: "द्वितीया एकवचन पुंलिङ्ग", gloss: "Rāma" }
+      - { form: "आसीनम्", lemma: "आस्", a: "द्वितीया एकवचन पुंलिङ्ग लट् शानच् अदादि", gloss: "seated" }
+    note: "the edition prints आसीनां (fem. -ām), a slip for आसीनम् agreeing with रामम्."
   निरीक्ष्य:
     fix:
       1: { a: अव्यय ल्यप्, gloss: "having looked" }
@@ -333,11 +338,6 @@
   गुरुम्:
     fix:
       1: { gloss: "the venerable one" }
-  राममासीनां:
-    fix:
-      1: { gloss: "Rāma" }
-      2: { form: आसीनम्, lemma: आस्, a: द्वितीया एकवचन पुंलिङ्ग शानच्, gloss: "seated" }
-    note: "The book prints आसीनां; the sense is Rāma, masculine accusative, so the pada is आसीनम्."
   जटामण्डलधारिणम्:
     split:
       - { form: जटा, lemma: जटा, member: true, gloss: "matted locks" }
@@ -474,6 +474,10 @@
       3: { gloss: "ought" }
 
 '2.99.15':
+  शत्रुघ्नसहितो:
+    split:
+      - { form: "शत्रुघ्न", lemma: "शत्रुघ्न", member: true, gloss: "Śatrughna; slayer of foes" }
+      - { form: "सहितः", lemma: "सहित", a: "प्रथमा एकवचन पुंलिङ्ग", gloss: "accompanied" }
   वीर:
     fix:
       1: { gloss: "O hero" }
@@ -490,13 +494,6 @@
     split:
       - { form: प्रकृतीः, lemma: प्रकृति, a: द्वितीया बहुवचन स्त्रीलिङ्ग, gloss: "the subjects" }
       - { form: अनुरञ्जय, lemma: अनुरञ्ज्, a: लोट् मध्यमपुरुष एकवचन परस्मैपद णिच्, gloss: "please, win over" }
-  शत्रुघ्न:
-    fix:
-      1: { form: शत्रुघ्न, lemma: शत्रुघ्न, member: true, gloss: "Śatrughna" }
-    note: "The book prints the compound शत्रुघ्नसहितः as two words: Rāma tells Bharata (वीर) to go accompanied by Śatrughna; a vocative to Śatrughna would not fit the nominative सहितः."
-  सहितो:
-    fix:
-      1: { lemma: सहित, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "accompanied (by)" }
   सह:
     fix:
       1: { gloss: "together with" }

@@ -489,14 +489,13 @@
       1: { gloss: "arises, is born" }
 
 '5.20.5':
+  त्वां:
+    split:
+      - { form: "त्वाम्", lemma: "युष्मद्", a: "द्वितीया एकवचन", gloss: "you" }
   एतस्मात्कारणान्न:
     fix:
       1: { gloss: "this" }
       2: { gloss: "reason (एतस्मात् कारणात् 'for this reason')" }
-  तां:
-    fix:
-      1: { gloss: "her — i.e. you, the woman before him" }
-    note: "Most editions read त्वाम् here (न त्वां घातयामि); the condensed book prints ताम्, kept as printed."
   घातयामि:
     split:
       - { form: घातयामि, lemma: हन्, a: लट् उत्तमपुरुष एकवचन परस्मैपद णिच्, gloss: "I have (you) killed" }
@@ -1050,6 +1049,9 @@
     note: "The book prints हनूमान्तम्, a misprint for हनूमन्तम्, the accusative of हनूमत्."
 
 '5.32.6':
+  एति:
+    split:
+      - { form: "एति", lemma: "आ-इ", a: "लट् प्रथमपुरुष एकवचन परस्मैपद", gloss: "comes", note: "edition typing slip: एहि for एति." }
   कल्याणी:
     fix:
       1: { lemma: कल्याण, gloss: "fine, true, auspicious" }
@@ -1070,10 +1072,6 @@
   मे:
     fix:
       1: { gloss: "to me" }
-  एहि:
-    split:
-      - { form: एति, lemma: इ, a: लट् प्रथमपुरुष एकवचन परस्मैपद, gloss: "comes" }
-    note: "The book prints एहि \"come!\", which does not construe; the saying reads एति: \"joy comes to a living man.\""
   जीवन्तमानन्दो:
     split:
       - { form: जीवन्तम्, lemma: जीव्, a: द्वितीया एकवचन पुंलिङ्ग शतृ, gloss: "living, alive" }
@@ -2598,6 +2596,11 @@
       1: { gloss: "gave" }
 
 '5.36.53':
+  ह्यस्य:
+    split:
+      - { form: "हि", lemma: "हि", a: "अव्यय", gloss: "for" }
+      - { form: "अस्य", lemma: "इदम्", a: "षष्ठी एकवचन पुंलिङ्ग", gloss: "of him" }
+    note: "edition slip: अस्या for अस्याः (visarga dropped)."
   प्रतिगृह्य:
     fix:
       1: { a: अव्यय ल्यप्, gloss: "receiving" }
@@ -2618,11 +2621,6 @@
   योजयामास:
     fix:
       1: { a: लिट् प्रथमपुरुष एकवचन परस्मैपद णिच्, gloss: "fitted, put on" }
-  ह्यस्या:
-    split:
-      - { form: हि, lemma: हि, a: अव्यय, gloss: "for" }
-      - { form: अस्य, lemma: इदम्, a: षष्ठी एकवचन पुंलिङ्ग, gloss: "his" }
-    note: "The book prints ह्यस्या; the arm is Hanumān's, so read हि अस्य, as the other editions do: \"for his arm could not take it\" — the jewel was too small for his arm, so it went on his finger."
   प्राभवद्भुजः:
     fix:
       1: { gloss: "was able, sufficed (to hold it)" }
@@ -2753,6 +2751,11 @@
       1: { gloss: "is seen (to be the way)" }
 
 '5.39.5':
+  पूर्वकार्याविरोधेन:
+    split:
+      - { form: "पूर्व", lemma: "पूर्व", member: true, gloss: "earlier" }
+      - { form: "कार्य", lemma: "कार्य", member: true, gloss: "task" }
+      - { form: "अविरोधेन", lemma: "अविरोध", a: "तृतीया एकवचन पुंलिङ्ग", gloss: "without hindrance (पूर्वकार्याविरोध 'no hindrance to the earlier task')" }
   कार्ये:
     fix:
       1: { lemma: कार्य, a: सप्तमी एकवचन नपुंसकलिङ्ग, gloss: "to a task (to be done)" }
@@ -2772,12 +2775,6 @@
   साधयेत्:
     split:
       - { form: साधयेत्, lemma: साध्, a: विधिलिङ् प्रथमपुरुष एकवचन परस्मैपद, gloss: "would accomplish" }
-  पूर्वकार्यविरोधेन:
-    split:
-      - { form: पूर्व, lemma: पूर्व, member: true, gloss: "former, first" }
-      - { form: कार्य, lemma: कार्य, member: true, gloss: "task" }
-      - { form: अविरोधेन, lemma: अविरोध, a: तृतीया एकवचन पुंलिङ्ग, gloss: "without conflict (with)" }
-    note: "The book prints पूर्वकार्यविरोधेन; the sense (and the other editions) need पूर्वकार्य-अविरोधेन = पूर्वकार्याविरोधेन, \"without spoiling the first task\" — the long ā is lost in print."
   स:
     fix:
       1: { gloss: "he" }
@@ -2943,14 +2940,11 @@
       3: { gloss: "began" }
 
 '5.40.13':
-  अशोकवनिका:
+  अशोकवनिकामध्ये:
     split:
-      - { form: अशोक, lemma: अशोक, member: true, gloss: "the aśoka tree" }
-      - { form: वनिका, lemma: वनिका, member: true, gloss: "a little wood, grove (अशोकवनिका 'the Aśoka grove')" }
-    note: "One compound with the next word, अशोकवनिकामध्ये \"in the middle of the Aśoka grove\"; the book prints it in two."
-  मध्ये:
-    fix:
-      1: { lemma: मध्य, a: सप्तमी एकवचन नपुंसकलिङ्ग, gloss: "in the middle (of)" }
+      - { form: "अशोक", lemma: "अशोक", member: true, gloss: "aśoka tree" }
+      - { form: "वनिका", lemma: "वनिका", member: true, gloss: "grove (अशोकवनिका 'the aśoka-grove')" }
+      - { form: "मध्ये", lemma: "मध्य", a: "सप्तमी एकवचन नपुंसकलिङ्ग", gloss: "in the middle of" }
   राजन्भीमवपुः:
     split:
       - { form: राजन्, lemma: राजन्, a: सम्बोधन एकवचन पुंलिङ्ग, gloss: "O king" }
@@ -2970,15 +2964,14 @@
       - { form: अमितविक्रमः, lemma: अमितविक्रम, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "of boundless valour" }
 
 '5.40.16':
+  त्वद्भुतरूपेण:
+    split:
+      - { form: "तु", lemma: "तु", a: "अव्यय", gloss: "but" }
+      - { form: "अद्भुत", lemma: "अद्भुत", member: true, gloss: "wonderful" }
+      - { form: "रूपेण", lemma: "रूप", a: "तृतीया एकवचन नपुंसकलिङ्ग", gloss: "form (अद्भुतरूप 'of wonderful form')" }
   तेन:
     fix:
       1: { gloss: "by him" }
-  त्वद्भूतरूपेण:
-    split:
-      - { form: तु, lemma: तु, a: अव्यय, gloss: "and, now" }
-      - { form: अद्भुत, lemma: अद्भुत, member: true, gloss: "wondrous, strange" }
-      - { form: रूपेण, lemma: रूप, a: तृतीया एकवचन पुंलिङ्ग, gloss: "form (अद्भुतरूप 'of wondrous form')" }
-    note: "The book prints त्वद्भूतरूपेण; read तु अद्भुतरूपेण (= त्वद्भुतरूपेण), as the other editions do — not त्वद् \"you\" + भूत."
   यत्तत्तव:
     fix:
       1: { gloss: "which" }

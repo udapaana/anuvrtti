@@ -1101,17 +1101,14 @@
       2: { gloss: "as" }
 
 '1.8.1':
+  त्वेवंप्रभावस्य:
+    split:
+      - { form: "तु", lemma: "तु", a: "अव्यय", gloss: "but" }
+      - { form: "एवम्", lemma: "एवम्", a: "अव्यय", gloss: "thus, so, in this way" }
+      - { form: "प्रभावस्य", lemma: "प्रभाव", a: "षष्ठी एकवचन पुंलिङ्ग" }
   तस्य:
     fix:
       1: { gloss: "of him" }
-  त्वेवं:
-    fix:
-      1: { gloss: "but" }
-      2: { gloss: "such (with प्रभावस्य)" }
-  प्रभावस्य:
-    fix:
-      1: { gloss: "power (एवं-प्रभाव 'of such power')" }
-    note: "The edition prints एवंप्रभावस्य as one बहुव्रीहि; the text separates it, so प्रभावस्य reads here as its last member."
   धर्मज्ञस्य:
     fix:
       1: { gloss: "knowing what is right" }
@@ -1264,13 +1261,12 @@
       2: { a: द्वितीया एकवचन नपुंसकलिङ्ग क्त, gloss: "fallen, issued" }
 
 '1.11.12':
+  प्राप्स्यसे:
+    split:
+      - { form: "प्राप्स्यसे", lemma: "प्राप्", a: "लृट् मध्यमपुरुष एकवचन आत्मनेपद", gloss: "you will obtain" }
   सर्वथा:
     fix:
       1: { gloss: "in every way, surely" }
-  प्राप्यसे:
-    split:
-      - { form: प्राप्स्यसे, lemma: प्राप्, a: लृट् मध्यमपुरुष एकवचन आत्मनेपद, gloss: "you will obtain" }
-    note: "The edition prints प्राप्यसे, a passive that cannot govern पुत्रान्; the vulgate's प्राप्स्यसे, \"you will obtain\", is read here."
   पुत्रांश्चतुरोऽमितविक्रमान्:
     fix:
       1: { gloss: "sons" }
@@ -2135,6 +2131,10 @@
       - { form: उपमाः, lemma: उपम, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "like, resembling" }
 
 '1.17.11':
+  नामकर्म:
+    split:
+      - { form: "नाम", lemma: "नामन्", member: true, gloss: "name" }
+      - { form: "कर्म", lemma: "कर्मन्", a: "द्वितीया एकवचन नपुंसकलिङ्ग", gloss: "rite" }
   अतीत्यैकादशाहं:
     split:
       - { form: अतीत्य, lemma: अती, a: अव्यय ल्यप्, gloss: "having passed" }
@@ -2144,12 +2144,6 @@
   तु:
     fix:
       1: { gloss: "now" }
-  नाम:
-    split:
-      - { form: नाम, lemma: नामन्, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "name (नाम कर्म 'the naming rite')" }
-  कर्म:
-    fix:
-      1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "rite, ceremony" }
   तथाकरोत्:
     fix:
       1: { gloss: "so, accordingly" }
@@ -2305,6 +2299,10 @@
       - { form: बान्धवः, lemma: बान्धव, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "kinsman (सबान्धव 'with his kin')" }
 
 '1.17.23':
+  अभ्यागच्छन्महातेजा:
+    split:
+      - { form: "अभ्यागच्छत्", lemma: "अभ्यागम्", a: "लङ् प्रथमपुरुष एकवचन परस्मैपद अभि आ भ्वादि", gloss: "came up" }
+      - { form: "महातेजाः", lemma: "महातेजस्", a: "प्रथमा एकवचन पुंलिङ्ग", gloss: "of great splendour" }
   तस्य:
     fix:
       1: { gloss: "of him (genitive absolute)" }
@@ -2319,11 +2317,6 @@
   महात्मनः:
     fix:
       1: { gloss: "great-souled" }
-  अभ्यागच्छन्महातेजो:
-    split:
-      - { form: अभ्यागच्छत्, lemma: अभ्यागम्, a: लङ् प्रथमपुरुष एकवचन परस्मैपद, gloss: "came, arrived" }
-      - { form: महातेजः, lemma: महातेज, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "of great splendour" }
-    note: "अभ्यागच्छत् is the imperfect (its त् becomes न् before म), not the present participle. महातेजो shows the epic's a-stem महातेज; the classical महातेजस् would give महातेजा विश्वामित्रः."
   विश्वामित्रो:
     fix:
       1: { gloss: "Viśvāmitra" }
@@ -2579,14 +2572,14 @@
       2: { gloss: "spoke, replied" }
 
 '1.18.4':
+  नियममातिष्ठे:
+    split:
+      - { form: "नियमम्", lemma: "नियम", a: "द्वितीया एकवचन पुंलिङ्ग" }
+      - { form: "आतिष्ठे", lemma: "आस्था", a: "लट् उत्तमपुरुष एकवचन आत्मनेपद", gloss: "I undertake" }
+    note: "epic: आतिष्ठ here stands for first-person आतिष्ठे ('I am engaged in'); the engine's लोट् मध्यमपुरुष does not suit अहं."
   अहं:
     fix:
       1: { gloss: "I" }
-  नियममातिष्ठ:
-    split:
-      - { form: नियमम्, lemma: नियम, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "a vow, religious observance" }
-      - { form: आतिष्ठ, lemma: आस्था, a: लङ् उत्तमपुरुष एकवचन परस्मैपद, gloss: "I undertook" }
-    note: "With अहम्, आतिष्ठ cannot be the imperative: it is the epic's first-person imperfect without its final म् (classical आतिष्ठम्), \"I undertook\"."
   सिद्ध्यर्थं:
     split:
       - { form: सिद्धि, lemma: सिद्धि, member: true, gloss: "success, accomplishment" }
@@ -2769,6 +2762,10 @@
       1: { a: सप्तमी एकवचन नपुंसकलिङ्ग, gloss: "in the destruction (of)" }
 
 '1.18.11':
+  कथंचन:
+    split:
+      - { form: "कथम्", lemma: "कथम्", a: "अव्यय", gloss: "how?" }
+      - { form: "चन", lemma: "चन", a: "अव्यय", gloss: "(after an interrogative) -ever; not even" }
   च:
     fix:
       1: { gloss: "and" }
@@ -2785,12 +2782,6 @@
   स्थातुं:
     fix:
       1: { gloss: "to stand (their ground)" }
-  कथं:
-    fix:
-      1: { gloss: "how (with चन and न: 'in no way')" }
-  चन:
-    fix:
-      1: { gloss: "(after कथम्: 'at all')" }
   च#2:
     fix:
       1: { gloss: "and" }
@@ -2888,14 +2879,13 @@
       1: { gloss: "standing, steadfast" }
 
 '1.19.1':
+  राजशार्दूलो:
+    split:
+      - { form: "राजशार्दूलः", lemma: "राजशार्दूल", a: "प्रथमा एकवचन पुंलिङ्ग", gloss: "the tiger among kings" }
   तच्छ्रुत्वा:
     fix:
       1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "that" }
       2: { gloss: "having heard" }
-  राजशार्दूल:
-    split:
-      - { form: राजशार्दूलः, lemma: राजशार्दूल, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "the tiger among kings (Daśaratha)" }
-    note: "The edition prints राजशार्दूल, a vocative, but nobody is addressed here and the king is the subject of अब्रवीत्; read as the nominative (राजशार्दूलो before a voiced sound)."
   विश्वामित्रस्य:
     fix:
       1: { gloss: "of Viśvāmitra" }
@@ -2944,6 +2934,11 @@
       1: { gloss: "rākṣasas" }
 
 '1.19.3':
+  योद्धाहं:
+    split:
+      - { form: "योद्धा", lemma: "युध्", a: "लुट् उत्तमपुरुष एकवचन परस्मैपद", gloss: "I shall fight" }
+      - { form: "अहम्", lemma: "अस्मद्", a: "प्रथमा एकवचन", gloss: "I" }
+    note: "The edition prints योधा for योद्धा (typing slip); योद्धाहम् is the periphrastic future योद्धा (अस्मि) + अहम्."
   इयमक्षौहिणी:
     split:
       - { form: इयम्, lemma: इदम्, a: प्रथमा एकवचन स्त्रीलिङ्ग, gloss: "this" }
@@ -2969,11 +2964,6 @@
   गत्वा:
     fix:
       1: { gloss: "going" }
-  योधाहं:
-    split:
-      - { form: योधा, lemma: योद्धृ, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "fighter — with अहम्, 'I shall fight'" }
-      - { form: अहम्, lemma: अस्मद्, a: प्रथमा एकवचन, gloss: "I" }
-    note: "योधा is the epic's form of the agent noun योद्धा (युध् + तृच्); with अहम् it does the work of a periphrastic future (classical योद्धास्मि), \"I will fight\"."
   तैर्निशाचरैः:
     fix:
       1: { gloss: "those" }

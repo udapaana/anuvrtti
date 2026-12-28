@@ -294,6 +294,10 @@
       - { form: अभिपूजितः, lemma: अभिपूज्, a: प्रथमा एकवचन पुंलिङ्ग क्त, gloss: "honoured, worshipped" }
 
 '6.14.3':
+  शुभलक्षणम्:
+    split:
+      - { form: "शुभ", lemma: "शुभ", member: true, gloss: "auspicious" }
+      - { form: "लक्षणम्", lemma: "लक्षण", a: "द्वितीया एकवचन पुंलिङ्ग", gloss: "mark" }
   समुद्रस्य:
     fix:
       1: { gloss: "with the ocean" }
@@ -320,11 +324,6 @@
   लक्ष्मणं:
     fix:
       1: { gloss: "Lakṣmaṇa" }
-  शुभलक्ष्मणम्:
-    split:
-      - { form: शुभ, lemma: शुभ, member: true, gloss: "auspicious" }
-      - { form: लक्ष्मणम्, lemma: लक्ष्मण, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "a mark (शुभलक्ष्मण: bearing auspicious marks)" }
-    note: "A बहुव्रीहि on the neuter लक्ष्मण 'a mark', agreeing with लक्ष्मणम् — the poet's play on the name."
 
 '6.14.12':
   चापमानय:
@@ -1645,6 +1644,11 @@
       1: { gloss: "indeed (an expletive)" }
 
 '6.51.22':
+  त्वमनुशाससि:
+    split:
+      - { form: "त्वम्", lemma: "युष्मद्", a: "प्रथमा एकवचन", gloss: "you" }
+      - { form: "अनुशाससि", lemma: "अनुशास्", a: "लट् मध्यमपुरुष एकवचन परस्मैपद", gloss: "you instruct, lecture" }
+    note: "A slip: the printed -ति is a third-person ending beside त्वम्; the pada is अनुशाससि (2sg)."
   मान्यो:
     fix:
       1: { lemma: मान्य, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "to be honoured" }
@@ -1658,11 +1662,6 @@
   मां:
     fix:
       1: { gloss: "me" }
-  त्वमनुशासति:
-    split:
-      - { form: त्वम्, lemma: युष्मद्, a: प्रथमा एकवचन, gloss: "you" }
-      - { form: अनुशासति, lemma: अनुशास्, a: लट् प्रथमपुरुष एकवचन परस्मैपद, gloss: "instruct, lecture" }
-    note: "अनुशासति is a third-person form with त्वम्, where grammar wants अनुशास्सि; the text stands, read as an epic slip in person."
   किमेवं:
     fix:
       1: { gloss: "why?" }
@@ -2050,6 +2049,10 @@
       1: { gloss: "the moon" }
 
 '6.55.79+2':
+  कोट्यश्च:
+    split:
+      - { form: "कोट्यः", lemma: "कोटि", a: "प्रथमा बहुवचन स्त्रीलिङ्ग", gloss: "crores" }
+      - { form: "च", lemma: "च", a: "अव्यय", gloss: "and" }
   न्यपतत्:
     fix:
       1: { gloss: "fell" }
@@ -2066,10 +2069,6 @@
   प्लवङ्गमानां:
     fix:
       1: { gloss: "of monkeys" }
-  कोटयश्च:
-    fix:
-      1: { a: द्वितीया बहुवचन स्त्रीलिङ्ग, gloss: "crores (tens of millions)" }
-    note: "कोटयः, the object of निपातयन्, keeps the nominative shape where the accusative is कोटीः: an epic (ārṣa) form."
   परितस्संप्रधावताम्:
     fix:
       1: { gloss: "all around" }
@@ -2283,6 +2282,10 @@
       - { form: अधिकः, lemma: अधिक, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "superior (in strength)" }
 
 '6.67.4':
+  जुहुवेन्द्रजित्:
+    split:
+      - { form: "जुहुवे", lemma: "हु", member: true, gloss: "offered" }
+      - { form: "इन्द्रजित्", lemma: "इन्द्रजित्", a: "प्रथमा एकवचन पुंलिङ्ग", gloss: "Indrajit" }
   तथोक्तो:
     fix:
       2: { lemma: वच्, a: प्रथमा एकवचन पुंलिङ्ग क्त, gloss: "addressed" }
@@ -2307,13 +2310,6 @@
     fix:
       1: { gloss: "duly, by the rite" }
       2: { gloss: "the fire" }
-  जुहुवे:
-    fix:
-      1: { a: लिट् प्रथमपुरुष एकवचन आत्मनेपद, gloss: "offered oblations into" }
-  न्द्रजित्:
-    split:
-      - { form: इन्द्रजित्, lemma: इन्द्रजित्, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Indrajit" }
-    note: "The text divides जुहुवेन्द्रजित् (जुहुवे + इन्द्रजित्) after the sandhi vowel, leaving न्द्रजित्; the word is इन्द्रजित्."
 
 '6.72.18':
   राघवस्तु:
@@ -2618,14 +2614,10 @@
       - { form: तले, lemma: तल, a: सप्तमी एकवचन नपुंसकलिङ्ग, gloss: "on the surface (on the ground)" }
 
 '6.79.5':
-  रावणस्तु:
+  रावणेस्तु:
     split:
-      - { form: रावणेः, lemma: रावणि, a: षष्ठी एकवचन पुंलिङ्ग, gloss: "of Rāvaṇi (Indrajit)" }
-      - { form: तु, lemma: तु, a: अव्यय, gloss: "and, now" }
-    note: >-
-      The text prints रावणस्तु, but Rāvaṇa is not the one who reports: the
-      subject of न्यवेदयत is विभीषणः, and the head cut off is Indrajit's. Read
-      रावणेस्तु (रावणेः, "of Rāvaṇa's son") with शिरः.
+      - { form: "रावणेः", lemma: "रावणि", a: "षष्ठी एकवचन पुंलिङ्ग", gloss: "of Rāvaṇi (Indrajit)" }
+      - { form: "तु", lemma: "तु", a: "अव्यय", gloss: "but" }
   शिरश्छिन्नं:
     fix:
       1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "head" }
@@ -2694,16 +2686,13 @@
       - { form: उपधारय, lemma: उपधृ, a: लोट् मध्यमपुरुष एकवचन परस्मैपद, gloss: "know, take it" }
 
 '6.80.1':
+  पौलस्त्यसचिवाः:
+    split:
+      - { form: "पौलस्त्य", lemma: "पौलस्त्य", member: true }
+      - { form: "सचिवाः", lemma: "सचिव", a: "प्रथमा बहुवचन पुंलिङ्ग" }
   ततः:
     fix:
       1: { gloss: "then" }
-  पौलस्त्य:
-    fix:
-      1: { member: true, gloss: "Paulastya (Rāvaṇa, of Pulastya's line)" }
-    note: "पौलस्त्यसचिवाः, 'Paulastya's ministers', a compound the text prints in two words."
-  सचिवाः:
-    fix:
-      1: { gloss: "ministers" }
   चेन्द्रजितं:
     fix:
       2: { gloss: "Indrajit" }

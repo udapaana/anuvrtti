@@ -28,7 +28,9 @@ verses, and has long stretches of Vedānta on some; many chapters have only a fe
 of his. Where the slice has nothing on a verse, translate from the Sanskrit alone.
 
 Sections whose id ends in x (`adi-1-147-8x`) name the speaker: वैशम्पायन उवाच is
-"Vaiśaṃpāyana said", with no colon and no note.
+"Vaiśaṃpāyana said", with no colon and no note. What is said after it stands without
+outer quotation marks; a speech within that has double ones, and a speech within the
+speech single ones.
 
 ## The output
 
