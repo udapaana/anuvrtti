@@ -1,0 +1,863 @@
+{
+  "summary": "Draft, then verify, a translation of a whole text, a batch of parts at a time",
+  "agentCount": 10,
+  "logs": [],
+  "result": [
+    {
+      "parts": [
+        "1.1",
+        "1.2",
+        "1.3"
+      ],
+      "faults": [
+        {
+          "id": "1.3.3",
+          "what": "sumahat was joined to vīrya (\"his very great might\"). G. takes it with janma, as the pāda division also suggests. Now \"Rāma's very great birth, his might\", with a note."
+        },
+        {
+          "id": "1.2.14",
+          "what": "The note gave the blessing on Rāma as T.'s own reading. T. only quotes it from the Tīrtha and argues against it. Now given to G., with T. quoting and rejecting it."
+        },
+        {
+          "id": "1.2.39",
+          "what": "The relative construction was misread (\"What the great seer sang ... is his grief\"). Now \"The grief that the great seer sang ... has, by being uttered again, become a śloka\"."
+        },
+        {
+          "id": "1.1.32",
+          "what": "The second ca was left untranslated. T. takes it as adding Bharata; [Bharata] is now in the text and explained in the note."
+        },
+        {
+          "id": "1.1.34",
+          "what": "akṣayasāyakau was \"arrows never fail\", which reads as never missing. T. and G. have arrows that are not used up; now \"never run out\"."
+        },
+        {
+          "id": "1.1.68",
+          "what": "The note said that T. and G. both call the active ending of pramumoda irregular. T. does; G. justifies it by grammar."
+        },
+        {
+          "id": "1.1.56",
+          "what": "didṛkṣuḥ was \"wishing to find\", with a note giving the right sense. Now \"wishing to see\", and the note is dropped."
+        },
+        {
+          "id": "1.1.15",
+          "what": "ekapriyadarśana did not match its rendering in 1.1.3 and had lost eka. Now \"a man whose look gives nothing but pleasure\"."
+        },
+        {
+          "id": "1.2.17",
+          "what": "The note said that tantrī is the lute for both commentators. For G. it is the string of the lute."
+        },
+        {
+          "id": "1.2.1, 1.2.12, 1.2.31, 1.3.1",
+          "what": "dharmātman was \"whose self is dharma\". Now \"righteous\", as in most of the finished parts. 1.2.31 (\"who has virtues in the world\") was also reworded."
+        }
+      ],
+      "sanskrit": [
+        {
+          "id": "1.1.14",
+          "what": "सर्वशास्त्रार्थतत्त्वज्ञ should be -तत्त्वज्ञः (before स्मृतिमान् the visarga may drop in sandhi, but the word is nominative)."
+        },
+        {
+          "id": "1.1.32",
+          "what": "एकाग्रे will not construe. T. and G. read एकाग्रः (एकाग्रो). Said in the note."
+        },
+        {
+          "id": "1.1.33",
+          "what": "अगस्त्य भ्रातरं is a compound printed as two words. G. too explains the missing sandhi, but as अगस्त्यभ्राता."
+        },
+        {
+          "id": "1.1.61",
+          "what": "उन्मुहम् will not construe. G. reads उन्मुक्तम्. Said in the note."
+        },
+        {
+          "id": "1.1.71",
+          "what": "निरायमो should be निरामयो, as in T. and G. A plain misprint, so taken out of the note."
+        },
+        {
+          "id": "1.1.73",
+          "what": "चाग्रिजं should be चाग्निजं."
+        },
+        {
+          "id": "1.2.28",
+          "what": "उपश्लोकम् is printed as one word. T. and G. have उप श्लोकम्. Said in the note."
+        },
+        {
+          "id": "1.3.2",
+          "what": "संयन्मुनिः should be सम्यङ्मुनिः (सम्यक्). A plain misprint, so taken out of the note."
+        },
+        {
+          "id": "1.3.10",
+          "what": "नन्दिग्राम निवासनम् is a compound printed as two words."
+        },
+        {
+          "id": "1.3.11",
+          "what": "अनसूयासमस्यां should be -समास्यां, as in T. and G."
+        },
+        {
+          "id": "1.3.14",
+          "what": "शर्बर्या should be शबर्या."
+        },
+        {
+          "id": "1.3.27",
+          "what": "बिभीषणाभिषेकं should be विभीषणाभिषेकं; 1.3.25 has विभीषणेन."
+        }
+      ],
+      "doubts": [
+        {
+          "id": "1.1.1-1.1.9",
+          "what": "G.'s notes on these verses are missing from the slice, so they were checked against T. alone."
+        },
+        {
+          "id": "1.1.61",
+          "what": "yadṛcchayā: no gloss survives in the slice. \"Of his own choice\" is kept, but it could go with unmukta (\"without effort\") or with yantriṇaḥ."
+        },
+        {
+          "id": "1.1.71",
+          "what": "There is no verb. The present is kept; T. supplies a future and G. a past, and the note gives both."
+        },
+        {
+          "id": "1.2.3",
+          "what": "muhūrtam is taken with gate, as in G. T. makes it the time the sage stayed at home. The note gives T.'s view."
+        },
+        {
+          "id": "1.2.24",
+          "what": "The text has Vālmīki ask Brahmā about his well-being (G.). T. has Brahmā ask the sage. The note gives T.'s view."
+        },
+        {
+          "id": "1.2.39",
+          "what": "bhūyaḥ is taken with \"uttered again\" (G. and the Tīrtha). T. rejects this and takes it with śokaḥ. The note gives both."
+        },
+        {
+          "id": "1.3.25",
+          "what": "vadhopāyanivedana: neither commentator's gloss in the slice is clear about who tells the means of killing, so the English leaves it open."
+        }
+      ]
+    },
+    {
+      "parts": [
+        "1.4",
+        "1.5",
+        "1.6",
+        "1.7",
+        "1.8"
+      ],
+      "faults": [
+        {
+          "id": "1.8.8",
+          "what": "nānyam (masculine) was given as \"nothing else\"; it is \"no one else\", and G. glosses it as village and villagers. Text and note corrected."
+        },
+        {
+          "id": "1.7.17",
+          "what": "mantrahitair niviṣṭaiḥ was given as \"given to counsel and to [his] good, settled\". Now \"good in counsel, intent\"."
+        },
+        {
+          "id": "1.5.16",
+          "what": "The seven-storeyed vimāna was credited to T. and G.; only T. clearly says it (G.'s quotation is garbled). \"Eight squares to a side\" was also not what G. says. Both corrected."
+        },
+        {
+          "id": "1.7.10",
+          "what": "The note gave G. as saying \"the man's means\"; he has śakti, \"power\"."
+        },
+        {
+          "id": "1.6.16",
+          "what": "\"In the four orders, counting the foremost\" was obscure; now \"In the orders, of which the foremost makes the fourth\"."
+        },
+        {
+          "id": "1.4.4",
+          "what": "The accusatives were turned into a \"that\" clause (\"he saw that Kuśa and Lava knew dharma\"), leaving the other epithets loose. Now \"he saw Kuśa and Lava, king's sons of fame who knew dharma\"."
+        },
+        {
+          "id": "1.7.3",
+          "what": "\"were approved by him\" made a predicate of the attributive abhimatau; now \"He had two approved officiating priests\"."
+        },
+        {
+          "id": "1.6.22",
+          "what": "sā purī was left out of the translation; restored, with [was full] supplied from the next verse."
+        },
+        {
+          "id": "1.4.2",
+          "what": "The note's \"the second is, for some...\" did not say which word T. was explaining; it now says that this is about \"what was to come\"."
+        },
+        {
+          "id": "1.4.14",
+          "what": "Notes that only recorded misprints of our Sanskrit (here and at 1.4.22) were removed, as the brief asks. Smaller corrections: 1.4.11, 1.4.17, 1.5.12, 1.5.18 (irregular form credited to G.), 1.5.20, 1.6.10, 1.6.13, 1.6.20, 1.8.4, 1.8.15, 1.8.19."
+        }
+      ],
+      "sanskrit": [
+        {
+          "id": "1.4.6",
+          "what": "पौलस्त्य वधम् is one compound, पौलस्त्यवधम्."
+        },
+        {
+          "id": "1.4.14",
+          "what": "साध्वित्य्तावूचतुः is a misprint; the subject is plural (मुनयः सर्वे), so साध्विति तावूचुः. G. has ऊचुः."
+        },
+        {
+          "id": "1.4.22",
+          "what": "सकुशीलवौ should be two words, स कुशीलवौ."
+        },
+        {
+          "id": "1.4.26",
+          "what": "पार्थिवलक्ष्मणान्वितौ: T. and G. both have पार्थिवलक्षणान्वितौ. लक्ष्मण can mean \"mark\", so this may be a true reading; check it against the edition."
+        },
+        {
+          "id": "1.4.27",
+          "what": "रामवचः प्रचोदितौ is one compound, रामवचःप्रचोदितौ."
+        },
+        {
+          "id": "1.5.1",
+          "what": "सर्वापूर्वम् is probably सर्वा पूर्वम्; T. takes it as one word, an adverb."
+        },
+        {
+          "id": "1.5.15",
+          "what": "प्रसादै should be प्रासादै (so T. and G.)."
+        },
+        {
+          "id": "1.6.2",
+          "what": "लोकृषु should be लोकेषु."
+        },
+        {
+          "id": "1.6.5",
+          "what": "श्रेष्ठेन्द्रेण इवामरावती: T. has श्रेष्ठा इन्द्रेणेवामरावती. Ours scans, with sandhi across the quarter, so it may be a true reading and not a misprint."
+        },
+        {
+          "id": "1.6.6",
+          "what": "धर्मात्मना should be धर्मात्मानो; तुष्टाधनैः should be तुष्टा धनैः."
+        },
+        {
+          "id": "1.6.19",
+          "what": "संपूर्णाकृतविद्यानां should be संपूर्णा कृतविद्यानां."
+        },
+        {
+          "id": "1.6.20",
+          "what": "पूर्णाहरिहयोपमैः should be पूर्णा हरिहयोपमैः."
+        },
+        {
+          "id": "1.6.24",
+          "what": "दृढतोरणार्गलाम्गृहैर् should be दृढतोरणार्गलां गृहैर्."
+        },
+        {
+          "id": "1.7.3",
+          "what": "तस्यास्ताम् is तस्य आस्ताम् with irregular (double) sandhi, or a slip in the text."
+        },
+        {
+          "id": "1.7.17",
+          "what": "मन्त्रहितैर्निविष्टैः: T. and G. both have मन्त्रहिते (T. with निविष्टैः), which gives the better sense. Check against the edition."
+        },
+        {
+          "id": "1.8.1",
+          "what": "एवं प्रभावस्य is one compound, एवंप्रभावस्य."
+        }
+      ],
+      "doubts": [
+        {
+          "id": "1.4.2",
+          "what": "prabhuḥ is taken with kaḥ, as T. and G. do; it could be Vālmīki. The note says so."
+        },
+        {
+          "id": "1.4.26",
+          "what": "The construction of tat and mamāpi is disputed between T. and G. The text follows neither exactly; the note gives both."
+        },
+        {
+          "id": "1.4.27",
+          "what": "bubhūṣayā follows T.; G. has two other senses, given in the note."
+        },
+        {
+          "id": "1.5.1",
+          "what": "Read as sarvā pūrvam against T.; kṛtsnā then repeats sarvā. G. is missing from the slice here."
+        },
+        {
+          "id": "1.5.10",
+          "what": "T. is missing from the slice; the verse rests on G."
+        },
+        {
+          "id": "1.7.14",
+          "what": "gurau guṇagṛhītāḥ: G.'s note is garbled at this word. Only \"gurau = guruṣu\" and \"not seeing a fault\" can be read; the sense given is partly inferred."
+        },
+        {
+          "id": "1.7.17",
+          "what": "mantrahitaiḥ \"good in counsel\" rests on our reading alone; no commentator has it."
+        },
+        {
+          "id": "1.8.5",
+          "what": "The verse is elliptical; [means] is supplied from T. and G., who read ayam as the plan for a son that the priests prescribed."
+        }
+      ]
+    },
+    {
+      "parts": [
+        "1.9",
+        "1.10",
+        "1.11",
+        "1.12"
+      ],
+      "faults": [
+        {
+          "id": "1.9.5",
+          "what": "\"honoured [by us]\" stood last and read as describing Ṛśyaśṛṅga; satkṛtāḥ is the women. Moved to the front of the sentence."
+        },
+        {
+          "id": "1.9.13",
+          "what": "\"[he now saw]\" was supplied without need. By G.'s construction the first half is a complete nominal sentence, with adṛṣṭarūpāḥ as predicate, and gives the reason for the affection. Text and note corrected."
+        },
+        {
+          "id": "1.10.5",
+          "what": "The ca of \"and for the continuance of the family\" was dropped and \"my\" was added without brackets. Restored, with T.'s explanation of ca."
+        },
+        {
+          "id": "1.10.9",
+          "what": "The note left out that T. and G. both take kāma here as the desired sacrifice. Added."
+        },
+        {
+          "id": "1.11.7",
+          "what": "dharmārthasahitam was rendered \"with his aim\"; \"his\" is not in the Sanskrit. Now \"joined with dharma and with purpose\"."
+        },
+        {
+          "id": "1.12.3",
+          "what": "The hindrance was ascribed alike to T. and G.; T. has brahmarākṣasas and the like, G. rākṣasas. Corrected."
+        },
+        {
+          "id": "1.12.11",
+          "what": "bahuśobhanam was rendered adverbially, \"in great splendour\". It agrees with annam in 1.12.12; now \"very splendid ... food\", and the note says so."
+        },
+        {
+          "id": "1.12.32",
+          "what": "The note gave T. and G. as agreed on antikāt. T. takes it of the place of sacrifice, G. of the things brought near. Corrected."
+        },
+        {
+          "id": "1.12.1",
+          "what": "The subject \"He\" had no antecedent at the start of the chapter; now \"[The king]\"."
+        },
+        {
+          "id": "1.9.4",
+          "what": "G.'s joining of kṣipram with the bringing, against the text's joining with the decision, was not mentioned. Added."
+        }
+      ],
+      "sanskrit": [
+        {
+          "id": "1.9.1",
+          "what": "यथर्ष्यशृङ्ग: has ऋष्य-, where the other verses have ऋश्यशृङ्ग"
+        },
+        {
+          "id": "1.9.10",
+          "what": "कदा चित्तं should be कदाचित् तं (कदाचित्तं)"
+        },
+        {
+          "id": "1.10.6",
+          "what": "शान्ता भर्तारम् should be the compound शान्ताभर्तारम्, as T. has it"
+        },
+        {
+          "id": "1.11.12",
+          "what": "प्राप्यसे is probably for प्राप्स्यसे, the future T. has on the same line in his eighth chapter"
+        },
+        {
+          "id": "1.12.17",
+          "what": "निमन्त्रयस्य should be निमन्त्रयस्व, as G. has it"
+        },
+        {
+          "id": "1.12.23",
+          "what": "सौराष्ठ्रेयान् should be सौराष्ट्रेयान्"
+        },
+        {
+          "id": "1.12.33",
+          "what": "दिवस नक्षत्रे should be the compound दिवसनक्षत्रे (G. glosses शुभे दिवसे, शुभे नक्षत्रे)"
+        }
+      ],
+      "doubts": [
+        {
+          "id": "1.9.30",
+          "what": "Which brahmin's anger is meant: Ṛśyaśṛṅga or Vibhāṇḍaka (G.), or both (T.). Left open in the text, both given in the note."
+        },
+        {
+          "id": "1.10.4",
+          "what": "aṅgasya rājñaḥ: \"King Aṅga\" (T.) or \"the king of the Aṅgas\" (G.). The text follows T."
+        },
+        {
+          "id": "1.11.16",
+          "what": "The first half may be a question expecting no (T.); the text keeps the plain conditional."
+        },
+        {
+          "id": "1.12.19",
+          "what": "pūrvasaṃbandhin: old friend (G.) or future kinsman (T.). \"One with an old connection\" leans to G."
+        }
+      ]
+    },
+    {
+      "parts": [
+        "1.13",
+        "1.14",
+        "1.15",
+        "1.16"
+      ],
+      "faults": [
+        {
+          "id": "1.13.32",
+          "what": "The note gave G. as saying the horse's omentum is cut up on a mat of reed. G. ends by doubting that reading, because the sutra uses the mat for laying down the horse, and he also offers 'on a branch of reed'. The note now says so."
+        },
+        {
+          "id": "1.14.21",
+          "what": "The note said tam 'him' is said twice, but our text opens with tad, not tam. The remark is now tied to the commentators' reading."
+        },
+        {
+          "id": "1.15.24",
+          "what": "atmanah 'for yourself' was left out. The line now reads 'Take for yourself this milk-rice, which brings a son.'"
+        },
+        {
+          "id": "1.15.13",
+          "what": "svayam ... pragrhya was given as 'held in its own two arms'. Now 'it had itself taken up in its two arms'."
+        },
+        {
+          "id": "1.14.18",
+          "what": "The epithets of the king ran on after his name and could be read with the wives. The sentence is now divided, and the note says how the Sanskrit is built. The fourfold purpose is in both T. and G., not G. alone."
+        },
+        {
+          "id": "1.13.19",
+          "what": "karitah was given as 'made by' the learned men, though the craftsmen made the posts (1.13.20). Now they 'had all these made'."
+        },
+        {
+          "id": "1.13.23",
+          "what": "cityah was treated as a missing noun and supplied as '[fire]'. It is the word for the fire-altar, so the bracket is gone."
+        },
+        {
+          "id": "1.13.9",
+          "what": "The verb 'ate', which this verse lacks, is now in brackets."
+        },
+        {
+          "id": "1.13.45",
+          "what": "'You must now do' had a 'now' the Sanskrit lacks, and was too strong for arhasi. Corrected here; 'must' was also changed to 'should' in 1.14.11."
+        },
+        {
+          "id": "1.16.17",
+          "what": "The note did not say who 'they' are. It now says that T. and G. read te and mean the chiefs named earlier, in verses our text does not have."
+        }
+      ],
+      "sanskrit": [
+        {
+          "id": "1.13.24",
+          "what": "जल चराश्च should be जलचराश्च (compound split)"
+        },
+        {
+          "id": "1.13.29",
+          "what": "ऋत्विक्परम संपन्नः should be ऋत्विक्परमसंपन्नः (compound split)"
+        },
+        {
+          "id": "1.14.3",
+          "what": "पुत्र कारणात् should be पुत्रकारणात् (compound split)"
+        },
+        {
+          "id": "1.14.11",
+          "what": "तन्मनन्नो should be तन्महन्नो (misprint)"
+        },
+        {
+          "id": "1.14.14",
+          "what": "मृतुर्नान्यो should be मृत्युर्नान्यो (misprint)"
+        },
+        {
+          "id": "1.16.5",
+          "what": "ऋष्कविद्याधरीषु should be ऋक्षविद्याधरीषु; the variants in G.'s apparatus also have ऋक्षी (misprint)"
+        }
+      ],
+      "doubts": [
+        {
+          "id": "1.13.18",
+          "what": "The compound bahuvyastaparigrahau is disputed: T. takes the arm-span as the size of the two posts, G. as the space between posts. The English is neutral and the note gives both."
+        },
+        {
+          "id": "1.13.28",
+          "what": "Who is joined to the horse, and with whom, is disputed. The English follows our hayena; the note gives T.'s two views of the wives and G.'s reading hastena."
+        },
+        {
+          "id": "1.13.29",
+          "what": "G.'s word tejani, for the part that stands in place of the omentum, is not certain in sense, so the note does not translate it."
+        },
+        {
+          "id": "1.15.6",
+          "what": "varadanena is an instrumental, taken as 'when the boon was given'. 'By reason of the boon' is also possible, and the slice does not settle it."
+        },
+        {
+          "id": "1.16.17",
+          "what": "The syntax is loose: a neuter prasutani with satam, then a masculine plural subject for babhuvuh. The English takes 'they' as the monkeys just counted, against T. and G."
+        }
+      ]
+    },
+    {
+      "parts": [
+        "1.17",
+        "1.18",
+        "1.19",
+        "1.20",
+        "1.21"
+      ],
+      "faults": [
+        {
+          "id": "1.19.11",
+          "what": "prīti was given as 'joy ... in him' with the supplied words unbracketed, and the accusatives jyeṣṭhaṃ dharmapradhānam were made a sentence of their own. Now 'my love is greatest [for him]. You should not take Rāma, the eldest, in whom dharma is foremost.'"
+        },
+        {
+          "id": "1.17.30",
+          "what": "The seers were a second object of 'spoke'. T. joins them with samāgamya: he met Vasiṣṭha and the seers and spoke of their welfare. Text and note corrected."
+        },
+        {
+          "id": "1.21.16",
+          "what": "'They are to be given to you' hid the missing verb. Now '[It is my intention] to give them to you', the words T. supplies, in brackets."
+        },
+        {
+          "id": "1.21.7",
+          "what": "The note explained śobhayānau as for śobhayantau. G. says the m before -āna is missing: it is for śobhayamānau. Corrected."
+        },
+        {
+          "id": "1.17.9",
+          "what": "The note gave only G.'s shares. T. makes each of the two an eighth of the milk-rice. Added."
+        },
+        {
+          "id": "1.18.9",
+          "what": "G. makes 'by me' the agent and the splendour the means of guptaḥ ('guarded by me with divine splendour'); this was missing. T.'s remark on the plural was also misstated: he means the army of Mārīca and Subāhu. Both corrected in the note."
+        },
+        {
+          "id": "1.17.11",
+          "what": "The note made Vasiṣṭha the doer of akarot. G. has the king as doer, acting through his priest. Corrected."
+        },
+        {
+          "id": "1.18.15",
+          "what": "sthiram stood with the fame alone. T. takes it with both the gaining of dharma and the fame. Text and note corrected."
+        },
+        {
+          "id": "1.19.25",
+          "what": "The note gave the further line (otherwise he will entreat the sage) to both T. and G. In the slice it is seen only in T. Corrected."
+        },
+        {
+          "id": "1.21.5",
+          "what": "The drums of the gods were made an accompaniment ('with the sound'), as in the commentators' reading. Our text has a nominative, so it is now one of three things that happened."
+        }
+      ],
+      "sanskrit": [
+        {
+          "id": "1.17.23",
+          "what": "महातेजो for महातेजा (not in the drafter's list)"
+        },
+        {
+          "id": "1.17.11",
+          "what": "नाम कर्म for नामकर्म"
+        },
+        {
+          "id": "1.17.26",
+          "what": "तदा stands twice in the verse"
+        },
+        {
+          "id": "1.17.29",
+          "what": "शास्त्रदृष्ट्तेन for शास्त्रदृष्टेन"
+        },
+        {
+          "id": "1.17.30",
+          "what": "तान्यथा न्यायं for तान्यथान्यायं"
+        },
+        {
+          "id": "1.18.4",
+          "what": "आतिष्ठ for आतिष्ठे (T. and G. have आतिष्ठे)"
+        },
+        {
+          "id": "1.18.11",
+          "what": "कथं चन for कथंचन; also के चन in 1.20.11 and के चित् in 1.20.12, if the site joins these"
+        },
+        {
+          "id": "1.18.16",
+          "what": "वसिष्ठ प्रमुखाः for वसिष्ठप्रमुखाः"
+        },
+        {
+          "id": "1.19.1",
+          "what": "राजशार्दूल for राजशार्दूलो"
+        },
+        {
+          "id": "1.19.3",
+          "what": "योधाहं for योद्धाहं"
+        },
+        {
+          "id": "1.19.6",
+          "what": "राम नेतुम् for रामं नेतुम्"
+        },
+        {
+          "id": "1.19.12",
+          "what": "किं वीर्या and कथं प्रमाणाः for किंवीर्या and कथंप्रमाणाः"
+        },
+        {
+          "id": "1.19.18",
+          "what": "सुमहा बलौ for सुमहाबलौ"
+        },
+        {
+          "id": "1.19.20",
+          "what": "पतग पन्नगाः for पतगपन्नगाः"
+        },
+        {
+          "id": "1.20.1",
+          "what": "प्रत्युवच for प्रत्युवाच"
+        },
+        {
+          "id": "1.20.2",
+          "what": "रागवाणाम् for राघवाणाम्"
+        },
+        {
+          "id": "1.20.15",
+          "what": "परम भास्वरम् for परमभास्वरम्"
+        },
+        {
+          "id": "1.20.19",
+          "what": "एवं वीर्यो for एवंवीर्यो"
+        },
+        {
+          "id": "1.21.9",
+          "what": "मधुरा वाणीं for मधुरां वाणीं"
+        },
+        {
+          "id": "1.21.13",
+          "what": "प्रतिपत्तव्यो for प्रतिपत्तव्ये (probable; the verse will not construe as printed)"
+        }
+      ],
+      "doubts": [
+        {
+          "id": "1.17.8",
+          "what": "T.'s note on caturbhāga ('a part less by a fourth') is garbled and stays out of the note."
+        },
+        {
+          "id": "1.17.9",
+          "what": "G.'s compound gives 'a fourth and an eighth'; that these go to Lakṣmaṇa and Śatrughna in that order is an inference."
+        },
+        {
+          "id": "1.18.9",
+          "what": "divyena svena tejasā may go with guptaḥ (so G.) or with śaktaḥ. The text keeps the second, the note gives the first; T.'s note here is mostly lost."
+        },
+        {
+          "id": "1.21.13",
+          "what": "pratipattavye is a conjecture. The slice preserves neither commentator on this word or on dākṣiṇya, given as 'skill', which could be 'courtesy'."
+        }
+      ]
+    }
+  ],
+  "workflowProgress": [
+    {
+      "type": "workflow_phase",
+      "index": 1,
+      "title": "Draft"
+    },
+    {
+      "type": "workflow_phase",
+      "index": 2,
+      "title": "Verify"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 1,
+      "label": "draft 1.1 1.2 1.3",
+      "phaseIndex": 1,
+      "phaseTitle": "Draft",
+      "agentId": "ac13c1a625ba1f8f8",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798474935951,
+      "queuedAt": 1798474935939,
+      "attempt": 1,
+      "lastToolName": "SubagentHandback",
+      "lastToolSummary": "Written, with the brief's check ok for each file: - /home/u…",
+      "promptPreview": "Read work/translate/ramayana/brief.md and follow it exactly. Translate these parts:\n  part 1.1: Sanskrit work/translate/ramayana/verses/1.1.txt, commentary work/translate/ramayana/slices/1.1.txt → work/translate/ramayana/out/1.1.yaml\n  part 1.2: Sanskrit work/translate/ramayana/verses/1.2.txt, commentary work/translate/ramayana/slices/1.2.txt → work/translate/ramayana/out/1.2.yaml\n  part 1.3: Sans…",
+      "promptFramed": true,
+      "lastProgressAt": 1798475183498,
+      "tokens": 316125,
+      "toolCalls": 23,
+      "durationMs": 247546,
+      "resultPreview": "Written, with the brief's check ok for each file:\n- /home/user/anuvrtti/work/translate/ramayana/out/1.1.yaml (79/79)\n- /home/user/anuvrtti/work/translate/ramayana/out/1.2.yaml (41/41)\n- /home/user/anuvrtti/work/translate/ramayana/out/1.3.yaml (29/29)\n\nSlices:\n- 1.1: Govindarāja's notes begin only at about 1.1.10, so 1.1.1-9 rest on the Tilaka alone.\n- 1.2, 1.3: both commentators are present.\n\nMisp…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 2,
+      "label": "draft 1.4 1.5 1.6 1.7 1.8",
+      "phaseIndex": 1,
+      "phaseTitle": "Draft",
+      "agentId": "aaa850ff9d2e43938",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798474935951,
+      "queuedAt": 1798474935939,
+      "attempt": 1,
+      "lastToolName": "SubagentHandback",
+      "lastToolSummary": "Written: /home/user/anuvrtti/work/translate/ramayana/out/1.…",
+      "promptPreview": "Read work/translate/ramayana/brief.md and follow it exactly. Translate these parts:\n  part 1.4: Sanskrit work/translate/ramayana/verses/1.4.txt, commentary work/translate/ramayana/slices/1.4.txt → work/translate/ramayana/out/1.4.yaml\n  part 1.5: Sanskrit work/translate/ramayana/verses/1.5.txt, commentary work/translate/ramayana/slices/1.5.txt → work/translate/ramayana/out/1.5.yaml\n  part 1.6: Sans…",
+      "promptFramed": true,
+      "lastProgressAt": 1798475201746,
+      "tokens": 239030,
+      "toolCalls": 19,
+      "durationMs": 265793,
+      "resultPreview": "Written: /home/user/anuvrtti/work/translate/ramayana/out/1.4.yaml, 1.5.yaml, 1.6.yaml, 1.7.yaml, 1.8.yaml. The brief's check gives ok for all five (27, 23, 24, 17, 23 ids).\n\nGaps in the slices\n- G. on 1.4.1 and on 1.5.1–4 is missing. Those verses rest on T. and the Sanskrit.\n- T. on 1.5.10 is missing.\n- G. on 1.7.14 is garbled.\n\nLikely misprints in our Sanskrit (translated as meant)\n- 1.4.6: पौलस्…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 3,
+      "label": "draft 1.9 1.10 1.11 1.12",
+      "phaseIndex": 1,
+      "phaseTitle": "Draft",
+      "agentId": "a9e54b376698fc472",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798474935952,
+      "queuedAt": 1798474935939,
+      "attempt": 1,
+      "lastToolName": "SubagentHandback",
+      "lastToolSummary": "I wrote all four files, and each passes the brief's check: …",
+      "promptPreview": "Read work/translate/ramayana/brief.md and follow it exactly. Translate these parts:\n  part 1.9: Sanskrit work/translate/ramayana/verses/1.9.txt, commentary work/translate/ramayana/slices/1.9.txt → work/translate/ramayana/out/1.9.yaml\n  part 1.10: Sanskrit work/translate/ramayana/verses/1.10.txt, commentary work/translate/ramayana/slices/1.10.txt → work/translate/ramayana/out/1.10.yaml\n  part 1.11:…",
+      "promptFramed": true,
+      "lastProgressAt": 1798475130116,
+      "tokens": 208691,
+      "toolCalls": 21,
+      "durationMs": 194162,
+      "resultPreview": "I wrote all four files, and each passes the brief's check:\n- /home/user/anuvrtti/work/translate/ramayana/out/1.9.yaml (ok, 32 entries)\n- /home/user/anuvrtti/work/translate/ramayana/out/1.10.yaml (ok, 29)\n- /home/user/anuvrtti/work/translate/ramayana/out/1.11.yaml (ok, 21)\n- /home/user/anuvrtti/work/translate/ramayana/out/1.12.yaml (ok, 34)\n\nBoth commentaries have text for all four parts. OCR gaps …"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 4,
+      "label": "draft 1.13 1.14 1.15 1.16",
+      "phaseIndex": 1,
+      "phaseTitle": "Draft",
+      "agentId": "a5283e57daf0dd1d9",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798474935952,
+      "queuedAt": 1798474935939,
+      "attempt": 1,
+      "lastToolName": "SubagentHandback",
+      "lastToolSummary": "Written: /home/user/anuvrtti/work/translate/ramayana/out/1.…",
+      "promptPreview": "Read work/translate/ramayana/brief.md and follow it exactly. Translate these parts:\n  part 1.13: Sanskrit work/translate/ramayana/verses/1.13.txt, commentary work/translate/ramayana/slices/1.13.txt → work/translate/ramayana/out/1.13.yaml\n  part 1.14: Sanskrit work/translate/ramayana/verses/1.14.txt, commentary work/translate/ramayana/slices/1.14.txt → work/translate/ramayana/out/1.14.yaml\n  part 1…",
+      "promptFramed": true,
+      "lastProgressAt": 1798475159533,
+      "tokens": 225540,
+      "toolCalls": 26,
+      "durationMs": 223579,
+      "resultPreview": "Written: /home/user/anuvrtti/work/translate/ramayana/out/1.13.yaml (46), 1.14.yaml (21), 1.15.yaml (28), 1.16.yaml (20). The brief's check gives \"ok\" for all four. No commentary slice was empty for these chapters.\n\nMisprints in our Sanskrit (translated as meant):\n1.13.24 जल चराः for जलचराः\n1.13.29 ऋत्विक्परम संपन्नः for ऋत्विक्परमसंपन्नः\n1.14.3 पुत्र कारणात् for पुत्रकारणात्\n1.14.11 तन्मनन्नो for …"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 5,
+      "label": "draft 1.17 1.18 1.19 1.20 1.21",
+      "phaseIndex": 1,
+      "phaseTitle": "Draft",
+      "agentId": "a64bf5ba314c642fb",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798474935952,
+      "queuedAt": 1798474935939,
+      "attempt": 1,
+      "lastToolName": "SubagentHandback",
+      "lastToolSummary": "Parts 1.17 to 1.21 are written to /home/user/anuvrtti/work/…",
+      "promptPreview": "Read work/translate/ramayana/brief.md and follow it exactly. Translate these parts:\n  part 1.17: Sanskrit work/translate/ramayana/verses/1.17.txt, commentary work/translate/ramayana/slices/1.17.txt → work/translate/ramayana/out/1.17.yaml\n  part 1.18: Sanskrit work/translate/ramayana/verses/1.18.txt, commentary work/translate/ramayana/slices/1.18.txt → work/translate/ramayana/out/1.18.yaml\n  part 1…",
+      "promptFramed": true,
+      "lastProgressAt": 1798475161546,
+      "tokens": 240780,
+      "toolCalls": 29,
+      "durationMs": 225591,
+      "resultPreview": "Parts 1.17 to 1.21 are written to /home/user/anuvrtti/work/translate/ramayana/out/1.17.yaml, 1.18.yaml, 1.19.yaml, 1.20.yaml and 1.21.yaml. The brief's check says ok for all five (39, 20, 25, 19 and 19 ids). No part of a slice was empty, but the OCR drops some lines of notes in each.\n\nUnsure:\n1.17.8: T.'s note on caturbhāga (\"a part less by a fourth\") is garbled and left out; only G. is given.\n1.1…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 6,
+      "label": "verify 1.9 1.10 1.11 1.12",
+      "phaseIndex": 2,
+      "phaseTitle": "Verify",
+      "agentId": "a8d7e07feee8aacfb",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798475130124,
+      "queuedAt": 1798475130119,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Read work/translate/ramayana/brief.md. Another translator has drafted these parts:\n  part 1.9: Sanskrit work/translate/ramayana/verses/1.9.txt, commentary work/translate/ramayana/slices/1.9.txt → work/translate/ramayana/out/1.9.yaml\n  part 1.10: Sanskrit work/translate/ramayana/verses/1.10.txt, commentary work/translate/ramayana/slices/1.10.txt → work/translate/ramayana/out/1.10.yaml\n  part 1.11: …",
+      "promptFramed": true,
+      "lastProgressAt": 1798475242980,
+      "tokens": 187366,
+      "toolCalls": 20,
+      "durationMs": 112855,
+      "resultPreview": "{\"faults\":[{\"id\":\"1.9.5\",\"what\":\"\\\"honoured [by us]\\\" stood last and read as describing Ṛśyaśṛṅga; satkṛtāḥ is the women. Moved to the front of the sentence.\"},{\"id\":\"1.9.13\",\"what\":\"\\\"[he now saw]\\\" was supplied without need. By G.'s construction the first half is a complete nominal sentence, with adṛṣṭarūpāḥ as predicate, and gives the reason for the affection. Text and note corrected.\"},{\"id\":\"…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 7,
+      "label": "verify 1.13 1.14 1.15 1.16",
+      "phaseIndex": 2,
+      "phaseTitle": "Verify",
+      "agentId": "a23c19e9d5190266d",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798475159539,
+      "queuedAt": 1798475159535,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Read work/translate/ramayana/brief.md. Another translator has drafted these parts:\n  part 1.13: Sanskrit work/translate/ramayana/verses/1.13.txt, commentary work/translate/ramayana/slices/1.13.txt → work/translate/ramayana/out/1.13.yaml\n  part 1.14: Sanskrit work/translate/ramayana/verses/1.14.txt, commentary work/translate/ramayana/slices/1.14.txt → work/translate/ramayana/out/1.14.yaml\n  part 1.…",
+      "promptFramed": true,
+      "lastProgressAt": 1798475278561,
+      "tokens": 222936,
+      "toolCalls": 25,
+      "durationMs": 119021,
+      "resultPreview": "{\"faults\":[{\"id\":\"1.13.32\",\"what\":\"The note gave G. as saying the horse's omentum is cut up on a mat of reed. G. ends by doubting that reading, because the sutra uses the mat for laying down the horse, and he also offers 'on a branch of reed'. The note now says so.\"},{\"id\":\"1.14.21\",\"what\":\"The note said tam 'him' is said twice, but our text opens with tad, not tam. The remark is now tied to the c…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 8,
+      "label": "verify 1.17 1.18 1.19 1.20 1.21",
+      "phaseIndex": 2,
+      "phaseTitle": "Verify",
+      "agentId": "a9bc61580987e169d",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798475161556,
+      "queuedAt": 1798475161551,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Read work/translate/ramayana/brief.md. Another translator has drafted these parts:\n  part 1.17: Sanskrit work/translate/ramayana/verses/1.17.txt, commentary work/translate/ramayana/slices/1.17.txt → work/translate/ramayana/out/1.17.yaml\n  part 1.18: Sanskrit work/translate/ramayana/verses/1.18.txt, commentary work/translate/ramayana/slices/1.18.txt → work/translate/ramayana/out/1.18.yaml\n  part 1.…",
+      "promptFramed": true,
+      "lastProgressAt": 1798475304932,
+      "tokens": 213175,
+      "toolCalls": 22,
+      "durationMs": 143376,
+      "resultPreview": "{\"faults\":[{\"id\":\"1.19.11\",\"what\":\"prīti was given as 'joy ... in him' with the supplied words unbracketed, and the accusatives jyeṣṭhaṃ dharmapradhānam were made a sentence of their own. Now 'my love is greatest [for him]. You should not take Rāma, the eldest, in whom dharma is foremost.'\"},{\"id\":\"1.17.30\",\"what\":\"The seers were a second object of 'spoke'. T. joins them with samāgamya: he met Vas…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 9,
+      "label": "verify 1.1 1.2 1.3",
+      "phaseIndex": 2,
+      "phaseTitle": "Verify",
+      "agentId": "ae90f159e8558969a",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798475183507,
+      "queuedAt": 1798475183502,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Read work/translate/ramayana/brief.md. Another translator has drafted these parts:\n  part 1.1: Sanskrit work/translate/ramayana/verses/1.1.txt, commentary work/translate/ramayana/slices/1.1.txt → work/translate/ramayana/out/1.1.yaml\n  part 1.2: Sanskrit work/translate/ramayana/verses/1.2.txt, commentary work/translate/ramayana/slices/1.2.txt → work/translate/ramayana/out/1.2.yaml\n  part 1.3: Sansk…",
+      "promptFramed": true,
+      "lastProgressAt": 1798475352290,
+      "tokens": 307160,
+      "toolCalls": 28,
+      "durationMs": 168783,
+      "resultPreview": "{\"faults\":[{\"id\":\"1.3.3\",\"what\":\"sumahat was joined to vīrya (\\\"his very great might\\\"). G. takes it with janma, as the pāda division also suggests. Now \\\"Rāma's very great birth, his might\\\", with a note.\"},{\"id\":\"1.2.14\",\"what\":\"The note gave the blessing on Rāma as T.'s own reading. T. only quotes it from the Tīrtha and argues against it. Now given to G., with T. quoting and rejecting it.\"},{\"i…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 10,
+      "label": "verify 1.4 1.5 1.6 1.7 1.8",
+      "phaseIndex": 2,
+      "phaseTitle": "Verify",
+      "agentId": "a5e494e6b8deaefdc",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798475201756,
+      "queuedAt": 1798475201751,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Read work/translate/ramayana/brief.md. Another translator has drafted these parts:\n  part 1.4: Sanskrit work/translate/ramayana/verses/1.4.txt, commentary work/translate/ramayana/slices/1.4.txt → work/translate/ramayana/out/1.4.yaml\n  part 1.5: Sanskrit work/translate/ramayana/verses/1.5.txt, commentary work/translate/ramayana/slices/1.5.txt → work/translate/ramayana/out/1.5.yaml\n  part 1.6: Sansk…",
+      "promptFramed": true,
+      "lastProgressAt": 1798475345762,
+      "tokens": 229624,
+      "toolCalls": 17,
+      "durationMs": 144005,
+      "resultPreview": "{\"faults\":[{\"id\":\"1.8.8\",\"what\":\"nānyam (masculine) was given as \\\"nothing else\\\"; it is \\\"no one else\\\", and G. glosses it as village and villagers. Text and note corrected.\"},{\"id\":\"1.7.17\",\"what\":\"mantrahitair niviṣṭaiḥ was given as \\\"given to counsel and to [his] good, settled\\\". Now \\\"good in counsel, intent\\\".\"},{\"id\":\"1.5.16\",\"what\":\"The seven-storeyed vimāna was credited to T. and G.; only…"
+    }
+  ],
+  "totalTokens": 2390427,
+  "totalToolCalls": 230
+}
