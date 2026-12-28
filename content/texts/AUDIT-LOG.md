@@ -603,7 +603,7 @@ be as high as about one word in 125.
 7,402 words, 26 adhyāyas. SARIT gives adhyāya 22 in the place of 21 as well, so
 21 is left out (`LEFT_OUT` in `scripts/mahabharata-text.ts`), and the page says so.
 
-**First reading.** 2,010 words corrected (27%). 149 misprints of the edition are
+**First reading.** 2,010 words corrected (27%). In all, 153 misprints of the edition are
 mended.
 
 **Second reading.** 366 corrected (5%): 169 for a wrong cut, analysis, lemma or
@@ -622,3 +622,26 @@ found no word of ours that had lost one. The model no longer learns such joins.
 अधर्मे 11.13.12, अभि 11.17.12, परिविंशम् 11.19.15, मनः 11.25.8 (a compound's
 first member printed apart), आलक्षाणाम् 11.26.10, सङ्कर्षणा लोकाः 11.26.23,
 अन्वशासत 11.26.39.
+
+## 2026-12-28 · mahabharata-01-adi, read through twice
+
+104,245 words, 260 adhyāyas and the closing verses, in batches of about 4,000 words. The figures of each
+batch are in `content/texts/mahabharata-01-adi/rounds.tsv`.
+
+**First reading.** 15,725 words corrected in cut or analysis (15%) and 14,706 in the
+gloss alone (14%). In all, some 1,370 misprints of the edition are mended.
+
+**Second reading.** 1,329 corrected in cut or analysis (1.3%) and 2,294 in the gloss
+alone (2.2%). From chapter 72 on the second reader had Nīlakaṇṭha's notes; chapters
+1–12 have since been read once more with them (51 and 185 corrected in 9,929 words),
+and 13–71 are owed the same.
+
+**Blind sample.** 45 verses at random, 385 words: three wrong analyses, about one
+word in 130, and six wrong glosses, about one in 65. All are corrected.
+
+**What the sample showed.** Two of the six glosses had one cause: a word governed by
+सह or सार्धम् glossed "by" and not "with". A search of the whole parvan found 29 such,
+and eight places where ते beside a verb of telling was "your" and not "to you". They
+are corrected; the first readers of later parvans are asked to look for both.
+
+**Doubts.** 53, listed in `content/texts/mahabharata-01-adi/doubts.txt`.

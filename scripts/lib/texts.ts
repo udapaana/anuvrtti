@@ -246,16 +246,18 @@ export function readOverrides(id: string): Overrides {
  * override decides the word, and each word it gives is marked `carried`.
  */
 export type CarriedPada = [form: string, lemma: string, a: string | 0, gloss?: string]; // a: 0 for a compound member
-export type CarriedFile = { words: Record<string, CarriedPada[][]>; at: Record<string, Record<string, number>> };
+export type CarriedFile = { words: Record<string, CarriedPada[][]>; at: Record<string, Record<string, number>>; sure?: string[] };
 export const carriedPath = (id: string) => path.join(ROOT, 'data/carried', `${id}.json`);
 function withCarried(id: string, ov: Overrides): Overrides {
   const f = carriedPath(id);
   if (!fs.existsSync(f)) return ov;
   const c = JSON.parse(fs.readFileSync(f, 'utf-8')) as CarriedFile;
   for (const s of readText(id).sections) for (const k of wordKeys(s)) {
-    if (ov[s.id]?.[k]) continue;
+    const own = ov[s.id]?.[k];
+    // a word the author only wrote a note on keeps the reading it was judged to have
+    if (own && (own.split || !own.note || Object.keys(own).length > 1)) continue;
     const ps = c.words[k.replace(/#\d+$/, '')]?.[c.at[s.id]?.[k] ?? 0];
-    if (ps) (ov[s.id] ??= {})[k] = { carried: true, split: ps.map(([form, lemma, a, gloss]) => ({ form, lemma, ...(a === 0 ? { member: true } : { a }), ...(gloss ? { gloss } : {}) })) };
+    if (ps) (ov[s.id] ??= {})[k] = { ...(own ?? {}), carried: true, split: ps.map(([form, lemma, a, gloss]) => ({ form, lemma, ...(a === 0 ? { member: true } : { a }), ...(gloss ? { gloss } : {}) })) };
   }
   return ov;
 }
