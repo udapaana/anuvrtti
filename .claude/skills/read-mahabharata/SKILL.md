@@ -64,7 +64,8 @@ in doubt.
 ## A new parvan
 
 `bun scripts/mahabharata-text.ts <name>`; rename `text.draft.yaml` to `text.yaml`; write `[]` to
-`read.yaml`; `snapshot-text.ts` (needs `./scripts/build-vidyut-native.sh` and
+`read.yaml`; `mend-typing.ts <text> --write` (the misprints a rule can mend; read its list first);
+`snapshot-text.ts` (needs `./scripts/build-vidyut-native.sh` and
 `bun scripts/import-mw-gloss.ts` once in a container); `build-texts.ts`, wait for it to end;
 `carry-readings.ts <text>`; `snapshot-text.ts` again. The draft is made once, before the
 readers begin. A chapter given twice in the source goes into `LEFT_OUT`.

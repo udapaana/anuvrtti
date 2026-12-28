@@ -1,0 +1,56 @@
+#!/usr/bin/env bun
+/**
+ * mend-typing.ts — the misprints of a source that a rule can mend.
+ *
+ *   bun scripts/mend-typing.ts <id>            list them
+ *   bun scripts/mend-typing.ts <id> --write    add them to content/texts/<id>/corrections.yaml
+ *
+ * The typing of the Mahābhārata goes wrong in a few regular ways, most of all in
+ * the Vanaparvan: a vowel typed whole after ण (रणए for रणे), a doubled virāma
+ * (राजेनद््र for राजेन्द्र), and a final स्य that has lost its य (भीमस् for भीमस्य;
+ * the edition prints a true final स् joined to the next word). Mended before
+ * the draft is made, they are not left for the readers to write out.
+ *
+ * Only a part no reader has been given is touched (read.yaml, laid.txt), and a
+ * word already corrected is left alone.
+ */
+import * as fs from 'fs';
+import * as path from 'path';
+import { stringify } from 'yaml';
+import { draftParts, partsOf, readCorrections, readText, wordKeys, wordsOf, TEXTS_DIR } from './lib/texts';
+
+const SIGN: Record<string, string> = { अ: '्', आ: 'ा', इ: 'ि', ई: 'ी', उ: 'ु', ऊ: 'ू', ए: 'े', ऐ: 'ै', ओ: 'ो', औ: 'ौ' };
+const HALANT: [RegExp, string][] = [
+  [/नद््र/g, 'न्द्र'], [/न््र/g, 'न्द्र'], [/स््र/g, 'स्त्र'], [/सत््व/g, 'सत्त्व'], [/स््व/g, 'स्त्व'], [/कत््व/g, 'क्त्व'], [/््/g, '्'],
+];
+
+export function mended(word: string): string {
+  let w = word.replace(/ण([अआइईउऊएऐओऔ])/g, (_, v) => 'ण' + SIGN[v]);
+  for (const [re, to] of HALANT) w = w.replace(re, to);
+  return w.replace(/([क-हा-ौ])स्$/, '$1स्य');
+}
+
+if (import.meta.main) {
+  const [id] = process.argv.slice(2).filter((a) => !a.startsWith('--'));
+  if (!id) { console.error('usage: bun scripts/mend-typing.ts <id> [--write]'); process.exit(1); }
+  const dir = path.join(TEXTS_DIR, id), laidFile = path.join(dir, 'laid.txt');
+  const laid = new Set(fs.existsSync(laidFile) ? fs.readFileSync(laidFile, 'utf-8').trim().split(/\s+/) : []);
+  const draft = draftParts(id), corr = readCorrections(id);
+  let n = 0;
+  for (const p of partsOf(readText(id))) {
+    if (!draft.has(p.id) || laid.has(p.id)) continue;
+    for (const s of p.sections) {
+      if (corr[s.id]) continue; // its keys are the printed words; leave a section someone has mended
+      const keys = wordKeys(s);
+      wordsOf(s).forEach(({ surface }, i) => {
+        const to = mended(surface);
+        if (to === surface) return;
+        n++;
+        console.log(`${s.id} ${surface} → ${to}`);
+        (corr[s.id] ??= {})[keys[i]] = { to, note: 'a misprint of the edition' };
+      });
+    }
+  }
+  console.log(`${n} misprints`);
+  if (process.argv.includes('--write') && n) fs.writeFileSync(path.join(dir, 'corrections.yaml'), stringify(corr, { lineWidth: 0 }));
+}
