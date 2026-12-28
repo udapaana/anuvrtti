@@ -109,7 +109,8 @@ function lost(surface: string, forms: string[]): boolean {
   if (surface.includes('ॐ')) return false;
   const b = bone(forms.join('')).replace(/c/g, 't');
   let i = 0;
-  for (const c of bone(surface).replace(/c/g, 't').replace(/(.)\1+/g, '$1')) { i = b.indexOf(c, i) + 1; if (!i) return true; }
+  // the छ् of भगवाञ्छापम् is the श् of शापम् (8.4.63)
+  for (const c of bone(surface.replace(/ञ्छ/g, 'ञ्श')).replace(/c/g, 't').replace(/(.)\1+/g, '$1')) { i = b.indexOf(c, i) + 1; if (!i) return true; }
   return false;
 }
 
@@ -127,7 +128,7 @@ if (cmd === 'show') {
   const sure = new Set<string>(first && fs.existsSync(carriedPath(id)) ? (JSON.parse(fs.readFileSync(carriedPath(id), 'utf-8')) as CarriedFile).sure ?? [] : []);
   const parts = partsOf(src).filter((p) => rest.includes(p.id));
   if (parts.length !== rest.length) { console.error(`${id} has no such part: ${rest.filter((x) => !parts.some((p) => p.id === x)).join(' ')}`); process.exit(1); }
-  const r = resolveText(id, new Set(parts.flatMap((p) => p.sections.map((s) => s.id))));
+  const r = resolveText(id, new Set(parts.flatMap((p) => p.sections.map((s) => s.id))), true);
   const by = new Map(r.sections.map((s) => [s.id, s]));
   for (const p of parts) {
     console.log(`# ${p.id} ${iast(p.title ?? '')}`);
@@ -200,7 +201,7 @@ for (const file of rest) {
   type W = { split?: P[]; note?: string; to?: string };
   const got = new Map<string, Map<number, W>>();
   const need = new Set(lines.map((l) => l.trim().split(/\s+/)[0]).filter((x) => ids.has(x)));
-  const now = new Map(need.size ? resolveText(id, new Set([...need].map((x) => ids.get(x)!.id))).sections.map((s) => [s.id, s]) : []);
+  const now = new Map(need.size ? resolveText(id, new Set([...need].map((x) => ids.get(x)!.id)), true).sections.map((s) => [s.id, s]) : []);
   let n = 0;
   for (const raw of lines) {
     const l = raw.trim();
