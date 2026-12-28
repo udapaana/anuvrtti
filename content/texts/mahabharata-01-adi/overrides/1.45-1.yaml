@@ -66,12 +66,6 @@ adi-1-45-3:
         lemma: मुनि
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: sage
-  सं:
-    split:
-      - form: सम्
-        lemma: सम्
-        a: अव्यय
-        gloss: fully (with ददर्श)
   पितॄन्गर्ते:
     split:
       - form: पितॄन्
@@ -82,6 +76,12 @@ adi-1-45-3:
         lemma: गर्त
         a: सप्तमी एकवचन पुंलिङ्ग
         gloss: in the pit
+  संददर्श:
+    split:
+      - form: संददर्श
+        lemma: संदृश्
+        a: लिट् प्रथमपुरुष एकवचन परस्मैपद
+        gloss: saw
 adi-1-45-4:
   एकतन्त्ववशिष्टं:
     split:
@@ -1286,6 +1286,12 @@ adi-1-45-33:
         gloss: here, in this world
   चात्मकुलं:
     note: "Nīlakaṇṭha joins this line to the next verse: “who are you, who grieve for us as for a kinsman, as if for your own family?”"
+  तथा:
+    split:
+      - form: तथा
+        lemma: तथा
+        a: अव्यय
+        gloss: so, thus
 adi-1-45-34:
   श्रोतुमिच्छाम:
     split:
@@ -2245,18 +2251,6 @@ adi-1-47-6:
         lemma: इन्द्र
         a: षष्ठी एकवचन पुंलिङ्ग
         gloss: lord
-  भार्याम्:
-    split:
-      - form: भार्याम्
-        lemma: भार्या
-        a: द्वितीया एकवचन स्त्रीलिङ्ग
-        gloss: wife
-  आदाय:
-    split:
-      - form: आदाय
-        lemma: आदा
-        a: अव्यय ल्यप्
-        gloss: taking
   महर्षिभिः:
     split:
       - form: महर्षिभिः
@@ -2269,6 +2263,16 @@ adi-1-47-6:
         lemma: स्तु
         gloss: being praised
         a: प्रथमा एकवचन पुंलिङ्ग शानच् कर्मणि
+  भार्यामादाय:
+    split:
+      - form: भार्याम्
+        lemma: भार्या
+        a: द्वितीया एकवचन स्त्रीलिङ्ग
+        gloss: wife
+      - form: आदाय
+        lemma: आदा
+        a: अव्यय ल्यप्
+        gloss: taking
 adi-1-47-7:
   शयनं:
     split:
@@ -2464,6 +2468,16 @@ adi-1-47-14:
         lemma: महायशस्
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: of great fame
+  कतिपयाहस्य:
+    split:
+      - form: कतिपय
+        lemma: कतिपय
+        member: true
+        gloss: a few
+      - form: अहस्य
+        lemma: अह
+        a: षष्ठी एकवचन पुंलिङ्ग
+        gloss: day
 adi-1-47-15:
   उत्सङ्गेऽस्याः:
     split:
@@ -6132,8 +6146,12 @@ adi-1-50-42:
         lemma: आगम्
         a: अव्यय ल्यप्
         gloss: having come
-  पुंसाऽस्मासु:
+  द्विजश्रेष्ठपुंसाऽस्मासु:
     split:
+      - form: द्विजश्रेष्ठ
+        lemma: द्विजश्रेष्ठ
+        member: true
+        gloss: best of the twice-born, a brahmin
       - form: पुंसा
         lemma: पुंस्
         a: तृतीया एकवचन पुंलिङ्ग
@@ -6142,7 +6160,6 @@ adi-1-50-42:
         lemma: अस्मद्
         a: सप्तमी बहुवचन
         gloss: to us
-    note: "Nīlakaṇṭha joins it with the word before: “by the brahmin's servant”."
 adi-1-50-43:
   वृत्तं:
     split:
@@ -8400,18 +8417,6 @@ adi-1-54-5:
         a: अव्यय
         gloss: thus (closing a quotation or thought)
 adi-1-54-6:
-  उच्चैः:
-    split:
-      - form: उच्चैः
-        lemma: उच्चैस्
-        member: true
-        gloss: loud (with श्रवाः, a name)
-  श्रवाः:
-    split:
-      - form: श्रवाः
-        lemma: श्रवस्
-        a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: Uccaiḥśravas ("whose neighing")
   सोऽश्वराजो:
     split:
       - form: सः
@@ -8454,6 +8459,12 @@ adi-1-54-6:
         lemma: पुत्रक
         a: सम्बोधन बहुवचन पुंलिङ्ग
         gloss: dear sons
+  उच्चैःश्रवाः:
+    split:
+      - form: उच्चैःश्रवाः
+        lemma: उच्चैःश्रवस्
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: Uccaiḥśravas ("whose neighing is loud")
 adi-1-54-7:
   जनमेजयस्य:
     split:
@@ -8516,22 +8527,22 @@ adi-1-54-8:
         lemma: तद्
         a: द्वितीया एकवचन स्त्रीलिङ्ग
         gloss: her
-  प्रोवाचानु:
-    split:
-      - form: प्रोवाच
-        lemma: प्रवच्
-        a: लिट् प्रथमपुरुष एकवचन परस्मैपद
-        gloss: said
-      - form: अनु
-        lemma: अनु
-        a: अव्यय
-        gloss: (with मुमोद) approvingly
   देवः:
     split:
       - form: देवः
         lemma: देव
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: the god
+  प्रोवाचानुमुमोद:
+    split:
+      - form: प्रोवाच
+        lemma: प्रवच्
+        a: लिट् प्रथमपुरुष एकवचन परस्मैपद
+        gloss: said
+      - form: अनुमुमोद
+        lemma: अनुमुद्
+        a: लिट् प्रथमपुरुष एकवचन परस्मैपद
+        gloss: approved
 adi-1-54-9:
   अमृते:
     split:
