@@ -79,8 +79,8 @@ A note is for what the reader of the Sanskrit needs and cannot see. Three kinds:
    construction that the English had to rearrange, a word with two senses that
    the verse plays on.
 
-Not notes: a bare list of synonyms; a gloss that only repeats the English; a
-summary of the story; a sermon.
+Not notes: a bare list of synonyms; a gloss that only repeats the English; the
+number of lines a verse has; a summary of the story; a sermon.
 
 ## Voice
 
