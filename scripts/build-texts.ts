@@ -488,9 +488,10 @@ if (import.meta.main) {
       return fs.existsSync(f) ? parseYaml(fs.readFileSync(f, 'utf-8')) ?? {} : {};
     };
     // a selection from a whole text (the condensed books) reads the whole text's
-    // translation by section id: its file says only `from: <text id>`
+    // translation by section id: its file says `from: <text id>`, and gives only the
+    // verses the whole text does not have
     const oursHere = oursIn(id);
-    const ours: any = oursHere.from ? oursIn(String(oursHere.from)) : oursHere;
+    const ours: any = oursHere.from ? { ...oursIn(String(oursHere.from)), ...oursHere } : oursHere;
     const oursOf = (sid: string): any => (tr[sid] === undefined && sid !== 'source' ? ours[sid] : undefined);
     // Hume prints who speaks a verse in brackets before it ("[Death:]"), and
     // so does the page: the Kaṭha is a dialogue, and its Sanskrit names no

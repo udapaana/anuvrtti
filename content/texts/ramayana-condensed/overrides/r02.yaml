@@ -813,25 +813,18 @@
       1: { gloss: 'died' }
 
 '1.25.21':
+  प्रीतस्ताटकावधतोषितः:
+    split:
+      - { form: "प्रीतः", lemma: "प्री", a: "प्रथमा एकवचन पुंलिङ्ग क्त क्र्यादि", gloss: "pleased" }
+      - { form: "ताटका", lemma: "ताटका", member: true, gloss: "Tāṭakā" }
+      - { form: "वध", lemma: "वध", member: true, gloss: "slaying" }
+      - { form: "तोषितः", lemma: "तुष्", a: "प्रथमा एकवचन पुंलिङ्ग क्त णिच्", gloss: "gratified" }
   ततो:
     fix:
       1: { gloss: 'then' }
   मुनिवरः:
     fix:
       1: { gloss: 'the best of sages' }
-  प्रीतिस्ताटका:
-    split:
-      - { form: प्रीतः, lemma: प्री, a: प्रथमा एकवचन पुंलिङ्ग क्त, gloss: 'pleased' }
-      - { form: ताटका, lemma: ताटका, member: true, gloss: 'Tāṭakā' }
-    note: >-
-      The text prints प्रीतिस्ताटका वधतोषितः, which does not construe: a
-      nominative प्रीतिः "joy" has no verb, and ताटका cannot be the one
-      gladdened. Read as प्रीतस्ताटकावधतोषितः — "pleased, gladdened by the
-      slaying of Tāṭakā" — the sage's two predicates.
-  वधतोषितः:
-    split:
-      - { form: वध, lemma: वध, member: true, gloss: 'slaying (ताटकावध "the slaying of Tāṭakā")' }
-      - { form: तोषितः, lemma: तोषि, a: प्रथमा एकवचन पुंलिङ्ग क्त, gloss: 'gladdened' }
   मूर्ध्नि:
     fix:
       1: { gloss: 'on the head' }
@@ -889,6 +882,11 @@
       - { form: इन्द्रियः, lemma: इन्द्रिय, a: प्रथमा एकवचन पुंलिङ्ग, gloss: 'the senses (नियतेन्द्रिय "with senses held in check")' }
 
 '1.29.7':
+  सौमित्रिमब्रवीद्रामो:
+    split:
+      - { form: "सौमित्रिम्", lemma: "सौमित्रि", a: "द्वितीया एकवचन पुंलिङ्ग", gloss: "Lakṣmaṇa, son of Sumitrā" }
+      - { form: "अब्रवीत्", lemma: "ब्रू", a: "लङ् प्रथमपुरुष एकवचन परस्मैपद अदादि" }
+      - { form: "रामः", lemma: "राम", a: "प्रथमा एकवचन पुंलिङ्ग", gloss: "Rāma" }
   अथ:
     fix:
       1: { gloss: 'then' }
@@ -907,11 +905,6 @@
   समागते:
     fix:
       1: { lemma: समागम्, a: सप्तमी एकवचन नपुंसकलिङ्ग क्त, gloss: 'arrived' }
-  सौमित्रमब्रवीद्रामो:
-    fix:
-      1: { gloss: 'Saumitra, son of Sumitrā (Lakṣmaṇa)' }
-      2: { gloss: 'said' }
-      3: { gloss: 'Rāma' }
   यत्तो:
     fix:
       1: { gloss: 'on guard, alert' }
@@ -1562,15 +1555,14 @@
       2: { gloss: 'said (to)' }
 
 '1.66.16':
+  नृसहस्राणां:
+    split:
+      - { form: "नृ", lemma: "नृ", member: true, gloss: "man" }
+      - { form: "सहस्राणाम्", lemma: "सहस्र", a: "षष्ठी बहुवचन नपुंसकलिङ्ग", gloss: "of thousands", note: "edition prints नृषहस्राणां, sandhi typed in; sense नृसहस्राणाम्" }
   पश्यतां:
     fix:
       1: { lemma: दृश्, a: षष्ठी बहुवचन पुंलिङ्ग शतृ, gloss: 'watching' }
     note: पश्यतां नृसहस्राणाम् — a genitive absolute, "while many thousands of men looked on".
-  नृषहस्राणां:
-    split:
-      - { form: नृ, lemma: नृ, member: true, gloss: 'man' }
-      - { form: सहस्राणाम्, lemma: सहस्र, a: षष्ठी बहुवचन नपुंसकलिङ्ग, gloss: 'thousands (नृसहस्र "thousands of men")' }
-    note: The text prints नृषहस्र with a retroflex ष that no rule gives (षत्व 8.3.59 needs a suffix or substitute); read नृसहस्र.
   बहूनां:
     fix:
       1: { gloss: 'many' }
@@ -2337,6 +2329,11 @@
       1: { gloss: 'with (your) hand' }
 
 '1.72.21':
+  सौम्याश्च:
+    split:
+      - { form: "सौम्याः", lemma: "सौम्य", a: "प्रथमा बहुवचन पुंलिङ्ग", gloss: "gentle" }
+      - { form: "च", lemma: "च", a: "अव्यय", gloss: "and" }
+    note: "doubtful: the edition's संयाः is no word; संयताः ('restrained') is the likely intended reading."
   सर्वे:
     fix:
       1: { gloss: 'all' }
@@ -2346,12 +2343,6 @@
   भवन्तः:
     fix:
       1: { lemma: भवत्, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: 'you (sirs)' }
-  संयाश्च:
-    fix:
-      1: { form: सौम्याः, lemma: सौम्य, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: 'gentle' }
-    note: >-
-      The text prints संयाः (GRETIL saṃyāś), which is no word; read सौम्याः
-      "gentle", the epic's stock epithet beside सुचरितव्रताः.
   सुचरितव्रताः:
     fix:
       1: { gloss: 'who have kept their vows well' }
@@ -2408,6 +2399,10 @@
       1: { gloss: 'abiding by' }
 
 '1.72.23':
+  सहभार्या:
+    split:
+      - { form: "सह", lemma: "सह", member: true, gloss: "with" }
+      - { form: "भार्याः", lemma: "भार्य", a: "प्रथमा बहुवचन पुंलिङ्ग", gloss: "having wives (सहभार्य 'together with their wives')" }
   अग्निं:
     fix:
       1: { gloss: 'the fire' }
@@ -2431,15 +2426,6 @@
   महात्मानः:
     fix:
       1: { gloss: 'great-souled' }
-  सह:
-    fix:
-      1: { member: true, gloss: 'with (सहभार्य "with one''s wife")' }
-  भार्या:
-    fix:
-      1: { form: भार्याः, lemma: भार्या, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: 'wife (सहभार्याः "with their wives")' }
-    note: >-
-      Read सह भार्याः as the बहुव्रीहि सहभार्याः "accompanied by their wives",
-      agreeing with रघूत्तमाः; a separate सह would want भार्याभिः.
   रघूत्तमाः:
     fix:
       1: { gloss: 'the best of the Raghus' }

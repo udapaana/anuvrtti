@@ -818,3 +818,45 @@ five awkward or unclear sentences, now rewritten.
 **Our Sanskrit.** 246 misprints corrected, as for the other books. A second check, on the ending of
 each corrected word, found 29 in the first two books whose analysis still followed the misprint;
 these are corrected too.
+
+## 2026-12-28 · The Sundarakāṇḍa in our own translation
+
+2,487 verses in 66 chapters, made in the same two passes with the same two commentaries.
+
+**Blind sample.** 80 verses at random, read by someone who saw neither pass: no fault, and
+five awkward sentences or unclear notes, now rewritten.
+
+**Our Sanskrit.** 367 misprints corrected, as for the other books.
+
+## 2026-12-28 · The Yuddhakāṇḍa in our own translation
+
+4,436 verses in 116 chapters, made in the same two passes with the same two commentaries.
+
+**Blind sample.** 80 verses at random, read by someone who saw neither pass: three with a
+fault, two of them in a note, and two unclear sentences. All five are corrected. The fault
+that recurred was a short gloss of Govindarāja's, garbled in the scan and filled in by guess.
+
+**Our Sanskrit.** 536 misprints corrected, as for the other books.
+
+## 2026-12-28 · The Uttarakāṇḍa in our own translation
+
+2,690 verses in 100 chapters, made in the same two passes with the Tilaka alone. With it the
+translation of the whole Rāmāyaṇa is done: 18,761 verses, 13,195 notes.
+
+**Blind sample.** 80 verses at random, read by someone who saw neither pass: no fault, and
+eight awkward sentences or unclear notes, now rewritten.
+
+**Our Sanskrit.** 246 misprints corrected, as for the other books.
+
+**The cut of the words.** `scripts/check-cut.ts` joins each word's padas again and lists the words
+that come out different. In the seven books it found some fifty misprints that no reader had
+reported and about 130 words cut or analysed wrongly; all are corrected.
+
+## 2026-12-28 · The condensed Rāmāyaṇa in our own translation
+
+Its verses take the whole text's translation. The 219 that are in the book and not in the critical
+text were translated in the same two passes, with both commentaries, which have these verses.
+
+**Blind sample.** 60 of the 219 at random, read by someone who saw neither pass: two with a fault
+(a word left out, and an adverb joined to the wrong verb), and seven awkward sentences or unclear
+notes. All nine are corrected.

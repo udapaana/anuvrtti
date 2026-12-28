@@ -459,6 +459,11 @@
       1: { gloss: "doubt" }
 
 '4.39.15':
+  अब्रवीद्रामसांनिध्ये:
+    split:
+      - { form: "अब्रवीत्", lemma: "ब्रू", a: "लङ् प्रथमपुरुष एकवचन परस्मैपद अदादि" }
+      - { form: "राम", lemma: "राम", member: true, gloss: "Rāma" }
+      - { form: "सांनिध्ये", lemma: "सांनिध्य", a: "सप्तमी एकवचन नपुंसकलिङ्ग", gloss: "in the presence of" }
   एवमुक्तस्तु:
     fix:
       2: { lemma: वच्, a: प्रथमा एकवचन पुंलिङ्ग क्त, gloss: "addressed, spoken to" }
@@ -474,14 +479,6 @@
   यूथपम्:
     fix:
       1: { gloss: "leader of a troop" }
-  अब्रवीद्राम:
-    fix:
-      2: { form: राम, lemma: राम, member: true, gloss: "Rāma" }
-      1: { gloss: 'said' }
-  साम्निध्ये:
-    split:
-      - { form: सांनिध्ये, lemma: सांनिध्य, a: सप्तमी एकवचन नपुंसकलिङ्ग, gloss: "presence (रामसांनिध्ये 'in Rāma's presence')" }
-    note: "Read सांनिध्ये: the text prints साम्निध्ये, and राम before it is the compound's first member, printed apart."
   लक्ष्मणस्य:
     fix:
       1: { gloss: "of Lakṣmaṇa" }
@@ -1243,15 +1240,12 @@
     note: "मत्तः loses its visarga before इव (8.3.17, 8.3.19): मत्त इव."
 
 '4.66.43':
-  ऋषिभिस्त्रास:
-    fix:
-      1: { gloss: "by the sages" }
-      2: { form: त्रास, lemma: त्रास, member: true, gloss: "fear (त्राससंभ्रान्त 'bewildered with fear')" }
-    note: "त्रास is the first member of त्राससंभ्रान्तैः, printed apart."
-  संभ्रान्तैस्त्यज्यमानः:
+  ऋषिभिस्त्राससंभ्रान्तैस्त्यज्यमानः:
     split:
-      - { form: संभ्रान्तैः, lemma: सम्भ्रम्, a: तृतीया बहुवचन पुंलिङ्ग क्त, gloss: "bewildered, alarmed" }
-      - { form: त्यज्यमानः, lemma: त्यज्, a: प्रथमा एकवचन पुंलिङ्ग शानच्, gloss: "being abandoned" }
+      - { form: "ऋषिभिः", lemma: "ऋषि", a: "तृतीया बहुवचन पुंलिङ्ग", gloss: "sage" }
+      - { form: "त्रास", lemma: "त्रास", member: true, gloss: "terror" }
+      - { form: "संभ्रान्तैः", lemma: "संभ्रम्", a: "तृतीया बहुवचन पुंलिङ्ग क्त सम् दिवादि", gloss: "bewildered" }
+      - { form: "त्यज्यमानः", lemma: "त्यज्", a: "प्रथमा एकवचन पुंलिङ्ग लट् शानच् भ्वादि", gloss: "being abandoned" }
   सीदन्महति:
     fix:
       1: { gloss: "sinking, in distress" }
@@ -1485,13 +1479,12 @@
       1: { gloss: "indeed" }
 
 '5.3.26':
-  स्वाध्याय:
-    fix:
-      1: { form: स्वाध्याय, lemma: स्वाध्याय, member: true, gloss: "Vedic recitation (स्वाध्यायनिरत 'intent on recitation')" }
-    note: "स्वाध्याय is the first member of स्वाध्यायनिरतान्, printed apart."
-  निरतांश्चैव:
-    fix:
-      1: { gloss: "intent on" }
+  स्वाध्यायनिरतांश्चैव:
+    split:
+      - { form: "स्वाध्याय", lemma: "स्वाध्याय", member: true, gloss: "Vedic recitation" }
+      - { form: "निरतान्", lemma: "निरम्", a: "द्वितीया बहुवचन पुंलिङ्ग क्त नि भ्वादि" }
+      - { form: "च", lemma: "च", a: "अव्यय", gloss: "and" }
+      - { form: "एव", lemma: "एव", a: "अव्यय", gloss: "just, only, indeed" }
   यातुधानान्ददर्श:
     fix:
       1: { gloss: "demons" }

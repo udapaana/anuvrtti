@@ -679,6 +679,12 @@
       1: { gloss: "Sītā" }
 
 '3.10.25':
+  रमतश्चानुकूल्येन:
+    split:
+      - { form: "रमतः", lemma: "रम्", a: "षष्ठी एकवचन पुंलिङ्ग शतृ", gloss: "(of him) delighting" }
+      - { form: "च", lemma: "च", a: "अव्यय", gloss: "and" }
+      - { form: "आनुकूल्येन", lemma: "आनुकूल्य", a: "तृतीया एकवचन नपुंसकलिङ्ग", gloss: "in agreeableness, happily" }
+    note: "A typing slip: the edition prints अनुकुल्येन (in रमतश्चानुकुल्येन) for आनुकूल्येन."
   त्रीन्मासानष्टमासांश्च:
     split:
       - { form: त्रीन्, lemma: त्रि, a: द्वितीया बहुवचन पुंलिङ्ग, gloss: "three" }
@@ -705,12 +711,6 @@
   वै:
     fix:
       1: { gloss: "indeed" }
-  रमतश्चानुकुल्येन:
-    split:
-      - { form: रमतः, lemma: रम्, a: षष्ठी एकवचन पुंलिङ्ग शतृ, gloss: "delighting, content" }
-      - { form: च, lemma: च, a: अव्यय, gloss: "and" }
-      - { form: आनुकूल्येन, lemma: आनुकूल्य, a: तृतीया एकवचन नपुंसकलिङ्ग, gloss: "in harmony, agreeably" }
-    note: The print has आनुकुल्येन; the word is आनुकूल्य (from अनुकूल), with a long ū.
   ययुः:
     fix:
       1: { gloss: "went by, passed" }
@@ -753,6 +753,9 @@
     note: An अलुक् compound — the first member keeps its accusative ending (परम्-तप), by 3.2.39 with the augment मुम्.
 
 '3.11.22':
+  "रामः#2":
+    split:
+      - { form: "रामः", lemma: "राम", a: "प्रथमा एकवचन पुंलिङ्ग", gloss: "Rāma" }
   अभिवाद्य:
     fix:
       1: { gloss: "having saluted respectfully" }
@@ -777,12 +780,6 @@
   वैदेह्या:
     fix:
       1: { gloss: "Vaidehī (Sītā)" }
-  राम:
-    fix:
-      1: { form: रामः, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Rāma" }
-    note: >-
-      The text prints राम, but a vocative has no place in the narrative; the
-      sense (and the vulgate) needs the nominative रामः with सलक्ष्मणः.
   सलक्ष्मणः:
     fix:
       1: { lemma: सलक्ष्मण, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "with Lakṣmaṇa" }
@@ -1063,6 +1060,10 @@
       - { form: अरिंदम, lemma: अरिंदम, a: सम्बोधन एकवचन पुंलिङ्ग, gloss: "tamer of foes" }
 
 '3.14.1':
+  दीप्ततेजसम्:
+    split:
+      - { form: "दीप्त", lemma: "दीप्त", member: true, gloss: "blazing" }
+      - { form: "तेजसम्", lemma: "तेजस्", a: "द्वितीया एकवचन पुंलिङ्ग", gloss: "splendour, brilliance (दीप्ततेजस् 'of blazing splendour')" }
   ततः:
     fix:
       1: { gloss: "then" }
@@ -1090,10 +1091,6 @@
   लक्ष्मणं:
     split:
       - { form: लक्ष्मणम्, lemma: लक्ष्मण, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "Lakṣmaṇa" }
-  दीप्ततेजसं:
-    split:
-      - { form: दीप्त, lemma: दीप्त, member: true, gloss: "blazing" }
-      - { form: तेजसम्, lemma: तेजस्, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "energy, splendour (दीप्ततेजस्: of blazing energy)" }
 
 '3.14.10':
   अयं:
@@ -1936,29 +1933,21 @@
       - { form: कर्मणा, lemma: कर्मन्, a: तृतीया एकवचन पुंलिङ्ग, gloss: "deed (अक्लिष्टकर्मन्: tireless in deeds)" }
 
 '3.32.2':
+  कथंवीर्यः:
+    split:
+      - { form: "कथम्", lemma: "कथम्", a: "अव्यय", gloss: "how?" }
+      - { form: "वीर्यः", lemma: "वीर्य", a: "प्रथमा एकवचन पुंलिङ्ग", gloss: "of what prowess (कथंवीर्य 'having what strength?')" }
+  किंरूपः:
+    split:
+      - { form: "किम्", lemma: "किम्", a: "अव्यय", gloss: "(marks a question)" }
+      - { form: "रूपः", lemma: "रूप", a: "प्रथमा एकवचन पुंलिङ्ग", gloss: "of what appearance (किंरूप)" }
   कश्च:
     fix:
       1: { gloss: "who?" }
   रामः:
     fix:
       1: { gloss: "Rāma" }
-  कथं:
-    fix:
-      1: { gloss: "how? of what kind?" }
-  वीर्यः:
-    split:
-      - { form: वीर्यः, lemma: वीर्य, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "of valour (कथंवीर्यः: of what valour?)" }
-    note: >-
-      The edition prints the बहुव्रीहि कथंवीर्यः, किंरूपः, किंपराक्रमः as separate
-      words; the masculine endings of वीर्य and रूप (both neuter as nouns) show
-      they describe Rāma.
   किं:
-    fix:
-      1: { gloss: "what? (किंरूपः: of what form?)" }
-  रूपः:
-    split:
-      - { form: रूपः, lemma: रूप, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "of form, looks" }
-  किं#2:
     fix:
       1: { gloss: "what? (किंपराक्रमः: of what might?)" }
   पराक्रमः:
@@ -2233,6 +2222,9 @@
       1: { gloss: "indeed (an expletive of narrative)" }
 
 '3.33.37':
+  राक्षसम्:
+    split:
+      - { form: "राक्षसम्", lemma: "राक्षस", a: "द्वितीया एकवचन पुंलिङ्ग", gloss: "Rākṣasa" }
   तत्र:
     fix:
       1: { gloss: "there" }
@@ -2259,9 +2251,6 @@
   नाम:
     split:
       - { form: नाम, lemma: नाम, a: अव्यय, gloss: "by name" }
-  राक्षसं:
-    split:
-      - { form: राक्षसम्, lemma: राक्षस, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "a rākṣasa, demon" }
 
 '3.33.38':
   स:

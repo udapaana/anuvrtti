@@ -1360,6 +1360,10 @@
       1: { gloss: "blew" }
 
 '6.97.27':
+  मनोहरा:
+    split:
+      - { form: "मनोहराः", lemma: "मनोहर", a: "प्रथमा बहुवचन पुंलिङ्ग", gloss: "charming" }
+    note: "the flowers are meant (a plural by sense) after the feminine singular पुष्पवृष्टिः; epic looseness of agreement."
   निपपातान्तरिक्षाच्च:
     fix:
       1: { gloss: "fell down" }
@@ -1383,10 +1387,6 @@
   दुरवापा:
     fix:
       1: { gloss: "hard to come by, rare" }
-  मनोहराः:
-    fix:
-      1: { lemma: मनोहर, a: प्रथमा बहुवचन स्त्रीलिङ्ग, gloss: "lovely, charming" }
-    note: "Plural by sense: the shower (पुष्पवृष्टिः, singular) is a shower of many flowers, and मनोहराः follows the flowers. Read as printed rather than as a slip for मनोहरा."
 
 '6.97.28':
   राघवस्तवसंयुक्ता:
@@ -1469,6 +1469,11 @@
       1: { gloss: "Vibhīṣaṇa" }
 
 '6.97.29+2':
+  काममोहपरीतस्य:
+    split:
+      - { form: "काम", lemma: "काम", member: true, gloss: "desire" }
+      - { form: "मोह", lemma: "मोह", member: true, gloss: "delusion" }
+      - { form: "परीतस्य", lemma: "परी", a: "षष्ठी एकवचन पुंलिङ्ग क्त", gloss: "overcome by" }
   तदिदं:
     fix:
       1: { gloss: "that" }
@@ -1488,12 +1493,6 @@
   समीरितम्:
     fix:
       1: { a: प्रथमा एकवचन नपुंसकलिङ्ग क्त, gloss: "spoken, foretold" }
-  काममोंहपरीतस्य:
-    split:
-      - { form: काम, lemma: काम, member: true, gloss: "desire, lust" }
-      - { form: मोह, lemma: मोह, member: true, gloss: "delusion" }
-      - { form: परीतस्य, lemma: परीत, a: षष्ठी एकवचन पुंलिङ्ग, gloss: "seized by (काममोहपरीत 'possessed by lust and delusion')" }
-    note: "The 1935 print has काममोंह-, a stray anusvāra; read काममोहपरीतस्य."
   यत्ते:
     split:
       - { form: यत्, lemma: यद्, a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "which" }
@@ -1509,16 +1508,15 @@
       - { form: वचः, lemma: वचस्, a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "advice, words" }
 
 '6.97.29+3':
+  शोकसमाविष्टमित्युवाच:
+    split:
+      - { form: "शोक", lemma: "शोक", member: true, gloss: "grief" }
+      - { form: "समाविष्टम्", lemma: "समाविश्", a: "द्वितीया एकवचन पुंलिङ्ग क्त", gloss: "filled with" }
+      - { form: "इति", lemma: "इति", a: "अव्यय", gloss: "thus" }
+      - { form: "उवाच", lemma: "वच्", a: "लिट् प्रथमपुरुष एकवचन परस्मैपद", gloss: "said" }
   रामः:
     fix:
       1: { gloss: "Rāma" }
-  शोकंसमाविष्टमित्युवाच:
-    split:
-      - { form: शोक, lemma: शोक, member: true, gloss: "grief" }
-      - { form: समाविष्टम्, lemma: समाविश्, a: द्वितीया एकवचन पुंलिङ्ग क्त, gloss: "possessed by (शोकसमाविष्ट 'overcome with grief')" }
-      - { form: इति, lemma: इति, a: अव्यय, gloss: "thus" }
-      - { form: उवाच, lemma: वच्, a: लिट् प्रथमपुरुष एकवचन परस्मैपद, gloss: "spoke" }
-    note: "The print has शोकं-, a stray anusvāra as in काममोंह- two verses before; the phrase is the compound शोकसमाविष्टम्."
   विभीषणम्:
     fix:
       1: { gloss: "to Vibhīṣaṇa" }
@@ -1816,14 +1814,17 @@
       1: { gloss: "the great one" }
 
 '6.99.11+2':
+  वपुरास्थाय:
+    split:
+      - { form: "वपुः", lemma: "वपुस्", a: "द्वितीया एकवचन नपुंसकलिङ्ग", gloss: "body, form" }
+      - { form: "आस्थाय", lemma: "आस्था", a: "अव्यय ल्यप्", gloss: "having taken on" }
+  वानरत्वमुपागतैः:
+    split:
+      - { form: "वानरत्वम्", lemma: "वानरत्व", a: "द्वितीया एकवचन नपुंसकलिङ्ग", gloss: "the state of a monkey" }
+      - { form: "उपागतैः", lemma: "उपागम्", a: "तृतीया बहुवचन पुंलिङ्ग क्त", gloss: "come to" }
   मानुषं:
     fix:
       1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "human" }
-  वपुरार्स्थाय:
-    split:
-      - { form: वपुः, lemma: वपुस्, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "a body, form" }
-      - { form: आस्थाय, lemma: आस्था, a: अव्यय ल्यप्, gloss: "having assumed" }
-    note: "The 1935 print has आर्स्थाय, a stray repha; read वपुरास्थाय."
   विष्णुः:
     fix:
       1: { gloss: "Viṣṇu" }
@@ -1840,11 +1841,6 @@
   देवैः:
     fix:
       1: { gloss: "the gods" }
-  बानरत्वमुपागतैः:
-    split:
-      - { form: वानरत्वम्, lemma: वानरत्व, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "monkey-form, the state of monkeys" }
-      - { form: उपागतैः, lemma: उपागम्, a: तृतीया बहुवचन पुंलिङ्ग क्त, gloss: "who had taken on" }
-    note: "The 1935 print has बानर- (ब for व, a common confusion of the two letters); read वानरत्वमुपागतैः."
 
 '6.99.11+3':
   सर्वलोकेश्वरः:

@@ -123,18 +123,16 @@
       1: { gloss: 'has gone' }
 
 '2.46.52':
+  देवी:
+    split:
+      - { form: "देवी", lemma: "देवी", a: "प्रथमा एकवचन स्त्रीलिङ्ग", gloss: "queen" }
+    note: "the edition prints देवि, a slip for देवी (सा देवी, nominative)."
   परितुष्टा:
     split:
       - { form: परितुष्टा, lemma: परितुष्, a: प्रथमा एकवचन स्त्रीलिङ्ग क्त, gloss: 'fully satisfied' }
   सा:
     fix:
       1: { form: सा, lemma: तद्, a: प्रथमा एकवचन स्त्रीलिङ्ग, gloss: 'she (Kaikeyī)' }
-  देवि:
-    fix:
-      1: { a: प्रथमा एकवचन स्त्रीलिङ्ग, gloss: 'the queen' }
-    note: >-
-      Read as देवी, agreeing with सा (the critical edition's reading): Rāma is
-      speaking to Sumantra, and no queen is present to be addressed.
   वनवासं:
     fix:
       1: { gloss: 'dwelling in the forest, exile' }
@@ -735,6 +733,11 @@
       1: { gloss: 'in the presence (of)' }
 
 '2.58.56':
+  ममायासनाशन:
+    split:
+      - { form: "मम", lemma: "अस्मद्", a: "षष्ठी एकवचन", gloss: "my" }
+      - { form: "आयास", lemma: "आयास", member: true, gloss: "toil, distress" }
+      - { form: "नाशन", lemma: "नाशन", a: "सम्बोधन एकवचन पुंलिङ्ग", gloss: "destroyer! (ममायासनाशन 'remover of my distress')" }
   हा:
     fix:
       1: { lemma: हा, a: अव्यय, gloss: 'alas! ah!' }
@@ -747,14 +750,6 @@
   महाबाहो:
     fix:
       1: { gloss: 'O long-armed one' }
-  ममायास:
-    split:
-      - { form: मम, lemma: अस्मद्, a: षष्ठी एकवचन, gloss: 'my' }
-      - { form: आयास, lemma: आयास, member: true, gloss: 'toil, distress' }
-  नाशन:
-    fix:
-      1: { lemma: नाशन, a: सम्बोधन एकवचन पुंलिङ्ग, gloss: 'destroyer (आयासनाशन "O dispeller of distress")' }
-    note: 'The book prints आयास and नाशन apart; they are one vocative compound, मम आयासनाशन "O dispeller of my distress".'
   राजा:
     fix:
       1: { gloss: 'the king' }
@@ -856,6 +851,9 @@
       3: { gloss: 'the twice-born, brahmins' }
 
 '2.61.3':
+  श्रेष्ठं:
+    split:
+      - { form: "श्रेष्ठम्", lemma: "श्रेष्ठ", a: "द्वितीया एकवचन पुंलिङ्ग", gloss: "excellent" }
   एते:
     fix:
       1: { gloss: 'these' }
@@ -876,12 +874,6 @@
     fix:
       1: { a: द्वितीया एकवचन पुंलिङ्ग, gloss: 'Vasiṣṭha' }
       3: { gloss: 'facing, turned towards' }
-  श्रेष्ठो:
-    fix:
-      1: { form: श्रेष्ठम्, lemma: श्रेष्ठ, a: द्वितीया एकवचन पुंलिङ्ग, gloss: 'the foremost' }
-    note: >-
-      Printed श्रेष्ठो; the agreement with वसिष्ठम् … राजपुरोहितम् needs the
-      accusative श्रेष्ठम्, the critical edition's reading.
   राजपुरोहितम्:
     split:
       - { form: राज, lemma: राजन्, member: true, gloss: 'king' }
@@ -1428,14 +1420,14 @@
       2: { gloss: 'spoke' }
 
 '2.67.2':
+  नुकार्यं:
+    split:
+      - { form: "नु", lemma: "नु", a: "अव्यय", gloss: "then" }
+      - { form: "कार्यम्", lemma: "कार्य", a: "प्रथमा एकवचन नपुंसकलिङ्ग", gloss: "use" }
+    note: "typing slip: नुण्कार्यं for नु कार्यं (a stray ण्); the printed word is kept."
   किं:
     fix:
       1: { a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: 'what?' }
-  नुण्कार्यं:
-    split:
-      - { form: नु, lemma: नु, a: अव्यय, gloss: 'pray, then (in a question)' }
-      - { form: कार्यम्, lemma: कृ, a: प्रथमा एकवचन नपुंसकलिङ्ग ण्यत्, gloss: 'to be done (किं कार्यं … राज्येन "what have I to do with the kingdom?")' }
-    note: 'Printed नुण्कार्यं, a misprint for नु कार्यम्.'
   हतस्येह:
     fix:
       1: { lemma: हन्, a: षष्ठी एकवचन पुंलिङ्ग क्त, gloss: 'stricken' }
@@ -2289,6 +2281,10 @@
       1: { gloss: 'shining' }
 
 '2.87.6':
+  सुपरिश्रान्तवाहनः:
+    split:
+      - { form: "सुपरिश्रान्त", lemma: "सुपरिश्रान्त", member: true, gloss: "greatly wearied" }
+      - { form: "वाहनः", lemma: "वाहन", a: "प्रथमा एकवचन पुंलिङ्ग", gloss: "mount, draught animal" }
   स:
     fix:
       1: { gloss: 'he' }
@@ -2299,13 +2295,6 @@
     fix:
       1: { gloss: 'long' }
       2: { gloss: 'road, way' }
-  सुपरिश्रान्त:
-    split:
-      - { form: सुपरिश्रान्त, lemma: सुपरिश्रान्त, member: true, gloss: 'utterly wearied' }
-    note: 'Printed apart from वाहनः; the word is one बहुव्रीहि, सुपरिश्रान्तवाहनः "whose horses were worn out".'
-  वाहनः:
-    fix:
-      1: { lemma: वाहन, a: प्रथमा एकवचन पुंलिङ्ग, gloss: 'mount, team (… वाहन "whose horses were …")' }
   उवाच:
     fix:
       1: { gloss: 'spoke (to)' }
@@ -2523,6 +2512,9 @@
       1: { gloss: 'son' }
 
 '2.90.18':
+  शाश्वतात्:
+    split:
+      - { form: "शाश्वतात्", lemma: "शाश्वत", a: "पञ्चमी एकवचन नपुंसकलिङ्ग", gloss: "lasting, perpetual" }
   यन्निमित्तं:
     split:
       - { form: यत्, lemma: यद्, member: true, gloss: 'whom, which' }
@@ -2535,10 +2527,6 @@
   राघव:
     fix:
       1: { gloss: 'O Rāghava' }
-  शाश्वतीम्:
-    fix:
-      1: { lemma: शाश्वत, a: द्वितीया एकवचन स्त्रीलिङ्ग, gloss: 'lasting, for ever (an accusative of time: "for all time")' }
-    note: 'Taken with an understood समाम्, "for ever"; the critical edition reads शाश्वतात् ("from the ancient kingdom"). The print is kept.'
   संप्राप्तोऽयमरिर्वीर:
     split:
       - { form: संप्राप्तः, lemma: संप्राप्, a: प्रथमा एकवचन पुंलिङ्ग क्त, gloss: 'has arrived' }

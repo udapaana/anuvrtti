@@ -13,9 +13,9 @@
  * "section corrected-word pada-number form|lemma|analysis|gloss" lines (an empty field
  * keeps what is there; `member` as the analysis makes it a member; the form `-` takes the pada
  * out, and the number after the last adds one) that puts those right; a dropped piece's own
- * padas are named by ~ and the whole word. The words to look at come last, each marked ?: a
- * pada nearer the misprint than the correction, or a word that ends otherwise than its last
- * pada. Some of those are only sandhi; the rest want a mend.
+ * padas are named by ~ and the whole word. The words to look at come last, each marked ?: the
+ * padas, one or all together, nearer the misprint than the correction, or a word that ends
+ * otherwise than its last pada. Some of those are only sandhi; the rest want a mend.
  */
 import * as fs from 'fs';
 import * as path from 'path';
@@ -44,6 +44,8 @@ function within(p: string, t: string): number {
   }
   return Math.min(...m);
 }
+/** The fewest letters to change to turn `p` into `t`. */
+const apart = (p: string, t: string) => within(`^^^^^^^^${p}$$$$$$$$`, `^^^^^^^^${t}$$$$$$$$`);
 /** Whether an analysis may still be the misprint's: `was` as printed, `to` as corrected. */
 function doubtful(was: string, to: string, padas: { form: string; a?: string; member: boolean }[]): boolean {
   const anusvara = (s: string) => s.replace(/म्$/, 'ं');
@@ -53,6 +55,8 @@ function doubtful(was: string, to: string, padas: { form: string; a?: string; me
     const near = (t: string) => Math.min(...forms.map((f) => within(f, t)));
     return near(was) < near(to) || (!p.member && !p.a);
   })) return true;
+  const whole = padas.map((p) => p.form.replace(/ः$/, '')).join('');
+  if (apart(whole, was) < apart(whole, to)) return true;
   const last = anusvara(padas[padas.length - 1].form), t = anusvara(to), bare = last.replace(/ः$/, '');
   if (t.endsWith(last) || last.slice(-2) === t.slice(-2)) return false;
   return !(last !== bare && ['', 'ो', 'श्', 'र्', 'स्'].some((x) => t.endsWith(bare + x)));

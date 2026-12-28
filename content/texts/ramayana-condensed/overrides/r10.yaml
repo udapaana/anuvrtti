@@ -549,6 +549,10 @@
       1: { gloss: "with" }
 
 '4.5.12':
+  बध्यतां:
+    split:
+      - { form: "बध्यताम्", lemma: "बन्ध्", a: "लोट् प्रथमपुरुष एकवचन आत्मनेपद कर्मणि", gloss: "let be made, be tied" }
+    note: "वध्यताम् for बध्यताम् (passive of बन्ध्; व and ब are interchanged in the edition)."
   रोचते:
     fix:
       1: { gloss: "pleases" }
@@ -578,10 +582,6 @@
     fix:
       1: { gloss: "hand" }
       2: { gloss: "a bond, compact" }
-  वध्यतां:
-    fix:
-      1: { form: बध्यताम्, lemma: बन्ध्, a: लोट् प्रथमपुरुष एकवचन आत्मनेपद कर्मणि, gloss: "let (it) be bound, fixed" }
-    note: "बध्यताम्, passive imperative of बन्ध्, spelt with व for ब as the old prints often do: 'let a firm compact be made'."
   ध्रुवा:
     fix:
       1: { lemma: ध्रुव, gloss: "firm, lasting" }
@@ -1971,6 +1971,10 @@
       1: { gloss: "intent on, devoted to" }
 
 '4.18.9':
+  पार्थिवाः:
+    split:
+      - { form: "पार्थिवाः", lemma: "पार्थिव", a: "प्रथमा बहुवचन पुंलिङ्ग", gloss: "kings" }
+    note: "A plain slip: the edition prints पार्थिवः (singular); the subject is plural with वयमन्ये, so पार्थिवाः."
   तस्य:
     fix:
       1: { gloss: "his" }
@@ -1986,10 +1990,6 @@
   च:
     fix:
       1: { gloss: "and" }
-  पार्थिवः:
-    fix:
-      1: { form: पार्थिवाः, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "kings" }
-    note: "The print has the singular पार्थिवः; the sense (वयम् अन्ये च …, with चरामः) needs the plural पार्थिवाः, as the critical text reads."
   चरामो:
     fix:
       1: { gloss: "we roam" }
@@ -2006,12 +2006,11 @@
       - { form: इच्छवः, lemma: इच्छु, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "wishing for" }
 
 '4.18.10':
-  तस्मिन्नृपतिशार्दूल:
+  तस्मिन्नृपतिशार्दूले:
     split:
-      - { form: तस्मिन्, lemma: तद्, a: सप्तमी एकवचन पुंलिङ्ग, gloss: "(while) he (…rules)" }
-      - { form: नृपति, lemma: नृपति, member: true, gloss: "king" }
-      - { form: शार्दूल, lemma: शार्दूल, a: सम्बोधन एकवचन पुंलिङ्ग, gloss: "tiger (नृपतिशार्दूल 'O tiger among kings')" }
-    note: "Read as printed, a vocative to Vālin. The critical text has नृपतिशार्दूले, a locative agreeing with भरते ('while Bharata, a tiger among kings, rules')."
+      - { form: "तस्मिन्", lemma: "तद्", a: "सप्तमी एकवचन पुंलिङ्ग", gloss: "while he" }
+      - { form: "नृपति", lemma: "नृपति", member: true, gloss: "king" }
+      - { form: "शार्दूले", lemma: "शार्दूल", a: "सप्तमी एकवचन पुंलिङ्ग", gloss: "tiger (नृपतिशार्दूल 'tiger among kings')" }
   भरते:
     fix:
       1: { gloss: "Bharata" }

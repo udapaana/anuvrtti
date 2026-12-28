@@ -68,13 +68,13 @@
     fix:
       1: { gloss: "with jewels" }
       2: { a: तृतीया बहुवचन पुंलिङ्ग, gloss: "with wealth" }
-  विविभैर्भूषणैश्चाभिपूजय:
+  विविधैर्भूषणैश्चाभिपूजय:
+    note: "a plain slip in the edition: विविभैः for विविधैः; the corrected pada is given."
     split:
       - { form: विविधैः, lemma: विविध, a: तृतीया बहुवचन नपुंसकलिङ्ग, gloss: "various" }
       - { form: भूषणैः, lemma: भूषण, a: तृतीया बहुवचन नपुंसकलिङ्ग, gloss: "with ornaments" }
       - { form: च, lemma: च, a: अव्यय, gloss: "and" }
       - { form: अभिपूजय, lemma: अभिपूज्, a: लोट् मध्यमपुरुष एकवचन परस्मैपद णिच्, gloss: "honour, reward" }
-    note: "a plain slip in the edition: विविभैः for विविधैः; the corrected pada is given."
 
 '6.110.5':
   सहैभिरर्दिता:
@@ -456,7 +456,7 @@
       - { form: राघवेण, lemma: राघव, a: तृतीया एकवचन पुंलिङ्ग, gloss: "by Rāghava, Rāma" }
       - { form: अभ्यनुज्ञातम्, lemma: अभ्यनुज्ञा, a: प्रथमा एकवचन नपुंसकलिङ्ग क्त, gloss: "permitted" }
       - { form: उत्पपात, lemma: उत्पत्, a: लिट् प्रथमपुरुष एकवचन परस्मैपद, gloss: "flew up" }
-  विहायसं:
+  विहायसम्:
     split:
       - { form: विहायसम्, lemma: विहायस्, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "the sky" }
 
@@ -897,11 +897,11 @@
   खरश्च:
     fix:
       1: { gloss: "Khara, a rākṣasa chief" }
-  निहतश्संख्ये:
-    split:
-      - { form: निहतः, lemma: निहन्, a: प्रथमा एकवचन पुंलिङ्ग क्त, gloss: "slain" }
-      - { form: संख्ये, lemma: संख्य, a: सप्तमी एकवचन नपुंसकलिङ्ग, gloss: "in battle" }
+  निहतःसंख्ये:
     note: "a plain typing slip in the edition: श् for स् (निहतः संख्ये); the corrected padas are given."
+    split:
+      - { form: निहतः, lemma: निहन्, a: प्रथमा एकवचन पुंलिङ्ग क्त नि अदादि, gloss: "slain" }
+      - { form: संख्ये, lemma: संख्य, a: सप्तमी एकवचन नपुंसकलिङ्ग, gloss: "in battle" }
   दूषणश्च:
     fix:
       1: { gloss: "Dūṣaṇa, a rākṣasa chief" }
@@ -1128,10 +1128,10 @@
   वर्षे:
     fix:
       1: { lemma: वर्ष, a: सप्तमी एकवचन नपुंसकलिङ्ग, gloss: "year" }
-  पञ्चभ्यां:
+  पञ्चम्यां:
+    note: "a plain slip in the edition: पञ्चभ्यां for पञ्चम्यां; the corrected pada is given."
     split:
       - { form: पञ्चम्याम्, lemma: पञ्चमी, a: सप्तमी एकवचन स्त्रीलिङ्ग, gloss: "on the fifth lunar day" }
-    note: "a plain slip in the edition: पञ्चभ्यां for पञ्चम्यां; the corrected pada is given."
   लक्ष्मणाग्रजः:
     split:
       - { form: लक्ष्मण, lemma: लक्ष्मण, member: true, gloss: "Lakṣmaṇa" }
@@ -1169,16 +1169,12 @@
   शृणोषि:
     fix:
       1: { gloss: "do you hear" }
-  क:
+  कच्चिद्भगवन्सुभिक्षानामयं:
     split:
       - { form: कच्चित्, lemma: कच्चित्, a: अव्यय, gloss: "I hope; (introducing a question)" }
-    note: "the edition breaks कच्चित् into क and चिद् (the next word begins with the stray चिद्); the whole particle is given here and not repeated."
-  चिद्भगवन्सुभिक्षानामयं:
-    split:
       - { form: भगवन्, lemma: भगवत्, a: सम्बोधन एकवचन पुंलिङ्ग, gloss: "reverend sir" }
       - { form: सुभिक्षम्, lemma: सुभिक्ष, a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "plenty of food" }
       - { form: अनामयम्, lemma: अनामय, a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "health, freedom from disease" }
-    note: "the stray चिद् of कच्चित् (see क) is not given a pada of its own."
   पुरे:
     fix:
       1: { lemma: पुर, a: सप्तमी एकवचन नपुंसकलिङ्ग, gloss: "in the city" }
@@ -1469,11 +1465,9 @@
   सबलः:
     fix:
       1: { gloss: "with his army" }
-  सह:
-    fix:
-      1: { gloss: "together with" }
-  वाहनः:
+  सहवाहनः:
     split:
+      - { form: सह, lemma: सह, a: अव्यय, gloss: "together with" }
       - { form: वाहनः, lemma: वाहन, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "mount, vehicle" }
   निहतः:
     fix:
@@ -2295,9 +2289,9 @@
   वसुंधराम्:
     split:
       - { form: वसुंधराम्, lemma: वसुंधरा, a: द्वितीया एकवचन स्त्रीलिङ्ग, gloss: "the earth" }
-  चतुर्वर्ण्यस्य:
+  चातुर्वर्ण्यस्य:
     split:
-      - { form: चतुर्वर्ण्यस्य, lemma: चतुर्वर्ण्य, a: षष्ठी एकवचन पुंलिङ्ग, gloss: "of the four classes" }
+      - { form: चातुर्वर्ण्यस्य, lemma: चातुर्वर्ण्य, a: षष्ठी एकवचन नपुंसकलिङ्ग, gloss: "of the four classes" }
   लोकस्य:
     fix:
       1: { gloss: "of the world, of the people" }
@@ -2360,11 +2354,12 @@
   धर्मज्ञं:
     fix:
       1: { gloss: "knowing dharma" }
-  देववन्तमिवापरम्:
-    fix:
-      1: { lemma: देववन्त, gloss: "Devavant (a proper name)" }
-      3: { gloss: "second, other" }
+  देहवन्तमिवापरम्:
     note: "देववन्तम् is taken as the proper name Devavant (a royal sage) in the simile 'like a second Devavant'; the exact figure is not certain."
+    split:
+      - { form: देहवन्तम्, lemma: देहवत्, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "having a body" }
+      - { form: इव, lemma: इव, a: अव्यय, gloss: "like, as if" }
+      - { form: अपरम्, lemma: अपर, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "second, other" }
   प्राञ्जलिर्वाक्यं:
     fix:
       1: { gloss: "with folded hands" }
@@ -2640,12 +2635,12 @@
   स्त्रियः:
     fix:
       1: { gloss: "women" }
-  सर्वाभरणसंपन्ना:
+  सर्वाभरणसंपन्नाः:
+    note: "the edition prints संपन्ना for संपन्नाः (the visarga missing before the following स)."
     split:
       - { form: सर्व, lemma: सर्व, member: true, gloss: "all" }
       - { form: आभरण, lemma: आभरण, member: true, gloss: "ornament" }
-      - { form: संपन्नाः, lemma: संपद्, a: प्रथमा बहुवचन स्त्रीलिङ्ग क्त, gloss: "endowed with (सर्वाभरणसंपन्ना 'adorned with every ornament')" }
-    note: "the edition prints संपन्ना for संपन्नाः (the visarga missing before the following स)."
+      - { form: संपन्नाः, lemma: संपद्, a: प्रथमा बहुवचन स्त्रीलिङ्ग क्त सम् दिवादि, gloss: "endowed with (सर्वाभरणसंपन्ना 'adorned with every ornament')" }
   संपन्नाः:
     split:
       - { form: संपन्नाः, lemma: संपद्, a: प्रथमा बहुवचन स्त्रीलिङ्ग क्त, gloss: "endowed with, born of" }
@@ -2653,43 +2648,6 @@
     split:
       - { form: कुल, lemma: कुल, member: true, gloss: "family" }
       - { form: जातिभिः, lemma: जाति, a: तृतीया बहुवचन स्त्रीलिङ्ग, gloss: "by birth (कुलजाति 'family and birth')" }
-
-'6.113.43':
-  निशम्य:
-    fix:
-      1: { gloss: "having heard" }
-  रामागमनं:
-    split:
-      - { form: राम, lemma: राम, member: true, gloss: "Rāma" }
-      - { form: आगमनम्, lemma: आगमन, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "arrival (रामागमन 'Rāma's coming')" }
-  नृपात्मजः:
-    fix:
-      1: { gloss: "king's son, Bharata" }
-  कपिप्रवीरस्य:
-    split:
-      - { form: कपि, lemma: कपि, member: true, gloss: "monkey" }
-      - { form: प्रवीरस्य, lemma: प्रवीर, a: षष्ठी एकवचन पुंलिङ्ग, gloss: "of the chief hero (कपिप्रवीर 'foremost hero of the monkeys', Hanumān)" }
-  तदाद्भुतोपमम्:
-    split:
-      - { form: तत्, lemma: तद्, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "that" }
-      - { form: अद्भुत, lemma: अद्भुत, member: true, gloss: "marvellous" }
-      - { form: उपमम्, lemma: उपम, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "like (अद्भुतोपम 'like a marvel')" }
-  प्रहर्षितो:
-    split:
-      - { form: प्रहर्षितः, lemma: प्रहृष्, a: प्रथमा एकवचन पुंलिङ्ग क्त णिच्, gloss: "gladdened, delighted" }
-  रामदिदृक्षयाभवत्पुनश्च:
-    split:
-      - { form: राम, lemma: राम, member: true, gloss: "Rāma" }
-      - { form: दिदृक्षया, lemma: दिदृक्षा, a: तृतीया एकवचन स्त्रीलिङ्ग, gloss: "by the desire to see (रामदिदृक्षा 'longing to see Rāma')" }
-      - { form: अभवत्, lemma: भू, a: लङ् प्रथमपुरुष एकवचन परस्मैपद, gloss: "became" }
-      - { form: पुनः, lemma: पुनर्, a: अव्यय, gloss: "again" }
-      - { form: च, lemma: च, a: अव्यय, gloss: "and" }
-  हर्षादिदमब्रवीद्वचः:
-    split:
-      - { form: हर्षात्, lemma: हर्ष, a: पञ्चमी एकवचन पुंलिङ्ग, gloss: "from joy" }
-      - { form: इदम्, lemma: इदम्, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "this" }
-      - { form: अब्रवीत्, lemma: ब्रू, a: लङ् प्रथमपुरुष एकवचन परस्मैपद, gloss: "said" }
-      - { form: वचः, lemma: वचस्, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "words" }
 
 '6.114.1':
   बहूनि:
@@ -3160,10 +3118,10 @@
       - { form: अनतपर्वणा, lemma: अनतपर्वन्, a: तृतीया एकवचन पुंलिङ्ग, gloss: "with unbent joints, straight-flying" }
 
 '6.114.21':
-  सौम्या:
+  सौम्य:
+    note: "a slip in the edition: सौम्या for the vocative सौम्य (addressed to Bharata)."
     split:
       - { form: सौम्य, lemma: सौम्य, a: सम्बोधन एकवचन पुंलिङ्ग, gloss: "gentle one" }
-    note: "a slip in the edition: सौम्या for the vocative सौम्य (addressed to Bharata)."
   दशग्रीवो:
     fix:
       1: { gloss: "Daśagrīva, Rāvaṇa (the ten-necked)" }
@@ -3250,10 +3208,10 @@
       - { form: अधिपम्, lemma: अधिप, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "lord (राक्षसाधिप 'lord of the rākṣasas')" }
 
 '6.114.24':
-  प्रविवेर्श:
-    split:
-      - { form: प्रविवेश, lemma: प्रविश्, a: लिट् प्रथमपुरुष एकवचन परस्मैपद, gloss: "entered" }
+  प्रविवेश:
     note: "a plain slip in the edition: प्रविवेर्श for प्रविवेश; the corrected pada is given."
+    split:
+      - { form: प्रविवेश, lemma: प्रविश्, a: लिट् प्रथमपुरुष एकवचन परस्मैपद प्र तुदादि, gloss: "entered" }
   लोकरावणः:
     split:
       - { form: लोकरावणः, lemma: लोकरावण, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "who makes the world weep" }
@@ -3370,14 +3328,11 @@
   व्यजायत:
     split:
       - { form: व्यजायत, lemma: विजन्, a: लङ् प्रथमपुरुष एकवचन आत्मनेपद, gloss: "arose, was born" }
-  इतरेतर:
+  इतरेतरसंवादात्प्रगाढः:
     split:
       - { form: इतरेतर, lemma: इतरेतर, member: true, gloss: "one another, mutual" }
-    note: "the edition prints इतरेतर संवादात् as two words; the first is the first member of the compound इतरेतरसंवादात् ('from conversation with one another')."
-  संवादात्प्रगाढः:
-    fix:
-      1: { gloss: "from conversation" }
-      2: { gloss: "firm, deep" }
+      - { form: संवादात्, lemma: संवाद, a: पञ्चमी एकवचन पुंलिङ्ग, gloss: "from conversation" }
+      - { form: प्रगाढः, lemma: प्रगाह्, a: प्रथमा एकवचन पुंलिङ्ग क्त प्र भ्वादि, gloss: "firm, deep" }
   प्रणयस्तयोः:
     fix:
       1: { gloss: "affection, trust" }
@@ -3647,11 +3602,11 @@
   जिघांसुरिव:
     fix:
       1: { gloss: "desirous of destroying" }
-  लोकांस्ते:
-    split:
-      - { form: लोकान्, lemma: लोक, a: द्वितीया बहुवचन पुंलिङ्ग, gloss: "worlds" }
-      - { form: त्रीन्, lemma: त्रि, a: द्वितीया बहुवचन पुंलिङ्ग, gloss: "three" }
+  लोकान्ते:
     note: "doubtful: the printed ते is most probably a corruption of त्रीन् ('the three worlds', as in the stock simile of Agni who burns up the worlds); the corrected pada is given."
+    split:
+      - { form: लोक, lemma: लोक, member: true, gloss: "world" }
+      - { form: अन्ते, lemma: अन्त, a: सप्तमी एकवचन पुंलिङ्ग, gloss: "at the end" }
   सर्वांल्लोकान्विभावसुः:
     fix:
       3: { gloss: "fire (lit. 'rich in light')" }
@@ -3778,10 +3733,10 @@
   वाणीं:
     fix:
       1: { gloss: "speech" }
-  प्रहर्षिणी:
+  प्रहर्षिणीं:
+    note: "a plain slip in the edition: प्रहर्षिणी for प्रहर्षिणीम् (agreeing with वाणीम्); the corrected pada is given."
     split:
       - { form: प्रहर्षिणीम्, lemma: प्रहर्षिणी, a: द्वितीया एकवचन स्त्रीलिङ्ग, gloss: "gladdening" }
-    note: "a plain slip in the edition: प्रहर्षिणी for प्रहर्षिणीम् (agreeing with वाणीम्); the corrected pada is given."
   चिरस्य:
     fix:
       1: { gloss: "after a long time" }
@@ -3955,11 +3910,11 @@
       - { form: नाग, lemma: नाग, member: true, gloss: "elephant" }
       - { form: सहस्रैः, lemma: सहस्र, a: तृतीया बहुवचन नपुंसकलिङ्ग, gloss: "by thousands" }
       - { form: च, lemma: च, a: अव्यय, gloss: "and" }
-  शातकुम्भविभूषितः:
+  शातकुम्भविभूषितैः:
+    note: "a plain slip in the edition: -ितः for -ितैः (agreeing with नागसहस्रैः); the corrected pada is given."
     split:
       - { form: शातकुम्भ, lemma: शातकुम्भ, member: true, gloss: "gold" }
       - { form: विभूषितैः, lemma: विभूष्, a: तृतीया बहुवचन पुंलिङ्ग क्त, gloss: "adorned" }
-    note: "a plain slip in the edition: -ितः for -ितैः (agreeing with नागसहस्रैः); the corrected pada is given."
   अपरे:
     fix:
       1: { lemma: अपर, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "others" }
@@ -4024,11 +3979,12 @@
       - { form: सनैगमैः, lemma: सनैगम, a: तृतीया बहुवचन पुंलिङ्ग, gloss: "together with the townsmen, merchants" }
 
 '6.115.13':
-  माल्यमोदक:
+  माल्यमोदकहस्तैश्च:
     split:
       - { form: माल्य, lemma: माल्य, member: true, gloss: "garland" }
       - { form: मोदक, lemma: मोदक, member: true, gloss: "sweetmeat" }
-    note: "the edition prints the compound माल्यमोदकहस्तैः as two words."
+      - { form: हस्तैः, lemma: हस्त, a: तृतीया बहुवचन पुंलिङ्ग }
+      - { form: च, lemma: च, a: अव्यय, gloss: "and" }
   मन्त्रिभिर्भरतो:
     fix:
       2: { gloss: "Bharata" }
@@ -4150,13 +4106,13 @@
       - { form: विक्रमम्, lemma: विक्रम, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "valour" }
 
 '6.115.19':
-  फलान्कुसुमितान्वृक्षान्प्राप्य:
+  सदाफलान्कुसुमितान्वृक्षान्प्राप्य:
     split:
+      - { form: सदा, lemma: सदा, a: अव्यय }
       - { form: फलान्, lemma: फल, a: द्वितीया बहुवचन पुंलिङ्ग, gloss: "bearing fruit" }
       - { form: कुसुमितान्, lemma: कुसुमित, a: द्वितीया बहुवचन पुंलिङ्ग, gloss: "in flower" }
       - { form: वृक्षान्, lemma: वृक्ष, a: द्वितीया बहुवचन पुंलिङ्ग, gloss: "trees" }
-      - { form: प्राप्य, lemma: प्राप्, a: अव्यय क्त्वा, gloss: "having reached" }
-    note: "सदा फलान्: read as सदाफलान्, 'ever-fruiting'; the edition breaks the compound."
+      - { form: प्राप्य, lemma: प्राप्, a: अव्यय ल्यप् प्र स्वादि, gloss: "having reached" }
   भरद्वाजप्रसादेन:
     split:
       - { form: भरद्वाज, lemma: भरद्वाज, member: true, gloss: "Bharadvāja" }
@@ -4440,10 +4396,10 @@
   सुग्रीवं:
     fix:
       1: { a: द्वितीया एकवचन पुंलिङ्ग, gloss: "Sugrīva" }
-  कैकयी:
+  कैकेयीपुत्रो:
     split:
-      - { form: कैकयी, lemma: कैकेयी, member: true, gloss: "Kaikeyī" }
-    note: "कैकयी पुत्रः: the edition breaks the compound कैकेयीपुत्रः (Bharata) in two; कैकयी is a variant of कैकेयी."
+      - { form: कैकेयी, lemma: कैकेयी, member: true, gloss: "Kaikeyī" }
+      - { form: पुत्रः, lemma: पुत्र, a: प्रथमा एकवचन पुंलिङ्ग }
   जाम्बवन्तं:
     fix:
       1: { gloss: "Jāmbavān, the bear-chief" }
@@ -4524,10 +4480,10 @@
     fix:
       1: { a: द्वितीया एकवचन स्त्रीलिङ्ग, gloss: "mother" }
       2: { lemma: आसद्, a: अव्यय क्त्वा णिच्, gloss: "having approached" }
-  विषण्णं:
+  विषण्णां:
+    note: "a plain slip in the edition: विषण्णं for विषण्णाम् (agreeing with मातरम्); the corrected pada is given."
     split:
       - { form: विषण्णाम्, lemma: विषद्, a: द्वितीया एकवचन स्त्रीलिङ्ग क्त, gloss: "despondent" }
-    note: "a plain slip in the edition: विषण्णं for विषण्णाम् (agreeing with मातरम्); the corrected pada is given."
   शोककर्शिताम्:
     split:
       - { form: शोक, lemma: शोक, member: true, gloss: "grief" }
@@ -4571,12 +4527,12 @@
   प्रगृहीतानि:
     fix:
       1: { a: द्वितीया बहुवचन नपुंसकलिङ्ग क्त }
-  तन्यञ्जलिसहस्राणि:
+  तान्यञ्जलिसहस्राणि:
+    note: "a plain slip in the edition: तन्य- for तान्य- (तानि + अञ्जलि); the corrected pada is given."
     split:
       - { form: तानि, lemma: तद्, a: द्वितीया बहुवचन नपुंसकलिङ्ग, gloss: "those" }
       - { form: अञ्जलि, lemma: अञ्जलि, member: true, gloss: "cupped hands" }
       - { form: सहस्राणि, lemma: सहस्र, a: द्वितीया बहुवचन नपुंसकलिङ्ग, gloss: "thousands" }
-    note: "a plain slip in the edition: तन्य- for तान्य- (तानि + अञ्जलि); the corrected pada is given."
   आकोशानीव:
     split:
       - { form: आकोशानि, lemma: आकोश, a: द्वितीया बहुवचन नपुंसकलिङ्ग, gloss: "opening, half-blown" }
@@ -4909,7 +4865,7 @@
   मध्याह्ने:
     split:
       - { form: मध्याह्ने, lemma: मध्याह्न, a: सप्तमी एकवचन पुंलिङ्ग, gloss: "at noon" }
-  दीप्ततेजसं:
+  दीप्ततेजसम्:
     split:
       - { form: दीप्त, lemma: दीप्त, member: true, gloss: "blazing" }
       - { form: तेजसम्, lemma: तेजस्, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "splendour (दीप्ततेजस् 'of blazing splendour')" }
@@ -5219,13 +5175,13 @@
       - { form: इन्द्रः, lemma: इन्द्र, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "lord" }
 
 '6.116.27':
-  ऋषिसंघैर्तदाकाशे:
+  ऋषिसंघैस्तदाकाशे:
+    note: "a plain slip in the edition: -संघैर्तदा- for -संघैस्तदा- (the visarga is s before त); the corrected padas are given."
     split:
       - { form: ऋषि, lemma: ऋषि, member: true, gloss: "sage" }
       - { form: संघैः, lemma: संघ, a: तृतीया बहुवचन पुंलिङ्ग, gloss: "by hosts" }
       - { form: तदा, lemma: तदा, a: अव्यय, gloss: "then" }
       - { form: आकाशे, lemma: आकाश, a: सप्तमी एकवचन पुंलिङ्ग, gloss: "in the sky" }
-    note: "a plain slip in the edition: -संघैर्तदा- for -संघैस्तदा- (the visarga is s before त); the corrected padas are given."
   समरुद्गणैः:
     split:
       - { form: समरुद्गणैः, lemma: समरुद्गण, a: तृतीया बहुवचन पुंलिङ्ग, gloss: "together with the host of Maruts" }
@@ -5269,10 +5225,10 @@
       - { form: शब्द, lemma: शब्द, member: true, gloss: "sound" }
       - { form: प्रणादैः, lemma: प्रणाद, a: तृतीया बहुवचन पुंलिङ्ग, gloss: "with the blasts" }
       - { form: च, lemma: च, a: अव्यय, gloss: "and" }
-  प्रययू:
-    split:
-      - { form: प्रययौ, lemma: प्रया, a: लिट् प्रथमपुरुष एकवचन परस्मैपद, gloss: "set out" }
+  प्रययौ:
     note: "a plain slip in the edition: प्रययू for प्रययौ (singular subject पुरुषव्याघ्रः); the corrected pada is given."
+    split:
+      - { form: प्रययौ, lemma: प्रया, a: लिट् प्रथमपुरुष एकवचन परस्मैपद प्र अदादि, gloss: "set out" }
   हर्म्यमालिनीम्:
     split:
       - { form: हर्म्य, lemma: हर्म्य, member: true, gloss: "mansion" }
@@ -5416,9 +5372,10 @@
   वरम्:
     fix:
       1: { gloss: "the best" }
-  अथोपहितया:
-    fix:
-      2: { gloss: "fitting" }
+  अर्थोपहितया:
+    split:
+      - { form: अर्थ, lemma: अर्थ, member: true, gloss: "meaning" }
+      - { form: उपहितया, lemma: उपधा, a: तृतीया एकवचन स्त्रीलिङ्ग क्त उप जुहोत्यादि, gloss: "fitting" }
   वाचा:
     fix:
       1: { lemma: वाच्, a: तृतीया एकवचन स्त्रीलिङ्ग, gloss: "with speech" }
@@ -5582,9 +5539,9 @@
   पञ्चानां:
     fix:
       1: { a: षष्ठी बहुवचन नपुंसकलिङ्ग, gloss: "five" }
-  जले:
-    fix:
-      1: { lemma: जल, a: सप्तमी एकवचन नपुंसकलिङ्ग, gloss: "from the water" }
+  जलं:
+    split:
+      - { form: जलम्, lemma: जल, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "water" }
 
 '6.116.49':
   पूर्वात्समुद्रात्कलशं:
@@ -5690,10 +5647,10 @@
   सह:
     fix:
       1: { gloss: "together with" }
-  रत्नमयो:
+  रत्नमये:
+    note: "a plain slip in the edition: रत्नमयो for रत्नमये (agreeing with पीठे); the corrected pada is given."
     split:
       - { form: रत्नमये, lemma: रत्नमय, a: सप्तमी एकवचन नपुंसकलिङ्ग, gloss: "made of jewels" }
-    note: "a plain slip in the edition: रत्नमयो for रत्नमये (agreeing with पीठे); the corrected pada is given."
   पीठे:
     fix:
       1: { gloss: "on the seat" }
@@ -5774,12 +5731,12 @@
   दैवतैर्नभसि:
     fix:
       1: { a: तृतीया बहुवचन नपुंसकलिङ्ग, gloss: "by the deities" }
-  चतुर्हिर्लोकपालैश्च:
+  चतुर्भिर्लोकपालैश्च:
+    note: "a plain slip in the edition: चतुर्हिः for चतुर्भिः; the corrected pada is given."
     split:
       - { form: चतुर्भिः, lemma: चतुर्, a: तृतीया बहुवचन पुंलिङ्ग, gloss: "four" }
       - { form: लोकपालैः, lemma: लोकपाल, a: तृतीया बहुवचन पुंलिङ्ग, gloss: "by the world-guardians" }
       - { form: च, lemma: च, a: अव्यय, gloss: "and" }
-    note: "a plain slip in the edition: चतुर्हिः for चतुर्भिः; the corrected pada is given."
 
 '6.116.59':
   छत्रं:
@@ -5875,12 +5832,12 @@
       - { form: प्रजगुः, lemma: प्रगै, a: लिट् प्रथमपुरुष बहुवचन परस्मैपद, gloss: "sang" }
       - { form: देव, lemma: देव, member: true, gloss: "god" }
       - { form: गन्धर्वाः, lemma: गन्धर्व, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "gandharvas" }
-  ननृतुश्चाप्सरो:
+  ननृतुश्चाप्सरोगणाः:
     split:
-      - { form: ननृतुः, lemma: नृत्, a: लिट् प्रथमपुरुष बहुवचन परस्मैपद, gloss: "danced" }
+      - { form: ननृतुः, lemma: नृत्, a: लिट् प्रथमपुरुष बहुवचन परस्मैपद दिवादि, gloss: "danced" }
       - { form: च, lemma: च, a: अव्यय, gloss: "and" }
       - { form: अप्सरः, lemma: अप्सरस्, member: true, gloss: "apsaras" }
-    note: "अप्सरो गणाः: the edition breaks the compound अप्सरोगणाः in two."
+      - { form: गणाः, lemma: गण, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "host, troop, group" }
   तदर्हस्य:
     split:
       - { form: तत्, lemma: तद्, member: true, gloss: "that" }
@@ -6104,13 +6061,10 @@
       - { form: अभ्रेण, lemma: अभ्र, a: तृतीया एकवचन नपुंसकलिङ्ग, gloss: "with a cloud" }
 
 '6.116.74':
-  द्विविद:
+  द्विविदमैन्दाभ्यां:
     split:
       - { form: द्विविद, lemma: द्विविद, member: true, gloss: "Dvivida" }
-    note: "द्विविद मैन्दाभ्याम्: the dvandva द्विविदमैन्दाभ्याम् (dual) written as two words."
-  मैन्दाभ्यां:
-    fix:
-      1: { a: चतुर्थी द्विवचन पुंलिङ्ग, gloss: "Mainda" }
+      - { form: मैन्दाभ्याम्, lemma: मैन्द, a: चतुर्थी द्विवचन पुंलिङ्ग, gloss: "Mainda" }
   नीलाय:
     fix:
       1: { gloss: "Nīla" }
@@ -6158,10 +6112,10 @@
   रत्नैश्च:
     fix:
       1: { gloss: "with jewels" }
-  पुष्कलैर्:
+  पुष्कलैः:
+    note: "a plain slip in the edition: पुष्कलैर् for पुष्कलैः (the pāda-end visarga printed as र्); the corrected pada is given."
     split:
       - { form: पुष्कलैः, lemma: पुष्कल, a: तृतीया बहुवचन नपुंसकलिङ्ग, gloss: "abundant" }
-    note: "a plain slip in the edition: पुष्कलैर् for पुष्कलैः (the pāda-end visarga printed as र्); the corrected pada is given."
   प्रहृष्टमनसः:
     split:
       - { form: प्रहृष्ट, lemma: प्रहृष्ट, member: true, gloss: "delighted" }
@@ -6423,10 +6377,10 @@
     split:
       - { form: स्व, lemma: स्व, member: true, gloss: "own" }
       - { form: कर्मसु, lemma: कर्मन्, a: सप्तमी बहुवचन नपुंसकलिङ्ग, gloss: "in the tasks" }
-  तुष्ठाः:
-    split:
-      - { form: तुष्टाः, lemma: तुष्, a: प्रथमा बहुवचन स्त्रीलिङ्ग क्त, gloss: "content" }
+  तुष्टाः:
     note: "a plain slip in the edition: तुष्ठाः for तुष्टाः; the corrected pada is given."
+    split:
+      - { form: तुष्टाः, lemma: तुष्, a: प्रथमा बहुवचन स्त्रीलिङ्ग क्त दिवादि, gloss: "content" }
   स्वैरेव:
     fix:
       1: { a: तृतीया बहुवचन नपुंसकलिङ्ग, gloss: "own" }
