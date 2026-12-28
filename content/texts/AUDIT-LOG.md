@@ -827,3 +827,55 @@ these are corrected too.
 five awkward sentences or unclear notes, now rewritten.
 
 **Our Sanskrit.** 367 misprints corrected, as for the other books.
+
+## 2026-12-28 · The Yuddhakāṇḍa in our own translation
+
+4,436 verses in 116 chapters, made in the same two passes with the same two commentaries.
+
+**Blind sample.** 80 verses at random, read by someone who saw neither pass: three with a
+fault, two of them in a note, and two unclear sentences. All five are corrected. The fault
+that recurred was a short gloss of Govindarāja's, garbled in the scan and filled in by guess.
+
+**Our Sanskrit.** 536 misprints corrected, as for the other books.
+
+## 2026-12-28 · The Uttarakāṇḍa in our own translation
+
+2,690 verses in 100 chapters, made in the same two passes with the Tilaka alone. With it the
+translation of the whole Rāmāyaṇa is done: 18,761 verses, 13,195 notes.
+
+**Blind sample.** 80 verses at random, read by someone who saw neither pass: no fault, and
+eight awkward sentences or unclear notes, now rewritten.
+
+**Our Sanskrit.** 246 misprints corrected, as for the other books.
+
+**The cut of the words.** `scripts/check-cut.ts` joins each word's padas again and lists the words
+that come out different. In the seven books it found some fifty misprints that no reader had
+reported and about 130 words cut or analysed wrongly; all are corrected.
+
+## 2026-12-28 · The condensed Rāmāyaṇa in our own translation
+
+Its verses take the whole text's translation. The 219 that are in the book and not in the critical
+text were translated in the same two passes, with both commentaries, which have these verses.
+
+**Blind sample.** 60 of the 219 at random, read by someone who saw neither pass: two with a fault
+(a word left out, and an adverb joined to the wrong verb), and seven awkward sentences or unclear
+notes. All nine are corrected.
+
+## 2026-12-28 · mahabharata-06-bhisma, read through twice
+
+The whole parvan: 52,846 words in 122 adhyāyas. Both readers had Nīlakaṇṭha's notes where we found them.
+
+**Second reading.** No batch had more than 1.0% of its words corrected in cut or analysis, nor more
+than 4.3% in the gloss alone.
+
+**Blind sample.** 45 verses at random, 398 words. The reader was sure of four faults: a causative
+not marked, twice; a lemma without its final न्; and a dative read as a genitive. All are corrected.
+
+**What a search showed.** Each fault was looked for in all the parvans we have read. The causative
+was a fault of ours and not of the readers: the program that writes out the analysis of an
+indeclinable dropped the णिच् they had marked, in some 1,100 gerunds. It no longer does. 369 more
+gerunds were left unmarked where the same word is marked elsewhere, and 39 words in -इन् had the
+lemma in -इ; these are corrected. So are ten glosses in this parvan, most of them "by" for "with"
+beside सह.
+
+**Doubts.** 37 lines, in `content/texts/mahabharata-06-bhisma/doubts.txt`.

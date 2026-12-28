@@ -106,12 +106,12 @@
       1: { gloss: "roaring" }
 
 '2.3.1':
-  तेषामज्ञलिपद्मानि:
+  तेषामञ्जलिपद्मानि:
     split:
-      - { form: तेषाम्, lemma: तद्, a: षष्ठी बहुवचन पुंलिङ्ग, gloss: "their" }
-      - { form: अञ्जलि, lemma: अञ्जलि, member: true, gloss: "joined palms" }
-      - { form: पद्मानि, lemma: पद्म, a: द्वितीया बहुवचन नपुंसकलिङ्ग, gloss: "lotuses" }
-    note: "The print has ज्ञ where the word is अञ्जलि (ञ्ज): a slip of the edition. The compound अञ्जलि-पद्म is 'their cupped palms, like lotuses'."
+      - { form: "तेषाम्", lemma: "तद्", a: "षष्ठी बहुवचन पुंलिङ्ग", gloss: "their" }
+      - { form: "अञ्जलि", lemma: "अञ्जलि", member: true, gloss: "the hollowed hands joined in salutation" }
+      - { form: "पद्मानि", lemma: "पद्म", a: "प्रथमा बहुवचन नपुंसकलिङ्ग", gloss: "lotuses" }
+    note: "printed अज्ञलि for अञ्जलि (a slip, ज्ञ for ञ्ज)."
   प्रगृहीतानि:
     fix:
       1: { a: द्वितीया बहुवचन नपुंसकलिङ्ग क्त, gloss: "held out, extended" }
@@ -520,11 +520,11 @@
       1: { gloss: "lord, master" }
 
 '2.21.21':
-  शुश्रूषमेव:
+  शुश्रूषामेव:
     split:
-      - { form: शुश्रूषाम्, lemma: शुश्रूषा, a: द्वितीया एकवचन स्त्रीलिङ्ग, gloss: "service, attendance" }
-      - { form: एव, lemma: एव, a: अव्यय, gloss: "just, only" }
-    note: "The print has शुश्रूषम्, which is no word; the verse has शुश्रूषाम् एव, the accusative of शुश्रूषा (a slip of the print, not an editorial choice)."
+      - { form: "शुश्रूषाम्", lemma: "शुश्रूषा", a: "द्वितीया एकवचन स्त्रीलिङ्ग", gloss: "service" }
+      - { form: "एव", lemma: "एव", a: "अव्यय", gloss: "only" }
+    note: "edition's typing slip: शुश्रूषम् for शुश्रूषाम्"
   कुर्वीत:
     fix:
       1: { gloss: "should do" }
@@ -649,11 +649,12 @@
       1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "the command" }
 
 '2.31.15':
-  रामोऽभ्यपातत्क्षिप्रं:
+  "रामोऽभ्यपतत्क्षिप्रं":
     split:
-      - { form: रामः, lemma: राम, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Rāma" }
-      - { form: अभ्यपातत्, lemma: अभिपत्, a: लङ् प्रथमपुरुष एकवचन परस्मैपद, gloss: "rushed at, fell upon" }
-      - { form: क्षिप्रम्, lemma: क्षिप्र, a: अव्यय, gloss: "quickly" }
+      - { form: "रामः", lemma: "राम", a: "प्रथमा एकवचन पुंलिङ्ग", gloss: "Rāma" }
+      - { form: "अभ्यपतत्", lemma: "अभिपत्", a: "लङ् प्रथमपुरुष एकवचन परस्मैपद", gloss: "rushed towards" }
+      - { form: "क्षिप्रम्", lemma: "क्षिप्र", a: "अव्यय", gloss: "quickly" }
+    note: "The edition prints अभ्यपातत् for the usual अभ्यपतत् (a long ā in the stem); the printed word is kept."
   लक्ष्मणश्च:
     fix:
       1: { lemma: लक्ष्मण, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Lakṣmaṇa" }

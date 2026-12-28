@@ -139,6 +139,12 @@
       2: { gloss: "with face cast down" }
 
 '2.23.6':
+  चिन्ताव्याकुलितेन्द्रियम्:
+    split:
+      - { form: "चिन्ता", lemma: "चिन्ता", member: true }
+      - { form: "व्याकुलित", lemma: "व्याकुलित", member: true }
+      - { form: "इन्द्रियम्", lemma: "इन्द्रिय", a: "द्वितीया एकवचन पुंलिङ्ग", gloss: "senses" }
+    note: "edition's typing slip: व्याकुलिल for व्याकुलित"
   सीता:
     fix:
       1: { gloss: "Sītā" }
@@ -159,12 +165,6 @@
       - { form: अपश्यत्, lemma: दृश्, a: लङ् प्रथमपुरुष एकवचन परस्मैपद, gloss: "saw" }
       - { form: शोक, lemma: शोक, member: true, gloss: "grief" }
       - { form: संतप्तम्, lemma: संतप्, a: द्वितीया एकवचन पुंलिङ्ग क्त, gloss: "burning, tormented (by)" }
-  चिन्ताव्याकुलिलेन्द्रियम्:
-    split:
-      - { form: चिन्ता, lemma: चिन्ता, member: true, gloss: "anxiety, care" }
-      - { form: व्याकुलित, lemma: व्याकुलित, member: true, gloss: "confused, agitated" }
-      - { form: इन्द्रियम्, lemma: इन्द्रिय, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "the senses (…इन्द्रिय 'whose senses were…', of पतिम्)" }
-    note: "The print has व्याकुलिल; read व्याकुलित (the causative participle of व्याकुलय्, 'thrown into confusion'), which the sense needs."
 
 '2.23.6+1':
   तां:
@@ -182,6 +182,10 @@
     note: "The book gives only the first half of the verse; in the epic मनोगतम् qualifies शोकम्, the object of an infinitive ('could not bear the grief within him')."
 
 '2.23.18':
+  तत्रभवांस्तातः:
+    split:
+      - { form: "तत्रभवान्", lemma: "तत्रभवत्", a: "प्रथमा एकवचन पुंलिङ्ग" }
+      - { form: "तातः", lemma: "तात", a: "प्रथमा एकवचन पुंलिङ्ग", gloss: "father" }
   इतीव:
     fix:
       2: { gloss: "as it were, in this way" }
@@ -200,11 +204,6 @@
   सीते:
     fix:
       1: { gloss: "Sītā" }
-  तत्रभवांस्तात:
-    fix:
-      1: { gloss: "his honour (of a revered person)" }
-      2: { form: तातः, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "father" }
-    note: "The print has तात, but the father is the subject of प्रव्राजयति, beside तत्रभवान्: read तातः (the visarga stands before प्र-). A vocative 'dear one' to Sītā would leave the verb without a subject."
   प्रव्राजयति:
     fix:
       1: { lemma: प्रव्रज्, a: लट् प्रथमपुरुष एकवचन परस्मैपद णिच्, gloss: "sends into exile, banishes" }
@@ -633,13 +632,10 @@
       1: { gloss: 'I will go' }
 
 '2.24.6':
-  ईर्ष्या:
-    fix:
-      1: { form: ईर्ष्या, lemma: ईर्ष्या, member: true, gloss: "jealousy" }
-    note: "ईर्ष्यारोषौ is one dvandva, 'jealousy and anger', printed as two words."
-  रोषौ:
-    fix:
-      1: { a: द्वितीया द्विवचन पुंलिङ्ग, gloss: "anger (ईर्ष्यारोषौ 'jealousy and anger')" }
+  ईर्ष्यारोषौ:
+    split:
+      - { form: "ईर्ष्या", lemma: "ईर्ष्या", member: true, gloss: "envy" }
+      - { form: "रोषौ", lemma: "रोष", a: "द्वितीया द्विवचन पुंलिङ्ग", gloss: "anger" }
   बहिष्कृत्य:
     split:
       - { form: बहिष्कृत्य, lemma: बहिष्कृ, a: अव्यय ल्यप्, gloss: "putting away, casting out" }
@@ -1708,6 +1704,11 @@
       2: { gloss: "announce" }
 
 '2.31.2':
+  परमाकुलचेतसं:
+    split:
+      - { form: "परम", lemma: "परम", member: true, gloss: "utterly" }
+      - { form: "आकुल", lemma: "आकुल", member: true, gloss: "agitated, distraught" }
+      - { form: "चेतसम्", lemma: "चेतस्", a: "द्वितीया एकवचन पुंलिङ्ग", gloss: "mind (परमाकुलचेतस् 'whose mind was utterly distraught')" }
   आलोक्य:
     split:
       - { form: आलोक्य, lemma: आलोक्, a: अव्यय ल्यप्, gloss: "seeing, looking at" }
@@ -1718,14 +1719,6 @@
     split:
       - { form: महा, lemma: महत्, member: true, gloss: "great" }
       - { form: प्राज्ञः, lemma: प्राज्ञ, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "wise" }
-  परमाकुल:
-    split:
-      - { form: परम, lemma: परम, member: true, gloss: "extremely" }
-      - { form: आकुल, lemma: आकुल, member: true, gloss: "troubled, distraught" }
-    note: "परमाकुलचेतसम् is one बहुव्रीहि, 'deeply troubled in mind' (of the king), printed as two words."
-  चेतसं:
-    split:
-      - { form: चेतसम्, lemma: चेतस्, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "mind (परमाकुलचेतस् 'deeply troubled in mind')" }
   राममेवानुशोचन्तं:
     split:
       - { form: रामम्, lemma: राम, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "Rāma" }
@@ -2546,16 +2539,13 @@
       - { form: निवेश्यताम्, lemma: निविश्, a: लोट् प्रथमपुरुष एकवचन आत्मनेपद कर्मणि णिच्, gloss: "let (it) be bestowed" }
 
 '2.40.7':
+  कल्याणचारित्रः:
+    split:
+      - { form: "कल्याण", lemma: "कल्याण", member: true, gloss: "good" }
+      - { form: "चारित्रः", lemma: "चारित्र", a: "प्रथमा एकवचन पुंलिङ्ग", gloss: "of conduct" }
   स:
     fix:
       1: { gloss: "he (Bharata)" }
-  कल्याण:
-    fix:
-      1: { form: कल्याण, lemma: कल्याण, member: true, gloss: "noble, good" }
-    note: "कल्याणचारित्रः is one बहुव्रीहि, 'of noble conduct', printed as two words."
-  चारित्रः:
-    fix:
-      1: { lemma: चारित्र, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "conduct (कल्याणचारित्र 'of noble conduct')" }
   कैकेय्यानन्दवर्धनः:
     split:
       - { form: कैकेयी, lemma: कैकेयी, member: true, gloss: "Kaikeyī" }

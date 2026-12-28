@@ -63,6 +63,10 @@
     note: "The bow is श्रेष्ठम् अन्यत् (another, excellent); भीमपराक्रमः is the epithet of Lakṣmaṇa."
 
 '6.78.28':
+  धनुःश्रेष्ठे:
+    split:
+      - { form: "धनुः", lemma: "धनुस्", member: true, gloss: "in the bow" }
+      - { form: "श्रेष्ठे", lemma: "श्रेष्ठ", a: "सप्तमी एकवचन नपुंसकलिङ्ग", gloss: "best" }
   तदैन्द्रमस्त्रं:
     split:
       - { form: तदा, lemma: तदा, a: अव्यय, gloss: "then" }
@@ -79,14 +83,6 @@
     split:
       - { form: शर, lemma: शर, member: true, gloss: "arrow" }
       - { form: श्रेष्ठम्, lemma: श्रेष्ठ, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "the best (of arrows)" }
-  धनुः:
-    fix:
-      1: { form: धनुस्, lemma: धनुस्, member: true, gloss: "bow" }
-    note: "Printed apart, read as the compound धनुःश्रेष्ठे, 'on the best of bows', with धनुस् its first member."
-  श्रेष्ठे:
-    fix:
-      1: { lemma: श्रेष्ठ, a: सप्तमी एकवचन नपुंसकलिङ्ग, gloss: "on the best (of bows)" }
-    note: "Locative of धनुःश्रेष्ठ: he fitted the best of arrows on the best of bows."
   नरश्रेष्ठोऽभिसंदधे:
     split:
       - { form: नर, lemma: नर, member: true, gloss: "man" }
@@ -146,6 +142,9 @@
       - { form: वर्धनः, lemma: वर्धन, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "increasing" }
 
 '6.89.11':
+  मा:
+    split:
+      - { form: "मा", lemma: "मा", a: "अव्यय", gloss: "do not" }
   पद्मरक्ततलौ:
     split:
       - { form: पद्म, lemma: पद्म, member: true, gloss: "lotus" }
@@ -178,10 +177,6 @@
   पते:
     fix:
       1: { gloss: "lord" }
-  मां:
-    fix:
-      1: { gloss: "me" }
-    note: "The sense wants मा (do not) before the aorist कृथाः; the edition prints मां, kept as printed."
   विषादं:
     fix:
       1: { gloss: "despondency, dejection" }
@@ -405,16 +400,16 @@
       - { form: समुत्सुकः, lemma: समुत्सुक, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "eager" }
 
 '6.103.18':
+  यथेष्टं:
+    split:
+      - { form: "यथेष्टम्", lemma: "यथेष्ट", a: "अव्यय", gloss: "as you wish" }
+    note: "a typing slip: यतेष्टं for यथेष्टम्."
   तद्गच्छ:
     fix:
       1: { a: अव्यय, gloss: "therefore" }
   ह्यभ्यनुज्ञाता:
     fix:
       2: { lemma: अभ्यनुज्ञा, a: प्रथमा एकवचन स्त्रीलिङ्ग क्त, gloss: "permitted" }
-  यतेष्टं:
-    split:
-      - { form: यथा, lemma: यथा, member: true, gloss: "as" }
-      - { form: इष्टम्, lemma: इष्ट, a: अव्यय, gloss: "as you wish" }
   जनकात्मजे:
     split:
       - { form: जनक, lemma: जनक, member: true, gloss: "Janaka" }
@@ -636,18 +631,17 @@
       1: { a: अव्यय, gloss: "indeed" }
 
 '6.116.62':
+  ननृतुश्चाप्सरोगणाः:
+    split:
+      - { form: "ननृतुः", lemma: "नृत्", a: "लिट् प्रथमपुरुष बहुवचन परस्मैपद दिवादि", gloss: "danced" }
+      - { form: "च", lemma: "च", a: "अव्यय", gloss: "and" }
+      - { form: "अप्सरः", lemma: "अप्सरस्", member: true, gloss: "apsaras" }
+      - { form: "गणाः", lemma: "गण", a: "प्रथमा बहुवचन पुंलिङ्ग", gloss: "host, troop, group" }
   प्रजगुर्देवगन्धर्वा:
     split:
       - { form: प्रजगुः, lemma: प्रगै, a: लिट् प्रथमपुरुष बहुवचन परस्मैपद, gloss: "sang forth" }
       - { form: देव, lemma: देव, member: true, gloss: "gods" }
       - { form: गन्धर्वाः, lemma: गन्धर्व, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "and the Gandharvas" }
-  ननृतुश्चाप्सरो:
-    fix:
-      3: { form: अप्सरस्, lemma: अप्सरस्, member: true, gloss: "Apsaras" }
-    note: "अप्सरो is the compound member of अप्सरोगणाः, 'the troops of Apsarases', printed apart (a free अप्सरसः would read अप्सरसो before गणाः)."
-  गणाः:
-    fix:
-      1: { gloss: "troops, hosts" }
   अभिषेके:
     fix:
       1: { gloss: "at the coronation" }

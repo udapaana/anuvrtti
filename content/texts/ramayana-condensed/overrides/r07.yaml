@@ -192,11 +192,12 @@
       1: { gloss: 'weeping' }
 
 '2.93.38':
-  बाष्पापिहित:
+  बाष्पापिहितकण्ठश्च:
     split:
-      - { form: बाष्प, lemma: बाष्प, member: true, gloss: 'tears' }
-      - { form: अपिहित, lemma: अपिहित, member: true, gloss: 'covered, choked' }
-    note: 'The edition spaces the compound: बाष्पापिहितकण्ठः, "his throat choked with tears", is one बहुव्रीहि.'
+      - { form: "बाष्प", lemma: "बाष्प", member: true, gloss: "tears" }
+      - { form: "अपिहित", lemma: "अपिधा", member: true, gloss: "covered, choked" }
+      - { form: "कण्ठः", lemma: "कण्ठ", a: "प्रथमा एकवचन पुंलिङ्ग", gloss: "throat" }
+      - { form: "च", lemma: "च", a: "अव्यय", gloss: "and" }
   प्रेक्ष्य:
     split:
       - { form: प्रेक्ष्य, lemma: प्रेक्ष्, a: अव्यय ल्यप्, gloss: 'having looked at' }
@@ -334,6 +335,10 @@
     note: '"What will a king''s duty do for me, who am fallen from (the) right?" — the elder''s right comes first.'
 
 '2.95.2':
+  ज्येष्ठपुत्रे:
+    split:
+      - { form: "ज्येष्ठ", lemma: "ज्येष्ठ", member: true, gloss: "eldest" }
+      - { form: "पुत्रे", lemma: "पुत्र", a: "सप्तमी एकवचन पुंलिङ्ग", gloss: "son" }
   धर्मः:
     fix:
       1: { gloss: 'law, rule of conduct' }
@@ -345,10 +350,6 @@
     split:
       - { form: नर, lemma: नर, member: true, gloss: 'man' }
       - { form: ऋषभ, lemma: ऋषभ, a: सम्बोधन एकवचन पुंलिङ्ग, gloss: 'bull — नरर्षभ "bull among men"' }
-  ज्येष्ठ:
-    fix:
-      1: { member: true, gloss: 'eldest' }
-    note: 'The edition spaces the compound ज्येष्ठपुत्रे, "the eldest son".'
   स्थिते:
     fix:
       1: { lemma: स्था, a: सप्तमी एकवचन पुंलिङ्ग क्त, gloss: 'being there, living' }
@@ -524,17 +525,14 @@
       3: { gloss: 'spoke' }
 
 '2.95.29':
+  मन्दाकिनीतीरात्प्रत्युत्तीर्य:
+    split:
+      - { form: "मन्दाकिनी", lemma: "मन्दाकिनी", member: true, gloss: "the Mandākinī river" }
+      - { form: "तीरात्", lemma: "तीर", a: "पञ्चमी एकवचन नपुंसकलिङ्ग", gloss: "from the bank" }
+      - { form: "प्रत्युत्तीर्य", lemma: "प्रत्युत्तॄ", a: "अव्यय ल्यप्", gloss: "having come out" }
   ततो:
     fix:
       1: { gloss: 'then' }
-  मन्दाकिनी:
-    fix:
-      1: { member: true, gloss: 'the Mandākinī river' }
-    note: 'The edition spaces the compound मन्दाकिनीतीरात्, "from the bank of the Mandākinī".'
-  तीरात्प्रत्युत्तीर्य:
-    split:
-      - { form: तीरात्, lemma: तीर, a: पञ्चमी एकवचन नपुंसकलिङ्ग, gloss: 'the bank, shore' }
-      - { form: प्रत्युत्तीर्य, lemma: प्रत्युत्तॄ, a: अव्यय ल्यप्, gloss: 'having come back up (out of the water)' }
   पितुश्चकार:
     split:
       - { form: पितुः, lemma: पितृ, a: षष्ठी एकवचन पुंलिङ्ग, gloss: 'for (his) father' }
@@ -1010,6 +1008,10 @@
       - { form: अनुशाधि, lemma: अनुशास्, a: लोट् मध्यमपुरुष एकवचन परस्मैपद, gloss: 'rule, govern' }
 
 '2.98.66':
+  तत्रभवन्तं:
+    split:
+      - { form: "तत्र", lemma: "तत्र", a: "अव्यय", gloss: "there" }
+      - { form: "भवन्तम्", lemma: "भवत्", a: "द्वितीया एकवचन पुंलिङ्ग", gloss: "you (honorific)" }
   आक्रोशं:
     fix:
       1: { gloss: 'reproach, censure' }
@@ -1025,12 +1027,6 @@
   अद्य:
     fix:
       1: { gloss: 'now, today' }
-  तत्र:
-    fix:
-      1: { gloss: 'with भवन्तम्: "his honour" (an honorific, not "there")' }
-  भवन्तं:
-    fix:
-      1: { lemma: भवत्, a: द्वितीया एकवचन पुंलिङ्ग, gloss: 'his honour — तत्रभवन्तं पितरम् "our revered father"' }
   रक्ष:
     fix:
       1: { gloss: 'protect, save' }
@@ -1330,6 +1326,11 @@
       1: { lemma: वचस्, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: 'speech, words' }
 
 '2.100.2':
+  आर्यबुद्धेस्तपस्विनः:
+    split:
+      - { form: "आर्य", lemma: "आर्य", member: true, gloss: "noble" }
+      - { form: "बुद्धेः", lemma: "बुद्धि", a: "षष्ठी एकवचन पुंलिङ्ग", gloss: "mind; आर्यबुद्धि 'noble-minded' (a बहुव्रीहि, so masculine)" }
+      - { form: "तपस्विनः", lemma: "तपस्विन्", a: "षष्ठी एकवचन पुंलिङ्ग", gloss: "an ascetic, one to be pitied" }
   साधु:
     fix:
       1: { a: अव्यय, gloss: 'well, come now' }
@@ -1350,14 +1351,6 @@
   प्राकृतस्य:
     fix:
       1: { gloss: 'common, ordinary' }
-  आर्य:
-    fix:
-      1: { member: true, gloss: 'noble' }
-    note: 'The edition spaces the compound आर्यबुद्धेः, "(of you,) noble-minded".'
-  बुद्धेस्तपस्विनः:
-    fix:
-      1: { a: षष्ठी एकवचन पुंलिङ्ग, gloss: 'mind — आर्यबुद्धि "noble-minded" (a बहुव्रीहि, so masculine)' }
-      2: { gloss: 'an ascetic' }
 
 '2.100.7':
   पित्र्यं:
@@ -1820,6 +1813,11 @@
       1: { gloss: 'is gracious, yields' }
 
 '2.103.16':
+  राजर्षिसत्तमः:
+    split:
+      - { form: "राजर्षि", lemma: "राजर्षि", member: true, gloss: "a royal sage" }
+      - { form: "सत्तमः", lemma: "सत्तम", a: "प्रथमा एकवचन पुंलिङ्ग", gloss: "the best (of)" }
+    note: "The edition prints राजर्षिसत्तमाः; the sense needs the singular सत्तमः, agreeing with रामः."
   तमुवाच:
     fix:
       1: { gloss: 'him' }
@@ -1830,11 +1828,6 @@
   रामो:
     fix:
       1: { gloss: 'Rāma' }
-  राजर्षिसत्तमाः:
-    split:
-      - { form: राजर्षि, lemma: राजर्षि, member: true, gloss: 'a royal sage' }
-      - { form: सत्तमः, lemma: सत्तम, a: प्रथमा एकवचन पुंलिङ्ग, gloss: 'the best (of)' }
-    note: 'The edition prints राजर्षिसत्तमाः; the sense needs the singular सत्तमः, agreeing with रामः.'
   किं:
     fix:
       1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: 'what (wrong)?' }
@@ -2779,10 +2772,6 @@
       - { form: वक्तुम्, lemma: वच्, a: अव्यय तुमुन्, gloss: 'to speak' }
       - { form: आज्ञाप्यः, lemma: आज्ञा, a: प्रथमा एकवचन पुंलिङ्ग ण्यत् णिच्, gloss: 'to be commanded' }
       - { form: अहम्, lemma: अस्मद्, a: प्रथमा एकवचन, gloss: 'I' }
-  तपस्विनम्:
-    fix:
-      1: { form: तपस्विनाम्, a: षष्ठी बहुवचन पुंलिङ्ग, gloss: 'of the ascetics — "I am the ascetics'' to command"' }
-    note: 'The edition prints तपस्विनम्; the sense (and the critical text) needs the genitive plural तपस्विनाम्, with आज्ञाप्यः.'
 
 '3.5.20':
   भवतामर्थसिद्ध्यर्थमागतोऽहं:
