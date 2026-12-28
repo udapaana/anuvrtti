@@ -3,7 +3,7 @@ title: The desiderative
 part: Verbs
 order: 620
 kale: 613-624
-summary: Wish to do — the root doubled, with स added; when the augment इ comes between, what the root vowel does, which pada the verb takes, and the bases that must be learned.
+summary: The verb that expresses a wish to do something — the root doubled, with स added; when the augment इ comes between, what the root vowel does, which pada the verb takes, and the bases that must be learned.
 ---
 
 The desiderative says that the agent wishes to do what the root names:

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Head from '$lib/components/Head.svelte';
   import type { SessionUser } from '$lib/server/session';
   import { page } from '$app/stores';
   import { goto, replaceState } from '$app/navigation';
@@ -211,6 +212,8 @@
     return termScript(t) === 'iast' ? t.toLowerCase() : t;
   }
 
+  // a primer lesson's own title is only its number: balabodhini-<part>-<lesson>
+  const primerNo = $derived(data.pathId.match(/^balabodhini-(\d+)-(\d+)$/));
   const isPrimer = $derived(!!pathMeta?.trackFolder?.startsWith('pathana/balabodhini'));
 
   // Prev/next sibling paths, for moving between lessons of a sequence.
@@ -244,9 +247,14 @@
   });
 </script>
 
-<svelte:head>
-  <title>{path?.title || 'workbook'} | anuvrtti</title>
-</svelte:head>
+{#if primerNo}
+  <Head
+    title={`Bālabodhinī, part ${primerNo[1]}, lesson ${Number(primerNo[2])} | anuvrtti`}
+    description={`Lesson ${Number(primerNo[2])} of part ${primerNo[1]} of the Bālabodhinī, a Sanskrit primer by Kāśī Kṛṣṇācārya.`}
+  />
+{:else}
+  <Head title={`${path?.title || 'workbook'} | anuvrtti`} description={path?.description} />
+{/if}
 
 {#snippet shelfLeft()}
   <a class="back" href={isPrimer ? '/workbook' : '/ref?mode=path'}>‹ {isPrimer ? 'lessons' : 'paths'}</a>

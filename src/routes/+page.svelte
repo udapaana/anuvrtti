@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Head from '$lib/components/Head.svelte';
   import Sanskrit from '$lib/components/Sanskrit.svelte';
   import { dataUrl } from '$lib/dataUrl';
   import Shell from '$lib/components/ui/Shell.svelte';
@@ -133,9 +134,7 @@
   ]);
 </script>
 
-<svelte:head>
-  <title>anuvrtti | Learn Sanskrit through the Aṣṭādhyāyī</title>
-</svelte:head>
+<Head title="anuvrtti | Learn Sanskrit through the Aṣṭādhyāyī" description="A graded Sanskrit reader in which every word is explained, with whole texts, a grammar, and the sūtras of Pāṇini's Aṣṭādhyāyī (अष्टाध्यायी)." />
 
 <Shell columnMax="1100px">
   {#if resume}

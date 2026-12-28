@@ -633,8 +633,7 @@ gloss alone (14%). In all, some 1,370 misprints of the edition are mended.
 
 **Second reading.** 1,329 corrected in cut or analysis (1.3%) and 2,294 in the gloss
 alone (2.2%). From chapter 72 on the second reader had Nīlakaṇṭha's notes; chapters
-1–12 have since been read once more with them (51 and 185 corrected in 9,929 words),
-and 13–71 are owed the same.
+1–71 have since been read once more with them (below).
 
 **Blind sample.** 45 verses at random, 385 words: three wrong analyses, about one
 word in 130, and six wrong glosses, about one in 65. All are corrected.
@@ -644,4 +643,19 @@ word in 130, and six wrong glosses, about one in 65. All are corrected.
 and eight places where ते beside a verb of telling was "your" and not "to you". They
 are corrected; the first readers of later parvans are asked to look for both.
 
-**Doubts.** 53, listed in `content/texts/mahabharata-01-adi/doubts.txt`.
+**Doubts.** 55, listed in `content/texts/mahabharata-01-adi/doubts.txt`.
+
+## 2026-12-28 · Ādi 1–71, Sauptika and Strī, read again with Nīlakaṇṭha
+
+These were read before the notes of the 1929 edition were brought in. A reader who had
+the notes went through them once more.
+
+| Text | Words | Cut or analysis | Gloss alone |
+|---|---|---|---|
+| Ādi 1–71 | 30,849 | 116 (0.4%) | 394 (1.3%) |
+| Sauptika | 7,259 | 19 (0.3%) | 55 (0.8%) |
+| Strī | 7,391 | 11 (0.1%) | 63 (0.9%) |
+
+Several doubts logged earlier are settled: स्थित्वा 10.1.13, निकृत्य 10.3.31, अनेयः 10.5.6,
+निवारयन्तम् 10.9.5, गत्वा 1.61.27, अधर्मं 11.13.12. वेदीम् 10.7.59 is mended from
+10.7.13–14, not from the notes. What is still in doubt is in each text's `doubts.txt`.

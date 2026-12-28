@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Head from '$lib/components/Head.svelte';
   /*
     A chapter of the grammar, rewritten. Kāle's book is reordered by topic, its
     tables derived rather than typed, its examples drawn from the texts; the
@@ -62,9 +63,7 @@
   }
 </script>
 
-<svelte:head>
-  <title>{ch.title} · grammar</title>
-</svelte:head>
+<Head title={`${ch.title} · Sanskrit grammar | anuvrtti`} description={ch.summary} />
 
 {#snippet shelfLeft()}
   {#if narrow}

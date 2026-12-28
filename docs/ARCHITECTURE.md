@@ -191,6 +191,7 @@ TOMLs which are now the source.
 | `jargon.json` | `build-jargon.ts` |
 | `dhatu-map.json` | `build-dhatu-map.ts` |
 | `stats.json` | `build-stats.ts` |
+| `static/sitemap.xml` | `build-sitemap.ts` — every page's address, for search engines; a new page must be listed there or left out by name |
 | `paths-index.json`, `sutra-paths.json` | `build-path-index.ts` |
 | `commentary-index.json`, `layered_commentary.json` | `generate-commentary-index.ts` |
 

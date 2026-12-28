@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Head from '$lib/components/Head.svelte';
   import { backFrom } from '$lib/grammarChapters';
   import { goto, replaceState } from '$app/navigation';
   import { page } from '$app/stores';
@@ -217,9 +218,10 @@
 
 <svelte:window on:keydown={onKey} />
 
-<svelte:head>
-  <title>{focus ? `${label(focus)} ${plain(focus.title)}` : 'contents'} · grammar</title>
-</svelte:head>
+<Head
+  title={`${focus ? `${label(focus)} ${plain(focus.title)}` : 'Contents'} · Sanskrit grammar | anuvrtti`}
+  description={focus ? undefined : 'A grammar of Sanskrit in chapters: sounds, sandhi, nouns, verbs, compounds and syntax.'}
+/>
 
 {#snippet shelfLeft()}
   {#if narrow}

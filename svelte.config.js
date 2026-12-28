@@ -47,6 +47,8 @@ const config = {
           '/wasm/*',
           // loose files at the root of static/
           '/404.html',
+          '/robots.txt',
+          '/sitemap.xml',
           '/CNAME',
           '/manifest.json',
           '/icon.svg',

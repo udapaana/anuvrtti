@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Head from '$lib/components/Head.svelte';
   import { page } from '$app/stores';
   import { goto } from '$app/navigation';
   import { onMount } from 'svelte';
@@ -221,9 +222,7 @@
   }
 </script>
 
-<svelte:head>
-  <title>सूत्र · reference | anuvrtti</title>
-</svelte:head>
+<Head title="सूत्र · the sūtras of the Aṣṭādhyāyī | anuvrtti" description="The 3,983 sūtras of Pāṇini's Aṣṭādhyāyī (अष्टाध्यायी), each with its meaning and its commentary." />
 
 {#snippet shelfLeft()}
   {#if narrow}

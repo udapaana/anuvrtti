@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Head from '$lib/components/Head.svelte';
   import Shell from '$lib/components/ui/Shell.svelte';
 
   /*
@@ -8,9 +9,7 @@
   */
 </script>
 
-<svelte:head>
-  <title>about | anuvrtti</title>
-</svelte:head>
+<Head title="about | anuvrtti" description="What anuvrtti is, and the texts, dictionaries and programs it is built from." />
 
 <Shell measure>
   <header class="head">

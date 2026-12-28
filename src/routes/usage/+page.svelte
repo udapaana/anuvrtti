@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Head from '$lib/components/Head.svelte';
   import { onMount } from 'svelte';
   import { dataUrl } from '$lib/dataUrl';
   import { goto } from '$app/navigation';
@@ -447,7 +448,7 @@
   });
 </script>
 
-<svelte:head><title>प्रयोग · usage — anuvrtti</title></svelte:head>
+<Head title="प्रयोग · Sanskrit forms in use | anuvrtti" description="The declensions and conjugations of Sanskrit, with sentences that use the forms." />
 
 {#snippet shelfLeft()}
   {#if narrow}

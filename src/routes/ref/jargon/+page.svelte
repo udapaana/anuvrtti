@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Head from '$lib/components/Head.svelte';
   import JargonLookup from '$lib/components/JargonLookup.svelte';
   import Sanskrit from '$lib/components/Sanskrit.svelte';
   import Shell from '$lib/components/ui/Shell.svelte';
@@ -11,9 +12,7 @@
   */
 </script>
 
-<svelte:head>
-  <title>paribhāṣā · jargon | anuvrtti</title>
-</svelte:head>
+<Head title="परिभाषा · the terms of Sanskrit grammar | anuvrtti" description="The technical terms of the Aṣṭādhyāyī, defined. Search by term, or browse by category." />
 
 {#snippet shelfLeft()}
   <ToolRow current="jargon" />

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Head from '$lib/components/Head.svelte';
   import { onMount } from 'svelte';
   import Sanskrit from '$lib/components/Sanskrit.svelte';
   import DerivationViewer from '$lib/components/DerivationViewer.svelte';
@@ -89,9 +90,7 @@
   }
 </script>
 
-<svelte:head>
-  <title>प्रक्रिया · derivation | anuvrtti</title>
-</svelte:head>
+<Head title="प्रक्रिया · how a Sanskrit verb form is derived | anuvrtti" description="The derivation of a Sanskrit verb form, one sūtra to a step." />
 
 {#snippet shelfLeft()}
   <ToolRow current="prakriya" />

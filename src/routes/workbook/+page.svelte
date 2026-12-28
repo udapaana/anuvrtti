@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Head from '$lib/components/Head.svelte';
   import { onMount } from 'svelte';
   import { page } from '$app/stores';
   import { replaceState } from '$app/navigation';
@@ -390,7 +391,7 @@
   });
 </script>
 
-<svelte:head><title>अभ्यास · workbook</title></svelte:head>
+<Head title="अभ्यास · Sanskrit workbook | anuvrtti" description="The first two parts of the Bālabodhinī, a Sanskrit primer by Kāśī Kṛṣṇācārya, lesson by lesson." />
 
 {#snippet shelfLeft()}
   {#if narrow}

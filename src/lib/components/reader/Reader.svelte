@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Head from '$lib/components/Head.svelte';
   import { onMount, onDestroy, untrack, tick } from 'svelte';
   import { dataUrl } from '$lib/dataUrl';
   import { goto } from '$app/navigation';
@@ -52,7 +53,7 @@
     text — is drawn where `textMode` says so. Without `text` the page is the
     graded reader exactly as it was.
   */
-  let { text = null }: { text?: { id: string; base: string } | null } = $props();
+  let { text = null, listed = null }: { text?: { id: string; base: string } | null; listed?: { title: string; title_en: string; place?: string } | null } = $props();
   // fixed for the component's life: the route remounts it per text ({#key})
   // svelte-ignore state_referenced_locally
   const textMode = !!text;
@@ -403,6 +404,9 @@
   }
   const slugOf = (s: string) => s.replace(/[^A-Za-z0-9._-]/g, '_');
   const tPartMeta = $derived(tMeta ? tMeta.parts[partIdx] : null);
+  // the page's title: the text's name from the list until its contents have loaded, and the part by its number
+  const headName = $derived(tMeta ?? listed);
+  const headPart = $derived(((tMeta ? (tMeta.parts.length > 1 ? tPartMeta?.id : undefined) : $appPage.url.searchParams.get('part')) ?? '').match(/^\d[\d.]*$/)?.[0]);
   /* The text's stories, flattened with their depth, each placed by its first
      section's position in the whole text. */
   const tStories = $derived.by(() => {
@@ -2280,7 +2284,17 @@
   const swipeLine = swipe((d) => stepLine(d));
 </script>
 
-<svelte:head><title>{textMode ? (tMeta ? `${tMeta.title_en} · texts · पठनम्` : 'texts · पठनम्') : 'पठनम् · graded reader'}</title></svelte:head>
+{#if textMode}
+  <Head
+    title={headName ? `${headName.title_en}${headPart ? ` ${headPart}` : ''} · ${headName.title} | anuvrtti` : 'texts | anuvrtti'}
+    description={headName ? `${headName.title}${headName.place ? `, ${headName.place}` : ''}. The Sanskrit text, with the analysis and meaning of every word.` : undefined}
+  />
+{:else}
+  <Head
+    title="पठनम् · graded Sanskrit reader | anuvrtti"
+    description="Sanskrit readings in order of difficulty, from the first sentences to verses of the Rāmāyaṇa and the Ṛgveda, with every word explained."
+  />
+{/if}
 
 {#snippet shelfLeft()}
   {#if narrow}

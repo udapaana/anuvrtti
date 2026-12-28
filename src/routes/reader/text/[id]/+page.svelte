@@ -10,9 +10,10 @@
   */
   import { page } from '$app/stores';
   import Reader from '$lib/components/reader/Reader.svelte';
+  let { data } = $props();
   const id = $derived($page.params.id ?? '');
 </script>
 
 {#key id}
-  <Reader text={{ id, base: '/reader/text' }} />
+  <Reader text={{ id, base: '/reader/text' }} listed={data.listed} />
 {/key}
