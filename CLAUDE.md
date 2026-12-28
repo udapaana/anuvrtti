@@ -92,6 +92,15 @@ reading's difficulty. `bun run path` holds a stage to one new word in five.
 conjugation, shown on the first word of the path to have it; the build fails if
 a new stage brings a pattern without one.
 
+## How a word is formed
+
+The pane of a word shows the sūtras that form it, each with the word as it then
+stands (`scripts/build-formed.ts`, from vidyut's own derivation).
+`content/rules-in-words.yaml` says what each sūtra does, in a line true of every
+word it forms; `content/formed-indeclinables.yaml` has the indeclinables, and
+`content/formation.yaml` the accounts written by hand. A word that needs a sūtra
+without a line is shown without steps: `bun scripts/build-formed.ts --list`.
+
 ## Whole texts
 
 `content/texts/<id>/` holds `text.yaml` (the text, verbatim) and
