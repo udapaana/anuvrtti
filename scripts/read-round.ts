@@ -114,6 +114,7 @@ if (cmd === 'next') {
     if (more) for (const f of fs.readdirSync(W).filter((f) => /^[\d.]+\.json$/.test(f))) { const s: State = JSON.parse(fs.readFileSync(path.join(W, f), 'utf-8')); if (s.id === id) s.parts.forEach((p) => taken.add(p)); }
     else for (const r of open.slice(0, BATCHES)) { lay(id, name, r[3].split(' '), +r[4], r[2] === '1' ? 2 : 3); n++; }
     const fresh = left.filter((p) => !taken.has(p.id));
+    if (more && !fresh.length) continue; // the end of this parvan is in hand: go on with the next
     while (n < BATCHES && fresh.length) {
       const parts: string[] = [];
       let words = 0;
