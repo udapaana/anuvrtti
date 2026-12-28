@@ -75,6 +75,6 @@ the mends go in `titles.yaml` (`'2.90': { भौमवचनम्: भीमव
 ## Redrafting within a long parvan
 
 The chapters read teach the draft of the rest. After every 15,000 words or so newly read
-in a parvan, remake it, between rounds and never during one: `snapshot-text.ts <text>`,
-`carry-readings.ts <text>`, `snapshot-text.ts <text>`, one after another, about 20 minutes
-for the Ādiparvan, in the background. A chapter already read keeps its readings. Commit the result.
+in a parvan, remake it: `snapshot-text.ts <text>`, `build-texts.ts`, `carry-readings.ts <text>`,
+`snapshot-text.ts <text>`, one after another, in the background. A chapter read or laid out keeps
+its words, so agents may go on reading; run no `take`, `next` or `owed` until it ends. Commit the result.
