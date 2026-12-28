@@ -34,12 +34,13 @@ function far(a: string, b: string) {
   return m[b.length];
 }
 
-function put(sid: string, printed: string[], to: string, why: string) {
+function put(sid: string, printed: string[], to: string, why: string, most = 3) {
   const s = sections.get(sid);
   if (!s) return lost.push(`${sid}: no such section`);
-  const keys = wordKeys(s), at = keys.map((_, i) => i).filter((i) => printed.every((p, j) => keys[i + j] && bare(keys[i + j]) === p));
+  const keys = wordKeys(s), at = keys.map((_, i) => i).filter((i) => printed.every((p, j) => keys[i + j] && (keys[i + j] === p || bare(keys[i + j]) === p)));
+  if (/\s/.test(to)) return lost.push(`${sid} ${printed.join(' ')} → ${to}: two words, and a correction is one`);
   if (at.length !== 1) return lost.push(`${sid} ${printed.join(' ')} → ${to || '?'}: ${at.length ? 'stands twice' : 'not a word of the line'} | ${keys.map(bare).join(' ')} | ${why}`);
-  if (far(printed.join(''), to) > 3) return lost.push(`${sid} ${printed.join(' ')} → ${to}: more than a misprint? | ${keys.map(bare).join(' ')}`);
+  if (far(printed.join('').replace(/#\d+/, ''), to) > most) return lost.push(`${sid} ${printed.join(' ')} → ${to}: more than a misprint? | ${keys.map(bare).join(' ')}`);
   const o = (out[sid] ??= {}), k = keys[at[0]];
   if (have[sid]?.[k] || o[k]) return;
   if (printed.length === 1 && printed[0] === to) return;
@@ -55,6 +56,15 @@ function reports(f: string): any[] {
   if (!Array.isArray(d)) d = d.result ?? [];
   return typeof d === 'string' ? JSON.parse(d) : d;
 }
+// the list written by hand goes first, and wins
+const add = arg('--add');
+if (add) for (const l of fs.readFileSync(add, 'utf-8').split('\n').filter(Boolean)) {
+  const [sid, a, b0 = ''] = l.split(' '), [b, whole] = b0.split('=');
+  const keys = sections.has(sid) ? wordKeys(sections.get(sid)!): [];
+  const two = keys.some((k, i) => k === a && keys[i + 1] && bare(keys[i + 1]) === b);
+  two ? put(sid, [a, b], whole ?? a + b, '', 5) : put(sid, [a], b, '', 5);
+}
+
 const dir = path.join(workDir(id), 'reports');
 for (const f of fs.existsSync(dir) ? fs.readdirSync(dir).filter((x) => x.endsWith('.json')).sort() : [])
   for (const b of reports(path.join(dir, f))) for (const x of b.sanskrit ?? []) {
@@ -62,14 +72,6 @@ for (const f of fs.existsSync(dir) ? fs.readdirSync(dir).filter((x) => x.endsWit
     if (x.printed === undefined) { if (process.argv.includes('--old')) lost.push(`${x.id}: ${x.what}`); }
     else if (x.to) put(x.id, x.printed.trim().split(/\s+/), x.to.trim(), x.what);
   }
-const add = arg('--add');
-if (add) for (const l of fs.readFileSync(add, 'utf-8').split('\n').filter(Boolean)) {
-  const [sid, a, b0 = ''] = l.split(' '), [b, whole] = b0.split('=');
-  const keys = sections.has(sid) ? wordKeys(sections.get(sid)!).map(bare) : [];
-  const two = keys.some((k, i) => k === a && keys[i + 1] === b);
-  two ? put(sid, [a, b], whole ?? a + b, '') : put(sid, [a], b, '');
-}
-
 const y = Object.entries(out).filter(([, w]) => Object.keys(w).length).map(([sid, w]) => `${sid}:\n` + Object.entries(w).map(([k, c]) =>
   `  ${k.includes('#') ? JSON.stringify(k) : k}:\n    to: ${c.to || '""'}\n    note: ${c.note}\n`).join('')).join('');
 for (const [sid, w] of Object.entries(out)) for (const [k, c] of Object.entries(w)) if (c.to) console.log(`${sid} ${k} → ${c.to}`);
