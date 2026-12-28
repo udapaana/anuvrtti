@@ -1,11 +1,11 @@
 # The path to a first tale
 
-A plan, for judgement. No reading has been changed.
+How the path was planned, and how far it now goes.
 
-The graded reader holds 535 readings. It is a good reference and a poor course:
-a third of it drills noun endings, more than half its words appear once, and a
-reader who finishes knows about two words in three of the Pañcatantra. This
-plan picks out a path, and gives the path an end.
+When this was planned the graded reader held 535 readings. It was a good reference and a poor course:
+a third of it drilled noun endings, more than half its words appeared once, and a
+reader who finished knew about two words in three of the Pañcatantra. The path
+has an order, and an end: the epics themselves.
 
 The plan fixes **order and content**. The reader sets the pace. The site never
 speaks of days, weeks, streaks or being behind, and nothing is locked: any
@@ -439,8 +439,8 @@ read the **Rāmāyaṇa**, the **Mahābhārata** and the **Bhāgavata**. The pat
 continue to them, by the same method: list the missing words of the next passage,
 bring them in new readings, then read it.
 
-Here is how much of each text's running words the path has taught, and how much
-would be known after more words, chosen for the three together:
+This was measured when the path ended at stage 10: how much of each text's running
+words it had taught, and how much would be known after more words, chosen for the three together:
 
 | text | after the path | 400 words more | 800 | 1200 |
 |---|---|---|---|---|
@@ -456,12 +456,9 @@ second shares most of its words and its verse. The third is the hardest: it has 
 members of compounds in a thousand words where the condensed Rāmāyaṇa has 103, and
 a vocabulary of its own.
 
-Those figures were taken after stage 10. Stages 11 to 22 teach 389 words more, chosen
-for seven episodes, and bring the condensed Rāmāyaṇa to 64%, the condensed
-Mahābhārata to 62% and the condensed Bhāgavata to 49%. Stages 23 and 24
-teach 118 more, for the Bhāgavata.
+How far the path goes now is below, under *How far the path carries a reader*.
 
-Three things stand between the crab and an epic. Stages 11 to 14 make a beginning on
+Three things stand between the crab and an epic. Stages 11 to 15 make a beginning on
 each:
 
 1. **The words all three share.** 408 words come in each of the condensed texts
@@ -539,49 +536,40 @@ second grammar to learn, and one that no book uses.
 
 `bun scripts/audit-path.ts` counts the words and endings of every text we hold
 that the path has shown (with a text's name, by book, and its commonest unseen
-words). At 38 stages, 1,621 words:
+words). At 78 stages, 2,693 words:
 
 | text | running words seen | seen in 4 readings or more | endings seen | verses with every word seen |
 |---|--:|--:|--:|--:|
-| Rāmāyaṇa, whole | 69% | 51% | 98% | 1% |
-| Mahābhārata, condensed | 72% | 54% | 98% | 2% |
-| Bhāgavata, whole | 65% | 45% | 96% | 4% |
-| Pañcatantra | 71% | 58% | 98% | 17% |
-| Vetāla tale | 70% | 57% | 97% | 1% |
+| Rāmāyaṇa, condensed | 84% | 70% | 99% | 14% |
+| Mahābhārata, condensed | 86% | 70% | 99% | 16% |
+| Bhāgavata, condensed | 76% | 56% | 98% | 8% |
+| Rāmāyaṇa, whole | 80% | 65% | 99% | 7% |
+| Bhāgavata, whole | 72% | 54% | 97% | 6% |
 
-So the grammar is nearly all there and the words are not. A verse of the
-Rāmāyaṇa has some fourteen words, and four or five of them are new. A passage a
-stage prepares stands at 80 to 98%.
+So the grammar is nearly all there. What is left is words: a verse of the whole
+Rāmāyaṇa has some thirteen, and a few of them are new. A passage a stage opens
+stands at 80 in a hundred or more.
+
+The three works follow one another, so a reader comes to the Rāmāyaṇa with the
+fewest words. At the end of stage 31, where its story ends, the path has shown 73 or
+74 in a hundred of the running words of books 3 to 6 of the condensed Rāmāyaṇa, and
+64 to 67 of books 4 to 6 of the whole. The chapters the stages have told stand higher: 2.18 at 80, 2.24 at
+79, 5.32 at 79, 6.100 at 79. So a reader who has finished the
+Rāmāyaṇa's stages can go on in the poem at those chapters, with the glosses for one
+word in five (`--to "From the poem itself"` measures this).
 
 The count is of words seen, not of words known. Of ninety unseen words looked at
 by hand, about one in six could be guessed from words the path has (राजसुत,
 परिपूर्ण), so the true figures are a little higher.
 
-What more words would bring, taking the commonest unseen ones of the three great
-works first:
-
-| words added | Rāmāyaṇa | Mahābhārata | Bhāgavata | Pañcatantra |
-|--:|--:|--:|--:|--:|
-| 100 | 73% | 77% | 67% | 73% |
-| 500 | 80% | 84% | 73% | 77% |
-| 1,000 | 84% | 88% | 77% | 80% |
-| 2,000 | 89% | 93% | 83% | 83% |
-
-From stage 24 to stage 36, all Bhāgavata, the Bhāgavata rose from 51 to 64% and
-the Rāmāyaṇa from 59 to 66%. New episodes should be chosen, and their
-readings worded, to bring in the commonest unseen words: names of the story
-(रावण, सुग्रीव, भीष्म, द्रोण), words of war (शर, धनुस्, अस्त्र, रण), and a few
-everyday words the path has missed (पृथिवी, जगत्, सेना, वेग, स्नेह).
+New episodes should be chosen, and their readings worded, to bring in the
+commonest unseen words, which the script lists: words of war (रण, अस्त्र, वध, सैन्य),
+names (हनुमत्, इक्ष्वाकु, विश्वामित्र), and a few everyday words the path has missed
+(वेग, सहस्र, क्रोध, शैल).
 
 ## Order of work
 
-The forty-nine stages are written. The crab opens from stage 10, four passages of the
-Ayodhyākāṇḍa from stages 16 to 19, three from the last books of the Mahābhārata
-from stages 20 to 22, and two stories of the Bhāgavata, Dhruva from stages 23 to 27
-and Prahlāda from stages 28 to 36. Arjuna's choice, from the Udyogaparvan, is stage 37, and Hanūmat's coming to Sītā, from the Sundarakāṇḍa,
-stages 38 to 41. Vibhīṣaṇa's coming to Rāma, from the Yuddhakāṇḍa, is stages 42 and 43. The game of dice,
-from the Sabhāparvan, is stages 44 to 47, and Kṛṣṇa's embassy, from the Udyogaparvan,
-stages 48 and 49. The man and the
+The stages are written, and are listed above. The man and the
 tiger (ex257), once in stage 4, is left to the reference: it takes one noun through
 its cases, which stage 1 has done. The order is in `content/path.yaml`, and `bun
 run path` holds it to the rules (`--list` shows the new words of each reading).
@@ -589,9 +577,9 @@ run path` holds it to the rules (`--list` shows the new words of each reading).
 Still to do, in this order:
 
 1. The reference and "more to read" shelves.
-2. More episodes of the two epics, each with its few readings, until a new one
-   needs none. Nothing from the Uttarakāṇḍa.
-3. The Bhāgavata, by the same method.
+2. Passages for the stages that have none: 23, 24 and 32.
+3. More episodes, each with its few readings, until a new one needs none. Nothing
+   from the Uttarakāṇḍa.
 
 ## How the figures were made
 
