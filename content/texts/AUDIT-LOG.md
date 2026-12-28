@@ -879,3 +879,19 @@ lemma in -इ; these are corrected. So are ten glosses in this parvan, most of t
 beside सह.
 
 **Doubts.** 37 lines, in `content/texts/mahabharata-06-bhisma/doubts.txt`.
+
+## 2026-12-28 · The Ādiparvan in our own translation
+
+12,498 sections in 260 chapters, with 5,940 notes, made in the same two passes with Nīlakaṇṭha's
+commentary. 25 chapters of our text were not found in the scan, and were read without it.
+
+**Blind sample.** 160 verses at random, read by two who saw neither pass: three with a fault (a "this"
+left out, a "for us" added without brackets, and a note that explained a name wrongly) and twenty
+awkward sentences or unclear notes. All are corrected.
+
+**What a search showed.** Some 250 notes said only that a verse has three lines, or one. The reader can
+see that; they are taken out, here and in the Rāmāyaṇa.
+
+**Our Sanskrit.** The two passes reported some 720 places. 281 were plain misprints and are corrected,
+with their analyses. The rest are words printed without a space, half-verses printed without a break,
+and readings that differ from Nīlakaṇṭha's and may be right; these stand as printed.
