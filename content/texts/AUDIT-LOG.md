@@ -659,3 +659,24 @@ the notes went through them once more.
 Several doubts logged earlier are settled: स्थित्वा 10.1.13, निकृत्य 10.3.31, अनेयः 10.5.6,
 निवारयन्तम् 10.9.5, गत्वा 1.61.27, अधर्मं 11.13.12. वेदीम् 10.7.59 is mended from
 10.7.13–14, not from the notes. What is still in doubt is in each text's `doubts.txt`.
+
+## 2026-12-28 · mahabharata-02-sabha, read through twice
+
+The whole parvan: 40,136 words, 103 adhyāyas. The second reader had Nīlakaṇṭha's notes,
+which we found for 91 of the chapters.
+
+**First reading.** 6,245 words corrected in cut or analysis (16%) and 5,139 in the gloss
+alone (13%). In all, 1090 misprints of the edition are mended.
+
+**Second reading.** 279 corrected in cut or analysis (0.7%) and 698 in the gloss alone
+(1.7%).
+
+**Blind sample.** 45 verses at random, 370 words: two wrong analyses, about one word in
+185, and three wrong glosses, about one in 125. All are corrected.
+
+**What a search showed.** Words governed by सह and glossed "by": six, corrected. In
+2.51.43 the glosses had slipped by one word, so that विष्णुः was "with Brahmā". A search
+for the same fault found no other here and three in the Ādi (1.64.137, 1.191.3, 1.196.17),
+all corrected. It is now part of finishing a parvan: `read-round.ts slips`.
+
+**Doubts.** 47, listed in `content/texts/mahabharata-02-sabha/doubts.txt`.

@@ -54,7 +54,9 @@ follow later, by the `translate-text` skill.
 ## When a parvan is finished
 
 Remake its snapshot (`bun scripts/snapshot-text.ts <text>`), draw 45 random verses for a
-blind reader (`bun scripts/read-round.ts sample $W <text>`; `docs/AUDITING.md`), correct what it finds, and log the parvan in
+blind reader (`bun scripts/read-round.ts sample $W <text>`; `docs/AUDITING.md`), correct what it finds. Read through
+`bun scripts/read-round.ts slips $W <text>`, which lists the faults that recur, such as a gloss on
+the wrong pada; most of the list is sound, and the few faults in it are corrected too. Log the parvan in
 `content/texts/AUDIT-LOG.md`. Build and check in a clean clone, look at a page on a desk and
 a phone screen, and deploy. Tell the owner what was read, what was measured, and what is
 in doubt.
