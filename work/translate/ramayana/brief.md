@@ -131,6 +131,10 @@ the syllables: eleven to the quarter is triṣṭubh (upajāti), twelve jagatī 
 
 ## Voice
 
+Read `docs/VOICE.md` and `docs/ENGLISH.md` once, before you begin: the text and the
+notes are held to both. What they say of teaching prose (examples, headings, explanations)
+does not concern you; what they say of sentences, figures and words does.
+
 Plain English, the register of a careful prose translation. No ornament: no
 "verily", "lo", "thee"; no word the Sanskrit does not warrant; no modern
 idiom. Short sentences where the Sanskrit allows them. The notes are spare
