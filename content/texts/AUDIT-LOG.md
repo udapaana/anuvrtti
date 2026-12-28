@@ -745,3 +745,34 @@ that matters, and most of the rest could not be understood without the line befo
 **Sample.** 150 words at random: 14 had a wrong sūtra, a wrong state or a wrong order, most
 often the case ending put on before the feminine affix. Each fault was mended wherever it
 occurs (`mend` in `scripts/build-formed.ts`). The mended steps have not been sampled again.
+
+## 2026-12-28 · The Araṇyakāṇḍa in our own translation
+
+2,060 verses in 71 chapters, with 1,593 notes, read with Rāma's Tilaka and with Govindarāja.
+
+**First pass and second.** One translator drafted each chapter from the Sanskrit and both
+commentaries. Another checked every verse and note against the same and corrected it: most
+often a word left out, a comment credited to the wrong commentator, or a word added without
+brackets.
+
+**Blind sample.** 80 verses at random, read by someone who saw neither pass: none with a
+wrong sense or a false note, and eight awkward or unclear in the English. All eight are
+corrected.
+
+**Our Sanskrit.** The translators reported about 230 places where our text does not
+construe or is misprinted. 216 plain misprints are corrected in
+`content/texts/ramayana/corrections.yaml`, on the commentators' reading or the grammar. A
+place where ours may be a true variant is left, and the note under the verse gives both.
+
+## 2026-12-28 · The Bālakāṇḍa in our own translation
+
+1,941 verses in 76 chapters, made in the same two passes with the same two commentaries.
+
+**Blind sample.** 80 verses at random, read by someone who saw neither pass: one word added
+without brackets, and seven verses awkward or unclear in the English. All eight are
+corrected, and so are the four other verses of the two books that began with the same stiff
+phrase.
+
+**Our Sanskrit.** 173 misprints corrected, as for the Araṇyakāṇḍa. Every word they touch had
+its analysis written out and read again, since a word once broken in two may be cut
+differently when it is whole.
