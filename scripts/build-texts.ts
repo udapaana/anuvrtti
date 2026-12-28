@@ -51,6 +51,15 @@ export type OutPada = {
 export type OutWord = { surface: string; padas: OutPada[]; note?: string; printed?: string; printedNote?: string };
 export type FixKind = 'compound' | 'split' | 'pick' | 'supplied' | 'gloss' | 'note';
 
+/**
+ * सः and एषः lose their ending before a consonant (6.1.132), and the reader of a line, like the
+ * analyser, often gives the pada as it stands there: स गच्छति. By itself the pada is सः.
+ */
+const wholePronoun = (form: string, a: Analysis) => {
+  const m = /^(स|एष)$/.exec(form), said = fmtA(a);
+  if (!m || !/^(तद्|एतद्)$/.test(a.lemma) || !/प्रथमा एकवचन/.test(said)) return form;
+  return /पुंलिङ्ग/.test(said) ? form + 'ः' : /स्त्रीलिङ्ग/.test(said) ? form + 'ा' : form;
+};
 /** Pausal form of a pada as cheda gives it (नरस् → नरः). */
 export const pausal = (s: string) => deva(s.replace(/[sr]$/, 'H'));
 
@@ -272,7 +281,7 @@ export function resolveText(id: string, only?: Set<string>, mending = false): Re
         const gloss = r.spec?.gloss ?? particle ?? common ?? mwGloss ?? null;
         if (!gloss && !draft.has(s.id)) problems.push(`${s.id}/${w.surface}: ${r.form} (${a.lemma}) — no MW entry and no gloss; add gloss: in overrides.yaml`);
         return {
-          form: r.form, lemma: a.lemma_full ?? a.lemma, a: fmtA(a), terms: termsOf(a),
+          form: wholePronoun(r.form, a), lemma: a.lemma_full ?? a.lemma, a: fmtA(a), terms: termsOf(a),
           ...(a.type === 'member' ? { member: true } : {}),
           gloss, glossBy: r.spec?.gloss || particle || common ? 'author' : m ? 'mw' : null,
           mw: m ? { key: m.key, url: m.url ?? mwUrl(m.key), ...verbalSenses(m, verbal) } : null,
