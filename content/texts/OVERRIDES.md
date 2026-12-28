@@ -80,6 +80,12 @@ moves a dropped piece's split padas into the word that took its place (a
 dropped piece with a `fix` must be turned into a `split` by hand first), then
 `bun scripts/snapshot-text.ts <id>` re-snapshots the text.
 
+For many corrections at once (a translator's list, `scripts/translate/misprints.ts`),
+run `bun scripts/settle-corrections.ts <id> --write` first, on the text as it was
+built before them: it writes out the analysis of every word they touch, so no
+`fix` is left counting the padas of a cut that has changed, and prints each for
+reading. `--mends <file>` puts right the analyses that a correction changes.
+
 A correction is for a true slip with one right form. An editorial choice, a
 doubtful metrical emendation or a variant reading stays an override `note`.
 
