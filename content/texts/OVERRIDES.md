@@ -82,3 +82,6 @@ dropped piece with a `fix` must be turned into a `split` by hand first), then
 
 A correction is for a true slip with one right form. An editorial choice, a
 doubtful metrical emendation or a variant reading stays an override `note`.
+
+Misprints in a chapter's title go in `titles.yaml`: the part, then the words as
+printed and the words meant.

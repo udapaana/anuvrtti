@@ -54,7 +54,27 @@ export function readSourceText(id: string): TextSource {
  * corrections.yaml is text.yaml exactly.
  */
 export function readText(id: string): TextSource {
-  return correctText(readSourceText(id), readCorrections(id)).text;
+  return correctTitles(correctText(readSourceText(id), readCorrections(id)).text);
+}
+
+/**
+ * content/texts/<id>/titles.yaml: misprints in the edition's own chapter
+ * summaries, `'2.90': { भौमवचनम्: भीमवचनम् }`: the words as printed (more than one, where
+ * a space has parted a word) and the words meant.
+ */
+function correctTitles(t: TextSource): TextSource {
+  const f = path.join(TEXTS_DIR, t.id, 'titles.yaml');
+  if (!fs.existsSync(f) || !t.parts) return t;
+  const mends = (parse(fs.readFileSync(f, 'utf-8')) ?? {}) as Record<string, Record<string, string>>;
+  for (const [pid, m] of Object.entries(mends)) {
+    const p = t.parts.find((x) => x.id === pid);
+    for (const [from, to] of Object.entries(m)) {
+      const title = ` ${p?.title ?? ''} `;
+      if (!title.includes(` ${from} `)) throw new Error(`${t.id}/titles.yaml ${pid}: the title does not have ${from}`);
+      p!.title = title.replaceAll(` ${from} `, ` ${to} `).trim();
+    }
+  }
+  return t;
 }
 
 // ── corrections ─────────────────────────────────────────────────────────────

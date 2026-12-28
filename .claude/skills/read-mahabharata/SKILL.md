@@ -64,14 +64,18 @@ in doubt.
 ## A new parvan
 
 `bun scripts/mahabharata-text.ts <name>`; rename `text.draft.yaml` to `text.yaml`; write `[]` to
-`read.yaml`; `snapshot-text.ts` (needs `./scripts/build-vidyut-native.sh` and
+`read.yaml`; `mend-typing.ts <text> --write` (the misprints a rule can mend; read its list first);
+`snapshot-text.ts` (needs `./scripts/build-vidyut-native.sh` and
 `bun scripts/import-mw-gloss.ts` once in a container); `build-texts.ts`, wait for it to end;
 `carry-readings.ts <text>`; `snapshot-text.ts` again. The draft is made once, before the
 readers begin. A chapter given twice in the source goes into `LEFT_OUT`.
 
+The edition's chapter summaries have misprints of their own. One agent reads them all in a pass;
+the mends go in `titles.yaml` (`'2.90': { भौमवचनम्: भीमवचनम् }`), and `text.yaml` stays as printed.
+
 ## Redrafting within a long parvan
 
 The chapters read teach the draft of the rest. After every 15,000 words or so newly read
-in a parvan, remake it, between rounds and never during one: `snapshot-text.ts <text>`,
-`carry-readings.ts <text>`, `snapshot-text.ts <text>`, one after another, about 20 minutes
-for the Ādiparvan, in the background. A chapter already read keeps its readings. Commit the result.
+in a parvan, remake it: `snapshot-text.ts <text>`, `build-texts.ts`, `carry-readings.ts <text>`,
+`snapshot-text.ts <text>`, one after another, in the background. A chapter read or laid out keeps
+its words, so agents may go on reading; run no `take`, `next` or `owed` until it ends. Commit the result.

@@ -51,7 +51,8 @@ const first = process.argv.includes('--first'), short_ = first || process.argv.i
 const [cmd, id, ...rest] = process.argv.slice(2).filter((a) => a !== '--short' && a !== '--first');
 if (!['show', 'check', 'apply'].includes(cmd) || !id || !rest.length) { console.error('usage: bun scripts/read-text.ts show <id> <part>… | check <id> <file> | apply <id> <file>…'); process.exit(1); }
 const iast = (s: string) => tr(s, 'devanagari', 'iast').replace(/ṁ/g, 'ṃ').replace(/’/g, "'");
-const dev = (s: string) => tr(s.trim().replace(/ṁ/g, 'ṃ').replace(/[’']/g, "'"), 'iast', 'devanagari').replace(/['’]/g, 'ऽ');
+// in pieces, cut between a and a second vowel: whole, सुरऋषि would lose its अ and come out सुरृषि
+const dev = (s: string) => s.trim().replace(/ṁ/g, 'ṃ').replace(/[’']/g, "'").split(/(?<=a)(?=[ṛṝeo])/).map((x) => tr(x, 'iast', 'devanagari')).join('').replace(/['’]/g, 'ऽ');
 
 // ── the notation ─────────────────────────────────────────────────────────────
 const CASE = T.विभक्ति, NUM = { s: 'एकवचन', d: 'द्विवचन', p: 'बहुवचन' } as const, GEN = { m: 'पुंलिङ्ग', f: 'स्त्रीलिङ्ग', n: 'नपुंसकलिङ्ग' } as const;

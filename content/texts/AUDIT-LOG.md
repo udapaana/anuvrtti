@@ -680,3 +680,34 @@ for the same fault found no other here and three in the Ādi (1.64.137, 1.191.3,
 all corrected. It is now part of finishing a parvan: `read-round.ts slips`.
 
 **Doubts.** 47, listed in `content/texts/mahabharata-02-sabha/doubts.txt`.
+
+## 2026-12-28 · mahabharata-03-vana, read through twice
+
+The whole parvan: 112,586 words, 313 adhyāyas with text (109 and 110 are empty in the
+source). The second reader had Nīlakaṇṭha's notes where we found them.
+
+**First reading.** 28,287 words corrected in cut or analysis (25%) and 10,170 in the gloss
+alone (9%). In all, 3,526 misprints of the edition are mended.
+
+**Second reading.** 818 corrected in cut or analysis (0.7%) and 2,392 in the gloss alone
+(2.1%).
+
+**Blind sample.** 45 verses at random, 344 words: six wrong analyses, about one word in 57,
+and one wrong gloss. That is three times as many wrong analyses as in the Sabhāparvan. All
+are corrected, and each was looked for elsewhere.
+
+**What a search showed.** We looked through the five parvans read so far.
+
+- उषित "having dwelt" was given to the root आवस् and not to वस्: 49 places.
+- A neuter noun was called masculine where the ending does not show which it is, most often
+  युद्धे "in battle": 58 places.
+- In a speaker's line the name was sometimes called part of a compound with उवाच, or was
+  glossed with another sense of the word (मयः as "consisting of", for the Asura Maya), or
+  was a misprint. The readers were never shown these lines. We read all of them, and
+  corrected 323 words.
+- Words governed by सह and glossed "by": 36, all in the Vana.
+
+The search for odd genders and the list of speakers are now part of finishing a parvan:
+`read-round.ts slips`.
+
+**Doubts.** 59, listed in `content/texts/mahabharata-03-vana/doubts.txt`.
