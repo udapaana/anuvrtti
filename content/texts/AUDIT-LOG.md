@@ -776,3 +776,45 @@ phrase.
 **Our Sanskrit.** 173 misprints corrected, as for the Araṇyakāṇḍa. Every word they touch had
 its analysis written out and read again, since a word once broken in two may be cut
 differently when it is whole.
+
+## 2026-12-28 · The Ayodhyākāṇḍa in our own translation
+
+3,160 verses in 111 chapters, made in the same two passes with the same two commentaries.
+
+**Blind sample.** 80 verses at random, read by someone who saw neither pass: three with a
+fault (a simile that had lost its "like", a name added without brackets, and a note wrong
+about the commentators' text) and seven awkward or unclear. All ten are corrected.
+
+**Our Sanskrit.** 475 misprints corrected, as for the other books. About two in five are
+compounds that the edition prints as two words.
+
+## 2026-12-28 · mahabharata-05-udyoga, read through twice
+
+The whole parvan: 66,584 words in 196 adhyāyas. Both readers had Nīlakaṇṭha's notes where we found them.
+
+**First reading.** 14,017 words corrected in cut or analysis (21.1%) and 5,501 in the gloss
+alone (8.3%).
+
+**Second reading.** 518 corrected in cut or analysis (0.8%) and 1,737 in the gloss alone
+(2.6%). No batch had more than 1.4% of its words corrected in cut or analysis.
+
+**Blind sample.** 45 verses at random, 399 words. The reader was sure of three faults, one
+in the analysis and two in the gloss, and unsure of three more. All six are corrected.
+
+**What a search showed.** Some 470 words that might have a recurring fault were listed and read; 37
+were corrected. Sixteen of them are lines naming Sanatsujāta as speaker, glossed
+"by Sanatsujāta"; eight are nouns with सह glossed "by" for "with"; the rest are names of
+speakers and genders.
+
+**Doubts.** 29 lines, in `content/texts/mahabharata-05-udyoga/doubts.txt`.
+
+## 2026-12-28 · The Kiṣkindhākāṇḍa in our own translation
+
+1,987 verses in 66 chapters, made in the same two passes with the same two commentaries.
+
+**Blind sample.** 80 verses at random, read by someone who saw neither pass: no fault, and
+five awkward or unclear sentences, now rewritten.
+
+**Our Sanskrit.** 246 misprints corrected, as for the other books. A second check, on the ending of
+each corrected word, found 29 in the first two books whose analysis still followed the misprint;
+these are corrected too.
