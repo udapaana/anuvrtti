@@ -328,6 +328,7 @@
   }
   .entry a {
     color: var(--accent-ref);
+    overflow-wrap: anywhere;
   }
 
   dl {
