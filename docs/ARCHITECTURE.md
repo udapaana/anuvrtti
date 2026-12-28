@@ -187,6 +187,7 @@ TOMLs which are now the source.
 | `sutras.json` | `build-sutras.ts` |
 | `sutra-refs/` (3,984 files), `readings-by-sutra.json` | `build-sutra-refs.ts` |
 | `balabodhini.json` | `build-balabodhini.ts` |
+| `formed.json` | `build-formed.ts`: how each word of the reader is formed, for its pane. vidyut gives the steps; `content/rules-in-words.yaml` says in a line what each sūtra does, and `content/formed-indeclinables.yaml` has the words that are not declined. Accounts written by hand are in `content/formation.yaml` |
 | `grammar.json`, `grammar-index.json` | `build-grammar.ts` (from `content/grammar/`) |
 | `jargon.json` | `build-jargon.ts` |
 | `dhatu-map.json` | `build-dhatu-map.ts` |

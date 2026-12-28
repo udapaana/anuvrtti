@@ -52,6 +52,9 @@ export function patternsOf(word: any): string[] {
   if (t.has('सर्वनाम')) return [lemma];
   if (/^(पञ्चन्|षष्|सप्तन्|अष्टन्|नवन्|.*दशन्)$/.test(lemma)) return ['पञ्चन्'];
   if (!linga) return [];
+  if (lemma === 'सत्') return ['शतृ']; // from अस्, and declined as its शतृ
+  if (lemma === 'सुमहत्') return [`महत् ${linga}`];
+  if (lemma === 'बृहत्' && linga === 'स्त्री') return ['मत् स्त्री'];
   if (ALONE.includes(lemma)) return [`${lemma} ${linga}`];
   return [`${stem(lemma)} ${linga}`];
 }

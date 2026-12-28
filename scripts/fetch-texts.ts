@@ -23,7 +23,8 @@ const ROOT = process.cwd();
 const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/texts.json'), 'utf-8'));
 const refresh = process.argv.includes('--refresh');
 
-type Entry = { file: string; url: string; sha256: string; label: string };
+// `scans` in place of `url`: we recognised the scan ourselves, and the file in the tree is the only copy
+type Entry = { file: string; url?: string; sha256: string; label: string };
 const entries: Entry[] = [];
 for (const t of manifest.texts) {
   entries.push({ file: t.file, url: t.url, sha256: t.sha256, label: `${t.title}  (${t.en})` });
@@ -34,7 +35,8 @@ for (const o of manifest.ocr ?? []) entries.push({ file: o.file, url: o.url, sha
 let bad = 0;
 for (const e of entries) {
   const file = path.join(ROOT, e.file);
-  if (refresh || !fs.existsSync(file)) {
+  if (!e.url && !fs.existsSync(file)) { console.log(`  ✗ ${e.file}: missing, and made here; restore it from git`); bad++; continue; }
+  if (e.url && (refresh || !fs.existsSync(file))) {
     const res = await fetch(e.url);
     if (!res.ok) { console.log(`  ✗ ${e.file}: HTTP ${res.status}`); bad++; continue; }
     fs.mkdirSync(path.dirname(file), { recursive: true });
