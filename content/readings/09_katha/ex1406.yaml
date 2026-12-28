@@ -1,9 +1,9 @@
 - id: ex1406
   kind: graded
   segment: 300
-  sentence: "युधिष्ठिरस्य भ्रातरः सर्वाः दिशः अगच्छन्, महीपालान् च पराक्रमेण अजयन्। ततः युधिष्ठिरः राजसूयम् नाम यज्ञम् अकरोत्। महीपालाः आगत्य तस्मै सुवर्णम् रत्नानि च अददुः। भारतानाम् श्रेष्ठः सर्वस्याः पृथिव्याः स्वामी इव अभवत्। दुर्योधनः तत् सर्वम् अपश्यत्।"
-  translation: "The brothers of Yudhiṣṭhira went in all directions and conquered the kings by their valour. Then Yudhiṣṭhira offered the sacrifice named Rājasūya. The kings came and gave him gold and jewels. The best of the Bhāratas became as it were the lord of the whole earth. Duryodhana saw all this."
-  teaches: "they conquered the kings by their valour: ते महीपालान् पराक्रमेण अजयन्"
+  sentence: "युधिष्ठिरस्य भ्रातरः सर्वाः दिशः अगच्छन्, महीपालान् च पराक्रमेण अजयन्। ततः युधिष्ठिरः राजसूयम् नाम यज्ञम् अकरोत्। सर्वे महीपालाः तत्र आगत्य तस्मै धनम् रत्नानि च अददुः। भारतानाम् श्रेष्ठः सर्वस्याः पृथिव्याः स्वामी इव अभवत्। दुर्योधनः तत् सर्वम् अपश्यत्।"
+  translation: "The brothers of Yudhiṣṭhira went in all directions and conquered the kings by their valour. Then Yudhiṣṭhira offered the sacrifice named Rājasūya. All the kings came there and gave him wealth and jewels. The best of the Bhāratas became as it were the lord of the whole earth. Duryodhana saw all this."
+  teaches: "and conquered the kings by their valour: महीपालान् च पराक्रमेण अजयन्"
   words:
   - form: युधिष्ठिरस्य
     lemma: युधिष्ठिर
@@ -168,7 +168,7 @@
       en: "masculine"
   - form: अकरोत्
     lemma: कृ
-    gloss: "did"
+    gloss: "offered"
     notes:
     - term: लङ्
       en: "past"
@@ -180,6 +180,21 @@
       en: "active endings"
     - term: तनादि
       en: "the class of तन्"
+  - form: सर्वे
+    lemma: सर्व
+    gloss: "all"
+    notes:
+    - term: विशेषण
+      en: "it describes a noun"
+    - term: प्रथमा
+      en: "nominative"
+    - term: बहुवचन
+      en: "plural"
+    - term: पुंलिङ्ग
+      en: "masculine"
+    rel:
+    - kind: विशेषण
+      to: 16
   - form: महीपालाः
     lemma: महीपाल
     gloss: "the kings"
@@ -192,6 +207,14 @@
       en: "plural"
     - term: पुंलिङ्ग
       en: "masculine"
+  - form: तत्र
+    lemma: तत्र
+    gloss: "there"
+    notes:
+    - term: अव्यय
+      en: "\"there\""
+    - term: क्रियाविशेषण
+      en: "it says where"
   - form: आगत्य
     lemma: गम्
     gloss: "having come"
@@ -218,9 +241,9 @@
       en: "singular"
     - term: पुंलिङ्ग
       en: "masculine"
-  - form: सुवर्णम्
-    lemma: सुवर्ण
-    gloss: "gold"
+  - form: धनम्
+    lemma: धन
+    gloss: "wealth"
     notes:
     - term: कर्मन्
       en: "the object"
@@ -302,7 +325,7 @@
       en: "feminine"
     rel:
     - kind: विशेषण
-      to: 25
+      to: 27
   - form: पृथिव्याः
     lemma: पृथिवी
     gloss: "of the earth"
@@ -401,4 +424,4 @@
       en: "active endings"
     - term: भ्वादि
       en: "the class of भू"
-  vyakhya_en: "महीपालः is \"one who protects the earth\", a king. पराक्रमः is \"valour\", from क्रम् with परा. अजयन् is from जि, \"win, conquer\". The राजसूयः is offered by a king who is above other kings. स्वामी is \"a lord, an owner\". भारताः are those born in the line of king भरतः: the Pāṇḍavas, and their cousins too."
+  vyakhya_en: "महीपालः is \"one who protects the earth\", a king. पराक्रमः is \"valour\", from क्रम् with परा. अजयन् is from जि, \"win, conquer\". The राजसूयः is offered by a king who is above other kings. स्वामी is \"a lord, an owner\". भारताः are those born in the line of king भरतः: the पाण्डवाः, and their cousins too."

@@ -1,8 +1,8 @@
 - id: ex1395
   kind: graded
   segment: 300
-  sentence: "दुर्योधनः लज्जितः स्वम् नगरम् अगच्छत्। पाण्डवानाम् लक्ष्मीः अतुला इति सः अचिन्तयत्। तस्य चित्तम् अतप्यत, शान्तिम् च न अलभत। सः मातुलम् शकुनिम् अवदत् — युद्धे तान् जेतुम् न शक्नोमि। कः उपायः अस्ति इति।"
-  translation: "Ashamed, Duryodhana went to his own city. \"The splendour of the Pāṇḍavas has no equal,\" he thought. His mind was on fire, and he found no peace. He said to Śakuni, his mother's brother, \"I cannot defeat them in battle. What means is there?\""
+  sentence: "दुर्योधनः लज्जितः स्वम् नगरम् अगच्छत्। पाण्डवानाम् लक्ष्मीः अतुला इति सः अचिन्तयत्। तस्य चित्तम् अतप्यत, सः शान्तिम् च न अलभत। सः मातुलम् शकुनिम् तत् सर्वम् अवदत्। शकुनिः अब्रवीत् — त्वम् युद्धे तान् जेतुम् न शक्नोषि। अन्यः तु उपायः अस्ति इति।"
+  translation: "Ashamed, Duryodhana went to his own city. \"The splendour of the Pāṇḍavas has no equal,\" he thought. His mind burned, and he found no peace. He told all of it to Śakuni, his mother's brother. \"You cannot defeat them in battle,\" said Śakuni. \"But there is another way.\""
   teaches: "the splendour of the Pāṇḍavas has no equal: पाण्डवानाम् लक्ष्मीः अतुला"
   words:
   - form: दुर्योधनः
@@ -18,11 +18,15 @@
     - term: पुंलिङ्ग
       en: "masculine"
   - form: लज्जितः
-    lemma: लज्जित
+    lemma: लज्ज्
     gloss: "ashamed"
     notes:
-    - term: विशेषण
-      en: "it describes a noun"
+    - term: कृदन्त
+      en: "made from a root"
+    - term: क्त
+      en: "past"
+    - term: कर्तरि
+      en: "it describes the doer"
     - term: प्रथमा
       en: "nominative"
     - term: एकवचन
@@ -187,6 +191,20 @@
       en: "middle endings"
     - term: दिवादि
       en: "the class of दिव्"
+  - form: सः
+    lemma: तद्
+    gloss: "he"
+    notes:
+    - term: सर्वनाम
+      en: "pronoun"
+    - term: कर्तृ
+      en: "the doer"
+    - term: प्रथमा
+      en: "nominative"
+    - term: एकवचन
+      en: "singular"
+    - term: पुंलिङ्ग
+      en: "masculine"
   - form: शान्तिम्
     lemma: शान्ति
     gloss: "peace"
@@ -263,6 +281,34 @@
       en: "singular"
     - term: पुंलिङ्ग
       en: "masculine"
+  - form: तत्
+    lemma: तद्
+    gloss: "that"
+    notes:
+    - term: सर्वनाम
+      en: "pronoun"
+    - term: कर्मन्
+      en: "the object"
+    - term: द्वितीया
+      en: "accusative"
+    - term: एकवचन
+      en: "singular"
+    - term: नपुंसकलिङ्ग
+      en: "neuter"
+  - form: सर्वम्
+    lemma: सर्व
+    gloss: "all"
+    notes:
+    - term: विशेषण
+      en: "it describes a noun"
+    - term: कर्मन्
+      en: "it goes with तत्"
+    - term: द्वितीया
+      en: "accusative"
+    - term: एकवचन
+      en: "singular"
+    - term: नपुंसकलिङ्ग
+      en: "neuter"
   - form: अवदत्
     lemma: वद्
     gloss: "said"
@@ -277,6 +323,44 @@
       en: "active endings"
     - term: भ्वादि
       en: "the class of भू"
+  - form: शकुनिः
+    lemma: शकुनि
+    gloss: "Śakuni"
+    notes:
+    - term: कर्तृ
+      en: "the doer"
+    - term: प्रथमा
+      en: "nominative"
+    - term: एकवचन
+      en: "singular"
+    - term: पुंलिङ्ग
+      en: "masculine"
+  - form: अब्रवीत्
+    lemma: ब्रू
+    gloss: "said"
+    notes:
+    - term: लङ्
+      en: "past"
+    - term: प्रथमपुरुष
+      en: "third person"
+    - term: एकवचन
+      en: "singular"
+    - term: परस्मैपद
+      en: "active endings"
+    - term: अदादि
+      en: "the class of अद्"
+  - form: त्वम्
+    lemma: युष्मद्
+    gloss: "you"
+    notes:
+    - term: सर्वनाम
+      en: "pronoun"
+    - term: कर्तृ
+      en: "the doer"
+    - term: प्रथमा
+      en: "nominative"
+    - term: एकवचन
+      en: "singular"
   - form: युद्धे
     lemma: युद्ध
     gloss: "in battle"
@@ -319,37 +403,44 @@
     notes:
     - term: अव्यय
       en: "it stands before what it denies"
-  - form: शक्नोमि
+  - form: शक्नोषि
     lemma: शक्
-    gloss: "I am able"
+    gloss: "are able"
     notes:
     - term: लट्
       en: "present"
-    - term: उत्तमपुरुष
-      en: "first person"
+    - term: मध्यमपुरुष
+      en: "second person"
     - term: एकवचन
       en: "singular"
     - term: परस्मैपद
       en: "active endings"
     - term: स्वादि
       en: "the class of सु"
-  - form: कः
-    lemma: किम्
-    gloss: "what"
+  - form: अन्यः
+    lemma: अन्य
+    gloss: "another"
     notes:
-    - term: सर्वनाम
-      en: "pronoun"
-    - term: कर्तृ
-      en: "it says who or what the doer is"
+    - term: विशेषण
+      en: "it describes a noun"
     - term: प्रथमा
       en: "nominative"
     - term: एकवचन
       en: "singular"
     - term: पुंलिङ्ग
       en: "masculine"
+    rel:
+    - kind: विशेषण
+      to: 35
+  - form: तु
+    lemma: तु
+    gloss: "but"
+    notes:
+    - term: अव्यय
+      en: "it is never the first word"
   - form: उपायः
     lemma: उपाय
-    gloss: "means"
+    gloss: "way"
     notes:
     - term: कर्तृ
       en: "the doer"
@@ -361,7 +452,7 @@
       en: "masculine"
   - form: अस्ति
     lemma: अस्
-    gloss: "is"
+    gloss: "there is"
     notes:
     - term: लट्
       en: "present"
@@ -379,4 +470,4 @@
     notes:
     - term: अव्यय
       en: "it closes what is said"
-  vyakhya_en: "लक्ष्मीः is \"splendour, fortune\", and also the goddess of it. चित्तम् is \"the mind\", from चित्, \"notice, think\". अतुलः is \"without equal\", from तुला, \"a balance\". उपायः is \"a means\". शकुनिः has one, and it is a game."
+  vyakhya_en: "लक्ष्मीः is \"splendour, fortune\", and also the goddess of it. चित्तम् is \"the mind\", from चित्, \"notice, think\". अतुलः is \"without equal\", from तुला, \"a balance\". उपायः is \"a means, a way\". The way that शकुनिः has found is a game."
