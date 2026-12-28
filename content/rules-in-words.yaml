@@ -1,0 +1,407 @@
+# What each sūtra does when a word is formed, in one line of English.
+#
+# The pane of a word shows the sūtras by which vidyut forms it
+# (scripts/build-formed.ts), and beside each the line it has here, with the word
+# as it stands after the step. A line is therefore true of EVERY word the sūtra
+# forms: it says what is done, to what, and before or after what, and names no
+# one word. The irregular verbs have accounts of their own, in formation.yaml.
+#
+# A sūtra without a line stops the build of any word that needs it: the word is
+# then shown without steps, and scripts/build-formed.ts lists it.
+#
+# Rules of bookkeeping are left out there, not here: the dropping of markers
+# (1.3.2 to 1.3.9), and the names a thing is given (अङ्ग, पद, प्रातिपदिक).
+
+# ── the endings of nouns and pronouns ───────────────────────────────────────
+'4.1.2': the case ending is added to the stem
+'8.2.66': the स् that ends a word becomes र्
+'8.3.15': at the end of an utterance र् becomes the विसर्ग
+'6.1.107': the अ of अम् is lost after the vowel of the stem
+'7.1.12': after a stem in अ the endings टा, ङसि and ङस् become इन, आत् and स्य
+'6.1.68': after a consonant, or a feminine ई or आ, the स् or त् that is the whole ending is dropped
+'8.4.56': at the end of an utterance the stop may be voiceless
+'8.2.39': the stop that ends a word becomes voiced
+'6.1.102': 'the vowel of the stem and that of the ending become one long vowel, of the stem’s kind'
+'7.1.24': after a neuter stem in अ, सु and अम् are replaced by अम्
+'7.1.23': 'after a neuter stem that does not end in अ, सु and अम् are dropped'
+'7.1.20': after a neuter stem जस् and शस् become इ
+'7.1.72': 'before the ending इ of the plural, a neuter stem that ends in a vowel, a stop or a sibilant takes न् after its last vowel'
+'6.4.8': before a strong ending the vowel before the final न् is long
+'8.2.7': the न् that ends the stem is dropped
+'7.1.54': after a stem in a short vowel, or a feminine in ई, ऊ or आ, the ending आम् takes न् in front
+'6.4.3': before नाम् the vowel of the stem is long
+'7.3.103': 'before a plural ending that begins with भ् or स् the अ of the stem becomes ए'
+'6.1.103': 'in the masculine the स् of शस् becomes न् after the long vowel made of the stem’s vowel and the अ of शस्'
+'6.1.69': in calling someone, the स् is dropped after ए, ओ or a short vowel
+'7.3.102': before a case ending that begins with य or भ the अ of the stem is long
+'7.1.9': after a stem in अ the ending भिस् becomes ऐस्
+'7.1.13': after a stem in अ the ending ङे becomes य
+'7.3.113': after the feminine आ an ending marked with ङ् takes या in front
+'7.3.112': after a feminine in ई or ऊ an ending marked with ङ् takes आ in front
+'7.3.116': after a feminine in ई, ऊ or आ, and after नी, the ending ङि becomes आम्
+'7.3.117': after a feminine in इ or उ the ending ङि becomes आम्
+'7.3.111': before an ending marked with ङ् the final इ or उ takes गुण
+'7.3.109': before जस् the final short vowel takes गुण
+'7.3.108': in calling one person the final short vowel takes गुण
+'7.3.105': before the ending आ, and before ओस्, the feminine आ becomes ए
+'7.3.104': before ओस् the अ of the stem becomes ए
+'7.3.106': in calling one person the feminine आ becomes ए
+'7.3.107': in calling one person, a word for “mother” and a feminine in ई or ऊ take a short vowel
+'7.3.119': 'after इ or उ the ending ङि becomes औ, and the vowel itself becomes अ'
+'7.3.120': after इ or उ the ending आ becomes ना, but not in the feminine
+'6.1.110': 'after ए or ओ the अ of ङसि and ङस् is lost in it'
+'6.1.111': the final ऋ and the अ of ङसि or ङस् together become उ
+'8.2.24': after र् only a स् is dropped from the end of a word
+'7.1.19': after a neuter stem औ becomes ई
+'7.1.18': after the feminine आ the ending औ becomes ई
+'7.1.94': before सु the final ऋ becomes अन्
+'7.3.110': before a strong ending, and before ङि, the final ऋ takes गुण
+'6.4.11': 'before a strong ending the vowel before the last sound is long in अप्, in स्वसृ and a few more, and in words formed with तृन् or तृच्'
+'6.4.13': before सु the इ of a stem in इन् is long
+'6.4.12': 'the इ of a stem in इन् is long before the neuter इ'
+'6.4.14': before सु the vowel of अत् or अस् at the end of a stem is long
+'6.4.10': 'before a strong ending the vowel before न्स् is long, and so is the अ before the न् of महत्'
+'7.1.70': before a strong ending a stem whose affix is marked with उ or ऋ takes न्
+'8.2.23': 'when a word ends in consonants together, the last is dropped'
+'6.4.134': 'the अ of अन् is dropped before a weak ending that begins with a vowel'
+'7.1.73': before a vowel the neuter stem in इ, उ or ऋ takes न्
+'6.4.77': 'before a vowel the इ or उ of श्नु, of a root and of भ्रू becomes इय् or उव्'
+'6.4.79': before a vowel the ई of स्त्री becomes इय्
+'6.4.80': before अम् and शस् the ई of स्त्री may become इय्
+'7.1.22': 'after a numeral in न् or ष्, and after कति, जस् and शस् are dropped'
+'7.1.55': after a numeral in न् or ष्, and after चतुर्, आम् takes न् in front
+'6.4.7': before नाम् the vowel before the final न् is long
+'7.1.53': before आम् त्रि becomes त्रय
+'7.1.98': 'before a strong ending चतुर् takes आ before its र्'
+'7.2.99': in the feminine त्रि and चतुर् become तिसृ and चतसृ
+'7.2.100': 'before a vowel the ऋ of तिसृ and चतसृ becomes र्'
+'7.4.48': before भ् the final of अप् becomes त्
+'6.1.93': the ओ of the stem and the अ of अम् or शस् together become आ
+'7.1.85': 'before सु the final of पथिन् becomes आ'
+'7.1.86': 'before a strong ending the इ of पथिन् becomes अ'
+'7.1.87': 'before a strong ending the थ् of पथिन् becomes न्थ्'
+'7.1.88': before a weak ending that begins with a vowel the इन् of पथिन् is dropped
+'6.1.63': 'in some endings पाद may be पद्, हृदय हृद्, and so with a list of others'
+'8.3.16': 'before the ending सु of the सप्तमी only a र् that comes from रु becomes the विसर्ग'
+'6.1.114': 'after अ and before a voiced consonant the र् that has come from स् becomes उ'
+
+# ── pronouns ────────────────────────────────────────────────────────────────
+'7.2.102': before a case ending the final of त्यद् and the pronouns that follow it becomes अ
+'7.2.106': 'before सु the त् or द् of त्यद् and the pronouns that follow it becomes स्, if it is not the last sound'
+'7.2.103': before a case ending किम् becomes क
+'7.1.17': after a pronoun in अ जस् becomes ई
+'7.1.14': after a pronoun in अ ङे becomes स्मै
+'7.1.15': after a pronoun in अ ङसि and ङि become स्मात् and स्मिन्
+'7.1.52': after a pronoun in अ or आ the ending आम् takes स् in front
+'7.3.114': 'after a feminine pronoun an ending marked with ङ् takes स्या in front, and the आ of the pronoun is short'
+'7.1.25': 'after अन्य, इतर and three more, सु and अम् become अद् in the neuter'
+'7.2.109': before a case ending the द् of इदम् becomes म्
+'7.2.111': in the masculine, before सु, the इद् of इदम् becomes अय्
+'7.2.110': 'before सु the द् of इदम् becomes य्'
+'7.2.112': before टा and the endings after it the इद् of इदम् becomes अन्
+'7.2.113': 'before a case ending from टा on that begins with a consonant the इद् of इदम् is dropped'
+'7.2.107': 'before सु the final of अदस् becomes औ, and सु is dropped'
+'8.2.80': 'in अदस्, where it does not end in स्, the vowel after द् becomes उ or ऊ, and the द् becomes म्'
+'8.2.81': 'in the plural of अदस् the ए becomes ई, and the द् before it becomes म्'
+'7.1.28': 'after युष्मद् and अस्मद् ङे and the endings of the प्रथमा and the द्वितीया become अम्'
+'7.2.94': 'before सु the युष्म् of युष्मद् and the अस्म् of अस्मद् become त्व and अह'
+'7.2.90': 'before an ending where no other change is taught, the final of युष्मद् and अस्मद् is dropped'
+'7.2.97': 'in speaking of one, युष्म् and अस्म् become त्व and म'
+'7.2.92': 'in speaking of two, युष्म् and अस्म् become युव and आव'
+'7.2.93': before जस् युष्म् and अस्म् become यूय and वय
+'7.2.95': before ङे युष्म् and अस्म् become तुभ्य and मह्य
+'7.2.96': before ङस् युष्म् and अस्म् become तव and मम
+'7.1.27': 'after युष्मद् and अस्मद् ङस् becomes अ'
+'7.2.89': 'before a case ending that begins with a vowel, and has nothing put in its place, the final of युष्मद् and अस्मद् becomes य्'
+'7.2.86': 'before a case ending that begins with a consonant, and has nothing put in its place, the final of युष्मद् and अस्मद् becomes आ'
+'7.2.87': 'in the द्वितीया the final of युष्मद् and अस्मद् becomes आ'
+'7.2.88': 'in the प्रथमा, in speaking of two, the final of युष्मद् and अस्मद् becomes आ'
+'7.1.33': 'after युष्मद् and अस्मद् साम् becomes आकम्'
+'7.1.32': 'after युष्मद् and अस्मद्, in speaking of one, ङसि becomes अत्'
+'7.1.31': 'after युष्मद् and अस्मद् the भ्यस् of the पञ्चमी becomes अत्'
+'7.1.30': 'after युष्मद् and अस्मद् the भ्यस् of the चतुर्थी becomes भ्यम्'
+'7.1.29': 'after युष्मद् and अस्मद् the अ of शस् becomes न्'
+'8.1.22': 'within a sentence the षष्ठी and चतुर्थी of one, तव, तुभ्यम्, मम and मह्यम्, may be ते and मे'
+'8.1.21': 'within a sentence the plural षष्ठी, चतुर्थी and द्वितीया of युष्मद् and अस्मद् may be वः and नः'
+'8.1.20': 'within a sentence the dual षष्ठी, चतुर्थी and द्वितीया of युष्मद् and अस्मद् may be वाम् and नौ'
+'8.1.23': within a sentence त्वाम् and माम् may be त्वा and मा
+
+# ── the feminine ────────────────────────────────────────────────────────────
+'4.1.4': the feminine of a stem in अ is made with आ
+'4.1.5': the feminine of a stem in ऋ or न् is made with ई
+'4.1.6': the feminine of a stem whose affix is marked with उ or ऋ is made with ई
+'4.1.41': 'the feminine of गौर and the words listed with it, and of a stem with the marker ष्, is made with ई'
+'4.1.45': 'the feminine of बहु and the words listed with it may be made with ई'
+'6.4.148': before ई the final इ or अ of the stem is dropped
+'7.1.81': 'after शप् and श्यन् the शतृ always takes न् before the feminine ई'
+'7.1.80': 'after अ or आ the शतृ may take न् before the feminine ई'
+
+# ── roots, and what is put on them ──────────────────────────────────────────
+'6.1.64': the ष् with which a root is taught becomes स्
+'varttika 6.1.64.2': 'the ष् with which a root is taught becomes स्, and a ठ्, ट् or ण् that was due to it becomes थ्, त् or न् again'
+'6.1.65': the ण् with which a root is taught becomes न्
+'6.1.45': 'a root taught with ए, ऐ or ओ at its end has आ instead, unless the affix is marked with श्'
+'7.1.58': a root taught with the marker इ takes न् after its vowel
+'3.1.25': 'a root of the चुर् class takes णिच्, which leaves इ'
+'3.1.26': 'when someone has the act done, the root takes णिच्, which leaves इ'
+'3.1.30': 'कम् takes णिङ्, which leaves इ'
+'3.1.7': the wish to do the act is said by सन्, added to the root
+'7.3.36': 'a root in आ, and a few others, take प् before णि'
+'7.3.37': 'शो, छो, सो, ह्वे, व्ये, वे and पा take य् before णि'
+'varttika 7.3.37.2': 'धू and प्री take न् before णि'
+'7.3.43': 'before णि the final of रुह् may become प्'
+'6.1.48': before णि the vowel of क्री, इ and जि becomes आ
+'6.4.92': before णि a root of the list called मित् has its vowel short
+'6.4.51': 'णि is dropped before an आर्धधातुक that has no इट्'
+'6.4.52': णि is dropped before the क्त and क्तवतु that have इट्
+'6.4.55': before आम् and a few more affixes the इ of णि becomes अय्
+'6.4.56': before ल्यप् the इ of णि becomes अय् after a consonant with a light vowel before it
+'6.4.48': before an आर्धधातुक the final अ of the root is dropped
+'7.2.115': before an affix marked with ञ् or ण् the final vowel takes वृद्धि
+'7.2.116': before an affix marked with ञ् or ण् the अ before the last sound is long
+'7.3.32': 'before an affix marked with ञ् or ण्, except चिण् and णल्, the न् of हन् becomes त्'
+'7.3.54': 'before an affix marked with ञ् or ण्, and before न्, the ह् of हन् becomes घ्'
+'7.3.52': before an affix marked with घ् and before ण्यत् a final च् or ज् becomes क् or ग्
+'7.3.84': 'before a सार्वधातुक or an आर्धधातुक that is not weak, the final इ, उ or ऋ, short or long, takes गुण'
+'7.3.86': 'before a सार्वधातुक or an आर्धधातुक that is not weak, the light इ, उ or ऋ before the last sound of the root takes गुण'
+'7.4.21': before a सार्वधातुक the ई of शी takes गुण
+'6.4.24': 'before a weak affix the न् before the last sound of a root is dropped, unless the root is taught with the marker इ'
+'6.4.25': before शप् the न् of दंश्, सञ्ज् and स्वञ्ज् is dropped
+'6.4.37': before a weak affix that begins with a stop or a sibilant the nasal of गम्, हन्, मन्, तन् and others like them is dropped
+'6.4.38': 'before ल्यप् the nasal of गम्, हन्, मन्, तन् and others like them may be dropped'
+'6.4.42': 'before a weak affix that begins with a stop or a sibilant the न् of जन्, सन् and खन् becomes आ'
+'6.4.15': 'before a weak affix that begins with a stop or a sibilant the vowel before the final nasal of a root is long'
+'6.4.32': 'before क्त्वा the न् of नश्, and of a root in ज्, may be kept or dropped'
+'6.1.15': 'before a weak affix the व् or य् of वच्, स्वप्, यज् and the roots listed after यज् becomes उ or इ'
+'6.1.16': 'before a weak affix the र्, य् or व् of ग्रह्, व्यध्, प्रच्छ्, वश् and some others becomes ऋ, इ or उ'
+'6.1.108': 'when य्, व् or र् has become इ, उ or ऋ, that vowel and the one after it become the first of the two'
+'6.4.2': 'when the य्, व् or र् of a root has become a vowel, that vowel is long at the end of the root after a consonant'
+'6.1.58': 'before a strong affix that begins with a stop or a sibilant, सृज् and दृश् take अ after the ऋ'
+'6.1.59': 'before a strong affix that begins with a stop or a sibilant, a root with ऋ before its last sound that takes no इट् may take अ after the ऋ'
+'7.1.60': 'before a stop or a sibilant मज्ज् and नश् take न्'
+'7.1.59': before श the root मुच् and those after it take न्
+'7.1.100': the final ॠ of a root becomes इर्
+'1.1.51': 'the अ, इ or उ that is put for ऋ is followed by र्'
+'1.1.53': 'a substitute marked with ङ् replaces the last sound alone'
+'8.2.18': the र् of कृप् becomes ल्
+'8.2.19': the र् of a preverb becomes ल् before अय्
+'7.4.58': 'before सन्, in दा, धा, लभ् and the others whose vowel has become इस्, the doubled part is dropped'
+'6.4.16': before सन् the vowel at the end of a root is long
+'7.4.54': 'before सन् the vowel of दा, धा, लभ्, शक्, पत्, पद् and a few more becomes इस्'
+'7.4.49': before an आर्धधातुक that begins with स् a final स् becomes त्
+
+# ── doubling ────────────────────────────────────────────────────────────────
+'6.1.8': in the लिट् the root is doubled
+'6.1.9': before सन् the root is doubled
+'6.1.10': where शप् has been dropped by श्लु the root is doubled
+'7.4.60': 'in a doubled root only the first consonant of the first part stays'
+'7.4.59': 'in a doubled root the vowel of the first part is short'
+'7.4.66': 'in the first part of a doubled root ऋ becomes अ'
+'7.4.62': 'in the first part of a doubled root a guttural or ह् becomes a palatal'
+'8.4.54': 'in the first part of a doubled root an aspirate becomes unaspirated'
+'7.4.70': 'in the लिट् an अ that begins the first part of a doubled root is long'
+'7.4.76': 'when भृ, मा and हा, “go”, are doubled by श्लु, the vowel of the first part becomes इ'
+'7.4.78': 'in the Veda the vowel of the first part of a doubled root often becomes इ'
+'7.4.79': 'before सन् the अ of the first part of a doubled root becomes इ'
+'6.1.17': 'in the लिट्, in the doubled part of वच्, ग्रह् and the roots listed with each, व्, य् or र् becomes उ, इ or ऋ'
+'7.3.55': 'after the doubled part the ह् of हन् becomes घ्'
+
+# ── the finite verb ─────────────────────────────────────────────────────────
+'3.2.123': 'the लट् is for what is going on now'
+'3.2.111': 'the लङ् is for the past, but not today'
+'3.2.115': 'the लिट् is for the past that the speaker did not see'
+'3.2.110': the लुङ् is for the past
+'3.3.13': the लृट् is for the future
+'3.3.15': 'the लुट् is for the future, but not today'
+'3.3.162': 'the लोट् is for a command, an invitation or a request'
+'3.3.161': 'the लिङ् is for a command, an invitation, a question or a request'
+'3.3.173': 'the लिङ् and the लोट् are for a blessing'
+'3.3.139': 'the लृङ् is for an act that did not come about'
+'3.4.78': 'the लकार is replaced by the personal ending'
+'3.1.68': 'शप्, which leaves अ, comes between root and ending'
+'3.1.69': 'in the दिव् class श्यन्, which leaves य, comes between root and ending'
+'3.1.70': 'after भ्रम्, क्रम् and a few more श्यन्, which leaves य, may come instead of शप्'
+'3.1.73': 'in the सु class श्नु, which leaves नु, comes between root and ending'
+'3.1.74': 'after श्रु comes श्नु, which leaves नु, and श्रु becomes शृ'
+'3.1.77': 'in the तुद् class श, which leaves अ, comes between root and ending'
+'3.1.78': 'in the रुध् class श्नम्, which leaves न, is put in after the vowel of the root'
+'3.1.79': 'in the तन् class, and after कृ, उ comes between root and ending'
+'3.1.81': 'in the क्री class श्ना, which leaves ना, comes between root and ending'
+'3.1.83': 'after a consonant श्ना becomes आन before हि'
+'3.1.67': 'when the ending states the object or the act itself, यक्, which leaves य, comes between root and ending'
+'2.4.72': in the अद् class शप् is dropped
+'2.4.75': in the हु class शप् is dropped by श्लु
+'3.1.33': 'in the लृट् and the लृङ् स्य comes after the root, and in the लुट् तास्'
+'6.4.71': 'in the लुङ्, the लङ् and the लृङ् the root takes अ in front'
+'6.4.72': 'in the लुङ्, the लङ् and the लृङ् a root that begins with a vowel takes आ in front'
+'6.1.90': 'the आ put before the root for the past and the vowel after it together become वृद्धि'
+'7.1.3': the झ् of an ending becomes अन्त्
+'7.1.4': after a doubled root the झ् of an ending becomes अत्
+'7.1.5': 'in the आत्मनेपद, after any sound but अ, the झ् becomes अत्'
+'3.4.79': 'in the आत्मनेपद of a लकार marked with ट् the end of the ending becomes ए'
+'3.4.80': 'in a लकार marked with ट् थास् becomes से'
+'3.4.81': in the लिट् the endings त and झ become ए and इरे
+'3.4.82': in the लिट् the endings of the परस्मैपद are replaced by अ, अतुस्, उस् and so on
+'3.4.83': 'after विद्, “know”, the परस्मैपद endings of the लिट् may stand in the लट् as well'
+'3.4.84': 'in five forms of the लट् ब्रू may become आह्, with the endings of the लिट्'
+'3.4.86': in the लोट् the इ of the ending becomes उ
+'3.4.87': in the लोट् सि becomes हि
+'3.4.89': in the लोट् मि becomes नि
+'3.4.90': in the लोट् ए becomes आम्
+'3.4.91': in the लोट् the ए after स् and व् becomes व and अम्
+'3.4.92': in the लोट् the endings of the उत्तमपुरुष take आ in front
+'6.4.105': after अ the हि is dropped
+'6.4.101': 'after हु, and after a stop or a sibilant, हि becomes धि; the शा put for शास् counts here as शास्'
+'6.4.35': before हि शास् becomes शा
+'6.4.119': 'before हि दा and धा become दे and धे, and the doubled part is dropped'
+'3.4.99': 'in a लकार marked with ङ्, and in the लोट्, the स् that ends the उत्तमपुरुष is dropped'
+'3.4.100': 'in a लकार marked with ङ् the final इ of a परस्मैपद ending is dropped'
+'3.4.101': 'in a लकार marked with ङ्, and in the लोट्, तस्, थस्, थ and मिप् become ताम्, तम्, त and अम्'
+'3.4.102': in the आत्मनेपद the लिङ् takes सीय् before the ending
+'3.4.103': in the परस्मैपद the लिङ् takes यास् before the ending
+'3.4.104': 'in a blessing the लिङ् takes यास् before the ending, and it is weak, so that the vowel takes no गुण'
+'3.4.105': in the लिङ् झ becomes रन्
+'3.4.106': in the लिङ् the ending इ becomes अ
+'3.4.107': in the लिङ् a त् or थ् of the ending takes स् in front
+'3.4.108': in the लिङ् झि becomes उस्
+'3.4.109': 'after सिच्, after a doubled root and after विद्, झि becomes उस्'
+'7.2.79': in a सार्वधातुक लिङ् a स् that is not final is dropped
+'7.2.80': 'in the लिङ् the या that is left of यास् becomes इय् after अ'
+'7.2.81': 'after अ the आ that begins the endings आते, आथे, आताम् and आथाम् becomes इय्'
+'6.1.66': व् or य् is dropped before any consonant but य्
+'6.1.96': 'the आ and the उ of उस् become उ'
+'7.3.101': 'before a personal ending that begins with व् or म् the अ before it is long'
+'7.1.34': after आ the अ of णल् becomes औ
+'6.4.64': 'before a weak आर्धधातुक that begins with a vowel, and before इट्, the final आ of the root is dropped'
+'6.4.98': 'before a weak affix that begins with a vowel, except अङ्, the अ of गम्, हन्, जन्, खन् and घस् is dropped'
+'6.4.120': 'before a weak ending of the लिट् an अ between two single consonants becomes ए and the doubled part is dropped, if doubling does not change the first consonant of the root'
+'6.4.111': before a weak सार्वधातुक the अ of श्नम् and of अस् is dropped
+'6.4.112': before a weak सार्वधातुक the आ of श्ना and of a doubled root is dropped
+'6.4.113': 'before a weak सार्वधातुक that begins with a consonant the आ of श्ना, and of a doubled root other than दा and धा, becomes ई'
+'6.4.118': 'before य् the आ of हा is dropped'
+'6.4.110': before a weak सार्वधातुक the अ of कर् becomes उ
+'6.4.108': after कृ the affix उ is dropped before व् and म्
+'6.4.109': 'after कृ the affix उ is dropped before य्'
+'6.4.87': 'before a vowel the उ of श्नु, after a single consonant, becomes व्'
+'6.4.81': before a vowel the इ of the root इ becomes य्
+'6.4.82': 'before a vowel the इ or ई of a root of more than one syllable becomes य्'
+'6.4.23': the न् that stands after श्नम् is dropped
+'7.3.74': before श्यन् the vowel of शम् and the seven roots after it is long
+'7.3.76': 'in the परस्मैपद the vowel of क्रम् is long before an affix marked with श्'
+'7.3.77': before an affix marked with श् the final of इष्, गम् and यम् becomes छ्
+'7.3.78': 'before an affix marked with श् पा becomes पिब, स्था तिष्ठ, दृश् पश्य, and so with eight more'
+'7.3.79': before an affix marked with श् ज्ञा and जन् become जा
+'7.2.76': after रुद्, स्वप्, श्वस् and two more a सार्वधातुक that begins with a consonant takes इ in front
+'7.3.99': 'after रुद्, स्वप्, श्वस् and two more, the ending that is a single consonant may take अ in front'
+'7.3.96': 'after अस् and after सिच् the ending that is a single consonant takes ई in front'
+'7.3.93': after ब्रू an ending that begins with a consonant and is marked with प् takes ई in front
+'7.4.25': 'before a य् that belongs to neither a कृत् nor a सार्वधातुक the final vowel is long'
+'7.4.28': 'before श, यक् and the य् of the लिङ् the final ऋ becomes रि'
+'7.4.50': before स् the स् of तास् and of अस् is dropped
+'7.4.51': 'before an affix that begins with र् the स् of तास् is dropped'
+'2.4.85': in the लुट् the endings of the प्रथमपुरुष become आ, रौ and रस्
+'6.4.143': 'before an affix marked with ड् the last vowel, and what follows it, are dropped'
+'3.1.35': 'in the लिट् a root that has an affix of its own takes आम्'
+'3.1.40': 'after the आम् of the लिट् comes the लिट् of कृ, भू or अस्'
+'3.1.43': in the लुङ् च्लि comes after the root
+'3.1.44': च्लि is replaced by सिच्, which leaves स्
+'3.1.55': 'after पुष्, द्युत् and the roots listed with them, and after a root marked with ऌ, च्लि becomes अ in the परस्मैपद'
+'3.1.57': after a root marked with इर् च्लि may become अ in the परस्मैपद
+'7.2.1': before सिच् the final इ, उ or ऋ takes वृद्धि in the परस्मैपद
+'7.2.3': before सिच् the vowel of वद्, व्रज् and a root in a consonant takes वृद्धि in the परस्मैपद
+'8.2.28': between इ and ई the स् of सिच् is dropped
+'2.4.43': in the लुङ् हन् becomes वध
+
+# ── the इट् ─────────────────────────────────────────────────────────────────
+'7.2.35': an आर्धधातुक that begins with any consonant but य् takes इ in front
+'7.2.37': 'after ग्रह् the इ put before an आर्धधातुक is long, but not in the लिट्'
+'7.2.58': after गम् a स् takes इ in front in the परस्मैपद
+'7.2.70': after a root in ऋ, and after हन्, स्य takes इ in front
+'7.2.52': after वस् and क्षुध् क्त and क्त्वा take इ in front
+
+# ── the कृत् affixes ────────────────────────────────────────────────────────
+'3.2.102': क्त and क्तवतु are for the past
+'3.2.187': 'after a root marked with ञि, क्त is for the present as well'
+'3.2.124': 'the लट् is replaced by शतृ or शानच् when it describes a word that is not in the प्रथमा, and in usage often when that word is in the प्रथमा too'
+'3.3.14': the लृट् may be replaced by शतृ or शानच्
+'3.4.21': 'of two acts by one person, the root of the earlier takes क्त्वा'
+'7.1.37': 'after a preverb, or another first member that is not नञ्, क्त्वा becomes ल्यप्'
+'6.1.71': 'a short vowel takes त् after it before a कृत् marked with प्'
+'3.3.10': 'when one act is done for the sake of another, the root of that other takes तुमुन्'
+'3.1.96': 'तव्य and अनीयर् are for what is to be done'
+'3.1.97': 'after a root in a vowel यत् is for what is to be done'
+'3.1.99': 'after शक् and सह् यत् is for what is to be done'
+'3.1.124': 'after a root in ऋ or a consonant ण्यत् is for what is to be done'
+'3.1.133': 'तृच् is for the one who does the act'
+'3.3.18': घञ् states the act itself
+'3.3.115': 'ल्युट् states the act itself, in the neuter'
+'7.1.1': यु and वु become अन and अक
+'7.2.82': before the आन of शानच् a stem in अ takes म्
+'7.2.83': after आस् the आ of आन becomes ई
+'6.4.65': before यत् the आ of a root becomes ई
+'6.4.66': 'before a weak आर्धधातुक that begins with a consonant the आ of दा, धा, स्था, गा, पा, हा and सो becomes ई'
+'7.4.40': before a weak affix that begins with त् the final of दो, सो, मा and स्था becomes इ
+'7.4.42': before a weak affix that begins with त् धा becomes हि
+'7.4.43': before क्त्वा हा, “leave”, becomes हि
+'7.4.46': 'before a weak affix that begins with त् दा becomes दत्'
+'8.2.42': 'after र् or द् the त् of क्त and क्तवतु becomes न्, and so does the द्'
+'8.2.45': after a root marked with ओ the त् of क्त and क्तवतु becomes न्
+'6.4.19': 'before a stop or a sibilant, or a nasal, च्छ् becomes श् and व् becomes ऊ'
+
+# ── the joining of vowels ───────────────────────────────────────────────────
+'6.1.97': the अ is lost in the अ, ए or ओ after it
+'6.1.94': 'the अ of a preverb is lost in the ए or ओ of the root'
+'6.1.87': 'अ or आ and the vowel after it together become गुण'
+'6.1.88': 'अ or आ and the ए, ऐ, ओ or औ after it together become वृद्धि'
+'6.1.101': two like vowels become one long vowel
+'6.1.77': before an unlike vowel इ, उ and ऋ become य्, व् and र्
+'6.1.78': before a vowel ए, ओ, ऐ and औ become अय्, अव्, आय् and आव्
+
+# ── the joining of consonants ───────────────────────────────────────────────
+'8.3.23': before a consonant the म् that ends a word becomes the अनुस्वार
+'8.3.24': 'inside a word, before a stop, a sibilant or ह्, न् or म् becomes the अनुस्वार'
+'8.4.58': 'before a stop or य्, व्, ल् the अनुस्वार becomes the nasal that matches it'
+'8.3.59': 'after any vowel but अ and आ, and after र् or a guttural, the स् of an affix, or a स् put in by a rule, becomes ष् if it does not end the word'
+'8.3.58': 'the स् becomes ष् though the अनुस्वार, a विसर्ग or a sibilant stands between it and the vowel'
+'8.3.60': 'in शास्, वस् and घस् the स् becomes ष् after any vowel but अ and आ, and after a guttural'
+'8.3.65': 'after the इ or उ of a preverb the स् of स्था, सिच्, सञ्ज्, स्वञ्ज् and some others becomes ष्'
+'8.3.66': 'after the इ or उ of a preverb, except प्रति, the स् of सद् becomes ष्'
+'8.3.67': 'after the इ or उ of a preverb the स् of स्तम्भ् becomes ष्'
+'8.3.68': 'after अव the स् of स्तम्भ् becomes ष् when the word means leaning on something or being near'
+'8.3.70': 'after परि, नि and वि the स् of सेव्, स्वञ्ज् and some others becomes ष्'
+'8.3.71': 'after परि, नि and वि the स् of सिव्, सह्, स्तु, स्वञ्ज् may become ष् though the अ of the past stands between'
+'varttika 8.3.118.1': 'in the लिट् of स्वञ्ज् the स् after the doubled part does not become ष्'
+'8.3.34': 'before a voiceless consonant the विसर्ग becomes स्'
+'8.3.41': before a guttural or a labial the विसर्ग after इ or उ becomes ष्
+'8.4.1': 'after र्, ष् or ऋ in the same word न् becomes ण्'
+'8.4.2': 'after र्, ष् or ऋ, न् becomes ण् though a vowel, a guttural, a labial, or ह्, य्, व् or र् stands between'
+'8.4.14': after the र् of a preverb the न् of a root taught with ण् becomes ण्
+'8.4.15': 'after the र् of a preverb the न् of हिनु and मीना becomes ण्'
+'8.4.17': 'after the र् of a preverb the न् of नि becomes ण् before धा, दा, पत्, हन् and some others'
+'8.4.40': beside श् or a palatal, स् and the dentals become श् and the palatals
+'8.4.41': beside ष् or a retroflex, स् and the dentals become ष् and the retroflexes
+'8.4.45': before a nasal the stop that ends a word may become the nasal of its class
+'8.4.53': 'before a voiced stop a stop or a sibilant becomes a voiced stop without aspiration'
+'8.4.55': 'before a voiceless consonant a stop becomes voiceless and unaspirated'
+'8.4.61': after उद् the स् of स्था and स्तम्भ् becomes थ्
+'8.4.62': after a stop ह् may become the voiced aspirate of its class
+'8.4.63': 'after a stop श् may become छ् before a vowel, ह्, य्, व् or र्'
+'8.4.65': one of two like consonants after a consonant may be dropped
+'8.2.29': 'a स् or क् that begins a group is dropped at the end of a word, and before a stop or a sibilant'
+'8.2.30': 'at the end of a word, and before a stop or a sibilant, a palatal becomes a guttural'
+'8.2.31': 'at the end of a word, and before a stop or a sibilant, ह् becomes ढ्'
+'8.2.32': 'at the end of a word, and before a stop or a sibilant, the ह् of a root that begins with द् becomes घ्'
+'8.2.36': 'at the end of a word, and before a stop or a sibilant, the final of व्रश्च्, सृज्, मृज्, यज्, राज् and some others, and छ् and श्, become ष्'
+'8.2.37': 'the द्, ब् or ग् that begins a root ending in a voiced aspirate becomes an aspirate itself before स् and ध्व्'
+'8.2.38': 'the द् of the doubled धा becomes ध् before त्, थ्, स् and ध्व्'
+'8.2.40': after a voiced aspirate त् and थ् become ध्
+'8.2.41': before स् a ष् or ढ् becomes क्
+'8.2.77': before a consonant the इ or उ before the final र् or व् of a root is long
+'8.3.13': ढ् is dropped before ढ्
+'6.3.111': 'when a ढ् or र् has been dropped, the अ, इ or उ before it is long'
+'6.3.112': 'when a ढ् has been dropped, the अ of सह् and वह् becomes ओ'
+'6.1.73': before छ् a short vowel takes त् after it
+'6.1.75': 'before छ् a long vowel takes त् after it'
+'6.1.137': 'after सम्, परि and उप कृ takes स् in front, when it is to adorn'
+'6.1.74': before छ् the preverb आ, and मा, take त् after them
+'8.4.59': at the end of a word the अनुस्वार may become the nasal of the consonant after it

@@ -1,0 +1,99 @@
+# How the indeclinables are formed, for the pane of a word (scripts/build-formed.ts).
+#
+# `made`: those a तद्धित makes from a pronoun, each with its steps: the sūtra, what
+# it does (left out where content/rules-in-words.yaml has the line), and the word
+# as it then stands. `listed`: those that are not made from anything here. They are
+# in the lists that begin with स्वर् and च, and 1.1.37 calls them अव्यय.
+made:
+  ततः:
+    - { cite: 5.3.7, does: 'after a pronoun in the पञ्चमी comes तस्', state: तद् + तस् }
+    - { cite: 7.2.102, does: 'before तस्, त्र, दा, था and the like, as before a case ending, the final of त्यद् and the pronouns that follow it becomes अ', state: त + तस् }
+    - { cite: 8.3.15, does: 'at the end of an utterance the स्, which has become र्, becomes the विसर्ग', state: ततः }
+  यतः:
+    - { cite: 5.3.7, does: 'after a pronoun in the पञ्चमी comes तस्', state: यद् + तस् }
+    - { cite: 7.2.102, does: 'before तस्, त्र, दा, था and the like, as before a case ending, the final of त्यद् and the pronouns that follow it becomes अ', state: य + तस् }
+    - { cite: 8.3.15, does: 'at the end of an utterance the स्, which has become र्, becomes the विसर्ग', state: यतः }
+  कुतः:
+    - { cite: 5.3.7, does: 'after a pronoun in the पञ्चमी comes तस्', state: किम् + तस् }
+    - { cite: 7.2.104, does: 'before त् and ह् किम् becomes कु', state: कु + तस् }
+    - { cite: 8.3.15, does: 'at the end of an utterance the स्, which has become र्, becomes the विसर्ग', state: कुतः }
+  सर्वतः:
+    - { cite: 5.3.7, does: 'after a pronoun in the पञ्चमी comes तस्', state: सर्व + तस् }
+    - { cite: 8.3.15, does: 'at the end of an utterance the स्, which has become र्, becomes the विसर्ग', state: सर्वतः }
+  अतः:
+    - { cite: 5.3.7, does: 'after a pronoun in the पञ्चमी comes तस्', state: एतद् + तस् }
+    - { cite: 5.3.5, does: 'before तस् and त्र एतद् becomes अ', state: अ + तस् }
+    - { cite: 8.3.15, does: 'at the end of an utterance the स्, which has become र्, becomes the विसर्ग', state: अतः }
+  तत्र:
+    - { cite: 5.3.10, does: 'after a pronoun in the सप्तमी comes त्र', state: तद् + त्र }
+    - { cite: 7.2.102, does: 'before तस्, त्र, दा, था and the like, as before a case ending, the final of त्यद् and the pronouns that follow it becomes अ', state: तत्र }
+  यत्र:
+    - { cite: 5.3.10, does: 'after a pronoun in the सप्तमी comes त्र', state: यद् + त्र }
+    - { cite: 7.2.102, does: 'before तस्, त्र, दा, था and the like, as before a case ending, the final of त्यद् and the pronouns that follow it becomes अ', state: यत्र }
+  अत्र:
+    - { cite: 5.3.10, does: 'after a pronoun in the सप्तमी comes त्र', state: एतद् + त्र }
+    - { cite: 5.3.5, does: 'before तस् and त्र एतद् becomes अ', state: अत्र }
+  कुत्र:
+    - { cite: 5.3.10, does: 'after a pronoun in the सप्तमी comes त्र', state: किम् + त्र }
+    - { cite: 7.2.104, does: 'before त् and ह् किम् becomes कु', state: कुत्र }
+  सर्वत्र:
+    - { cite: 5.3.10, does: 'after a pronoun in the सप्तमी comes त्र', state: सर्वत्र }
+  अन्यत्र:
+    - { cite: 5.3.10, does: 'after a pronoun in the सप्तमी comes त्र', state: अन्यत्र }
+  इह:
+    - { cite: 5.3.11, does: 'after इदम् ह comes instead of त्र', state: इदम् + ह }
+    - { cite: 5.3.3, does: 'before ह, दानीम् and the like इदम् becomes इ', state: इह }
+  क्व:
+    - { cite: 5.3.12, does: 'after किम् अ may come instead of त्र', state: किम् + अ }
+    - { cite: 7.2.105, does: 'before the अ that comes instead of त्र किम् becomes क्व', state: क्व + अ }
+    - { cite: 6.1.97, state: क्व }
+  तदा:
+    - { cite: 5.3.15, does: 'in speaking of time, दा comes after सर्व, एक, अन्य, किम्, यद् and तद् in the सप्तमी', state: तद् + दा }
+    - { cite: 7.2.102, does: 'before तस्, त्र, दा, था and the like, as before a case ending, the final of त्यद् and the pronouns that follow it becomes अ', state: तदा }
+  यदा:
+    - { cite: 5.3.15, does: 'in speaking of time, दा comes after सर्व, एक, अन्य, किम्, यद् and तद् in the सप्तमी', state: यद् + दा }
+    - { cite: 7.2.102, does: 'before तस्, त्र, दा, था and the like, as before a case ending, the final of त्यद् and the pronouns that follow it becomes अ', state: यदा }
+  कदा:
+    - { cite: 5.3.15, does: 'in speaking of time, दा comes after सर्व, एक, अन्य, किम्, यद् and तद् in the सप्तमी', state: किम् + दा }
+    - { cite: 7.2.103, does: 'before दा, थम् and the like, as before a case ending, किम् becomes क', state: कदा }
+  एकदा:
+    - { cite: 5.3.15, does: 'in speaking of time, दा comes after सर्व, एक, अन्य, किम्, यद् and तद् in the सप्तमी', state: एकदा }
+  सर्वदा:
+    - { cite: 5.3.15, does: 'in speaking of time, दा comes after सर्व, एक, अन्य, किम्, यद् and तद् in the सप्तमी', state: सर्वदा }
+  सदा:
+    - { cite: 5.3.15, does: 'in speaking of time, दा comes after सर्व, एक, अन्य, किम्, यद् and तद् in the सप्तमी', state: सर्व + दा }
+    - { cite: 5.3.6, does: 'before द् सर्व may become स', state: सदा }
+  इदानीम्:
+    - { cite: 5.3.18, does: 'in speaking of time, दानीम् comes after इदम्', state: इदम् + दानीम् }
+    - { cite: 5.3.3, does: 'before ह, दानीम् and the like इदम् becomes इ', state: इदानीम् }
+  तदानीम्:
+    - { cite: 5.3.19, does: 'in speaking of time, दानीम् may come after तद् as well as दा', state: तद् + दानीम् }
+    - { cite: 7.2.102, does: 'before तस्, त्र, दा, था and the like, as before a case ending, the final of त्यद् and the pronouns that follow it becomes अ', state: तदानीम् }
+  तथा:
+    - { cite: 5.3.23, does: 'to say in what way, था comes after a pronoun', state: तद् + था }
+    - { cite: 7.2.102, does: 'before तस्, त्र, दा, था and the like, as before a case ending, the final of त्यद् and the pronouns that follow it becomes अ', state: तथा }
+  यथा:
+    - { cite: 5.3.23, does: 'to say in what way, था comes after a pronoun', state: यद् + था }
+    - { cite: 7.2.102, does: 'before तस्, त्र, दा, था and the like, as before a case ending, the final of त्यद् and the pronouns that follow it becomes अ', state: यथा }
+  सर्वथा:
+    - { cite: 5.3.23, does: 'to say in what way, था comes after a pronoun', state: सर्वथा }
+  अन्यथा:
+    - { cite: 5.3.23, does: 'to say in what way, था comes after a pronoun', state: अन्यथा }
+  कथम्:
+    - { cite: 5.3.25, does: 'after किम् थम् comes instead of था', state: किम् + थम् }
+    - { cite: 7.2.103, does: 'before दा, थम् and the like, as before a case ending, किम् becomes क', state: कथम् }
+  इत्थम्:
+    - { cite: 5.3.24, does: 'after इदम् थम् comes instead of था', state: इदम् + थम् }
+    - { cite: 5.3.4, does: 'before थ् इदम् becomes इत्', state: इत्थम् }
+listed:
+  cite: 1.1.37
+  does: 'it is a निपात, or in the list that begins with स्वर्, and has one form for every case and number'
+  words: [च, न, अपि, एव, इव, इति, तु, हि, वा, सह, विना, पुनः, पुनर्, एवम्, मा, यदि, चेत्, खलु, किल, नूनम्, ननु, अथ, अथवा, अहो, हे, भोः, धिक्, स्म, यावत्, तावत्, श्वः, ह्यः, प्रातः, सायम्, शनैः, उच्चैः, नीचैः, बहिः, अलम्, मिथ्या, मृषा, पृथक्, साकम्, सार्धम्, अन्तरा, अन्तरेण, स्वयम्, सहसा, चिरम्, नमः, स्वस्ति, पुरा, ह, वै, बत, नु, नक्तम्, दिष्ट्या, आशु, ऋते, दिवा, युगपत्, मुहुः, तूष्णीम्, ईषत्, हा]
+# Two numerals whose steps the engine gives in an order that is not Pāṇini's.
+numerals:
+  त्रयाणाम्:
+    - { cite: 4.1.2, state: त्रि + आम् }
+    - { cite: 7.1.53, state: त्रय + आम् }
+    - { cite: 7.1.54, state: त्रय + नाम् }
+    - { cite: 6.4.3, state: त्रया + नाम् }
+    - { cite: 8.4.2, state: त्रयाणाम् }

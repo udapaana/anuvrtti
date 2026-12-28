@@ -5,6 +5,8 @@
  *   bun scripts/nilakantha.ts mahabharata-01-adi            how many chapters are found, and which are not
  *   bun scripts/nilakantha.ts mahabharata-01-adi 1.3 …      the notes on these chapters
  *
+ * The Rāmāyaṇa is read the same way with Rāma's Tilaka (Nirṇaya Sāgara, Bombay, 1888).
+ *
  * The edition (Chitrashala, Poona, 1929) prints the northern text with the notes under it, and
  * its chapters are not numbered as ours are. So a chapter is found by its verses: each line of
  * the OCR is matched to a line of ours by the runs of four letters they share, and the chapter
@@ -15,12 +17,13 @@ import * as fs from 'fs';
 import * as path from 'path';
 import { ROOT, readText, partsOf, wordsOf } from './lib/texts';
 
-const OCR = path.join(ROOT, 'data/sources/ocr/mahabharata-nilakantha-1929.txt');
+/** the scan each work is read with: Nīlakaṇṭha for the Mahābhārata, Rāma's Tilaka for the Rāmāyaṇa */
+const OCR = (id: string) => path.join(ROOT, 'data/sources/ocr', id.startsWith('ramayana') ? 'ramayana-tilaka-1888.txt' : 'mahabharata-nilakantha-1929.txt');
 const letters = (s: string) => s.replace(/[^\u0904-\u0939\u093e-\u094c]/g, '');
 const runs = (t: string) => { const out = new Set<string>(); for (let i = 0; i + 4 <= t.length; i++) out.add(t.slice(i, i + 4)); return out; };
 
 export function notes(id: string): { of: (part: string) => string[] | null; parts: string[] } {
-  const L = fs.readFileSync(OCR, 'utf-8').split('\n'), parts = partsOf(readText(id));
+  const L = fs.readFileSync(OCR(id), 'utf-8').split('\n'), parts = partsOf(readText(id));
   const verse: number[] = [], total: number[] = [], index = new Map<string, number[]>();
   parts.forEach((p, pi) => {
     total[pi] = 0;
@@ -36,14 +39,18 @@ export function notes(id: string): { of: (part: string) => string[] | null; part
     }
   });
   const hits: number[][] = parts.map(() => []), taken = new Set<number>();
+  // the Rāmāyaṇa's scan has a whole verse on a line, and ours are half verses
+  const whole = id.startsWith('ramayana');
   L.forEach((l, j) => {
-    const t = letters(l);
-    if (t.length < 14) return;
-    const rs = runs(t), n = new Map<number, number>();
-    for (const r of rs) { const a = index.get(r); if (a && a.length < 40) for (const v of a) n.set(v, (n.get(v) ?? 0) + 1); }
-    let best = -1, m = 0;
-    for (const [v, c] of n) if (c > m) { best = v; m = c; }
-    if (m >= Math.max(4, 0.3 * rs.size)) { hits[verse[best]].push(j); taken.add(j); }
+    for (const half of whole ? l.split(/[।|]/) : [l]) {
+      const t = letters(half);
+      if (t.length < 14) continue;
+      const rs = runs(t), n = new Map<number, number>();
+      for (const r of rs) { const a = index.get(r); if (a && a.length < 40) for (const v of a) n.set(v, (n.get(v) ?? 0) + 1); }
+      let best = -1, m = 0;
+      for (const [v, c] of n) if (c > m) { best = v; m = c; }
+      if (m >= Math.max(4, 0.3 * rs.size)) { hits[verse[best]].push(j); taken.add(j); }
+    }
   });
   const span = hits.map((js, pi) => {
     let k = 0, best = [0, 0, 0];

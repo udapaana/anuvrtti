@@ -67,6 +67,8 @@
   let sequence = $state<Reading[]>([]);
   /** `tale`: the passage of a whole text a stage leads to (content/path.yaml). */
   let stages = $state<{ title: string; note: string; work?: string; teaches: string[]; tale?: { text: string; part: string; from: string; title: string; note: string } }[]>([]);
+  // formed.json — the steps by which each word is made (scripts/build-formed.ts)
+  let steps = $state.raw<{ rules: [string, string][]; words: [number, string][][]; at: Record<string, number[]> } | null>(null);
   let usage = $state<any>(null); // usage.json — carries per-word paradigms
   // whole texts (scripts/build-texts.ts): the shelf beside the chapters
   let texts = $state<{ id: string; title: string; title_en: string; sections: number }[]>([]);
@@ -464,6 +466,8 @@
       // usage.json carries the per-word paradigms (all cells, from vidyut) that
       // the rail's table needs. Best-effort: no table if it fails to load.
       try { usage = await (await fetch(dataUrl('/data/usage.json'))).json(); } catch { usage = null; }
+      // the panes' steps come after the page: nothing on it waits for them
+      fetch(dataUrl('/data/formed.json')).then((r) => r.json()).then((d) => (steps = d)).catch(() => {});
       try {
         texts = await (await fetch(dataUrl('/data/texts/index.json'))).json();
       } catch { texts = []; }
@@ -1003,7 +1007,10 @@
       .map(([dim, v]) => ({ term: v as string, en: `${dim} — worked out from the form`, dim }));
     const cites = (w.notes ?? []).filter((n: any) => n.cite).map((n: any) => ({ cite: n.cite, role: n.role ?? '' }));
     // the sheet lists the rules cited on the word, and how the form is made
-    const formed = [...cites, ...((w.formation ?? []) as { cite: string; role: string }[]).filter((f) => !cites.some((c: any) => c.cite === f.cite))];
+    // one written by hand (content/formation.yaml), or vidyut's own steps
+    const made = (w.formation as { cite: string; role: string }[] | undefined) ??
+      (steps?.words[steps.at[r.id]?.[wi] ?? -1] ?? []).map(([k, state]) => ({ cite: steps!.rules[k][0], role: `${steps!.rules[k][1]}: ${state}` }));
+    const formed = [...cites.filter((c: any) => !made.some((m) => m.cite === c.cite)), ...made];
     return { id: r.id, wi, form: w.form, lemma: w.lemma ?? '', gloss: w.gloss ?? '', quizzes: (w.quizzes ?? []) as any[], terms, derivedTerms, cites, formed, notes: w.notes ?? [], derived: w.derived ?? {}, fresh: (w.fresh ?? []) as { says: string; like?: { id: string; form: string }; chapter?: { slug: string; title: string } }[], sentence: r.sentence ?? '', translation: r.translation ?? '',
       // a text's word: its own table and what the rail shows of it beyond this
       paradigm: (w.paradigm ?? null) as any, text: (w.text ?? null) as TextExtra | null };
