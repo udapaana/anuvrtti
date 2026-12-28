@@ -711,3 +711,37 @@ The search for odd genders and the list of speakers are now part of finishing a 
 `read-round.ts slips`.
 
 **Doubts.** 59, listed in `content/texts/mahabharata-03-vana/doubts.txt`.
+
+## 2026-12-28 · mahabharata-04-virata, read through twice
+
+The whole parvan: 34,751 words. The second reader had Nīlakaṇṭha's notes where we found them.
+
+**First reading.** 7,526 words corrected in cut or analysis (22%) and 2,796 in the gloss
+alone (8%).
+
+**Second reading.** 794 corrected in cut or analysis (2.3%) and 863 in the gloss alone
+(2.5%). Most of the 794 are in adhyāyas 59–66, where the first reader stopped at 61.51 and
+the second had the rest from the draft. Those 3,481 words were read a third time: 10 were
+corrected in cut or analysis and 13 in the gloss.
+
+**Blind sample.** 45 verses at random, 368 words: six wrong analyses, about one word in 61,
+and two wrong glosses. All are corrected, and each was looked for elsewhere.
+
+**What a search showed.** The ल्यप् of a causative (निवेश्य, स्थाप्य) was often not marked णिच्.
+It is now, in the six parvans read so far.
+
+**Doubts.** 27 lines, in `content/texts/mahabharata-04-virata/doubts.txt`. In the source
+4.70.20 repeats verse 19.
+
+## 2026-12-28 · How each word is formed: the lines for 372 sūtras
+
+The reader's pane shows the steps by which vidyut makes a word, each with a line of English
+(`content/rules-in-words.yaml`, `content/formed-indeclinables.yaml`).
+
+**Second reading.** All 392 lines were read against the Kāśikā and against the words they
+stand beside. 117 were corrected: some 30 were false of a word shown or left out a condition
+that matters, and most of the rest could not be understood without the line before.
+
+**Sample.** 150 words at random: 14 had a wrong sūtra, a wrong state or a wrong order, most
+often the case ending put on before the feminine affix. Each fault was mended wherever it
+occurs (`mend` in `scripts/build-formed.ts`). The mended steps have not been sampled again.

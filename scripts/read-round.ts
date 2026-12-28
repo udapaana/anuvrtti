@@ -59,7 +59,7 @@ const COMMON = (s: State) => `Work alone; do not start agents. Work only from yo
 Read ${ROOT}/docs/READING-A-TEXT.md, then lines 1 to 50 of ${ROOT}/scripts/read-text.ts (the notation). Then read every verse of ${s.draft}, in as few and as large pieces as you can.`;
 const BRIEF1 = (s: State) => `You are reading chapters of the ${s.name}parvan of the Mahābhārata (Kumbhakonam edition), correcting a word-by-word analysis drafted by program. ${COMMON(s)}
 
-Word numbers that are left out are words the program is sure of; a second reader checks them. Write a line for every wrong cut, case, number, gender, tense, lemma or gloss, and nothing for a word that is right. Easily missed:
+Word numbers that are left out are words the program is sure of; a second reader checks them. Write a line for every wrong cut, case, number, gender, tense, lemma or gloss, and nothing for a word that is right. Go on to the last verse of the file: a batch with a long run of verses untouched is refused. Easily missed:
 - a pada dropped from a word: together they must make up the whole;
 - a plural in -ā (its visarga lost before a voiced sound) read as a feminine singular; a feminine plural in -āḥ read as a masculine; te "your" read as "they";
 - a causative without its ṇic, a passive without its karmaṇi;
@@ -214,6 +214,13 @@ const s: State = JSON.parse(fs.readFileSync(stateFile(batchArg), 'utf-8'));
 if (!fs.existsSync(s.out)) { console.error(`no reading yet: ${s.out}`); process.exit(1); }
 const secs = new Set(partsOf(readText(s.id)).filter((p) => s.parts.includes(p.id)).flatMap((p) => p.sections.map((x) => x.id)));
 const snap = () => new Map(resolveText(s.id, secs, true).sections.flatMap((x) => x.words.map((w, i) => [`${x.id} ${i}`, { w: w.surface, a: w.padas.map((p) => `${p.form.replace(/-$/, '')}|${p.lemma}|${p.member ? '' : p.a}`).join('+'), g: w.padas.map((p) => p.gloss).join('+') }] as const)));
+// a first reader who stopped half-way says "done" like any other: thirty verses together without a line are never all right
+if (s.pass === 1) {
+  const had = new Set(fs.readFileSync(s.out, 'utf-8').split('\n').map((l) => l.replace(/^#\s*doubt\s+/, '').split(' ')[0]));
+  const vs = [...secs].map((x) => x.replace(/^[A-Za-z]+-/, '')).filter((x) => !x.endsWith('x'));
+  let from = 0;
+  vs.concat('').forEach((v, i) => { if (v && !had.has(v)) return; if (i - from >= 30) { console.error(`no line for any verse from ${vs[from]} to ${vs[i - 1]} (${i - from} verses): were they read? Send the reader back to them, then take the batch again`); process.exit(1); } from = i + 1; });
+}
 const before = snap();
 const r = spawnSync('bun', ['scripts/read-text.ts', 'apply', s.id, s.out], { cwd: ROOT, encoding: 'utf-8' });
 if (r.status) { console.error(r.stdout + r.stderr); process.exit(1); }
