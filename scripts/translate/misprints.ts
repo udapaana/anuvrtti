@@ -27,11 +27,19 @@ const out: Record<string, Record<string, { to: string; note: string }>> = {};
 const lost: string[] = [];
 let n = 0;
 
+/** how many letters the one is from the other */
+function far(a: string, b: string) {
+  let m = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) m = m.reduce((r: number[], up, j) => [...r, j ? Math.min(up + 1, r[j - 1] + 1, m[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)) : i], []);
+  return m[b.length];
+}
+
 function put(sid: string, printed: string[], to: string, why: string) {
   const s = sections.get(sid);
   if (!s) return lost.push(`${sid}: no such section`);
   const keys = wordKeys(s), at = keys.map((_, i) => i).filter((i) => printed.every((p, j) => keys[i + j] && bare(keys[i + j]) === p));
   if (at.length !== 1) return lost.push(`${sid} ${printed.join(' ')} → ${to || '?'}: ${at.length ? 'stands twice' : 'not a word of the line'} | ${keys.map(bare).join(' ')} | ${why}`);
+  if (far(printed.join(''), to) > 3) return lost.push(`${sid} ${printed.join(' ')} → ${to}: more than a misprint? | ${keys.map(bare).join(' ')}`);
   const o = (out[sid] ??= {}), k = keys[at[0]];
   if (have[sid]?.[k] || o[k]) return;
   if (printed.length === 1 && printed[0] === to) return;
