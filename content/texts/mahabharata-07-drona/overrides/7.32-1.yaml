@@ -183,12 +183,26 @@ drona-7-32-10:
         gloss: heroes
       - form: समर
         lemma: समर
-        gloss: fighting
-        a: द्वितीया बहुवचन पुंलिङ्ग
+        member: true
+        gloss: battle
       - form: योधिनः
         lemma: योधिन्
-        a: प्रथमा बहुवचन पुंलिङ्ग
-        gloss: fighters
+        a: द्वितीया बहुवचन पुंलिङ्ग
+        gloss: fighting
+  तान्प्रत्यगृह्णादव्यग्रो:
+    split:
+      - form: तान्
+        lemma: तद्
+        a: द्वितीया बहुवचन पुंलिङ्ग
+        gloss: they, those
+      - form: प्रत्यगृह्णात्
+        lemma: प्रतिग्रह्
+        a: लङ् प्रथमपुरुष एकवचन परस्मैपद
+        gloss: received
+      - form: अव्यग्रः
+        lemma: अव्यग्र
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: calm
 drona-7-32-11:
   बाह्यं:
     split:
@@ -225,7 +239,7 @@ drona-7-32-11:
       - form: रथान्
         lemma: रथ
         a: द्वितीया बहुवचन पुंलिङ्ग
-        gloss: chariots
+        gloss: chariot-warriors
 drona-7-32-12:
   असिशक्त्यृष्टिसङ्घातैर्युद्धमासीत्परश्वथैः:
     split:
@@ -342,6 +356,16 @@ drona-7-32-15:
         lemma: वारण
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: elephants
+  वक्षस्याक्रम्य:
+    split:
+      - form: वक्षसि
+        lemma: वक्षस्
+        a: सप्तमी एकवचन नपुंसकलिङ्ग
+        gloss: on the chest
+      - form: आक्रम्य
+        lemma: आक्रम्
+        a: अव्यय ल्यप्
+        gloss: having trodden on
 drona-7-32-16:
   व्यभिन्दन्रथिनो:
     split:
@@ -367,6 +391,17 @@ drona-7-32-16:
         lemma: संश्रय
         a: तृतीया बहुवचन नपुंसकलिङ्ग
         gloss: resting on
+    note: "Nīlakaṇṭha: “part of them clinging to the tusks”."
+  केचिदपरे:
+    split:
+      - form: केचित्
+        lemma: कश्चित्
+        a: प्रथमा बहुवचन पुंलिङ्ग
+        gloss: some
+      - form: अपरे
+        lemma: अपर
+        a: प्रथमा बहुवचन पुंलिङ्ग
+        gloss: others
 drona-7-32-17:
   नागा:
     split:
@@ -427,9 +462,9 @@ drona-7-32-18:
         lemma: स्थूल
         member: true
         gloss: thick
-      - form: नलानि
+      - form: नलान्
         lemma: नल
-        a: द्वितीया बहुवचन नपुंसकलिङ्ग
+        a: द्वितीया बहुवचन पुंलिङ्ग
         gloss: reeds
       - form: इव
         lemma: इव
@@ -673,7 +708,8 @@ drona-7-32-25:
       - form: समसञ्जत
         lemma: संसञ्ज्
         a: लङ् प्रथमपुरुष एकवचन आत्मनेपद
-        gloss: mingled
+        gloss: grew thick, clotted
+    note: "Nīlakaṇṭha: “it became thick”."
   शोणितम्:
     split:
       - form: शोणितम्
@@ -778,6 +814,7 @@ drona-7-32-27:
         lemma: इष्
         a: षष्ठी बहुवचन पुंलिङ्ग शतृ
         gloss: wishing for
+    note: "Nīlakaṇṭha: the “island” is a refuge, wished for where there is none."
 drona-7-32-28:
   तत्राच्छिद्यत:
     split:
@@ -937,6 +974,30 @@ drona-7-32-32:
         lemma: पाद
         a: तृतीया एकवचन पुंलिङ्ग
         gloss: with the foot
+  नागः:
+    split:
+      - form: नागः
+        lemma: नाग
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: elephant
+  क्षरन्गिरिरिवारुजन्:
+    split:
+      - form: क्षरन्
+        lemma: क्षर्
+        a: प्रथमा एकवचन पुंलिङ्ग शतृ
+        gloss: streaming (with rut)
+      - form: गिरिः
+        lemma: गिरि
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: mountain
+      - form: इव
+        lemma: इव
+        a: अव्यय
+        gloss: like, as if
+      - form: आरुजन्
+        lemma: आरुज्
+        a: प्रथमा एकवचन पुंलिङ्ग शतृ
+        gloss: breaking
 drona-7-32-33:
   शूरान्प्रहरतो:
     split:
@@ -1022,6 +1083,12 @@ drona-7-32-35:
         lemma: एव
         a: अव्यय
         gloss: just, only, indeed
+  त्वरयामास:
+    split:
+      - form: त्वरयामास
+        lemma: त्वर्
+        a: लिट् प्रथमपुरुष एकवचन परस्मैपद णिच्
+        gloss: hurried on
 drona-7-32-36:
   बाहुशालिनः:
     split:
@@ -1041,7 +1108,8 @@ drona-7-32-37:
       - form: विभीताः
         lemma: विभीत
         a: प्रथमा बहुवचन पुंलिङ्ग
-        gloss: afraid
+        gloss: fearless
+    note: "Nīlakaṇṭha: “without fear”."
   विनिकृन्तत:
     split:
       - form: विनिकृन्तत
@@ -1066,7 +1134,7 @@ drona-7-32-39:
       - form: संरब्धाः
         lemma: संरभ्
         a: प्रथमा बहुवचन पुंलिङ्ग क्त
-        gloss: enraged
+        gloss: roused
   दुर्निवारा:
     split:
       - form: दुर्निवाराः
@@ -1117,12 +1185,22 @@ drona-7-32-42:
     split:
       - form: एतस्मिन्
         lemma: एतद्
-        a: सप्तमी एकवचन पुंलिङ्ग
-        gloss: this one, he
+        gloss: this
+        a: सप्तमी एकवचन नपुंसकलिङ्ग
       - form: अन्तरे
         lemma: अन्तर
-        a: सप्तमी एकवचन पुंलिङ्ग
         gloss: interval
+        a: सप्तमी एकवचन नपुंसकलिङ्ग
+  पाण्डून्प्रमर्दति:
+    split:
+      - form: पाण्डून्
+        lemma: पाण्डु
+        a: द्वितीया बहुवचन पुंलिङ्ग
+        gloss: the Pāṇḍus (Pāṇḍu's sons)
+      - form: प्रमर्दति
+        lemma: प्रमृद्
+        a: लट् प्रथमपुरुष एकवचन परस्मैपद
+        gloss: crushes
 drona-7-32-43:
   ताञ्शरौघान्महावर्ताञ्शोणितोदान्महाह्रदान्:
     split:
@@ -1175,6 +1253,16 @@ drona-7-32-44:
         lemma: तेजस्
         a: षष्ठी एकवचन पुंलिङ्ग
         gloss: splendour
+  वानरध्वजम्:
+    split:
+      - form: वानर
+        lemma: वानर
+        member: true
+        gloss: monkey
+      - form: ध्वजम्
+        lemma: ध्वज
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: banner
 drona-7-32-45:
   तमुच्छोष्यास्त्रगभस्तिभिः:
     split:
@@ -1276,6 +1364,12 @@ drona-7-32-50:
         lemma: इति
         a: अव्यय
         gloss: thus (closing a quotation or thought)
+  पराङ्मुखाः:
+    split:
+      - form: पराङ्मुखाः
+        lemma: पराङ्मुख
+        a: प्रथमा बहुवचन पुंलिङ्ग
+        gloss: turned away
 drona-7-32-52:
   भारतरथश्रेष्ठः:
     split:
@@ -1348,8 +1442,8 @@ drona-7-32-53:
     split:
       - form: तत्
         lemma: तद्
-        member: true
-        gloss: that
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
+        gloss: that (missile)
       - form: अस्त्रेण
         lemma: अस्त्र
         a: तृतीया एकवचन नपुंसकलिङ्ग
@@ -1391,12 +1485,12 @@ drona-7-32-58:
         gloss: arm
       - form: अग्रैः
         lemma: अग्र
-        a: तृतीया बहुवचन पुंलिङ्ग
         gloss: tips
+        a: तृतीया बहुवचन नपुंसकलिङ्ग
       - form: महावेगाः
         lemma: महावेग
-        gloss: of great speed
         a: प्रथमा बहुवचन स्त्रीलिङ्ग
+        gloss: of great speed
   निसृष्टा:
     split:
       - form: निसृष्टाः
@@ -1419,6 +1513,16 @@ drona-7-32-58:
         lemma: दीप्
         gloss: blazing
         a: प्रथमा बहुवचन स्त्रीलिङ्ग शानच्
+  जग्मुराधिरथिं:
+    split:
+      - form: जग्मुः
+        lemma: गम्
+        a: लिट् प्रथमपुरुष बहुवचन परस्मैपद
+        gloss: went
+      - form: आधिरथिम्
+        lemma: आधिरथि
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: Ādhirathi (Karṇa)
 drona-7-32-61:
   शत्रुंजयं:
     split:
@@ -1505,6 +1609,16 @@ drona-7-32-64:
         lemma: च
         a: अव्यय
         gloss: and
+  चापरम्:
+    split:
+      - form: च
+        lemma: च
+        a: अव्यय
+        gloss: and
+      - form: अपरम्
+        lemma: अपर
+        gloss: other, another
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
 drona-7-32-65:
   धृष्टद्युम्नोऽप्यसिवरं:
     split:
@@ -1666,6 +1780,16 @@ drona-7-32-72:
         lemma: पत्ति
         a: तृतीया बहुवचन पुंलिङ्ग
         gloss: with foot-soldiers
+  पत्तीरथ:
+    split:
+      - form: पत्तिः
+        lemma: पत्ति
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: foot-soldiers
+      - form: अथ
+        lemma: अथ
+        a: अव्यय
+        gloss: then, now
 drona-7-32-74:
   सुकलिलं:
     split:
@@ -1689,8 +1813,8 @@ drona-7-32-74:
         gloss: flesh-eating
       - form: हर्षणम्
         lemma: हर्षण
-        gloss: thrilling
         a: प्रथमा एकवचन नपुंसकलिङ्ग
+        gloss: gladdening
 drona-7-32-76:
   अनेकशो:
     split:
@@ -1768,8 +1892,8 @@ drona-7-32-78:
         gloss: front
       - form: नेमिभिः
         lemma: नेमि
-        a: तृतीया बहुवचन पुंलिङ्ग
         gloss: rim
+        a: तृतीया बहुवचन स्त्रीलिङ्ग
 drona-7-32-79:
   प्रमोदने:
     split:
@@ -1893,6 +2017,12 @@ drona-7-33-1:
         lemma: अमितौजस्
         a: तृतीया एकवचन पुंलिङ्ग
         gloss: of boundless might
+  युधिष्ठिरे:
+    split:
+      - form: युधिष्ठिरे
+        lemma: युधिष्ठिर
+        a: सप्तमी एकवचन पुंलिङ्ग
+        gloss: Yudhiṣṭhira
 drona-7-33-2:
   रजस्वला:
     split:
@@ -1979,6 +2109,26 @@ drona-7-33-5:
         gloss: accused
   ततः:
     split:
+      - form: ततः
+        lemma: ततस्
+        a: अव्यय
+        gloss: then
+  दुर्योधनोऽब्रवीत्:
+    split:
+      - form: दुर्योधनः
+        lemma: दुर्योधन
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: Duryodhana
+      - form: अब्रवीत्
+        lemma: ब्रू
+        a: लङ् प्रथमपुरुष एकवचन परस्मैपद
+        gloss: said
+  इवाभूवन्ध्यानमूकत्वमास्थिताः:
+    split:
+      - form: इव
+        lemma: इव
+        a: अव्यय
+        gloss: like, as if
       - form: अभूवन्
         lemma: भू
         a: लुङ् प्रथमपुरुष बहुवचन परस्मैपद
@@ -1995,16 +2145,6 @@ drona-7-33-5:
         lemma: आस्था
         a: प्रथमा बहुवचन पुंलिङ्ग क्त
         gloss: having taken to
-  दुर्योधनोऽब्रवीत्:
-    split:
-      - form: दुर्योधनः
-        lemma: दुर्योधन
-        a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: Duryodhana
-      - form: अब्रवीत्
-        lemma: ब्रू
-        a: लङ् प्रथमपुरुष एकवचन परस्मैपद
-        gloss: said
 drona-7-33-7:
   वध्यपक्षे:
     split:
@@ -2041,6 +2181,12 @@ drona-7-33-9:
         lemma: अस्
         a: लट् मध्यमपुरुष एकवचन परस्मैपद
         gloss: you are
+  कुर्वन्ति:
+    split:
+      - form: कुर्वन्ति
+        lemma: कृ
+        a: लट् प्रथमपुरुष बहुवचन परस्मैपद
+        gloss: make
 drona-7-33-10:
   ततोऽप्रीतस्तथोक्तः:
     split:
@@ -2135,7 +2281,7 @@ drona-7-33-12:
       - form: अर्जुनः
         lemma: अर्जुन
         a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: Arjuna (Kārtavīrya)
+        gloss: Arjuna
   क्रामेदन्यत्र:
     split:
       - form: क्रामेत्
@@ -2145,17 +2291,27 @@ drona-7-33-12:
       - form: अन्यत्र
         lemma: अन्यत्र
         a: अव्यय
-        gloss: elsewhere
+        gloss: other than
   त्र्यम्बकात्प्रभोः:
     split:
       - form: त्र्यम्बकात्
         lemma: त्र्यम्बक
         a: पञ्चमी एकवचन पुंलिङ्ग
-        gloss: than Tryambaka (Śiva)
+        gloss: Tryambaka (Śiva)
       - form: प्रभोः
         lemma: प्रभु
-        gloss: the Lord
         a: पञ्चमी एकवचन पुंलिङ्ग
+        gloss: the Lord
+  विश्वसृग्यत्र:
+    split:
+      - form: विश्वसृक्
+        lemma: विश्वसृज्
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: creator of all
+      - form: यत्र
+        lemma: यत्र
+        a: अव्यय
+        gloss: where
 drona-7-33-13:
   सत्यं:
     split:
@@ -2183,7 +2339,7 @@ drona-7-33-14:
       - form: अर्जुनः
         lemma: अर्जुन
         a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: Arjuna (Kārtavīrya)
+        gloss: Arjuna
       - form: तु
         lemma: तु
         a: अव्यय
@@ -2192,6 +2348,12 @@ drona-7-33-14:
         lemma: अपनी
         a: लोट् प्रथमपुरुष एकवचन आत्मनेपद कर्मणि
         gloss: let (him) be led away
+  योगेन:
+    split:
+      - form: योगेन
+        lemma: योग
+        a: तृतीया एकवचन पुंलिङ्ग
+        gloss: by a means
 drona-7-33-15:
   सङ्ख्येऽस्ति:
     split:
@@ -2203,6 +2365,21 @@ drona-7-33-15:
         lemma: अस्
         a: लट् प्रथमपुरुष एकवचन परस्मैपद
         gloss: there is
+  सर्वज्ञानमितस्ततः:
+    split:
+      - form: सर्व
+        lemma: सर्व
+        member: true
+        gloss: all
+      - form: ज्ञानम्
+        lemma: ज्ञान
+        a: प्रथमा एकवचन नपुंसकलिङ्ग
+        gloss: knowledge
+      - form: इतस्ततः
+        lemma: इतस्ततस्
+        a: अव्यय
+        gloss: from here and there
+    note: "Nīlakaṇṭha: “from us and from others”."
 drona-7-33-16:
   आह्वयन्नर्जुनं:
     split:
@@ -2237,6 +2414,8 @@ drona-7-33-21:
         lemma: वश
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: power
+  षट्सु:
+    note: "Nīlakaṇṭha: the six are Droṇa, his son, Kṛpa, Karṇa, the Bhoja and Śalya."
 drona-7-33-22:
   राजन्नवहारमकुर्महि:
     split:
@@ -2292,6 +2471,18 @@ drona-7-33-24:
         lemma: सदृश
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: equal
+  प्रकृत्या:
+    split:
+      - form: प्रकृत्या
+        lemma: प्रकृति
+        a: तृतीया एकवचन स्त्रीलिङ्ग
+        gloss: by nature
+  भूतो:
+    split:
+      - form: भूतः
+        lemma: भूत
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: one that has been
 drona-7-33-25:
   सत्यधर्मतपोदानैर्द्विजपूजादिभिर्गुणैः:
     split:
@@ -2392,6 +2583,7 @@ drona-7-33-28:
         lemma: नैभृत्य
         gloss: modesty
         a: प्रथमा एकवचन नपुंसकलिङ्ग
+    note: "Nīlakaṇṭha: not making known what one has done."
   त्वाभिरूप्यं:
     split:
       - form: तु
@@ -2442,6 +2634,24 @@ drona-7-33-30:
         lemma: स्फीत
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: abundant
+  गुणाः:
+    split:
+      - form: गुणाः
+        lemma: गुण
+        a: प्रथमा बहुवचन पुंलिङ्ग
+        gloss: virtues
+  गुणाः#2:
+    split:
+      - form: गुणाः
+        lemma: गुण
+        a: प्रथमा बहुवचन पुंलिङ्ग
+        gloss: virtues
+  गुणाः#3:
+    split:
+      - form: गुणाः
+        lemma: गुण
+        a: प्रथमा बहुवचन पुंलिङ्ग
+        gloss: virtues
 drona-7-33-31:
   सदृशं:
     split:
@@ -2456,6 +2666,12 @@ drona-7-33-32:
         lemma: सदृश
         gloss: like
         a: द्वितीया एकवचन पुंलिङ्ग
+  शुभेन:
+    split:
+      - form: शुभेन
+        lemma: शुभ
+        a: तृतीया एकवचन नपुंसकलिङ्ग
+        gloss: splendid
 drona-7-33-36:
   बाले:
     split:
@@ -2473,6 +2689,17 @@ drona-7-33-36:
         lemma: पत्
         a: लङ् प्रथमपुरुष बहुवचन परस्मैपद णिच्
         gloss: let fall
+  धर्मकर्तृभिः:
+    split:
+      - form: धर्म
+        lemma: धर्म
+        member: true
+        gloss: dharma
+      - form: कर्तृभिः
+        lemma: कर्तृ
+        a: तृतीया बहुवचन पुंलिङ्ग
+        gloss: by the makers
+    note: "Nīlakaṇṭha: Manu and the others."
 drona-7-33-37:
   बालमत्यन्तसुखिनं:
     split:
@@ -2488,6 +2715,16 @@ drona-7-33-37:
         lemma: सुखिन्
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: happy
+  जघ्नुर्ब्रूहि:
+    split:
+      - form: जघ्नुः
+        lemma: हन्
+        a: लिट् प्रथमपुरुष बहुवचन परस्मैपद
+        gloss: killed
+      - form: ब्रूहि
+        lemma: ब्रू
+        a: लोट् मध्यमपुरुष एकवचन परस्मैपद
+        gloss: tell
 drona-7-33-38:
   बिभित्सता:
     split:
@@ -2512,6 +2749,16 @@ drona-7-33-39:
         lemma: युष्मद्
         a: चतुर्थी एकवचन
         gloss: to you
+  यन्मां:
+    split:
+      - form: यत्
+        lemma: यद्
+        gloss: what
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
+      - form: माम्
+        lemma: अस्मद्
+        a: द्वितीया एकवचन
+        gloss: me
 drona-7-33-40:
   कुमारेण:
     split:
@@ -2930,6 +3177,12 @@ drona-7-35-12:
         lemma: गुरु
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: heavy
+  समवासृजत्:
+    split:
+      - form: समवासृजत्
+        lemma: समवसृज्
+        a: लङ् प्रथमपुरुष एकवचन परस्मैपद
+        gloss: laid
 drona-7-35-14:
   नो:
     split:
@@ -2953,7 +3206,7 @@ drona-7-35-15:
       - form: अर्जुनः
         lemma: अर्जुन
         a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: Arjuna (Kārtavīrya)
+        gloss: Arjuna
 drona-7-35-16:
   अभिमन्यो:
     split:
@@ -2961,6 +3214,8 @@ drona-7-35-16:
         lemma: अभिमन्यु
         a: सम्बोधन एकवचन पुंलिङ्ग
         gloss: O Abhimanyu
+  मातुलानां:
+    note: "Nīlakaṇṭha: Sātyaki and the others."
 drona-7-35-17:
   नस्तात:
     split:
@@ -3187,6 +3442,12 @@ drona-7-35-25:
         lemma: प्रीति
         a: द्वितीया एकवचन स्त्रीलिङ्ग
         gloss: love, affection; joy
+  हितं:
+    split:
+      - form: हितम्
+        lemma: हित
+        gloss: beneficial
+        a: प्रथमा एकवचन नपुंसकलिङ्ग
 drona-7-35-26:
   शिशुनैकेन:
     split:
@@ -3374,6 +3635,12 @@ drona-7-36-3:
         lemma: युष्मद्
         a: सप्तमी एकवचन
         gloss: on you
+  पाण्डवैः:
+    split:
+      - form: पाण्डवैः
+        lemma: पाण्डव
+        a: तृतीया बहुवचन पुंलिङ्ग
+        gloss: by the Pāṇḍavas
 drona-7-36-4:
   बलवान्सङ्ग्रामाणामकोविदः:
     split:
@@ -3623,11 +3890,12 @@ drona-7-36-16:
       - form: विंशति
         lemma: विंशति
         member: true
-        gloss: twenty
+        gloss: the battle-array
       - form: पदे
         lemma: पद
         a: सप्तमी एकवचन नपुंसकलिङ्ग
-        gloss: pace
+        gloss: in guarding
+    note: "Nīlakaṇṭha: viṃśati is a name for the battle-array, and pada here means guarding it."
 drona-7-36-18:
   प्रवर्तमाने:
     split:
@@ -3976,7 +4244,8 @@ drona-7-36-29:
       - form: कचग्रहान्
         lemma: कचग्रह
         a: द्वितीया बहुवचन पुंलिङ्ग
-        gloss: hair-seizers (a weapon)
+        gloss: hooks (goads)
+    note: "Nīlakaṇṭha: the kacagraha is a hooked goad."
   समुद्गरक्षेपणीयान्सपाशपरिघोपलान्:
     split:
       - form: स
@@ -4056,10 +4325,6 @@ drona-7-36-30:
         lemma: त्वदीय
         a: षष्ठी बहुवचन पुंलिङ्ग
         gloss: of your men
-      - form: सहस्रशः
-        lemma: सहस्रशस्
-        a: अव्यय
-        gloss: by thousands
 drona-7-36-31:
   सुलोहितैः:
     split:
@@ -4153,8 +4418,8 @@ drona-7-36-33:
         gloss: crown
       - form: उष्णीषैः
         lemma: उष्णीष
-        a: तृतीया बहुवचन पुंलिङ्ग
         gloss: with turbans
+        a: तृतीया बहुवचन नपुंसकलिङ्ग
       - form: मणि
         lemma: मणि
         member: true
@@ -4165,8 +4430,8 @@ drona-7-36-33:
         gloss: jewel
       - form: विभूषितैः
         lemma: विभूष्
-        gloss: adorned
         a: तृतीया बहुवचन नपुंसकलिङ्ग क्त
+        gloss: adorned
   विनालनलिनाकारैर्दिवाकरशशिप्रभैः:
     split:
       - form: वि
@@ -4873,9 +5138,10 @@ drona-7-37-4:
   त्रास्यमाना:
     split:
       - form: त्रास्यमानाः
-        lemma: त्रस्
-        a: प्रथमा बहुवचन पुंलिङ्ग शानच् णिच् कर्मणि
-        gloss: being terrified
+        lemma: त्रै
+        a: प्रथमा बहुवचन पुंलिङ्ग शानच्
+        gloss: about to protect
+    note: "Nīlakaṇṭha: “about to protect”."
 drona-7-37-7:
   सम्मोहयित्वा:
     split:
@@ -5036,6 +5302,16 @@ drona-7-37-13:
         lemma: उद्वृत्
         a: द्वितीया एकवचन पुंलिङ्ग क्त
         gloss: surging
+      - form: अर्णवम्
+        lemma: अर्णव
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: ocean
+  बलार्णवम्:
+    split:
+      - form: बल
+        lemma: बल
+        member: true
+        gloss: army
       - form: अर्णवम्
         lemma: अर्णव
         a: द्वितीया एकवचन पुंलिङ्ग
@@ -5662,6 +5938,12 @@ drona-7-38-6:
         lemma: गोप्तृ
         a: द्वितीया द्विवचन पुंलिङ्ग
         gloss: protectors
+  तूणीरं:
+    split:
+      - form: तूणीरम्
+        lemma: तूणीर
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: quiver
 drona-7-38-7:
   प्रविद्धाभरणाम्बरः:
     split:
@@ -5677,6 +5959,12 @@ drona-7-38-7:
         lemma: अम्बर
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: garment
+  ददृशे:
+    split:
+      - form: ददृशे
+        lemma: दृश्
+        gloss: saw
+        a: लिट् प्रथमपुरुष एकवचन आत्मनेपद
 drona-7-38-9:
   सम्प्रणेदुः:
     split:
@@ -5853,22 +6141,28 @@ drona-7-38-16:
         a: द्वितीया एकवचन नपुंसकलिङ्ग
         gloss: without difference
 drona-7-38-17:
-  दूरमस्य:
-    split:
-      - form: दूरम्
-        lemma: दूरम्
-        a: अव्यय
-        gloss: far
-      - form: अस्य
-        lemma: इदम्
-        a: षष्ठी एकवचन पुंलिङ्ग
-        gloss: his
   साध्वसं:
     split:
       - form: साध्वसम्
         lemma: साध्वस
         gloss: fear
         a: द्वितीया एकवचन नपुंसकलिङ्ग
+  दूरमस्यन्:
+    split:
+      - form: दूरम्
+        lemma: दूरम्
+        a: अव्यय
+        gloss: far
+      - form: अस्यन्
+        lemma: अस्
+        a: प्रथमा एकवचन पुंलिङ्ग शतृ
+        gloss: casting
+  गुरुं:
+    split:
+      - form: गुरुम्
+        lemma: गुरु
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: heavy
 drona-7-38-18:
   चापमण्डलमेवास्य:
     split:
@@ -6052,6 +6346,12 @@ drona-7-39-1:
         lemma: सैन्य
         a: द्वितीया एकवचन नपुंसकलिङ्ग
         gloss: army
+  पुत्रस्य:
+    split:
+      - form: पुत्रस्य
+        lemma: पुत्र
+        a: षष्ठी एकवचन पुंलिङ्ग
+        gloss: of (my) son
 drona-7-39-2:
   मे:
     split:
@@ -6197,6 +6497,12 @@ drona-7-39-12:
         lemma: तथा
         a: अव्यय
         gloss: so, thus
+  पाण्डवम्:
+    split:
+      - form: पाण्डवम्
+        lemma: पाण्डव
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: the Pāṇḍava (Bhīma)
 drona-7-39-13:
   समं:
     split:
@@ -6204,6 +6510,30 @@ drona-7-39-13:
         lemma: सम
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: equal
+  कञ्चिदन्यं:
+    split:
+      - form: कञ्चित्
+        lemma: कश्चित्
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: any
+      - form: अन्यम्
+        lemma: अन्य
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: another
+  इच्छन्हन्यादिमां:
+    split:
+      - form: इच्छन्
+        lemma: इष्
+        a: प्रथमा एकवचन पुंलिङ्ग शतृ
+        gloss: wishing
+      - form: हन्यात्
+        lemma: हन्
+        a: विधिलिङ् प्रथमपुरुष एकवचन परस्मैपद
+        gloss: could kill
+      - form: इमाम्
+        lemma: इदम्
+        a: द्वितीया एकवचन स्त्रीलिङ्ग
+        gloss: this
 drona-7-39-14:
   प्रीतिसंयुक्तं:
     split:
@@ -6334,6 +6664,16 @@ drona-7-39-19:
         lemma: प्रमथ्
         a: लोट् मध्यमपुरुष बहुवचन परस्मैपद
         gloss: crush
+  वीर्यमात्मनः:
+    split:
+      - form: वीर्यम्
+        lemma: वीर्य
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
+        gloss: valour
+      - form: आत्मनः
+        lemma: आत्मन्
+        a: षष्ठी एकवचन पुंलिङ्ग
+        gloss: his own
 drona-7-39-21:
   अब्रवीत्कुरुशार्दूल:
     split:
@@ -6385,7 +6725,7 @@ drona-7-39-24:
       - form: कृष्णौ
         lemma: कृष्ण
         gloss: the two Kṛṣṇas (Kṛṣṇa and Arjuna)
-        a: द्वितीया द्विवचन पुंलिङ्ग
+        a: प्रथमा द्विवचन पुंलिङ्ग
   सौभद्रमतिमानिनौ:
     split:
       - form: सौभद्रम्
@@ -6435,6 +6775,16 @@ drona-7-39-25:
         lemma: हा
         a: लृट् प्रथमपुरुष बहुवचन परस्मैपद
         gloss: will give up
+  क्षेत्रोद्भवाः:
+    split:
+      - form: क्षेत्र
+        lemma: क्षेत्र
+        member: true
+        gloss: wife ('field')
+      - form: उद्भवाः
+        lemma: उद्भव
+        a: प्रथमा बहुवचन पुंलिङ्ग
+        gloss: arising
 drona-7-39-26:
   शत्रौ:
     split:
@@ -6456,6 +6806,12 @@ drona-7-39-26:
         lemma: युष्मद्
         a: षष्ठी एकवचन
         gloss: your
+  शिवेन:
+    split:
+      - form: शिवेन
+        lemma: शिव
+        gloss: in peace, safely
+        a: तृतीया एकवचन नपुंसकलिङ्ग
 drona-7-39-27:
   एवमुक्त्वाऽनदद्राजन्पुत्रो:
     split:
@@ -6489,10 +6845,10 @@ drona-7-39-27:
         lemma: वर्ष
         a: तृतीया बहुवचन नपुंसकलिङ्ग
         gloss: with showers
-      - form: अवाकिरत्
+      - form: अवाकिरन्
         lemma: अवकॄ
-        a: लङ् प्रथमपुरुष एकवचन परस्मैपद
-        gloss: showered
+        a: प्रथमा एकवचन पुंलिङ्ग शतृ
+        gloss: covering
 drona-7-39-28:
   पुत्रमरिंदमः:
     split:
@@ -6555,7 +6911,7 @@ drona-7-39-31:
       - form: उद्भव
         lemma: उद्भव
         member: true
-        gloss: origin
+        gloss: born (the conch, born of salt water)
       - form: सिंहनाद
         lemma: सिंहनाद
         member: true
@@ -6666,6 +7022,16 @@ drona-7-40-6:
         lemma: बल
         a: द्वितीया एकवचन नपुंसकलिङ्ग
         gloss: strength
+  सौबलस्यात्मनो:
+    split:
+      - form: सौबलस्य
+        lemma: सौबल
+        a: षष्ठी एकवचन पुंलिङ्ग
+        gloss: Saubala's (Śakuni's)
+      - form: आत्मनः
+        lemma: आत्मन्
+        a: षष्ठी एकवचन पुंलिङ्ग
+        gloss: his own
 drona-7-40-7:
   तत्त्वयेदमनुप्राप्तं:
     split:
@@ -6755,8 +7121,8 @@ drona-7-40-10:
     split:
       - form: भविता
         lemma: भू
-        a: लुट् प्रथमपुरुष एकवचन परस्मैपद
-        gloss: shall be
+        a: प्रथमा एकवचन पुंलिङ्ग तृच्
+        gloss: about to be
 drona-7-40-13:
   तस्योरस्तूर्णमासाद्य:
     split:
@@ -6895,6 +7261,12 @@ drona-7-40-19:
         lemma: तथा
         a: अव्यय
         gloss: so, thus
+  धारयन्तो:
+    split:
+      - form: धारयन्तः
+        lemma: धृ
+        a: प्रथमा बहुवचन पुंलिङ्ग शतृ णिच्
+        gloss: bearing
 drona-7-40-21:
   युक्ता:
     split:
@@ -6931,6 +7303,12 @@ drona-7-40-22:
         lemma: आकाङ्क्ष्
         a: षष्ठी बहुवचन पुंलिङ्ग शानच्
         gloss: longing for
+  परैः:
+    split:
+      - form: परैः
+        lemma: पर
+        a: तृतीया बहुवचन पुंलिङ्ग
+        gloss: with the enemies
 drona-7-40-23:
   सङ्ग्रामेऽतिभयंकरे:
     split:
@@ -7265,6 +7643,16 @@ drona-7-41-3:
         lemma: कार्ष्णि
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: Kārṣṇi (Abhimanyu)
+  कुर्वाणमतिमानुषम्:
+    split:
+      - form: कुर्वाणम्
+        lemma: कृ
+        a: द्वितीया एकवचन पुंलिङ्ग शानच्
+        gloss: doing
+      - form: अतिमानुषम्
+        lemma: अतिमानुष
+        gloss: superhuman
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
 drona-7-41-4:
   स्मयन्नेकेन:
     split:
@@ -7518,7 +7906,7 @@ drona-7-41-11:
       - form: सैन्धवात्
         lemma: सैन्धव
         a: पञ्चमी एकवचन पुंलिङ्ग
-        gloss: than the Sindhu king (Jayadratha)
+        gloss: the Sindhu king (Jayadratha)
       - form: राजन्
         lemma: राजन्
         a: सम्बोधन एकवचन पुंलिङ्ग
@@ -7759,6 +8147,12 @@ drona-7-41-26:
         lemma: क्षण
         a: तृतीया एकवचन पुंलिङ्ग
         gloss: in a moment
+  आददानं:
+    split:
+      - form: आददानम्
+        lemma: आदा
+        a: द्वितीया एकवचन पुंलिङ्ग शानच्
+        gloss: taking away
 drona-7-42-1:
   बालमत्यन्तसुखिनं:
     split:
@@ -7917,6 +8311,7 @@ drona-7-42-8:
         lemma: इव
         a: अव्यय
         gloss: like, as if
+    note: "Nīlakaṇṭha: pravaṇāt, “having come to low ground”."
 drona-7-42-9:
   अतिभारमहं:
     split:
@@ -8049,6 +8444,12 @@ drona-7-42-12:
         lemma: तनय
         a: सप्तमी एकवचन पुंलिङ्ग
         gloss: to his son
+  देवं:
+    split:
+      - form: देवम्
+        lemma: देव
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: god
 drona-7-42-14:
   द्रौपदीहरणे:
     split:
@@ -8195,6 +8596,16 @@ drona-7-42-17:
         lemma: सिन्धुपति
         a: षष्ठी एकवचन पुंलिङ्ग
         gloss: of the lord of Sindhu
+  किमिच्छसि:
+    split:
+      - form: किम्
+        lemma: किम्
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
+        gloss: what
+      - form: इच्छसि
+        lemma: इष्
+        a: लट् मध्यमपुरुष एकवचन परस्मैपद
+        gloss: you wish
 drona-7-42-19:
   वारयेयं:
     split:
@@ -8202,6 +8613,16 @@ drona-7-42-19:
         lemma: वृ
         a: विधिलिङ् उत्तमपुरुष एकवचन परस्मैपद णिच्
         gloss: may I hold back
+  रथेनैकः:
+    split:
+      - form: रथेन
+        lemma: रथ
+        a: तृतीया एकवचन पुंलिङ्ग
+        gloss: with my chariot
+      - form: एकः
+        lemma: एक
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: alone
 drona-7-42-20:
   जयद्रथमथाब्रवीत्:
     split:
@@ -8354,8 +8775,8 @@ drona-7-43-1:
         gloss: all
       - form: आख्यास्ये
         lemma: आख्या
-        a: लृट् उत्तमपुरुष एकवचन आत्मनेपद
         gloss: I shall tell
+        a: लृट् उत्तमपुरुष एकवचन आत्मनेपद
 drona-7-43-2:
   वश्याः:
     split:
@@ -8383,6 +8804,12 @@ drona-7-43-2:
         lemma: रंहस्
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: speed
+  विकुर्वाणा:
+    split:
+      - form: विकुर्वाणाः
+        lemma: विकृ
+        a: प्रथमा बहुवचन पुंलिङ्ग शानच्
+        gloss: prancing
 drona-7-43-3:
   तस्याभ्यशोभयत्केतुर्वाराहो:
     split:
@@ -8425,6 +8852,32 @@ drona-7-43-4:
         lemma: व्यजन
         a: तृतीया एकवचन नपुंसकलिङ्ग
         gloss: with a fan
+  राजलिङ्गैस्तैस्तारापतिरिवाम्बरे:
+    split:
+      - form: राज
+        lemma: राजन्
+        member: true
+        gloss: king
+      - form: लिङ्गैः
+        lemma: लिङ्ग
+        a: तृतीया बहुवचन नपुंसकलिङ्ग
+        gloss: by marks
+      - form: तैः
+        lemma: तद्
+        gloss: they, those
+        a: तृतीया बहुवचन नपुंसकलिङ्ग
+      - form: तारापतिः
+        lemma: तारापति
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: the lord of the stars (the moon)
+      - form: इव
+        lemma: इव
+        a: अव्यय
+        gloss: like, as if
+      - form: अम्बरे
+        lemma: अम्बर
+        a: सप्तमी एकवचन नपुंसकलिङ्ग
+        gloss: in the sky
 drona-7-43-5:
   मुक्तावज्रमणिस्वर्णैर्भूषितं:
     split:
@@ -8521,6 +8974,12 @@ drona-7-43-6:
         lemma: दृ
         a: लङ् प्रथमपुरुष एकवचन परस्मैपद णिच्
         gloss: split open
+  विष्फार्य:
+    split:
+      - form: विष्फार्य
+        lemma: विस्फुर्
+        gloss: having drawn
+        a: अव्यय ल्यप् णिच्
 drona-7-43-9:
   शेषानपानुदत्:
     split:
@@ -8542,7 +9001,8 @@ drona-7-43-10:
       - form: आदिश्य
         lemma: आदिश्
         a: अव्यय ल्यप्
-        gloss: having aimed at
+        gloss: having announced (the blow)
+    note: "Nīlakaṇṭha: he said beforehand, “I cut this”."
 drona-7-43-12:
   धनुर्ध्वजं:
     split:
@@ -8691,20 +9151,26 @@ drona-7-43-18:
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: the Sindhu king (Jayadratha)
 drona-7-43-19:
-  तत्तमेव:
+  तंतमेव:
     split:
-      - form: तत्
-        lemma: तद्
-        a: अव्यय
-        gloss: so
       - form: तम्
         lemma: तद्
         a: द्वितीया एकवचन पुंलिङ्ग
-        gloss: he, that
+        gloss: him
+      - form: तम्
+        lemma: तद्
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: him
       - form: एव
         lemma: एव
         a: अव्यय
         gloss: just, only, indeed
+  प्राप्य:
+    split:
+      - form: प्राप्य
+        lemma: प्राप्
+        a: अव्यय ल्यप्
+        gloss: having obtained
 drona-7-44-1:
   पाण्डुषु:
     split:
@@ -8726,6 +9192,12 @@ drona-7-44-1:
         lemma: युद्ध
         a: प्रथमा एकवचन नपुंसकलिङ्ग
         gloss: battle
+  परैः:
+    split:
+      - form: परैः
+        lemma: पर
+        a: तृतीया बहुवचन पुंलिङ्ग
+        gloss: with the enemies
 drona-7-44-3:
   छादयन्तमरिंदमम्:
     split:
@@ -9174,10 +9646,20 @@ drona-7-45-1:
         lemma: प्राण
         a: द्वितीया बहुवचन पुंलिङ्ग
         gloss: life
-      - form: कालः
+      - form: काले
         lemma: काल
-        a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: Time
+        a: सप्तमी एकवचन पुंलिङ्ग
+        gloss: the time
+  आददानस्तु:
+    split:
+      - form: आददानः
+        lemma: आदा
+        a: प्रथमा एकवचन पुंलिङ्ग शानच्
+        gloss: taking away
+      - form: तु
+        lemma: तु
+        a: अव्यय
+        gloss: but
 drona-7-45-2:
   अभिमन्युस्तदानीकं:
     split:
@@ -9261,6 +9743,12 @@ drona-7-45-4:
         lemma: उपद्रु
         a: लङ् प्रथमपुरुष बहुवचन परस्मैपद
         gloss: rushed at
+  विपुलं:
+    split:
+      - form: विपुलम्
+        lemma: विपुल
+        gloss: vast
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
 drona-7-45-5:
   अहंपूर्वमहंपूर्वमिति:
     split:
@@ -9420,7 +9908,7 @@ drona-7-45-11:
         lemma: सुकल्पित
         a: तृतीया एकवचन पुंलिङ्ग
         gloss: well equipped
-      - form: ऊह्यमानः
+      - form: उह्यमानः
         lemma: वह्
         a: प्रथमा एकवचन पुंलिङ्ग शानच् कर्मणि
         gloss: borne
@@ -9445,6 +9933,20 @@ drona-7-45-13:
         lemma: दक्षिण
         gloss: right
         a: द्वितीया द्विवचन पुंलिङ्ग
+  स्वक्षिभ्रु:
+    split:
+      - form: सु
+        lemma: सु
+        member: true
+        gloss: fair
+      - form: अक्षि
+        lemma: अक्षि
+        member: true
+        gloss: eye
+      - form: भ्रु
+        lemma: भ्रू
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
+        gloss: brow
 drona-7-45-14:
   जिघृक्षन्तं:
     split:
@@ -9552,6 +10054,18 @@ drona-7-45-20:
         lemma: संदृश्
         a: लङ् उत्तमपुरुष बहुवचन परस्मैपद
         gloss: saw
+  स्यन्दनं:
+    split:
+      - form: स्यन्दनम्
+        lemma: स्यन्दन
+        gloss: chariot
+        a: द्वितीया एकवचन पुंलिङ्ग
+  आचितं:
+    split:
+      - form: आचितम्
+        lemma: आचि
+        gloss: covered
+        a: द्वितीया एकवचन पुंलिङ्ग क्त
 drona-7-45-21:
   तोत्रैर्गज:
     split:
@@ -9565,10 +10079,24 @@ drona-7-45-21:
         gloss: elephant
   च:
     split:
+      - form: च
+        lemma: च
+        a: अव्यय
+        gloss: and
+  गान्धर्वमस्त्रमायच्छद्रथमायां:
+    split:
+      - form: गान्धर्वम्
+        lemma: गान्धर्व
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
+        gloss: of the Gandharvas
+      - form: अस्त्रम्
+        lemma: अस्त्र
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
+        gloss: missile
       - form: आयच्छत्
         lemma: आयम्
         a: लङ् प्रथमपुरुष एकवचन परस्मैपद
-        gloss: employed
+        gloss: took up
       - form: रथ
         lemma: रथ
         member: true
@@ -9577,6 +10105,7 @@ drona-7-45-21:
         lemma: माया
         a: द्वितीया एकवचन स्त्रीलिङ्ग
         gloss: magic
+    note: "Nīlakaṇṭha: the chariot-magic is a skill in driving that is hard to follow."
 drona-7-45-22:
   यदाहृतम्:
     split:
@@ -9602,6 +10131,12 @@ drona-7-45-22:
         lemma: अहित
         a: द्वितीया बहुवचन पुंलिङ्ग
         gloss: enemies
+  अर्जुनेन:
+    split:
+      - form: अर्जुनेन
+        lemma: अर्जुन
+        a: तृतीया एकवचन पुंलिङ्ग
+        gloss: by Arjuna
 drona-7-45-23:
   क्षिप्रमस्त्राणि:
     split:
@@ -9651,6 +10186,16 @@ drona-7-45-25:
         lemma: अदस्
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: that (other)
+  शरीराण्यवनिं:
+    split:
+      - form: शरीराणि
+        lemma: शरीर
+        gloss: bodies
+        a: प्रथमा बहुवचन नपुंसकलिङ्ग
+      - form: अवनिम्
+        lemma: अवनि
+        a: द्वितीया एकवचन स्त्रीलिङ्ग
+        gloss: to the earth
 drona-7-45-26:
   धनूंष्यश्वान्नियन्तॄंश्च:
     split:
@@ -9713,6 +10258,23 @@ drona-7-45-27:
         lemma: निपत्
         gloss: felled
         a: प्रथमा एकवचन नपुंसकलिङ्ग क्त णिच्
+  भग्नः:
+    split:
+      - form: भग्नः
+        lemma: भञ्ज्
+        a: प्रथमा एकवचन पुंलिङ्ग क्त
+        gloss: broken
+  फलोपगः:
+    split:
+      - form: फल
+        lemma: फल
+        member: true
+        gloss: fruit
+      - form: उपगः
+        lemma: उपग
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: about to bear
+    note: "Nīlakaṇṭha: “about to fruit”."
 drona-7-45-28:
   क्रुद्धाशीविषसङ्काशान्सुकुमारान्सुखोचितान्:
     split:
@@ -9832,6 +10394,12 @@ drona-7-46-3:
         lemma: प्रतिपद्
         a: लङ् प्रथमपुरुष बहुवचन आत्मनेपद
         gloss: took to
+  हते:
+    split:
+      - form: हते
+        lemma: हन्
+        gloss: slain
+        a: सप्तमी एकवचन नपुंसकलिङ्ग
 drona-7-46-4:
   संशुष्कास्याश्चलन्नेत्राः:
     split:
@@ -9871,6 +10439,12 @@ drona-7-46-4:
         lemma: उत्साह
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: energy
+  रोमहर्षणाः:
+    split:
+      - form: रोमहर्षणाः
+        lemma: रोमहर्षण
+        a: प्रथमा बहुवचन पुंलिङ्ग
+        gloss: with hair on end
 drona-7-46-5:
   हतान्भ्रातॄन्पितॄन्पुत्रान्सुहृत्सम्बन्धिबान्धवान्:
     split:
@@ -10087,7 +10661,8 @@ drona-7-46-17:
       - form: केशान्तम्
         lemma: केशान्त
         a: द्वितीया एकवचन नपुंसकलिङ्ग
-        gloss: with its locks of hair
+        gloss: lovely with its hair
+    note: "Nīlakaṇṭha: “charming with its hair”."
   शिरोऽहार्षीत्सकुण्डलम्:
     split:
       - form: शिरः
@@ -10167,7 +10742,7 @@ drona-7-46-23:
       - form: प्रसक्तम्
         lemma: प्रसञ्ज्
         a: प्रथमा एकवचन नपुंसकलिङ्ग क्त
-        gloss: fastened
+        gloss: close, unbroken
       - form: इव
         lemma: इव
         a: अव्यय
