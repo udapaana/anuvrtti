@@ -223,7 +223,7 @@
         >). A note marked T. under a verse gives the first's reading, and one marked G. the second's. The last book, the Uttarakāṇḍa, was read with the <i>Tilaka</i> alone.
       </dd>
 
-      <dt>Nīlakaṇṭha's commentary on the Mahābhārata</dt>
+      <dt>Nīlakaṇṭha's Mahābhārata</dt>
       <dd>
         the translation under the verses of the Ādiparvan is the site's own: made from the Sanskrit,
         kept close to it, with words it supplies in brackets. It was read with Nīlakaṇṭha's commentary,
@@ -334,7 +334,7 @@
 
   dl {
     display: grid;
-    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-columns: fit-content(38%) minmax(0, 1fr);
     gap: 6px 20px;
     margin: 4px 0;
     font-size: 15px;
