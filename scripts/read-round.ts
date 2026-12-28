@@ -9,6 +9,7 @@
  *                                                         for a reading with them (reading 4 in rounds.tsv)
  *   bun scripts/read-round.ts take <dir> <batch>          takes a reader's lines in, counts them, commits and pushes;
  *                                                         after a first reading, lays out the second
+ *   bun scripts/read-round.ts sample <dir> <id> [n]       draws n verses (45) of a finished text at random, for a blind reader
  *
  * The parvans go in order and their parts in order. A batch is read twice: `next`
  * gives the first reading, and once that is taken in the second. content/texts/<id>/rounds.tsv
@@ -27,9 +28,9 @@ const PARVANS: [string, string][] = [['adi', 'Ādi'], ['sabha', 'Sabhā'], ['van
 const argv = process.argv.slice(2);
 const opt = (k: string) => { const i = argv.indexOf(k); return i < 0 ? undefined : argv.splice(i, 2)[1]; };
 const LIMIT = Number(opt('--words') ?? 4000), BATCHES = Number(opt('--batches') ?? 2), push = !argv.includes('--no-push'), more = argv.includes('--more');
-const [cmd, dirArg, batchArg] = argv.filter((a) => !a.startsWith('--'));
-const usage = () => { console.error('usage: bun scripts/read-round.ts status | next <dir> [--batches n] [--words n] | owed <dir> [--batches n] | take <dir> <batch> [--no-push]'); process.exit(1); };
-if (!['status', 'next', 'owed', 'take'].includes(cmd) || (cmd !== 'status' && !dirArg) || (cmd === 'take' && !batchArg)) usage();
+const [cmd, dirArg, batchArg, countArg] = argv.filter((a) => !a.startsWith('--'));
+const usage = () => { console.error('usage: bun scripts/read-round.ts status | next <dir> [--batches n] [--words n] | owed <dir> [--batches n] | sample <dir> <id> [n] | take <dir> <batch> [--no-push]'); process.exit(1); };
+if (!['status', 'next', 'owed', 'sample', 'take'].includes(cmd) || (cmd !== 'status' && !dirArg) || (['take', 'sample'].includes(cmd) && !batchArg)) usage();
 const idOf = (i: number) => `mahabharata-${String(i + 1).padStart(2, '0')}-${PARVANS[i][0]}`;
 const run = (...a: string[]) => execFileSync(a[0], a.slice(1), { cwd: ROOT, encoding: 'utf-8', maxBuffer: 1 << 28 });
 
@@ -143,6 +144,25 @@ if (cmd === 'owed') {
     left += ps.length;
   }
   console.log(`${left} parts still owed after these`);
+  process.exit(0);
+}
+
+// ── sample ───────────────────────────────────────────────────────────────────
+if (cmd === 'sample') {
+  const id = batchArg, all = partsOf(readText(id)).map((p) => p.id);
+  const verses = run('bun', 'scripts/read-text.ts', 'show', id, ...all).split(/\n(?=## )/).slice(1).map((v) => v.replace(/\n# [\s\S]*$/, '').trim());
+  for (let i = verses.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [verses[i], verses[j]] = [verses[j], verses[i]]; }
+  const drawn = verses.slice(0, Number(countArg ?? 45)), words = drawn.reduce((a, v) => a + v.split('\n').filter((l) => /^\d+ \S+ = /.test(l)).length, 0);
+  const file = path.join(W, `sample-${id}.txt`), out = file.replace(/\.txt$/, '.out.txt'), brief = file.replace(/\.txt$/, '.brief.txt');
+  fs.writeFileSync(file, drawn.join('\n\n') + '\n');
+  fs.writeFileSync(brief, `You are checking a word-by-word analysis of verses drawn at random from a Sanskrit text, to measure how many of its words are wrong. Work alone, from your own knowledge of Sanskrit: open no file but the one named here, and edit nothing in the repository.
+
+Read every verse of ${file}. Each stands in transliteration, then a line for each word: number, word = form|lemma|analysis|gloss, one for each pada. An analysis is a case (1-7, 8 the vocative) with s, d, p and .m .f .n; or a tense with person and number and P or A; or ind; or - for a compound member; then its suffixes (kta, śatṛ, ktvā, ṇic, san) and karmaṇi or bhāve for a passive.
+
+For every word ask: do its padas make up the whole word? Do case, number, gender, tense and lemma fit the sentence? Is the gloss the sense here? Report what is wrong, not what might be put otherwise. A gloss that is good English for the word in its place is right, and so is any analysis a careful grammarian could defend.
+
+Write ${out}, one line for a fault: the verse, the word's number, ANALYSIS or GLOSS or MISPRINT, what is wrong, what is right, and in brackets sure or unsure. If you find none, write "none". Reply with the one word "done".\n`);
+  console.log(`${drawn.length} verses, ${words} words\n  prompt: Follow ${brief} exactly.\n  its findings: ${out}`);
   process.exit(0);
 }
 
