@@ -163,7 +163,11 @@ The two passes report where our printed Sanskrit seems wrong, and those places a
    `--mends <file>` until only sandhi is left; then `--write`.
 3. `bun scripts/apply-corrections.ts <id>`, which must print no line marked `!`; then
    `bun scripts/snapshot-text.ts <id>`.
-4. Take out the notes that only report a misprint now corrected, and merge again.
+4. After the text is built, `bun scripts/check-cut.ts <id> <book>.` joins each word's padas again
+   and lists the words that come out different: misprints the readers saw past, and wrong cuts.
+   Look at the verse; a line of the list may only be a sandhi the script does not know. Write the
+   corrections in `read-text.ts`'s notation and apply them.
+5. Take out the notes that only report a misprint now corrected, and merge again.
 
 ## 7. Finish
 
