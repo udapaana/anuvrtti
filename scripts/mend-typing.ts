@@ -7,7 +7,7 @@
  *
  * The typing of the Mahābhārata goes wrong in a few regular ways, most of all in
  * the Vanaparvan: a vowel typed whole after ण (रणए for रणे), a doubled virāma
- * (राजेनद््र for राजेन्द्र), and a final य or च lost (भीमस् for भीमस्य, लोकाश् for
+ * (राजेनद््र for राजेन्द्र), ङ्ग for ड्ग in खड्ग, and a final य or च lost (भीमस् for भीमस्य, लोकाश् for
  * लोकाश्च; the edition prints a true final स् or श् joined to the next word).
  * Mended before the draft is made, they are not left for the readers to write out.
  * Run it before the draft, never after: the draft goes by the words as mended.
@@ -23,7 +23,7 @@ import { draftParts, partsOf, readCorrections, readText, wordKeys, wordsOf, TEXT
 const SIGN: Record<string, string> = { अ: '्', आ: 'ा', इ: 'ि', ई: 'ी', उ: 'ु', ऊ: 'ू', ए: 'े', ऐ: 'ै', ओ: 'ो', औ: 'ौ' };
 const HALANT: [RegExp, string][] = [
   [/नद््र/g, 'न्द्र'], [/न््र/g, 'न्द्र'], [/स््र/g, 'स्त्र'], [/सत््व/g, 'सत्त्व'], [/स््व/g, 'स्त्व'], [/कत््व/g, 'क्त्व'], [/््/g, '्'],
-  [/([इिेत])नद्र/g, '$1न्द्र'], [/स्कनद/g, 'स्कन्द'], [/ऱ्/g, 'र्'], [/ब्र्ह/g, 'ब्रह्'],
+  [/([इिेत])नद्र/g, '$1न्द्र'], [/स्कनद/g, 'स्कन्द'], [/ऱ्/g, 'र्'], [/ब्र्ह/g, 'ब्रह्'], [/खङ्ग/g, 'खड्ग'],
 ];
 /** A final य or च lost from the type. */
 const LOST: [RegExp, string][] = [
