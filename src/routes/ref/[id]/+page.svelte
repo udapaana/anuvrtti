@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Head from '$lib/components/Head.svelte';
   import type { SessionUser } from '$lib/server/session';
   import { goto } from '$app/navigation';
   import { browser } from '$app/environment';
@@ -218,9 +219,10 @@
 
 <svelte:window onkeydown={handleKeydown} />
 
-<svelte:head>
-  <title>{sutra ? `${sutra.id} ${sutra.text}` : 'Not Found'} | anuvrtti</title>
-</svelte:head>
+<Head
+  title={sutra ? `${sutra.id} ${sutra.text} (${sutra.textRoman}) | anuvrtti` : 'Not Found | anuvrtti'}
+  description={rule ?? undefined}
+/>
 
 {#snippet shelfLeft()}
   {#if narrow}

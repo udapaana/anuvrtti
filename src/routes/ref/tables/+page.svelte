@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Head from '$lib/components/Head.svelte';
   import Sanskrit from '$lib/components/Sanskrit.svelte';
   import { tingantaSections } from '$lib/reference/tinganta';
   import { subantaSections } from '$lib/reference/subanta';
@@ -75,9 +76,7 @@
   let section = $derived(sections.find((s) => s.id === activeSection) ?? sections[0]);
 </script>
 
-<svelte:head>
-  <title>सन्दर्भः · tables | anuvrtti</title>
-</svelte:head>
+<Head title="सन्दर्भः · tables of Sanskrit grammar | anuvrtti" description="Tables for Sanskrit grammar: the sounds, sandhi, the endings of nouns and verbs, the kārakas, compounds and suffixes." />
 
 {#snippet shelfLeft()}
   {#if narrow}

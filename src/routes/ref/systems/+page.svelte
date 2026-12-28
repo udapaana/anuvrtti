@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Head from '$lib/components/Head.svelte';
   import { romanAside } from '$lib/stores/preferences';
   import { onMount } from 'svelte';
   import { dataUrl } from '$lib/dataUrl';
@@ -51,9 +52,7 @@
   }
 </script>
 
-<svelte:head>
-  <title>systems · the grammar mapped | anuvrtti</title>
-</svelte:head>
+<Head title="systems · Sanskrit grammar in tables | anuvrtti" description="Sanskrit grammar set out in a few tables: verbs, nouns, kārakas, compounds and suffixes." />
 
 {#snippet shelfLeft()}
   <ToolRow current="systems" />

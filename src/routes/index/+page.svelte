@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Head from '$lib/components/Head.svelte';
   import Shell from '$lib/components/ui/Shell.svelte';
   import Sanskrit from '$lib/components/Sanskrit.svelte';
   import { displayScript } from '$lib/stores/preferences';
@@ -57,6 +58,7 @@
         { href: '/ref/pratyahara', sa: 'प्रत्याहाराः', label: 'pratyāhāras', meta: 'the fourteen śiva-sūtras' },
         { href: '/ref/prakriya', sa: 'प्रक्रिया', label: 'derivation', meta: 'a derivation, step by step' },
         { href: '/ref/jargon', label: 'jargon', meta: 'technical terms, defined' },
+        { href: '/ref/systems', label: 'systems', meta: 'the grammar in a few tables' },
         { href: '/ref/tables', label: 'tables', meta: 'paradigms and reference grids' },
         { href: '/conjugate', label: 'conjugate', meta: 'verb forms from a root' }
       ]
@@ -79,14 +81,12 @@
   ];
 </script>
 
-<svelte:head>
-  <title>index | anuvrtti</title>
-</svelte:head>
+<Head title="index | anuvrtti" description="The main pages of the site." />
 
 <Shell>
   <header class="head">
     <h1>Index</h1>
-    <p>Every page in the site.</p>
+    <p>The main pages of the site.</p>
   </header>
 
   {#each groups as group (group.door ?? 'other')}

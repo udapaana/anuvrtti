@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Head from '$lib/components/Head.svelte';
   import { onMount } from 'svelte';
   import Shell from '$lib/components/ui/Shell.svelte';
   import Sanskrit from '$lib/components/Sanskrit.svelte';
@@ -78,7 +79,7 @@
   const count = (n: number) => n.toLocaleString('en');
 </script>
 
-<svelte:head><title>texts · anuvrtti</title></svelte:head>
+<Head title="Sanskrit texts, explained word by word | anuvrtti" description="Sanskrit works to read in order, among them the Rāmāyaṇa, the Bhāgavata Purāṇa and parvans of the Mahābhārata, with the analysis and meaning of every word." />
 
 <Shell>
   <header class="head">

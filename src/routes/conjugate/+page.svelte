@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Head from '$lib/components/Head.svelte';
   import { onMount } from 'svelte';
   import {
     initPrakriya, deriveTinanta, COMMON_DHATUS,
@@ -164,9 +165,7 @@
   );
 </script>
 
-<svelte:head>
-  <title>तिङन्त · conjugate | anuvrtti</title>
-</svelte:head>
+<Head title="तिङन्त · Sanskrit verb conjugation | anuvrtti" description="The conjugation of a Sanskrit root in ten tenses and moods, active and passive." />
 
 {#snippet shelfLeft()}
   <ToolRow current="conjugate" />

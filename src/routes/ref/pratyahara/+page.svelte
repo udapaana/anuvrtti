@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Head from '$lib/components/Head.svelte';
   import { shivaSutras, commonPratyaharas, expandPratyahara, lookupPratyaharaCanonical, getAllPratyaharaSounds, type Pratyahara } from '$lib/pratyahara';
   import { transliterate } from '$lib/transliteration';
   import Sanskrit from '$lib/components/Sanskrit.svelte';
@@ -116,9 +117,7 @@
   }
 </script>
 
-<svelte:head>
-  <title>प्रत्याहार · pratyāhārāḥ | anuvrtti</title>
-</svelte:head>
+<Head title="प्रत्याहार · pratyāhāras and the śiva-sūtras | anuvrtti" description="The fourteen śiva-sūtras, and the run of sounds that each pratyāhāra names." />
 
 {#snippet shelfLeft()}
   <ToolRow current="pratyahara" />

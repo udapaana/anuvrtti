@@ -5,7 +5,7 @@
   "scripts": {
     "build:paths": "bun scripts/build-path-index.ts",
     "dev": "bun run build:paths && bun run build:jargon && bun run build:dhatu-map && bun run build:quiz && bun run build:balabodhini && bun run build:dukrnkarane && bun run build:grammar && bun run build:commentary-index && bun run build:sutras && bun run build:sutra-refs && bun run build:stats && bun run build:texts && bun run build:usage-texts && bun run build:kale-examples && bun scripts/kill-dev.ts && vite dev",
-    "build": "bun run build:paths && bun run build:jargon && bun run build:dhatu-map && bun run build:quiz && bun run build:balabodhini && bun run build:dukrnkarane && bun run build:grammar && bun run build:commentary-index && bun run build:sutras && bun run build:sutra-refs && bun run build:stats && bun run build:texts && bun run build:usage-texts && bun run build:kale-examples && bun scripts/check-paradigm-lit.ts && vite build && bun scripts/check-size.ts",
+    "build": "bun run build:paths && bun run build:jargon && bun run build:dhatu-map && bun run build:quiz && bun run build:balabodhini && bun run build:dukrnkarane && bun run build:grammar && bun run build:commentary-index && bun run build:sutras && bun run build:sutra-refs && bun run build:stats && bun run build:texts && bun run build:usage-texts && bun run build:kale-examples && bun run build:sitemap && bun scripts/check-paradigm-lit.ts && vite build && bun scripts/check-size.ts",
     "preview": "vite preview",
     "build:readings": "bun scripts/build-readings.ts",
     "build:jargon": "bun scripts/build-jargon.ts",
@@ -17,6 +17,7 @@
     "build:stats": "bun scripts/build-stats.ts",
     "build:texts": "bun scripts/build-texts.ts",
     "build:usage-texts": "bun scripts/build-usage-texts.ts",
+    "build:sitemap": "bun scripts/build-sitemap.ts",
     "build:kale-examples": "bun scripts/build-kale-examples.ts",
     "snapshot:text": "bun scripts/snapshot-text.ts",
     "ledger": "bun scripts/readings-ledger.ts",
