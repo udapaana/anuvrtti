@@ -10,6 +10,7 @@
  *   bun scripts/read-round.ts take <dir> <batch>          takes a reader's lines in, counts them, commits and pushes;
  *                                                         after a first reading, lays out the second
  *   bun scripts/read-round.ts sample <dir> <id> [n]       draws n verses (45) of a finished text at random, for a blind reader
+ *   bun scripts/read-round.ts slips <dir> <id>            the glosses that may stand on the wrong pada, and other faults that recur
  *
  * The parvans go in order and their parts in order. A batch is read twice: `next`
  * gives the first reading, and once that is taken in the second. content/texts/<id>/rounds.tsv
@@ -29,8 +30,8 @@ const argv = process.argv.slice(2);
 const opt = (k: string) => { const i = argv.indexOf(k); return i < 0 ? undefined : argv.splice(i, 2)[1]; };
 const LIMIT = Number(opt('--words') ?? 4000), BATCHES = Number(opt('--batches') ?? 2), push = !argv.includes('--no-push'), more = argv.includes('--more');
 const [cmd, dirArg, batchArg, countArg] = argv.filter((a) => !a.startsWith('--'));
-const usage = () => { console.error('usage: bun scripts/read-round.ts status | next <dir> [--batches n] [--words n] | owed <dir> [--batches n] | sample <dir> <id> [n] | take <dir> <batch> [--no-push]'); process.exit(1); };
-if (!['status', 'next', 'owed', 'sample', 'take'].includes(cmd) || (cmd !== 'status' && !dirArg) || (['take', 'sample'].includes(cmd) && !batchArg)) usage();
+const usage = () => { console.error('usage: bun scripts/read-round.ts status | next <dir> [--batches n] [--words n] | owed <dir> [--batches n] | sample <dir> <id> [n] | slips <dir> <id> | take <dir> <batch> [--no-push]'); process.exit(1); };
+if (!['status', 'next', 'owed', 'sample', 'slips', 'take'].includes(cmd) || (cmd !== 'status' && !dirArg) || (['take', 'sample', 'slips'].includes(cmd) && !batchArg)) usage();
 const idOf = (i: number) => `mahabharata-${String(i + 1).padStart(2, '0')}-${PARVANS[i][0]}`;
 const run = (...a: string[]) => execFileSync(a[0], a.slice(1), { cwd: ROOT, encoding: 'utf-8', maxBuffer: 1 << 28 });
 
@@ -145,6 +146,37 @@ if (cmd === 'owed') {
     left += ps.length;
   }
   console.log(`${left} parts still owed after these`);
+  process.exit(0);
+}
+
+// ── slips ────────────────────────────────────────────────────────────────────
+/** What a search finds and a reader may pass over, for the author to look at: a gloss that
+ *  its own lemma never has elsewhere and a neighbour's has (śayanāt "Viṣṇu"; viṣṇuḥ "with
+ *  Brahmā"); a noun with saha glossed "by"; te or tava beside "I tell" glossed "your"; mā
+ *  twice over. Most of the first kind are right: about one in a hundred is a slip. */
+if (cmd === 'slips') {
+  // the parvans read teach what a lemma's glosses usually are
+  const all = PARVANS.map((_, i) => idOf(i)).filter((x) => fs.existsSync(path.join(TEXTS_DIR, x, 'text.yaml')) && !draftParts(x).size);
+  const STOP = new Set('the a an of to by with from in on for at and or his her its their this that he she it they who which not be is was were one as my your our me you him them us having being been i o'.split(' '));
+  const ws = (g: string) => [...new Set((g.toLowerCase().match(/[\p{L}\p{M}']+/gu) ?? []).filter((w) => !STOP.has(w)).map((w) => w.replace(/(ing|ed|es|s|'s)$/, '')))];
+  type P = { at: string; form: string; lemma: string; a: string; gloss: string };
+  const verses = (id: string) => resolveText(id).sections.map((s) => s.words.flatMap((w, i) => w.padas.map((p, k): P => ({ at: `${s.id} ${i + 1}.${k + 1}`, form: p.form, lemma: p.lemma, a: p.member ? '-' : p.a, gloss: p.gloss }))));
+  const mine = verses(batchArg), seen = new Map<string, Map<string, number>>();
+  for (const v of [mine, ...all.filter((x) => x !== batchArg).map(verses)]) for (const ps of v) for (const p of ps) { const m = seen.get(p.lemma) ?? new Map(); seen.set(p.lemma, m); for (const w of ws(p.gloss)) m.set(w, (m.get(w) ?? 0) + 1); }
+  const n = (l: string, w: string) => seen.get(l)?.get(w) ?? 0, out: Record<string, string[]> = { 'a gloss that may be a neighbour’s': [], 'saha, and “by”': [], 'telling, and “your”': [], 'mā mā': [] };
+  const say = (p: P) => `${p.at} ${p.form} “${p.gloss}”`;
+  const [slip, by, your, ma] = Object.values(out);
+  for (const ps of mine) ps.forEach((p, i) => {
+    const w = ws(p.gloss);
+    if (w.length && !w.some((x) => n(p.lemma, x) > 1)) for (const q of [ps[i + 1], ps[i - 1]]) if (q) {
+      const own = new Set(ws(q.gloss)), hit = w.filter((x) => n(q.lemma, x) - (own.has(x) ? 1 : 0) >= 1);
+      if (hit.length && hit.length >= Math.max(1, Math.floor(w.length / 2)) && !(own.has(hit[0]) && hit.length === 1 && w.length > 1)) { slip.push(`${say(p)} | beside ${q.form} “${q.gloss}”`); break; }
+    }
+    if (['सह', 'सार्धम्', 'साकम्'].includes(p.lemma)) for (const q of ps.slice(Math.max(0, i - 4), i + 5)) if (/तृतीया/.test(q.a) && /^by /.test(q.gloss)) by.push(say(q));
+    if (['ते', 'तव', 'वः'].includes(p.form) && /^your\b/.test(p.gloss)) for (const q of ps.slice(Math.max(0, i - 4), i + 5)) if (/^(वच्|ब्रू|कथ्|कथय्|शंस्|कीर्त्|आख्या|आचक्ष्|प्रवच्|अभिधा)$/.test(q.lemma) && /उत्तम/.test(q.a)) your.push(`${say(p)} | ${q.form}`);
+    if (p.form === 'मा' && ps[i + 1]?.form === 'मा' && p.gloss === ps[i + 1].gloss) ma.push(say(p));
+  });
+  for (const [k, l] of Object.entries(out)) console.log(`== ${k} (${l.length})\n${[...new Set(l)].join('\n')}`);
   process.exit(0);
 }
 

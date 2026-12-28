@@ -100,7 +100,7 @@ for (const p of want) {
   const odd = new Map<string, number>();
   let parted = 0, topicless = 0;
   let given = 0; // the edition's verses that hold any words
-  const missing: string[] = [];
+  const missing: string[] = [], empty: number[] = [];
   const taken = new Set<string>();
   for (const ch of chapters) {
     const ids = [...ch.matchAll(/<lg\b[^>]*xml:id="([^"]+)"/g)].map((m) => m[1]);
@@ -124,6 +124,14 @@ for (const p of want) {
     for (const g of ch.matchAll(/<lg\b[^>]*xml:id="([^"]+)"[^>]*>([\s\S]*?)<\/lg>|<p rend="text">([\s\S]*?)<\/p>/g)) {
       if (g[3] !== undefined) {
         const aid = g[3].match(/xml:id="([^"]+)"/)?.[1];
+        // another telling, set as a paragraph with a label to each line: "3-107a-1a ते तं … 3-107a-1b …"
+        const told = strip(g[3]).split(/(\d+-\d+[a-z]-\d+)[a-z]/);
+        if (told.length > 2) {
+          const by = new Map<string, string[]>();
+          for (let i = 1; i < told.length; i += 2) by.set(told[i], [...(by.get(told[i]) ?? []), clean(told[i + 1])]);
+          for (const [k, ls] of by) add(`${pre}${m0[2]}-${k}`, ls);
+          continue;
+        }
         add(aid ?? `${part.secs.at(-1)?.id ?? id}+p`, [clean(g[3])], true);
         continue;
       }
@@ -148,9 +156,11 @@ for (const p of want) {
       }
       own(cur + (half ? String.fromCharCode(97 + half) : ''), lines);
     }
-    if (!part.secs.length) continue;
+    // a chapter that the TEI numbers and leaves empty
+    if (!part.secs.length) { empty.push(+m0[4]); continue; }
     parts.push(part);
   }
+  if (empty.length) missing.push(empty.length > 1 ? `chapters ${empty.slice(0, -1).join(', ')} and ${empty.at(-1)} are missing from our source` : `chapter ${empty[0]} is missing from our source`);
   const secs = parts.flatMap((x) => x.secs);
   const verses = secs.filter((s) => !s.speaker).length;
   const words = secs.reduce((n, s) => n + s.lines.join(' ').split(' ').length, 0);
