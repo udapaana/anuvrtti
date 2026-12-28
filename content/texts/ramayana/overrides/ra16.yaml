@@ -442,27 +442,6 @@
       - { form: मानुषात्, lemma: मानुष, a: पञ्चमी एकवचन पुंलिङ्ग, gloss: "than a human being" }
       - { form: ऋते, lemma: ऋते, a: अव्यय, gloss: "except, without" }
 
-'3.30.19':
-  मन्त्ररभितुष्टं:
-    split:
-      - { form: मन्त्रैः, lemma: मन्त्र, a: तृतीया बहुवचन पुंलिङ्ग, gloss: "by the mantras" }
-      - { form: अभितुष्टम्, lemma: अभितुष्, a: द्वितीया एकवचन पुंलिङ्ग क्त, gloss: "gratified, propitiated" }
-    note: "A slip of the edition: मन्त्ररभि- for मन्त्रैरभि- (the visarga of मन्त्रैः before a vowel is र्, but the ending is -ऐः)."
-  पुण्यमध्वरेषु:
-    fix:
-      1: { a: द्वितीया एकवचन पुंलिङ्ग, gloss: "holy" }
-      2: { gloss: "in the sacrifices" }
-  हविर्धानेषु:
-    fix:
-      1: { a: सप्तमी बहुवचन नपुंसकलिङ्ग, gloss: "in the sheds for oblations" }
-  सोममुपहन्ति:
-    fix:
-      1: { gloss: "the Soma" }
-      2: { a: लट् प्रथमपुरुष एकवचन परस्मैपद, gloss: "spoils, mars" }
-  महाबलः:
-    fix:
-      1: { gloss: "very strong" }
-
 '3.30.20':
   आप्तयज्ञहरं:
     split:
@@ -2481,26 +2460,6 @@
   राक्षसम्:
     split:
       - { form: राक्षसम्, lemma: राक्षस, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "Rākṣasa" }
-
-'3.33.38':
-  रावणः: { fix: { 1: { gloss: "Rāvaṇa" } } }
-  समागम्य: { fix: { 1: { a: अव्यय ल्यप्, gloss: "having met" } } }
-  विधिवत्तेन:
-    fix:
-      1: { gloss: "duly, according to rule" }
-  रक्षसा:
-    split:
-      - { form: रक्षसा, lemma: रक्षस्, a: तृतीया एकवचन पुंलिङ्ग, gloss: "by the Rākṣasa" }
-  पश्चादिदं:
-    fix:
-      1: { gloss: "afterwards" }
-      2: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "this" }
-  वाक्यमब्रवीद्वाक्यकोविदः:
-    split:
-      - { form: वाक्यम्, lemma: वाक्य, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "speech, words" }
-      - { form: अब्रवीत्, lemma: ब्रू, a: लङ् प्रथमपुरुष एकवचन परस्मैपद, gloss: "said" }
-      - { form: वाक्, lemma: वाच्, member: true, gloss: "speech" }
-      - { form: कोविदः, lemma: कोविद, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "skilled (वाक्कोविद 'skilled in speech')" }
 
 '3.34.1':
   मारीच: { fix: { 1: { gloss: "Mārīca, the Rākṣasa" } } }
@@ -7152,30 +7111,6 @@
     split:
       - { form: जाम्बूनदमय, lemma: जाम्बूनदमय, member: true, gloss: "of gold" }
       - { form: त्सरुम्, lemma: त्सरु, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "hilt (जाम्बूनदमयत्सरु 'with a golden hilt')" }
-
-'3.42.2':
-  द्वौ:
-    fix:
-      1: { a: द्वितीया द्विवचन पुंलिङ्ग }
-  ततस्त्रिविणतं:
-    split:
-      - { form: ततः, lemma: ततस्, a: अव्यय, gloss: "then" }
-      - { form: त्रि, lemma: त्रि, member: true, gloss: "three" }
-      - { form: विनतम्, lemma: विनत, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "bent (त्रिविनत 'bent in three places')" }
-    note: "edition typing slip त्रिविणतं for त्रिविनतं (ण for न); read as त्रिविनतम्."
-  चापमादायात्मविभूषणम्:
-    split:
-      - { form: चापम्, lemma: चाप, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "bow" }
-      - { form: आदाय, lemma: आदा, a: अव्यय ल्यप्, gloss: "having taken" }
-      - { form: आत्म, lemma: आत्मन्, member: true, gloss: "own" }
-      - { form: विभूषणम्, lemma: विभूषण, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "ornament (आत्मविभूषण 'his own adornment')" }
-  आबध्य: { fix: { 1: { a: अव्यय ल्यप्, gloss: "having tied on" } } }
-  कलापौ: { fix: { 1: { a: द्वितीया द्विवचन पुंलिङ्ग, gloss: "quivers" } } }
-  जगामोदग्रविक्रमः:
-    split:
-      - { form: जगाम, lemma: गम्, a: लिट् प्रथमपुरुष एकवचन परस्मैपद, gloss: "went" }
-      - { form: उदग्र, lemma: उदग्र, member: true, gloss: "lofty" }
-      - { form: विक्रमः, lemma: विक्रम, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "prowess (उदग्रविक्रम 'of towering prowess')" }
 
 '3.42.3':
   वञ्चयानो:

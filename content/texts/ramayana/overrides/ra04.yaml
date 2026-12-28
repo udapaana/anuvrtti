@@ -242,25 +242,6 @@
       - { form: महर्षिम्, lemma: महर्षि, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "great sage" }
       - { form: अपराजितम्, lemma: अपराजित, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "unconquered, invincible" }
 
-'1.50.14':
-  अचिन्त्यकर्मा:
-    split:
-      - { form: अचिन्त्य, lemma: अचिन्त्य, member: true, gloss: "inconceivable" }
-      - { form: कर्मा, lemma: कर्मन्, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "deed (अचिन्त्यकर्मन् 'of inconceivable deeds')" }
-  ब्रह्मर्षिरमितप्रभः:
-    split:
-      - { form: ब्रह्मर्षिः, lemma: ब्रह्मर्षि, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "a Brahmin sage" }
-      - { form: अमित, lemma: अमित, member: true, gloss: "boundless" }
-      - { form: प्रभः, lemma: प्रभ, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "radiance (अमितप्रभ 'of boundless radiance')" }
-  वेत्स्येनं:
-    split:
-      - { form: वेत्स्यसि, lemma: विद्, a: लृट् मध्यमपुरुष एकवचन परस्मैपद, gloss: "you will know" }
-      - { form: एनम्, lemma: एनद्, a: द्वितीया एकवचन पुंलिङ्ग, gloss: "him" }
-    note: "epic: वेत्स्येनं stands for वेत्स्यसि एनम् (the -सि dropped in the contraction); read as the future of विद् 'know', not लट् वेत्सि."
-  गतिम्:
-    fix:
-      1: { gloss: "refuge, goal" }
-
 '1.50.15':
   धन्यतरो:
     split:
@@ -284,28 +265,6 @@
     split:
       - { form: महत्, lemma: महत्, a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "great" }
       - { form: तपः, lemma: तपस्, a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "austerity" }
-
-'1.50.16':
-  श्रूयतां:
-    fix:
-      1: { gloss: "let it be heard" }
-  चाभिदास्यामि:
-    split:
-      - { form: च, lemma: च, a: अव्यय, gloss: "and" }
-      - { form: अभिधास्यामि, lemma: अभिधा, a: लृट् उत्तमपुरुष एकवचन परस्मैपद, gloss: "I shall declare, I shall tell" }
-    note: "a slip of the edition: अभिदास्यामि is printed for अभिधास्यामि (अभि + धा 'declare'); the printed word is kept."
-  कौशिकस्य:
-    fix:
-      1: { gloss: "of Kauśika (Viśvāmitra)" }
-  यथावृत्तं:
-    fix:
-      1: { a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "as it happened" }
-  तन्मे:
-    fix:
-      2: { lemma: अस्मद्, a: षष्ठी एकवचन, gloss: "my, of me" }
-  निगदतः:
-    fix:
-      1: { lemma: निगद्, gloss: "while I tell" }
 
 '1.50.17':
   राजाभूदेष:
@@ -2032,38 +1991,6 @@
       - { form: शस्त्र, lemma: शस्त्र, member: true, gloss: "weapon" }
       - { form: पाणयः, lemma: पाणि, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "hand (शस्त्रपाणि 'with weapons in hand')" }
 
-'1.54.3':
-  योनिदेशाच्च:
-    split:
-      - { form: योनि, lemma: योनि, member: true, gloss: "womb, vulva" }
-      - { form: देशात्, lemma: देश, a: पञ्चमी एकवचन पुंलिङ्ग, gloss: "from the region" }
-      - { form: च, lemma: च, a: अव्यय, gloss: "and" }
-  यवनाः:
-    split:
-      - { form: यवनाः, lemma: यवन, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "the Yavanas, Greeks" }
-  शकृद्देशाच्छकास्तथा:
-    split:
-      - { form: शकृत्, lemma: शकृत्, member: true, gloss: "dung" }
-      - { form: देशात्, lemma: देश, a: पञ्चमी एकवचन पुंलिङ्ग, gloss: "from the region" }
-      - { form: शकाः, lemma: शक, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "the Śakas, a foreign people" }
-      - { form: तथा, lemma: तथा, a: अव्यय, gloss: "and" }
-  रोमकूपेषु:
-    fix:
-      1: { gloss: "in the pores of the skin" }
-  म्लेच्छाश्च:
-    note: "a slip of the edition: मेच्छाः for म्लेच्छाः; the printed word is kept."
-    split:
-      - { form: म्लेच्छाः, lemma: म्लेच्छ, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "barbarians, foreigners" }
-      - { form: च, lemma: च, a: अव्यय, gloss: "and" }
-  हरीताः:
-    split:
-      - { form: हारीताः, lemma: हारीत, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "the Hārītas, a tribe" }
-    note: "the edition prints हरीताः; the tribe is the Hārītas (हारीत), named with the Kirātas."
-  सकिरातकाः:
-    split:
-      - { form: स, lemma: स, member: true, gloss: "with" }
-      - { form: किरातकाः, lemma: किरातक, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "the Kirātas, mountain tribes" }
-
 '1.54.4':
   तैस्तन्निषूदितं:
     split:
@@ -2933,22 +2860,6 @@
       - { form: आसीत्, lemma: अस्, a: लङ् प्रथमपुरुष एकवचन परस्मैपद, gloss: "was" }
       - { form: सु, lemma: सु, member: true, gloss: "very" }
       - { form: दारुणम्, lemma: दारुण, a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "terrible" }
-
-'1.55.18':
-  रोमकूपेषु:
-    fix:
-      1: { gloss: "in the pores of the skin" }
-  मरीच्य:
-    split:
-      - { form: मरीचयः, lemma: मरीचि, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "rays, sparks" }
-    note: "epic: मरीच्य stands for मरीचयः (the ayaḥ + इव contraction)."
-  निष्पेतुरग्नेर्धूमाकुलार्चिषः:
-    split:
-      - { form: निष्पेतुः, lemma: निष्पत्, a: लिट् प्रथमपुरुष बहुवचन परस्मैपद, gloss: "rushed out, shot forth" }
-      - { form: अग्नेः, lemma: अग्नि, a: षष्ठी एकवचन पुंलिङ्ग, gloss: "of fire" }
-      - { form: धूम, lemma: धूम, member: true, gloss: "smoke" }
-      - { form: आकुल, lemma: आकुल, member: true, gloss: "mingled, filled" }
-      - { form: अर्चिषः, lemma: अर्चिस्, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "flame (धूमाकुलार्चिस् 'with flames mingled with smoke')" }
 
 '1.55.19':
   प्राज्वलद्ब्रह्मदण्डश्च:
