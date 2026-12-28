@@ -69,6 +69,9 @@ in doubt.
 `carry-readings.ts <text>`; `snapshot-text.ts` again. The draft is made once, before the
 readers begin. A chapter given twice in the source goes into `LEFT_OUT`.
 
+The edition's chapter summaries have misprints of their own. One agent reads them all in a pass;
+the mends go in `titles.yaml` (`'2.90': { भौमवचनम्: भीमवचनम् }`), and `text.yaml` stays as printed.
+
 ## Redrafting within a long parvan
 
 The chapters read teach the draft of the rest. After every 15,000 words or so newly read
