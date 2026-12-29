@@ -1060,3 +1060,19 @@ analysis and one in a gloss, and doubted six more words. All eight are corrected
 sorrow", who is Bhīma's charioteer). All are corrected.
 
 **Doubts.** 52 lines, in `content/texts/mahabharata-08-karna/doubts.txt`.
+
+## 2026-12-29 · mahabharata-07-drona, the translation
+
+200 chapters, 10,447 sections, 4,022 notes, read with Nīlakaṇṭha. Every chapter was drafted, then
+checked in place by a second reader. Three others, who saw neither pass, read random verses; the
+third wrote out the sense of every Sanskrit word as it compared.
+
+| sample | verses | with a fault | with a blemish |
+|---|---|---|---|
+| first and second | 160 | 0 | 5 |
+| third, word by word | 60 | 0 | 3 |
+
+The blemishes were awkward phrases and one lost "indeed". All are corrected. Some 250 misprints of the
+edition that the translators reported are put right, among them fifteen places where a word had dropped out
+(हते तु भीष्मे रथसत्तमे). Each corrected word was looked at, for about half still had
+the analysis of the misprint.
