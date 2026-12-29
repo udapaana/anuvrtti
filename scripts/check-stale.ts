@@ -19,7 +19,8 @@ import { tr } from './analyze-text';
 import * as fs from 'fs';
 import { parse } from 'yaml';
 
-const iast = (s: string) => tr(s, 'devanagari', 'iast').replace(/ṁ/g, 'ṃ').replace(/’/g, "'");
+// a dotted letter of the edition (दृढ़ा) has no roman
+const iast = (s: string) => tr(s.normalize('NFD').replace(/\u093c/g, ''), 'devanagari', 'iast').replace(/ṁ/g, 'ṃ').replace(/’/g, "'");
 const bone = (s: string) => iast(s).toLowerCase().replace(/[kgṅ]h?/g, 'k').replace(/[cj]h?/g, 't').replace(/[ṭḍtd]h?/g, 't').replace(/[pb]h?/g, 'p').replace(/[aāiīuūṛeouyvrlḥsśṣmṃnñṇ'\u0310\u0901]/g, '').replace(/(.)\1+/g, '$1');
 function within(a: string, b: string): boolean {
   let i = 0;
