@@ -997,3 +997,29 @@ were still explained as printed: खम् read as स्वम्, a stray क 
 `scripts/check-stale.ts` compares each analysis with the letters of its word. It found about
 100 in the Vana, 40 in the other parvans and a dozen in the Bhāgavata and Rāmāyaṇa. All are mended. It also
 found 35 misprints in the condensed Mahābhārata and five in the Bhāgavata, now corrected.
+
+## 2026-12-29 · mahabharata-05-udyoga, the translation
+
+196 chapters, 7,390 sections, 3,566 notes, read with Nīlakaṇṭha. Every chapter was drafted, then
+checked in place by a second reader. Three others, who saw neither pass, read random verses; the
+third wrote out the sense of every Sanskrit word before looking at the English.
+
+| sample | verses | with a fault | with a blemish |
+|---|---|---|---|
+| first and second | 160 | 0 | 4 |
+| third, word by word | 60 | 0 | 2 |
+
+The blemishes were a lost "for", and phrases that were not natural English. One of the first four was no
+blemish: its verb stands in the verse before, and the note says so. The rest are corrected, with three small words
+the readers named but did not count. 262 misprints of the edition that the translators reported
+are put right.
+
+The scan of the commentary has lost most of chapters 117 and 118, so those are read without it.
+
+## 2026-12-29 · analyses that kept a misprint, again
+
+`scripts/check-stale.ts` missed some 35 of the words corrected in the Udyoga: those whose old and new
+letters differ only in a vowel or a visarga (भरत for भारत). It now also names a word whose parts,
+run together, are nearer the printed word than the corrected one. Run on the finished texts, it
+found 38 such words in the Vana, ten in the Rāmāyaṇa, two in the Ādi, one in the Bhāgavata and one in the
+condensed Mahābhārata. All are mended.
