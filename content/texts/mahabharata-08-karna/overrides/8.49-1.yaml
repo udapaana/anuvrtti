@@ -801,9 +801,9 @@ karna-8-50-15:
         gloss: pierced
         a: लङ् प्रथमपुरुष एकवचन आत्मनेपद
 karna-8-50-16:
-  प्रतिबिन्ध्यं:
+  प्रतिविन्ध्यं:
     split:
-      - form: प्रतिबिन्ध्यम्
+      - form: प्रतिविन्ध्यम्
         lemma: प्रतिविन्ध्य
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: Prativindhya
@@ -851,7 +851,7 @@ karna-8-50-22:
         a: अव्यय
         gloss: greatly
 karna-8-50-23:
-  रथाद्रुतम्:
+  रथाद्द्रुतम्:
     split:
       - form: रथात्
         lemma: रथ
@@ -1051,12 +1051,14 @@ karna-8-50-37:
         a: अव्यय
         gloss: indeed
 karna-8-50-38:
-  दमएव:
+  दम:
     split:
       - form: दमः
         lemma: दम
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: self-control
+  एव:
+    split:
       - form: एव
         lemma: एव
         a: अव्यय
@@ -1072,13 +1074,13 @@ karna-8-50-38:
         a: प्रथमा एकवचन नपुंसकलिङ्ग
         gloss: to be bent
 karna-8-50-39:
-  महावाहो:
+  महाबाहो:
     split:
       - form: महा
         lemma: महत्
         member: true
         gloss: great
-      - form: वाहो
+      - form: बाहो
         lemma: बाहु
         a: सम्बोधन एकवचन पुंलिङ्ग
         gloss: armed (O great-armed one)
@@ -1361,9 +1363,9 @@ karna-8-51-16:
         a: प्रथमा द्विवचन पुंलिङ्ग क्त
         gloss: covered
 karna-8-51-18:
-  वाणभूते:
+  बाणभूते:
     split:
-      - form: वाण
+      - form: बाण
         lemma: बाण
         member: true
         gloss: arrow
@@ -2664,6 +2666,16 @@ karna-8-51-108:
         lemma: प्रपक्ष
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: the outer flank
+  त्वरितोऽभ्ययात्:
+    split:
+      - form: त्वरितः
+        lemma: त्वर्
+        a: प्रथमा एकवचन पुंलिङ्ग क्त
+        gloss: in haste
+      - form: अभ्ययात्
+        lemma: अभिया
+        a: लङ् प्रथमपुरुष एकवचन परस्मैपद
+        gloss: went to
 karna-8-51-109:
   प्रपक्षं:
     split:
@@ -2808,12 +2820,20 @@ karna-8-51-114:
         lemma: परिष्कृ
         a: प्रथमा एकवचन नपुंसकलिङ्ग क्त
         gloss: adorned
-  मनः:
+  मनःशिलागिरेः:
     split:
       - form: मनः
         lemma: मनस्
         a: प्रथमा एकवचन नपुंसकलिङ्ग
         gloss: red arsenic (with śilā)
+      - form: शिला
+        lemma: शिला
+        member: true
+        gloss: (with manaḥ) red arsenic
+      - form: गिरेः
+        lemma: गिरि
+        a: षष्ठी एकवचन पुंलिङ्ग
+        gloss: mountain
   शृङ्गं:
     split:
       - form: शृङ्गम्
@@ -2834,16 +2854,6 @@ karna-8-51-114:
         lemma: अवदॄ
         a: प्रथमा एकवचन नपुंसकलिङ्ग क्त णिच्
         gloss: split
-  शिलागिरेः:
-    split:
-      - form: शिला
-        lemma: शिला
-        member: true
-        gloss: (with manaḥ) red arsenic
-      - form: गिरेः
-        lemma: गिरि
-        a: षष्ठी एकवचन पुंलिङ्ग
-        gloss: mountain
 karna-8-51-115:
   सुदक्षिणादवरजं:
     split:
@@ -5478,9 +5488,9 @@ karna-8-53-15:
         a: अव्यय क्त्वा णिच्
         gloss: having covered
 karna-8-53-16:
-  वाणान्धकारं:
+  बाणान्धकारं:
     split:
-      - form: वाण
+      - form: बाण
         lemma: बाण
         member: true
         gloss: arrow
@@ -5980,7 +5990,7 @@ karna-8-54-5:
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: planet
 karna-8-54-6:
-  महाभ्रनिर्हादसमस्वनं:
+  महाभ्रनिर्ह्रादसमस्वनं:
     split:
       - form: महा
         lemma: महत्
@@ -5990,8 +6000,8 @@ karna-8-54-6:
         lemma: अभ्र
         member: true
         gloss: cloud
-      - form: निर्हाद
-        lemma: निर्हाद
+      - form: निर्ह्राद
+        lemma: निर्ह्राद
         member: true
         gloss: roar
       - form: सम
@@ -6394,12 +6404,14 @@ karna-8-54-16:
         a: तृतीया एकवचन पुंलिङ्ग
         gloss: with his elephant
 karna-8-54-17:
-  सतोमरैरर्ककरप्रभैस्त्रिभिर्जनार्दनं:
+  स:
     split:
       - form: सः
         lemma: तद्
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: he, that
+  तोमरैरर्ककरप्रभैस्त्रिभिर्जनार्दनं:
+    split:
       - form: तोमरैः
         lemma: तोमर
         a: तृतीया बहुवचन पुंलिङ्ग
@@ -8576,12 +8588,14 @@ karna-8-56-4:
         a: अव्यय
         gloss: just, only, indeed
 karna-8-56-5:
-  तुल्यतांद्रोणभीष्माभ्यामात्मनो:
+  तुल्यतां:
     split:
       - form: तुल्यताम्
         lemma: तुल्यता
         a: द्वितीया एकवचन स्त्रीलिङ्ग
         gloss: equality
+  द्रोणभीष्माभ्यामात्मनो:
+    split:
       - form: द्रोण
         lemma: द्रोण
         member: true
@@ -8726,8 +8740,12 @@ karna-8-56-8:
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: the Pāṇḍya king
 karna-8-56-9:
-  पादरक्षानहनद्वज्रेणाद्रीनिवाद्रिहा:
+  सपादरक्षानहनद्वज्रेणाद्रीनिवाद्रिहा:
     split:
+      - form: स
+        lemma: स
+        member: true
+        gloss: with
       - form: पादरक्षान्
         lemma: पादरक्ष
         a: द्वितीया बहुवचन पुंलिङ्ग
@@ -8748,15 +8766,45 @@ karna-8-56-9:
         lemma: इव
         a: अव्यय
         gloss: like, as if
-      - form: अद्रि
-        lemma: अद्रि
-        member: true
-        gloss: mountain
-      - form: हा
-        lemma: हन्
-        a: प्रथमा एकवचन पुंलिङ्ग क्विप्
-        gloss: cleaver (Indra)
+      - form: अद्रिहा
+        lemma: अद्रिहन्
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: Indra, the breaker of mountains
 karna-8-56-10:
+  सशक्तिप्रासतूणीरानश्वारोहान्हयानपि:
+    split:
+      - form: स
+        lemma: स
+        member: true
+        gloss: with
+      - form: शक्ति
+        lemma: शक्ति
+        member: true
+        gloss: spear
+      - form: प्रास
+        lemma: प्रास
+        member: true
+        gloss: dart
+      - form: तूणीरान्
+        lemma: तूणीर
+        a: द्वितीया बहुवचन पुंलिङ्ग
+        gloss: quivers
+      - form: अश्व
+        lemma: अश्व
+        member: true
+        gloss: horse
+      - form: आरोहान्
+        lemma: आरोह
+        a: द्वितीया बहुवचन पुंलिङ्ग
+        gloss: riders
+      - form: हयान्
+        lemma: हय
+        a: द्वितीया बहुवचन पुंलिङ्ग
+        gloss: horses
+      - form: अपि
+        lemma: अपि
+        a: अव्यय
+        gloss: even, also
   पुलिन्दखसबाह्लीकनिषादान्ध्रककुन्तलान्:
     split:
       - form: पुलिन्द
@@ -9108,20 +9156,6 @@ karna-8-56-25:
         a: द्वितीया बहुवचन पुंलिङ्ग
         gloss: the best horses
 karna-8-56-27:
-  शातयत्पुरुषर्षभः:
-    split:
-      - form: शातयत्
-        lemma: शद्
-        a: लङ् प्रथमपुरुष एकवचन परस्मैपद णिच्
-        gloss: cut to pieces
-      - form: पुरुष
-        lemma: पुरुष
-        member: true
-        gloss: man
-      - form: ऋषभः
-        lemma: ऋषभ
-        a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: bull
   जानानोप्यक्षयान्पाण्ड्यो:
     split:
       - form: जानानः
@@ -9140,6 +9174,20 @@ karna-8-56-27:
         lemma: पाण्ड्य
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: the Pāṇḍya king
+  ऽशातयत्पुरुषर्षभः:
+    split:
+      - form: अशातयत्
+        lemma: शद्
+        a: लङ् प्रथमपुरुष एकवचन परस्मैपद णिच्
+        gloss: cut to pieces
+      - form: पुरुष
+        lemma: पुरुष
+        member: true
+        gloss: man
+      - form: ऋषभः
+        lemma: ऋषभ
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: bull
 karna-8-56-28:
   चक्ररक्षौ:
     split:
@@ -9402,16 +9450,16 @@ karna-8-56-37:
         lemma: ईश्वर
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: master
-  सुकल्पितसत्वराभिसृष्टः:
+  सुकल्पितस्त्वराभिसृष्टः:
     split:
-      - form: सुकल्पित
+      - form: सुकल्पितः
         lemma: सुकल्पित
-        member: true
+        a: प्रथमा एकवचन पुंलिङ्ग
         gloss: well equipped
-      - form: सत्वर
-        lemma: सत्वर
+      - form: त्वरा
+        lemma: त्वरा
         member: true
-        gloss: hastily
+        gloss: haste
       - form: अभिसृष्टः
         lemma: अभिसृज्
         a: प्रथमा एकवचन पुंलिङ्ग क्त
@@ -9949,7 +9997,7 @@ karna-8-56-45:
         gloss: with its earring
         a: प्रथमा एकवचन नपुंसकलिङ्ग
 karna-8-56-46:
-  हविस्तद्दश:
+  हविस्तद्दशदैवतं:
     split:
       - form: हविः
         lemma: हविस्
@@ -9963,8 +10011,6 @@ karna-8-56-46:
         lemma: दशन्
         member: true
         gloss: ten
-  दैवतं:
-    split:
       - form: दैवतम्
         lemma: दैवत
         a: प्रथमा एकवचन नपुंसकलिङ्ग
