@@ -1023,3 +1023,40 @@ letters differ only in a vowel or a visarga (भरत for भारत). It now
 run together, are nearer the printed word than the corrected one. Run on the finished texts, it
 found 38 such words in the Vana, ten in the Rāmāyaṇa, two in the Ādi, one in the Bhāgavata and one in the
 condensed Mahābhārata. All are mended.
+
+## 2026-12-29 · mahabharata-06-bhisma, the translation
+
+122 chapters, 6,236 sections, 2,777 notes, read with Nīlakaṇṭha. Every chapter was drafted, then
+checked in place by a second reader. The Gītā was then read whole once more, by one reader, for one
+wording of its terms; 138 of its verses were changed. Three others, who saw none of these passes, read
+random verses; the third wrote out the sense of every Sanskrit word before looking at the English.
+
+| sample | verses | with a fault | with a blemish |
+|---|---|---|---|
+| outside the Gītā | 80 | 0 | 3 |
+| the Gītā | 60 | 0 | 5 |
+| word by word | 60 | 0 | 3 |
+
+All eleven blemishes are corrected. 224 misprints of the edition that the translators
+reported are put right.
+
+## 2026-12-29 · two misprints that recur
+
+The edition prints मृद्ग for मृद्न (the verb मृद्, "crush": प्रमृद्नन्), some 35 times in eight
+parvans, and द्ध for द्घ or द्व (युद्धमभूद्घोरम्, सुहृद्वचः). Each word was looked at and put
+right.
+
+## 2026-12-29 · mahabharata-08-karna, read through twice
+
+The whole parvan: 48,010 words in 107 parts. Both readers had Nīlakaṇṭha's notes where we found them.
+
+**Second reading.** It corrected 0.6% of the words in cut or analysis and 1.6% in the gloss alone.
+
+**Blind sample.** 45 verses at random, 403 words. The reader was sure of two faults, one in an
+analysis and one in a gloss, and doubted six more words. All eight are corrected.
+
+**What a search showed.** Some fifteen words beside सह or सार्धम् were glossed "by" where they mean
+"with", and a few names in the speakers' lines were explained as common nouns (विशोकः "free from
+sorrow", who is Bhīma's charioteer). All are corrected.
+
+**Doubts.** 52 lines, in `content/texts/mahabharata-08-karna/doubts.txt`.
