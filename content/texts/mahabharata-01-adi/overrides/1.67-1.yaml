@@ -845,12 +845,14 @@ adi-1-67-21:
         lemma: श्रम
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: Śrama
-  शान्तोमुनिस्तथा:
+  शान्तो:
     split:
       - form: शान्तः
         lemma: शान्त
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: Śānta
+  मुनिस्तथा:
+    split:
       - form: मुनिः
         lemma: मुनि
         a: प्रथमा एकवचन पुंलिङ्ग
@@ -1207,6 +1209,12 @@ adi-1-67-29:
         lemma: सर्व
         gloss: of all
         a: षष्ठी बहुवचन नपुंसकलिङ्ग
+  कर्ता:
+    split:
+      - form: कर्ता
+        lemma: कर्तृ
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: maker
   शिल्पवतां:
     split:
       - form: शिल्पवताम्
@@ -1225,22 +1233,18 @@ adi-1-67-29:
         lemma: त्रिदश
         a: षष्ठी बहुवचन पुंलिङ्ग
         gloss: of the gods
-  चकारह:
+  चकार:
     split:
       - form: चकार
         lemma: कृ
         a: लिट् प्रथमपुरुष एकवचन परस्मैपद
         gloss: made
+  ह:
+    split:
       - form: ह
         lemma: ह
         a: अव्यय
         gloss: indeed
-  कर्ता:
-    split:
-      - form: कर्ता
-        lemma: कर्तृ
-        a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: maker
 adi-1-67-30:
   यं:
     split:
@@ -2678,12 +2682,15 @@ adi-1-67-72:
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: line
 adi-1-67-73:
-  सप्तपिण्डफलान्वृक्षाननलापि:
+  सप्त:
     split:
       - form: सप्त
         lemma: सप्तन्
         a: द्वितीया बहुवचन पुंलिङ्ग
         gloss: seven
+    note: "Nīlakaṇṭha: “The seven are trees of the palm kind, among them the date, the areca and the coconut.”"
+  पिण्डफलान्वृक्षाननलापि:
+    split:
       - form: पिण्ड
         lemma: पिण्ड
         member: true
@@ -2704,7 +2711,6 @@ adi-1-67-73:
         lemma: अपि
         a: अव्यय
         gloss: even, also
-    note: "Nīlakaṇṭha: “The seven are trees of the palm kind, among them the date, the areca and the coconut.”"
 adi-1-67-74:
   अनलायाः:
     split:
@@ -3070,7 +3076,7 @@ adi-1-68-11:
         lemma: सत्तम
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: best
-  यस्ततोऽन्यःप्रतापवान्:
+  यस्ततोऽन्यः:
     split:
       - form: यः
         lemma: यद्
@@ -3084,6 +3090,8 @@ adi-1-68-11:
         lemma: अन्य
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: other
+  प्रतापवान्:
+    split:
       - form: प्रतापवान्
         lemma: प्रतापवत्
         a: प्रथमा एकवचन पुंलिङ्ग
@@ -6196,28 +6204,30 @@ adi-1-68-119:
         lemma: विनाकृत
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: separated
-  योधयिष्यन्ति:
-    split:
-      - form: योधयिष्यन्ति
-        lemma: युध्
-        a: लृट् प्रथमपुरुष बहुवचन परस्मैपद णिच्
-        gloss: will fight
-  वःसुराः:
-    split:
-      - form: वः
-        lemma: युष्मद्
-        a: षष्ठी बहुवचन
-        gloss: your
-      - form: सुराः
-        lemma: सुर
-        a: सम्बोधन बहुवचन पुंलिङ्ग
-        gloss: O gods
   समास्थाय:
     split:
       - form: समास्थाय
         lemma: समास्था
         a: अव्यय ल्यप्
         gloss: having taken up
+  योधयिष्यन्ति:
+    split:
+      - form: योधयिष्यन्ति
+        lemma: युध्
+        a: लृट् प्रथमपुरुष बहुवचन परस्मैपद णिच्
+        gloss: will fight
+  वः:
+    split:
+      - form: वः
+        lemma: युष्मद्
+        a: षष्ठी बहुवचन
+        gloss: your
+  सुराः:
+    split:
+      - form: सुराः
+        lemma: सुर
+        a: सम्बोधन बहुवचन पुंलिङ्ग
+        gloss: O gods
 adi-1-68-120:
   विमुखाञ्छात्रवान्सर्वान्कारयिष्यति:
     split:
@@ -6813,6 +6823,12 @@ adi-1-68-137:
         lemma: तद्
         a: सप्तमी एकवचन स्त्रीलिङ्ग
         gloss: in her
+  गर्भं:
+    split:
+      - form: गर्भम्
+        lemma: गर्भ
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: embryo, child
   दधौ:
     split:
       - form: दधौ
@@ -6829,7 +6845,7 @@ adi-1-68-137:
         lemma: सुत
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: son
-  सर्वशस्त्रभृतांवरम्:
+  सर्वशस्त्रभृतां:
     split:
       - form: सर्व
         lemma: सर्व
@@ -6839,16 +6855,12 @@ adi-1-68-137:
         lemma: शस्त्रभृत्
         a: षष्ठी बहुवचन पुंलिङ्ग
         gloss: of those who bear weapons
+  वरम्:
+    split:
       - form: वरम्
         lemma: वर
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: best
-  गर्भं:
-    split:
-      - form: गर्भम्
-        lemma: गर्भ
-        a: द्वितीया एकवचन पुंलिङ्ग
-        gloss: embryo, child
 adi-1-68-138:
   सकुण्डलं:
     split:
@@ -10107,6 +10119,18 @@ adi-1-70-10:
         lemma: तद्
         a: द्वितीया एकवचन स्त्रीलिङ्ग
         gloss: that
+  काव्यो:
+    split:
+      - form: काव्यः
+        lemma: काव्य
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: Kāvya (Śukra)
+  वेत्ति:
+    split:
+      - form: वेत्ति
+        lemma: विद्
+        a: लट् प्रथमपुरुष एकवचन परस्मैपद
+        gloss: knows
   सञ्जीविनीं:
     split:
       - form: सञ्जीविनीम्
@@ -12136,6 +12160,22 @@ adi-1-70-59:
         lemma: वृत्
         a: प्रथमा एकवचन नपुंसकलिङ्ग क्त
         gloss: happened
+  न:
+    split:
+      - form: न
+        lemma: न
+        a: अव्यय
+        gloss: not
+  त्वेवं:
+    split:
+      - form: तु
+        lemma: तु
+        a: अव्यय
+        gloss: but
+      - form: एवम्
+        lemma: एवम्
+        a: अव्यय
+        gloss: thus, so, in this way
   स्यात्तपसः:
     split:
       - form: स्यात्
@@ -12146,8 +12186,6 @@ adi-1-70-59:
         lemma: तपस्
         a: षष्ठी एकवचन नपुंसकलिङ्ग
         gloss: of austerity
-  संक्षयो:
-    note: "Nīlakaṇṭha: “His austerity would be lost by tearing open his teacher's belly.”"
 adi-1-70-60:
   असुरैः:
     split:

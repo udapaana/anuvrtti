@@ -950,3 +950,29 @@ right. The wrong ones in this parvan are corrected.
 and are now apart, each with its own reading. The other parvans have the same fault.
 
 **Doubts.** 56 lines, in `content/texts/mahabharata-07-drona/doubts.txt`.
+
+## 2026-12-29 · mahabharata-03-vana, the translation
+
+313 chapters, 13,373 sections, 5,947 notes, read with Nīlakaṇṭha. Every chapter was drafted, then
+checked in place by a second reader. Two others, who saw neither pass, read 110 random verses each.
+
+| sample | verses | with a fault | with a blemish |
+|---|---|---|---|
+| 1 | 110 | 2 | 8 |
+| 2 | 110 | 0 | 6 |
+
+The two faults were a "there" the Sanskrit does not have and a "but" left out. All sixteen verses are
+corrected. अक्लिष्टकर्मन् had been rendered three ways and is now "whose deeds are done without strain"
+everywhere, and a name spelt two ways has one spelling here and in the earlier translations.
+
+**The printed line.** The translators reported where our Sanskrit would not construe. About 1,900 words
+the edition prints without a space are now divided, and some 480 other misprints are put right. The notes that
+spoke of those misprints now say what the edition prints.
+
+## 2026-12-29 · words printed without a space, in the other parvans
+
+Some 640 words in the Ādi, Sabhā, Virāṭa, Udyoga, Bhīṣma, Sauptika and Strī parvans and the condensed
+Mahābhārata are now divided as in the Vana and Droṇa. The list (`scripts/run-on.ts`) was read
+first, and the compounds in it, some 90, were left whole (यथाश्रुतं, सहपुरन्दराः, धुरंधरः). About 25
+stray letters, most of them a क at the end of a line, are dropped. The Rāmāyaṇa, Bhāgavata and Pañcatantra still have
+such words; most of their list is compounds and vocatives, and each needs a reader.

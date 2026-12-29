@@ -1386,6 +1386,22 @@ udyoga-5-92-14:
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: brahmin
 udyoga-5-92-15:
+  मूढश्च:
+    split:
+      - form: मूढः
+        lemma: मूढ
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: fool, deluded
+      - form: च
+        lemma: च
+        a: अव्यय
+        gloss: and
+  न:
+    split:
+      - form: न
+        lemma: न
+        a: अव्यय
+        gloss: not
   तस्मिन्निरर्थकं:
     split:
       - form: तस्मिन्
@@ -1396,20 +1412,6 @@ udyoga-5-92-15:
         lemma: निरर्थक
         a: प्रथमा एकवचन नपुंसकलिङ्ग
         gloss: useless
-  मूढश्चन:
-    split:
-      - form: मूढः
-        lemma: मूढ
-        a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: fool, deluded
-      - form: च
-        lemma: च
-        a: अव्यय
-        gloss: and
-      - form: न
-        lemma: न
-        a: अव्यय
-        gloss: not
 udyoga-5-92-16:
   पापचेतसाम्:
     split:
@@ -3724,6 +3726,22 @@ udyoga-5-94-41:
         a: तृतीया एकवचन स्त्रीलिङ्ग
         gloss: out of desire
 udyoga-5-94-42:
+  ततोऽभ्याशं:
+    split:
+      - form: ततः
+        lemma: ततस्
+        a: अव्यय
+        gloss: then; thence; therefore
+      - form: अभ्याशम्
+        lemma: अभ्याश
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: vicinity
+  गते:
+    split:
+      - form: गते
+        lemma: गम्
+        a: सप्तमी एकवचन पुंलिङ्ग क्त
+        gloss: gone
   समहृष्यन्नराधिपाः:
     split:
       - form: समहृष्यन्
@@ -5552,12 +5570,14 @@ udyoga-5-95-49:
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: dharma
 udyoga-5-95-50:
-  नचास्य:
+  न:
     split:
       - form: न
         lemma: न
         a: अव्यय
         gloss: not
+  चास्य:
+    split:
       - form: च
         lemma: च
         a: अव्यय
@@ -5578,6 +5598,12 @@ udyoga-5-95-50:
         lemma: कृत्
         a: लट् प्रथमपुरुष बहुवचन परस्मैपद
         gloss: cut out
+  धर्म:
+    split:
+      - form: धर्मः
+        lemma: धर्म
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: dharma
   एतानारुजति:
     split:
       - form: एतान्
@@ -5602,12 +5628,6 @@ udyoga-5-95-50:
         lemma: ज
         a: द्वितीया बहुवचन पुंलिङ्ग
         gloss: growing (trees)
-  धर्म:
-    split:
-      - form: धर्मः
-        lemma: धर्म
-        a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: dharma
 udyoga-5-95-51:
   सत्यमाहुर्धर्म्यं:
     split:
@@ -7030,24 +7050,36 @@ udyoga-5-96-36:
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: greed
 udyoga-5-96-37:
-  प्रजाः:
-    split:
-      - form: प्रजाः
-        lemma: प्रजा
-        a: द्वितीया बहुवचन स्त्रीलिङ्ग
-        gloss: your subjects
-  क्षिपेः:
-    split:
-      - form: क्षिपेः
-        lemma: क्षिप्
-        a: विधिलिङ् मध्यमपुरुष एकवचन परस्मैपद
-        gloss: insult
   सौम्य:
     split:
       - form: सौम्य
         lemma: सौम्य
         a: सम्बोधन एकवचन पुंलिङ्ग
         gloss: good sir
+  प्रजाः:
+    split:
+      - form: प्रजाः
+        lemma: प्रजा
+        a: द्वितीया बहुवचन स्त्रीलिङ्ग
+        gloss: your subjects
+  मा:
+    split:
+      - form: मा
+        lemma: मा
+        a: अव्यय
+        gloss: do not
+  स्म:
+    split:
+      - form: स्म
+        lemma: स्म
+        a: अव्यय
+        gloss: (with मा, in a prohibition)
+  क्षिपेः:
+    split:
+      - form: क्षिपेः
+        lemma: क्षिप्
+        a: विधिलिङ् मध्यमपुरुष एकवचन परस्मैपद
+        gloss: insult
 udyoga-5-96-38:
   गच्छ:
     split:
@@ -7818,7 +7850,7 @@ udyoga-5-97-13:
         lemma: इति
         a: अव्यय
         gloss: thus (closing a quotation or thought)
-  स्त्रियोऽन्याःसाऽतिरिच्यते:
+  स्त्रियोऽन्याः:
     split:
       - form: स्त्रियः
         lemma: स्त्री
@@ -7828,6 +7860,8 @@ udyoga-5-97-13:
         lemma: अन्य
         a: द्वितीया बहुवचन स्त्रीलिङ्ग
         gloss: other
+  साऽतिरिच्यते:
+    split:
       - form: सा
         lemma: तद्
         a: प्रथमा एकवचन स्त्रीलिङ्ग
@@ -9359,7 +9393,13 @@ udyoga-5-99-11:
         lemma: बाहु
         a: तृतीया बहुवचन पुंलिङ्ग
         gloss: with arms
-  संस्पर्शात्संजीवयतिदेहिनः:
+  अमृतं:
+    split:
+      - form: अमृतम्
+        lemma: अमृत
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
+        gloss: nectar
+  संस्पर्शात्संजीवयति:
     split:
       - form: संस्पर्शात्
         lemma: संस्पर्श
@@ -9369,16 +9409,12 @@ udyoga-5-99-11:
         lemma: संजीव्
         a: लट् प्रथमपुरुष एकवचन परस्मैपद णिच्
         gloss: revives
+  देहिनः:
+    split:
       - form: देहिनः
         lemma: देहिन्
         a: द्वितीया बहुवचन पुंलिङ्ग
         gloss: embodied beings
-  अमृतं:
-    split:
-      - form: अमृतम्
-        lemma: अमृत
-        a: द्वितीया एकवचन नपुंसकलिङ्ग
-        gloss: nectar
 udyoga-5-99-12:
   तेऽधर्मनिरता:
     split:
@@ -9479,12 +9515,14 @@ udyoga-5-99-14:
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: heaven
 udyoga-5-99-15:
-  येनकेनचिदाशितः:
+  येन:
     split:
       - form: येन
         lemma: यद्
         a: तृतीया एकवचन नपुंसकलिङ्ग
         gloss: with what
+  केनचिदाशितः:
+    split:
       - form: केनचित्
         lemma: कश्चित्
         a: तृतीया एकवचन नपुंसकलिङ्ग
@@ -9493,12 +9531,14 @@ udyoga-5-99-15:
         lemma: आशित
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: fed
-  येनकेनचिदाच्छन्नः:
+  येन#2:
     split:
       - form: येन
         lemma: यद्
         a: तृतीया एकवचन नपुंसकलिङ्ग
         gloss: with what
+  केनचिदाच्छन्नः:
+    split:
       - form: केनचित्
         lemma: कश्चित्
         a: तृतीया एकवचन नपुंसकलिङ्ग
@@ -10903,7 +10943,7 @@ udyoga-5-101-15:
         lemma: तद्
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: they
-  प्राणिनश्चये:
+  प्राणिनश्च:
     split:
       - form: प्राणिनः
         lemma: प्राणिन्
@@ -10913,6 +10953,8 @@ udyoga-5-101-15:
         lemma: च
         a: अव्यय
         gloss: and
+  ये:
+    split:
       - form: ये
         lemma: यद्
         a: प्रथमा बहुवचन पुंलिङ्ग
@@ -11127,16 +11169,20 @@ udyoga-5-102-7:
         lemma: पाली
         a: प्रथमा बहुवचन स्त्रीलिङ्ग
         gloss: guardians
-  धारयन्त्योदिशःस्म:
+  धारयन्त्यो:
     split:
       - form: धारयन्त्यः
         lemma: धृ
         a: प्रथमा बहुवचन स्त्रीलिङ्ग शतृ णिच्
         gloss: sustaining
+  दिशः:
+    split:
       - form: दिशः
         lemma: दिश्
         a: द्वितीया बहुवचन स्त्रीलिङ्ग
         gloss: the quarters
+  स्म:
+    split:
       - form: स्म
         lemma: स्म
         a: अव्यय
