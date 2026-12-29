@@ -46,7 +46,7 @@ recoverable:
 ```
 '1.1.4':                          # section id
   ईशयः:                            # the word exactly as text.yaml prints it ("#2" for a repeat)
-    to: ऋषयः                      # the corrected word — one word, never two
+    to: ऋषयः                      # the corrected word
     note: an encoding slip for ऋषयः
 ```
 
@@ -55,7 +55,7 @@ keys, the build and the reader all see the corrected word; `text.yaml` itself
 and its IAST line are never edited. The built word carries the source's
 reading as `printed` (and the note as `printedNote`), and the reader's rail
 shows it as a quiet line, "printed: ईशयः". A key that names no word of the
-section, or a `to` that is not one word (or ""), fails `bun run check`.
+section fails `bun run check`.
 
 A word the edition broke in two is joined the same way: the first piece takes
 the whole word and the stray piece is dropped with `to: ""`:
@@ -70,8 +70,15 @@ A dropped piece's printed reading goes with the word that took its place (the
 corrected word before it, else the corrected word after it, else the word
 before), so the rail shows "printed: प्रतिवस ति"; the dropped piece itself is
 gone from the line and the snapshot. `to: ""` also drops a stray token (a
-character of the source's encoding, a word printed twice). A correction never
-splits one printed word into two.
+character of the source's encoding, a word printed twice).
+
+Where the edition ran words together, `to` has them apart, and each is then a
+word of the section, with its own key and its own reading:
+
+```
+vana-3-3-29:
+  कृतंचक्रं: { to: कृतं चक्रं, note: two words run together in the edition }
+```
 
 A correction changes the override key: overrides key the word as the line now
 reads it. After adding corrections, `bun scripts/apply-corrections.ts <id>`
@@ -79,6 +86,10 @@ re-keys the existing overrides (and any "#n" the correction renumbers), and
 moves a dropped piece's split padas into the word that took its place (a
 dropped piece with a `fix` must be turned into a `split` by hand first), then
 `bun scripts/snapshot-text.ts <id>` re-snapshots the text.
+
+`bun scripts/put-right.ts <id> <file>` does all of this from a list of lines
+"section | printed words | right words": it writes the corrections, and keeps
+the reading each touched word had, dealt among the right words.
 
 For many corrections at once (a translator's list, `scripts/translate/misprints.ts`),
 run `bun scripts/settle-corrections.ts <id> --write` first, on the text as it was

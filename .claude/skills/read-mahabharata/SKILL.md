@@ -75,6 +75,8 @@ in doubt.
 
 `bun scripts/mahabharata-text.ts <name>`; rename `text.draft.yaml` to `text.yaml`; write `[]` to
 `read.yaml`; `mend-typing.ts <text> --write` (the misprints a rule can mend; read its list first);
+`run-on.ts <text>` after the first snapshot lists the words printed without a space; read the list,
+then `put-right.ts <text> <list> --write`, before anyone reads;
 `snapshot-text.ts` (needs `./scripts/build-vidyut-native.sh` and
 `bun scripts/import-mw-gloss.ts` once in a container); `build-texts.ts`, wait for it to end;
 `carry-readings.ts <text>`; `snapshot-text.ts` again. The draft is made once, before the
