@@ -366,7 +366,7 @@ drona-7-134-25:
         a: लङ् प्रथमपुरुष बहुवचन आत्मनेपद
         gloss: shone
 drona-7-134-26:
-  अपिबन्सूत:
+  अपिबन्सूतपुत्रस्य:
     split:
       - form: अपिबन्
         lemma: पा
@@ -374,20 +374,18 @@ drona-7-134-26:
         gloss: drank
       - form: सूत
         lemma: सूत
-        a: सम्बोधन एकवचन पुंलिङ्ग
-        gloss: O charioteer
+        member: true
+        gloss: charioteer
+      - form: पुत्रस्य
+        lemma: पुत्र
+        a: षष्ठी एकवचन पुंलिङ्ग
+        gloss: of the son (Karṇa)
   भुजङ्गाः:
     split:
       - form: भुजङ्गाः
         lemma: भुजंग
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: serpents
-  पुत्रस्य:
-    split:
-      - form: पुत्रस्य
-        lemma: पुत्र
-        a: षष्ठी एकवचन पुंलिङ्ग
-        gloss: of the son (Karṇa)
 drona-7-134-27:
   प्रसर्पमाणा:
     split:
@@ -518,6 +516,22 @@ drona-7-135-2:
         lemma: उत्सह्
         a: लट् प्रथमपुरुष एकवचन आत्मनेपद
         gloss: is able
+  कर्णसमं:
+    split:
+      - form: कर्ण
+        lemma: कर्ण
+        member: true
+        gloss: Karṇa
+      - form: समम्
+        lemma: सम
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: equal
+  योधं:
+    split:
+      - form: योधम्
+        lemma: योध
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: warrior
   जल्पतो:
     split:
       - form: जल्पतः
@@ -631,6 +645,24 @@ drona-7-135-12:
         lemma: एक
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: alone
+  कस्तमार्च्छेज्जिजीविषुः:
+    split:
+      - form: कः
+        lemma: किम्
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: who? which?
+      - form: तम्
+        lemma: तद्
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: he, that
+      - form: आर्च्छेत्
+        lemma: आर्छ्
+        a: विधिलिङ् प्रथमपुरुष एकवचन परस्मैपद
+        gloss: should go to
+      - form: जिजीविषुः
+        lemma: जिजीविषु
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: wishing to live
 drona-7-135-13:
   स्थातुमुत्सहतेऽग्रतः:
     split:
@@ -925,7 +957,7 @@ drona-7-135-33:
         a: द्वितीया बहुवचन पुंलिङ्ग
         gloss: led by
 drona-7-135-34:
-  विसृजन्विशिखांस्तीक्ष्णान्स्वर्णपुङ्खांञ्छिलाशितान्:
+  विसृजन्विशिखांस्तीक्ष्णान्स्वर्णपुङ्खाञ्छिलाशितान्:
     split:
       - form: विसृजन्
         lemma: विसृज्
@@ -1082,8 +1114,12 @@ drona-7-136-6:
         lemma: व्यध्
         a: अव्यय क्त्वा
         gloss: having pierced
-  पुत्रस्य:
+  सूतपुत्रस्य:
     split:
+      - form: सूत
+        lemma: सूत
+        member: true
+        gloss: charioteer
       - form: पुत्रस्य
         lemma: पुत्र
         a: षष्ठी एकवचन पुंलिङ्ग
@@ -1983,6 +2019,28 @@ drona-7-139-23:
         lemma: क्षय
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: destruction
+  सवर्मध्वजशस्त्रैश्च:
+    split:
+      - form: स
+        lemma: स
+        member: true
+        gloss: with
+      - form: वर्म
+        lemma: वर्मन्
+        member: true
+        gloss: armour
+      - form: ध्वज
+        lemma: ध्वज
+        member: true
+        gloss: banner
+      - form: शस्त्रैः
+        lemma: शस्त्र
+        a: तृतीया बहुवचन पुंलिङ्ग
+        gloss: weapons
+      - form: च
+        lemma: च
+        a: अव्यय
+        gloss: and
   पतितैः:
     split:
       - form: पतितैः
@@ -2800,6 +2858,16 @@ drona-7-139-62:
         a: तृतीया बहुवचन पुंलिङ्ग
         gloss: with arrows
 drona-7-139-63:
+  सोऽपसृत्य:
+    split:
+      - form: सः
+        lemma: तद्
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: he, that
+      - form: अपसृत्य
+        lemma: अपसृ
+        a: अव्यय ल्यप्
+        gloss: having moved away
   युधामन्यो:
     split:
       - form: युधामन्योः
@@ -3356,7 +3424,7 @@ drona-7-139-91:
         lemma: कुन्ती
         a: षष्ठी एकवचन स्त्रीलिङ्ग
         gloss: of Kuntī
-  धनुषोग्रेण:
+  धनुषोऽग्रेण:
     split:
       - form: धनुषः
         lemma: धनुस्
@@ -4221,20 +4289,12 @@ drona-7-140-12:
         a: षष्ठी एकवचन पुंलिङ्ग क्त
         gloss: striving
 drona-7-140-13:
-  वैकर्त:
+  वैकर्तनपीडितं:
     split:
-      - form: वैकर्त
-        lemma: वैकर्त
-        a: सम्बोधन एकवचन पुंलिङ्ग
+      - form: वैकर्तन
+        lemma: वैकर्तन
+        member: true
         gloss: Vaikartana (Karṇa)
-  न:
-    split:
-      - form: न
-        lemma: न
-        a: अव्यय
-        gloss: not
-  पीडितं:
-    split:
       - form: पीडितम्
         lemma: पीडित
         a: द्वितीया एकवचन पुंलिङ्ग
@@ -5268,6 +5328,16 @@ drona-7-142-2:
         lemma: कौरव्य
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: the Kauravya (Bhūriśravas)
+  प्राप्तोऽसि:
+    split:
+      - form: प्राप्तः
+        lemma: प्राप्त
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: arrived
+      - form: असि
+        lemma: अस्
+        a: लट् मध्यमपुरुष एकवचन परस्मैपद
+        gloss: you are
   चक्षुर्विषयमित्युत:
     split:
       - form: चक्षुः
@@ -5684,6 +5754,16 @@ drona-7-142-23:
         lemma: अपर
         a: द्वितीया बहुवचन पुंलिङ्ग
         gloss: other
+  शिनिपुङ्गवम्:
+    split:
+      - form: शिनि
+        lemma: शिनि
+        member: true
+        gloss: Śini
+      - form: पुङ्गवम्
+        lemma: पुंगव
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: bull, chief
 drona-7-142-24:
   तानस्य:
     split:
