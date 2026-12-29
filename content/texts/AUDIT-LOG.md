@@ -927,3 +927,26 @@ Harivaṃśa's reading of another line, and is mended.
 **Our Sanskrit.** 175 plain misprints that the two passes reported are corrected, with their analyses.
 Many are one word printed as two (निः श्वसन् for निःश्वसन्), which the page had shown as two scraps.
 Readings that differ from Nīlakaṇṭha's and may be right stand as printed.
+
+## 2026-12-29 · mahabharata-07-drona, read through twice
+
+The whole parvan: 86,650 words in 200 chapters (137 and 138 are missing from our source). Both
+readers had Nīlakaṇṭha's notes where we found them.
+
+**Second reading.** It corrected 0.8% of the words in cut or analysis and 1.9% in the gloss alone.
+The worst batch had 1.4% and 6.1%.
+
+**Blind sample.** 45 verses at random, 390 words. The reader was sure of five faults: an active verb
+marked passive, a च that is not there, an adjective taken for a compound's member, युधि given as
+masculine twice, and a misprint. Of six doubts, four were accepted. All are corrected.
+
+**What a search showed.** युधि was masculine in some 440 places in all our texts, and दिव् in 143,
+because the analyser lists that gender first. A rule now makes them feminine. Every other noun was
+compared with the genders Monier-Williams gives: fewer than one in 400 differed, and many of those are
+right. The wrong ones in this parvan are corrected.
+
+**The printed line.** 50 more misprints were found by putting each analysis together again
+(गिरिविवाचलः for गिरिरिवाचलः). 134 words stood without a space between them (तथाहि for तथा हि)
+and are now apart, each with its own reading. The other parvans have the same fault.
+
+**Doubts.** 56 lines, in `content/texts/mahabharata-07-drona/doubts.txt`.

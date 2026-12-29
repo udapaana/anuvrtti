@@ -83,7 +83,9 @@ function correctTitles(t: TextSource): TextSource {
  * right in the printed line. Keyed by section id, then the word exactly as
  * text.yaml prints it ("#n" for a repeat, as overrides key words). One word
  * becomes one word, or none: `to: ""` drops a printed token — the stray half of
- * a word the edition broke in two, whose other half takes the whole word. See content/texts/OVERRIDES.md.
+ * a word the edition broke in two, whose other half takes the whole word. Where
+ * the edition ran words together, `to` has them apart, with spaces, and each
+ * is then a word of the section. See content/texts/OVERRIDES.md.
  */
 export type Correction = { to: string; note?: string };
 export type Corrections = Record<string, Record<string, Correction>>;
@@ -94,7 +96,7 @@ export function readCorrections(id: string): Corrections {
 /** Apply corrections to a text; what cannot be applied is a problem, not a throw. */
 export function correctText(t: TextSource, c: Corrections): {
   text: TextSource; problems: string[];
-  /** section id → each printed word's index in the corrected section (null: dropped), and the word a dropped one went to */
+  /** section id → each printed word's index in the corrected section, the first where it was divided (null: dropped), and the word a dropped one went to */
   maps: Record<string, { to: (number | null)[]; into: Record<number, number> }>;
 } {
   const problems: string[] = [];
@@ -109,9 +111,8 @@ export function correctText(t: TextSource, c: Corrections): {
     const at = new Map<number, Correction>();
     for (const [k, v] of Object.entries(sc)) {
       const i = keys.indexOf(k);
-      const to = typeof v?.to === 'string' ? v.to.trim() : '';
+      const to = typeof v?.to === 'string' ? v.to.trim().replace(/\s+/g, ' ') : '';
       if (i < 0) problems.push(`${s.id}/${k}: corrections.yaml names no word of the text`);
-      else if (/\s/.test(to)) problems.push(`${s.id}/${k}: corrections.yaml — \`to\` must be one word, or "" to drop it`);
       else if (to === k.replace(/#\d+$/, '')) problems.push(`${s.id}/${k}: corrections.yaml — \`to\` is the printed word`);
       else at.set(i, { to, ...(v.note ? { note: v.note } : {}) });
     }
@@ -135,7 +136,8 @@ export function correctText(t: TextSource, c: Corrections): {
     }
     const to: (number | null)[] = [];
     let k = 0;
-    words.forEach((_, i) => to.push(dropped(i) ? null : k++));
+    const count = (i: number) => at.get(i)?.to.split(' ').length ?? 1;
+    words.forEach((_, i) => { to.push(dropped(i) ? null : k); if (!dropped(i)) k += count(i); });
     maps[s.id] = { to, into };
     const printed: NonNullable<Section['printed']> = {};
     words.forEach((w, i) => {
@@ -144,7 +146,7 @@ export function correctText(t: TextSource, c: Corrections): {
       if (!at.has(i) && !pieces.length) return;
       const all = [i, ...pieces].sort((x, y) => x - y);
       const note = at.get(i)?.note ?? pieces.map((d) => at.get(d)?.note).find(Boolean);
-      printed[to[i]!] = { word: all.map((j) => words[j]).join(' '), ...(note ? { note } : {}) };
+      for (let j = 0; j < count(i); j++) printed[to[i]! + j] = { word: all.map((x) => words[x]).join(' '), ...(note ? { note } : {}) };
     });
     let n = 0;
     // linesOf trims and wordsOf splits on whitespace, so \S+ counts the same words

@@ -137,6 +137,13 @@ function mwFor(lex: Snapshot['lexicon'], a: Analysis): MwEntry {
 const gerund = (a: Analysis, form: string): Analysis => (a.कृत् === 'क्त्वा' && /य$/.test(form) ? { ...a, कृत्: 'ल्यप्' } : a);
 
 /**
+ * युधि "in battle" and दिव् "sky" are feminine. vidyut lists the masculine
+ * first: युध् "fighter", never meant in this form, and the Vedic दिव्.
+ */
+const feminine = (a: Analysis, form: string): Analysis =>
+  a.लिङ्ग === 'पुंलिङ्ग' && (form === 'युधि' || (a.lemma === 'दिव्' && !a.कृत्)) ? { ...a, लिङ्ग: 'स्त्रीलिङ्ग' } : a;
+
+/**
  * चानश् (habit, age, ability: 3.2.129) and the ordinary present participle
  * शानच् spell alike (कुर्वाणः), and vidyut lists चानश् first. Where it offers
  * शानच् for the same lemma, case, number and gender, that is the reading.
@@ -246,7 +253,7 @@ export function resolveText(id: string, only?: Set<string>, mending = false): Re
       }
       const outPadas: OutPada[] = resolved.map((r) => {
         padas++;
-        const a = r.a && gerund(r.a, r.form);
+        const a = r.a && feminine(gerund(r.a, r.form), r.form);
         if (r.spec?.gloss) kinds.add('gloss');
         if (r.spec?.note) kinds.add('note');
         if (!a) {
