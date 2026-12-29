@@ -353,6 +353,16 @@ drona-7-194-20:
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: others
 drona-7-194-21:
+  स्वस्रीयांश्च:
+    split:
+      - form: स्वस्रीयान्
+        lemma: स्वस्रीय
+        a: द्वितीया बहुवचन पुंलिङ्ग
+        gloss: sister's sons
+      - form: च
+        lemma: च
+        a: अव्यय
+        gloss: and
   सम्बन्धिनस्तथाऽन्ये:
     split:
       - form: सम्बन्धिनः
@@ -806,16 +816,20 @@ drona-7-194-47:
         lemma: इव
         a: अव्यय
         gloss: like, as if
-  बभूवुर्गतचेतसाः:
+  बभूवुर्गतचेतसः:
     split:
       - form: बभूवुः
         lemma: भू
         a: लिट् प्रथमपुरुष बहुवचन परस्मैपद
         gloss: became
-      - form: गतचेतसाः
-        lemma: गतचेतस
+      - form: गत
+        lemma: गत
+        member: true
+        gloss: gone
+      - form: चेतसः
+        lemma: चेतस्
         a: प्रथमा बहुवचन पुंलिङ्ग
-        gloss: bereft of their senses
+        gloss: senses
 drona-7-194-48:
   पाण्डुपुत्राणामिदं:
     split:
@@ -2915,16 +2929,16 @@ drona-7-197-24:
         lemma: एतद्
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: this
-  कौरवार्यं:
+  कौरवार्थं:
     split:
       - form: कौरव
         lemma: कौरव
         member: true
         gloss: Kaurava
-      - form: आर्यम्
-        lemma: आर्य
-        a: द्वितीया एकवचन पुंलिङ्ग
-        gloss: the noble
+      - form: अर्थम्
+        lemma: अर्थम्
+        a: अव्यय
+        gloss: for the sake of
 drona-7-197-25:
   प्रहृष्टरोमकूपाः:
     split:
@@ -3063,7 +3077,7 @@ drona-7-197-31:
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: this
 drona-7-197-32:
-  येनोच्चैः:
+  येनोच्चैःश्रवसा:
     split:
       - form: येन
         lemma: यद्
@@ -3073,8 +3087,6 @@ drona-7-197-32:
         lemma: उच्चैस्
         member: true
         gloss: high
-  श्रवसा:
-    split:
       - form: श्रवसा
         lemma: श्रवस्
         a: तृतीया एकवचन पुंलिङ्ग
@@ -3306,7 +3318,7 @@ drona-7-197-40:
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: the mighty one
 drona-7-197-43:
-  ग्रस्तमाचार्य:
+  ग्रस्तमाचार्यपुत्रेण:
     split:
       - form: ग्रस्तम्
         lemma: ग्रस्त
@@ -3316,6 +3328,10 @@ drona-7-197-43:
         lemma: आचार्य
         member: true
         gloss: teacher
+      - form: पुत्रेण
+        lemma: पुत्र
+        a: तृतीया एकवचन पुंलिङ्ग
+        gloss: by the son
 drona-7-197-44:
   सौहार्दं:
     split:
@@ -3593,6 +3609,12 @@ drona-7-198-3:
         lemma: गम्
         a: प्रथमा एकवचन पुंलिङ्ग क्त
         gloss: gone to
+  पार्थ:
+    split:
+      - form: पार्थ
+        lemma: पार्थ
+        a: सम्बोधन एकवचन पुंलिङ्ग
+        gloss: O Pārtha (Arjuna)
 drona-7-198-4:
   क्षतत्राता:
     split:
@@ -5847,8 +5869,12 @@ drona-7-199-47:
         a: प्रथमा एकवचन पुंलिङ्ग क्त
         gloss: shaken
 drona-7-199-48:
-  श्वस्य:
+  विनिःश्वस्य:
     split:
+      - form: विनिः
+        lemma: विनिस्
+        a: अव्यय
+        gloss: out
       - form: श्वस्य
         lemma: विनिःश्वस्
         a: अव्यय ल्यप्
@@ -6507,12 +6533,16 @@ drona-7-200-9:
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: fierce
 drona-7-200-10:
-  द्रोण:
+  द्रोणपुत्रेण:
     split:
       - form: द्रोण
         lemma: द्रोण
         member: true
         gloss: Droṇa
+      - form: पुत्रेण
+        lemma: पुत्र
+        a: तृतीया एकवचन पुंलिङ्ग
+        gloss: by the son
   पाण्डुपाञ्चाला:
     split:
       - form: पाण्डु

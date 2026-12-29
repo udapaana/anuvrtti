@@ -669,7 +669,7 @@ drona-7-112-34:
         a: लृट् उत्तमपुरुष एकवचन परस्मैपद
         gloss: I shall follow
 drona-7-112-35:
-  सुमहानाग:
+  सुमहानागा:
     split:
       - form: सुमहा
         lemma: सुमहत्
@@ -1226,7 +1226,7 @@ drona-7-112-60:
         lemma: शीघ्रगामिन्
         a: द्वितीया बहुवचन पुंलिङ्ग
         gloss: swift-going
-  संहृष्टमनसो:
+  संहृष्टमनसोऽव्यग्रान्विधिवत्कल्पितान्रथे:
     split:
       - form: संहृष्ट
         lemma: संहृष्
@@ -1234,10 +1234,8 @@ drona-7-112-60:
         gloss: delighted
       - form: मनसः
         lemma: मनस्
-        gloss: minded
         a: द्वितीया बहुवचन पुंलिङ्ग
-  ऽव्यग्रान्विधिवत्कल्पितान्रथे:
-    split:
+        gloss: minded
       - form: अव्यग्रान्
         lemma: अव्यग्र
         a: द्वितीया बहुवचन पुंलिङ्ग
@@ -2016,8 +2014,12 @@ drona-7-113-14:
         a: अव्यय क्त्वा
         gloss: having seen
 drona-7-113-15:
-  पश्यन्मोहितास्तस्य:
+  बहुधाऽपश्यन्मोहितास्तस्य:
     split:
+      - form: बहुधा
+        lemma: बहुधा
+        a: अव्यय
+        gloss: in many ways
       - form: अपश्यन्
         lemma: दृश्
         a: लङ् प्रथमपुरुष बहुवचन परस्मैपद
@@ -2221,16 +2223,16 @@ drona-7-113-21:
         lemma: विशुभ्
         a: लङ् प्रथमपुरुष बहुवचन आत्मनेपद
         gloss: shone
-  गतसत्वा:
+  गतसत्त्वा:
     split:
       - form: गत
         lemma: गत
         member: true
         gloss: gone
-      - form: सत्वाः
+      - form: सत्त्वाः
         lemma: सत्त्व
         a: प्रथमा बहुवचन पुंलिङ्ग
-        gloss: whose life
+        gloss: life
   प्रमृष्टा:
     split:
       - form: प्रमृष्टाः
@@ -2829,14 +2831,12 @@ drona-7-113-67:
         lemma: संनुद्
         a: लङ् प्रथमपुरुष एकवचन परस्मैपद णिच्
         gloss: urged on
-  व्यपेत:
+  व्यपेतभीरमित्राणामावहत्सुमहद्भयम्:
     split:
       - form: व्यपेतः
         lemma: व्यपे
         a: प्रथमा एकवचन पुंलिङ्ग क्त
         gloss: gone away
-  भीरमित्राणामावहत्सुमहद्भयम्:
-    split:
       - form: भीः
         lemma: भी
         a: प्रथमा एकवचन पुंलिङ्ग
@@ -2851,12 +2851,12 @@ drona-7-113-67:
         gloss: brought
       - form: सुमहत्
         lemma: सुमहत्
-        gloss: very great
         a: द्वितीया एकवचन नपुंसकलिङ्ग
+        gloss: very great
       - form: भयम्
         lemma: भय
-        gloss: fear
         a: द्वितीया एकवचन नपुंसकलिङ्ग
+        gloss: fear
 drona-7-113-68:
   सात्यकिश्चात्यगात्तस्मात्स:
     split:
@@ -4251,6 +4251,24 @@ drona-7-114-51:
         lemma: निर्गुणता
         a: द्वितीया एकवचन स्त्रीलिङ्ग
         gloss: lack of virtue
+  बहून्मनुजाधिपसत्तम:
+    split:
+      - form: बहून्
+        lemma: बहु
+        a: द्वितीया बहुवचन पुंलिङ्ग
+        gloss: many
+      - form: मनुज
+        lemma: मनुज
+        member: true
+        gloss: man
+      - form: अधिप
+        lemma: अधिप
+        member: true
+        gloss: lord
+      - form: सत्तम
+        lemma: सत्तम
+        a: सम्बोधन एकवचन पुंलिङ्ग
+        gloss: O best
 drona-7-114-53:
   युद्धं:
     split:
@@ -4877,7 +4895,7 @@ drona-7-115-12:
         a: षष्ठी एकवचन
         gloss: your
 drona-7-115-14:
-  रथाश्वद्वि:
+  रथाश्वद्विपसङ्कुलम्:
     split:
       - form: रथ
         lemma: रथ
@@ -4887,16 +4905,10 @@ drona-7-115-14:
         lemma: अश्व
         member: true
         gloss: horse
-      - form: द्वि
-        lemma: द्विप
-        a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: elephant (dvipa)
-  पसङ्कुलम्:
-    split:
-      - form: प
+      - form: द्विप
         lemma: द्विप
         member: true
-        gloss: (end of dvipa)
+        gloss: elephant
       - form: सङ्कुलम्
         lemma: संकुल
         a: द्वितीया एकवचन नपुंसकलिङ्ग
@@ -5792,7 +5804,7 @@ drona-7-115-62:
         lemma: एव
         a: अव्यय
         gloss: just, only, indeed
-  क्रुद्धा:
+  क्रुद्धाः:
     split:
       - form: क्रुद्धाः
         lemma: क्रुध्

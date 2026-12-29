@@ -1201,8 +1201,14 @@ drona-7-64-9:
     split:
       - form: मूलम्
         lemma: मूल
-        gloss: root
         a: द्वितीया एकवचन नपुंसकलिङ्ग
+        gloss: root
+  च#2:
+    split:
+      - form: च
+        lemma: च
+        a: अव्यय
+        gloss: and
   सुस्वादु:
     split:
       - form: सुस्वादु
@@ -1382,8 +1388,12 @@ drona-7-64-14:
         a: सप्तमी एकवचन पुंलिङ्ग
         gloss: at the sacrifice
 drona-7-64-15:
-  दण्डकोशनिचयान्ब्राह्मणेभ्यो:
+  सदण्डकोशनिचयान्ब्राह्मणेभ्यो:
     split:
+      - form: स
+        lemma: स
+        member: true
+        gloss: with
       - form: दण्ड
         lemma: दण्ड
         member: true
@@ -2818,6 +2828,12 @@ drona-7-67-7:
         lemma: सहस्रशस्
         a: अव्यय
         gloss: by thousands
+  ततः:
+    split:
+      - form: ततः
+        lemma: ततस्
+        a: अव्यय
+        gloss: then; thence; therefore
   निष्कानेव:
     split:
       - form: निष्कान्
@@ -7248,6 +7264,12 @@ drona-7-72-10:
         lemma: किम्
         a: अव्यय
         gloss: why
+  नु:
+    split:
+      - form: नु
+        lemma: नु
+        a: अव्यय
+        gloss: (asking) now
   वाक्च:
     split:
       - form: वाक्
@@ -7807,7 +7829,7 @@ drona-7-72-31:
         lemma: प्रिय
         gloss: dear
         a: द्वितीया एकवचन पुंलिङ्ग
-  कोवधीत्कालमोहितः:
+  कोऽवधीत्कालमोहितः:
     split:
       - form: कः
         lemma: किम्
@@ -8526,9 +8548,9 @@ drona-7-72-62:
         lemma: रण
         a: सप्तमी एकवचन पुंलिङ्ग
         gloss: in battle
-  विनङ्क्षति:
+  विनङ्क्ष्यति:
     split:
-      - form: विनङ्क्षति
+      - form: विनङ्क्ष्यति
         lemma: विनश्
         a: लृट् प्रथमपुरुष एकवचन परस्मैपद
         gloss: will perish
@@ -9254,14 +9276,14 @@ drona-7-73-15:
         lemma: अग्र
         a: तृतीया द्विवचन नपुंसकलिङ्ग
         gloss: with the tips
-  गतसत्वौ:
+  गतसत्त्वौ:
     split:
       - form: गत
         lemma: गत
         member: true
         gloss: gone
-      - form: सत्वौ
-        lemma: सत्व
+      - form: सत्त्वौ
+        lemma: सत्त्व
         a: प्रथमा द्विवचन पुंलिङ्ग
         gloss: whose spirit (is)
   महीं:
@@ -10945,9 +10967,9 @@ drona-7-74-15:
         lemma: अपि
         a: अव्यय
         gloss: even
-  विभ्येत्पुरन्दरः:
+  बिभ्येत्पुरन्दरः:
     split:
-      - form: विभ्येत्
+      - form: बिभ्येत्
         lemma: भी
         a: विधिलिङ् प्रथमपुरुष एकवचन परस्मैपद
         gloss: would fear
@@ -11226,6 +11248,24 @@ drona-7-74-32:
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: impermanent
 drona-7-74-33:
+  कालेन:
+    split:
+      - form: कालेन
+        lemma: काल
+        a: तृतीया एकवचन पुंलिङ्ग
+        gloss: by Time
+  स्वैः:
+    split:
+      - form: स्वैः
+        lemma: स्व
+        a: तृतीया बहुवचन नपुंसकलिङ्ग
+        gloss: own
+  स्वैः#2:
+    split:
+      - form: स्वैः
+        lemma: स्व
+        a: तृतीया बहुवचन नपुंसकलिङ्ग
+        gloss: own
   कर्मभिरन्विताः:
     split:
       - form: कर्मभिः
@@ -11236,22 +11276,6 @@ drona-7-74-33:
         lemma: अन्वि
         a: प्रथमा बहुवचन पुंलिङ्ग क्त
         gloss: accompanied by
-  कालेन:
-    split:
-      - form: कालेन
-        lemma: काल
-        a: तृतीया एकवचन पुंलिङ्ग
-        gloss: by Time
-  स्वैःस्वैः:
-    split:
-      - form: स्वैः
-        lemma: स्व
-        gloss: own
-        a: तृतीया बहुवचन नपुंसकलिङ्ग
-      - form: स्वैः
-        lemma: स्व
-        gloss: own
-        a: तृतीया बहुवचन नपुंसकलिङ्ग
 drona-7-74-34:
   याँल्लोकान्प्राप्नुवन्ति:
     split:
@@ -11267,6 +11291,16 @@ drona-7-74-34:
         lemma: प्राप्
         a: लट् प्रथमपुरुष बहुवचन परस्मैपद
         gloss: obtain
+  क्षत्रधर्माश्रिता:
+    split:
+      - form: क्षत्रधर्म
+        lemma: क्षत्रधर्म
+        member: true
+        gloss: the Kṣatriya's duty
+      - form: आश्रिताः
+        lemma: आश्रि
+        a: प्रथमा बहुवचन पुंलिङ्ग क्त
+        gloss: taken refuge in
 drona-7-74-36:
   प्रहर्षः:
     split:
