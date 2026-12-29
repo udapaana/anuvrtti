@@ -6,10 +6,11 @@
  *
  * A misprint is mended in corrections.yaml after the word has been read, and the
  * analysis may keep the misprint: शक्नोमि analysed as शक्नोति, a dropped letter
- * still listed as a word. Four things are reported:
+ * still listed as a word. Five things are reported:
  *   lost    a consonant of the word that none of its parts has
  *   extra   a consonant of a part that the word does not have
  *   stale   a part that fits the printed word and not the corrected one
+ *   nearer  parts that, run together, are nearer the printed word than the corrected one
  *   letter  a word that begins with a vowel sign
  * `lost` and `extra` have false alarms, where sandhi changes more than they know.
  */
@@ -24,6 +25,15 @@ function within(a: string, b: string): boolean {
   let i = 0;
   for (const c of a) { i = b.indexOf(c, i) + 1; if (!i) return false; }
   return true;
+}
+/** the fewest letters to change to turn `p` into `t` */
+function apart(p: string, t: string): number {
+  let m = Array.from({ length: t.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= p.length; i++) {
+    const q = m; m = [i];
+    for (let j = 1; j <= t.length; j++) m.push(Math.min(q[j] + 1, m[j - 1] + 1, q[j - 1] + (p[i - 1] === t[j - 1] ? 0 : 1)));
+  }
+  return m[t.length];
 }
 const nasal = (z: string) => z.replace(/[ङञणनम]्(?=[क-ह])|म्$/g, 'ं');
 const end = (w: string) => (/(ः|ो|[शषस]्)$/.test(w) ? 'ः' : /(ं|म्)$/.test(w) ? 'ं' : '');
@@ -50,6 +60,10 @@ for (const id of process.argv.slice(2)) {
           const g = nasal(f.replace(/(ः|म्|न्|त्|क्|ं)$/, '')), z = [g, g.slice(1), g.slice(0, -1), g.slice(1, -1)].filter(Boolean);
           return z.some((q) => P.includes(q)) && !z.some((q) => W.includes(q));
         });
+        if (!/\s/.test(String(c.to)) && c.to) {
+          const f = iast(forms.join('')), near = (z: string) => apart(f, iast(z).replace(/'/g, ''));
+          if (near(printed.replace(/#\d+$/, '')) < near(w.surface)) why.push('nearer');
+        }
         const last = forms.at(-1) ?? '', e = end(w.surface);
         if (bad || (e && last.endsWith('ः') !== (e === 'ः') && !/([सर]्|ो)$/.test(last))) why.push('stale');
       }
