@@ -563,22 +563,16 @@ sabha-2-83-20:
         lemma: पाण्डव
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: the Pāṇḍava (Yudhiṣṭhira)
-  ब्रह्मपुरः:
+  ब्रह्मपुरःसरः:
     split:
       - form: ब्रह्म
         lemma: ब्रह्मन्
         member: true
         gloss: brahmins
-      - form: पुरः
-        lemma: पुरस्
-        a: अव्यय
-        gloss: in front
-  सरः:
-    split:
-      - form: सरः
-        lemma: सर
+      - form: पुरःसरः
+        lemma: पुरःसर
         a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: going (पुरःसर 'preceded by')
+        gloss: preceded by
 sabha-2-83-21:
   चक्रुर्वै:
     split:
@@ -710,18 +704,6 @@ sabha-2-83-26:
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: mounts
 sabha-2-83-27:
-  नभः:
-    split:
-      - form: नभः
-        lemma: नभस्
-        gloss: sky
-        member: true
-  स्थलम्:
-    split:
-      - form: स्थलम्
-        lemma: स्थल
-        a: द्वितीया एकवचन नपुंसकलिङ्ग
-        gloss: expanse
   संस्तूयमानः:
     split:
       - form: संस्तूयमानः
@@ -742,6 +724,16 @@ sabha-2-83-27:
         lemma: बन्दिन्
         a: तृतीया बहुवचन पुंलिङ्ग
         gloss: by bards
+  नभःस्थलम्:
+    split:
+      - form: नभः
+        lemma: नभस्
+        member: true
+        gloss: sky
+      - form: स्थलम्
+        lemma: स्थल
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
+        gloss: expanse
 sabha-2-83-28:
   पाण्डुरेणातपत्रेण:
     split:
@@ -980,20 +972,14 @@ sabha-2-83-37:
         lemma: निस्त्रिंश
         a: प्रथमा एकवचन नपुंसकलिङ्ग
         gloss: sword
-  निर्घोषनिः:
+  निर्घोषनिःस्वनम्:
     split:
       - form: निर्घोष
         lemma: निर्घोष
         member: true
         gloss: noise
-      - form: निः
-        lemma: निस्
-        a: अव्यय
-        gloss: out, forth
-  स्वनम्:
-    split:
-      - form: स्वनम्
-        lemma: स्वन
+      - form: निःस्वनम्
+        lemma: निःस्वन
         a: प्रथमा एकवचन नपुंसकलिङ्ग
         gloss: sound
 sabha-2-83-38:
@@ -2064,7 +2050,7 @@ sabha-2-84-16:
         lemma: युधिष्ठिर
         a: सम्बोधन एकवचन पुंलिङ्ग
         gloss: Yudhiṣṭhira
-  विद्वानविदुषोभ्येति:
+  विद्वानविदुषोऽभ्येति:
     split:
       - form: विद्वान्
         lemma: विद्वस्
@@ -2132,6 +2118,20 @@ sabha-2-84-19:
         lemma: प्रवृत्
         a: लोट् प्रथमपुरुष एकवचन आत्मनेपद
         gloss: let it begin
+  कोऽन्योऽस्ति:
+    split:
+      - form: कः
+        lemma: किम्
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: who? which?
+      - form: अन्यः
+        lemma: अन्य
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: other
+      - form: अस्ति
+        lemma: अस्
+        a: लट् प्रथमपुरुष एकवचन परस्मैपद
+        gloss: is
 sabha-2-84-21:
   द्यूतं:
     split:
@@ -2600,7 +2600,7 @@ sabha-2-85-14:
         lemma: जैत्र
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: victorious
-  मेघसागरनिः:
+  मेघसागरनिःस्वनः:
     split:
       - form: मेघ
         lemma: मेघ
@@ -2610,10 +2610,10 @@ sabha-2-85-14:
         lemma: सागर
         member: true
         gloss: ocean
-      - form: निः
-        lemma: निस्
-        a: अव्यय
-        gloss: forth
+      - form: निःस्वनः
+        lemma: निःस्वन
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: sound
 sabha-2-85-15:
   कुररच्छायाः:
     split:
@@ -3149,12 +3149,6 @@ sabha-2-85-38:
         lemma: निधि
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: treasure-chests
-  शताः:
-    split:
-      - form: शताः
-        lemma: शत
-        gloss: hundreds
-        a: प्रथमा बहुवचन पुंलिङ्ग
   पञ्चद्रौणिक:
     split:
       - form: पञ्चद्रौणिकः
@@ -3171,6 +3165,16 @@ sabha-2-85-38:
         lemma: आहत
         a: षष्ठी एकवचन नपुंसकलिङ्ग
         gloss: beaten
+  चतुःशताः:
+    split:
+      - form: चतुः
+        lemma: चतुर्
+        member: true
+        gloss: four
+      - form: शताः
+        lemma: शत
+        a: प्रथमा बहुवचन पुंलिङ्ग
+        gloss: hundreds
 sabha-2-85-39:
   जातरूपस्य:
     split:
@@ -3834,12 +3838,16 @@ sabha-2-86-18:
         lemma: दारुण
         a: चतुर्थी एकवचन नपुंसकलिङ्ग
         gloss: for terrible ruin
-  स्थितोऽयं:
+  तदास्थितोऽयं:
     split:
-      - form: स्थितः
-        lemma: स्था
+      - form: तत्
+        lemma: तद्
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
+        gloss: that
+      - form: आस्थितः
+        lemma: आस्था
         a: प्रथमा एकवचन पुंलिङ्ग क्त
-        gloss: set upon (it)
+        gloss: having resorted to
       - form: अयम्
         lemma: इदम्
         a: प्रथमा एकवचन पुंलिङ्ग
@@ -3896,7 +3904,7 @@ sabha-2-86-20:
         lemma: इव
         a: अव्यय
         gloss: like, as if
-  मदात्स्वयमारुजतेत्मनः:
+  मदात्स्वयमारुजतेऽऽत्मनः:
     split:
       - form: मदात्
         lemma: मद
@@ -6009,10 +6017,10 @@ sabha-2-88-38:
         a: प्रथमा एकवचन स्त्रीलिङ्ग
         gloss: too hairy
 sabha-2-88-39:
-  सुमध्यमया:
+  सुमध्यया:
     split:
-      - form: सुमध्यमया
-        lemma: सुमध्यम
+      - form: सुमध्यया
+        lemma: सुमध्य
         a: तृतीया एकवचन स्त्रीलिङ्ग
         gloss: slender-waisted
 sabha-2-88-41:
@@ -6067,10 +6075,10 @@ sabha-2-88-43:
         lemma: वक्त्र
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: faces
-  निश्वसन्त:
+  निःश्वसन्त:
     split:
-      - form: निश्वसन्तः
-        lemma: निश्वस्
+      - form: निःश्वसन्तः
+        lemma: निःश्वस्
         a: प्रथमा बहुवचन पुंलिङ्ग शतृ
         gloss: sighing
 sabha-2-88-46:
@@ -6244,7 +6252,7 @@ sabha-2-89-6:
         lemma: तद्
         a: द्वितीया एकवचन स्त्रीलिङ्ग
         gloss: that
-  वदेदुशती:
+  वदेदुशतीं:
     split:
       - form: वदेत्
         lemma: वद्
@@ -6597,6 +6605,16 @@ sabha-2-89-17:
         lemma: इदम्
         a: षष्ठी एकवचन पुंलिङ्ग
         gloss: of this one, his
+  प्रातिकामिन्को:
+    split:
+      - form: प्रातिकामिन्
+        lemma: प्रातिकामिन्
+        a: सम्बोधन एकवचन पुंलिङ्ग
+        gloss: O Prātikāmin
+      - form: कः
+        lemma: किम्
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: who?
 sabha-2-89-18:
   राज्ञा:
     split:
@@ -6829,20 +6847,6 @@ sabha-2-89-27:
         a: सप्तमी एकवचन पुंलिङ्ग
         gloss: in the world
 sabha-2-89-28:
-  त्यगात्कौरवान्वै:
-    split:
-      - form: त्यगात्
-        lemma: त्यज्
-        a: लुङ् प्रथमपुरुष एकवचन परस्मैपद
-        gloss: let it (not) abandon
-      - form: कौरवान्
-        lemma: कौरव
-        a: द्वितीया बहुवचन पुंलिङ्ग
-        gloss: the Kauravas
-      - form: वै
-        lemma: वै
-        a: अव्यय
-        gloss: indeed
   ब्रूयुर्निश्चितं:
     split:
       - form: ब्रूयुः
@@ -6859,6 +6863,24 @@ sabha-2-89-28:
         lemma: धर्म
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: dharma
+  मात्यगात्कौरवान्वै:
+    split:
+      - form: मा
+        lemma: मा
+        a: अव्यय
+        gloss: do not
+      - form: अत्यगात्
+        lemma: अती
+        a: लुङ् प्रथमपुरुष एकवचन परस्मैपद
+        gloss: let it (not) pass by
+      - form: कौरवान्
+        lemma: कौरव
+        a: द्वितीया बहुवचन पुंलिङ्ग
+        gloss: the Kauravas
+      - form: वै
+        lemma: वै
+        a: अव्यय
+        gloss: indeed
 sabha-2-89-29:
   सूतस्तद्वचो:
     split:
@@ -6995,12 +7017,12 @@ sabha-2-89-35:
         lemma: इदम्
         a: षष्ठी एकवचन स्त्रीलिङ्ग
         gloss: her
-  ब्रुवन्तः:
+  ब्रुवन्तु:
     split:
-      - form: ब्रुवन्तः
+      - form: ब्रुवन्तु
         lemma: ब्रू
-        a: प्रथमा बहुवचन पुंलिङ्ग शतृ
-        gloss: speaking
+        a: लोट् प्रथमपुरुष बहुवचन परस्मैपद
+        gloss: let them say
 sabha-2-89-36:
   सूतस्तस्य:
     split:
@@ -7481,7 +7503,13 @@ sabha-2-89-58:
         lemma: ऋते
         a: अव्यय
         gloss: except
-  तेषामभूद्दुः:
+  परिकृष्यमाणाम्:
+    split:
+      - form: परिकृष्यमाणाम्
+        lemma: परिकृष्
+        a: द्वितीया एकवचन स्त्रीलिङ्ग शानच् कर्मणि
+        gloss: being dragged about
+  तेषामभूद्दुःखमतीव:
     split:
       - form: तेषाम्
         lemma: तद्
@@ -7491,26 +7519,14 @@ sabha-2-89-58:
         lemma: भू
         a: लुङ् प्रथमपुरुष एकवचन परस्मैपद
         gloss: became
-      - form: दुः
-        lemma: दुस्
-        a: अव्यय
-        gloss: bad, ill
-  खमतीव:
-    split:
-      - form: खम्
-        lemma: ख
+      - form: दुःखम्
+        lemma: दुःख
         a: प्रथमा एकवचन नपुंसकलिङ्ग
-        gloss: state (दुःखम् 'sorrow')
+        gloss: sorrow
       - form: अतीव
         lemma: अतीव
         a: अव्यय
         gloss: exceedingly
-  परिकृष्यमाणाम्:
-    split:
-      - form: परिकृष्यमाणाम्
-        lemma: परिकृष्
-        a: द्वितीया एकवचन स्त्रीलिङ्ग शानच् कर्मणि
-        gloss: being dragged about
 sabha-2-89-59:
   विवेक्तुं:
     split:

@@ -240,12 +240,12 @@ sabha-2-1-11:
         a: षष्ठी एकवचन
         gloss: with you
 sabha-2-1-12:
-  प्रोपकारादर्थं:
+  परोपकारादर्थं:
     split:
-      - form: प्र
-        lemma: प्र
-        a: अव्यय
-        gloss: forth
+      - form: पर
+        lemma: पर
+        member: true
+        gloss: others
       - form: उपकारात्
         lemma: उपकार
         a: पञ्चमी एकवचन पुंलिङ्ग
@@ -1282,16 +1282,6 @@ sabha-2-2-19:
         a: द्वितीया एकवचन नपुंसकलिङ्ग
         gloss: whose staff (is)
 sabha-2-2-20:
-  तच्छत्रं:
-    split:
-      - form: तत्
-        lemma: तद्
-        a: द्वितीया एकवचन नपुंसकलिङ्ग
-        gloss: that
-      - form: छत्रम्
-        lemma: छत्र
-        a: द्वितीया एकवचन नपुंसकलिङ्ग
-        gloss: umbrella
   शार्ङ्गधन्वने:
     split:
       - form: शार्ङ्गधन्वने
@@ -1312,8 +1302,22 @@ sabha-2-2-20:
         lemma: निषूदन
         a: प्रथमा द्विवचन पुंलिङ्ग
         gloss: slayers
+  भीमस्तच्छत्रं:
+    split:
+      - form: भीमः
+        lemma: भीम
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: Bhīma
+      - form: तत्
+        lemma: तद्
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
+        gloss: that
+      - form: छत्रम्
+        lemma: छत्र
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
+        gloss: umbrella
 sabha-2-2-21:
-  कृष्णमृत्विक्पौरजनैर्वृता:
+  कृष्णमृत्विक्पौरजनैर्वृताः:
     split:
       - form: कृष्णम्
         lemma: कृष्ण
@@ -1556,16 +1560,16 @@ sabha-2-2-31:
         lemma: अकाम
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: unwilling
-  गोविन्दगमानसाः:
+  गोविन्दगतमानसाः:
     split:
       - form: गोविन्द
         lemma: गोविन्द
         member: true
         gloss: Govinda (Kṛṣṇa)
-      - form: ग
-        lemma: ग
+      - form: गत
+        lemma: गत
         member: true
-        gloss: gone to
+        gloss: fixed on
       - form: मानसाः
         lemma: मानस
         a: प्रथमा बहुवचन पुंलिङ्ग
@@ -1863,12 +1867,6 @@ sabha-2-3-5:
         a: षष्ठी एकवचन पुंलिङ्ग
         gloss: for the Pāṇḍava (Yudhiṣṭhira)
 sabha-2-3-6:
-  मनः:
-    split:
-      - form: मनः
-        lemma: मनस्
-        gloss: mind
-        member: true
   चित्रां:
     split:
       - form: चित्राम्
@@ -1885,6 +1883,16 @@ sabha-2-3-6:
         lemma: उग्र
         a: प्रथमा एकवचन स्त्रीलिङ्ग
         gloss: fierce
+  मनःप्रह्लादिनीं:
+    split:
+      - form: मनस्
+        lemma: मनस्
+        member: true
+        gloss: mind
+      - form: प्रह्लादिनीम्
+        lemma: प्रह्लादिन्
+        a: द्वितीया एकवचन स्त्रीलिङ्ग
+        gloss: delighting, refreshing
 sabha-2-3-7:
   निहिता:
     split:
@@ -2938,6 +2946,12 @@ sabha-2-4-5:
         lemma: युद्ध
         gloss: in battle
         a: सप्तमी एकवचन नपुंसकलिङ्ग
+  एष:
+    split:
+      - form: एष
+        lemma: एतद्
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: this
 sabha-2-4-6:
   मयः:
     split:
@@ -2945,6 +2959,12 @@ sabha-2-4-6:
         lemma: मय
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: Maya
+  बीभत्सुं:
+    split:
+      - form: बीभत्सुम्
+        lemma: बीभत्सु
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: Bībhatsu (Arjuna)
 sabha-2-4-7:
   प्रवेशनं:
     split:
@@ -3232,18 +3252,12 @@ sabha-2-4-16:
         lemma: महाशिरस्
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: Mahāśiras
-  अर्वा:
+  अर्वावसुः:
     split:
-      - form: अर्वा
-        lemma: अर्वा
-        member: true
-        gloss: Arvā- (in Arvāvasu)
-  वसुः:
-    split:
-      - form: वसुः
-        lemma: वसु
+      - form: अर्वावसुः
+        lemma: अर्वावसु
         a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: -vasu (Arvāvasu)
+        gloss: Arvāvasu
 sabha-2-4-17:
   दाल्भ्यः:
     split:
@@ -3915,12 +3929,12 @@ sabha-2-4-37:
         lemma: एव
         a: अव्यय
         gloss: just, only, indeed
-  सोमकिः:
+  सौमकिः:
     split:
-      - form: सोमकिः
-        lemma: सोमकि
+      - form: सौमकिः
+        lemma: सौमकि
         a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: son of Somaka
+        gloss: Saumaki
 sabha-2-4-38:
   कृतास्त्रश्च:
     split:
@@ -5366,28 +5380,22 @@ sabha-2-5-38:
         lemma: क्री
         a: लट् मध्यमपुरुष एकवचन परस्मैपद
         gloss: you buy
-  श्रेयसं:
-    split:
-      - form: श्रेयसम्
-        lemma: श्रेयस
-        a: द्वितीया एकवचन नपुंसकलिङ्ग
-        gloss: good (निःश्रेयस 'the highest good')
   परम्:
     split:
       - form: परम्
         lemma: पर
         a: द्वितीया एकवचन नपुंसकलिङ्ग
         gloss: highest
-  कुर्यान्निः:
+  कुर्यान्निःश्रेयसं:
     split:
       - form: कुर्यात्
         lemma: कृ
         a: विधिलिङ् प्रथमपुरुष एकवचन परस्मैपद
         gloss: would do
-      - form: निः
-        lemma: निस्
-        a: अव्यय
-        gloss: beyond (all)
+      - form: निःश्रेयसम्
+        lemma: निःश्रेयस
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
+        gloss: the highest good
 sabha-2-5-41:
   त्रिभिस्त्रिभिरविज्ञातैर्वेत्सि:
     split:
@@ -6700,12 +6708,16 @@ sabha-2-5-88:
         lemma: शी
         a: लट् मध्यमपुरुष एकवचन आत्मनेपद
         gloss: you lie
-  पुरे:
+  त्वमन्तःपुरे:
     split:
-      - form: पुरे
-        lemma: पुर
+      - form: त्वम्
+        lemma: युष्मद्
+        a: प्रथमा एकवचन
+        gloss: you
+      - form: अन्तःपुरे
+        lemma: अन्तःपुर
         a: सप्तमी एकवचन नपुंसकलिङ्ग
-        gloss: in the (inner) palace
+        gloss: in the inner palace
 sabha-2-5-89:
   कच्चिद्द्वौ:
     split:
@@ -7042,18 +7054,6 @@ sabha-2-5-100:
         lemma: अर्चा
         a: प्रथमा एकवचन स्त्रीलिङ्ग
         gloss: honour
-  नैः:
-    split:
-      - form: नैः
-        lemma: निस्
-        member: true
-        gloss: beyond (all)
-  श्रेयसी:
-    split:
-      - form: श्रेयसी
-        lemma: श्रेयस्
-        a: प्रथमा एकवचन स्त्रीलिङ्ग
-        gloss: better (naiḥśreyasī 'leading to the highest good')
   दक्षिणास्त्वं:
     split:
       - form: दक्षिणाः
@@ -7090,6 +7090,12 @@ sabha-2-5-100:
         lemma: साधु
         a: षष्ठी बहुवचन पुंलिङ्ग
         gloss: of the good
+  नैःश्रेयसी:
+    split:
+      - form: नैःश्रेयसी
+        lemma: नैःश्रेयस
+        a: प्रथमा एकवचन स्त्रीलिङ्ग
+        gloss: leading to the highest good
 sabha-2-5-101:
   कच्चिद्धर्मे:
     split:
@@ -8149,6 +8155,16 @@ sabha-2-5-132:
         lemma: वृत्
         a: लट् प्रथमपुरुष एकवचन आत्मनेपद
         gloss: acts
+  शक्रस्यैति:
+    split:
+      - form: शक्रस्य
+        lemma: शक्र
+        a: षष्ठी एकवचन पुंलिङ्ग
+        gloss: of Śakra (Indra)
+      - form: एति
+        lemma: इ
+        a: लट् प्रथमपुरुष एकवचन परस्मैपद
+        gloss: goes
 sabha-2-6-1x:
   वैशम्पायन:
     split:
@@ -8933,9 +8949,9 @@ sabha-2-7-6:
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: the Maruts
 sabha-2-7-7:
-  मरुत्त्वन्तश्च:
+  मरुत्वन्तश्च:
     split:
-      - form: मरुत्त्वन्तः
+      - form: मरुत्वन्तः
         lemma: मरुत्वत्
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: attended by the Maruts
@@ -9870,6 +9886,16 @@ sabha-2-8-8:
         lemma: तात
         a: सम्बोधन एकवचन पुंलिङ्ग
         gloss: dear one (an address of affection)
+  पूरुर्मान्धाता:
+    split:
+      - form: पूरुः
+        lemma: पूरु
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: Pūru
+      - form: मान्धाता
+        lemma: मान्धातृ
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: Māndhātṛ
 sabha-2-8-9:
   त्रसदस्युश्च:
     split:
@@ -10004,12 +10030,12 @@ sabha-2-8-12:
         lemma: सदश्व
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: Sadaśva
-  वाघ्र्यश्वः:
+  वाध्र्यश्वः:
     split:
-      - form: वाघ्र्यश्वः
-        lemma: वाघ्र्यश्व
+      - form: वाध्र्यश्वः
+        lemma: वाध्र्यश्व
         a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: Vāghryaśva
+        gloss: Vādhryaśva
   पृथुवेगः:
     split:
       - form: पृथुवेगः
@@ -10170,12 +10196,12 @@ sabha-2-8-20:
         lemma: वारिसेन
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: Vārisena
-  पुरिजिज्जनमेजयः:
+  पुरुजिज्जनमेजयः:
     split:
-      - form: पुरिजित्
-        lemma: पुरिजित्
+      - form: पुरुजित्
+        lemma: पुरुजित्
         a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: Purijit
+        gloss: Purujit
       - form: जनमेजयः
         lemma: जनमेजय
         a: प्रथमा एकवचन पुंलिङ्ग
@@ -10606,10 +10632,10 @@ sabha-2-8-32:
         lemma: तद्
         a: सप्तमी एकवचन स्त्रीलिङ्ग
         gloss: in that
-  शिंशुपपालाशास्तथा:
+  शिंशपपालाशास्तथा:
     split:
-      - form: शिंशुप
-        lemma: शिंशुपा
+      - form: शिंशप
+        lemma: शिंशपा
         member: true
         gloss: śiṃśapā tree
       - form: पालाशाः
@@ -10657,9 +10683,9 @@ sabha-2-8-35:
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: of severe austerity
 sabha-2-8-36:
-  सन्यासिनः:
+  संन्यासिनः:
     split:
-      - form: सन्यासिनः
+      - form: संन्यासिनः
         lemma: संन्यासिन्
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: renunciants
