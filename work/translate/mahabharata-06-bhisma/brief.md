@@ -1,0 +1,254 @@
+# Translating the Mahābhārata with Nīlakaṇṭha: the Bhīṣmaparvan
+
+You are translating the whole Mahābhārata into English, a parvan at a time, for a Sanskrit reader. The reader
+sees our Sanskrit and your English side by side, verse by verse, and comes to
+the English to understand the Sanskrit — not instead of it. That decides
+everything below.
+
+## What to read, in this order
+
+1. This brief, to the end.
+2. The model: `work/translate/mahabharata-01-adi/out/1.147.yaml`, a chapter of the
+   Ādiparvan, which is done: the first written, and approved. Match it. Then read `work/translate/mahabharata-04-virata/out/4.38.yaml` and `work/translate/ramayana/out/3.41.yaml` and
+   `out/3.8.yaml` beside it: the two epics are to read alike.
+3. For each part: the Sanskrit (`verses/<part>.txt`, one section a line, `id
+   Sanskrit`, pādas joined by " / "), then the commentary slice
+   (`slices/<part>.txt`).
+
+Our Sanskrit is the Kumbhakonam edition's, the southern text. The commentary is
+written on the northern text (Bombay), whose chapters are numbered otherwise and
+whose verses are sometimes fewer or in other words: find a verse in the slice by its
+words, never by its number.
+
+The slice is headed `== N.`: Nīlakaṇṭha's Bhāratabhāvadīpa (Chitrashala Press, Poona,
+1929), OCR of a printed page. One word in ten is garbled. It begins a few lines before
+the chapter and runs into the next, and has some northern verses mixed with the notes
+that ours does not have. Use only what belongs to your verses. He passes over most easy
+verses, and has long stretches of Vedānta on some; many chapters have only a few lines
+of his. A few slices may miss their chapter; if none of its verses is there, say so in your report. Where the slice has nothing on a verse, translate from the Sanskrit alone.
+
+Sections whose id ends in x (`bhisma-6-4-2x`) name the speaker: वैशम्पायन उवाच is
+"Vaiśaṃpāyana said", with no colon and no note. What is said after it stands without
+outer quotation marks; a speech within that has double ones, and a speech within the
+speech single ones.
+
+## The output
+
+`out/<part>.yaml`, one entry per section id, every id in the verses file, in
+its order, nothing else:
+
+```yaml
+"adi-1-147-1":
+  text: "Then, his upper cloth slipping, sweating and trembling, Adhiratha entered the arena, his staff his strength, as if calling out."
+  note: "N. — yaṣṭi-prāṇaḥ is a bahuvrīhi, \"whose strength (prāṇa) is only his staff of bamboo\". Adhiratha is the driver of chariots who brought Karṇa up."
+```
+
+- Quote every id and every value as a JSON string: double quotes, `\"`
+  inside. No YAML anchors, no block scalars, no comments.
+- `note` is optional. Leave it out rather than write a thin one.
+
+## The translation
+
+- Close to the Sanskrit, and in its order where English allows. A reader
+  should be able to find each word.
+- Words the Sanskrit does not have go in [brackets]: an understood subject or
+  object, a verb the Sanskrit leaves out. Not for paraphrase, and never
+  around a word the Sanskrit has.
+- Keep vocatives where they stand ("O king"). Keep epithets as epithets
+  (Pārtha, not "Arjuna"; Bhārata, not "Janamejaya"); a note says whom they name where a reader could mistake it.
+- Where our Sanskrit and the commentary's differ, follow ours unless ours will
+  not construe, and say so in a note giving both.
+- A verse that runs on into the next ends with a comma, or with a dash where the
+  break is abrupt; its note says so only where the grammar crosses over.
+- An adjective stands beside its noun in the English, so that it cannot be read with
+  another. Do not leave a row of participles hanging between commas: make a clause.
+- Not English, and found in the first draft: "met his death" (say "died"), "Having met with", "hearing her words so", "spoken to so" or "spoken to in this way",
+  "went to wonder", "how on earth" for pṛthivyām, "delighted" loose at the end.
+- A speech that runs over the end of a chapter is left open there, and opens again with
+  a quotation mark in the next.
+- Found by the blind readers of the last parvan: a small object left out (tam "him"), a noun with its
+  ca left out (vākyaṃ … ca "these words, and"), and a stray comma between a long subject and its verb.
+  Account for every word before you go on to the next verse.
+- Found by the blind readers of the Vanaparvan: an object or a command left hanging because the Sanskrit
+  order was kept too closely ("This I wish to hear, … this question"); "there" put in where the Sanskrit has
+  nothing; a tu "but" left out. Where the order makes the English hard to follow, give up the order.
+- Found by the blind readers of the Virāṭaparvan: tena, ca and tu left out, and an English word put in without
+  brackets.
+- Found by the blind readers of the Udyogaparvan: hi "for" left out, or turned into "yet"; and [brackets] so many
+  that the English stops being a sentence. Every hi, tu, ca, eva and api has its word unless English cannot bear it.
+- A proverb or a maxim (there are many here) is translated as closely as a story; do not turn it into an English saying.
+- Where the Sanskrit names a speaker or doer only by "he" and the English would be
+  unclear, name him in [brackets].
+
+### Terms
+
+Render these the same way throughout:
+
+| Sanskrit | English |
+|---|---|
+| dharma, artha, kāma | dharma; artha "wealth, aim" by the sense; desire |
+| rākṣasa, rākṣasī, asura, gandharva, yakṣa, kinnara, apsaras, nāga | kept, in small letters |
+| brāhmaṇa, dvija, dvijāti, vipra | brahmin; twice-born; twice-born; brahmin |
+| kṣatriya, vaiśya, śūdra | kept |
+| ṛṣi, muni, maharṣi, tapasvin | seer; sage; great seer; ascetic |
+| tapas | austerity (as power: "the power of his austerity") |
+| āśrama | hermitage |
+| satya | truth; satyaparākrama "whose valour is truth" |
+| vīrya, bala, tejas, parākrama | might; strength; splendour (or "power", by the sense); valour |
+| yaśas, kīrti | fame; renown |
+| māyā | illusion |
+| mahābāho | mighty-armed one |
+| puruṣavyāghra, naravyāghra; nararṣabha, puruṣarṣabha | tiger among men; bull among men |
+| rājan; nṛpa, narādhipa | king, O king; king, lord of men |
+| Kaunteya; Pāṇḍava, Kaurava, Pāñcāla; Kurunandana | son of Kuntī; kept; joy of the Kurus |
+| Bhārata, Pārtha, Dhanaṃjaya, Vṛkodara, Vāsudeva, Janārdana, Pāñcālī and other names | kept |
+| Kuruśreṣṭha, Bharatarṣabha | best of the Kurus; bull of the Bharatas |
+| sūta; sūtaputra; Sauti | sūta (kept: the driver of chariots and teller of the old stories); sūta's son; Sauti |
+| kṣetra, bīja, kṣetraja | field, seed; "born of the field", with a note the first time in a chapter |
+| ācārya, guru, upādhyāya; śiṣya | teacher (guru "elder" where a parent is meant); pupil |
+| itihāsa, purāṇa, ākhyāna | itihāsa and purāṇa kept; story |
+| parvan, adhyāya | parvan; chapter |
+| brahman (neuter); Brahmā | brahman; Brahmā or, for pitāmaha, the Grandfather |
+| sadasya; ṛtvij; hotṛ, adhvaryu, udgātṛ | member of the assembly; officiating priest; kept |
+| Takṣaka's kind: nāga, pannaga, uraga, bhujaṃga, sarpa | nāga; snake |
+| sabhā | hall; "assembly" where the people are meant |
+| sabhāsad, sabhya | member of the assembly |
+| rājasūya; digvijaya | rājasūya (kept: the sacrifice of a king's consecration); conquest of the quarters |
+| arghya; bali, kara | arghya (kept: the water of honour offered to a guest); tribute |
+| dyūta; akṣa; glaha, paṇa; kitava | dicing, game of dice; die, dice; stake; gambler |
+| dāsī, dāsa | slave |
+| samrāj, sāmrājya | emperor, empire |
+| tīrtha; tīrthayātrā | tīrtha (kept, where it is a sacred bathing-place; "ford" where it is only a crossing); pilgrimage to the tīrthas |
+| vanavāsa; ajñātavāsa | dwelling in the forest; living unknown |
+| vimāna | flying car |
+| the names of the Pāṇḍavas in hiding: Kaṅka, Ballava, Bṛhannalā, Granthika, Tantipāla, Sairandhrī | kept; a note says who it is the first time in a chapter, where a reader could forget |
+| sairandhrī (as a common noun) | sairandhrī, kept (a maid who dresses hair and works for hire) |
+| Matsya, Matsyas; Trigartas | kept: the king of the Matsyas |
+| gograha; go, godhana | seizing of the cattle; cattle (cow, where one is meant) |
+| akliṣṭakarman | whose deeds are done without strain |
+| mahāratha, ratha (of a man), atiratha | great chariot-warrior; chariot-warrior; chariot-warrior beyond compare |
+| viśāṃpati | lord of the people |
+| gadā; parigha; śakti; prāsa, tomara; khaḍga, asi | mace; iron club; spear; javelin; sword |
+| nārāca; bhalla; kṣura, kṣurapra; ardhacandra | iron arrow; broad-headed arrow; razor arrow; crescent arrow |
+| dhvaja, ketu; patākā; iṣudhi, tūṇa | banner; flag; quiver |
+| akṣauhiṇī | kept: a full army |
+| yuga; Kṛta, Tretā, Dvāpara, Kali | age; "the Kṛta age" and so on; "yuga" is kept where its length is reckoned |
+| pativratā | [wife] devoted to her husband |
+| astra; divyāstra; Pāśupata, Brahmaśiras | weapon; divine weapon; kept |
+| daiva, diṣṭa, vidhi; pauruṣa, puruṣakāra; karman | fate; a man's effort; action, deed ("action" where its fruit is spoken of) |
+| kṣamā, kṣānti; kopa, krodha, manyu | forbearance; anger ("wrath" for manyu) |
+| vrata, niyama; upavāsa | vow, observance; fast |
+| dāna; dakṣiṇā | giving, gift; dakṣiṇā (kept: the gift to the priests) |
+| agnihotra, agniṣṭoma, aśvamedha | agnihotra, agniṣṭoma kept; horse-sacrifice |
+| graha; mātṛ (in the story of Skanda) | seizer; the Mothers |
+| vyādha; mṛga | hunter; deer, or "beast" by the sense |
+| sāman, dāna, bheda, daṇḍa (the four means) | conciliation, giving, dissension, force; daṇḍa elsewhere "punishment" or "rod", by the sense |
+| nīti, naya; mantra; mantrin, amātya, saciva | policy; counsel; counsellor, minister, companion or minister by the sense |
+| dūta; saṃdhi, śama; vigraha | envoy; peace; war |
+| paṇḍita; bāla, mūḍha; prājña, dhīra | wise man; fool; wise; steadfast (or "wise", by the sense) |
+| pramāda, apramāda; dama; śama (of oneself) | heedlessness, heedfulness; self-restraint; calm |
+| lobha, moha, dambha, māna, dveṣa, matsara | greed, delusion, hypocrisy, pride, hatred, envy |
+| senā, vāhinī, camū; vyūha; skandhāvāra, śibira | army; battle array; camp |
+| ratha, atiratha and the like in the count of the warriors (rathātirathasaṃkhyāna) | as in the line on mahāratha; ardharatha "half a chariot-warrior" |
+| Hṛṣīkeśa, Keśava, Acyuta, Govinda, Mādhava, Dāśārha, Vārṣṇeya | kept |
+| Saṃjaya; Kṣattṛ | kept; Kṣattṛ (kept: Vidura) |
+| names of rivers and places | kept |
+| ātman; mokṣa; yoga; guṇa | self; release; yoga; quality |
+| ārya; āryaputra | noble one; noble husband |
+| tāta | dear one (or "father", by the sense) |
+| vānara, hari, kapi, plavaṃgama | monkey (plavaṃgama "leaping monkey" where it counts) |
+| bow, arrows: cāpa, dhanus; śara, bāṇa, sāyaka | bow; arrow |
+| yojana, krośa, muhūrta | kept, in small letters |
+| daiva, vidhi, kṛtānta | fate |
+| bhagavat | the blessed one |
+| prasāda | favour, grace |
+| svarga | heaven |
+| svayaṃvara, abhiṣeka | svayaṃvara; consecration |
+| rājya, rāṣṭra | kingship or kingdom, by the sense; realm |
+| antaḥpura | inner palace |
+| bhadram te | "good fortune to you" |
+
+Names have one spelling: Hanumān, Phalguna, Bāhlīka, Śambhu, Gāṇḍīva, Vāsudeva; Bharata for the king and his people
+("bull of the Bharatas"), Bhārata for a descendant.
+
+## Notes
+
+A note is for what the reader of the Sanskrit needs and cannot see. Three kinds:
+
+1. **N.** — what Nīlakaṇṭha says, where he settles a reading, a compound, a
+   construction or a sense: `"N. — …"`, or the letter within the sentence. Name him
+   whenever the sense you give is his. Only what is in the slice. Never invent or improve
+   on him; if the slice is too garbled to be sure, leave it out: a gloss half read and
+   filled in by guess is the fault most often found in our work. No quotation of another book from memory, unless the slice names it. Do not run your own
+   remark and his together: the verifiers have corrected this in every
+   batch so far. Give your remark first and end with "N. — …", or put a gloss of his last.
+2. **Our text** — where it will not construe, or a commentator's reading changes the
+   sense: say what each has.
+3. **Grammar worth stopping for** — an unusual form, a compound's analysis, a
+   construction that the English had to rearrange, a word with two senses that
+   the verse plays on.
+
+Not notes: how many lines a verse has; a plain misprint of our Sanskrit (जनामि for जानामि, a compound printed as two
+words): translate what is meant, and list it in your report, for it will be corrected in
+the text; a bare list of synonyms; a gloss that only repeats the English; a
+summary of the story; a sermon.
+
+Leave out his Vedānta and his hidden second senses, unless one is short and helps with
+the verse.
+
+### The Bhagavadgītā (6.25 to 6.42)
+
+The reader may know it in some other English. Translate it as you would any chapter: close, plain, word for
+word where English allows, with no famous phrase borrowed from another translation. It is the most
+read part of the whole work, so weigh every word, and account for each particle.
+
+Do not decide between the schools in the English. Where a verse can be taken in two ways and N. takes
+one, let the English keep to the words, and give his sense in a note, in one plain sentence. His commentary here is long
+and follows Śaṅkara; take from it what settles a word, a compound or a construction, and leave the
+rest. A note is worth writing on most verses that turn on a term, and on few others.
+
+| Sanskrit | English |
+|---|---|
+| yoga; yogin; yukta | yoga; yogin; "joined in yoga", "disciplined" only where yoga is not meant |
+| karman; akarman; vikarman | action; inaction; wrong action |
+| jñāna; vijñāna; buddhi | knowledge; discernment; understanding (as a principle: buddhi "the understanding") |
+| sāṃkhya | sāṃkhya, kept |
+| guṇa; sattva, rajas, tamas | quality; the three kept |
+| prakṛti; puruṣa | nature; puruṣa (kept where it is the spirit), man, person by the sense |
+| kṣetra, kṣetrajña | field, knower of the field |
+| avyakta; akṣara | the unmanifest; the imperishable |
+| ātman; paramātman; adhyātma | self; highest self; "what concerns the self" |
+| saṃnyāsa; tyāga | renunciation; giving up |
+| bhakti; bhakta | devotion; devoted, one devoted |
+| yajña; svadharma; niṣkāma | sacrifice; one's own dharma; without desire |
+| saṅga; phala; samatva | attachment; fruit; evenness |
+| dehin, śarīrin | the one in the body |
+| brahmanirvāṇa; śānti | extinction in brahman; peace |
+| oṃ tat sat | kept |
+
+Name a metre only at the end of a chapter where it changes, and only after counting
+the syllables: eleven to the quarter is triṣṭubh (upajāti), twelve jagatī (vaṃśastha).
+
+## Voice
+
+Read `docs/VOICE.md` and `docs/ENGLISH.md` once, before you begin: the text and the
+notes are held to both. What they say of teaching prose (examples, headings, explanations)
+does not concern you; what they say of sentences, figures and words does.
+
+Plain English, the register of a careful prose translation. No ornament: no
+"verily", "lo", "thee"; no word the Sanskrit does not warrant; no modern
+idiom. Short sentences where the Sanskrit allows them. The notes are spare
+and exact: say the thing once, in the fewest words that are still clear.
+Never praise the text or the commentator.
+
+## Check, then report
+
+When the files are written, check that each parses and that its ids are
+exactly the verses file's ids, in order:
+
+```bash
+bun -e 'const {parse}=require("yaml"),fs=require("fs");for(const p of process.argv.slice(1)){const w="work/translate/mahabharata-06-bhisma";const m=parse(fs.readFileSync(`${w}/out/${p}.yaml`,"utf8"));const want=fs.readFileSync(`${w}/verses/${p}.txt`,"utf8").trim().split("\n").map(l=>l.split("  ")[0]);const got=Object.keys(m);console.log(p,JSON.stringify(got)===JSON.stringify(want)?"ok":"MISMATCH",got.length,want.length)}' <part> <part> …
+```
+
+Fix any mismatch. Write no scripts of your own and start no sub-agents. End
+with the ids you are unsure of, one a line, with the reason.
