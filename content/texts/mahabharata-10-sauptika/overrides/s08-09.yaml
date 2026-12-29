@@ -919,6 +919,12 @@ sauptika-10-8-35:
         lemma: महारथ
         a: सप्तमी एकवचन पुंलिङ्ग
         gloss: the great warrior
+  सहितै:
+    split:
+      - form: सहितैः
+        lemma: सहित
+        a: तृतीया बहुवचन पुंलिङ्ग
+        gloss: together with
   सर्वैः:
     split:
       - form: सर्वैः
@@ -939,12 +945,6 @@ sauptika-10-8-35:
         lemma: तदा
         a: अव्यय
         gloss: then
-  सहितैः:
-    split:
-      - form: सहितैः
-        lemma: सहित
-        a: तृतीया बहुवचन पुंलिङ्ग
-        gloss: together with
 sauptika-10-8-36:
   भृशं:
     split:
@@ -2138,7 +2138,7 @@ sauptika-10-8-83:
         a: लङ् प्रथमपुरुष बहुवचन आत्मनेपद
         gloss: woke up
 sauptika-10-8-84:
-  सोऽच्छिनत्कस्यचित्पदौ:
+  सोऽच्छिनत्कस्यचित्पादौ:
     split:
       - form: सः
         lemma: तद्
@@ -2152,8 +2152,8 @@ sauptika-10-8-84:
         lemma: कश्चित्
         a: षष्ठी एकवचन पुंलिङ्ग
         gloss: of one man
-      - form: पदौ
-        lemma: पद
+      - form: पादौ
+        lemma: पाद
         a: द्वितीया द्विवचन पुंलिङ्ग
         gloss: both feet
   जघनं:
@@ -3177,16 +3177,18 @@ sauptika-10-8-109:
         lemma: च
         a: अव्यय
         gloss: and
-  नाजानन्तस्तथा:
+  नाजानन्त:
     split:
       - form: न
         lemma: न
         a: अव्यय
         gloss: not
-      - form: आजानन्तः
-        lemma: आज्ञा
-        a: प्रथमा बहुवचन पुंलिङ्ग शतृ
-        gloss: recognising
+      - form: अजानन्त
+        lemma: ज्ञा
+        a: लङ् प्रथमपुरुष बहुवचन आत्मनेपद
+        gloss: knew
+  तथा:
+    split:
       - form: तथा
         lemma: तथा
         a: अव्यय
@@ -4743,6 +4745,20 @@ sauptika-10-8-153:
         lemma: समक्षम्
         a: अव्यय
         gloss: before the eyes
+  तान्हन्यादपि:
+    split:
+      - form: तान्
+        lemma: तद्
+        a: द्वितीया बहुवचन पुंलिङ्ग
+        gloss: they, those
+      - form: हन्यात्
+        lemma: हन्
+        a: विधिलिङ् प्रथमपुरुष एकवचन परस्मैपद
+        gloss: should kill
+      - form: अपि
+        lemma: अपि
+        a: अव्यय
+        gloss: even, also
   मरुत्पतिः:
     split:
       - form: मरुत्पतिः
@@ -5237,7 +5253,7 @@ sauptika-10-9-6:
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: the Sātvata (Kṛtavarman)
 sauptika-10-9-7:
-  शोणितादिग्धैर्निः:
+  शोणितादिग्धैर्निःश्वसद्भिर्महारथैः:
     split:
       - form: शोणित
         lemma: शोणित
@@ -5251,8 +5267,6 @@ sauptika-10-9-7:
         lemma: निस्
         a: अव्यय
         gloss: out
-  श्वसद्भिर्महारथैः:
-    split:
       - form: श्वसद्भिः
         lemma: श्वस्
         a: तृतीया बहुवचन पुंलिङ्ग शतृ
@@ -5531,12 +5545,12 @@ sauptika-10-9-20:
         lemma: अनघ
         a: सम्बोधन एकवचन पुंलिङ्ग
         gloss: O sinless one
-  कृतिनो:
+  कृतिनं:
     split:
-      - form: कृतिनः
+      - form: कृतिनम्
         lemma: कृतिन्
-        a: षष्ठी एकवचन पुंलिङ्ग
-        gloss: of you, the skilled
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: skilled
   सूदः:
     split:
       - form: सूदः
@@ -5749,6 +5763,12 @@ sauptika-10-9-29:
         a: द्वितीया द्विवचन पुंलिङ्ग
         gloss: whose sons are slain
 sauptika-10-9-30:
+  कृतौ:
+    split:
+      - form: कृतौ
+        lemma: कृ
+        a: प्रथमा द्विवचन पुंलिङ्ग क्त
+        gloss: made
   वर्धितौ:
     split:
       - form: वर्धितौ
@@ -5761,12 +5781,16 @@ sauptika-10-9-30:
         lemma: विचर्
         gloss: will wander
         a: लृट् प्रथमपुरुष द्विवचन आत्मनेपद
-  कृतौ:
+  पृथिवीमिमाम्:
     split:
-      - form: कृतौ
-        lemma: कृ
-        a: प्रथमा द्विवचन पुंलिङ्ग क्त
-        gloss: made
+      - form: पृथिवीम्
+        lemma: पृथिवी
+        a: द्वितीया एकवचन स्त्रीलिङ्ग
+        gloss: the earth
+      - form: इमाम्
+        lemma: इदम्
+        a: द्वितीया एकवचन स्त्रीलिङ्ग
+        gloss: this
 sauptika-10-9-31:
   धिगस्तु:
     split:
@@ -6056,6 +6080,12 @@ sauptika-10-9-41:
         gloss: we go
         a: लट् उत्तमपुरुष बहुवचन परस्मैपद
 sauptika-10-9-42:
+  दुःखं:
+    split:
+      - form: दुःखम्
+        lemma: दुःख
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
+        gloss: in sorrow
   नूनं:
     split:
       - form: नूनम्
@@ -6096,18 +6126,12 @@ sauptika-10-9-42:
         lemma: कुतस्
         a: अव्यय
         gloss: whence
-  सुखं:
+  सुखम्:
     split:
       - form: सुखम्
         lemma: सुख
         a: प्रथमा एकवचन नपुंसकलिङ्ग
         gloss: happiness
-  दुःखं:
-    split:
-      - form: दुःखम्
-        lemma: दुःख
-        a: द्वितीया एकवचन नपुंसकलिङ्ग
-        gloss: in sorrow
 sauptika-10-9-43:
   समेत्य:
     split:

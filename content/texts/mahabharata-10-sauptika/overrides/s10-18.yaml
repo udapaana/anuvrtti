@@ -78,7 +78,7 @@ sauptika-10-10-4:
         lemma: सहस्र
         a: द्वितीया बहुवचन नपुंसकलिङ्ग
         gloss: thousands
-  विकृन्तद्भिर्निः:
+  विकृन्तद्भिर्निःशेषं:
     split:
       - form: विकृन्तद्भिः
         lemma: विकृत्
@@ -88,8 +88,6 @@ sauptika-10-10-4:
         lemma: निस्
         a: अव्यय
         gloss: without
-  शेषं:
-    split:
       - form: शेषम्
         lemma: शेष
         a: प्रथमा एकवचन नपुंसकलिङ्ग
@@ -1261,9 +1259,9 @@ sauptika-10-11-8:
         a: षष्ठी एकवचन स्त्रीलिङ्ग
         gloss: eyed
 sauptika-10-11-9:
-  वाहुभ्यां:
+  बाहुभ्यां:
     split:
-      - form: वाहुभ्याम्
+      - form: बाहुभ्याम्
         lemma: बाहु
         a: तृतीया द्विवचन पुंलिङ्ग
         gloss: with both arms
@@ -1933,22 +1931,6 @@ sauptika-10-12-8:
         a: अव्यय
         gloss: indeed (strengthening the prohibition)
 sauptika-10-12-9:
-  इत्युक्त्वा:
-    split:
-      - form: इति
-        lemma: इति
-        a: अव्यय
-        gloss: thus
-      - form: उक्त्वा
-        lemma: वच्
-        a: अव्यय क्त्वा
-        gloss: having said
-  गुरुः:
-    split:
-      - form: गुरुः
-        lemma: गुरु
-        a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: the teacher
   पश्चादथोक्तवान्:
     split:
       - form: पश्चात्
@@ -1973,6 +1955,20 @@ sauptika-10-12-9:
         lemma: इति
         a: अव्यय
         gloss: thus (closing a quotation or thought)
+  इत्युक्तवान्गुरुः:
+    split:
+      - form: इति
+        lemma: इति
+        a: अव्यय
+        gloss: thus
+      - form: उक्तवान्
+        lemma: वच्
+        a: प्रथमा एकवचन पुंलिङ्ग क्तवतु
+        gloss: having said
+      - form: गुरुः
+        lemma: गुरु
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: the teacher
 sauptika-10-12-10:
   शोकात्पर्यचरन्महीम्:
     split:
@@ -2829,12 +2825,36 @@ sauptika-10-12-33:
         lemma: पूर्व
         a: प्रथमा एकवचन नपुंसकलिङ्ग
         gloss: before
+  गदेन:
+    split:
+      - form: गदेन
+        lemma: गद
+        a: तृतीया एकवचन पुंलिङ्ग
+        gloss: by Gada (Kṛṣṇa's brother)
+  न#2:
+    split:
+      - form: न
+        lemma: न
+        a: अव्यय
+        gloss: not
+  साम्बेन:
+    split:
+      - form: साम्बेन
+        lemma: साम्ब
+        a: तृतीया एकवचन पुंलिङ्ग
+        gloss: by Sāmba
   प्रार्थितं:
     split:
       - form: प्रार्थितम्
         lemma: प्रार्थ्
         a: प्रथमा एकवचन नपुंसकलिङ्ग क्त
         gloss: asked for
+  न:
+    split:
+      - form: न
+        lemma: न
+        a: अव्यय
+        gloss: not
 sauptika-10-12-34:
   नोक्तपूर्वमिदं:
     split:
@@ -3516,46 +3536,6 @@ sauptika-10-13-18:
         a: लङ् प्रथमपुरुष एकवचन परस्मैपद
         gloss: called to mind
 sauptika-10-13-19:
-  दिव्यमस्त्रमुदैरयत्:
-    split:
-      - form: दिव्यम्
-        lemma: दिव्य
-        a: द्वितीया एकवचन नपुंसकलिङ्ग
-        gloss: divine
-      - form: अस्त्रम्
-        lemma: अस्त्र
-        a: द्वितीया एकवचन नपुंसकलिङ्ग
-        gloss: weapon
-      - form: उदैरयत्
-        lemma: उदीर्
-        a: लङ् प्रथमपुरुष एकवचन परस्मैपद णिच्
-        gloss: loosed
-  वाचमुत्सृज्य:
-    split:
-      - form: वाचम्
-        lemma: वाच्
-        a: द्वितीया एकवचन स्त्रीलिङ्ग
-        gloss: speech
-      - form: उत्सृज्य
-        lemma: उत्सृज्
-        a: अव्यय ल्यप्
-        gloss: having uttered
-  दारुणम्:
-    split:
-      - form: दारुणम्
-        lemma: दारुणम्
-        a: अव्यय
-        gloss: fiercely
-  अपाण्डवायेति:
-    split:
-      - form: अपाण्डवाय
-        lemma: अपाण्डव
-        a: चतुर्थी एकवचन नपुंसकलिङ्ग
-        gloss: for the destruction of the Pāṇḍavas
-      - form: इति
-        lemma: इति
-        a: अव्यय
-        gloss: thus (closing a quotation or thought)
   तामापदमासाद्य:
     split:
       - form: ताम्
@@ -3570,6 +3550,46 @@ sauptika-10-13-19:
         lemma: आसद्
         gloss: having reached
         a: अव्यय ल्यप् णिच्
+  दिव्यमस्त्रमुदैरयत्:
+    split:
+      - form: दिव्यम्
+        lemma: दिव्य
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
+        gloss: divine
+      - form: अस्त्रम्
+        lemma: अस्त्र
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
+        gloss: weapon
+      - form: उदैरयत्
+        lemma: उदीर्
+        a: लङ् प्रथमपुरुष एकवचन परस्मैपद णिच्
+        gloss: loosed
+  अपाण्डवायेति:
+    split:
+      - form: अपाण्डवाय
+        lemma: अपाण्डव
+        a: चतुर्थी एकवचन नपुंसकलिङ्ग
+        gloss: for the destruction of the Pāṇḍavas
+      - form: इति
+        lemma: इति
+        a: अव्यय
+        gloss: thus (closing a quotation or thought)
+  वाचमुत्सृज्य:
+    split:
+      - form: वाचम्
+        lemma: वाच्
+        a: द्वितीया एकवचन स्त्रीलिङ्ग
+        gloss: speech
+      - form: उत्सृज्य
+        lemma: उत्सृज्
+        a: अव्यय ल्यप्
+        gloss: having uttered
+  दारुणाम्:
+    split:
+      - form: दारुणाम्
+        lemma: दारुण
+        a: द्वितीया एकवचन स्त्रीलिङ्ग
+        gloss: dreadful
 sauptika-10-13-20:
   तदस्त्रं:
     split:
@@ -6971,22 +6991,20 @@ sauptika-10-18-4:
         a: तृतीया बहुवचन पुंलिङ्ग
         gloss: by the immortals
 sauptika-10-18-7:
-  यज्ञाङ्गानि:
+  वषट्कारोऽभवज्ज्या:
     split:
-      - form: यज्ञाङ्गानि
-        lemma: यज्ञाङ्ग
-        a: प्रथमा बहुवचन नपुंसकलिङ्ग
-        gloss: limbs of sacrifice
-  सन्नहनेऽभवन्:
-    split:
-      - form: सन्नहने
-        lemma: संनहन
-        a: सप्तमी एकवचन नपुंसकलिङ्ग
-        gloss: making firm
-      - form: अभवन्
+      - form: वषट्कारः
+        lemma: वषट्कार
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: the cry vaṣaṭ
+      - form: अभवत्
         lemma: भू
-        a: लङ् प्रथमपुरुष बहुवचन परस्मैपद
+        a: लङ् प्रथमपुरुष एकवचन परस्मैपद
         gloss: became
+      - form: ज्या
+        lemma: ज्या
+        a: प्रथमा एकवचन स्त्रीलिङ्ग
+        gloss: string
   धनुषस्तस्य:
     split:
       - form: धनुषः
@@ -6997,14 +7015,28 @@ sauptika-10-18-7:
         lemma: तद्
         a: षष्ठी एकवचन नपुंसकलिङ्ग
         gloss: of that
-  चत्वारि:
-    note: "Nīlakaṇṭha: “The four are the desire for the fruit, the ability, the knowledge, and not being debarred by the treatises; they served to make the bow firm.”"
+  यज्ञाङ्गानि:
+    split:
+      - form: यज्ञाङ्गानि
+        lemma: यज्ञाङ्ग
+        a: प्रथमा बहुवचन नपुंसकलिङ्ग
+        gloss: limbs of sacrifice
   तस्य:
     split:
       - form: तस्य
         lemma: तद्
         gloss: of it (the bow)
         a: षष्ठी एकवचन नपुंसकलिङ्ग
+  सन्नहनेऽभवन्:
+    split:
+      - form: सन्नहने
+        lemma: संनहन
+        a: सप्तमी एकवचन नपुंसकलिङ्ग
+        gloss: making firm
+      - form: अभवन्
+        lemma: भू
+        a: लङ् प्रथमपुरुष बहुवचन परस्मैपद
+        gloss: became
 sauptika-10-18-6:
   षष्टिकिष्कुप्रमाणतः:
     split:
@@ -7294,6 +7326,12 @@ sauptika-10-18-16:
         a: लङ् प्रथमपुरुष एकवचन परस्मैपद णिच्
         gloss: knocked out
 sauptika-10-18-17:
+  प्राद्रवन्त:
+    split:
+      - form: प्राद्रवन्त
+        lemma: प्रद्रु
+        a: लङ् प्रथमपुरुष बहुवचन आत्मनेपद
+        gloss: ran forth
   यज्ञाङ्गानि:
     split:
       - form: यज्ञाङ्गानि
@@ -7307,7 +7345,13 @@ sauptika-10-18-17:
         a: प्रथमा बहुवचन पुंलिङ्ग शतृ
         gloss: reeling
 sauptika-10-18-18:
-  शितिकम्ठोऽवहस्य:
+  विद्राव्य:
+    split:
+      - form: विद्राव्य
+        lemma: विद्रु
+        gloss: routing
+        a: अव्यय ल्यप् णिच्
+  शितिकण्ठोऽवहस्य:
     split:
       - form: शितिकण्ठः
         lemma: शितिकण्ठ
@@ -7329,12 +7373,6 @@ sauptika-10-18-18:
         lemma: धनुष्कोटि
         a: द्वितीया एकवचन स्त्रीलिङ्ग
         gloss: the bow's tip
-  विद्राव्य:
-    split:
-      - form: विद्राव्य
-        lemma: विद्रु
-        gloss: routing
-        a: अव्यय ल्यप् णिच्
 sauptika-10-18-19:
   वागमरैरुक्ता:
     split:
@@ -7350,6 +7388,16 @@ sauptika-10-18-19:
         lemma: वच्
         a: प्रथमा एकवचन स्त्रीलिङ्ग क्त
         gloss: spoken
+  धनुषोऽच्छिनत्:
+    split:
+      - form: धनुषः
+        lemma: धनुस्
+        a: षष्ठी एकवचन नपुंसकलिङ्ग
+        gloss: of the bow
+      - form: अच्छिनत्
+        lemma: छिद्
+        a: लङ् प्रथमपुरुष एकवचन परस्मैपद
+        gloss: cut off
   तत्सहसा:
     split:
       - form: तत्
@@ -7586,6 +7634,12 @@ sauptika-10-end-1:
         lemma: सैन्य
         a: सप्तमी एकवचन नपुंसकलिङ्ग
         gloss: the army
+  महाराजः:
+    split:
+      - form: महाराजः
+        lemma: महाराज
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: the great king
   किमकरोन्मुने:
     split:
       - form: किम्
@@ -7600,9 +7654,3 @@ sauptika-10-end-1:
         lemma: मुनि
         a: सम्बोधन एकवचन पुंलिङ्ग
         gloss: sage, ascetic
-  महाराज:
-    split:
-      - form: महाराजः
-        lemma: महाराज
-        a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: the great king
