@@ -75,15 +75,18 @@ in doubt.
 
 `bun scripts/mahabharata-text.ts <name>`; rename `text.draft.yaml` to `text.yaml`; write `[]` to
 `read.yaml`; `mend-typing.ts <text> --write` (the misprints a rule can mend; read its list first);
-`run-on.ts <text>` after the first snapshot lists the words printed without a space; read the list,
-then `put-right.ts <text> <list> --write`, before anyone reads;
 `snapshot-text.ts` (needs `./scripts/build-vidyut-native.sh` and
 `bun scripts/import-mw-gloss.ts` once in a container); `build-texts.ts`, wait for it to end;
-`carry-readings.ts <text>`; `snapshot-text.ts` again. The draft is made once, before the
-readers begin. A chapter given twice in the source goes into `LEFT_OUT`.
+`carry-readings.ts <text>`; `snapshot-text.ts` again. Then `run-on.ts <text>` lists the words
+printed without a space; read the list, drop the compounds, `put-right.ts <text> <list> --write`
+and take the snapshot once more. The draft is made once, before the readers begin. A chapter given twice in the source goes into `LEFT_OUT`.
 
 The edition's chapter summaries have misprints of their own. One agent reads them all in a pass;
 the mends go in `titles.yaml` (`'2.90': { भौमवचनम्: भीमवचनम् }`), and `text.yaml` stays as printed.
+
+**After every `put-right.ts`, take the snapshot and run `check-stale.ts <text>`.** `put-right.ts` keeps the
+old analysis, so a corrected word may still be explained as the misprint was. The check lists each
+word whose analysis does not agree with its letters.
 
 ## Redrafting within a long parvan
 

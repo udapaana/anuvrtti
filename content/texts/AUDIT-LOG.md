@@ -976,3 +976,24 @@ Mahābhārata are now divided as in the Vana and Droṇa. The list (`scripts/run
 first, and the compounds in it, some 90, were left whole (यथाश्रुतं, सहपुरन्दराः, धुरंधरः). About 25
 stray letters, most of them a क at the end of a line, are dropped. The Rāmāyaṇa, Bhāgavata and Pañcatantra still have
 such words; most of their list is compounds and vocatives, and each needs a reader.
+
+## 2026-12-29 · mahabharata-04-virata, the translation
+
+78 chapters, 3,863 sections, 1,694 notes, read with Nīlakaṇṭha. Every chapter was drafted, then
+checked in place by a second reader. Two others, who saw neither pass, read 80 random verses each.
+
+| sample | verses | with a fault | with a blemish |
+|---|---|---|---|
+| both | 160 | 5 | 11 |
+
+No verse had a wrong sense. The five faults were small words left out (तेन, च, तु) or an English word
+added without brackets. All sixteen verses are corrected, and 110 misprints of the edition that
+the translators reported are put right.
+
+## 2026-12-29 · analyses that kept a misprint
+
+When a misprint was put right in the line, the word's analysis was left as it was, so some words
+were still explained as printed: खम् read as स्वम्, a stray क listed as a part of the word.
+`scripts/check-stale.ts` compares each analysis with the letters of its word. It found about
+100 in the Vana, 40 in the other parvans and a dozen in the Bhāgavata and Rāmāyaṇa. All are mended. It also
+found 35 misprints in the condensed Mahābhārata and five in the Bhāgavata, now corrected.
