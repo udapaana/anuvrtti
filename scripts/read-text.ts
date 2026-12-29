@@ -251,9 +251,14 @@ for (const file of rest) {
   for (const [sid, sec] of got) for (const [wi, o] of sec) if (o.to) {
     const was = plain.sections.find((x) => x.id === sid)!;
     const map = correctText(plain, corr).maps[sid]?.to;
-    const pi = map ? map.indexOf(wi) : wi;
-    const key = wordKeys(was)[pi];
-    if (wordsOf(was)[pi].surface !== o.to) (corr[sid] ??= {})[key] = { to: o.to, note: 'a misprint of the edition' };
+    // a printed word may already be divided into several: the mend is then of one of them, and the others stay
+    let pi = wi;
+    if (map) { pi = -1; map.forEach((k, i) => { if (k !== null && k <= wi) pi = i; }); }
+    const key = wordKeys(was)[pi], had = corr[sid]?.[key];
+    const parts = had?.to ? had.to.trim().split(/\s+/) : [o.to];
+    if (had?.to) parts[wi - map![pi]!] = o.to;
+    const to = parts.join(' ');
+    if (wordsOf(was)[pi].surface !== to) (corr[sid] ??= {})[key] = { to, note: parts.length > 1 && had?.note ? had.note : 'a misprint of the edition' };
   }
   const after = new Map(correctText(plain, corr).text.sections.map((s) => [s.id, s]));
   const out: Record<string, any> = {};

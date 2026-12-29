@@ -1076,3 +1076,19 @@ The blemishes were awkward phrases and one lost "indeed". All are corrected. Som
 edition that the translators reported are put right, among them fifteen places where a word had dropped out
 (हते तु भीष्मे रथसत्तमे). Each corrected word was looked at, for about half still had
 the analysis of the misprint.
+
+## 2026-12-29 · mahabharata-08-karna, the translation
+
+107 chapters, 5,404 sections, 2,270 notes, read with Nīlakaṇṭha. Every chapter was drafted, then
+checked in place by a second reader. Three others, who saw neither pass, read random verses; the
+third wrote out the sense of every Sanskrit word as it compared.
+
+| sample | verses | with a fault | with a blemish |
+|---|---|---|---|
+| first and second | 160 | 0 | 10 |
+| third, word by word | 60 | 0 | 4 |
+
+The blemishes were awkward phrases, an unclear "his", and words supplied without brackets. All are
+corrected. 139 misprints of the edition that the translators reported are put right, besides 48
+found earlier by the check of the cut. Each corrected word was looked at, and 75 that still had the
+analysis of the misprint were mended.
