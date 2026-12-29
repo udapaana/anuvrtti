@@ -134,8 +134,18 @@ shalya-9-16-7:
         lemma: ईक्ष्
         a: प्रथमा द्विवचन पुंलिङ्ग शानच्
         gloss: watching
+  महाबलौ:
+    split:
+      - form: महा
+        lemma: महत्
+        member: true
+        gloss: great
+      - form: बलौ
+        lemma: बल
+        a: प्रथमा द्विवचन पुंलिङ्ग
+        gloss: strength
 shalya-9-16-8:
-  महान्महेन्द्रवज्राशनितुल्यनिः:
+  महान्महेन्द्रवज्राशनितुल्यनिःस्वनः:
     split:
       - form: महान्
         lemma: महत्
@@ -161,6 +171,10 @@ shalya-9-16-8:
         lemma: निस्
         a: अव्यय
         gloss: forth
+      - form: स्वनः
+        lemma: स्वन
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: sound
   प्रवर्षतोर्मद्रपपाण्डुवीरयोः:
     split:
       - form: प्रवर्षतोः
@@ -377,6 +391,12 @@ shalya-9-16-19:
         lemma: एक
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: alone
+  शल्यं:
+    split:
+      - form: शल्यम्
+        lemma: शल्य
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: Śalya
   सविषण्णभावाद्विचिन्तयामास:
     split:
       - form: सः
@@ -756,6 +776,20 @@ shalya-9-16-32:
         a: लङ् प्रथमपुरुष एकवचन परस्मैपद
         gloss: drew
 shalya-9-16-33:
+  तच्चापि:
+    split:
+      - form: तत्
+        lemma: तद्
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
+        gloss: it, that
+      - form: च
+        lemma: च
+        a: अव्यय
+        gloss: and
+      - form: अपि
+        lemma: अपि
+        a: अव्यय
+        gloss: also
   तमात्मनो:
     split:
       - form: तम्
@@ -1755,7 +1789,7 @@ shalya-9-16-65:
         lemma: तथा
         a: अव्यय
         gloss: so, thus
-  शिनेर्नप्ताऽकिरन्बाणैरभ्यवर्तत:
+  शिनेर्नप्ता:
     split:
       - form: शिनेः
         lemma: शिनि
@@ -1765,6 +1799,8 @@ shalya-9-16-65:
         lemma: नप्तृ
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: grandson
+  किरन्बाणैरभ्यवर्तत:
+    split:
       - form: किरन्
         lemma: कॄ
         a: प्रथमा एकवचन पुंलिङ्ग शतृ
@@ -2728,7 +2764,7 @@ shalya-9-18-8:
         a: सप्तमी एकवचन पुंलिङ्ग
         gloss: the king of the Madras
 shalya-9-18-9:
-  जवसम्पन्ना:
+  जवसम्पन्नाः:
     split:
       - form: जव
         lemma: जव
@@ -2745,6 +2781,16 @@ shalya-9-18-10:
         lemma: मातङ्ग
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: elephants
+  सम्प्राद्रवन्हते:
+    split:
+      - form: सम्प्राद्रवन्
+        lemma: सम्प्रद्रु
+        a: लङ् प्रथमपुरुष बहुवचन परस्मैपद
+        gloss: ran away together
+      - form: हते
+        lemma: हन्
+        a: सप्तमी एकवचन पुंलिङ्ग क्त
+        gloss: slain
 shalya-9-18-11:
   धावतश्चाप्यपश्याम:
     split:
@@ -3603,9 +3649,9 @@ shalya-9-18-64:
         lemma: मर्त्य
         a: तृतीया एकवचन पुंलिङ्ग
         gloss: by a mortal
-      - form: अवश्यम्
+      - form: अवश्य
         lemma: अवश्यम्
-        a: अव्यय
+        member: true
         gloss: certainly
       - form: मर्तव्यम्
         lemma: मर्तव्य
@@ -4679,12 +4725,16 @@ shalya-9-20-20:
         a: तृतीया एकवचन पुंलिङ्ग
         gloss: by Kṛtavarman
 shalya-9-20-23:
-  शिनि:
+  शिनिपुङ्गवम्:
     split:
-      - form: शिनिम्
+      - form: शिनि
         lemma: शिनि
-        a: द्वितीया एकवचन पुंलिङ्ग
+        member: true
         gloss: Śini
+      - form: पुङ्गवम्
+        lemma: पुंगव
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: bull, chief
 shalya-9-20-24:
   चूर्णितं:
     split:
@@ -5058,6 +5108,18 @@ shalya-9-21-20:
         a: लङ् प्रथमपुरुष बहुवचन आत्मनेपद कर्मणि
         gloss: were recognised
 shalya-9-21-21:
+  भारत:
+    split:
+      - form: भारत
+        lemma: भारत
+        a: सम्बोधन एकवचन पुंलिङ्ग
+        gloss: O Bhārata
+  दुःसहौ:
+    split:
+      - form: दुःसहौ
+        lemma: दुःसह
+        a: प्रथमा द्विवचन पुंलिङ्ग
+        gloss: unbearable
   घोररूपमयुध्येतां:
     split:
       - form: घोर
@@ -5909,10 +5971,10 @@ shalya-9-22-27:
         lemma: अस्मद्
         gloss: of us
         a: षष्ठी बहुवचन
-  सम्प्रायातानां:
+  सम्प्रयातानां:
     split:
-      - form: सम्प्रायातानाम्
-        lemma: सम्प्राया
+      - form: सम्प्रयातानाम्
+        lemma: सम्प्रया
         a: षष्ठी बहुवचन पुंलिङ्ग क्त
         gloss: as (we) advanced
   किलाकिलाशब्दमकुर्वत:
@@ -6658,6 +6720,12 @@ shalya-9-22-73:
         a: षष्ठी बहुवचन पुंलिङ्ग
         gloss: of horses
 shalya-9-22-75:
+  संरब्धाः:
+    split:
+      - form: संरब्धाः
+        lemma: संरभ्
+        a: प्रथमा बहुवचन पुंलिङ्ग क्त
+        gloss: enraged
   शस्त्रैरभ्यवर्तन्त:
     split:
       - form: शस्त्रैः
