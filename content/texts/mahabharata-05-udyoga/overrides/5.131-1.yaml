@@ -265,24 +265,24 @@ udyoga-5-131-14:
         lemma: अधस्
         a: अव्यय
         gloss: below
-  नेत्रे:
-    split:
-      - form: नेत्रे
-        lemma: नेत्र
-        a: प्रथमा द्विवचन नपुंसकलिङ्ग
-        gloss: the two eyes
-  ग्रहाः:
-    split:
-      - form: ग्रहाः
-        lemma: ग्रह
-        a: प्रथमा बहुवचन पुंलिङ्ग
-        gloss: the planets
   ददृशे:
     split:
       - form: ददृशे
         lemma: दृश्
         a: लिट् प्रथमपुरुष एकवचन आत्मनेपद कर्मणि
         gloss: was seen
+  नेत्रे:
+    split:
+      - form: नेत्रे
+        lemma: नेत्र
+        a: प्रथमा द्विवचन नपुंसकलिङ्ग
+        gloss: the two eyes
+  ग्रहा:
+    split:
+      - form: ग्रहाः
+        lemma: ग्रह
+        a: प्रथमा बहुवचन पुंलिङ्ग
+        gloss: the planets
   सर्वतः:
     split:
       - form: सर्वतः
@@ -320,6 +320,12 @@ udyoga-5-131-16:
         a: सप्तमी एकवचन स्त्रीलिङ्ग
         gloss: on the tongue
 udyoga-5-131-18:
+  ऋते:
+    split:
+      - form: ऋते
+        lemma: ऋते
+        a: अव्यय
+        gloss: except
   ऋषींश्चैव:
     split:
       - form: ऋषीन्
@@ -935,6 +941,12 @@ udyoga-5-132-8:
         lemma: कर्मन्
         a: चतुर्थी एकवचन नपुंसकलिङ्ग
         gloss: for action
+  शृणु:
+    split:
+      - form: शृणु
+        lemma: श्रु
+        a: लोट् मध्यमपुरुष एकवचन परस्मैपद
+        gloss: hear
   चात्रोपमामेकां:
     split:
       - form: च
@@ -2098,9 +2110,9 @@ udyoga-5-133-9:
         lemma: सुपूर
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: easily filled
-  मुषिकाञ्जलिः:
+  मूषिकाञ्जलिः:
     split:
-      - form: मुषिक
+      - form: मूषिक
         lemma: मूषिक
         member: true
         gloss: mouse
@@ -2250,14 +2262,12 @@ udyoga-5-133-13:
         lemma: अस्त
         a: द्वितीया एकवचन नपुंसकलिङ्ग
         gloss: setting
-  वि:
+  विश्रूयस्व:
     split:
       - form: वि
         lemma: वि
         a: अव्यय
         gloss: widely
-  श्रूयस्व:
-    split:
       - form: श्रूयस्व
         lemma: श्रु
         a: लोट् मध्यमपुरुष एकवचन आत्मनेपद कर्मणि
@@ -4505,7 +4515,7 @@ udyoga-5-134-28:
         lemma: राज्य
         gloss: kingdom
         a: प्रथमा एकवचन नपुंसकलिङ्ग
-  चाप्युग्रवि:
+  चाप्युग्रविभ्रंशं:
     split:
       - form: च
         lemma: च
@@ -4519,15 +4529,9 @@ udyoga-5-134-28:
         lemma: उग्र
         member: true
         gloss: terrible
-      - form: वि
-        lemma: वि
-        a: अव्यय
-        gloss: apart
-  भ्रंशं:
-    split:
-      - form: भ्रंशम्
-        lemma: भ्रंश
-        a: प्रथमा एकवचन नपुंसकलिङ्ग
+      - form: विभ्रंशम्
+        lemma: विभ्रंश
+        a: द्वितीया एकवचन पुंलिङ्ग
         gloss: fall, ruin
   लब्धस्य:
     split:
@@ -5293,12 +5297,20 @@ udyoga-5-135-5:
         a: सम्बोधन एकवचन पुंलिङ्ग
         gloss: my son
 udyoga-5-135-6:
-  समीक्ष्य:
+  समीक्ष्यक्रमोपेतो:
     split:
       - form: समीक्ष्य
         lemma: समीक्ष्य
         member: true
         gloss: worthy of regard
+      - form: क्रम
+        lemma: क्रम
+        member: true
+        gloss: valour
+      - form: उपेतः
+        lemma: उपेत
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: endowed with
   कालोऽयमागतः:
     split:
       - form: कालः
@@ -5319,16 +5331,6 @@ udyoga-5-135-6:
         lemma: कार्य
         a: द्वितीया एकवचन नपुंसकलिङ्ग
         gloss: what is to be done
-  क्रमोपेतो:
-    split:
-      - form: क्रम
-        lemma: क्रम
-        member: true
-        gloss: valour
-      - form: उपेतः
-        lemma: उपेत
-        a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: endowed with
 udyoga-5-135-7:
   असंभावितरूपस्त्वमानृशंस्यं:
     split:
@@ -5593,16 +5595,24 @@ udyoga-5-135-13:
         a: द्वितीया एकवचन नपुंसकलिङ्ग
         gloss: happiness
 udyoga-5-135-14:
-  जयन्वा:
+  जयन्:
     split:
       - form: जयन्
         lemma: जि
         a: प्रथमा एकवचन पुंलिङ्ग शतृ
         gloss: conquering
+  वा:
+    split:
       - form: वा
         lemma: वा
         a: अव्यय
         gloss: or
+  वध्यमानो:
+    split:
+      - form: वध्यमानः
+        lemma: हन्
+        gloss: being struck
+        a: प्रथमा एकवचन पुंलिङ्ग शानच् कर्मणि
   प्राप्नोतीन्द्रसलोकताम्:
     split:
       - form: प्राप्नोति
@@ -5627,6 +5637,12 @@ udyoga-5-135-14:
         lemma: भवन
         a: सप्तमी एकवचन नपुंसकलिङ्ग
         gloss: in the abode
+  सुखम्:
+    split:
+      - form: सुखम्
+        lemma: सुख
+        a: प्रथमा एकवचन नपुंसकलिङ्ग
+        gloss: happiness
   यदमित्रान्वशे:
     split:
       - form: यत्
@@ -5641,31 +5657,27 @@ udyoga-5-135-14:
         lemma: वश
         a: सप्तमी एकवचन पुंलिङ्ग
         gloss: under control
-  वध्यमानो:
-    split:
-      - form: वध्यमानः
-        lemma: हन्
-        gloss: being struck
-        a: प्रथमा एकवचन पुंलिङ्ग शानच् कर्मणि
-  सुखम्:
-    split:
-      - form: सुखम्
-        lemma: सुख
-        a: प्रथमा एकवचन नपुंसकलिङ्ग
-        gloss: happiness
 udyoga-5-135-15:
-  दह्यमानेनेह:
+  दह्यमानेन:
     split:
       - form: दह्यमानेन
         lemma: दह्
         a: तृतीया एकवचन पुंलिङ्ग शानच् कर्मणि
         gloss: burning
-      - form: इह
-        lemma: इह
-        a: अव्यय
-        gloss: here, in this world
 udyoga-5-135-16:
-  अतोन्येन:
+  आत्मानं:
+    split:
+      - form: आत्मानम्
+        lemma: आत्मन्
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: himself
+  विनिपात्य:
+    split:
+      - form: विनिपात्य
+        lemma: विनिपत्
+        gloss: having struck down
+        a: अव्यय ल्यप् णिच्
+  अतोऽन्येन:
     split:
       - form: अतः
         lemma: अतस्
@@ -5681,18 +5693,6 @@ udyoga-5-135-16:
         lemma: प्रकार
         a: तृतीया एकवचन पुंलिङ्ग
         gloss: way
-  आत्मानं:
-    split:
-      - form: आत्मानम्
-        lemma: आत्मन्
-        a: द्वितीया एकवचन पुंलिङ्ग
-        gloss: himself
-  विनिपात्य:
-    split:
-      - form: विनिपात्य
-        lemma: विनिपत्
-        gloss: having struck down
-        a: अव्यय ल्यप् णिच्
 udyoga-5-135-17:
   पुरुषः:
     split:
@@ -7333,6 +7333,12 @@ udyoga-5-136-20:
         lemma: शूर
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: hero
+  ब्राह्म्या:
+    split:
+      - form: ब्राह्म्या
+        lemma: ब्राह्म
+        a: तृतीया एकवचन स्त्रीलिङ्ग
+        gloss: of brahman
   संमतम्:
     split:
       - form: संमतम्
@@ -8583,6 +8589,12 @@ udyoga-5-138-24:
         lemma: सेव्
         a: लट् प्रथमपुरुष बहुवचन परस्मैपद
         gloss: resort to
+  दिशम्:
+    split:
+      - form: दिशम्
+        lemma: दिश्
+        a: द्वितीया एकवचन स्त्रीलिङ्ग
+        gloss: direction, quarter (of the sky)
 udyoga-5-138-25:
   पितुर्मातुरस्माकं:
     split:
@@ -8660,6 +8672,12 @@ udyoga-5-138-27:
         lemma: महानाद
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: the great roar
+  शुष्मिणो:
+    split:
+      - form: शुष्मिणः
+        lemma: शुष्मिन्
+        a: षष्ठी एकवचन पुंलिङ्ग
+        gloss: of the mighty
   रणे:
     split:
       - form: रणे
@@ -8672,9 +8690,9 @@ udyoga-5-138-27:
         lemma: गाण्डीव
         a: षष्ठी एकवचन पुंलिङ्ग
         gloss: of the Gāṇḍīva bow
-  निःश्वनम्:
+  निःस्वनम्:
     split:
-      - form: निःश्वनम्
+      - form: निःस्वनम्
         lemma: निःस्वन
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: sound
@@ -8698,12 +8716,6 @@ udyoga-5-138-27:
         lemma: वचस्
         a: प्रथमा एकवचन नपुंसकलिङ्ग
         gloss: words
-  शुष्मिणो:
-    split:
-      - form: शुष्मिणः
-        lemma: शुष्मिन्
-        a: षष्ठी एकवचन पुंलिङ्ग
-        gloss: of the mighty
 udyoga-5-139-1:
   विमनास्तिर्यग्दृष्टिरधोमुखः:
     split:
@@ -8978,7 +8990,7 @@ udyoga-5-139-9:
         lemma: उपचर्
         a: प्रथमा बहुवचन पुंलिङ्ग क्त
         gloss: served
-  वर्तमान:
+  वर्तमाना:
     split:
       - form: वर्तमानाः
         lemma: वृत्
@@ -9316,24 +9328,6 @@ udyoga-5-139-20:
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: the Pāṇḍava (Yudhiṣṭhira)
 udyoga-5-139-21:
-  सुहृदा:
-    split:
-      - form: सुहृदा
-        lemma: सुहृद्
-        a: तृतीया एकवचन पुंलिङ्ग
-        gloss: by a friend
-  मञ्जमानेषु:
-    split:
-      - form: मञ्जमानेषु
-        lemma: मस्ज्
-        a: सप्तमी बहुवचन पुंलिङ्ग शानच्
-        gloss: sinking
-  सुहृत्सु:
-    split:
-      - form: सुहृत्सु
-        lemma: सुहृद्
-        a: सप्तमी बहुवचन पुंलिङ्ग
-        gloss: friends
   यत्कार्यं:
     split:
       - form: यत्
@@ -9344,6 +9338,24 @@ udyoga-5-139-21:
         lemma: कार्य
         a: प्रथमा एकवचन नपुंसकलिङ्ग
         gloss: to be done
+  सुहृदा:
+    split:
+      - form: सुहृदा
+        lemma: सुहृद्
+        a: तृतीया एकवचन पुंलिङ्ग
+        gloss: by a friend
+  मज्जमानेषु:
+    split:
+      - form: मज्जमानेषु
+        lemma: मस्ज्
+        a: सप्तमी बहुवचन पुंलिङ्ग शानच्
+        gloss: sinking
+  सुहृत्सु:
+    split:
+      - form: सुहृत्सु
+        lemma: सुहृद्
+        a: सप्तमी बहुवचन पुंलिङ्ग
+        gloss: friends
 udyoga-5-139-22:
   तैर्वीरैः:
     split:
@@ -9477,6 +9489,12 @@ udyoga-5-140-5:
         lemma: अस्मद्
         a: षष्ठी एकवचन
         gloss: from me
+  शृणु:
+    split:
+      - form: शृणु
+        lemma: श्रु
+        a: लोट् मध्यमपुरुष एकवचन परस्मैपद
+        gloss: hear
 udyoga-5-140-6:
   उपासितास्ते:
     split:
@@ -11327,9 +11345,9 @@ udyoga-5-142-4:
         gloss: beings
         a: प्रथमा बहुवचन नपुंसकलिङ्ग
 udyoga-5-142-5:
-  सञ्जते:
+  सज्जते:
     split:
-      - form: सञ्जते
+      - form: सज्जते
         lemma: सञ्ज्
         a: लट् प्रथमपुरुष एकवचन आत्मनेपद
         gloss: is caught
