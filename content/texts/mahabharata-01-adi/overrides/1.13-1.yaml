@@ -88,20 +88,6 @@ adi-1-13-4:
         a: चतुर्थी एकवचन
         gloss: to me
 adi-1-13-4b:
-  महदाक्यानमास्तीकं:
-    split:
-      - form: महत्
-        lemma: महत्
-        a: द्वितीया एकवचन नपुंसकलिङ्ग
-        gloss: great
-      - form: आख्यानम्
-        lemma: आख्यान
-        a: द्वितीया एकवचन नपुंसकलिङ्ग
-        gloss: tale
-      - form: आस्तीकम्
-        lemma: आस्तीक
-        a: द्वितीया एकवचन नपुंसकलिङ्ग
-        gloss: about Āstīka
   यथैतत्प्रोच्यते:
     split:
       - form: यथा
@@ -122,6 +108,20 @@ adi-1-13-4b:
         lemma: द्विज
         a: सम्बोधन एकवचन पुंलिङ्ग
         gloss: O brahmin
+  महदाख्यानमास्तीकं:
+    split:
+      - form: महत्
+        lemma: महत्
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
+        gloss: great
+      - form: आख्यानम्
+        lemma: आख्यान
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
+        gloss: tale
+      - form: आस्तीकम्
+        lemma: आस्तीक
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
+        gloss: about Āstīka
 adi-1-13-5:
   मे:
     split:
@@ -532,16 +532,6 @@ adi-1-13-16:
         a: अव्यय
         gloss: just, only, indeed
 adi-1-13-17:
-  वीरणस्तम्भके:
-    split:
-      - form: वीरण
-        lemma: वीरण
-        member: true
-        gloss: vīraṇa grass
-      - form: स्तम्बके
-        lemma: स्तम्बक
-        a: सप्तमी एकवचन पुंलिङ्ग
-        gloss: on a clump
   गर्तेऽस्मिन्नित्यवासिना:
     split:
       - form: गर्ते
@@ -573,6 +563,16 @@ adi-1-13-17:
         a: तृतीया एकवचन पुंलिङ्ग
         gloss: by a rat
     note: "Nīlakaṇṭha: “the rat is Time, and the clump of grass is the family.”"
+  वीरणस्तम्बके:
+    split:
+      - form: वीरण
+        lemma: वीरण
+        member: true
+        gloss: vīraṇa grass
+      - form: स्तम्बके
+        lemma: स्तम्बक
+        a: सप्तमी एकवचन पुंलिङ्ग
+        gloss: on a clump
 adi-1-13-18:
   यायावरा:
     split:
@@ -1477,12 +1477,6 @@ adi-1-15-9:
         lemma: अपहृ
         a: अव्यय ल्यप्
         gloss: having lifted off
-  गुरं:
-    split:
-      - form: गुरुम्
-        lemma: गुरु
-        a: द्वितीया एकवचन पुंलिङ्ग
-        gloss: heavy
   भारं:
     split:
       - form: भारम्
@@ -1495,6 +1489,12 @@ adi-1-15-9:
         lemma: पितृ
         gloss: of his ancestors
         a: षष्ठी बहुवचन पुंलिङ्ग
+  गुरुं:
+    split:
+      - form: गुरुम्
+        lemma: गुरु
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: heavy
 adi-1-15-11:
   स्वर्गमेयिवान्:
     split:
@@ -1631,7 +1631,17 @@ adi-1-16-3:
         lemma: शुश्रूषण
         a: सप्तमी एकवचन नपुंसकलिङ्ग
         gloss: in serving
-  आचष्टैतद्यथाऽऽक्यानं:
+  तेत्वं:
+    split:
+      - form: ते
+        lemma: युष्मद्
+        a: षष्ठी एकवचन
+        gloss: your
+      - form: त्वम्
+        lemma: युष्मद्
+        a: प्रथमा एकवचन
+        gloss: you
+  आचष्टैतद्यथाऽऽख्यानं:
     split:
       - form: आचष्ट
         lemma: आचक्ष्
@@ -1649,16 +1659,6 @@ adi-1-16-3:
         lemma: आख्यान
         a: द्वितीया एकवचन नपुंसकलिङ्ग
         gloss: tale
-  तेत्वं:
-    split:
-      - form: ते
-        lemma: युष्मद्
-        a: षष्ठी एकवचन
-        gloss: your
-      - form: त्वम्
-        lemma: युष्मद्
-        a: प्रथमा एकवचन
-        gloss: you
 adi-1-16-4:
   आयुष्मन्निदमाख्यानमास्तीकं:
     split:
@@ -1940,16 +1940,6 @@ adi-1-16-9:
         a: प्रथमा एकवचन स्त्रीलिङ्ग
         gloss: Vinatā
 adi-1-16-10:
-  प्रादादीदृसौ:
-    split:
-      - form: प्रादात्
-        lemma: प्रदा
-        a: लुङ् प्रथमपुरुष एकवचन परस्मैपद
-        gloss: gave
-      - form: ईदृशौ
-        lemma: ईदृश
-        a: प्रथमा द्विवचन पुंलिङ्ग
-        gloss: such two
   ते:
     split:
       - form: ते
@@ -1978,6 +1968,16 @@ adi-1-16-10:
         lemma: विनता
         a: प्रथमा एकवचन स्त्रीलिङ्ग
         gloss: Vinatā
+  प्रादादीदृशौ:
+    split:
+      - form: प्रादात्
+        lemma: प्रदा
+        a: लुङ् प्रथमपुरुष एकवचन परस्मैपद
+        gloss: gave
+      - form: ईदृशौ
+        lemma: ईदृश
+        a: प्रथमा द्विवचन पुंलिङ्ग
+        gloss: such two
 adi-1-16-11:
   तुष्टाभवत्तदा:
     split:
@@ -2356,10 +2356,6 @@ adi-1-16-19:
         lemma: विस्पर्ध्
         a: लट् मध्यमपुरुष एकवचन आत्मनेपद
         gloss: you vie
-      - form: सह
-        lemma: सह
-        a: अव्यय
-        gloss: with
 adi-1-16-20:
   मातर्दासीत्वान्मोचयिष्यति:
     split:
@@ -2705,22 +2701,16 @@ adi-1-17-1:
         lemma: दृश्
         a: लङ् प्रथमपुरुष द्विवचन परस्मैपद
         gloss: they saw
-  समायान्तमुच्चैः:
+  समायान्तमुच्चैःश्रवसमन्तिकात्:
     split:
       - form: समायान्तम्
         lemma: समाया
         a: द्वितीया एकवचन पुंलिङ्ग शतृ
         gloss: approaching
-      - form: उच्चैः
-        lemma: उच्चैस्
-        a: अव्यय
-        gloss: Uccaiḥ-(śravas)
-  श्रवसमन्तिकात्:
-    split:
-      - form: श्रवसम्
+      - form: उच्चैःश्रवसम्
         lemma: उच्चैःश्रवस्
         a: द्वितीया एकवचन पुंलिङ्ग
-        gloss: (Uccaiḥ)śravas
+        gloss: Uccaiḥśravas
       - form: अन्तिकात्
         lemma: अन्तिक
         a: पञ्चमी एकवचन नपुंसकलिङ्ग
@@ -3101,7 +3091,7 @@ adi-1-18-13:
         lemma: आरब्ध
         a: प्रथमा बहुवचन पुंलिङ्ग क्त
         gloss: begun
-  ब्रह्मस्तथैवासुरदानवाः:
+  ब्रह्मंस्तथैवासुरदानवाः:
     split:
       - form: ब्रह्मन्
         lemma: ब्रह्मन्
@@ -3533,6 +3523,10 @@ adi-1-18-25:
         lemma: स्था
         a: प्रथमा एकवचन पुंलिङ्ग क्तवतु णिच्
         gloss: held
+      - form: देवः
+        lemma: देव
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: the god
   कण्ठे:
     split:
       - form: कण्ठे
@@ -3985,20 +3979,6 @@ adi-1-18-39:
         a: षष्ठी एकवचन पुंलिङ्ग
         gloss: of the golden mountain
 adi-1-18-40:
-  तञ्जातमुदकं:
-    split:
-      - form: तत्
-        lemma: तद्
-        a: प्रथमा एकवचन नपुंसकलिङ्ग
-        gloss: that
-      - form: जातम्
-        lemma: जन्
-        a: प्रथमा एकवचन नपुंसकलिङ्ग क्त
-        gloss: turned into
-      - form: उदकम्
-        lemma: उदक
-        a: प्रथमा एकवचन नपुंसकलिङ्ग
-        gloss: water
   पयः:
     split:
       - form: पयः
@@ -4015,7 +3995,21 @@ adi-1-18-40:
         lemma: विमिश्र
         a: प्रथमा एकवचन नपुंसकलिङ्ग
         gloss: mingled
-  क्षीरादभूद्धृतम्:
+  तज्जातमुदकं:
+    split:
+      - form: तत्
+        lemma: तद्
+        a: प्रथमा एकवचन नपुंसकलिङ्ग
+        gloss: that
+      - form: जातम्
+        lemma: जन्
+        a: प्रथमा एकवचन नपुंसकलिङ्ग क्त
+        gloss: turned into
+      - form: उदकम्
+        lemma: उदक
+        a: प्रथमा एकवचन नपुंसकलिङ्ग
+        gloss: water
+  क्षीरादभूद्घृतम्:
     split:
       - form: क्षीरात्
         lemma: क्षीर
@@ -4098,7 +4092,21 @@ adi-1-18-42:
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: other, another
 adi-1-18-43:
-  चात्रामृतमत्थितम्:
+  ग्लानिरस्मान्समाविष्टा:
+    split:
+      - form: ग्लानिः
+        lemma: ग्लानि
+        a: प्रथमा एकवचन स्त्रीलिङ्ग
+        gloss: dejection
+      - form: अस्मान्
+        lemma: अस्मद्
+        a: द्वितीया बहुवचन
+        gloss: us
+      - form: समाविष्टा
+        lemma: समाविश्
+        a: प्रथमा एकवचन स्त्रीलिङ्ग क्त
+        gloss: has come over
+  चात्रामृतमुत्थितम्:
     split:
       - form: च
         lemma: च
@@ -4116,20 +4124,6 @@ adi-1-18-43:
         lemma: उत्था
         a: प्रथमा एकवचन नपुंसकलिङ्ग क्त
         gloss: risen
-  ग्लानिरस्मान्समाविष्टा:
-    split:
-      - form: ग्लानिः
-        lemma: ग्लानि
-        a: प्रथमा एकवचन स्त्रीलिङ्ग
-        gloss: dejection
-      - form: अस्मान्
-        lemma: अस्मद्
-        a: द्वितीया बहुवचन
-        gloss: us
-      - form: समाविष्टा
-        lemma: समाविश्
-        a: प्रथमा एकवचन स्त्रीलिङ्ग क्त
-        gloss: has come over
 adi-1-18-44:
   बलं:
     split:
@@ -4188,6 +4182,16 @@ adi-1-18-45:
         lemma: परिवृत्
         a: लोट् प्रथमपुरुष एकवचन आत्मनेपद कर्मणि णिच्
         gloss: let it be turned
+  सर्वैर्मन्दरः:
+    split:
+      - form: सर्वैः
+        lemma: सर्व
+        a: तृतीया बहुवचन पुंलिङ्ग
+        gloss: all
+      - form: मन्दरः
+        lemma: मन्दर
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: Mount Mandara
 adi-1-18-46:
   तत्पयः:
     split:
@@ -5920,12 +5924,6 @@ adi-1-19-33:
         lemma: एव
         a: अव्यय
         gloss: just, only, indeed
-  पुरां:
-    split:
-      - form: पराम्
-        lemma: पर
-        a: द्वितीया एकवचन स्त्रीलिङ्ग
-        gloss: supreme
   पुष्कलाम्:
     split:
       - form: पुष्कलाम्
@@ -5968,6 +5966,12 @@ adi-1-19-33:
         lemma: किरीटिन्
         a: चतुर्थी एकवचन पुंलिङ्ग
         gloss: to the diademed one (Nara)
+  परां:
+    split:
+      - form: पराम्
+        lemma: पर
+        a: द्वितीया एकवचन स्त्रीलिङ्ग
+        gloss: supreme
 adi-1-20-1:
   एतत्ते:
     split:
@@ -6637,12 +6641,6 @@ adi-1-21-2:
         lemma: पण
         a: प्रथमा द्विवचन स्त्रीलिङ्ग
         gloss: wager
-  स्मगरस्य:
-    split:
-      - form: सागरस्य
-        lemma: सागर
-        a: षष्ठी एकवचन पुंलिङ्ग
-        gloss: of the ocean
   पारं:
     split:
       - form: पारम्
@@ -6669,6 +6667,12 @@ adi-1-21-2:
         lemma: पर
         a: द्वितीया एकवचन नपुंसकलिङ्ग
         gloss: the further
+  सागरस्य:
+    split:
+      - form: सागरस्य
+        lemma: सागर
+        a: षष्ठी एकवचन पुंलिङ्ग
+        gloss: of the ocean
 adi-1-21-3:
   ददृशातेऽथ:
     split:
@@ -6713,16 +6717,6 @@ adi-1-21-4:
         lemma: आकॄ
         a: द्वितीया एकवचन पुंलिङ्ग क्त
         gloss: crowded
-  सत्वैश्च:
-    split:
-      - form: सत्त्वैः
-        lemma: सत्त्व
-        a: तृतीया बहुवचन नपुंसकलिङ्ग
-        gloss: with creatures
-      - form: च
-        lemma: च
-        a: अव्यय
-        gloss: and
   बहुसाहस्रैर्नानारूपैः:
     split:
       - form: बहु
@@ -6737,6 +6731,16 @@ adi-1-21-4:
         lemma: नानारूप
         a: तृतीया बहुवचन नपुंसकलिङ्ग
         gloss: of many forms
+  सत्त्वैश्च:
+    split:
+      - form: सत्त्वैः
+        lemma: सत्त्व
+        a: तृतीया बहुवचन नपुंसकलिङ्ग
+        gloss: with creatures
+      - form: च
+        lemma: च
+        a: अव्यय
+        gloss: and
 adi-1-21-5:
   भीषणैर्विकृतैरन्यैर्घोरैर्जलचरैस्तथा:
     split:
@@ -7140,6 +7144,10 @@ adi-1-21-17:
         lemma: अभिसृ
         a: द्वितीया एकवचन पुंलिङ्ग शानच् कर्मणि णिच्
         gloss: being run to
+      - form: अनिशम्
+        lemma: अनिशम्
+        a: अव्यय
+        gloss: without ceasing
   ददृशाते:
     split:
       - form: ददृशाते
@@ -7452,20 +7460,6 @@ adi-1-22-6:
         a: द्वितीया एकवचन पुंलिङ्ग क्त
         gloss: filled with
 adi-1-22-7:
-  सत्वैर्नानाविधैरपि:
-    split:
-      - form: सत्त्वैः
-        lemma: सत्त्व
-        a: तृतीया बहुवचन नपुंसकलिङ्ग
-        gloss: creatures
-      - form: नानाविधैः
-        lemma: नानाविध
-        a: तृतीया बहुवचन नपुंसकलिङ्ग
-        gloss: of many kinds
-      - form: अपि
-        lemma: अपि
-        a: अव्यय
-        gloss: even, also
   घोरैर्घोरमनाधृष्यं:
     split:
       - form: घोरैः
@@ -7500,6 +7494,20 @@ adi-1-22-7:
         lemma: साहस्र
         gloss: thousands
         a: तृतीया बहुवचन नपुंसकलिङ्ग
+  सत्त्वैर्नानाविधैरपि:
+    split:
+      - form: सत्त्वैः
+        lemma: सत्त्व
+        a: तृतीया बहुवचन नपुंसकलिङ्ग
+        gloss: creatures
+      - form: नानाविधैः
+        lemma: नानाविध
+        a: तृतीया बहुवचन नपुंसकलिङ्ग
+        gloss: of many kinds
+      - form: अपि
+        lemma: अपि
+        a: अव्यय
+        gloss: even, also
 adi-1-22-9:
   भयंकराणां:
     split:
@@ -8575,6 +8583,16 @@ adi-1-23-23:
         lemma: परावर
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: cause and effect
+  तवौजसा:
+    split:
+      - form: तव
+        lemma: युष्मद्
+        a: षष्ठी एकवचन
+        gloss: your
+      - form: ओजसा
+        lemma: ओजस्
+        a: तृतीया एकवचन नपुंसकलिङ्ग
+        gloss: with might
 adi-1-23-24:
   भयान्विता:
     split:
@@ -8849,10 +8867,16 @@ adi-1-24-2:
         lemma: अस्मद्
         a: षष्ठी एकवचन
         gloss: my
-  विभियुर्देहदर्शनात्:
+  संहरे:
     split:
-      - form: विभियुः
-        lemma: विभी
+      - form: संहरे
+        lemma: संहृ
+        a: लट् उत्तमपुरुष एकवचन आत्मनेपद
+        gloss: I will withdraw
+  बिभियुर्देहदर्शनात्:
+    split:
+      - form: बिभियुः
+        lemma: भी
         a: विधिलिङ् प्रथमपुरुष बहुवचन परस्मैपद
         gloss: should fear
       - form: देह
@@ -8863,7 +8887,7 @@ adi-1-24-2:
         lemma: दर्शन
         a: पञ्चमी एकवचन नपुंसकलिङ्ग
         gloss: at the sight
-  भीमरूपात्समुद्विग्रास्तस्मात्तेजस्तु:
+  भीमरूपात्समुद्विग्नास्तस्मात्तेजस्तु:
     split:
       - form: भीम
         lemma: भीम
@@ -8875,8 +8899,8 @@ adi-1-24-2:
         gloss: form
       - form: समुद्विग्नाः
         lemma: समुद्विज्
-        gloss: terrified
         a: प्रथमा बहुवचन पुंलिङ्ग क्त
+        gloss: terrified
       - form: तस्मात्
         lemma: तस्मात्
         a: अव्यय
@@ -8889,12 +8913,6 @@ adi-1-24-2:
         lemma: तु
         a: अव्यय
         gloss: but
-  संहरे:
-    split:
-      - form: संहरे
-        lemma: संहृ
-        a: लट् उत्तमपुरुष एकवचन आत्मनेपद
-        gloss: I will withdraw
 adi-1-24-3:
   अरुणं:
     split:
@@ -8971,6 +8989,12 @@ adi-1-24-4:
         lemma: च
         a: अव्यय
         gloss: and
+  निक्षिप्तो:
+    split:
+      - form: निक्षिप्तः
+        lemma: निक्षिप्
+        a: प्रथमा एकवचन पुंलिङ्ग क्त
+        gloss: posted
 adi-1-24-5:
   सूर्यस्तेजोभिरत्युग्रैर्लोकान्दग्धुमना:
     split:
@@ -9032,7 +9056,7 @@ adi-1-24-6:
         lemma: अपहृ
         a: प्रथमा एकवचन नपुंसकलिङ्ग क्त
         gloss: taken away
-  देवैर्येनमं:
+  देवैर्येनेमं:
     split:
       - form: देवैः
         lemma: देव
@@ -9226,20 +9250,6 @@ adi-1-24-11:
         a: अव्यय ल्यप्
         gloss: having approached
 adi-1-24-12:
-  आद्यार्धरात्रसमये:
-    split:
-      - form: अद्य
-        lemma: अद्य
-        a: अव्यय
-        gloss: today
-      - form: अर्धरात्र
-        lemma: अर्धरात्र
-        member: true
-        gloss: midnight
-      - form: समये
-        lemma: समय
-        a: सप्तमी एकवचन पुंलिङ्ग
-        gloss: at the time
   महान्दाहस्त्रैलोक्यस्य:
     split:
       - form: महान्
@@ -9264,6 +9274,20 @@ adi-1-24-12:
         lemma: भयावह
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: bringing fear
+  अद्यार्धरात्रसमये:
+    split:
+      - form: अद्य
+        lemma: अद्य
+        a: अव्यय
+        gloss: today
+      - form: अर्धरात्र
+        lemma: अर्धरात्र
+        member: true
+        gloss: midnight
+      - form: समये
+        lemma: समय
+        a: सप्तमी एकवचन पुंलिङ्ग
+        gloss: at the time
 adi-1-24-13:
   महद्दाहकृतं:
     split:
@@ -9314,20 +9338,6 @@ adi-1-24-14:
         lemma: उदित
         gloss: risen
         a: सप्तमी एकवचन पुंलिङ्ग
-  कथनेतद्भविष्यति:
-    split:
-      - form: कथम्
-        lemma: कथम्
-        a: अव्यय
-        gloss: how
-      - form: एतत्
-        lemma: एतद्
-        a: प्रथमा एकवचन नपुंसकलिङ्ग
-        gloss: this
-      - form: भविष्यति
-        lemma: भू
-        a: लृट् प्रथमपुरुष एकवचन परस्मैपद
-        gloss: will be
   तावद्दृश्यते:
     split:
       - form: तावत्
@@ -9348,6 +9358,20 @@ adi-1-24-14:
         lemma: भानु
         a: सप्तमी एकवचन पुंलिङ्ग
         gloss: the sun
+  कथमेतद्भविष्यति:
+    split:
+      - form: कथम्
+        lemma: कथम्
+        a: अव्यय
+        gloss: how
+      - form: एतत्
+        lemma: एतद्
+        a: प्रथमा एकवचन नपुंसकलिङ्ग
+        gloss: this
+      - form: भविष्यति
+        lemma: भू
+        a: लृट् प्रथमपुरुष एकवचन परस्मैपद
+        gloss: will be
 adi-1-24-15:
   रविरुद्यन्तुमुद्यतः:
     split:
@@ -9993,10 +10017,6 @@ adi-1-25-17:
         lemma: गै
         a: लट् मध्यमपुरुष एकवचन आत्मनेपद कर्मणि
         gloss: you are sung
-      - form: च
-        lemma: च
-        a: अव्यय
-        gloss: and
   त्वद्धेतोर्यजनपरायणा:
     split:
       - form: त्वत्
@@ -11139,20 +11159,6 @@ adi-1-28-11b:
         gloss: fish-hook
         a: प्रथमा एकवचन नपुंसकलिङ्ग
 adi-1-28-12:
-  दहेदङ्गारवत्पुत्रं:
-    split:
-      - form: दहेत्
-        lemma: दह्
-        a: विधिलिङ् प्रथमपुरुष एकवचन परस्मैपद
-        gloss: would burn
-      - form: अङ्गारवत्
-        lemma: अङ्गारवत्
-        a: अव्यय
-        gloss: like a live coal
-      - form: पुत्र
-        lemma: पुत्र
-        a: सम्बोधन एकवचन पुंलिङ्ग
-        gloss: son
   विद्याद्ब्राह्मणर्षभम्:
     split:
       - form: विद्यात्
@@ -11167,6 +11173,20 @@ adi-1-28-12:
         lemma: ऋषभ
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: best of
+  दहेदङ्गारवत्पुत्र:
+    split:
+      - form: दहेत्
+        lemma: दह्
+        a: विधिलिङ् प्रथमपुरुष एकवचन परस्मैपद
+        gloss: would burn
+      - form: अङ्गारवत्
+        lemma: अङ्गारवत्
+        a: अव्यय
+        gloss: like a live coal
+      - form: पुत्र
+        lemma: पुत्र
+        a: सम्बोधन एकवचन पुंलिङ्ग
+        gloss: son
 adi-1-28-13:
   चैनं:
     split:
@@ -11522,20 +11542,6 @@ adi-1-28-21:
         lemma: अर्द्
         a: प्रथमा बहुवचन पुंलिङ्ग क्त
         gloss: afflicted
-  ञनिलप्रचलितपादपे:
-    split:
-      - form: अनिल
-        lemma: अनिल
-        member: true
-        gloss: wind
-      - form: प्रचलित
-        lemma: प्रचल्
-        member: true
-        gloss: shaken
-      - form: पादपे
-        lemma: पादप
-        a: सप्तमी एकवचन नपुंसकलिङ्ग
-        gloss: with trees
   तदाननं:
     split:
       - form: तत्
@@ -11546,7 +11552,7 @@ adi-1-28-21:
         lemma: आनन
         a: द्वितीया एकवचन नपुंसकलिङ्ग
         gloss: mouth
-  पवनरजोविमोहिताः:
+  पवनरजोविमोहिता:
     split:
       - form: पवन
         lemma: पवन
@@ -11560,6 +11566,24 @@ adi-1-28-21:
         lemma: विमुह्
         a: प्रथमा बहुवचन पुंलिङ्ग क्त णिच्
         gloss: bewildered
+  यथाऽनिलप्रचलितपादपे:
+    split:
+      - form: यथा
+        lemma: यथा
+        a: अव्यय
+        gloss: as, just as
+      - form: अनिल
+        lemma: अनिल
+        member: true
+        gloss: wind
+      - form: प्रचलित
+        lemma: प्रचल्
+        member: true
+        gloss: shaken
+      - form: पादपे
+        lemma: पादप
+        a: सप्तमी एकवचन नपुंसकलिङ्ग
+        gloss: with trees
 adi-1-28-22:
   खगो:
     split:
@@ -11788,6 +11812,12 @@ adi-1-29-5:
         lemma: इष्ट
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: desired
+  वर्धयित्वा:
+    split:
+      - form: वर्धयित्वा
+        lemma: वृध्
+        gloss: having congratulated, wished prosperity
+        a: अव्यय क्त्वा णिच्
 adi-1-29-6:
   सहभार्ये:
     split:
@@ -12823,14 +12853,12 @@ adi-1-29-33:
         lemma: उभ
         gloss: both
         a: द्वितीया द्विवचन पुंलिङ्ग
-  साधये:
+  साधयेहितमात्मनः:
     split:
       - form: साधय
         lemma: साध्
         a: लोट् मध्यमपुरुष एकवचन परस्मैपद णिच्
         gloss: accomplish
-  हितमात्मनः:
-    split:
       - form: ईहितम्
         lemma: ईह्
         a: द्वितीया एकवचन नपुंसकलिङ्ग क्त
@@ -12950,16 +12978,6 @@ adi-1-29-36:
         lemma: स्वस्त्ययन
         gloss: a blessing for welfare
         a: प्रथमा एकवचन नपुंसकलिङ्ग
-  तवाण्डजा:
-    split:
-      - form: तव
-        lemma: युष्मद्
-        a: षष्ठी एकवचन
-        gloss: your
-      - form: अण्डज
-        lemma: अण्डज
-        a: सम्बोधन एकवचन पुंलिङ्ग
-        gloss: O bird
   पूर्णकुम्भो:
     split:
       - form: पूर्णकुम्भः
@@ -12978,6 +12996,16 @@ adi-1-29-36:
         lemma: गो
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: cows
+  तवाण्डज:
+    split:
+      - form: तव
+        lemma: युष्मद्
+        a: षष्ठी एकवचन
+        gloss: your
+      - form: अण्डज
+        lemma: अण्डज
+        a: सम्बोधन एकवचन पुंलिङ्ग
+        gloss: O bird
 adi-1-29-38:
   रहस्यानि:
     split:
@@ -13469,16 +13497,6 @@ adi-1-30-2:
         lemma: महाशाखा
         a: द्वितीया एकवचन स्त्रीलिङ्ग
         gloss: great branch
-  अथात्रं:
-    split:
-      - form: अथ
-        lemma: अथ
-        a: अव्यय
-        gloss: then, now
-      - form: अत्र
-        lemma: अत्र
-        a: अव्यय
-        gloss: there
   लम्बतोऽपश्यद्वालखिल्यानधोमुखान्:
     split:
       - form: लम्बतः
@@ -13497,6 +13515,16 @@ adi-1-30-2:
         lemma: अधोमुख
         a: द्वितीया बहुवचन पुंलिङ्ग
         gloss: with face cast down
+  अथात्र:
+    split:
+      - form: अथ
+        lemma: अथ
+        a: अव्यय
+        gloss: then, now
+      - form: अत्र
+        lemma: अत्र
+        a: अव्यय
+        gloss: there
 adi-1-30-3:
   लम्बन्ते:
     split:
@@ -13865,16 +13893,6 @@ adi-1-30-14:
         lemma: दर्शन
         gloss: in look
         a: द्वितीया एकवचन पुंलिङ्ग
-  चास्यं:
-    split:
-      - form: च
-        lemma: च
-        a: अव्यय
-        gloss: and
-      - form: अस्य
-        lemma: इदम्
-        a: षष्ठी एकवचन पुंलिङ्ग
-        gloss: his
   संकल्पमिदं:
     split:
       - form: संकल्पम्
@@ -13891,6 +13909,16 @@ adi-1-30-14:
         lemma: घोर
         gloss: dreadful
         a: द्वितीया एकवचन पुंलिङ्ग
+  चास्य:
+    split:
+      - form: च
+        lemma: च
+        a: अव्यय
+        gloss: and
+      - form: अस्य
+        lemma: इदम्
+        a: षष्ठी एकवचन पुंलिङ्ग
+        gloss: his
 adi-1-30-16:
   वालखिल्यान्महाभागांस्तपसा:
     split:
@@ -14170,16 +14198,6 @@ adi-1-30-25:
         a: अव्यय
         gloss: with a crash
 adi-1-30-26:
-  समागलितपादप:
-    split:
-      - form: समागलित
-        lemma: समागल्
-        member: true
-        gloss: dropped
-      - form: पादपः
-        lemma: पादप
-        a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: whose trees
   पक्षानिलहतश्चास्य:
     split:
       - form: पक्ष
@@ -14202,6 +14220,16 @@ adi-1-30-26:
         lemma: इदम्
         a: षष्ठी एकवचन पुंलिङ्ग
         gloss: of this one, his
+  समागलितपादपः:
+    split:
+      - form: समागलित
+        lemma: समागल्
+        member: true
+        gloss: dropped
+      - form: पादपः
+        lemma: पादप
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: whose trees
 adi-1-30-27:
   गिरेस्तस्य:
     split:
@@ -14256,6 +14284,10 @@ adi-1-30-28:
         lemma: अभिहन्
         a: प्रथमा बहुवचन पुंलिङ्ग क्त
         gloss: struck
+      - form: तया
+        lemma: तद्
+        a: तृतीया एकवचन स्त्रीलिङ्ग
+        gloss: by that
   विद्युत्वन्त:
     split:
       - form: विद्युत्वन्तः
@@ -14804,16 +14836,6 @@ adi-1-30-45:
         a: प्रथमा एकवचन नपुंसकलिङ्ग
         gloss: strength
 adi-1-30-46:
-  तस्थूर्वज्री:
-    split:
-      - form: तस्थुः
-        lemma: स्था
-        a: लिट् प्रथमपुरुष बहुवचन परस्मैपद
-        gloss: stood
-      - form: वज्री
-        lemma: वज्रिन्
-        a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: wielder of the thunderbolt, Indra
   विबुधा:
     split:
       - form: विबुधाः
@@ -14840,6 +14862,16 @@ adi-1-30-46:
         lemma: अमृत
         a: द्वितीया एकवचन नपुंसकलिङ्ग
         gloss: nectar
+  तस्थुर्वज्री:
+    split:
+      - form: तस्थुः
+        lemma: स्था
+        a: लिट् प्रथमपुरुष बहुवचन परस्मैपद
+        gloss: stood
+      - form: वज्री
+        lemma: वज्रिन्
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: wielder of the thunderbolt, Indra
 adi-1-30-47:
   वैदूर्यविकृतानि:
     split:

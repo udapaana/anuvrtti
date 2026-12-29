@@ -933,7 +933,23 @@ adi-1-82-3:
         lemma: प्रभाव
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: power
-  तस्माल्लोकास्त्वन्तवन्तस्तवे:
+  पुण्ये:
+    split:
+      - form: पुण्ये
+        lemma: पुण्य
+        a: सप्तमी एकवचन नपुंसकलिङ्ग
+        gloss: merit
+  पतिताऽस्यद्य:
+    split:
+      - form: पतितासि
+        lemma: पत्
+        a: लुट् मध्यमपुरुष एकवचन परस्मैपद
+        gloss: you will fall
+      - form: अद्य
+        lemma: अद्य
+        a: अव्यय
+        gloss: today
+  तस्माल्लोकास्त्वन्तवन्तस्तवेमे:
     split:
       - form: तस्मात्
         lemma: तस्मात्
@@ -955,28 +971,10 @@ adi-1-82-3:
         lemma: युष्मद्
         a: षष्ठी एकवचन
         gloss: your
-  मे:
-    split:
       - form: इमे
         lemma: इदम्
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: these
-  पुण्ये:
-    split:
-      - form: पुण्ये
-        lemma: पुण्य
-        a: सप्तमी एकवचन नपुंसकलिङ्ग
-        gloss: merit
-  पतिताऽस्यद्य:
-    split:
-      - form: पतितासि
-        lemma: पत्
-        a: लुट् मध्यमपुरुष एकवचन परस्मैपद
-        gloss: you will fall
-      - form: अद्य
-        lemma: अद्य
-        a: अव्यय
-        gloss: today
 adi-1-82-4:
   सुरर्षिगन्धर्वनरावमानात्क्षयं:
     split:
@@ -2698,18 +2696,6 @@ adi-1-83-19:
         a: द्वितीया बहुवचन पुंलिङ्ग
         gloss: of lovely form
 adi-1-83-20:
-  देव:
-    split:
-      - form: देव
-        lemma: देव
-        member: true
-        gloss: god
-  सुखेषु:
-    split:
-      - form: सुखेषु
-        lemma: सुख
-        a: सप्तमी बहुवचन नपुंसकलिङ्ग
-        gloss: to the joys
   कालेऽतीते:
     split:
       - form: काले
@@ -2760,6 +2746,16 @@ adi-1-83-20:
         lemma: स्वर
         a: तृतीया एकवचन पुंलिङ्ग
         gloss: with a voice
+  देवसुखेषु:
+    split:
+      - form: देव
+        lemma: देव
+        member: true
+        gloss: god
+      - form: सुखेषु
+        lemma: सुख
+        a: सप्तमी बहुवचन नपुंसकलिङ्ग
+        gloss: to the joys
 adi-1-83-21:
   एतावन्मे:
     split:
@@ -10847,22 +10843,6 @@ adi-1-91-11:
         lemma: उत्तम
         a: द्वितीया एकवचन नपुंसकलिङ्ग
         gloss: finest
-  मारुता:
-    split:
-      - form: मारुत
-        lemma: मारुत
-        member: true
-        gloss: wind
-  कलितास्तत्र:
-    split:
-      - form: कलिताः
-        lemma: कलित
-        a: प्रथमा बहुवचन पुंलिङ्ग
-        gloss: shaken
-      - form: तत्र
-        lemma: तत्र
-        a: अव्यय
-        gloss: there
   कुसुमशाखिनः:
     split:
       - form: कुसुम
@@ -10873,6 +10853,20 @@ adi-1-91-11:
         lemma: शाखिन्
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: branched
+  मारुताकलितास्तत्र:
+    split:
+      - form: मारुत
+        lemma: मारुत
+        member: true
+        gloss: wind
+      - form: आकलिताः
+        lemma: आकल्
+        a: प्रथमा बहुवचन पुंलिङ्ग क्त
+        gloss: shaken
+      - form: तत्र
+        lemma: तत्र
+        a: अव्यय
+        gloss: there
 adi-1-91-12:
   व्यसृजंस्ते:
     split:
@@ -11604,16 +11598,6 @@ adi-1-91-37:
         lemma: राजलिङ्ग
         a: द्वितीया बहुवचन नपुंसकलिङ्ग
         gloss: royal tokens
-  सोपनीय:
-    split:
-      - form: सः
-        lemma: तद्
-        a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: he, that
-      - form: अपनीय
-        lemma: अपनी
-        a: अव्यय ल्यप्
-        gloss: having taken off
   पुरोहितसहायश्च:
     split:
       - form: पुरोहित
@@ -11628,6 +11612,16 @@ adi-1-91-37:
         lemma: च
         a: अव्यय
         gloss: and
+  सोऽपनीय:
+    split:
+      - form: सः
+        lemma: तद्
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: he, that
+      - form: अपनीय
+        lemma: अपनी
+        a: अव्यय ल्यप्
+        gloss: having taken off
 adi-1-91-38:
   तपोराशिमथाव्ययम्:
     split:
@@ -12506,7 +12500,7 @@ adi-1-92-6:
         lemma: वाच्
         a: तृतीया एकवचन स्त्रीलिङ्ग
         gloss: with a voice
-  साऽब्रवीज्जनमेजया:
+  साऽब्रवीज्जनमेजय:
     split:
       - form: सा
         lemma: तद्
@@ -12890,18 +12884,18 @@ adi-1-92-21:
         lemma: क्षत्रिया
         a: प्रथमा एकवचन स्त्रीलिङ्ग
         gloss: a kṣatriya woman
-  वदा:
-    split:
-      - form: वद
-        lemma: वद्
-        a: लोट् मध्यमपुरुष एकवचन परस्मैपद
-        gloss: tell
   यस्यां:
     split:
       - form: यस्याम्
         lemma: यद्
         a: सप्तमी एकवचन स्त्रीलिङ्ग
         gloss: in whom
+  वद:
+    split:
+      - form: वद
+        lemma: वद्
+        a: लोट् मध्यमपुरुष एकवचन परस्मैपद
+        gloss: tell
 adi-1-92-22:
   विप्रायां:
     split:
@@ -13235,6 +13229,12 @@ adi-1-92-31:
         lemma: तद्
         a: चतुर्थी एकवचन पुंलिङ्ग
         gloss: to him
+  पार्थिव:
+    split:
+      - form: पार्थिव
+        lemma: पार्थिव
+        a: सम्बोधन एकवचन पुंलिङ्ग
+        gloss: O king
 adi-1-92-32:
   तापयामास:
     split:
@@ -13456,6 +13456,12 @@ adi-1-92-38:
         lemma: तद्
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: he, that
+  लोभयित्वा:
+    split:
+      - form: लोभयित्वा
+        lemma: लुभ्
+        gloss: having charmed, having attracted
+        a: अव्यय क्त्वा णिच्
 adi-1-92-40:
   तेजसस्तपसश्चैव:
     split:
@@ -14369,10 +14375,10 @@ adi-1-93-8:
         lemma: उभ
         a: प्रथमा द्विवचन पुंलिङ्ग
         gloss: both
-  व्यवहरतां:
+  व्यहरतां:
     split:
-      - form: व्यवहरताम्
-        lemma: व्यवहृ
+      - form: व्यहरताम्
+        lemma: विहृ
         a: लङ् प्रथमपुरुष द्विवचन परस्मैपद
         gloss: dallied
 adi-1-93-9:
@@ -14842,8 +14848,8 @@ adi-1-93-24:
     split:
       - form: आनयित्वा
         lemma: आनी
-        a: अव्यय क्त्वा
         gloss: having brought
+        a: अव्यय क्त्वा णिच्
   न्यवेशयम्:
     split:
       - form: न्यवेशयम्

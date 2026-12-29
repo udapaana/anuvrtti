@@ -2351,6 +2351,12 @@ adi-1-73-26:
         lemma: वाक्क्षत
         a: प्रथमा एकवचन नपुंसकलिङ्ग
         gloss: a wound made by words
+  वनं:
+    split:
+      - form: वनम्
+        lemma: वन
+        a: प्रथमा एकवचन नपुंसकलिङ्ग
+        gloss: wood
 adi-1-74-1:
   भृगुश्रेष्ठः:
     split:
@@ -4305,12 +4311,6 @@ adi-1-75-28:
   एकदेहोद्भवा:
     note: "Nīlakaṇṭha: “from the one Lord's body: his mouth, arms, thighs and feet.”"
 adi-1-75-29:
-  पाणि:
-    split:
-      - form: पाणि
-        lemma: पाणि
-        member: true
-        gloss: hand
   नाहुषाऽयं:
     split:
       - form: नाहुष
@@ -4347,13 +4347,16 @@ adi-1-75-29:
         lemma: अग्रे
         a: अव्यय
         gloss: first
-  धर्मो:
+  पाणिधर्मो:
     split:
+      - form: पाणि
+        lemma: पाणि
+        member: true
+        gloss: hand
       - form: धर्मः
         lemma: धर्म
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: rite
-    note: "Nīlakaṇṭha: “the rite called the taking of the hand.”"
 adi-1-75-30:
   पाणिमन्यः:
     split:
@@ -4774,12 +4777,6 @@ adi-1-75-41:
         lemma: इष्
         a: तृतीया एकवचन स्त्रीलिङ्ग क्त
         gloss: beloved
-  ग्रहे:
-    split:
-      - form: ग्रहे
-        lemma: ग्रह
-        a: सप्तमी एकवचन पुंलिङ्ग
-        gloss: in choosing, taking
   महान्दोषो:
     split:
       - form: महान्
@@ -4812,6 +4809,16 @@ adi-1-75-41:
         lemma: नहुषात्मज
         a: सम्बोधन एकवचन पुंलिङ्ग
         gloss: O son of Nahuṣa
+  स्वयंग्रहे:
+    split:
+      - form: स्वयम्
+        lemma: स्वयम्
+        member: true
+        gloss: oneself, by oneself
+      - form: ग्रहे
+        lemma: ग्रह
+        a: सप्तमी एकवचन पुंलिङ्ग
+        gloss: in choosing, taking
 adi-1-75-42:
   महान्मामिह:
     split:
@@ -5089,7 +5096,19 @@ adi-1-76-2:
         gloss: with the consent
         a: सप्तमी एकवचन नपुंसकलिङ्ग
 adi-1-76-3:
-  वासोभरन्नपानैश्च:
+  संविभज्य:
+    split:
+      - form: संविभज्य
+        lemma: संविभज्
+        a: अव्यय ल्यप्
+        gloss: having given a share
+  वृतां:
+    split:
+      - form: वृताम्
+        lemma: वृ
+        a: द्वितीया एकवचन स्त्रीलिङ्ग क्त
+        gloss: surrounded
+  वासोभिरन्नपानैश्च:
     split:
       - form: वासोभिः
         lemma: वासस्
@@ -5107,18 +5126,6 @@ adi-1-76-3:
         lemma: च
         a: अव्यय
         gloss: and
-  संविभज्य:
-    split:
-      - form: संविभज्य
-        lemma: संविभज्
-        a: अव्यय ल्यप्
-        gloss: having given a share
-  वृतां:
-    split:
-      - form: वृताम्
-        lemma: वृ
-        a: द्वितीया एकवचन स्त्रीलिङ्ग क्त
-        gloss: surrounded
 adi-1-76-4:
   नहुषात्मजः:
     split:
@@ -6183,17 +6190,6 @@ adi-1-76-40:
         lemma: धर्म
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: dharma
-adi-1-76-41:
-  काममवाप्य:
-    split:
-      - form: कामम्
-        lemma: काम
-        a: द्वितीया एकवचन पुंलिङ्ग
-        gloss: desire
-      - form: अवाप्य
-        lemma: अवाप्
-        a: अव्यय ल्यप्
-        gloss: having obtained
 adi-1-76-42:
   गर्भं:
     split:
@@ -6909,6 +6905,12 @@ adi-1-77-29:
         lemma: तद्
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: those
+  यथातथ्यं:
+    split:
+      - form: यथातथ्यम्
+        lemma: यथातथ्यम्
+        a: अव्यय
+        gloss: as is true, truthfully
 adi-1-77-30:
   तेऽदर्शयन्प्रदेशिन्या:
     split:
@@ -7257,7 +7259,7 @@ adi-1-77-41:
       - form: गुरुणा
         lemma: गुरु
         a: तृतीया एकवचन पुंलिङ्ग
-        gloss: by the teacher
+        gloss: with (my) teacher
   दत्ते:
     split:
       - form: दत्ते
@@ -8748,7 +8750,17 @@ adi-1-78-26:
         gloss: you
     note: "Nīlakaṇṭha: “giving up the rites that are done with fire.”"
 adi-1-78-27:
-  सकाशमगमन्मत्त्वा:
+  पूरुमलङ्घनम्:
+    split:
+      - form: पूरुम्
+        lemma: पूरु
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: Pūru
+      - form: अलङ्घनम्
+        lemma: अलङ्घन
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: one who would not transgress
+  सकाशमगमन्मत्वा:
     split:
       - form: सकाशम्
         lemma: सकाश
@@ -8762,16 +8774,6 @@ adi-1-78-27:
         lemma: मन्
         a: अव्यय क्त्वा
         gloss: having thought
-  पूरुमलङ्घनम्:
-    split:
-      - form: पूरुम्
-        lemma: पूरु
-        a: द्वितीया एकवचन पुंलिङ्ग
-        gloss: Pūru
-      - form: अलङ्घनम्
-        lemma: अलङ्घन
-        a: द्वितीया एकवचन पुंलिङ्ग
-        gloss: one who would not transgress
 adi-1-78-28:
   पूरो:
     split:

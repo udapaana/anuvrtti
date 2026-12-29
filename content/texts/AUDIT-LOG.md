@@ -860,3 +860,54 @@ text were translated in the same two passes, with both commentaries, which have 
 **Blind sample.** 60 of the 219 at random, read by someone who saw neither pass: two with a fault
 (a word left out, and an adverb joined to the wrong verb), and seven awkward sentences or unclear
 notes. All nine are corrected.
+
+## 2026-12-28 · mahabharata-06-bhisma, read through twice
+
+The whole parvan: 52,846 words in 122 adhyāyas. Both readers had Nīlakaṇṭha's notes where we found them.
+
+**Second reading.** No batch had more than 1.0% of its words corrected in cut or analysis, nor more
+than 4.3% in the gloss alone.
+
+**Blind sample.** 45 verses at random, 398 words. The reader was sure of four faults: a causative
+not marked, twice; a lemma without its final न्; and a dative read as a genitive. All are corrected.
+
+**What a search showed.** Each fault was looked for in all the parvans we have read. The causative
+was a fault of ours and not of the readers: the program that writes out the analysis of an
+indeclinable dropped the णिच् they had marked, in some 1,100 gerunds. It no longer does. 369 more
+gerunds were left unmarked where the same word is marked elsewhere, and 39 words in -इन् had the
+lemma in -इ; these are corrected. So are ten glosses in this parvan, most of them "by" for "with"
+beside सह.
+
+**A second search.** Each printed word was compared with its analysis put together again. It showed 87
+misprints which the readers had read past to the right word and nobody had corrected in the line
+(यवं for वयम्), and six words cut or analysed wrongly. All are corrected.
+
+**Doubts.** 37 lines, in `content/texts/mahabharata-06-bhisma/doubts.txt`.
+
+## 2026-12-28 · The Ādiparvan in our own translation
+
+12,498 sections in 260 chapters, with 5,940 notes, made in the same two passes with Nīlakaṇṭha's
+commentary. 25 chapters of our text were not found in the scan, and were read without it.
+
+**Blind sample.** 160 verses at random, read by two who saw neither pass: three with a fault (a "this"
+left out, a "for us" added without brackets, and a note that explained a name wrongly) and twenty
+awkward sentences or unclear notes. All are corrected.
+
+**What a search showed.** Some 250 notes said only that a verse has three lines, or one. The reader can
+see that; they are taken out, here and in the Rāmāyaṇa.
+
+**Our Sanskrit.** The two passes reported some 720 places. 281 were plain misprints and are corrected,
+with their analyses. The rest are words printed without a space, half-verses printed without a break,
+and readings that differ from Nīlakaṇṭha's and may be right; these stand as printed.
+
+## 2026-12-28 · The parvans already published, searched again
+
+The search that found 87 misprints in the Bhīṣmaparvan was made on the seven parvans published before
+it (Ādi, Sabhā, Vana, Virāṭa, Udyoga, Sauptika, Strī). It showed 272 misprints which the readers had
+read past to the right word and nobody had corrected in the line: 115 in the Vana, 57 in the Udyoga,
+42 in the Sabhā, 30 in the Virāṭa, 19 in the Ādi, 8 in the Strī and one in the Sauptika. It also
+showed 45 words analysed wrongly, most of them because a च that belongs to the next word was counted
+in this one, or a च or a vocative was left out. All are corrected.
+
+The search is now a step in finishing a parvan. Words whose spelling differs from ours but is an
+accepted one are left as printed.

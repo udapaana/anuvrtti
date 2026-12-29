@@ -1642,8 +1642,9 @@
       - { form: दत्त्वा, lemma: दा, a: अव्यय क्त्वा, gloss: "having given" }
       - { form: इमाम्, lemma: इदम्, a: द्वितीया एकवचन स्त्रीलिङ्ग, gloss: "this (earth)" }
   पदत्रयम्:
-    fix:
-      1: { lemma: पदत्रय, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "three steps (of ground)" }
+    split:
+      - { form: पद, lemma: पद, member: true, gloss: "step" }
+      - { form: त्रयम्, lemma: त्रय, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "three (पदत्रय 'three steps of ground')" }
   हित्वा:
     fix:
       1: { lemma: हा, a: अव्यय क्त्वा, gloss: "having abandoned" }
@@ -2051,8 +2052,9 @@
     fix:
       1: { gloss: "of Bali" }
   पदत्रयं:
-    fix:
-      1: { lemma: पदत्रय, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "three steps (of ground)" }
+    split:
+      - { form: पद, lemma: पद, member: true, gloss: "step" }
+      - { form: त्रयम्, lemma: त्रय, a: द्वितीया एकवचन नपुंसकलिङ्ग, gloss: "three (पदत्रय 'three steps of ground')" }
 
 '8.15.3':
   महात्मार्थनिवेदनेन:
@@ -5983,8 +5985,8 @@
       - { form: द्रोण, lemma: द्रोण, member: true, gloss: "Droṇa" }
       - { form: पुत्रः, lemma: पुत्र, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "son (Aśvatthāman)" }
   ऋष्यशृङ्गः:
-    fix:
-      1: { lemma: ऋष्यशृङ्ग, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Ṛṣyaśṛṅga (a sage)" }
+    split:
+      - { form: ऋष्यशृङ्गः, lemma: ऋष्यशृङ्ग, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "Ṛṣyaśṛṅga (a sage)" }
   पितास्माकं:
     split:
       - { form: पिता, lemma: पितृ, a: प्रथमा एकवचन पुंलिङ्ग, gloss: "father" }
@@ -6396,8 +6398,8 @@
     fix:
       1: { lemma: भृत्य, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "servants" }
   लिप्सवः:
-    fix:
-      1: { lemma: लिप्सु, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "desirous (of alms)" }
+    split:
+      - { form: लिप्सवः, lemma: लिप्सु, a: प्रथमा बहुवचन पुंलिङ्ग, gloss: "desirous (of alms)" }
   सर्वं:
     fix:
       1: { lemma: सर्व, a: प्रथमा एकवचन नपुंसकलिङ्ग, gloss: "all" }
