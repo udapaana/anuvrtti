@@ -1092,3 +1092,52 @@ The blemishes were awkward phrases, an unclear "his", and words supplied without
 corrected. 139 misprints of the edition that the translators reported are put right, besides 48
 found earlier by the check of the cut. Each corrected word was looked at, and 75 that still had the
 analysis of the misprint were mended.
+
+## 2026-12-29 · mahabharata-09-shalya, the words
+
+The whole parvan: 33,199 words in 69 parts. Both readers had Nīlakaṇṭha's notes where we found them.
+
+**Second reading.** It corrected 0.5% of the words in cut or analysis and 1.2% in the gloss alone.
+
+**Blind sample.** 45 verses at random, 402 words. The reader was sure of one fault (नेदिरे taken as a
+passive) and doubted one more word. Both are corrected.
+
+**What a search showed.** Thirteen words had a wrong gender, or a gloss "by" where the sense is "with".
+All are corrected.
+
+**Doubts.** 32 lines, in `content/texts/mahabharata-09-shalya/doubts.txt`.
+
+## 2026-12-29 · mahabharata-09-shalya, the translation
+
+68 chapters, 3,839 sections, 1,439 notes, read with Nīlakaṇṭha. Every chapter was drafted, then
+checked in place by a second reader. Three others, who saw neither pass, read random verses; the
+third wrote out the sense of every Sanskrit word as it compared.
+
+| sample | verses | with a fault | with a blemish |
+|---|---|---|---|
+| first and second | 160 | 0 | 3 |
+| third, word by word | 60 | 0 | 4 |
+
+The blemishes were small words left out and awkward phrases. All are corrected. 148 misprints of the
+edition, most of them reported by the translators, are put right. Each corrected word was looked at,
+and about 70 that still had the analysis of the misprint were mended.
+
+## 2026-12-29 · mahabharata-10-sauptika and mahabharata-11-stri, the translations
+
+Sauptika: 18 chapters, 864 sections, 331 notes. Strī: 26 chapters, 880 sections, 379 notes. Both are
+read with Nīlakaṇṭha. Every chapter was drafted, then checked in place by a second reader. Two others
+for each parvan, who saw neither pass, read random verses; the second of them wrote out the sense of
+every Sanskrit word as it compared.
+
+| sample | verses | with a fault | with a blemish |
+|---|---|---|---|
+| Sauptika, first | 70 | 0 | 5 |
+| Sauptika, word by word | 40 | 1 | 2 |
+| Strī, first | 70 | 0 | 1 |
+| Strī, word by word | 40 | 1 | 3 |
+
+The faults were a word supplied without brackets that narrowed the sense (10.8.50) and an ablative taken
+with the wrong noun (11.27.21). Both are corrected, and so are the blemishes, except one: the
+reader asked for a note on महाराज in 11.1.1, a misprint for महाराजः, which is put right in the text
+instead. 49 misprints of the edition that the translators reported are put right, and the analysis of
+each corrected word was looked at.

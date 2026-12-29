@@ -225,7 +225,7 @@
 
       <dt>Nīlakaṇṭha's Mahābhārata</dt>
       <dd>
-        the translation under the verses of the Ādi, Sabhā, Vana, Virāṭa, Udyoga, Bhīṣma, Droṇa and Karṇa parvans is the site's own: made from the Sanskrit,
+        the translation under the verses of the Ādi, Sabhā, Vana, Virāṭa, Udyoga, Bhīṣma, Droṇa, Karṇa, Śalya, Sauptika and Strī parvans is the site's own: made from the Sanskrit,
         kept close to it, with words it supplies in brackets. It was read with Nīlakaṇṭha's commentary,
         the <i>Bhāratabhāvadīpa</i>, edited by Ramchandrashastri Kinjawadekar (Chitrashala Press, Poona,
         1929), from <a href="https://archive.org/details/wg482" target="_blank" rel="noopener noreferrer"
