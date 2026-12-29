@@ -3291,32 +3291,26 @@ sabha-2-67-12:
         gloss: best of brahmins
         a: द्वितीया द्विवचन पुंलिङ्ग
 sabha-2-67-13:
-  कुर्यान्निः:
-    split:
-      - form: कुर्यात्
-        lemma: कृ
-        a: विधिलिङ् प्रथमपुरुष एकवचन परस्मैपद
-        gloss: would make
-      - form: निः
-        lemma: निस्
-        a: अव्यय
-        gloss: without
-  शेषामिति:
-    split:
-      - form: शेषाम्
-        lemma: शेषा
-        a: द्वितीया एकवचन स्त्रीलिङ्ग
-        gloss: remainder
-      - form: इति
-        lemma: इति
-        a: अव्यय
-        gloss: thus (closing a quotation or thought)
   मतिः:
     split:
       - form: मतिः
         lemma: मति
         a: प्रथमा एकवचन स्त्रीलिङ्ग
         gloss: opinion
+  कुर्यान्निःशेषामिति:
+    split:
+      - form: कुर्यात्
+        lemma: कृ
+        a: विधिलिङ् प्रथमपुरुष एकवचन परस्मैपद
+        gloss: would make
+      - form: निःशेषाम्
+        lemma: निःशेष
+        a: द्वितीया एकवचन स्त्रीलिङ्ग
+        gloss: without remainder
+      - form: इति
+        lemma: इति
+        a: अव्यय
+        gloss: thus (closing a quotation or thought)
 sabha-2-67-14:
   द्रोणस्य:
     split:
@@ -3548,6 +3542,12 @@ sabha-2-67-22:
         lemma: वृत्
         a: लट् प्रथमपुरुष एकवचन आत्मनेपद
         gloss: exists
+  प्रशंससि:
+    split:
+      - form: प्रशंससि
+        lemma: प्रशंस्
+        a: लट् मध्यमपुरुष एकवचन परस्मैपद
+        gloss: you praise
 sabha-2-67-23:
   किं:
     split:
@@ -4515,6 +4515,12 @@ sabha-2-68-16:
         lemma: स्वपुर
         a: द्वितीया एकवचन नपुंसकलिङ्ग
         gloss: his own city
+  एष:
+    split:
+      - form: एषः
+        lemma: एतद्
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: this man
 sabha-2-68-17:
   अश्वमेधे:
     split:
@@ -5257,7 +5263,7 @@ sabha-2-69-3:
         lemma: जन्
         a: लट् प्रथमपुरुष बहुवचन आत्मनेपद
         gloss: arise
-  एतदित्छामि:
+  एतदिच्छामि:
     split:
       - form: एतत्
         lemma: एतद्
@@ -6970,6 +6976,12 @@ sabha-2-70-9:
         lemma: अचल
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: mountain
+  त्वां:
+    split:
+      - form: त्वाम्
+        lemma: युष्मद्
+        a: द्वितीया एकवचन
+        gloss: you
 sabha-2-70-11:
   दीप्तिमान्:
     split:
@@ -8746,6 +8758,12 @@ sabha-2-71-28:
         lemma: चक्षुस्
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: eyed
+  दिवसे:
+    split:
+      - form: दिवसे
+        lemma: दिवस
+        a: सप्तमी एकवचन पुंलिङ्ग
+        gloss: on the day
 sabha-2-71-29:
   देवशास्त्रज्ञाः:
     split:
@@ -9841,24 +9859,6 @@ sabha-2-72-28:
         a: लङ् प्रथमपुरुष एकवचन आत्मनेपद णिच्
         gloss: honoured
 sabha-2-72-29:
-  पुरात्तस्माद्युधिष्ठिरसहायवान्:
-    split:
-      - form: पुरात्
-        lemma: पुर
-        a: पञ्चमी एकवचन नपुंसकलिङ्ग
-        gloss: from the apartments
-      - form: तस्मात्
-        lemma: तद्
-        a: पञ्चमी एकवचन नपुंसकलिङ्ग
-        gloss: that
-      - form: युधिष्ठिर
-        lemma: युधिष्ठिर
-        member: true
-        gloss: Yudhiṣṭhira
-      - form: सहायवान्
-        lemma: सहायवत्
-        a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: accompanied
   कृतजप्यश्च:
     split:
       - form: कृत
@@ -9873,16 +9873,6 @@ sabha-2-72-29:
         lemma: च
         a: अव्यय
         gloss: and
-  निष्क्रम्यान्तः:
-    split:
-      - form: निष्क्रम्य
-        lemma: निष्क्रम्
-        a: अव्यय ल्यप्
-        gloss: going out
-      - form: अन्तः
-        lemma: अन्तर्
-        a: अव्यय
-        gloss: inner
   स्नातश्च:
     split:
       - form: स्नातः
@@ -9899,19 +9889,29 @@ sabha-2-72-29:
         lemma: वच्
         gloss: having had (it) proclaimed
         a: अव्यय ल्यप् णिच्
-sabha-2-72-30:
-  मेघवपुः:
+  निष्क्रम्यान्तःपुरात्तस्माद्युधिष्ठिरसहायवान्:
     split:
-      - form: मेघवपुः
-        lemma: मेघवपुस्
-        gloss: a cloud's form
+      - form: निष्क्रम्य
+        lemma: निष्क्रम्
+        a: अव्यय ल्यप्
+        gloss: going out
+      - form: अन्तःपुरात्
+        lemma: अन्तःपुर
+        a: पञ्चमी एकवचन नपुंसकलिङ्ग
+        gloss: from the inner palace
+      - form: तस्मात्
+        lemma: तद्
+        a: पञ्चमी एकवचन नपुंसकलिङ्ग
+        gloss: that
+      - form: युधिष्ठिर
+        lemma: युधिष्ठिर
         member: true
-  प्रख्यं:
-    split:
-      - form: प्रख्यम्
-        lemma: प्रख्य
-        a: द्वितीया एकवचन पुंलिङ्ग
-        gloss: resembling
+        gloss: Yudhiṣṭhira
+      - form: सहायवान्
+        lemma: सहायवत्
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: accompanied
+sabha-2-72-30:
   स्यन्दनं:
     split:
       - form: स्यन्दनम्
@@ -9930,6 +9930,20 @@ sabha-2-72-30:
         lemma: युज्
         gloss: having yoked
         a: अव्यय क्त्वा णिच्
+  मेघवपुःप्रख्यं:
+    split:
+      - form: मेघ
+        lemma: मेघ
+        member: true
+        gloss: cloud
+      - form: वपुः
+        lemma: वपुस्
+        member: true
+        gloss: form
+      - form: प्रख्यम्
+        lemma: प्रख्य
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: resembling
 sabha-2-72-31:
   तार्क्ष्यप्रवरकेतनम्:
     split:
@@ -10400,10 +10414,10 @@ sabha-2-73-22:
         lemma: पितामह
         a: सप्तमी एकवचन पुंलिङ्ग
         gloss: the grandsire (Vyāsa)
-  श्वसन्नुष्णमसकृत्तमेवार्थं:
+  निःश्वसन्नुष्णमसकृत्तमेवार्थं:
     split:
-      - form: श्वसन्
-        lemma: श्वस्
+      - form: निःश्वसन्
+        lemma: निःश्वस्
         a: प्रथमा एकवचन पुंलिङ्ग शतृ
         gloss: sighing
       - form: उष्णम्
@@ -10551,8 +10565,16 @@ sabha-2-73-29:
         lemma: तात
         a: सम्बोधन एकवचन पुंलिङ्ग
         gloss: dear brother
-  ऽस्ति:
+  ममार्थोऽस्ति:
     split:
+      - form: मम
+        lemma: अस्मद्
+        a: षष्ठी एकवचन
+        gloss: my
+      - form: अर्थः
+        lemma: अर्थ
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: purpose
       - form: अस्ति
         lemma: अस्
         a: लट् प्रथमपुरुष एकवचन परस्मैपद
@@ -10587,7 +10609,7 @@ sabha-2-73-31:
         lemma: वर्तमान
         a: षष्ठी एकवचन पुंलिङ्ग
         gloss: behaving
-  स्वसुतेऽष्वितरेषु:
+  स्वसुतेष्वितरेषु:
     split:
       - form: स्व
         lemma: स्व
@@ -10792,6 +10814,16 @@ sabha-2-67-36:
         lemma: अर्ह्
         a: लट् प्रथमपुरुष एकवचन परस्मैपद
         gloss: deserves
+  तद्वचः:
+    split:
+      - form: तत्
+        lemma: तद्
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
+        gloss: that
+      - form: वचः
+        lemma: वचस्
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
+        gloss: word
 sabha-2-70-10:
   ततश्चेदिपतिः:
     split:

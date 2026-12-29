@@ -2,7 +2,10 @@
 /**
  * align.ts — cut a commentary's OCR into one slice per part.
  *
- *   bun scripts/translate/align.ts <text id> <ocr file> [--start <part>=<line> ...]
+ *   bun scripts/translate/align.ts <text id> <ocr file> [--lines <from>-<to>] [--start <part>=<line> ...]
+ *
+ * --lines: the text's own lines of a scan that holds more than this text (one
+ * parvan of the Mahābhārata's); nothing outside them is looked at.
  *
  * The drafter of a chapter reads the commentary on that chapter, not the
  * whole book: a 10 MB OCR does not fit, and a wrong chapter's gloss is worse
@@ -32,7 +35,7 @@ import * as fs from 'fs';
 import * as path from 'path';
 import { readParts, workDir } from './lib';
 
-const [id, ocrFile] = process.argv.slice(2).filter((a, i, all) => !a.startsWith('--') && all[i - 1] !== '--start');
+const [id, ocrFile] = process.argv.slice(2).filter((a, i, all) => !a.startsWith('--') && !['--start', '--lines'].includes(all[i - 1]));
 if (!id || !ocrFile) { console.error('usage: bun scripts/translate/align.ts <text id> <ocr file> [--start <part>=<line> ...]'); process.exit(1); }
 const manual = new Map<string, number>();
 process.argv.forEach((a, i) => {
@@ -51,7 +54,10 @@ const grams = (s: string): Set<string> => {
 
 // ── the OCR, as windows of two non-empty lines ─────────────────────────────
 const lines = fs.readFileSync(ocrFile, 'utf-8').split('\n');
-const norm = lines.map(letters);
+const range = process.argv.includes('--lines') ? /^(\d+)-(\d+)$/.exec(process.argv[process.argv.indexOf('--lines') + 1] ?? '') : null;
+if (process.argv.includes('--lines') && !range) throw new Error('--lines: want <from>-<to>');
+const [from, to] = range ? [Number(range[1]) - 1, Number(range[2])] : [0, lines.length];
+const norm = lines.map((l, i) => (i >= from && i < to ? letters(l) : ''));
 const index = new Map<string, number[]>();
 for (let i = 0; i < lines.length; i++) {
   if (!norm[i]) continue;
@@ -80,7 +86,7 @@ const parts = readParts(id);
 const SPAN = 60, MIN = 0.3;
 const found = parts.map((p) => {
   const anchors = p.sections
-    .filter((s) => !/\.0$/.test(s.id) && letters(s.sanskrit).length >= 12)
+    .filter((s) => !/\.0$/.test(s.id) && !/उवाच\s*[।॥]*\s*$/.test(s.sanskrit) && letters(s.sanskrit).length >= 12)
     .slice(0, 6)
     .map((s) => ({ id: s.id, ...best(s.kind === 'prose' ? s.sanskrit.slice(0, 160) : s.sanskrit) }));
   const good = anchors.filter((a) => a.score >= MIN);
@@ -105,7 +111,7 @@ found.forEach((f, i) => {
   else if (!f.manual && (f.votes < 3 || f.score < 0.5)) doubts.push(`${f.part}: weak — ${f.votes}/${f.of} anchors agree, best score ${f.score}`);
   prev = Math.max(prev, f.start);
   const next = found.slice(i + 1).find((g) => g.start > f.start);
-  const end = next ? Math.min(lines.length, next.start + 25) : lines.length;
+  const end = next ? Math.min(to, next.start + 25) : to;
   fs.writeFileSync(path.join(dir, `${f.part}.txt`), lines.slice(Math.max(0, f.start - 3), end).join('\n') + '\n');
   (f as any).end = end;
 });
