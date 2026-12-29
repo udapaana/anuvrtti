@@ -911,3 +911,19 @@ in this one, or a च or a vocative was left out. All are corrected.
 
 The search is now a step in finishing a parvan. Words whose spelling differs from ours but is an
 accepted one are left as printed.
+
+## 2026-12-29 · The Sabhāparvan in our own translation
+
+4,848 sections in 103 chapters, with 2,524 notes, made in the same two passes with Nīlakaṇṭha's
+commentary. Chapters 2.44 to 2.61, on Kṛṣṇa's births and deeds, are not in the northern Sabhāparvan.
+Most of their verses are the Harivaṃśa's too, and fifteen of the eighteen were read with Nīlakaṇṭha's
+commentary on that book; 2.51, 2.54 and 2.60 were read without a commentary.
+
+**Blind sample.** 200 verses at random, read by two who saw neither pass: two with a fault (a "him" left
+out, and "these words and" left out) and two awkward sentences. All are corrected. The second reader
+could not find six of the notes' glosses in the scan. Five are there; the sixth, on 2.57.41, gave the
+Harivaṃśa's reading of another line, and is mended.
+
+**Our Sanskrit.** 175 plain misprints that the two passes reported are corrected, with their analyses.
+Many are one word printed as two (निः श्वसन् for निःश्वसन्), which the page had shown as two scraps.
+Readings that differ from Nīlakaṇṭha's and may be right stand as printed.
