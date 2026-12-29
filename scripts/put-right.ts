@@ -13,13 +13,15 @@
  * reading as it now stands, dealt among the right words, and renumbers the section's other
  * keys. A word whose padas do not spell it is printed with a "?": some of those are sandhi,
  * the rest need a new analysis (scripts/read-text.ts apply, after the snapshot).
+ * In a part no author has read (read.yaml) only corrections.yaml is written: its words are a
+ * draft, to be made again from the corrected line (scripts/carry-readings.ts).
  * Run it on a text whose snapshot is fresh; then bun scripts/snapshot-text.ts <id>.
  */
 import * as fs from 'fs';
 import * as path from 'path';
 import { parse, stringify } from 'yaml';
 import { TEXTS_DIR, readSourceText, readCorrections, correctText, readText, readOverrides, wordKeys, type PadaSpec, type WordOverride } from './lib/texts';
-import { resolveText, type OutPada } from './build-texts';
+import { resolveText, draftSections, type OutPada } from './build-texts';
 
 const args = process.argv.slice(2).filter((a) => !a.startsWith('--')), write = process.argv.includes('--write');
 const [id, file] = args;
@@ -73,9 +75,10 @@ for (const l of fs.readFileSync(file, 'utf-8').split('\n').map((x) => x.trim()).
 
 const shown = new Map(resolveText(id, new Set(fixes.keys())).sections.map((s) => [s.id, s]));
 const dir = path.join(TEXTS_DIR, id, 'overrides');
-const books = new Map(fs.readdirSync(dir).filter((f) => f.endsWith('.yaml')).map((f) => [f, parse(fs.readFileSync(path.join(dir, f), 'utf-8')) ?? {}] as [string, any]));
+const books = new Map((fs.existsSync(dir) ? fs.readdirSync(dir) : []).filter((f) => f.endsWith('.yaml')).map((f) => [f, parse(fs.readFileSync(path.join(dir, f), 'utf-8')) ?? {}] as [string, any]));
 const touched = new Set<string>(), mine: Record<string, any> = {};
 let n = 0;
+const draft = draftSections(id);
 for (const [sid, list] of fixes) {
   const keys = wordKeys(printed.get(sid)!), map = was.maps[sid]?.to ?? keys.map((_, i) => i);
   const old = ov[sid] ?? {}, oldKeys = wordKeys(now.get(sid)!), words = shown.get(sid)!.words;
@@ -112,6 +115,7 @@ for (const [sid, list] of fixes) {
   if (newKeys.length !== read.length) { say(`${sid}: ${newKeys.length} words, ${read.length} readings`); continue; }
   const sec = Object.fromEntries(newKeys.map((k, i) => [k, read[i]] as const).filter(([, r]) => r && !r.carried));
   const f = [...books].find(([, b]) => b[sid])?.[0];
+  if (!f && draft.has(sid)) continue;
   if (f) { books.get(f)![sid] = sec; touched.add(f); } else mine[sid] = sec;
 }
 console.log(`${n} put right, ${bad} not`);
