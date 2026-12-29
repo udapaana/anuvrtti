@@ -86,7 +86,9 @@ the mends go in `titles.yaml` (`'2.90': { भौमवचनम्: भीमव
 
 **After every `put-right.ts`, take the snapshot and run `check-stale.ts <text>`.** `put-right.ts` keeps the
 old analysis, so a corrected word may still be explained as the misprint was. The check lists each
-word whose analysis does not agree with its letters.
+word whose analysis does not agree with its letters. A line marked `nearer` is often plain sandhi;
+the real ones differ in the stem, the case or the person. Even so, read the analysis of every corrected
+word: the check has missed some.
 
 ## Redrafting within a long parvan
 
