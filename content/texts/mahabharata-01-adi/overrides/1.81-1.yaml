@@ -243,6 +243,18 @@ adi-1-81-9:
         lemma: कर्मिन्
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: an active man
+  न:
+    split:
+      - form: न
+        lemma: न
+        a: अव्यय
+        gloss: not
+  धार्मिकः:
+    split:
+      - form: धार्मिकः
+        lemma: धार्मिक
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: righteous
 adi-1-81-10:
   निर्गुणो:
     split:
@@ -739,12 +751,14 @@ adi-1-81-19:
         a: षष्ठी एकवचन पुंलिङ्ग
         gloss: of another
 adi-1-81-20:
-  नहीदृशं:
+  न:
     split:
       - form: न
         lemma: न
         a: अव्यय
         gloss: not
+  हीदृशं:
+    split:
       - form: हि
         lemma: हि
         a: अव्यय
@@ -2304,7 +2318,45 @@ adi-1-83-13:
         lemma: उपपद्
         gloss: endowed with
         a: द्वितीया एकवचन पुंलिङ्ग क्त
+  तत्र:
+    split:
+      - form: तत्र
+        lemma: तत्र
+        a: अव्यय
+        gloss: there
+  स्थितं:
+    split:
+      - form: स्थितम्
+        lemma: स्थित
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: standing
 adi-1-83-14:
+  लोकाः:
+    split:
+      - form: लोकाः
+        lemma: लोक
+        a: प्रथमा बहुवचन पुंलिङ्ग
+        gloss: worlds
+  पार्थिवेन्द्र:
+    split:
+      - form: पार्थिव
+        lemma: पार्थिव
+        member: true
+        gloss: king
+      - form: इन्द्र
+        lemma: इन्द्र
+        a: सम्बोधन एकवचन पुंलिङ्ग
+        gloss: O lord (of)
+  प्रधानास्त्वया:
+    split:
+      - form: प्रधानाः
+        lemma: प्रधान
+        a: प्रथमा बहुवचन पुंलिङ्ग
+        gloss: chief
+      - form: त्वया
+        lemma: युष्मद्
+        a: तृतीया एकवचन
+        gloss: by you
   भुक्ता:
     split:
       - form: भुक्ताः
@@ -2341,30 +2393,6 @@ adi-1-83-14:
         lemma: धर्म
         a: द्वितीया बहुवचन पुंलिङ्ग
         gloss: laws
-  लोकाः:
-    split:
-      - form: लोकाः
-        lemma: लोक
-        a: प्रथमा बहुवचन पुंलिङ्ग
-        gloss: worlds
-  पार्थिवेन्द्रप्रधानास्त्वया:
-    split:
-      - form: पार्थिव
-        lemma: पार्थिव
-        member: true
-        gloss: king
-      - form: इन्द्र
-        lemma: इन्द्र
-        a: सम्बोधन एकवचन पुंलिङ्ग
-        gloss: O lord (of)
-      - form: प्रधानाः
-        lemma: प्रधान
-        a: प्रथमा बहुवचन पुंलिङ्ग
-        gloss: chief
-      - form: त्वया
-        lemma: युष्मद्
-        a: तृतीया एकवचन
-        gloss: by you
 adi-1-83-15:
   राजाऽहमासमिह:
     split:
@@ -3644,12 +3672,14 @@ adi-1-84-16:
         lemma: त्वच्
         a: तृतीया एकवचन स्त्रीलिङ्ग
         gloss: with the skin
-  वेदभावम्:
+  वेद:
     split:
       - form: वेद
         lemma: विद्
         a: लट् प्रथमपुरुष एकवचन परस्मैपद
         gloss: knows
+  भावम्:
+    split:
       - form: भावम्
         lemma: भाव
         a: द्वितीया एकवचन पुंलिङ्ग
@@ -4005,16 +4035,30 @@ adi-1-84-22:
         a: लट् प्रथमपुरुष बहुवचन परस्मैपद
         gloss: say
 adi-1-84-23:
-  पण्डितंमन्यमानो:
+  पण्डितं:
     split:
       - form: पण्डितम्
         lemma: पण्डित
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: learned
+  मन्यमानो:
+    split:
       - form: मन्यमानः
         lemma: मन्
         a: प्रथमा एकवचन पुंलिङ्ग शानच्
         gloss: thinking himself
+  विद्यया:
+    split:
+      - form: विद्यया
+        lemma: विद्या
+        a: तृतीया एकवचन स्त्रीलिङ्ग
+        gloss: by learning
+  हन्ति:
+    split:
+      - form: हन्ति
+        lemma: हन्
+        a: लट् प्रथमपुरुष एकवचन परस्मैपद
+        gloss: destroys
   यशः:
     split:
       - form: यशः
@@ -4037,18 +4081,6 @@ adi-1-84-23:
         lemma: ब्रह्मन्
         a: प्रथमा एकवचन नपुंसकलिङ्ग
         gloss: the Veda
-  विद्यया:
-    split:
-      - form: विद्यया
-        lemma: विद्या
-        a: तृतीया एकवचन स्त्रीलिङ्ग
-        gloss: by learning
-  हन्ति:
-    split:
-      - form: हन्ति
-        lemma: हन्
-        a: लट् प्रथमपुरुष एकवचन परस्मैपद
-        gloss: destroys
 adi-1-84-24:
   भयं:
     split:
@@ -6376,12 +6408,14 @@ adi-1-87-2:
         lemma: संस्था
         a: प्रथमा बहुवचन पुंलिङ्ग क्त
         gloss: standing
-  तेनान्तवन्तः:
+  ते:
     split:
       - form: ते
         lemma: तद्
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: they
+  नान्तवन्तः:
+    split:
       - form: न
         lemma: न
         a: अव्यय
@@ -11257,12 +11291,14 @@ adi-1-91-24:
         lemma: मनोरमा
         a: द्वितीया एकवचन स्त्रीलिङ्ग
         gloss: charming
-  तत्रव्यालमृगान्सौम्यान्पश्यन्प्रीतिमवाप:
+  तत्र:
     split:
       - form: तत्र
         lemma: तत्र
         a: अव्यय
         gloss: there
+  व्यालमृगान्सौम्यान्पश्यन्प्रीतिमवाप:
+    split:
       - form: व्याल
         lemma: व्याल
         member: true
@@ -11666,12 +11702,14 @@ adi-1-91-38:
         gloss: resounding
         a: द्वितीया एकवचन पुंलिङ्ग क्त
 adi-1-91-39:
-  बभूवह:
+  बभूव:
     split:
       - form: बभूव
         lemma: भू
         a: लिट् प्रथमपुरुष एकवचन परस्मैपद
         gloss: became
+  ह:
+    split:
       - form: ह
         lemma: ह
         a: अव्यय
@@ -12909,6 +12947,12 @@ adi-1-92-22:
         lemma: प्रसह्
         a: लट् प्रथमपुरुष एकवचन आत्मनेपद
         gloss: endures
+  गतिम्:
+    split:
+      - form: गतिम्
+        lemma: गति
+        a: द्वितीया एकवचन स्त्रीलिङ्ग
+        gloss: course
   भजे:
     split:
       - form: भजे
@@ -12943,12 +12987,14 @@ adi-1-92-22:
         lemma: बुद्धि
         a: द्वितीया एकवचन स्त्रीलिङ्ग
         gloss: mind
-  मात्वन्यथा:
+  मा:
     split:
       - form: मा
         lemma: मा
         a: अव्यय
         gloss: do not
+  त्वन्यथा:
+    split:
       - form: तु
         lemma: तु
         a: अव्यय
@@ -12963,12 +13009,6 @@ adi-1-92-22:
         lemma: कृ
         a: लुङ् मध्यमपुरुष एकवचन आत्मनेपद
         gloss: make
-  गतिम्:
-    split:
-      - form: गतिम्
-        lemma: गति
-        a: द्वितीया एकवचन स्त्रीलिङ्ग
-        gloss: course
 adi-1-92-23:
   सुमधुराक्षरम्:
     split:

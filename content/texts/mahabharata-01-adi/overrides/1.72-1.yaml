@@ -218,12 +218,14 @@ adi-1-72-8:
         a: प्रथमा एकवचन नपुंसकलिङ्ग
         gloss: good
 adi-1-72-9:
-  स्तौतिबन्दीव:
+  स्तौति:
     split:
       - form: स्तौति
         lemma: स्तु
         a: लट् प्रथमपुरुष एकवचन परस्मैपद
         gloss: praises
+  बन्दीव:
+    split:
       - form: बन्दी
         lemma: बन्दिन्
         a: प्रथमा एकवचन पुंलिङ्ग
@@ -635,12 +637,14 @@ adi-1-72-22:
         a: लट् मध्यमपुरुष एकवचन परस्मैपद
         gloss: you ought
 adi-1-72-22b:
-  विज्ञायनहुषात्मजः:
+  विज्ञाय:
     split:
       - form: विज्ञाय
         lemma: विज्ञा
         a: अव्यय ल्यप्
         gloss: having understood
+  नहुषात्मजः:
+    split:
       - form: नहुषात्मजः
         lemma: नहुषात्मज
         a: प्रथमा एकवचन पुंलिङ्ग
@@ -1280,6 +1284,16 @@ adi-1-72-50:
         a: सम्बोधन एकवचन स्त्रीलिङ्ग
         gloss: O lotus-eyed one
 adi-1-72-51:
+  स्वगुणानां:
+    split:
+      - form: स्व
+        lemma: स्व
+        member: true
+        gloss: own
+      - form: गुणानाम्
+        lemma: गुण
+        a: षष्ठी बहुवचन पुंलिङ्ग
+        gloss: virtues
   तप्यति:
     split:
       - form: तप्यति
@@ -1292,6 +1306,26 @@ adi-1-72-51:
         lemma: सज्जन
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: a good man
+  वक्तुमशक्तोऽस्मि:
+    split:
+      - form: वक्तुम्
+        lemma: वच्
+        a: अव्यय तुमुन्
+        gloss: to speak
+      - form: अशक्तः
+        lemma: अशक्त
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: unable
+      - form: अस्मि
+        lemma: अस्
+        a: लट् उत्तमपुरुष एकवचन परस्मैपद
+        gloss: I am
+  त्वं:
+    split:
+      - form: त्वम्
+        lemma: युष्मद्
+        a: प्रथमा एकवचन
+        gloss: you
   यद्बलम्:
     split:
       - form: यत्
@@ -1302,16 +1336,6 @@ adi-1-72-51:
         lemma: बल
         a: प्रथमा एकवचन नपुंसकलिङ्ग
         gloss: strength
-  स्वगुणानां:
-    split:
-      - form: स्व
-        lemma: स्व
-        member: true
-        gloss: own
-      - form: गुणानाम्
-        lemma: गुण
-        a: षष्ठी बहुवचन पुंलिङ्ग
-        gloss: virtues
 adi-1-72-52:
   तस्मादुत्तिष्ठ:
     split:
@@ -3217,12 +3241,14 @@ adi-1-74-26:
         lemma: देवयानी
         a: तृतीया एकवचन स्त्रीलिङ्ग
         gloss: Devayānī
-  सायं:
+  सा:
     split:
       - form: सा
         lemma: तद्
         a: प्रथमा एकवचन स्त्रीलिङ्ग
         gloss: she
+  यं:
+    split:
       - form: यम्
         lemma: यद्
         a: द्वितीया एकवचन पुंलिङ्ग
@@ -3260,6 +3286,20 @@ adi-1-74-27:
         lemma: काम
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: desire
+  करवाण्यहमद्य:
+    split:
+      - form: करवाणि
+        lemma: कृ
+        a: लोट् उत्तमपुरुष एकवचन परस्मैपद
+        gloss: let me do
+      - form: अहम्
+        lemma: अस्मद्
+        a: प्रथमा एकवचन
+        gloss: I
+      - form: अद्य
+        lemma: अद्य
+        a: अव्यय
+        gloss: today
   यद्येवमाह्वयेच्छुक्रो:
     split:
       - form: यदि
@@ -3288,7 +3328,7 @@ adi-1-74-27:
         lemma: कृते
         a: अव्यय
         gloss: for the sake of
-  मद्दोषान्मागमच्छुक्रो:
+  मद्दोषान्मा:
     split:
       - form: मत्
         lemma: अस्मद्
@@ -3302,6 +3342,8 @@ adi-1-74-27:
         lemma: मा
         a: अव्यय
         gloss: do not
+  गमच्छुक्रो:
+    split:
       - form: गमत्
         lemma: गम्
         a: लुङ् प्रथमपुरुष एकवचन परस्मैपद
@@ -3310,20 +3352,6 @@ adi-1-74-27:
         lemma: शुक्र
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: Śukra
-  करवाण्यहमद्य:
-    split:
-      - form: करवाणि
-        lemma: कृ
-        a: लोट् उत्तमपुरुष एकवचन परस्मैपद
-        gloss: let me do
-      - form: अहम्
-        lemma: अस्मद्
-        a: प्रथमा एकवचन
-        gloss: I
-      - form: अद्य
-        lemma: अद्य
-        a: अव्यय
-        gloss: today
 adi-1-74-28:
   वृता:
     split:
@@ -3954,14 +3982,14 @@ adi-1-75-18:
         lemma: विहित
         a: द्वितीया एकवचन नपुंसकलिङ्ग
         gloss: ordained
-  विधानमनुवर्तते:
-    note: "Nīlakaṇṭha: “fate.”"
-  कथाःकृथाः:
+  कथाः:
     split:
       - form: कथाः
         lemma: कथा
         a: द्वितीया बहुवचन स्त्रीलिङ्ग
         gloss: tales
+  कृथाः:
+    split:
       - form: कृथाः
         lemma: कृ
         a: लुङ् मध्यमपुरुष एकवचन आत्मनेपद
@@ -7956,12 +7984,14 @@ adi-1-78-1:
         a: द्वितीया एकवचन नपुंसकलिङ्ग
         gloss: words
 adi-1-78-2:
-  जरावली:
+  जरा:
     split:
       - form: जरा
         lemma: जरा
         a: प्रथमा एकवचन स्त्रीलिङ्ग
         gloss: old age
+  वली:
+    split:
       - form: वली
         lemma: वली
         a: प्रथमा एकवचन स्त्रीलिङ्ग
@@ -7972,6 +8002,12 @@ adi-1-78-2:
         lemma: अस्मद्
         a: द्वितीया एकवचन
         gloss: me
+  तात:
+    split:
+      - form: तात
+        lemma: तात
+        a: सम्बोधन एकवचन पुंलिङ्ग
+        gloss: dear child
   पलितानि:
     split:
       - form: पलितानि
@@ -7994,12 +8030,6 @@ adi-1-78-2:
         lemma: उशनस्
         a: षष्ठी एकवचन पुंलिङ्ग
         gloss: of Uśanas (Śukra)
-  तात:
-    split:
-      - form: तात
-        lemma: तात
-        a: सम्बोधन एकवचन पुंलिङ्ग
-        gloss: dear child
 adi-1-78-3:
   पाप्मानं:
     split:
@@ -8787,12 +8817,14 @@ adi-1-78-28:
         lemma: वली
         a: प्रथमा एकवचन स्त्रीलिङ्ग
         gloss: wrinkles
-  मांतात:
+  मां:
     split:
       - form: माम्
         lemma: अस्मद्
         a: द्वितीया एकवचन
         gloss: me
+  तात:
+    split:
       - form: तात
         lemma: तात
         a: सम्बोधन एकवचन पुंलिङ्ग
@@ -8832,13 +8864,19 @@ adi-1-78-29:
         lemma: पाप्मन्
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: sin
+  जरया:
+    split:
+      - form: जरया
+        lemma: जरा
+        a: तृतीया एकवचन स्त्रीलिङ्ग
+        gloss: with old age
   चरेयं:
     split:
       - form: चरेयम्
         lemma: चर्
         a: विधिलिङ् उत्तमपुरुष एकवचन परस्मैपद
         gloss: may I enjoy
-  विषयान्वयसातव:
+  विषयान्वयसा:
     split:
       - form: विषयान्
         lemma: विषय
@@ -8848,16 +8886,12 @@ adi-1-78-29:
         lemma: वयस्
         a: तृतीया एकवचन नपुंसकलिङ्ग
         gloss: with the youth
+  तव:
+    split:
       - form: तव
         lemma: युष्मद्
         a: षष्ठी एकवचन
         gloss: your
-  जरया:
-    split:
-      - form: जरया
-        lemma: जरा
-        a: तृतीया एकवचन स्त्रीलिङ्ग
-        gloss: with old age
 adi-1-78-30:
   पूर्णे:
     split:
@@ -9003,7 +9037,7 @@ adi-1-78-35:
         lemma: यौवन
         gloss: youth
         a: द्वितीया एकवचन नपुंसकलिङ्ग
-  यथात्थमाम्:
+  यथात्थ:
     split:
       - form: यथा
         lemma: यथा
@@ -9013,6 +9047,8 @@ adi-1-78-35:
         lemma: ब्रू
         a: लट् मध्यमपुरुष एकवचन परस्मैपद
         gloss: you say
+  माम्:
+    split:
       - form: माम्
         lemma: अस्मद्
         a: द्वितीया एकवचन
@@ -9413,18 +9449,34 @@ adi-1-79-14:
         lemma: जॄ
         a: लट् प्रथमपुरुष एकवचन परस्मैपद
         gloss: grows old
-  सुखम्:
-    split:
-      - form: सुखम्
-        lemma: सुख
-        a: प्रथमा एकवचन नपुंसकलिङ्ग
-        gloss: happiness
   प्राणान्तिको:
     split:
       - form: प्राणान्तिकः
         lemma: प्राणान्तिक
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: ending (only) with life
+  रोगस्तां:
+    split:
+      - form: रोगः
+        lemma: रोग
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: disease
+      - form: ताम्
+        lemma: तद्
+        a: द्वितीया एकवचन स्त्रीलिङ्ग
+        gloss: she, that
+  तृष्णां:
+    split:
+      - form: तृष्णाम्
+        lemma: तृष्णा
+        a: द्वितीया एकवचन स्त्रीलिङ्ग
+        gloss: thirst (for)
+  सुखम्:
+    split:
+      - form: सुखम्
+        lemma: सुख
+        a: प्रथमा एकवचन नपुंसकलिङ्ग
+        gloss: happiness
 adi-1-79-15:
   विषयासक्तचेतसः:
     split:
@@ -9990,18 +10042,26 @@ adi-1-79-33:
         lemma: काम
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: desire
+  कृतः:
+    split:
+      - form: कृतः
+        lemma: कृत
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: fulfilled
   शुक्रेण:
     split:
       - form: शुक्रेण
         lemma: शुक्र
         a: तृतीया एकवचन पुंलिङ्ग
         gloss: by Śukra
-  वरोदत्तः:
+  वरो:
     split:
       - form: वरः
         lemma: वर
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: a boon
+  दत्तः:
+    split:
       - form: दत्तः
         lemma: दत्त
         a: प्रथमा एकवचन पुंलिङ्ग
@@ -10016,12 +10076,6 @@ adi-1-79-33:
         lemma: उशनस्
         a: तृतीया एकवचन पुंलिङ्ग
         gloss: Uśanas (Śukra, the seer of the Asuras)
-  कृतः:
-    split:
-      - form: कृतः
-        lemma: कृत
-        a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: fulfilled
 adi-1-79-34:
   यस्त्वाऽनुवर्तेत:
     split:

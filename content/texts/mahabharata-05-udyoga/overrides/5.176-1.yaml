@@ -1,11 +1,19 @@
 # mahabharata-05-udyoga: the author's decisions (scripts/read-text.ts). Format: content/texts/OVERRIDES.md.
 udyoga-5-176-1:
-  किंकार्यमिति:
+  कन्यां:
+    split:
+      - form: कन्याम्
+        lemma: कन्या
+        a: द्वितीया एकवचन स्त्रीलिङ्ग
+        gloss: maiden
+  किं:
     split:
       - form: किम्
         lemma: किम्
         a: प्रथमा एकवचन नपुंसकलिङ्ग
         gloss: what
+  कार्यमिति:
+    split:
       - form: कार्यम्
         lemma: कार्य
         a: प्रथमा एकवचन नपुंसकलिङ्ग
@@ -20,12 +28,6 @@ udyoga-5-176-1:
         lemma: धर्मिन्
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: righteous
-  कन्यां:
-    split:
-      - form: कन्याम्
-        lemma: कन्या
-        a: द्वितीया एकवचन स्त्रीलिङ्ग
-        gloss: maiden
 udyoga-5-176-2:
   केचिदस्मदुपालम्भे:
     split:
@@ -191,6 +193,12 @@ udyoga-5-176-7:
         a: प्रथमा एकवचन स्त्रीलिङ्ग
         gloss: refuge
 udyoga-5-176-8:
+  प्रव्रज्या:
+    split:
+      - form: प्रव्रज्या
+        lemma: प्रव्रज्या
+        a: प्रथमा एकवचन स्त्रीलिङ्ग
+        gloss: going forth as an ascetic
   सुदुःखेयं:
     split:
       - form: सुदुःखा
@@ -207,7 +215,13 @@ udyoga-5-176-8:
         lemma: सुकुमारी
         a: षष्ठी एकवचन स्त्रीलिङ्ग
         gloss: of a delicate girl
-  चक:
+  प्रकृत्या:
+    split:
+      - form: प्रकृत्या
+        lemma: प्रकृति
+        a: तृतीया एकवचन स्त्रीलिङ्ग
+        gloss: by nature
+  च:
     split:
       - form: च
         lemma: च
@@ -217,18 +231,6 @@ udyoga-5-176-8:
         lemma: क
         a: अव्यय
         gloss: (a stray letter of the print)
-  प्रव्रज्या:
-    split:
-      - form: प्रव्रज्या
-        lemma: प्रव्रज्या
-        a: प्रथमा एकवचन स्त्रीलिङ्ग
-        gloss: going forth as an ascetic
-  प्रकृत्या:
-    split:
-      - form: प्रकृत्या
-        lemma: प्रकृति
-        a: तृतीया एकवचन स्त्रीलिङ्ग
-        gloss: by nature
 udyoga-5-176-9:
   वसन्त्यास्ते:
     split:
@@ -284,12 +286,14 @@ udyoga-5-176-11:
         lemma: एकाकिन्
         a: द्वितीया एकवचन स्त्रीलिङ्ग
         gloss: alone
-  प्रार्थयिष्यन्तिराजानस्तस्मान्मैवं:
+  प्रार्थयिष्यन्ति:
     split:
       - form: प्रार्थयिष्यन्ति
         lemma: प्रार्थ्
         a: लृट् प्रथमपुरुष बहुवचन परस्मैपद
         gloss: will seek
+  राजानस्तस्मान्मैवं:
+    split:
       - form: राजानः
         lemma: राजन्
         a: प्रथमा बहुवचन पुंलिङ्ग
@@ -1837,12 +1841,20 @@ udyoga-5-177-14:
         lemma: गम्
         a: लट् मध्यमपुरुष एकवचन परस्मैपद
         gloss: you go to
-  महाबाहोयत्कृतेऽहं:
+  प्रशाधि:
+    split:
+      - form: प्रशाधि
+        lemma: प्रशास्
+        a: लोट् मध्यमपुरुष एकवचन परस्मैपद
+        gloss: punish
+  महाबाहो:
     split:
       - form: महाबाहो
         lemma: महाबाहु
         a: सम्बोधन एकवचन पुंलिङ्ग
         gloss: O mighty-armed one
+  यत्कृतेऽहं:
+    split:
       - form: यत्कृते
         lemma: यत्कृते
         a: अव्यय
@@ -1851,12 +1863,6 @@ udyoga-5-177-14:
         lemma: अस्मद्
         a: प्रथमा एकवचन
         gloss: I
-  प्रशाधि:
-    split:
-      - form: प्रशाधि
-        lemma: प्रशास्
-        a: लोट् मध्यमपुरुष एकवचन परस्मैपद
-        gloss: punish
 udyoga-5-177-15:
   कथयतामेव:
     split:
@@ -3834,6 +3840,18 @@ udyoga-5-178-59:
         lemma: कुरुक्षेत्र
         a: द्वितीया एकवचन नपुंसकलिङ्ग
         gloss: Kurukṣetra
+  त्वां:
+    split:
+      - form: त्वाम्
+        lemma: युष्मद्
+        a: द्वितीया एकवचन
+        gloss: you
+  तपोधन:
+    split:
+      - form: तपोधन
+        lemma: तपोधन
+        a: सम्बोधन एकवचन पुंलिङ्ग
+        gloss: O rich in austerity
 udyoga-5-178-61:
   समागच्छ:
     split:
@@ -4135,7 +4153,7 @@ udyoga-5-178-70:
         a: सम्बोधन एकवचन पुंलिङ्ग
         gloss: wild, arrogant
 udyoga-5-178-71:
-  परपुरंजयमक्:
+  परपुरंजयम्:
     split:
       - form: परपुरंजयम्
         lemma: परपुरंजय
@@ -4145,7 +4163,7 @@ udyoga-5-178-71:
         lemma: अक्
         a: अव्यय
         gloss: (stray letters of the print)
-  प्रणम्यक:
+  प्रणम्य:
     split:
       - form: प्रणम्य
         lemma: प्रणम्
@@ -4441,6 +4459,16 @@ udyoga-5-178-82:
         lemma: स्था
         a: लङ् उत्तमपुरुष एकवचन परस्मैपद
         gloss: I stood
+  शङ्खप्रवरं:
+    split:
+      - form: शङ्खप्रवरम्
+        lemma: शङ्खप्रवर
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: best of conches
+      - form: क
+        lemma: क
+        a: अव्यय
+        gloss: (a stray letter of the print)
   प्राधममुत्तमम्:
     split:
       - form: प्राधमम्
@@ -5201,12 +5229,14 @@ udyoga-5-179-16:
         lemma: शप्
         a: विधिलिङ् उत्तमपुरुष एकवचन परस्मैपद
         gloss: I would curse
-  नचेदेवमागच्छेथा:
+  न:
     split:
       - form: न
         lemma: न
         a: अव्यय
         gloss: not
+  चेदेवमागच्छेथा:
+    split:
       - form: चेत्
         lemma: चेत्
         a: अव्यय
@@ -6621,12 +6651,8 @@ udyoga-5-180-24:
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: power
 udyoga-5-180-25:
-  कसर्वं:
+  सर्वं:
     split:
-      - form: क
-        lemma: क
-        a: अव्यय
-        gloss: (a stray letter of the print)
       - form: सर्वम्
         lemma: सर्व
         a: प्रथमा एकवचन नपुंसकलिङ्ग
@@ -6996,7 +7022,7 @@ udyoga-5-181-1:
         a: षष्ठी एकवचन पुंलिङ्ग क्त
         gloss: (of me) met
 udyoga-5-181-2:
-  दिव्यान्यस्त्राण्यनेकशःक:
+  दिव्यान्यस्त्राण्यनेकशः:
     split:
       - form: दिव्यानि
         lemma: दिव्य
@@ -7049,16 +7075,20 @@ udyoga-5-181-3:
         lemma: अस्त्र
         a: द्वितीया बहुवचन नपुंसकलिङ्ग
         gloss: missiles
-  तुमुलेयुद्धेप्राणांस्त्यक्त्वासुदुस्त्यजान्:
+  तुमुले:
     split:
       - form: तुमुले
         lemma: तुमुल
         a: सप्तमी एकवचन नपुंसकलिङ्ग
         gloss: tumultuous
+  युद्धे:
+    split:
       - form: युद्धे
         lemma: युद्ध
         a: सप्तमी एकवचन नपुंसकलिङ्ग
         gloss: in battle
+  प्राणांस्त्यक्त्वा:
+    split:
       - form: प्राणान्
         lemma: प्राण
         a: द्वितीया बहुवचन पुंलिङ्ग
@@ -7067,6 +7097,8 @@ udyoga-5-181-3:
         lemma: त्यज्
         a: अव्यय क्त्वा
         gloss: having given up
+  सुदुस्त्यजान्:
+    split:
       - form: सुदुस्त्यजान्
         lemma: सुदुस्त्यज
         a: द्वितीया बहुवचन पुंलिङ्ग
@@ -9589,6 +9621,16 @@ udyoga-5-184-19:
         a: प्रथमा बहुवचन पुंलिङ्ग क्त
         gloss: oppressed
 udyoga-5-184-20:
+  विषादं:
+    split:
+      - form: विषादम्
+        lemma: विषाद
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: despondency
+      - form: क
+        lemma: क
+        a: अव्यय
+        gloss: (a stray letter of the print)
   जग्मुरुत्तमम्:
     split:
       - form: जग्मुः
@@ -9830,6 +9872,18 @@ udyoga-5-185-4:
         lemma: अवमान
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: dishonour
+  मा:
+    split:
+      - form: मा
+        lemma: मा
+        a: अव्यय
+        gloss: do not
+  स्म:
+    split:
+      - form: स्म
+        lemma: स्म
+        a: अव्यय
+        gloss: (with मा, in a prohibition)
 udyoga-5-185-5:
   दिविष्ठान्वै:
     split:
@@ -10137,12 +10191,14 @@ udyoga-5-185-14:
         a: प्रथमा एकवचन नपुंसकलिङ्ग
         gloss: bearing
 udyoga-5-185-16:
-  मायोत्सीर्गुरुणेति:
+  मा:
     split:
       - form: मा
         lemma: मा
         a: अव्यय
         gloss: do not
+  योत्सीर्गुरुणेति:
+    split:
       - form: योत्सीः
         lemma: युध्
         a: लुङ् मध्यमपुरुष एकवचन परस्मैपद

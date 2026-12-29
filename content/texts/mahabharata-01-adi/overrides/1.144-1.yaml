@@ -3039,6 +3039,30 @@ adi-1-148-26:
         gloss: battle
         a: द्वितीया एकवचन नपुंसकलिङ्ग
 adi-1-148-27:
+  द्रवन्ति:
+    split:
+      - form: द्रवन्ति
+        lemma: द्रु
+        a: लट् प्रथमपुरुष बहुवचन परस्मैपद
+        gloss: flee
+  स्म:
+    split:
+      - form: स्म
+        lemma: स्म
+        a: अव्यय
+        gloss: (with a present verb, gives it a past sense)
+  नदन्ति:
+    split:
+      - form: नदन्ति
+        lemma: नद्
+        a: लट् प्रथमपुरुष बहुवचन परस्मैपद
+        gloss: roar
+  स्म#2:
+    split:
+      - form: स्म
+        lemma: स्म
+        a: अव्यय
+        gloss: (with a present verb, gives it a past sense)
   पाण्डवास्तु:
     split:
       - form: पाण्डवाः
@@ -3055,16 +3079,6 @@ adi-1-148-27:
         lemma: रोमहर्षण
         gloss: making the hair stand on end
         a: द्वितीया एकवचन पुंलिङ्ग
-  नदन्तिस्म:
-    split:
-      - form: नदन्ति
-        lemma: नद्
-        a: लट् प्रथमपुरुष बहुवचन परस्मैपद
-        gloss: roar
-      - form: स्म
-        lemma: स्म
-        a: अव्यय
-        gloss: (with a present verb, gives it a past sense)
 adi-1-148-28:
   रथानारुरुहुस्तदा:
     split:
@@ -3990,15 +4004,18 @@ adi-1-148-62:
         a: लङ् प्रथमपुरुष एकवचन परस्मैपद
         gloss: flew
 adi-1-148-63:
-  विक्षोभ्याम्भोनिधिंतार्क्ष्यस्तंनागमिव:
+  विक्षोभ्याम्भोनिधिं:
     split:
       - form: विक्षोभ्य
         lemma: विक्षुभ्
-        gloss: having churned up
         a: अव्यय ल्यप् णिच्
+        gloss: having churned up
       - form: अम्भोनिधिम्
         lemma: अम्भोनिधि
         a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: the ocean
+  तार्क्ष्यस्तंनागमिव:
+    split:
       - form: तार्क्ष्यः
         lemma: तार्क्ष्य
         a: प्रथमा एकवचन पुंलिङ्ग
@@ -4435,12 +4452,14 @@ adi-1-148-80:
         lemma: आत्मन्
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: himself
-  बलेनतु:
+  बलेन:
     split:
       - form: बलेन
         lemma: बल
         a: तृतीया एकवचन नपुंसकलिङ्ग
         gloss: in strength
+  तु:
+    split:
       - form: तु
         lemma: तु
         a: अव्यय
@@ -4485,12 +4504,14 @@ adi-1-148-82:
         lemma: अहिच्छत्रा
         a: प्रथमा एकवचन स्त्रीलिङ्ग
         gloss: Ahicchatrā
-  पुरीजनपदायुता:
+  पुरी:
     split:
       - form: पुरी
         lemma: पुरी
         a: प्रथमा एकवचन स्त्रीलिङ्ग
         gloss: city
+  जनपदायुता:
+    split:
       - form: जनपद
         lemma: जनपद
         member: true
@@ -5320,12 +5341,14 @@ adi-1-149-24:
         lemma: अथ
         a: अव्यय
         gloss: then, now
-  फलार्थिनंतस्मान्मन्येऽहं:
+  फलार्थिनं:
     split:
       - form: फलार्थिनम्
         lemma: फलार्थिन्
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: eager for reward
+  तस्मान्मन्येऽहं:
+    split:
       - form: तस्मात्
         lemma: तस्मात्
         a: अव्यय
