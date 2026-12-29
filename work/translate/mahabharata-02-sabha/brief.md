@@ -64,7 +64,7 @@ its order, nothing else:
   break is abrupt; its note says so only where the grammar crosses over.
 - An adjective stands beside its noun in the English, so that it cannot be read with
   another. Do not leave a row of participles hanging between commas: make a clause.
-- Not English, and found in the first draft: "hearing her words so", "spoken to so" or "spoken to in this way",
+- Not English, and found in the first draft: "met his death" (say "died"), "Having met with", "hearing her words so", "spoken to so" or "spoken to in this way",
   "went to wonder", "how on earth" for pṛthivyām, "delighted" loose at the end.
 - A speech that runs over the end of a chapter is left open there, and opens again with
   a quotation mark in the next.
