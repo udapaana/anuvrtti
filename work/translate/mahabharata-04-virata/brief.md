@@ -122,9 +122,10 @@ Render these the same way throughout:
 | gograha; go, godhana | seizing of the cattle; cattle (cow, where one is meant) |
 | akliṣṭakarman | whose deeds are done without strain |
 | mahāratha, ratha (of a man), atiratha | great chariot-warrior; chariot-warrior; chariot-warrior beyond compare |
+| viśāṃpati | lord of the people |
 | gadā; parigha; śakti; prāsa, tomara; khaḍga, asi | mace; iron club; spear; javelin; sword |
 | nārāca; bhalla; kṣura, kṣurapra; ardhacandra | iron arrow; broad-headed arrow; razor arrow; crescent arrow |
-| dhvaja, ketu; patākā; iṣudhi, tūṇa | standard; flag; quiver |
+| dhvaja, ketu; patākā; iṣudhi, tūṇa | banner; flag; quiver |
 | akṣauhiṇī | kept: a full army |
 | yuga; Kṛta, Tretā, Dvāpara, Kali | age; "the Kṛta age" and so on; "yuga" is kept where its length is reckoned |
 | pativratā | [wife] devoted to her husband |
