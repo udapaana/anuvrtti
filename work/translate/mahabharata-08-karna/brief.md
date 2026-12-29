@@ -82,6 +82,9 @@ its order, nothing else:
   "met with", "met his end". Put the subject before its verb.
 - Found by the blind readers of the Droṇaparvan: a tu or an eva left out, and a phrase left awkward because every
   word was put in where the Sanskrit has it. The English must be a sentence one could say.
+- Found by the checkers in the first third of this parvan: "all", "me", "to them" put in without brackets; ca, tu, vā
+  and eva left out; an adjective or a relative clause left hanging loose from its noun; kaccin na turned round (it
+  is "I hope … not"); a word of N.'s read out of a garbled line. Look for these in your own draft before you finish.
 - A proverb or a maxim (there are many here) is translated as closely as a story; do not turn it into an English saying.
 - Where the Sanskrit names a speaker or doer only by "he" and the English would be
   unclear, name him in [brackets].
