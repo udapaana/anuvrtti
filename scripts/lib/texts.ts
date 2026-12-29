@@ -40,6 +40,15 @@ export function textIds(): string[] {
   if (!fs.existsSync(TEXTS_DIR)) return [];
   return fs.readdirSync(TEXTS_DIR).filter((d) => fs.existsSync(path.join(TEXTS_DIR, d, 'text.yaml'))).sort();
 }
+/**
+ * Why a text is kept off the site, or null: the words of content/texts/<id>/held.txt.
+ * A text whose words are not all read yet is committed and checked like any other,
+ * but build-texts writes it only when HELD=1. Delete the file to publish the text.
+ */
+export function heldBack(id: string): string | null {
+  const f = path.join(TEXTS_DIR, id, 'held.txt');
+  return fs.existsSync(f) ? fs.readFileSync(f, 'utf-8').trim() : null;
+}
 /** text.yaml as the source prints it, slips and all. */
 export function readSourceText(id: string): TextSource {
   const t = parse(fs.readFileSync(path.join(TEXTS_DIR, id, 'text.yaml'), 'utf-8')) as TextSource;

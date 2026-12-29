@@ -26,7 +26,7 @@ import * as path from 'path';
 import { slp, deva, mwUrl } from './analyze-text';
 import { parse as parseYaml } from 'yaml';
 import {
-  ROOT, textIds, readText, readOverrides, draftParts, correctionProblems, readSnapshot, wordsOf, wordKeys, linesOf, partsOf, partFile,
+  ROOT, textIds, heldBack, readText, readOverrides, draftParts, correctionProblems, readSnapshot, wordsOf, wordKeys, linesOf, partsOf, partFile,
   parseA, agrees, decodeA, fmtA, type Analysis, type PadaSpec, type MwEntry, type Snapshot
 } from './lib/texts';
 
@@ -471,6 +471,12 @@ if (import.meta.main) {
   let bad = 0;
   if (!only) fs.mkdirSync(OUT, { recursive: true });
   for (const id of textIds()) {
+    const held = heldBack(id);
+    if (held !== null && !only && !process.env.HELD) {
+      fs.rmSync(path.join(OUT, id), { recursive: true, force: true });
+      console.log(`${id}: held back — ${held}`);
+      continue;
+    }
     const r = resolveText(id);
     console.log(report(r));
     for (const p of r.problems) console.log(`  ! ${p}`);

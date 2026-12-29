@@ -58,7 +58,7 @@ blind reader (`bun scripts/read-round.ts sample $W <text>`; `docs/AUDITING.md`),
 `bun scripts/read-round.ts slips $W <text>`, which lists the faults that recur, such as a gloss on
 the wrong pada; most of the list is sound, and the few faults in it are corrected too.
 
-Then compare each printed word with its analysis: `bun scripts/build-texts.ts`, and
+Then compare each printed word with its analysis: `HELD=1 bun scripts/build-texts.ts`, and
 `bun scripts/check-cut.ts <text>`. It lists the misprints a reader read past to the right word,
 and the words given a pada too many or too few (a च that belongs to the next word). Look at the
 verse before correcting. A corrected word goes into `corrections.yaml`; remake the snapshot,
@@ -66,7 +66,7 @@ enter the analyses with `read-text.ts apply`, and remake it again. A word accept
 draft has no entry in `overrides/`, and loses its reading when its spelling changes, so write its
 analysis out. While this goes on, run nothing that reads all the texts.
 
-Log the parvan in
+Delete the parvan's `held.txt`: until then the build keeps it off the site. Log the parvan in
 `content/texts/AUDIT-LOG.md`. Build and check in a clean clone, look at a page on a desk and
 a phone screen, and deploy. Tell the owner what was read, what was measured, and what is
 in doubt.
@@ -74,9 +74,9 @@ in doubt.
 ## A new parvan
 
 `bun scripts/mahabharata-text.ts <name>`; rename `text.draft.yaml` to `text.yaml`; write `[]` to
-`read.yaml`; `mend-typing.ts <text> --write` (the misprints a rule can mend; read its list first);
+`read.yaml`, and `its words are not all read yet` to `held.txt`; `mend-typing.ts <text> --write` (the misprints a rule can mend; read its list first);
 `snapshot-text.ts` (needs `./scripts/build-vidyut-native.sh` and
-`bun scripts/import-mw-gloss.ts` once in a container); `build-texts.ts`, wait for it to end;
+`bun scripts/import-mw-gloss.ts` once in a container); `HELD=1 bun scripts/build-texts.ts`, wait for it to end;
 `carry-readings.ts <text>`; `snapshot-text.ts` again. Then `run-on.ts <text>` lists the words
 printed without a space; read the list, drop the compounds, `put-right.ts <text> <list> --write`
 and take the snapshot once more. The draft is made once, before the readers begin. A chapter given twice in the source goes into `LEFT_OUT`.
@@ -93,6 +93,6 @@ word: the check has missed some.
 ## Redrafting within a long parvan
 
 The chapters read teach the draft of the rest. After every 15,000 words or so newly read
-in a parvan, remake it: `snapshot-text.ts <text>`, `build-texts.ts`, `carry-readings.ts <text>`,
+in a parvan, remake it: `snapshot-text.ts <text>`, `HELD=1 bun scripts/build-texts.ts`, `carry-readings.ts <text>`,
 `snapshot-text.ts <text>`, one after another, in the background. A chapter read or laid out keeps
 its words, so agents may go on reading; run no `take`, `next` or `owed` until it ends. Commit the result.

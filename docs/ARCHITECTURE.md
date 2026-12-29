@@ -98,6 +98,11 @@ Three files, one of each kind, and one generated payload:
 | `static/data/texts/` | generated | `build-texts.ts` (in `build:data`): snapshot + overrides → the reader's payload, with a paradigm for each inflected word from the committed vidyut-prakriya WASM. `index.json` lists the texts; each text is `<id>/index.json` (metadata and parts) and `<id>/<part>.json` (a part's sections and only the paradigms they light). The reader loads one part at a time; downloads come in three sizes (text, part, section) |
 | *parts* | authored rule | `partsOf` in `scripts/lib/texts.ts`: `parts:` in `text.yaml` if given, else one part per section-id prefix (a vallī, a sarga), else the whole text. `part_label:` names them. The same parts split the snapshot, so no committed file grows with the text |
 
+**A text held back.** A text with a `held.txt` (one line: why) is committed and
+checked like any other, but the build leaves it off the site. `HELD=1 bun
+scripts/build-texts.ts` writes it too, for `carry-readings.ts` and `check-cut.ts`,
+which read the built text. Delete the file to publish the text.
+
 **A text too long to begin by hand: the Mahābhārata.** `scripts/mahabharata-text.ts`
 makes each parvan of the Kumbhakonam edition a text of its own, with the section
 ids `mahabharata-condensed` uses, so that the condensed text is a filter on it.
