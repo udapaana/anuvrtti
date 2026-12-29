@@ -147,7 +147,7 @@ A note is for what the reader of the Sanskrit needs and cannot see. Three kinds:
    construction or a sense: `"N. — …"`, or the letter within the sentence. Name him
    whenever the sense you give is his. Only what is in the slice. Never invent or improve
    on him; if the slice is too garbled to be sure, leave it out: a gloss half read and
-   filled in by guess is the fault most often found in our work. Do not run your own
+   filled in by guess is the fault most often found in our work. No quotation of another book from memory, unless the slice names it. Do not run your own
    remark and his together: the verifiers have corrected this in every
    batch so far. Give your remark first and end with "N. — …", or put a gloss of his last.
 2. **Our text** — where it will not construe, or a commentator's reading changes the

@@ -1,0 +1,3341 @@
+{
+  "summary": "Draft, then verify, a translation of a whole text, a batch of parts at a time",
+  "agentCount": 28,
+  "logs": [],
+  "result": [
+    {
+      "parts": [
+        "3.40",
+        "3.41",
+        "3.42"
+      ],
+      "faults": [
+        {
+          "id": "vana-3-42 (throughout)",
+          "what": "The file was not valid UTF-8: every em-dash and ellipsis in the notes was a damaged byte sequence (N. ''?). All were restored."
+        },
+        {
+          "id": "vana-3-42-12",
+          "what": "The inner speech stood in triple quotation marks; now single ones."
+        },
+        {
+          "id": "vana-3-42-7",
+          "what": "hari horses were given as \"bay\". The verse N. quotes is legible (skin, mane, tail and hair gold-coloured), so the text now has \"tawny\" and the note gives his gloss. \"ten thousands\" is corrected to \"ten thousand\"."
+        },
+        {
+          "id": "vana-3-42-5",
+          "what": "Our own remark \"that is, guns\" ran into N.'s gloss. The two are now separate, and his \"and so on\" is added."
+        },
+        {
+          "id": "vana-3-40-15",
+          "what": "\"the great Pāśupata\": \"great\" is not in the Sanskrit (dayitam aham). Removed."
+        },
+        {
+          "id": "vana-3-40-21",
+          "what": "N.'s gloss had been left out as too garbled, but it is legible: the middle upatasthe is karmavyatihāra, each waiting upon the other. Added, with his reading tat pārtham."
+        },
+        {
+          "id": "vana-3-41-26",
+          "what": "The note glossed sopacāram without naming N. and loosely. It now gives his setikartavyatākam, \"with the way in which it is to be used\"."
+        },
+        {
+          "id": "vana-3-41-4",
+          "what": "\"I know of myself that my aim\" blurred ātmānam ātmanā. Now \"I know by myself that I have fully achieved my aim\". The note adds that N. too explains param by itself."
+        },
+        {
+          "id": "vana-3-41-41",
+          "what": "N.'s upasthitam was given as \"brought here\"; corrected to \"present, at hand\"."
+        },
+        {
+          "id": "vana-3-40-3",
+          "what": "The killing was cut loose from its doers (tvayā kṛṣṇena ca). The sentence now has \"you and Kṛṣṇa killed the Dānavas\", and the note mentions the passive."
+        }
+      ],
+      "sanskrit": [
+        {
+          "id": "vana-3-40-25",
+          "printed": "गच्छेत्यनुज्ञातस्त्र्यम्बकेण",
+          "to": "",
+          "what": "The whole second half is wrong, not one word: यत्किं गच्छेत्यनुज्ञातस्त्र्यम्बकेण तदाऽर्जुनः repeats verse 26. N.'s text has यत्किंचिदशुभं देहे तत्सर्वं नाशमीयिवत्."
+        },
+        {
+          "id": "vana-3-40-11",
+          "printed": "गन्धर्वानथपन्नगान्",
+          "to": "गन्धर्वानथ पन्नगान्",
+          "what": "Two words printed as one; N.'s text has them apart."
+        },
+        {
+          "id": "vana-3-40-18",
+          "printed": "अबध्यो",
+          "to": "अवध्यो",
+          "what": "The sense is \"not to be killed\" (avadhya); N.'s text has अवध्यो."
+        },
+        {
+          "id": "vana-3-40-28",
+          "printed": "स्वं",
+          "to": "खं",
+          "what": "The rucirā metre needs the syllable before it (the म of जगाम) to be light, and sv makes it heavy. N.'s text has खं \"to the sky\"."
+        },
+        {
+          "id": "vana-3-41-6",
+          "printed": "यादसांभर्ता",
+          "to": "यादसां भर्ता",
+          "what": "Two words printed as one."
+        },
+        {
+          "id": "vana-3-41-11",
+          "printed": "त्रील्लोकान्",
+          "to": "त्रीँल्लोकान्",
+          "what": "trīn + lokān: the n becomes a nasalised l, as in पश्यास्माँल्लोकपालान् in verse 17."
+        },
+        {
+          "id": "vana-3-41-12",
+          "printed": "तत्रददृशुः",
+          "to": "तत्र ददृशुः",
+          "what": "Two words printed as one; N.'s text has them apart."
+        },
+        {
+          "id": "vana-3-41-22",
+          "printed": "युद्धेस्वकर्मफलनिर्जिताम्",
+          "to": "युद्धे स्वकर्मफलनिर्जिताम्",
+          "what": "Two words printed as one; N.'s text has them apart."
+        },
+        {
+          "id": "vana-3-41-29",
+          "printed": "सहरहस्यनिवर्तनान्",
+          "to": "सरहस्यनिवर्तनान्",
+          "what": "A syllable too many for the metre; N.'s text has सरहस्यनिवर्तनम्, and verse 3.40.20 has सरहस्यनिवर्तनम् too."
+        },
+        {
+          "id": "vana-3-41-43",
+          "printed": "श्लक्ष्णयावाचादिव्यदुन्दुभिनिःस्वनः",
+          "to": "",
+          "what": "Printed within सान्त्वयञ्श्लक्ष्णयावाचादिव्यदुन्दुभिनिःस्वनः. Should be सान्त्वयञ्श्लक्ष्णया वाचा दिव्यदुन्दुभिनिःस्वनः, three words apart."
+        },
+        {
+          "id": "vana-3-41-46",
+          "printed": "तेऽहंप्रदास्यामि",
+          "to": "तेऽहं प्रदास्यामि",
+          "what": "Two words printed as one."
+        },
+        {
+          "id": "vana-3-42-6",
+          "printed": "तत्रनागा",
+          "to": "तत्र नागा",
+          "what": "Two words printed as one; N.'s text has them apart."
+        },
+        {
+          "id": "vana-3-42-19",
+          "printed": "तस्यतद्वचनं",
+          "to": "तस्य तद्वचनं",
+          "what": "Two words printed as one; N.'s text has them apart."
+        }
+      ],
+      "doubts": [
+        {
+          "id": "vana-3-40-7",
+          "what": "divi vā may go with the first clause, as translated, or with vartate kṣatram."
+        },
+        {
+          "id": "vana-3-40-25",
+          "what": "The second half of our text is corrupt, so the translation breaks off with \"…\"."
+        },
+        {
+          "id": "vana-3-41-4",
+          "what": "N.'s gloss on param is garbled (probably atyantam). The note says only that he explains the word by itself."
+        },
+        {
+          "id": "vana-3-41-26",
+          "what": "soparodham \"with its checking\" is a guess from uparodha; N. has another reading."
+        },
+        {
+          "id": "vana-3-42-5",
+          "what": "The words are obscure and N.'s note is partly garbled. That \"make a wind by the force of their speed\" explains vāyu-sphoṭa follows from his order of glosses; the word itself is not legible."
+        },
+        {
+          "id": "vana-3-42-35",
+          "what": "svargam as the goal of saṃpetuḥ is the likely construction, but the ca is left loose."
+        }
+      ]
+    },
+    {
+      "parts": [
+        "3.43",
+        "3.44"
+      ],
+      "faults": [
+        {
+          "id": "vana-3-43-42",
+          "what": "vadhāmarṣī was given as \"unforgiving, [set on] the killing\"; now \"impatient for the killing\", with amarṣin explained in the note."
+        },
+        {
+          "id": "vana-3-43-22",
+          "what": "\"the thousand-eyed one that Pārtha\" read as a relative clause; reordered."
+        },
+        {
+          "id": "vana-3-43-5",
+          "what": "veda-śruti-varjitaiḥ was split into \"the Veda and sacred learning\"; now \"without the hearing of the Veda\"."
+        },
+        {
+          "id": "vana-3-43-41",
+          "what": "The supplied object \"him\" was not bracketed."
+        },
+        {
+          "id": "vana-3-43-2",
+          "what": "The note ran our own remark on the water-lily into Nīlakaṇṭha's gloss; separated."
+        },
+        {
+          "id": "vana-3-43-11",
+          "what": "\"resounding\" attached itself to Arjuna and not to the road; reworded."
+        },
+        {
+          "id": "vana-3-44-2",
+          "what": "The note did not explain the long ā of sopātiṣṭhatu; it is sā upa-ā-tiṣṭhatu, with the added prefix ā."
+        },
+        {
+          "id": "vana-3-44-9",
+          "what": "The note gave the eight qualities of intelligence as Nīlakaṇṭha's only explanation; it is the second of two."
+        },
+        {
+          "id": "vana-3-44-26",
+          "what": "nitambonnata-pīvaram was mistranslated \"high and full with the buttocks\"; now \"with high, full buttocks\", with his note on the compound, and adho added to his reading."
+        },
+        {
+          "id": "vana-3-44-75",
+          "what": "eva was rendered \"in just this way\", which the Sanskrit does not say; now \"just one year\"."
+        }
+      ],
+      "sanskrit": [
+        {
+          "id": "vana-3-43-22",
+          "printed": "इववासवः",
+          "to": "इव वासवः",
+          "what": "Two words run together; N. has इव वासवः."
+        },
+        {
+          "id": "vana-3-43-24",
+          "printed": "ज्याशरक्षेपकिनौ",
+          "to": "ज्याशरक्षेपकिणौ",
+          "what": "kiṇa \"callus\" has ṇ, as in किङ्किणीकिणौ at 3-44-28. N.'s text has -कठिनौ."
+        },
+        {
+          "id": "vana-3-44-2",
+          "printed": "प्रहितोऽप्सरसांवराम्",
+          "to": "प्रहितोऽप्सरसां वराम्",
+          "what": "Genitive plural and accusative run together; N. prints them apart."
+        },
+        {
+          "id": "vana-3-44-13",
+          "printed": "पादावद्यप्रपद्यताम्",
+          "to": "पादावद्य प्रपद्यताम्",
+          "what": "Words run together; N. has पादावद्य प्रपद्यताम्."
+        },
+        {
+          "id": "vana-3-44-15",
+          "printed": "किमतोऽर्जुनं",
+          "to": "किमतोऽर्जुनम्",
+          "what": "Final m at the end of the verse; N. has -म्."
+        },
+        {
+          "id": "vana-3-44-16",
+          "printed": "गच्छत्वं",
+          "to": "गच्छ त्वं",
+          "what": "Imperative and pronoun run together; N. has गच्छ त्वं."
+        },
+        {
+          "id": "vana-3-44-17",
+          "printed": "विसृज्यगन्धर्वं",
+          "to": "विसृज्य गन्धर्वं",
+          "what": "Absolutive and its object run together; N. prints them apart."
+        },
+        {
+          "id": "vana-3-44-36",
+          "printed": "प्रवराप्सरसांवरे",
+          "to": "प्रवराप्सरसां वरे",
+          "what": "Genitive plural and vocative run together; N. prints them apart."
+        },
+        {
+          "id": "vana-3-44-46",
+          "printed": "सर्वाविशिष्टाः",
+          "to": "सर्वा विशिष्टाः",
+          "what": "सर्वाः विशिष्टाः, two words; N. prints them apart."
+        },
+        {
+          "id": "vana-3-44-54",
+          "printed": "कुन्तीमहाभागा",
+          "to": "कुन्ती महाभागा",
+          "what": "Noun and adjective run together; N. prints them apart."
+        },
+        {
+          "id": "vana-3-44-54",
+          "printed": "कल्याणिनात्र",
+          "to": "कल्याणि नात्र",
+          "what": "Vocative कल्याणि and न अत्र run together. N. has कल्याणी नात्र."
+        },
+        {
+          "id": "vana-3-44-61",
+          "printed": "सत्यंवरारोहे",
+          "to": "सत्यं वरारोहे",
+          "what": "Object and vocative run together; N. prints them apart."
+        },
+        {
+          "id": "vana-3-44-65",
+          "printed": "कामबाणवशंगताम्",
+          "to": "",
+          "what": "The drafter would divide it as -वशं गताम्, but vaśaṃgata is a good compound and N.'s text also prints it joined. Probably no misprint."
+        },
+        {
+          "id": "vana-3-44-72",
+          "printed": "सुपुत्राद्यपृथा",
+          "to": "सुपुत्राद्य पृथा",
+          "what": "सुपुत्रा अद्य पृथा; पृथा is a separate word."
+        }
+      ],
+      "doubts": [
+        {
+          "id": "vana-3-43-14",
+          "what": "gandharvau is taken with Hāhā and Hūhū; it could go with Tumburu and Nārada."
+        },
+        {
+          "id": "vana-3-43-36",
+          "what": "The sense of megha-barhiṇa-lakṣaṇāḥ is uncertain; Nīlakaṇṭha's gloss is too garbled to use."
+        },
+        {
+          "id": "vana-3-43-41",
+          "what": "dyūta-kāritam has no governing word, and the subject of ādideśa could be Indra."
+        },
+        {
+          "id": "vana-3-44-3",
+          "what": "Nīlakaṇṭha's different verse is partly garbled in the OCR (vidhyā or vidyayā); the note gives only its general sense."
+        },
+        {
+          "id": "vana-3-44-7",
+          "what": "prapannaḥ stands without an object; \"who has come [for refuge]\" is a guess. Nīlakaṇṭha's text has saṃmataḥ."
+        },
+        {
+          "id": "vana-3-44-15",
+          "what": "anyaṃ priyaṃ ... kim ato 'rjunam is elliptic in our text, and its exact sense is uncertain; Nīlakaṇṭha's reading is in the note."
+        },
+        {
+          "id": "vana-3-44-26",
+          "what": "What kūbara compares with is uncertain; the word is kept."
+        },
+        {
+          "id": "vana-3-44-40",
+          "what": "sānnidhyam has no construction in our text or in Nīlakaṇṭha's; it is translated as a locative, and a note now says so."
+        },
+        {
+          "id": "vana-3-44-74",
+          "what": "gamayiṣyasi has no object; \"the time of the curse\" is supplied."
+        }
+      ]
+    },
+    {
+      "parts": [
+        "3.45",
+        "3.46",
+        "3.47"
+      ],
+      "faults": [
+        {
+          "id": "vana-3-45-30",
+          "what": "The note added \"that is, asked\" to N.'s vijñāpyaḥ as if it were his; removed."
+        },
+        {
+          "id": "vana-3-45-31",
+          "what": "śūraḥ belongs to the second half (\"the hero will go back to men\") but was put in the first; moved. N.'s saṃkṣepaṇa was given as \"cutting down\"; now \"reducing\", and kept apart from our own sense \"withstand\"."
+        },
+        {
+          "id": "vana-3-46-18",
+          "what": "The gloss \"from the quiver\" is N.'s, on his reading udvaman, but was given as our own remark on samuddharan; the note now gives both readings and names him."
+        },
+        {
+          "id": "vana-3-46-33",
+          "what": "N.'s nītau was given as \"right policy\"; \"right\" is not his, removed."
+        },
+        {
+          "id": "vana-3-46-39",
+          "what": "\"bare arms\" and \"closed with\" said more than bāhubhyāṃ sametaḥ; now \"met Mahādeva [in combat] with his two arms\", and the note, no longer needed, is gone."
+        },
+        {
+          "id": "vana-3-46-41",
+          "what": "The paraphrase \"my sons are no more\" was run on to N.'s gloss as if his; he says only that santi is to be supplied with na."
+        }
+      ],
+      "sanskrit": [
+        {
+          "id": "vana-3-45-8",
+          "printed": "पुरन्दरः",
+          "to": "",
+          "what": "The half-verse break (daṇḍa) after this word is missing."
+        },
+        {
+          "id": "vana-3-45-41",
+          "printed": "सत्तम",
+          "to": "",
+          "what": "The half-verse break after this word is missing."
+        },
+        {
+          "id": "vana-3-45-43",
+          "printed": "धर्मराजमरिंदमम्",
+          "to": "",
+          "what": "The half-verse break after this word is missing."
+        },
+        {
+          "id": "vana-3-46-24",
+          "printed": "महाद्युतिः",
+          "to": "",
+          "what": "The line break after this word is missing; the verse has three lines."
+        },
+        {
+          "id": "vana-3-46-41",
+          "printed": "सबान्धवाः",
+          "to": "",
+          "what": "The half-verse break after this word is missing."
+        },
+        {
+          "id": "vana-3-47-9",
+          "printed": "सहोदरान्",
+          "to": "",
+          "what": "The half-verse break after this word is missing."
+        },
+        {
+          "id": "vana-3-45-26",
+          "printed": "योसौ",
+          "to": "योऽसौ",
+          "what": "yaḥ + asau: the avagraha is left out."
+        },
+        {
+          "id": "vana-3-45-26",
+          "printed": "देवोसौ",
+          "to": "देवोऽसौ",
+          "what": "devaḥ + asau: the avagraha is left out."
+        },
+        {
+          "id": "vana-3-45-27",
+          "printed": "पूर्वंमहात्मानः",
+          "to": "",
+          "what": "Two words run together: पूर्वं महात्मानः."
+        },
+        {
+          "id": "vana-3-45-31",
+          "printed": "तान्निहत्यरणे",
+          "to": "",
+          "what": "Two words run together: तान्निहत्य रणे, as N.'s text has it."
+        },
+        {
+          "id": "vana-3-45-33",
+          "printed": "सवाच्यो",
+          "to": "",
+          "what": "Two words run together: स वाच्यो, as N.'s text has it."
+        },
+        {
+          "id": "vana-3-45-39",
+          "printed": "राक्षसा रौद्रास्तेभ्योरक्षां",
+          "to": "",
+          "what": "The last word is two run together: रौद्रास्तेभ्यो रक्षां, as N.'s text has it."
+        },
+        {
+          "id": "vana-3-46-7",
+          "printed": "मृत्युवशंगताः",
+          "to": "",
+          "what": "Perhaps two words, मृत्युवशं गताः; it can also stand as a compound."
+        },
+        {
+          "id": "vana-3-46-9",
+          "printed": "महान्स्यात्संशयोलोके",
+          "to": "",
+          "what": "Two words run together: महान्स्यात्संशयो लोके."
+        },
+        {
+          "id": "vana-3-46-18",
+          "printed": "किरीटि",
+          "to": "किरीटी",
+          "what": "The nominative of kirīṭin is needed with sthātā; N.'s text has किरीटी."
+        },
+        {
+          "id": "vana-3-46-19",
+          "printed": "नतु",
+          "to": "",
+          "what": "Two words: न तु."
+        },
+        {
+          "id": "vana-3-46-20",
+          "printed": "यशस्विनीं",
+          "to": "यशस्विनीम्",
+          "what": "At the end of the verse m is not followed by a consonant; N.'s text has यशस्विनीम्."
+        },
+        {
+          "id": "vana-3-46-26",
+          "printed": "ग्रस्तमूर्तिमान्",
+          "to": "",
+          "what": "Hard to construe. N.'s text has a word ending in मूर्तिना, and his gloss (the five elements, sun, moon and so on as his forms) points to ह्यष्टमूर्तिना, agreeing with maheśvareṇa. Ours may be a southern variant."
+        },
+        {
+          "id": "vana-3-46-30",
+          "printed": "सर्वेचामिततेजसः",
+          "to": "",
+          "what": "Two words run together: सर्वे चामिततेजसः, as in N.'s text."
+        },
+        {
+          "id": "vana-3-46-30",
+          "printed": "सर्वेसर्वास्त्रविद्वांसो",
+          "to": "",
+          "what": "Two words run together: सर्वे सर्वास्त्रविद्वांसो."
+        },
+        {
+          "id": "vana-3-47-1",
+          "printed": "प्रव्राज्यपाण्डवान्वीरान्सर्वमेतन्निरर्थकम्",
+          "to": "",
+          "what": "The gerund is run on to its object: प्रव्राज्य पाण्डवान्वीरान्…, as in N.'s text."
+        },
+        {
+          "id": "vana-3-47-8",
+          "printed": "भीतोपि",
+          "to": "भीतोऽपि",
+          "what": "bhītaḥ + api: the avagraha is left out."
+        }
+      ],
+      "doubts": [
+        {
+          "id": "vana-3-45-4",
+          "what": "No finite verb in the verse; \"received\" is supplied from gṛhītāstraḥ in the next. N.'s text has none either."
+        },
+        {
+          "id": "vana-3-45-23",
+          "what": "The drafter called the avagraha in स्थिताऽस्माकं stray. The metre needs the elided form (eight syllables), and N.'s text has स्थितास्माकं, so it is probably right as it stands."
+        },
+        {
+          "id": "vana-3-45-31",
+          "what": "pratisamāsane: N. has saṃkṣepaṇa \"reducing\"; the text keeps \"withstand\", to agree with verse 34."
+        },
+        {
+          "id": "vana-3-44-42x",
+          "what": "The id of this speaker line stands inside 3.45 and should probably be vana-3-45-42x; kept so that the check passes."
+        },
+        {
+          "id": "vana-3-46-11",
+          "what": "sarvasyāpy aparājitam, \"lost by none\", is strained; N.'s text has sarvaśo 'pi."
+        },
+        {
+          "id": "vana-3-46-12",
+          "what": "Ours is read as parājitāḥ \"if defeated\"; N.'s text seems to have aparājitāḥ and no negative, but the line is garbled in the slice, so no note is given."
+        },
+        {
+          "id": "vana-3-46-26",
+          "what": "grastamūrtimān is translated as it stands, but the reading itself is doubtful."
+        },
+        {
+          "id": "vana-3-46-37",
+          "what": "The exact sense of muditāḥ, said of arrows, is uncertain; N. is silent."
+        },
+        {
+          "id": "vana-3-47-6",
+          "what": "\"Ten thousand\" may count the snātakas alone or the knowers of release too."
+        }
+      ]
+    },
+    {
+      "parts": [
+        "3.48",
+        "3.49"
+      ],
+      "faults": [
+        {
+          "id": "vana-3-49-16",
+          "what": "dharmyān pathaḥ was read as an ablative with an invented object, \"do not ruin [us, turning] from the path\". It is accusative plural, the object of the verb: \"do not destroy the paths that accord with dharma\". Text and note corrected."
+        },
+        {
+          "id": "vana-3-49-40",
+          "what": "dharma-cāriṇam (accusative, of Bṛhadaśva) had been given to Yudhiṣṭhira. Now goes with the seer, with a note."
+        },
+        {
+          "id": "vana-3-49-28",
+          "what": "The note said the second na only repeats the first. Both negatives have their force; note corrected."
+        },
+        {
+          "id": "vana-3-48-20",
+          "what": "The note gave N.'s text as tathāgatān. The slice has a garbled form of tadāgatān, the same as ours; note removed."
+        },
+        {
+          "id": "vana-3-49-30",
+          "what": "N.'s gloss was half guessed (\"when you had been let go\"). He says that the second dicing (anudyūta) was played before and that he will dice again; corrected."
+        },
+        {
+          "id": "vana-3-48-11",
+          "what": "N.'s reading was misquoted as sarvair api saṃyuge \"by all together\"; the slice points to sarvais tair api saṃyuge. duḥsahaḥ had been paraphrased as a clause; now \"hard to bear\"."
+        },
+        {
+          "id": "vana-3-48-27",
+          "what": "The sentence did not construe in English, and pratisāriṇī was rendered \"flowing away\" against N.'s gloss. Now \"going the contrary way, I will bring back, taking the life of those who seized it\"."
+        },
+        {
+          "id": "vana-3-48-24",
+          "what": "The masculine sāgarāntikān was made to describe the neuter realms; now goes with the peoples, with a note."
+        },
+        {
+          "id": "vana-3-48-38",
+          "what": "\"dragging [away] their heads\" hung loose and could be read of the men; now stands with the vultures and jackals. Verse 40 was reordered for a like reason."
+        },
+        {
+          "id": "vana-3-49-46",
+          "what": "sarvarātrīḥ is plural: \"through all the nights\", not \"all night long\"."
+        }
+      ],
+      "sanskrit": [
+        {
+          "id": "vana-3-48-3",
+          "printed": "वैक्षणम्",
+          "to": "वै क्षणम्",
+          "what": "Two words, vai and kṣaṇam; so N.'s text."
+        },
+        {
+          "id": "vana-3-48-22",
+          "printed": "यत्रसर्वान्महीपालाञ्शस्त्रतेजोभयार्दितान्",
+          "to": "यत्र सर्वान्महीपालाञ्शस्त्रतेजोभयार्दितान्",
+          "what": "Two words joined."
+        },
+        {
+          "id": "vana-3-48-24",
+          "printed": "चराष्ट्राणि",
+          "to": "च राष्ट्राणि",
+          "what": "Two words joined."
+        },
+        {
+          "id": "vana-3-48-30",
+          "printed": "पृथिवीमिमां",
+          "to": "पृथिवीमिमाम्",
+          "what": "Final m at the end of the verse, as N.'s text prints it."
+        },
+        {
+          "id": "vana-3-48-33",
+          "printed": "वर्षात्रयोदशादूर्ध्वं",
+          "to": "वर्षात्त्रयोदशादूर्ध्वं",
+          "what": "Ablative varṣāt before trayodaśāt; one t dropped."
+        },
+        {
+          "id": "vana-3-48-33",
+          "printed": "राज्ञांमध्ये",
+          "to": "राज्ञां मध्ये",
+          "what": "Two words joined."
+        },
+        {
+          "id": "vana-3-48-40",
+          "printed": "परिक्लिष्टाऽसियैस्तत्रयैश्चासि",
+          "to": "परिक्लिष्टाऽसि यैस्तत्र यैश्चासि",
+          "what": "Words joined; N.'s text divides them so."
+        },
+        {
+          "id": "vana-3-48-41",
+          "printed": "सर्वेतेजस्विनः",
+          "to": "सर्वे तेजस्विनः",
+          "what": "Two words joined."
+        },
+        {
+          "id": "vana-3-48-41",
+          "printed": "सर्वेचाहतलक्षणाः",
+          "to": "सर्वे चाहतलक्षणाः",
+          "what": "Two words joined."
+        },
+        {
+          "id": "vana-3-48-42",
+          "printed": "वृतावर्षादूर्ध्वं",
+          "to": "वृता वर्षादूर्ध्वं",
+          "what": "Two words joined: vṛtāḥ, varṣāt."
+        },
+        {
+          "id": "vana-3-48-44",
+          "printed": "एतान्सर्वाल्लोँकवीरानजेयान्महात्मनः",
+          "to": "एतान्सर्वाँल्लोकवीरानजेयान्महात्मनः",
+          "what": "The candrabindu belongs on the vowel before the doubled l (sarvān + loka)."
+        },
+        {
+          "id": "vana-3-49-10",
+          "printed": "सर्वान्धार्तराष्ट्रात्ससौबलान्",
+          "to": "सर्वान्धार्तराष्ट्रान्ससौबलान्",
+          "what": "Accusative plural is needed, as in verse 19."
+        },
+        {
+          "id": "vana-3-49-12",
+          "printed": "तेवयं",
+          "to": "ते वयं",
+          "what": "Two words joined."
+        },
+        {
+          "id": "vana-3-49-14",
+          "printed": "सर्वेवयमुपप्लुताः",
+          "to": "सर्वे वयमुपप्लुताः",
+          "what": "Two words joined."
+        },
+        {
+          "id": "vana-3-49-15",
+          "printed": "हिधर्मो",
+          "to": "हि धर्मो",
+          "what": "Two words joined."
+        },
+        {
+          "id": "vana-3-49-16",
+          "printed": "परंधर्मं",
+          "to": "परं धर्मं",
+          "what": "Two words joined."
+        },
+        {
+          "id": "vana-3-49-17",
+          "printed": "धार्तराष्ट्रान्निहन्महि",
+          "to": "धार्तराष्ट्रान्निहन्म हि",
+          "what": "nihanma and hi; so N.'s text."
+        },
+        {
+          "id": "vana-3-49-21",
+          "printed": "कृतंपापमरिंदम",
+          "to": "कृतं पापमरिंदम",
+          "what": "Two words joined."
+        },
+        {
+          "id": "vana-3-49-21",
+          "printed": "महाराजगच्छेम",
+          "to": "महाराज गच्छेम",
+          "what": "Two words joined."
+        },
+        {
+          "id": "vana-3-49-25",
+          "printed": "त्रयोदशादितः",
+          "to": "",
+          "what": "Awkward beside divasād ūrdhvam. N.'s text has trayodaśa-samāḥ kālaḥ; ours may be a true variant."
+        },
+        {
+          "id": "vana-3-49-27",
+          "printed": "सर्वेनिपातिताः",
+          "to": "सर्वे निपातिताः",
+          "what": "Two words joined."
+        },
+        {
+          "id": "vana-3-49-29",
+          "printed": "प्रव्राजयिष्यतिपुनर्निकृत्याऽधमपूरुषः",
+          "to": "प्रव्राजयिष्यति पुनर्निकृत्याऽधमपूरुषः",
+          "what": "Two words joined."
+        },
+        {
+          "id": "vana-3-49-34",
+          "printed": "गत्वायावच्छक्ति",
+          "to": "गत्वा यावच्छक्ति",
+          "what": "Two words joined."
+        },
+        {
+          "id": "vana-3-49-36",
+          "printed": "वर्षात्रयोदशादूर्ध्वं",
+          "to": "वर्षात्त्रयोदशादूर्ध्वं",
+          "what": "Ablative varṣāt before trayodaśāt; one t dropped."
+        },
+        {
+          "id": "vana-3-49-38",
+          "printed": "निकृतिंपापनिश्चयम्",
+          "to": "निकृतिं पापनिश्चयम्",
+          "what": "Two words joined."
+        },
+        {
+          "id": "vana-3-49-40",
+          "printed": "तमभिप्रेक्ष्यधर्मात्मा",
+          "to": "तमभिप्रेक्ष्य धर्मात्मा",
+          "what": "Two words joined."
+        },
+        {
+          "id": "vana-3-49-48",
+          "printed": "गतसत्व",
+          "to": "गतसत्त्वा",
+          "what": "Plural with āsmahe (gatasattvāḥ iva), and sattva has a doubled t. N.'s text has the singular, but with the singular verb abhavam."
+        },
+        {
+          "id": "vana-3-49-55",
+          "printed": "मनः",
+          "to": "",
+          "what": "The quarter is two syllables short and has no verb; something like kāryaṃ is lost after manaḥ. The verse is not in N.'s text."
+        },
+        {
+          "id": "vana-3-49-55",
+          "printed": "बुद्धिमतांवर",
+          "to": "बुद्धिमतां वर",
+          "what": "Two words joined."
+        },
+        {
+          "id": "vana-3-49-61",
+          "printed": "निकृत्याजितो",
+          "to": "निकृत्या जितो",
+          "what": "Two words, \"defeated by deceit\"; joined it could be read as ajitaḥ."
+        },
+        {
+          "id": "vana-3-49-64",
+          "printed": "वदतांश्रेष्ठ",
+          "to": "वदतां श्रेष्ठ",
+          "what": "Two words joined."
+        }
+      ],
+      "doubts": [
+        {
+          "id": "vana-3-48-10",
+          "what": "vā \"or\" may be no more than \"and\" here; kept as \"or\"."
+        },
+        {
+          "id": "vana-3-48-33",
+          "what": "\"after the thirteenth year\" is joined to the killing in verse 32; it could go with \"make me true\". The sense is the same."
+        },
+        {
+          "id": "vana-3-49-11",
+          "what": "\"power\" as Arjuna's influence over Bhīma is our reading, not N.'s; the note says \"it seems\"."
+        },
+        {
+          "id": "vana-3-49-31",
+          "what": "gatacetanaḥ is taken with \"you\" in verse 32; it could describe Duryodhana. N.'s text is garbled at the word before it."
+        },
+        {
+          "id": "vana-3-49-34",
+          "what": "\"fire\" as the word N. supplies is read from a garbled word before śeṣaḥ, but the verse itself requires it."
+        },
+        {
+          "id": "vana-3-49-45",
+          "what": "abhiṣaṅga may be \"attachment\" and not \"defeat\"; the note gives both."
+        },
+        {
+          "id": "vana-3-49-55",
+          "what": "The lost verb is conjectural; the English is bracketed."
+        }
+      ]
+    },
+    {
+      "parts": [
+        "3.50",
+        "3.51",
+        "3.52",
+        "3.53"
+      ],
+      "faults": [
+        {
+          "id": "vana-3-50-8",
+          "what": "The dative tasmai … sabhāryāya was taken with prasannaḥ, leaving [him] to be supplied; it is the receiver of the boon: 'gave him and his wife a boon'."
+        },
+        {
+          "id": "vana-3-50-14",
+          "what": "N.'s reading citta-prasādanī was glossed 'who made minds clear'; now 'who gladdens the mind'."
+        },
+        {
+          "id": "vana-3-50-23",
+          "what": "te 'those' and the contrast of tu were left out."
+        },
+        {
+          "id": "vana-3-50-24",
+          "what": "atha was left out: 'and she then saw those birds'."
+        },
+        {
+          "id": "vana-3-50-29",
+          "what": "The past abhavat was rendered as a present without saying so; a note was added."
+        },
+        {
+          "id": "vana-3-51-6",
+          "what": "The note claimed the locative 'could only repeat' the dative, and ran our remark on after N.'s. Rewritten with our remark first and N.'s last."
+        },
+        {
+          "id": "vana-3-51-18",
+          "what": "śastreṇa is 'by the weapon', not 'by the sword'."
+        },
+        {
+          "id": "vana-3-52-10",
+          "what": "The emphatic sa vai tvam was left out."
+        },
+        {
+          "id": "vana-3-53-17",
+          "what": "The note stated one reading of an open sentence as certain; it now gives the other construction as well."
+        },
+        {
+          "id": "vana-3-53-28",
+          "what": "The present vṛṇīte was put in the past; also tathā was missing in 3-53-23."
+        }
+      ],
+      "sanskrit": [
+        {
+          "id": "vana-3-50-4",
+          "printed": "रक्षिताधन्विनां",
+          "to": "रक्षिता धन्विनां",
+          "what": "Two words run together: rakṣitā (nominative) and dhanvinām (genitive with śreṣṭhaḥ)."
+        },
+        {
+          "id": "vana-3-50-17",
+          "printed": "प्रतिकौन्तेय",
+          "to": "प्रति कौन्तेय",
+          "what": "anyonyaṃ prati, then the vocative; N.'s text prints them apart."
+        },
+        {
+          "id": "vana-3-50-20",
+          "printed": "तेराजन्करिष्यामि",
+          "to": "ते राजन्करिष्यामि",
+          "what": "te and the vocative rājan run together; N.'s text has them apart."
+        },
+        {
+          "id": "vana-3-50-20",
+          "printed": "तवप्रियम्",
+          "to": "तव प्रियम्",
+          "what": "Two words, tava priyam, as in N.'s text."
+        },
+        {
+          "id": "vana-3-50-29",
+          "printed": "यदिभार्या",
+          "to": "यदि भार्या",
+          "what": "Two words, as in N.'s text."
+        },
+        {
+          "id": "vana-3-50-29",
+          "printed": "सफलंते",
+          "to": "सफलं ते",
+          "what": "Two words, as in N.'s text."
+        },
+        {
+          "id": "vana-3-51-2",
+          "printed": "बभूवदमयन्ती",
+          "to": "बभूव दमयन्ती",
+          "what": "Two words, as in N.'s text."
+        },
+        {
+          "id": "vana-3-51-7",
+          "printed": "मेऽद्यनातिस्वस्थेव",
+          "to": "मेऽद्य नातिस्वस्थेव",
+          "what": "adya and nātisvasthā run together."
+        },
+        {
+          "id": "vana-3-51-7",
+          "printed": "दमयन्तीसखीगणात्",
+          "to": "",
+          "what": "The sentence has no finite verb for the king. N.'s text has a further line after this one, beginning cintayāmāsa tat kāryam; ours may have dropped it."
+        },
+        {
+          "id": "vana-3-51-19",
+          "printed": "क्वनु",
+          "to": "क्व नु",
+          "what": "Two words."
+        },
+        {
+          "id": "vana-3-52-2",
+          "printed": "तत्रमया",
+          "to": "तत्र मया",
+          "what": "Two words; N.'s text has tad vo mayā."
+        },
+        {
+          "id": "vana-3-52-9",
+          "printed": "इतिसंश्रुत्य",
+          "to": "इति संश्रुत्य",
+          "what": "Two words, as in N.'s text."
+        },
+        {
+          "id": "vana-3-52-15",
+          "printed": "चिकीर्षमाणस्तुधारयामास",
+          "to": "चिकीर्षमाणस्तु धारयामास",
+          "what": "Two words, as in N.'s text."
+        },
+        {
+          "id": "vana-3-53-2",
+          "printed": "किंचना",
+          "to": "किंचन",
+          "what": "The indefinite is kiṃcana; the long final vowel is a misprint, and N.'s text has the short one."
+        },
+        {
+          "id": "vana-3-53-15",
+          "printed": "स्वार्थमीप्सितं",
+          "to": "स्वार्थमीप्सितम्",
+          "what": "m at the end of the verse, not anusvāra."
+        },
+        {
+          "id": "vana-3-53-18",
+          "printed": "बाष्पाकुलांवाचं",
+          "to": "बाष्पाकुलां वाचं",
+          "what": "Two words, as in N.'s text."
+        },
+        {
+          "id": "vana-3-53-29",
+          "printed": "यत्रस्वयंवरः",
+          "to": "यत्र स्वयंवरः",
+          "what": "Two words, as in N.'s text and in verse 20."
+        }
+      ],
+      "doubts": [
+        {
+          "id": "vana-3-50-12",
+          "what": "N.'s derivation of saudāmanī is garbled in the OCR; the note gives only its legible outline."
+        },
+        {
+          "id": "vana-3-50-31",
+          "what": "N.'s reading saṃgrāmaḥ and the sense 'battle of love' are clear, but the words after 'saṃgama iti' are garbled; taken as naming another reading."
+        },
+        {
+          "id": "vana-3-51-6",
+          "what": "nareśvare can be Nala as the cause (N.) or Bhīma as the one told; N. is followed and both are in the note."
+        },
+        {
+          "id": "vana-3-52-8",
+          "what": "The infinitive vaktum does not construe closely with utsṛjate; N.'s ending differs."
+        },
+        {
+          "id": "vana-3-52-12",
+          "what": "N. has a gloss here on a power given to Nala, but the key word is garbled, so it is left out."
+        },
+        {
+          "id": "vana-3-53-17",
+          "what": "The scope of yadi and the sense of tataḥ are open; the note gives both constructions."
+        },
+        {
+          "id": "vana-3-53-18",
+          "what": "pratyāharantī is taken as 'bringing out' words; 'holding back' is possible."
+        }
+      ]
+    },
+    {
+      "parts": [
+        "3.54",
+        "3.55",
+        "3.56",
+        "3.57"
+      ],
+      "faults": [
+        {
+          "id": "vana-3-54-23",
+          "what": "sāmarthyam was hung on a supplied [showing]; it is the object of cakrire. Now \"used their power to bear their marks\"."
+        },
+        {
+          "id": "vana-3-57-20",
+          "what": "yātum arhasi was turned into bare imperatives, and mithunam \"the pair\" was given as \"the two children\". Now \"You should yoke ... put the pair [of children] ... and go\"."
+        },
+        {
+          "id": "vana-3-57-7",
+          "what": "\"too\" translated api a second time, though the note takes api with the optative as a wish. Removed."
+        },
+        {
+          "id": "vana-3-56-18",
+          "what": "tathā and tathāvidhām were run into one \"in that way\". Both are now rendered."
+        },
+        {
+          "id": "vana-3-54-20",
+          "what": "ārādhane was \"to win Nala\"; now \"to win Nala's favour\"."
+        },
+        {
+          "id": "vana-3-54-27",
+          "what": "\"Ashamed\" gave the wrong sense for vilajjamānā; now \"Bashful\". \"his\" with garment is now bracketed, since the note says the Sanskrit does not name the owner."
+        },
+        {
+          "id": "vana-3-54-28",
+          "what": "\"And so\" gave a consequence the Sanskrit lacks (caivainam); now \"And\"."
+        },
+        {
+          "id": "vana-3-54-36",
+          "what": "Supplied \"of himself\" was not bracketed, and \"a bright way that has no higher\" was awkward English. Both corrected."
+        },
+        {
+          "id": "vana-3-54-43",
+          "what": "\"filled with wonder and glad\" stood loose after Damayantī and could be read with her. Moved beside the kings."
+        },
+        {
+          "id": "vana-3-54-37",
+          "what": "yatra vāñchati (present) was given as a past \"wished\", here and in verse 38; now \"should wish\"."
+        }
+      ],
+      "sanskrit": [
+        {
+          "id": "vana-3-54-5",
+          "printed": "संपूर्णां",
+          "to": "",
+          "what": "A feminine accusative with no noun; raṅga is masculine. A line seems to have dropped out: N.'s text has one before it, ending in rāja-samitim \"assembly of kings\"."
+        },
+        {
+          "id": "vana-3-54-12",
+          "printed": "साचिन्तयन्ती",
+          "to": "",
+          "what": "Missing space: सा चिन्तयन्ती, as in N.'s text."
+        },
+        {
+          "id": "vana-3-54-22",
+          "printed": "निश्चयंपरमं",
+          "to": "",
+          "what": "Missing space: निश्चयं परमं, as in N.'s text."
+        },
+        {
+          "id": "vana-3-54-38",
+          "printed": "यत्रवाञ्छति",
+          "to": "",
+          "what": "Missing space: यत्र वाञ्छति."
+        },
+        {
+          "id": "vana-3-54-38",
+          "printed": "सर्वेच",
+          "to": "",
+          "what": "Missing space: सर्वे च."
+        },
+        {
+          "id": "vana-3-54-41",
+          "printed": "तद्दृष्ट्वाराजमण्डलमृद्धिमत्",
+          "to": "",
+          "what": "Missing space after the absolutive: तद्दृष्ट्वा राजमण्डलमृद्धिमत्."
+        },
+        {
+          "id": "vana-3-54-41",
+          "printed": "अन्वीक्ष्यनैषधं",
+          "to": "",
+          "what": "Missing space: अन्वीक्ष्य नैषधं."
+        },
+        {
+          "id": "vana-3-54-49",
+          "printed": "चकन्यकाम्",
+          "to": "",
+          "what": "Missing space: च कन्यकाम्."
+        },
+        {
+          "id": "vana-3-56-1",
+          "printed": "यत्रराजा",
+          "to": "",
+          "what": "Missing space: यत्र राजा."
+        },
+        {
+          "id": "vana-3-57-21",
+          "printed": "गच्छवा",
+          "to": "",
+          "what": "Missing space: गच्छ वा."
+        }
+      ],
+      "doubts": [
+        {
+          "id": "vana-3-54-33",
+          "what": "A half verse with no finite verb; abhinandya is rendered as the main verb, and the note says so."
+        },
+        {
+          "id": "vana-3-55-6",
+          "what": "daṇḍadhāraṇam may be her bearing of punishment or the wielding of the rod over her; the note gives both."
+        },
+        {
+          "id": "vana-3-56-10",
+          "what": "hiraṇyasya suvarṇasya may be \"gold and gold pieces\" or \"gold of fine colour\"; the slice has nothing on it."
+        },
+        {
+          "id": "vana-3-57-18",
+          "what": "The yathā clause has no verb or correlative, and N.'s text lacks the line. \"things are\" is supplied by sense, as the note says."
+        },
+        {
+          "id": "vana-3-57-19",
+          "what": "na me śudhyate bhāvo vināśaṃ prati is taken as her fear of Nala's ruin. N.'s different reading (vinaśet, supply Nala) supports the sense but not our wording."
+        }
+      ]
+    },
+    {
+      "parts": [
+        "3.58",
+        "3.59",
+        "3.60"
+      ],
+      "faults": [
+        {
+          "id": "vana-3-58-6",
+          "what": "\"of great fame\" was separated from Puṇyaśloka; put beside the name. The note's clause on N.'s missing stake was unclear and is reworded."
+        },
+        {
+          "id": "vana-3-58-10",
+          "what": "The note gave N. a gloss, \"the one who is hated\", which is not in the slice. He says only that tasya is Nala."
+        },
+        {
+          "id": "vana-3-58-24",
+          "what": "ayam (\"this country\") was left out and \"[called]\" supplied without need."
+        },
+        {
+          "id": "vana-3-58-34",
+          "what": "ca \"and\" was left out."
+        },
+        {
+          "id": "vana-3-59-21",
+          "what": "\"there\" stood for tadā; now \"then\"."
+        },
+        {
+          "id": "vana-3-59-23",
+          "what": "The verse was broken by a colon, with a row of loose phrases; made one question."
+        },
+        {
+          "id": "vana-3-59-24",
+          "what": "satī with ekā is \"being alone\", not \"good\"."
+        },
+        {
+          "id": "vana-3-60-8",
+          "what": "etāvān was padded with two bracketed phrases; now \"This joke, so much of it, is enough\"."
+        },
+        {
+          "id": "vana-3-60-16",
+          "what": "tad-duḥkhāt was given as \"this sorrow\"; now \"that sorrow\"."
+        },
+        {
+          "id": "vana-3-60-27",
+          "what": "The participle tvaramāṇaḥ was made a main verb and the hunter seemed to be two people; joined into one sentence that runs on into 28."
+        }
+      ],
+      "sanskrit": [
+        {
+          "id": "vana-3-58-7",
+          "printed": "ततोराजा",
+          "to": "ततो राजा",
+          "what": "Two words joined; N.'s text has them apart."
+        },
+        {
+          "id": "vana-3-58-12",
+          "printed": "ततोराजा",
+          "to": "ततो राजा",
+          "what": "Two words joined; N.'s text has them apart."
+        },
+        {
+          "id": "vana-3-58-17",
+          "printed": "तववासो",
+          "to": "तव वासो",
+          "what": "Two words joined; N.'s text has them apart."
+        },
+        {
+          "id": "vana-3-58-19",
+          "printed": "प्रकोपादैश्वर्यान्प्रच्युतोऽहमनिन्दिते",
+          "to": "प्रकोपादैश्वर्यात्प्रच्युतोऽहमनिन्दिते",
+          "what": "The ablative is needed with pracyuta; न् before प has no ground in sandhi."
+        },
+        {
+          "id": "vana-3-58-26",
+          "printed": "वाष्पकलया",
+          "to": "बाष्पकलया",
+          "what": "व for ब; N.'s text has बाष्प-."
+        },
+        {
+          "id": "vana-3-59-1",
+          "printed": "राज्यंतव",
+          "to": "राज्यं तव",
+          "what": "Two words joined."
+        },
+        {
+          "id": "vana-3-59-1",
+          "printed": "नसंशयः",
+          "to": "न संशयः",
+          "what": "Two words joined; N.'s text has them apart."
+        },
+        {
+          "id": "vana-3-59-11",
+          "printed": "किंनु",
+          "to": "किं नु",
+          "what": "Two words joined, twice in the verse; the first pāda has किं नु."
+        },
+        {
+          "id": "vana-3-59-13",
+          "printed": "उत्सर्गेसंशयः",
+          "to": "उत्सर्गे संशयः",
+          "what": "Two words joined; N.'s text has them apart."
+        },
+        {
+          "id": "vana-3-59-27",
+          "printed": "गत्वागत्वा",
+          "to": "गत्वा गत्वा",
+          "what": "Two words joined; N.'s text has them apart."
+        },
+        {
+          "id": "vana-3-60-4",
+          "printed": "कथंविधस्त्वंहि",
+          "to": "कथंविधस्त्वं हि",
+          "what": "Two words joined."
+        },
+        {
+          "id": "vana-3-60-5",
+          "printed": "कथमुत्सृज्यगन्ताऽसि",
+          "to": "कथमुत्सृज्य गन्ताऽसि",
+          "what": "Two words joined; N.'s text has them apart."
+        },
+        {
+          "id": "vana-3-60-10",
+          "printed": "नृशंसां",
+          "to": "नृशंसं",
+          "what": "The feminine accusative does not construe; N.'s text has नृशंसं, \"it is cruel that\"."
+        },
+        {
+          "id": "vana-3-60-10",
+          "printed": "वत",
+          "to": "बत",
+          "what": "The particle is बत, as in N.'s text."
+        },
+        {
+          "id": "vana-3-60-20",
+          "printed": "बहुशोचन्तीं",
+          "to": "बहु शोचन्तीं",
+          "what": "बहु is an adverb with the participle; N.'s text has them apart."
+        },
+        {
+          "id": "vana-3-60-22",
+          "printed": "ग्रहेण",
+          "to": "ग्राहेण",
+          "what": "ग्राह is the word in 21 and 23, and N.'s text has it here; ग्रसयमाना ग्रहेण also leaves the sixth syllable short."
+        },
+        {
+          "id": "vana-3-60-26",
+          "printed": "तां",
+          "to": "",
+          "what": "The whole first half, तां तु दृष्ट्वा तथा ग्रस्तामुरगेणायतेक्षणाम्, is repeated as the first half of 27 and leaves 26 without a subject. N.'s 26 begins ततः कश्चिन्मृगव्याधो विचरन्गहने वने. Probably a line repeated by error, but our 27 has संचरन्गहने वने, so the southern text may differ here."
+        },
+        {
+          "id": "vana-3-60-29",
+          "printed": "तांव्याधः",
+          "to": "तां व्याधः",
+          "what": "Two words joined; N.'s text has them apart."
+        }
+      ],
+      "doubts": [
+        {
+          "id": "vana-3-58-6",
+          "what": "tasyāḥ may go with the ornaments only, and not with vastram. The line is not in N.'s text."
+        },
+        {
+          "id": "vana-3-58-36",
+          "what": "N.'s reading jñātīn vrajed iti is recovered from garbled OCR."
+        },
+        {
+          "id": "vana-3-59-2",
+          "what": "The first half may be a statement or part of the question; the note says so."
+        },
+        {
+          "id": "vana-3-60-6",
+          "what": "With na, ours is a statement (\"you cannot make true\"); it could also be read as a question."
+        },
+        {
+          "id": "vana-3-60-24",
+          "what": "The third line is construed with the first, across the second, as N.'s gloss supports."
+        },
+        {
+          "id": "vana-3-60-26",
+          "what": "The first half looks like a repeated line; translated as it stands, with a note."
+        },
+        {
+          "id": "vana-3-60-33",
+          "what": "N.'s first gloss of arāla is garbled (कुरेकानि) and is read as kuṭilāni; the second, śobhamānāni, is clear."
+        }
+      ]
+    },
+    {
+      "parts": [
+        "3.61"
+      ],
+      "faults": [
+        {
+          "id": "vana-3-61-132",
+          "what": "manujātmaje was given as \"daughter of a king\"; it is \"daughter of a man\". Corrected, with a note."
+        },
+        {
+          "id": "vana-3-61-115",
+          "what": "N.'s gloss was misreported as two senses of dhvasta. He takes pāṃsu and dhvasta apart: hair dusty, and loose from its tie. Note rewritten."
+        },
+        {
+          "id": "vana-3-61-59",
+          "what": "The text had \"speaks to me\" for ātmābhidhāyinīm while the note explained \"names me\". The text now agrees with the note."
+        },
+        {
+          "id": "vana-3-61-19",
+          "what": "nanu … kila was a statement with a question mark, in the past tense; now \"Am I not dear to you, sinless one, as was said?\""
+        },
+        {
+          "id": "vana-3-61-20",
+          "what": "arhasi was left out; now \"Ought you not to save me?\""
+        },
+        {
+          "id": "vana-3-61-11",
+          "what": "An unwarranted \"for\" made her misfortune the reason for her lack of fear. Rephrased as the plain epithet."
+        },
+        {
+          "id": "vana-3-61-93",
+          "what": "The note cited 6.1.6 without saying why it removes the n (śās counts as reduplicated). Made exact, with N.'s part kept separate."
+        },
+        {
+          "id": "vana-3-61-56",
+          "what": "duḥkhitām was moved away from sutām, which it stands beside; now \"your own daughter in her sorrow\"."
+        },
+        {
+          "id": "vana-3-61-26",
+          "what": "cāru-sarvāṅga-śobhanām was split into two adjectives; now \"beautiful in all my lovely limbs\". The supplied \"to you\" is bracketed."
+        },
+        {
+          "id": "vana-3-61-22",
+          "what": "Supplied words (\"your\", \"by you\") were not bracketed; likewise \"me\" in verse 35."
+        }
+      ],
+      "sanskrit": [
+        {
+          "id": "vana-3-61-13",
+          "printed": "क्वनु",
+          "to": "क्व नु",
+          "what": "Two words joined; also in 98, 99 and 131."
+        },
+        {
+          "id": "vana-3-61-19",
+          "printed": "ननुनामाहमिष्टा",
+          "to": "ननु नामाहमिष्टा",
+          "what": "Two particles joined."
+        },
+        {
+          "id": "vana-3-61-27",
+          "printed": "नाद्यत्वां",
+          "to": "नाद्य त्वां",
+          "what": "Joined words; N.'s text has them apart."
+        },
+        {
+          "id": "vana-3-61-29",
+          "printed": "संगत्येति",
+          "to": "",
+          "what": "iti stands before nalo nṛpaḥ, which belongs inside the question; N.'s text has saṃgatyeha. Possibly a misprint, possibly a variant."
+        },
+        {
+          "id": "vana-3-61-31",
+          "printed": "अयंस",
+          "to": "अयं स",
+          "what": "Joined words; N.'s text has them apart."
+        },
+        {
+          "id": "vana-3-61-37",
+          "printed": "यात्येष",
+          "to": "",
+          "what": "eṣa comes twice in the sentence (mamaiṣa … yāty eṣa); N.'s text is worded differently. May be a true variant."
+        },
+        {
+          "id": "vana-3-61-56",
+          "printed": "नाश्वासयस्यद्यस्वां",
+          "to": "नाश्वासयस्यद्य स्वां",
+          "what": "Joined words; N.'s text has them apart."
+        },
+        {
+          "id": "vana-3-61-60",
+          "printed": "इतिसा",
+          "to": "इति सा",
+          "what": "Joined words."
+        },
+        {
+          "id": "vana-3-61-68",
+          "printed": "इतिप्रोक्ता",
+          "to": "इति प्रोक्ता",
+          "what": "Joined words."
+        },
+        {
+          "id": "vana-3-61-69",
+          "printed": "तत्रतपोधनाः",
+          "to": "तत्र तपोधनाः",
+          "what": "Joined words."
+        },
+        {
+          "id": "vana-3-61-72",
+          "printed": "परंरूपं",
+          "to": "परं रूपं",
+          "what": "Joined words."
+        },
+        {
+          "id": "vana-3-61-72",
+          "printed": "किंच",
+          "to": "किं च",
+          "what": "Interrogative kiṃ with ca, two words: \"and what do you wish to do\"."
+        },
+        {
+          "id": "vana-3-61-75",
+          "printed": "सर्वेतपोधनाः",
+          "to": "सर्वे तपोधनाः",
+          "what": "Joined words."
+        },
+        {
+          "id": "vana-3-61-82",
+          "printed": "देवनेकुशलैर्जिह्मैर्जितो",
+          "to": "देवने कुशलैर्जिह्मैर्जितो",
+          "what": "Joined words."
+        },
+        {
+          "id": "vana-3-61-89",
+          "printed": "कोनु",
+          "to": "को नु",
+          "what": "Joined words."
+        },
+        {
+          "id": "vana-3-61-91",
+          "printed": "पश्याम",
+          "to": "",
+          "what": "A present paśyāmaḥ is expected (paśyāmas tapasā); N.'s text also has paśyāma, so it is probably the epic form."
+        },
+        {
+          "id": "vana-3-61-98",
+          "printed": "कोऽयंविधिरिहाभवत्",
+          "to": "कोऽयं विधिरिहाभवत्",
+          "what": "Joined words."
+        },
+        {
+          "id": "vana-3-61-98",
+          "printed": "क्वनु",
+          "to": "क्व नु",
+          "what": "Joined words."
+        },
+        {
+          "id": "vana-3-61-99",
+          "printed": "क्वनु",
+          "to": "क्व नु",
+          "what": "Joined words."
+        },
+        {
+          "id": "vana-3-61-100",
+          "printed": "दीनाविवर्णवदनाऽभवत्",
+          "to": "दीना विवर्णवदनाऽभवत्",
+          "what": "Joined words."
+        },
+        {
+          "id": "vana-3-61-108",
+          "printed": "एवंसाऽशोकवृक्षं",
+          "to": "एवं साऽशोकवृक्षं",
+          "what": "Joined words."
+        },
+        {
+          "id": "vana-3-61-113",
+          "printed": "प्रोद्घुष्टां क्रौञ्चकुररैश्चक्रबाकोपकूजिताम्",
+          "to": "प्रोद्घुष्टां क्रौञ्चकुररैश्चक्रवाकोपकूजिताम्",
+          "what": "ba for va: the bird is cakravāka, as in N.'s text."
+        },
+        {
+          "id": "vana-3-61-116",
+          "printed": "तत्रमनुजाः",
+          "to": "तत्र मनुजाः",
+          "what": "Joined words."
+        },
+        {
+          "id": "vana-3-61-116",
+          "printed": "केचित्तत्रविचुक्रुशुः",
+          "to": "केचित्तत्र विचुक्रुशुः",
+          "what": "Joined words."
+        },
+        {
+          "id": "vana-3-61-117",
+          "printed": "कुर्वन्त्यस्यांदयांकेचित्पप्रच्छुश्चापि",
+          "to": "कुर्वन्त्यस्यां दयां केचित्पप्रच्छुश्चापि",
+          "what": "Joined words."
+        },
+        {
+          "id": "vana-3-61-120",
+          "printed": "सर्वथाकुरु",
+          "to": "सर्वथा कुरु",
+          "what": "Joined words."
+        },
+        {
+          "id": "vana-3-61-121",
+          "printed": "यथाऽयंसर्वथा",
+          "to": "यथाऽयं सर्वथा",
+          "what": "Joined words."
+        },
+        {
+          "id": "vana-3-61-125",
+          "printed": "नलोनाम",
+          "to": "नलो नाम",
+          "what": "Joined words."
+        },
+        {
+          "id": "vana-3-61-131",
+          "printed": "क्वनु",
+          "to": "क्व नु",
+          "what": "Joined words."
+        }
+      ],
+      "doubts": [
+        {
+          "id": "vana-3-61-19",
+          "what": "Whose report kila marks is a matter of judgment; taken as Nala's own words, given in verse 21."
+        },
+        {
+          "id": "vana-3-61-29",
+          "what": "saṃgatyeti may be a misprint for saṃgatyeha; translated with the iti taken after nalo nṛpaḥ."
+        },
+        {
+          "id": "vana-3-61-59",
+          "what": "ātmābhidhāyinīm may be \"which names me\" or \"which names himself\"; the note gives both."
+        },
+        {
+          "id": "vana-3-61-87",
+          "what": "duḥkham may be an adjective of vanam or a noun; the note gives both."
+        },
+        {
+          "id": "vana-3-61-115",
+          "what": "The first words of N.'s gloss are garbled in the OCR; muktabandhāś ca is clear, and pāṃsuyuktāḥ and dhvastāḥ are read through the garbling."
+        },
+        {
+          "id": "vana-3-61-130",
+          "what": "tathā as a form of oath is the drafter's reading; it could be only \"so, then\". Kept."
+        }
+      ]
+    },
+    {
+      "parts": [
+        "3.62",
+        "3.63",
+        "3.64"
+      ],
+      "faults": [
+        {
+          "id": "vana-3-62-10",
+          "what": "पद्मिन्याः was read as 'asleep beside the lotus pool'. It goes with मार्गम्: the caravan was 'blocking the path to the lotus pool'. Text and note corrected."
+        },
+        {
+          "id": "vana-3-62-41",
+          "what": "मन्ये was rendered 'I think of the guardians', which it does not mean. 41 and 42 now read 'I think: the guardians … assembled …, and there I refused the deities'."
+        },
+        {
+          "id": "vana-3-63-4",
+          "what": "The vocative नृप stood after the nāga's name, so it read as 'Karkoṭaka, lord of men'. Moved next to 'O king'."
+        },
+        {
+          "id": "vana-3-62-6",
+          "what": "'stained with the streams of their rut' stood next to 'water' instead of the herd. Moved. The note also gave N. a 'mountain' river, which the slice does not show."
+        },
+        {
+          "id": "vana-3-62-28",
+          "what": "किल was left out. Supplied as 'indeed'."
+        },
+        {
+          "id": "vana-3-62-22",
+          "what": "तथा was left out. Supplied as 'likewise'."
+        },
+        {
+          "id": "vana-3-64-13",
+          "what": "N.'s gloss had been left out as too garbled, but it can be read: Nala speaks with his own false promise to Damayantī in mind. Added."
+        },
+        {
+          "id": "vana-3-64-9",
+          "what": "'When he had said this to him, Nala' made Nala the speaker. Corrected to what was said to him by [the king]."
+        },
+        {
+          "id": "vana-3-62-60",
+          "what": "व्यसर्जयत् was given as 'lost', against the note. Now 'let go'."
+        },
+        {
+          "id": "vana-3-64-19",
+          "what": "'by that man' was cut off from 'abandoned' by the forest and its beasts. Reordered."
+        }
+      ],
+      "sanskrit": [
+        {
+          "id": "vana-3-62-76",
+          "printed": "सहसा",
+          "to": "",
+          "what": "Should be two words, सह सा: सह governs राजपुत्र्या सुनन्दया, and सा is the subject. The correction is left empty only because it is two words."
+        },
+        {
+          "id": "vana-3-62-25",
+          "printed": "ज्ञातिद्रव्यविनाकृता",
+          "to": "ज्ञातिद्रव्यविनाकृताः",
+          "what": "Agrees with the plural अपरे … दीनाः and stands at the end of the half-verse, where the visarga is kept. N.'s text has the plural."
+        },
+        {
+          "id": "vana-3-62-74",
+          "printed": "निरुद्विग्नमना",
+          "to": "निरुद्विग्नमनाः",
+          "what": "Nominative singular of a stem in -मनस्, before सदा. N.'s text has the visarga."
+        },
+        {
+          "id": "vana-3-62-16",
+          "printed": "सुमहांश्चासीत्रैलोक्यभयकारकः",
+          "to": "सुमहांश्चासीत्त्रैलोक्यभयकारकः",
+          "what": "आसीत् and त्रैलोक्य-: one त् has been dropped."
+        },
+        {
+          "id": "vana-3-63-24",
+          "printed": "विवासयेः",
+          "to": "निवासयेः",
+          "what": "The sense needs 'put on', as the next verse shows (वाससाच्छन्नः). N.'s text and his gloss have निवासयेः."
+        },
+        {
+          "id": "vana-3-63-6",
+          "printed": "नेतासि",
+          "to": "",
+          "what": "इतो नेतासि तत्स त्वम् will not construe within the curse. N.'s text has इतो नेता हि तत्र त्वम्. More than one word differs, so no single correction is given."
+        }
+      ],
+      "doubts": [
+        {
+          "id": "vana-3-62-9",
+          "what": "The sense of मार्गा नष्टाः: the paths could no longer be made out, or were blocked. The slice has no gloss."
+        },
+        {
+          "id": "vana-3-62-20",
+          "what": "The analysis of संसक्तवदनाश्वासा has no help from the commentary."
+        },
+        {
+          "id": "vana-3-62-33",
+          "what": "अपश्चिमाम् is given as 'utmost'. N.'s garbled gloss may be अपरावर्तिनीम् 'not turning back', which is not certain enough to cite."
+        },
+        {
+          "id": "vana-3-62-45",
+          "what": "सा चिरात् 'after a long time' or सा अचिरात् 'before long'. The note gives both."
+        },
+        {
+          "id": "vana-3-62-70",
+          "what": "Our सकृत् 'once' against N.'s असकृत् 'more than once'. Ours is followed, and the note gives both."
+        },
+        {
+          "id": "vana-3-63-16",
+          "what": "The limbs filled with poison are taken as Kali's. They could be Nala's."
+        },
+        {
+          "id": "vana-3-64-13",
+          "what": "Our दृढतरश्च सः is obscure. 'firmer still [in his love]' is a guess at the sense, and N. reads otherwise."
+        }
+      ]
+    },
+    {
+      "parts": [
+        "3.65",
+        "3.66",
+        "3.67",
+        "3.68"
+      ],
+      "faults": [
+        {
+          "id": "vana-3-65-3",
+          "what": "The plural śatasahasrāṇi was given as \"a hundred thousand\"; now \"hundreds of thousands\". The dropped ca of agrahāraṃ ca is restored as \"and\"."
+        },
+        {
+          "id": "vana-3-65-1",
+          "what": "N.'s gloss was misquoted: he glosses preṣyatām, not preṣyatva."
+        },
+        {
+          "id": "vana-3-65-13",
+          "what": "mandaṃ prakhyāyamānena belongs to rūpeṇa: it is her beauty that shows dimly, not she who is \"dimly made known\" by it."
+        },
+        {
+          "id": "vana-3-66-14",
+          "what": "\"lovely to see\" was the vocative to Damayantī but read as describing the two sisters; moved to the end as an address."
+        },
+        {
+          "id": "vana-3-66-19",
+          "what": "\"My living here\" was unbracketed though the Sanskrit has only vāsaḥ; bracketed, and the note now says that the place is not stated."
+        },
+        {
+          "id": "vana-3-66-22",
+          "what": "The verb was supplied in this verse and then bracketed in verse 23, where the Sanskrit has it (prāsthāpayat); the verb now stands unbracketed in 23."
+        },
+        {
+          "id": "vana-3-66-26",
+          "what": "[honoured] was bracketed though pūjayāmāsa governs both gods and brahmins; now one verb for both."
+        },
+        {
+          "id": "vana-3-66-28",
+          "what": "The note on vyuṣṭā (\"having made her stay\") was unclear; it now explains the active sense and the accusative of time, with N.'s vāsaṃ kṛtavatī."
+        },
+        {
+          "id": "vana-3-68-8",
+          "what": "satyaḥ was given as \"they are true\"; it is the feminine plural of sat, \"good women\", in apposition to kulastriyaḥ."
+        },
+        {
+          "id": "vana-3-68-28",
+          "what": "\"by her\" was translated from N.'s reading although our text construes without it; it now follows ours, with N.'s reading in the note."
+        }
+      ],
+      "sanskrit": [
+        {
+          "id": "vana-3-65-7",
+          "printed": "तथैव",
+          "to": "",
+          "what": "The last pāda, दासीदासं तथैव, is a syllable short; probably तथैव च. The half-verse is not in the commentary's text."
+        },
+        {
+          "id": "vana-3-65-16",
+          "printed": "सर्वावितिमिरा",
+          "to": "सर्वा वितिमिरा",
+          "what": "Two words run together: sarvāḥ vitimirāḥ diśaḥ. N.'s text has them apart."
+        },
+        {
+          "id": "vana-3-66-22",
+          "printed": "हृष्ट्वा",
+          "to": "हृष्टा",
+          "what": "The nominative participle with mātṛṣvasā is needed, and N.'s text has हृष्टा."
+        },
+        {
+          "id": "vana-3-67-19",
+          "printed": "यदिऽवाप्यसमर्थः",
+          "to": "",
+          "what": "The avagraha is misplaced; read यदि वाऽप्यसमर्थः, as in the pāda before and in N.'s text (यदि वाप्यसमर्थः). It should be two words."
+        },
+        {
+          "id": "vana-3-68-16",
+          "printed": "यथा",
+          "to": "",
+          "what": "The second यथा of the verse (यथा त्वया प्रकर्तव्यं) should be तथा, the correlative of the first; N.'s text has तथा त्वया. The first यथा is right."
+        },
+        {
+          "id": "vana-3-68-28",
+          "printed": "तथा",
+          "to": "",
+          "what": "N.'s text has एवं तया यथोक्तः, \"told by her\". Ours construes as it stands, so it may be a variant or a misprint of तया."
+        },
+        {
+          "id": "vana-3-68-2",
+          "printed": "भागस्वरिरुपस्थितः",
+          "to": "",
+          "what": "N. has भाङ्गासुरि for Ṛtuparṇa's name. Our edition has भागस्वरि throughout (chapters 68 to 75), so it is a variant and not a slip here."
+        }
+      ],
+      "doubts": [
+        {
+          "id": "vana-3-65-11",
+          "what": "tayaiva is taken as the doer under the causative paryaveṣayat; the verse is not in the slice."
+        },
+        {
+          "id": "vana-3-66-7",
+          "what": "The subject of nātivirājate may be the mole or the woman; the text has the mole, and the note gives both."
+        },
+        {
+          "id": "vana-3-66-13",
+          "what": "utsṛjya bāṣpam may be \"letting fall\" or \"giving up\" her tears; the note gives both."
+        },
+        {
+          "id": "vana-3-66-19",
+          "what": "Where the \"happier\" stay is to be, with her aunt or in Vidarbha, is not stated, and N. is silent; the note says so."
+        },
+        {
+          "id": "vana-3-68-11",
+          "what": "śyāmā may be \"youthful\" or \"dark\"; N. explains it as youthful at 3.65.16 only. The same holds for vana-3-68-12."
+        }
+      ]
+    },
+    {
+      "parts": [
+        "3.69",
+        "3.70",
+        "3.71"
+      ],
+      "faults": [
+        {
+          "id": "vana-3-69-2",
+          "what": "The note glossed Bāhuka as \"short-armed\", which the name by itself does not say; the gloss is removed."
+        },
+        {
+          "id": "vana-3-69-8",
+          "what": "karomi was \"I do\", with an unneeded bracket; now \"I shall do what Ṛtuparṇa desires, and for my own sake too\"."
+        },
+        {
+          "id": "vana-3-69-18",
+          "what": "katham … gantavyaḥ was split into a statement and a bracketed question; made one question."
+        },
+        {
+          "id": "vana-3-69-21",
+          "what": "hi was given as \"and\"; now \"for you are skilled\"."
+        },
+        {
+          "id": "vana-3-69-29",
+          "what": "\"For\" was not in the Sanskrit, and \"of him\" was bracketed although tal- in the compound has it; corrected."
+        },
+        {
+          "id": "vana-3-69-33",
+          "what": "An \"[If]\" was supplied that the Sanskrit does not need; now \"This will not be Nala …, but one who has his knowledge\"."
+        },
+        {
+          "id": "vana-3-70-8",
+          "what": "\"Everyone does not know everything\" could be read as \"no one knows\"; now \"Not everyone knows everything\"."
+        },
+        {
+          "id": "vana-3-70-13",
+          "what": "te was left out; now \"counted for you\"."
+        },
+        {
+          "id": "vana-3-70-26",
+          "what": "N.'s list has flowers (puṣpa) also; added to the note."
+        },
+        {
+          "id": "vana-3-71-6",
+          "what": "\"roofs\" was added without a bracket; removed."
+        }
+      ],
+      "sanskrit": [
+        {
+          "id": "vana-3-69-6",
+          "printed": "निकृताकृपणा",
+          "to": "निकृता कृपणा",
+          "what": "Two words joined; two nominatives with vaidarbhī."
+        },
+        {
+          "id": "vana-3-69-20",
+          "printed": "तान्योजयामिते",
+          "to": "तान्योजयामि ते",
+          "what": "Space lost before te; N.'s text has yojayāmi te."
+        },
+        {
+          "id": "vana-3-69-26",
+          "printed": "मोहयन्ति",
+          "to": "",
+          "what": "N.'s text has mohayann iva; ours, mohayanti ca, construes and may be a variant."
+        },
+        {
+          "id": "vana-3-69-30",
+          "printed": "किंतु",
+          "to": "किंनु",
+          "what": "A question is needed, as in 69-29; N.'s text has kiṃ nu."
+        },
+        {
+          "id": "vana-3-69-32",
+          "printed": "अथवाऽयंनलात्प्राप्तो",
+          "to": "अथवाऽयं नलात्प्राप्तो",
+          "what": "Space lost after ayaṃ."
+        },
+        {
+          "id": "vana-3-70-9",
+          "printed": "यान्यत्रतत्रैकमधिकं",
+          "to": "यान्यत्र तत्रैकमधिकं",
+          "what": "Space lost between atra and tatra; N.'s text has yāny atra tatra."
+        },
+        {
+          "id": "vana-3-70-9",
+          "printed": "कृतम्",
+          "to": "",
+          "what": "N.'s text has śatam, \"a hundred and one more\", which gives the number the verse needs; probably a misprint. फलमेकं earlier in the verse also stands for N.'s phalāny api, perhaps by confusion with 70-10."
+        },
+        {
+          "id": "vana-3-70-10",
+          "printed": "फलकोट्यपि",
+          "to": "",
+          "what": "Does not construe with patrāṇām; N.'s text has pañca koṭyo 'tha patrāṇām."
+        },
+        {
+          "id": "vana-3-70-14",
+          "printed": "भवेदेव",
+          "to": "",
+          "what": "N.'s text has bhaved evaṃ na veti vā, \"whether it would be so or not\"; ours has lost the anusvāra, or is a variant."
+        },
+        {
+          "id": "vana-3-70-19",
+          "printed": "त्वत्कृतेयातुमिच्छामि",
+          "to": "त्वत्कृते यातुमिच्छामि",
+          "what": "Space lost."
+        },
+        {
+          "id": "vana-3-70-19",
+          "printed": "त्वांप्रपन्नोस्मि",
+          "to": "त्वां प्रपन्नोस्मि",
+          "what": "Space lost."
+        },
+        {
+          "id": "vana-3-70-21",
+          "printed": "संख्यायच",
+          "to": "संख्याय च",
+          "what": "Space lost."
+        },
+        {
+          "id": "vana-3-70-23",
+          "printed": "गणयस्वाश्वतत्वज्ञ",
+          "to": "गणयस्वाश्वतत्त्वज्ञ",
+          "what": "tattva is written with a double t, as in hayatattvajña at 69-3 and 69-21."
+        },
+        {
+          "id": "vana-3-70-23",
+          "printed": "ततस्त्वंप्रीतिमावह",
+          "to": "ततस्त्वं प्रीतिमावह",
+          "what": "Space lost."
+        },
+        {
+          "id": "vana-3-70-24",
+          "printed": "गणयित्वायथोक्तानि",
+          "to": "गणयित्वा यथोक्तानि",
+          "what": "Space lost."
+        },
+        {
+          "id": "vana-3-70-28",
+          "printed": "लोभाच्",
+          "to": "लोभाच्च",
+          "what": "The metre needs the syllable (hayajñānasya lobhāc ca), and ca joins the two ablatives; N.'s text has ca."
+        },
+        {
+          "id": "vana-3-70-31",
+          "printed": "राजादीर्घकालमनात्मवान्",
+          "to": "राजा दीर्घकालमनात्मवान्",
+          "what": "Space lost."
+        },
+        {
+          "id": "vana-3-70-32",
+          "printed": "स्वंरूपमकरोत्कलिः",
+          "to": "स्वं रूपमकरोत्कलिः",
+          "what": "Space lost."
+        },
+        {
+          "id": "vana-3-70-39",
+          "printed": "गतत्वरो",
+          "to": "",
+          "what": "N.'s text has gatajvaro, as ours has at 70-44; ours construes and may be a variant."
+        },
+        {
+          "id": "vana-3-70-41",
+          "printed": "प्रभृतिराजेन्द्र",
+          "to": "प्रभृति राजेन्द्र",
+          "what": "Space lost."
+        },
+        {
+          "id": "vana-3-71-10",
+          "printed": "नभविष्याम्यसंशयम्",
+          "to": "न भविष्याम्यसंशयम्",
+          "what": "Space lost."
+        },
+        {
+          "id": "vana-3-71-12",
+          "printed": "नाभिगच्छतिराजेन्द्रो",
+          "to": "नाभिगच्छति राजेन्द्रो",
+          "what": "Space lost."
+        },
+        {
+          "id": "vana-3-71-14",
+          "printed": "नीचानुवर्ती",
+          "to": "ऽनीचानुवर्ती",
+          "what": "The praise needs the negative; N.'s text has raho 'nīcānuvartī, and he explains it as \"other than one who follows what is low\"."
+        },
+        {
+          "id": "vana-3-71-14",
+          "printed": "नैषध",
+          "to": "नैषधः",
+          "what": "The nominatives of the verse need a nominative; N.'s text has naiṣadhaḥ."
+        },
+        {
+          "id": "vana-3-71-35",
+          "printed": "यथाऽयंरथनिर्घोषो",
+          "to": "यथाऽयं रथनिर्घोषो",
+          "what": "Space lost."
+        }
+      ],
+      "doubts": [
+        {
+          "id": "vana-3-69-10",
+          "what": "The last line is not in N.'s text, and \"tomorrow at sunrise\" does not agree with the arrival in the evening at 71-1."
+        },
+        {
+          "id": "vana-3-69-34",
+          "what": "The sense of nirūpaṇa with śāstroktaiḥ is not certain; N. is silent."
+        },
+        {
+          "id": "vana-3-69-35",
+          "what": "The verse is terse; pramāṇa is taken as the measure of the body."
+        },
+        {
+          "id": "vana-3-70-9",
+          "what": "Our reading hardly construes; it is translated as it stands, with N.'s in the note."
+        },
+        {
+          "id": "vana-3-70-10",
+          "what": "phalakoṭy api patrāṇām is unclear."
+        },
+        {
+          "id": "vana-3-70-22",
+          "what": "ekadeśaṃ ca śākhāyāḥ is taken as the object of the \"count\" that follows; ca is awkward."
+        },
+        {
+          "id": "vana-3-70-31",
+          "what": "tena may be Kali or the fire of the curse; N.'s gloss on anātmavān is too garbled to use."
+        },
+        {
+          "id": "vana-3-71-26",
+          "what": "adhikaṃ yojanaśatam has no clear construction in the verse."
+        },
+        {
+          "id": "vana-3-71-28",
+          "what": "naitad evam is taken as Bhīma's thought; N. carries the negative to the verb, as the note says."
+        }
+      ]
+    },
+    {
+      "parts": [
+        "3.72",
+        "3.73",
+        "3.74"
+      ],
+      "faults": [
+        {
+          "id": "vana-3-74-5",
+          "what": "The first half-line was run into the second, so that the queen told Bhīma the intention. The accusative tam abhiprāyam belongs with anvajānāt, 'the king consented to that intention'. Text corrected; the false note on two objects removed."
+        },
+        {
+          "id": "vana-3-73-22",
+          "what": "The note gave N. a gloss, that the genitive stands for the accusative, which the garbled slice does not support. It now stands as our own remark; only bahuśaḥ 'many times' is left to N."
+        },
+        {
+          "id": "vana-3-74-10",
+          "what": "The doer was left as 'She', easily read as Damayantī. Now [Keśinī], with a note that in N.'s shorter text it is Damayantī who has Nala brought in."
+        },
+        {
+          "id": "vana-3-72-2",
+          "what": "The English was clumsy, and the note cited a form not in the verse (pṛccheḥ for pṛcchethāḥ) and discussed a plain misprint. Both rewritten."
+        },
+        {
+          "id": "vana-3-72-5",
+          "what": "'as she was told' is not in the Sanskrit and was unbracketed. Removed, with 'terrace'."
+        },
+        {
+          "id": "vana-3-72-28",
+          "what": "śyāmā was 'dark-complexioned' here but 'youthful' in the same line at 3.68.11. Text and note brought into agreement with 3.68."
+        },
+        {
+          "id": "vana-3-73-21",
+          "what": "The vocative 'joy of the Kurus' read as standing in apposition to Damayantī. 'O' added, here and at 3.72.23."
+        },
+        {
+          "id": "vana-3-74-23",
+          "what": "The note said our text needs yaḥ, though N.'s text also has yat. The note is reworded, and 'that strait' is now 'a strait'."
+        },
+        {
+          "id": "vana-3-74-56",
+          "what": "'he, with all his desires, his aims well accomplished' misplaced sarvakāmaiḥ. Now 'his aims well accomplished in all his desires'."
+        },
+        {
+          "id": "vana-3-74-25",
+          "what": "ca … hi was rendered 'So'. Now 'And this must indeed be the end of our sorrow'."
+        }
+      ],
+      "sanskrit": [
+        {
+          "id": "vana-3-72-2",
+          "printed": "मृदुपूर्वंसमाहिता",
+          "to": "मृदुपूर्वं समाहिता",
+          "what": "Two words printed as one; N.'s text has them apart."
+        },
+        {
+          "id": "vana-3-72-2",
+          "printed": "पुरुषे",
+          "to": "पुरुषं",
+          "what": "Accusative needed with pṛcchethāḥ and enam; N.'s text has puruṣaṃ."
+        },
+        {
+          "id": "vana-3-72-3",
+          "printed": "यथाच",
+          "to": "यथा च",
+          "what": "Two words printed as one."
+        },
+        {
+          "id": "vana-3-72-10",
+          "printed": "चेदंत्वयि",
+          "to": "चेदं त्वयि",
+          "what": "Two words printed as one; N.'s text has them apart."
+        },
+        {
+          "id": "vana-3-72-11",
+          "printed": "भद्रेभागस्वरिमुपस्थितः",
+          "to": "भद्रे भागस्वरिमुपस्थितः",
+          "what": "The vocative bhadre is joined to the name."
+        },
+        {
+          "id": "vana-3-72-13",
+          "printed": "क्वनु",
+          "to": "क्व नु",
+          "what": "Two words printed as one; N.'s text has them apart."
+        },
+        {
+          "id": "vana-3-72-18",
+          "printed": "क्वनु",
+          "to": "क्व नु",
+          "what": "Two words printed as one; N.'s text has them apart."
+        },
+        {
+          "id": "vana-3-72-24",
+          "printed": "निग्राह्यात्मनो",
+          "to": "",
+          "what": "N.'s text has nigṛhyātmano, which the sense wants; ours is a causative absolutive and may be a true variant."
+        },
+        {
+          "id": "vana-3-72-27",
+          "printed": "तत्रन",
+          "to": "तत्र न",
+          "what": "Two words printed as one; N.'s text has them apart."
+        },
+        {
+          "id": "vana-3-73-3",
+          "printed": "तत्रसंचेष्टमानस्य",
+          "to": "तत्र संचेष्टमानस्य",
+          "what": "Two words printed as one; N.'s text has them apart."
+        },
+        {
+          "id": "vana-3-73-4",
+          "printed": "समीक्ष्यत्वं",
+          "to": "समीक्ष्य त्वं",
+          "what": "Two words printed as one; N.'s text has them apart."
+        },
+        {
+          "id": "vana-3-73-10",
+          "printed": "ऋतुपर्णस्य चार्थाय भोजनीयमनेकशः ऋतुपर्णस्य चार्थाय भोजनीयमनेकशः",
+          "to": "ऋतुपर्णस्य चार्थाय भोजनीयमनेकशः",
+          "what": "The half-line is printed twice; N.'s text has it once."
+        },
+        {
+          "id": "vana-3-73-10",
+          "printed": "तत्रराज्ञा",
+          "to": "तत्र राज्ञा",
+          "what": "Two words printed as one; N.'s text has them apart."
+        },
+        {
+          "id": "vana-3-73-21",
+          "printed": "दृष्ट्वाबाहुके",
+          "to": "दृष्ट्वा बाहुके",
+          "what": "Two words printed as one."
+        },
+        {
+          "id": "vana-3-73-23",
+          "printed": "गत्वाप्रक्षाल्य",
+          "to": "गत्वा प्रक्षाल्य",
+          "what": "Two words printed as one; N.'s text has them apart."
+        },
+        {
+          "id": "vana-3-73-28",
+          "printed": "वयंच",
+          "to": "वयं च",
+          "what": "Two words printed as one; N.'s text has them apart."
+        },
+        {
+          "id": "vana-3-74-7",
+          "printed": "त्वंबाहुकं",
+          "to": "त्वं बाहुकं",
+          "what": "Two words printed as one."
+        },
+        {
+          "id": "vana-3-74-10",
+          "printed": "यत्रतस्याः",
+          "to": "यत्र तस्याः",
+          "what": "Two words printed as one; N.'s text has them apart."
+        },
+        {
+          "id": "vana-3-74-12",
+          "printed": "दृष्ट्वातथायुक्तं",
+          "to": "दृष्ट्वा तथायुक्तं",
+          "what": "Two words printed as one; N.'s text has them apart."
+        },
+        {
+          "id": "vana-3-74-14",
+          "printed": "सुप्तामुत्सृज्यविपिने",
+          "to": "सुप्तामुत्सृज्य विपिने",
+          "what": "Two words printed as one; N.'s text has them apart."
+        },
+        {
+          "id": "vana-3-74-15",
+          "printed": "गच्छेत्पुण्यश्लोकमृतेनलम्",
+          "to": "गच्छेत्पुण्यश्लोकमृते नलम्",
+          "what": "ṛte and nalam printed as one word."
+        },
+        {
+          "id": "vana-3-74-18",
+          "printed": "पाणिगृहीता",
+          "to": "पाणिगृहीतां",
+          "what": "Accusative needed beside sthitām, both depending on tyaktavān in the verse before."
+        },
+        {
+          "id": "vana-3-74-19",
+          "printed": "वारिनेत्राभ्यामसुखं",
+          "to": "वारि नेत्राभ्यामसुखं",
+          "what": "vāri is the neuter subject of prāsravat; N.'s text has it apart."
+        },
+        {
+          "id": "vana-3-74-20",
+          "printed": "जलंतु",
+          "to": "जलं तु",
+          "what": "Two words printed as one; N.'s text has them apart."
+        },
+        {
+          "id": "vana-3-74-20",
+          "printed": "शोकार्तइदमब्रवीत्",
+          "to": "शोकार्त इदमब्रवीत्",
+          "what": "Two words printed as one."
+        },
+        {
+          "id": "vana-3-74-23",
+          "printed": "मांदिवानिशम्",
+          "to": "मां दिवानिशम्",
+          "what": "Two words printed as one; N.'s text has them apart."
+        },
+        {
+          "id": "vana-3-74-23",
+          "printed": "यत्त्वया",
+          "to": "",
+          "what": "yas tvayā would answer saḥ in the next verse, but N.'s text has yat tvayā too, so ours may be right."
+        },
+        {
+          "id": "vana-3-74-34",
+          "printed": "कृतेसम्यक्प्रतिवाक्ये",
+          "to": "कृते सम्यक्प्रतिवाक्ये",
+          "what": "Two words printed as one; N.'s text has them apart."
+        },
+        {
+          "id": "vana-3-74-34",
+          "printed": "उपायोऽयंमया",
+          "to": "उपायोऽयं मया",
+          "what": "Two words printed as one; N.'s text has them apart."
+        },
+        {
+          "id": "vana-3-74-53",
+          "printed": "कृतशौचमहंनलम्",
+          "to": "कृतशौचमहं नलम्",
+          "what": "Two words printed as one; N.'s text has them apart."
+        },
+        {
+          "id": "vana-3-74-55",
+          "printed": "नलश्",
+          "to": "नलश्च",
+          "what": "The quarter is a syllable short, and 'and' is needed; N.'s text has nalaś ca ha."
+        }
+      ],
+      "doubts": [
+        {
+          "id": "vana-3-72-20",
+          "what": "me is taken as the brahmin speaking on her behalf; it could be 'to me'. The end of the quotation here agrees with 3.67.11."
+        },
+        {
+          "id": "vana-3-73-4",
+          "what": "sakṛt with na is taken as 'not even once'; it could be 'not at once'. N.'s sarvathā tvaramāṇayā gives no help with ours."
+        },
+        {
+          "id": "vana-3-73-9",
+          "what": "yathāsaṅgam is taken as 'just as he comes up to it'; N. has no gloss on it."
+        },
+        {
+          "id": "vana-3-74-7",
+          "what": "yathā mātā may be 'as a mother [would]' or 'as [my] mother [ordered]'; the first is kept."
+        },
+        {
+          "id": "vana-3-74-21",
+          "what": "yato … tena is loose, and tena is rendered both as 'it is because' and as 'by him'. The verse is not in N.'s text."
+        },
+        {
+          "id": "vana-3-74-40",
+          "what": "yathā satyam may be 'according to the truth' or 'as this is true'; the 'or' before 'let them abandon me' is supplied, and the note says so."
+        },
+        {
+          "id": "vana-3-74-44",
+          "what": "upapannā tvayā may be 'joined with you' or 'suited to you'; the first is kept."
+        }
+      ]
+    },
+    {
+      "parts": [
+        "3.75",
+        "3.76",
+        "3.77",
+        "3.78"
+      ],
+      "faults": [
+        {
+          "id": "vana-3-75-7",
+          "what": "sumṛṣṭapuṣpāḍhyāḥ was \"rich in clean flowers\"; the roads are \"well swept and rich in flowers\"."
+        },
+        {
+          "id": "vana-3-76-13",
+          "what": "The note called dhriyase the passive of dhṛ \"hold\"; it is from dhṛ of the sixth class, \"remain, be alive\", passive only in look. Corrected."
+        },
+        {
+          "id": "vana-3-76-15",
+          "what": "gaṇaiḥ was left out of the text: now \"with crowds of those who are not my friends\"; note shortened to N.'s reading."
+        },
+        {
+          "id": "vana-3-76-5",
+          "what": "The note put the stake \"on the gaming ground\", which neither the verse nor the slice says; removed."
+        },
+        {
+          "id": "vana-3-77-37",
+          "what": "tam … na sehe satyabhūṣitam had been recast as \"could not bear it that [Hariścandra] was adorned\"; now \"could not bear him, adorned as he was with truth\"."
+        },
+        {
+          "id": "vana-3-77-47",
+          "what": "N.'s jayabhājam was given as \"the bearer of victory\"; now \"the one to whom victory belongs (jaya-bhāj)\"."
+        },
+        {
+          "id": "vana-3-77-44",
+          "what": "sametebhyaḥ and saṃpatadbhyaḥ had been run into one verb; both are now given."
+        },
+        {
+          "id": "vana-3-78-27",
+          "what": "ghātayitvā was given as \"had enemies killed\"; Arjuna kills them himself in the midst of the armies. Corrected, with a note on the causative."
+        },
+        {
+          "id": "vana-3-78-16",
+          "what": "The intensive lālapyamānām had lost its force; now \"lament so again and again\"."
+        },
+        {
+          "id": "vana-3-75-12",
+          "what": "tu was left out: \"But I hope …\". Elsewhere awkward English was mended (3-76-29, 3-76-31, 3-77-16, 3-77-17, 3-77-20, 3-78-24, 3-78-25), and a note at 3-78-8 that only repeated the text was removed."
+        }
+      ],
+      "sanskrit": [
+        {
+          "id": "vana-3-77-20",
+          "printed": "भयात्रस्यसि",
+          "to": "भयात्त्रस्यसि",
+          "what": "bhayāt trasyasi; one t of the cluster is dropped"
+        },
+        {
+          "id": "vana-3-78-17",
+          "printed": "तन्म",
+          "to": "तन्मे",
+          "what": "The verse needs tan me; N.'s text has तन्मे"
+        },
+        {
+          "id": "vana-3-78-8",
+          "printed": "शुद्धैर्वाणैर्महारथाः",
+          "to": "शुद्धैर्बाणैर्महारथाः",
+          "what": "bāṇa \"arrow\", printed with व for ब"
+        },
+        {
+          "id": "vana-3-76-20",
+          "printed": "पणितोपि",
+          "to": "पणितोऽपि",
+          "what": "The avagraha is missing (paṇitaḥ api)"
+        },
+        {
+          "id": "vana-3-76-7",
+          "printed": "पणमुच्यते",
+          "to": "",
+          "what": "paṇa is masculine, so paṇa ucyate would be expected; N.'s text has परमो धर्म उच्यते. May be a true variant."
+        },
+        {
+          "id": "vana-3-76-31",
+          "printed": "उपशोभिताम्",
+          "to": "",
+          "what": "Feminine with the neuter puram. The verse prints it joined, अत्यर्थमुपशोभिताम्; N.'s text has the same, so probably not a misprint."
+        },
+        {
+          "id": "vana-3-75-19",
+          "printed": "भागस्वरिर्नृप",
+          "to": "",
+          "what": "N.'s text has a form like Bhāṅgāsuri; ours has Bhāgasvari throughout the story, so it is left as a variant"
+        },
+        {
+          "id": "vana-3-75-4",
+          "printed": "तत्रदमयन्तीं",
+          "to": "",
+          "what": "Two words run together: तत्र दमयन्तीं"
+        },
+        {
+          "id": "vana-3-75-9",
+          "printed": "ऋतुपर्णोऽपिशुश्राव",
+          "to": "",
+          "what": "Run together: ऋतुपर्णोऽपि शुश्राव"
+        },
+        {
+          "id": "vana-3-75-11",
+          "printed": "सत्कृतोमहीपालो",
+          "to": "",
+          "what": "Run together: सत्कृतो महीपालो"
+        },
+        {
+          "id": "vana-3-75-12",
+          "printed": "मद्गृहेवसुधाधिप",
+          "to": "",
+          "what": "Run together: मद्गृहे वसुधाधिप"
+        },
+        {
+          "id": "vana-3-75-16",
+          "printed": "स्वगृहेराजन्यथा",
+          "to": "",
+          "what": "Run together: स्वगृहे राजन्यथा"
+        },
+        {
+          "id": "vana-3-76-5",
+          "printed": "राज्यंतु",
+          "to": "",
+          "what": "Run together: राज्यं तु"
+        },
+        {
+          "id": "vana-3-76-7",
+          "printed": "राज्यंवा",
+          "to": "",
+          "what": "Run together: राज्यं वा"
+        },
+        {
+          "id": "vana-3-76-12",
+          "printed": "दुष्कृतंकर्म",
+          "to": "",
+          "what": "Run together: दुष्कृतं कर्म"
+        },
+        {
+          "id": "vana-3-76-16",
+          "printed": "जित्वात्वद्य",
+          "to": "",
+          "what": "Run together: जित्वा त्वद्य"
+        },
+        {
+          "id": "vana-3-76-16",
+          "printed": "हिमे",
+          "to": "",
+          "what": "Run together: हि मे"
+        },
+        {
+          "id": "vana-3-76-22",
+          "printed": "तत्कृतंकर्म",
+          "to": "",
+          "what": "Run together: तत्कृतं कर्म"
+        },
+        {
+          "id": "vana-3-76-23",
+          "printed": "जीवत्वंप्राणानवसृजामि",
+          "to": "",
+          "what": "Run together: जीव त्वं प्राणानवसृजामि"
+        },
+        {
+          "id": "vana-3-76-30",
+          "printed": "सार्धंविनीतैः",
+          "to": "",
+          "what": "Run together: सार्धं विनीतैः"
+        },
+        {
+          "id": "vana-3-76-34",
+          "printed": "अद्यस्म",
+          "to": "",
+          "what": "Run together: अद्य स्म"
+        },
+        {
+          "id": "vana-3-77-4",
+          "printed": "सत्कृत्यपरवीरहा",
+          "to": "",
+          "what": "Run together: सत्कृत्य परवीरहा"
+        },
+        {
+          "id": "vana-3-77-8",
+          "printed": "दुःखमेतादृशंप्राप्तो",
+          "to": "",
+          "what": "Run together: दुःखमेतादृशं प्राप्तो"
+        },
+        {
+          "id": "vana-3-77-25",
+          "printed": "विख्यातोराजराजो",
+          "to": "",
+          "what": "Run together: विख्यातो राजराजो"
+        },
+        {
+          "id": "vana-3-77-36",
+          "printed": "संसदिसर्वस्माद्धरिश्चन्द्रोऽपि",
+          "to": "",
+          "what": "Run together: संसदि सर्वस्माद्धरिश्चन्द्रोऽपि"
+        },
+        {
+          "id": "vana-3-77-45",
+          "printed": "इतिपार्थो",
+          "to": "",
+          "what": "Run together: इति पार्थो"
+        },
+        {
+          "id": "vana-3-77-50",
+          "printed": "तत्रबभूवाश्रुपरिप्लुतः",
+          "to": "",
+          "what": "Run together: तत्र बभूवाश्रुपरिप्लुतः"
+        },
+        {
+          "id": "vana-3-78-4",
+          "printed": "पाण्डवेतात",
+          "to": "",
+          "what": "Run together: पाण्डवे तात"
+        },
+        {
+          "id": "vana-3-78-6",
+          "printed": "यथाहीनं",
+          "to": "",
+          "what": "Run together: यथा हीनं"
+        },
+        {
+          "id": "vana-3-78-9",
+          "printed": "नित्यंहि",
+          "to": "",
+          "what": "Run together: नित्यं हि"
+        },
+        {
+          "id": "vana-3-78-10",
+          "printed": "न्यवसंस्तत्रसोत्कण्ठाः",
+          "to": "",
+          "what": "Run together: न्यवसंस्तत्र सोत्कण्ठाः"
+        },
+        {
+          "id": "vana-3-78-10",
+          "printed": "सर्वेगते",
+          "to": "",
+          "what": "Run together: सर्वे गते"
+        },
+        {
+          "id": "vana-3-78-13",
+          "printed": "तत्रतत्र",
+          "to": "",
+          "what": "Printed as one: तत्र तत्र"
+        },
+        {
+          "id": "vana-3-78-21",
+          "printed": "सर्वेमहात्मनः",
+          "to": "",
+          "what": "Run together: सर्वे महात्मनः"
+        },
+        {
+          "id": "vana-3-78-23",
+          "printed": "युधांश्रेष्ठं",
+          "to": "",
+          "what": "Run together: युधां श्रेष्ठं"
+        },
+        {
+          "id": "vana-3-78-23",
+          "printed": "तमृतेका",
+          "to": "",
+          "what": "Run together: तमृते का"
+        },
+        {
+          "id": "vana-3-78-26",
+          "printed": "तमृतेभीमधन्वानं",
+          "to": "",
+          "what": "Run together: तमृते भीमधन्वानं"
+        },
+        {
+          "id": "vana-3-78-27",
+          "printed": "धनानिच",
+          "to": "",
+          "what": "Run together: धनानि च"
+        },
+        {
+          "id": "vana-3-78-28",
+          "printed": "जित्वायादवानमितद्युतिः",
+          "to": "",
+          "what": "Run together: जित्वा यादवानमितद्युतिः"
+        },
+        {
+          "id": "vana-3-78-29",
+          "printed": "द्रोणस्यभारत",
+          "to": "",
+          "what": "Run together: द्रोणस्य भारत"
+        },
+        {
+          "id": "vana-3-78-30",
+          "printed": "शाम्यतिकदाचन",
+          "to": "",
+          "what": "Run together: शाम्यति कदाचन"
+        }
+      ],
+      "doubts": [
+        {
+          "id": "vana-3-75-10",
+          "what": "buddhisaṃmitaḥ may be \"esteemed for his understanding\" or \"measured by reason\"; the slice has no gloss."
+        },
+        {
+          "id": "vana-3-75-17",
+          "what": "N.'s gloss on upākartum is garbled (probably dātum); \"hand over\" rests on the context."
+        },
+        {
+          "id": "vana-3-76-6",
+          "what": "N.'s gloss is printed \"prāṇayoś ca pade\", probably for paṇe; the note uses its sense, which the verse supports."
+        },
+        {
+          "id": "vana-3-76-7",
+          "what": "prāṇo hi paṇam ucyate is obscure; ours is followed and N.'s reading is in the note."
+        },
+        {
+          "id": "vana-3-77-20",
+          "what": "The syntax of akṣajña iti with āhvayiṣyati is loose; it is taken as the challenger he fears. N.'s gloss is broken up in the slice, and only its drift (\"you will play again\", the fear) can be made out."
+        },
+        {
+          "id": "vana-3-77-30",
+          "what": "satyavatyā may be the queen's name; the note says so."
+        },
+        {
+          "id": "vana-3-78-11",
+          "what": "pāṇḍavaśreṣṭham may be Yudhiṣṭhira or Arjuna, whom verse 12 calls by the same word; the note gives both."
+        },
+        {
+          "id": "vana-3-78-26",
+          "what": "amaropamam may go with Arjuna or with vāsam; the note gives both."
+        }
+      ]
+    },
+    {
+      "parts": [
+        "3.79"
+      ],
+      "faults": [
+        {
+          "id": "vana-3-79-12",
+          "what": "sarvalokābhipūjite was rendered so that it read as a vocative; it is locative with tvayi tuṣṭe. Corrected and noted. The supplied \"all\" is now bracketed, and the unwarranted \"already\" is removed."
+        },
+        {
+          "id": "vana-3-79-11",
+          "what": "The note said devasaṃmita can mean \"honoured by the gods\"; that belongs to saṃmata, not saṃmita. The slice has no such gloss. Note removed."
+        },
+        {
+          "id": "vana-3-79-17",
+          "what": "tathā was left out; now \"lovely and also holy\"."
+        },
+        {
+          "id": "vana-3-79-18",
+          "what": "\"the rite seen in the rule\" for vidhidṛṣṭa was not natural English; now \"laid down in the rule\", here and in verse 21."
+        },
+        {
+          "id": "vana-3-79-19",
+          "what": "eva in japann eva was left out; now \"even as he was murmuring his prayers\"."
+        },
+        {
+          "id": "vana-3-79-8",
+          "what": "dṛṣṭvā was \"looking at\"; now \"seeing\"."
+        },
+        {
+          "id": "vana-3-79-24",
+          "what": "The closing vocative read as if it might be the subject; now \"O Yudhiṣṭhira\"."
+        }
+      ],
+      "sanskrit": [
+        {
+          "id": "vana-3-79-2",
+          "printed": "धनं जयोत्सुकानां",
+          "to": "धनञ्जयोत्सुकानां",
+          "what": "One compound printed as two words; N.'s text has it as one, and verse 1 prints धनञ्जयोत्सुकास्ते."
+        },
+        {
+          "id": "vana-3-79-13",
+          "printed": "तत्वतश्छेत्तुमर्हसि",
+          "to": "तत्त्वतश्छेत्तुमर्हसि",
+          "what": "From tattva, with double t."
+        },
+        {
+          "id": "vana-3-79-19",
+          "printed": "कस्य चित्त्वथ",
+          "to": "कस्यचित्त्वथ",
+          "what": "kasyacit is one word; N.'s text prints it joined."
+        },
+        {
+          "id": "vana-3-79-23",
+          "printed": "सर्वकिल्विषैः",
+          "to": "सर्वकिल्बिषैः",
+          "what": "The word is kilbiṣa, with b; the v is a common printing of it."
+        },
+        {
+          "id": "vana-3-79-24",
+          "printed": "प्राञ्जलिर्भूत्वातूष्णीमासीद्युधिष्ठिर",
+          "to": "",
+          "what": "Only a space is missing: प्राञ्जलिर्भूत्वा तूष्णीमासीद्युधिष्ठिर. N.'s text has the space, and the nominative युधिष्ठिरः; our vocative is right."
+        },
+        {
+          "id": "vana-3-79-25",
+          "printed": "प्रीतमनाऽभवत्",
+          "to": "प्रीतमनाभवत्",
+          "what": "False avagraha: no a is elided after ā. N.'s text has प्रीतमनाभवत्."
+        },
+        {
+          "id": "vana-3-79-26",
+          "printed": "सुमहातपाः",
+          "to": "",
+          "what": "The word is right, but the break between the half-verses is missing after it."
+        }
+      ],
+      "doubts": [
+        {
+          "id": "vana-3-79-9",
+          "what": "yuktarūpam iva is taken as adverbial, \"in a fitting way\"; the slice has no gloss."
+        },
+        {
+          "id": "vana-3-79-16",
+          "what": "pitryaṃ vratam is taken as a vow for the fathers, as verse 18 suggests; the slice has no gloss."
+        },
+        {
+          "id": "vana-3-79-25",
+          "what": "niyamena is construed with karśitam; it could stand by itself. The note says how it is taken."
+        }
+      ]
+    }
+  ],
+  "workflowProgress": [
+    {
+      "type": "workflow_phase",
+      "index": 1,
+      "title": "Draft"
+    },
+    {
+      "type": "workflow_phase",
+      "index": 2,
+      "title": "Verify"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 1,
+      "label": "draft 3.40 3.41 3.42",
+      "phaseIndex": 1,
+      "phaseTitle": "Draft",
+      "agentId": "ab0eaf90bf80e0998",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798513412229,
+      "queuedAt": 1798513412211,
+      "attempt": 1,
+      "lastToolName": "SubagentHandback",
+      "lastToolSummary": "Written and checked (ids match the verses files, in order: …",
+      "promptPreview": "Read work/translate/mahabharata-03-vana/brief.md and follow it exactly. Translate these parts:\n  part 3.40: Sanskrit work/translate/mahabharata-03-vana/verses/3.40.txt, commentary work/translate/mahabharata-03-vana/slices/3.40.txt → work/translate/mahabharata-03-vana/out/3.40.yaml\n  part 3.41: Sanskrit work/translate/mahabharata-03-vana/verses/3.41.txt, commentary work/translate/mahabharata-03-van…",
+      "promptFramed": true,
+      "lastProgressAt": 1798513593791,
+      "tokens": 156116,
+      "toolCalls": 15,
+      "durationMs": 181560,
+      "resultPreview": "Written and checked (ids match the verses files, in order: 3.40 32/32, 3.41 52/52, 3.42 45/45):\n/home/user/anuvrtti/work/translate/mahabharata-03-vana/out/3.40.yaml\n/home/user/anuvrtti/work/translate/mahabharata-03-vana/out/3.41.yaml\n/home/user/anuvrtti/work/translate/mahabharata-03-vana/out/3.42.yaml\n\nAll three slices contain their chapters.\n\nUnsure:\nvana-3-40-7: divi vā is taken with the first c…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 2,
+      "label": "draft 3.43 3.44",
+      "phaseIndex": 1,
+      "phaseTitle": "Draft",
+      "agentId": "a1abd924776c8bad2",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798513412229,
+      "queuedAt": 1798513412211,
+      "attempt": 1,
+      "lastToolName": "SubagentHandback",
+      "lastToolSummary": "Both parts are written, and the check passes: - 3.43: ok, 4…",
+      "promptPreview": "Read work/translate/mahabharata-03-vana/brief.md and follow it exactly. Translate these parts:\n  part 3.43: Sanskrit work/translate/mahabharata-03-vana/verses/3.43.txt, commentary work/translate/mahabharata-03-vana/slices/3.43.txt → work/translate/mahabharata-03-vana/out/3.43.yaml\n  part 3.44: Sanskrit work/translate/mahabharata-03-vana/verses/3.44.txt, commentary work/translate/mahabharata-03-van…",
+      "promptFramed": true,
+      "lastProgressAt": 1798513622892,
+      "tokens": 162196,
+      "toolCalls": 15,
+      "durationMs": 210660,
+      "resultPreview": "Both parts are written, and the check passes:\n- 3.43: ok, 44 of 44 ids. /home/user/anuvrtti/work/translate/mahabharata-03-vana/out/3.43.yaml\n- 3.44: ok, 88 of 88 ids. /home/user/anuvrtti/work/translate/mahabharata-03-vana/out/3.44.yaml\n\n**Slice for 3.44:** slices/3.44.txt stops at northern verse 7 and has none of Nīlakaṇṭha's notes. The rest of the northern text, and his notes on northern chapters…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 3,
+      "label": "draft 3.45 3.46 3.47",
+      "phaseIndex": 1,
+      "phaseTitle": "Draft",
+      "agentId": "a9cd9386820e6e198",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798513412230,
+      "queuedAt": 1798513412211,
+      "attempt": 1,
+      "lastToolName": "SubagentHandback",
+      "lastToolSummary": "Written, and all three pass the brief's check (3.45 ok 45/4…",
+      "promptPreview": "Read work/translate/mahabharata-03-vana/brief.md and follow it exactly. Translate these parts:\n  part 3.45: Sanskrit work/translate/mahabharata-03-vana/verses/3.45.txt, commentary work/translate/mahabharata-03-vana/slices/3.45.txt → work/translate/mahabharata-03-vana/out/3.45.yaml\n  part 3.46: Sanskrit work/translate/mahabharata-03-vana/verses/3.46.txt, commentary work/translate/mahabharata-03-van…",
+      "promptFramed": true,
+      "lastProgressAt": 1798513569586,
+      "tokens": 151722,
+      "toolCalls": 12,
+      "durationMs": 157353,
+      "resultPreview": "Written, and all three pass the brief's check (3.45 ok 45/45, 3.46 ok 45/45, 3.47 ok 14/14):\n/home/user/anuvrtti/work/translate/mahabharata-03-vana/out/3.45.yaml\n/home/user/anuvrtti/work/translate/mahabharata-03-vana/out/3.46.yaml\n/home/user/anuvrtti/work/translate/mahabharata-03-vana/out/3.47.yaml\n\nThe slices cover their chapters. The slice for 3.45 also holds the northern Urvaśī chapters (45 and…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 4,
+      "label": "draft 3.48 3.49",
+      "phaseIndex": 1,
+      "phaseTitle": "Draft",
+      "agentId": "a640a4b79f649efa7",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798513412230,
+      "queuedAt": 1798513412212,
+      "attempt": 1,
+      "lastToolName": "SubagentHandback",
+      "lastToolSummary": "Written, and both pass the brief's check (3.48: 49 of 49 id…",
+      "promptPreview": "Read work/translate/mahabharata-03-vana/brief.md and follow it exactly. Translate these parts:\n  part 3.48: Sanskrit work/translate/mahabharata-03-vana/verses/3.48.txt, commentary work/translate/mahabharata-03-vana/slices/3.48.txt → work/translate/mahabharata-03-vana/out/3.48.yaml\n  part 3.49: Sanskrit work/translate/mahabharata-03-vana/verses/3.49.txt, commentary work/translate/mahabharata-03-van…",
+      "promptFramed": true,
+      "lastProgressAt": 1798513606315,
+      "tokens": 153666,
+      "toolCalls": 13,
+      "durationMs": 194081,
+      "resultPreview": "Written, and both pass the brief's check (3.48: 49 of 49 ids; 3.49: 71 of 71):\n/home/user/anuvrtti/work/translate/mahabharata-03-vana/out/3.48.yaml\n/home/user/anuvrtti/work/translate/mahabharata-03-vana/out/3.49.yaml\n\nUnsure:\nvana-3-48-10 — vā \"or\" and the place of pārthāḥ: taken as a third subject beside the Vṛṣṇis and Pāñcālas.\nvana-3-48-12 — N.'s gloss on śaikyā is partly garbled; the sense giv…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 5,
+      "label": "draft 3.50 3.51 3.52 3.53",
+      "phaseIndex": 1,
+      "phaseTitle": "Draft",
+      "agentId": "aa42e811803307823",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798513412230,
+      "queuedAt": 1798513412212,
+      "attempt": 1,
+      "lastToolName": "SubagentHandback",
+      "lastToolSummary": "Written: /home/user/anuvrtti/work/translate/mahabharata-03-…",
+      "promptPreview": "Read work/translate/mahabharata-03-vana/brief.md and follow it exactly. Translate these parts:\n  part 3.50: Sanskrit work/translate/mahabharata-03-vana/verses/3.50.txt, commentary work/translate/mahabharata-03-vana/slices/3.50.txt → work/translate/mahabharata-03-vana/out/3.50.yaml\n  part 3.51: Sanskrit work/translate/mahabharata-03-vana/verses/3.51.txt, commentary work/translate/mahabharata-03-van…",
+      "promptFramed": true,
+      "lastProgressAt": 1798513555893,
+      "tokens": 139680,
+      "toolCalls": 14,
+      "durationMs": 143659,
+      "resultPreview": "Written: /home/user/anuvrtti/work/translate/mahabharata-03-vana/out/3.50.yaml, 3.51.yaml, 3.52.yaml, 3.53.yaml. The brief's check gives ok for all four (34, 34, 28, 33 ids). Each slice covers its chapter.\n\nUnsure of:\nvana-3-50-12: N.'s derivation of saudāmanī is garbled in the OCR; I gave only its legible outline (sudāman a cloud, lightning of the rainy season).\nvana-3-50-29: the line kandarpa iva…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 6,
+      "label": "draft 3.54 3.55 3.56 3.57",
+      "phaseIndex": 1,
+      "phaseTitle": "Draft",
+      "agentId": "abbc57ed40fc0c8c3",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798513412231,
+      "queuedAt": 1798513412212,
+      "attempt": 1,
+      "lastToolName": "SubagentHandback",
+      "lastToolSummary": "Parts 3.54, 3.55, 3.56 and 3.57 are written. The check give…",
+      "promptPreview": "Read work/translate/mahabharata-03-vana/brief.md and follow it exactly. Translate these parts:\n  part 3.54: Sanskrit work/translate/mahabharata-03-vana/verses/3.54.txt, commentary work/translate/mahabharata-03-vana/slices/3.54.txt → work/translate/mahabharata-03-vana/out/3.54.yaml\n  part 3.55: Sanskrit work/translate/mahabharata-03-vana/verses/3.55.txt, commentary work/translate/mahabharata-03-van…",
+      "promptFramed": true,
+      "lastProgressAt": 1798513573880,
+      "tokens": 143707,
+      "toolCalls": 13,
+      "durationMs": 161645,
+      "resultPreview": "Parts 3.54, 3.55, 3.56 and 3.57 are written. The check gives ok for all four (51/51, 16/16, 21/21, 27/27).\n\nFiles:\n- /home/user/anuvrtti/work/translate/mahabharata-03-vana/out/3.54.yaml\n- /home/user/anuvrtti/work/translate/mahabharata-03-vana/out/3.55.yaml\n- /home/user/anuvrtti/work/translate/mahabharata-03-vana/out/3.56.yaml\n- /home/user/anuvrtti/work/translate/mahabharata-03-vana/out/3.57.yaml\n\n…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 7,
+      "label": "draft 3.58 3.59 3.60",
+      "phaseIndex": 1,
+      "phaseTitle": "Draft",
+      "agentId": "ac02c917a823a0132",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798513412231,
+      "queuedAt": 1798513412212,
+      "attempt": 1,
+      "lastToolName": "SubagentHandback",
+      "lastToolSummary": "Written, and the brief's check gives ok for all three (40, …",
+      "promptPreview": "Read work/translate/mahabharata-03-vana/brief.md and follow it exactly. Translate these parts:\n  part 3.58: Sanskrit work/translate/mahabharata-03-vana/verses/3.58.txt, commentary work/translate/mahabharata-03-vana/slices/3.58.txt → work/translate/mahabharata-03-vana/out/3.58.yaml\n  part 3.59: Sanskrit work/translate/mahabharata-03-vana/verses/3.59.txt, commentary work/translate/mahabharata-03-van…",
+      "promptFramed": true,
+      "lastProgressAt": 1798513546569,
+      "tokens": 144690,
+      "toolCalls": 14,
+      "durationMs": 134333,
+      "resultPreview": "Written, and the brief's check gives ok for all three (40, 32 and 41 ids):\n/home/user/anuvrtti/work/translate/mahabharata-03-vana/out/3.58.yaml\n/home/user/anuvrtti/work/translate/mahabharata-03-vana/out/3.59.yaml\n/home/user/anuvrtti/work/translate/mahabharata-03-vana/out/3.60.yaml\n\nUnsure:\nvana-3-58-6: it is not clear whether vastram goes with tasyāḥ (\"her garment\") or with Nala. I took it as hers…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 8,
+      "label": "draft 3.61",
+      "phaseIndex": 1,
+      "phaseTitle": "Draft",
+      "agentId": "a885d0af59848594f",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798513412231,
+      "queuedAt": 1798513412212,
+      "attempt": 1,
+      "lastToolName": "SubagentHandback",
+      "lastToolSummary": "/home/user/anuvrtti/work/translate/mahabharata-03-vana/out/…",
+      "promptPreview": "Read work/translate/mahabharata-03-vana/brief.md and follow it exactly. Translate these parts:\n  part 3.61: Sanskrit work/translate/mahabharata-03-vana/verses/3.61.txt, commentary work/translate/mahabharata-03-vana/slices/3.61.txt → work/translate/mahabharata-03-vana/out/3.61.yaml\nWrite each out file, run the check the brief gives, and end with the ids you are unsure of, one per line with the reas…",
+      "promptFramed": true,
+      "lastProgressAt": 1798513560085,
+      "tokens": 145955,
+      "toolCalls": 14,
+      "durationMs": 147849,
+      "resultPreview": "/home/user/anuvrtti/work/translate/mahabharata-03-vana/out/3.61.yaml is written. The check gives: 3.61 ok 135 135. The slice does contain this chapter (N.'s ch. 64).\n\nUnsure:\nvana-3-61-8 — adbhutadarśanān is masculine but stands with neuters; taken with the whole list.\nvana-3-61-19 — nanu nāmāham iṣṭā kila: taken as Nala's own reported words, \"Surely I was dear to you, as you said?\".\nvana-3-61-20 …"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 9,
+      "label": "draft 3.62 3.63 3.64",
+      "phaseIndex": 1,
+      "phaseTitle": "Draft",
+      "agentId": "abb3592a4a4cd18cb",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798513547652,
+      "queuedAt": 1798513412212,
+      "attempt": 1,
+      "lastToolName": "SubagentHandback",
+      "lastToolSummary": "Written, and the brief's check gives ok for each: /home/use…",
+      "promptPreview": "Read work/translate/mahabharata-03-vana/brief.md and follow it exactly. Translate these parts:\n  part 3.62: Sanskrit work/translate/mahabharata-03-vana/verses/3.62.txt, commentary work/translate/mahabharata-03-vana/slices/3.62.txt → work/translate/mahabharata-03-vana/out/3.62.yaml\n  part 3.63: Sanskrit work/translate/mahabharata-03-vana/verses/3.63.txt, commentary work/translate/mahabharata-03-van…",
+      "promptFramed": true,
+      "lastProgressAt": 1798513725479,
+      "tokens": 153335,
+      "toolCalls": 13,
+      "durationMs": 177827,
+      "resultPreview": "Written, and the brief's check gives ok for each: /home/user/anuvrtti/work/translate/mahabharata-03-vana/out/3.62.yaml (77 ids), 3.63.yaml (27), 3.64.yaml (22). All three slices contain their chapters (northern 65, 66, 67).\n\nMisprints of our Sanskrit, to correct in the text:\nvana-3-62-76: सहसा should be two words, सह सा (with राजपुत्र्या सुनन्दया).\nvana-3-63-5: अनागाः is the start of a brahmin-see…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 10,
+      "label": "draft 3.65 3.66 3.67 3.68",
+      "phaseIndex": 1,
+      "phaseTitle": "Draft",
+      "agentId": "a5742b045b8b38207",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798513555897,
+      "queuedAt": 1798513412212,
+      "attempt": 1,
+      "lastToolName": "SubagentHandback",
+      "lastToolSummary": "Files written: /home/user/anuvrtti/work/translate/mahabhara…",
+      "promptPreview": "Read work/translate/mahabharata-03-vana/brief.md and follow it exactly. Translate these parts:\n  part 3.65: Sanskrit work/translate/mahabharata-03-vana/verses/3.65.txt, commentary work/translate/mahabharata-03-vana/slices/3.65.txt → work/translate/mahabharata-03-vana/out/3.65.yaml\n  part 3.66: Sanskrit work/translate/mahabharata-03-vana/verses/3.66.txt, commentary work/translate/mahabharata-03-van…",
+      "promptFramed": true,
+      "lastProgressAt": 1798513709604,
+      "tokens": 149922,
+      "toolCalls": 10,
+      "durationMs": 153706,
+      "resultPreview": "Files written: /home/user/anuvrtti/work/translate/mahabharata-03-vana/out/3.65.yaml, 3.66.yaml, 3.67.yaml, 3.68.yaml. The brief's check says ok for all four (48/48, 30/30, 24/24, 29/29).\n\nThe slices do reach their chapters (Nīlakaṇṭha's 68, 69 and 70). His notes there are few and garbled in places.\n\nMisprints in our Sanskrit (translated as meant):\n- vana-3-65-7: the last pāda is a syllable short; …"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 11,
+      "label": "draft 3.69 3.70 3.71",
+      "phaseIndex": 1,
+      "phaseTitle": "Draft",
+      "agentId": "a31d5d47c314bb748",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798513560088,
+      "queuedAt": 1798513412212,
+      "attempt": 1,
+      "lastToolName": "SubagentHandback",
+      "lastToolSummary": "Written and checked with the brief's command (all ok): /hom…",
+      "promptPreview": "Read work/translate/mahabharata-03-vana/brief.md and follow it exactly. Translate these parts:\n  part 3.69: Sanskrit work/translate/mahabharata-03-vana/verses/3.69.txt, commentary work/translate/mahabharata-03-vana/slices/3.69.txt → work/translate/mahabharata-03-vana/out/3.69.yaml\n  part 3.70: Sanskrit work/translate/mahabharata-03-vana/verses/3.70.txt, commentary work/translate/mahabharata-03-van…",
+      "promptFramed": true,
+      "lastProgressAt": 1798513729569,
+      "tokens": 153042,
+      "toolCalls": 15,
+      "durationMs": 169481,
+      "resultPreview": "Written and checked with the brief's command (all ok): \n/home/user/anuvrtti/work/translate/mahabharata-03-vana/out/3.69.yaml (43 of 43)\n/home/user/anuvrtti/work/translate/mahabharata-03-vana/out/3.70.yaml (45 of 45)\n/home/user/anuvrtti/work/translate/mahabharata-03-vana/out/3.71.yaml (38 of 38)\nEach slice contains its chapter (northern 71, 72, 73).\n\nUnsure:\nvana-3-69-10: last line is not in N.'s t…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 12,
+      "label": "draft 3.72 3.73 3.74",
+      "phaseIndex": 1,
+      "phaseTitle": "Draft",
+      "agentId": "a096bca53be722f79",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798513569592,
+      "queuedAt": 1798513412212,
+      "attempt": 1,
+      "lastToolName": "SubagentHandback",
+      "lastToolSummary": "Written; the brief's check gives ok for all three parts (3.…",
+      "promptPreview": "Read work/translate/mahabharata-03-vana/brief.md and follow it exactly. Translate these parts:\n  part 3.72: Sanskrit work/translate/mahabharata-03-vana/verses/3.72.txt, commentary work/translate/mahabharata-03-vana/slices/3.72.txt → work/translate/mahabharata-03-vana/out/3.72.yaml\n  part 3.73: Sanskrit work/translate/mahabharata-03-vana/verses/3.73.txt, commentary work/translate/mahabharata-03-van…",
+      "promptFramed": true,
+      "lastProgressAt": 1798513736311,
+      "tokens": 157302,
+      "toolCalls": 11,
+      "durationMs": 166718,
+      "resultPreview": "Written; the brief's check gives ok for all three parts (3.72: 40 of 40 ids; 3.73: 31 of 31; 3.74: 60 of 60). The slices contain the right chapters (the commentary's 74, 75 and 76).\n/home/user/anuvrtti/work/translate/mahabharata-03-vana/out/3.72.yaml\n/home/user/anuvrtti/work/translate/mahabharata-03-vana/out/3.73.yaml\n/home/user/anuvrtti/work/translate/mahabharata-03-vana/out/3.74.yaml\n\nUnsure:\nva…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 13,
+      "label": "draft 3.75 3.76 3.77 3.78",
+      "phaseIndex": 1,
+      "phaseTitle": "Draft",
+      "agentId": "ae8f561f69613f561",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798513573884,
+      "queuedAt": 1798513412212,
+      "attempt": 1,
+      "lastToolName": "SubagentHandback",
+      "lastToolSummary": "Written, and the brief's check gives \"ok\" for all four part…",
+      "promptPreview": "Read work/translate/mahabharata-03-vana/brief.md and follow it exactly. Translate these parts:\n  part 3.75: Sanskrit work/translate/mahabharata-03-vana/verses/3.75.txt, commentary work/translate/mahabharata-03-vana/slices/3.75.txt → work/translate/mahabharata-03-vana/out/3.75.yaml\n  part 3.76: Sanskrit work/translate/mahabharata-03-vana/verses/3.76.txt, commentary work/translate/mahabharata-03-van…",
+      "promptFramed": true,
+      "lastProgressAt": 1798513758267,
+      "tokens": 160041,
+      "toolCalls": 12,
+      "durationMs": 184383,
+      "resultPreview": "Written, and the brief's check gives \"ok\" for all four parts (3.75: 22 ids, 3.76: 35, 3.77: 57, 3.78: 34):\n/home/user/anuvrtti/work/translate/mahabharata-03-vana/out/3.75.yaml\n/home/user/anuvrtti/work/translate/mahabharata-03-vana/out/3.76.yaml\n/home/user/anuvrtti/work/translate/mahabharata-03-vana/out/3.77.yaml\n/home/user/anuvrtti/work/translate/mahabharata-03-vana/out/3.78.yaml\n\nEach slice conta…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 14,
+      "label": "draft 3.79",
+      "phaseIndex": 1,
+      "phaseTitle": "Draft",
+      "agentId": "ac9ecdf983d70760f",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798513593794,
+      "queuedAt": 1798513412212,
+      "attempt": 1,
+      "lastToolName": "SubagentHandback",
+      "lastToolSummary": "Wrote /home/user/anuvrtti/work/translate/mahabharata-03-van…",
+      "promptPreview": "Read work/translate/mahabharata-03-vana/brief.md and follow it exactly. Translate these parts:\n  part 3.79: Sanskrit work/translate/mahabharata-03-vana/verses/3.79.txt, commentary work/translate/mahabharata-03-vana/slices/3.79.txt → work/translate/mahabharata-03-vana/out/3.79.yaml\nWrite each out file, run the check the brief gives, and end with the ids you are unsure of, one per line with the reas…",
+      "promptFramed": true,
+      "lastProgressAt": 1798513631459,
+      "tokens": 112301,
+      "toolCalls": 5,
+      "durationMs": 37664,
+      "resultPreview": "Wrote /home/user/anuvrtti/work/translate/mahabharata-03-vana/out/3.79.yaml. Check: \"3.79 ok 28 28\".\n\nThe slice does contain this chapter (N.'s ch. 81), but his notes on it are only the opening catchword \"dhanaṃjayeti\". So there is no \"N.\" gloss in the file. The one mention of N. gives a variant in his text, at verse 24.\n\nUnsure:\nvana-3-79-9: yuktarūpam iva is taken as adverbial, \"in a fitting way\"…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 15,
+      "label": "verify 3.58 3.59 3.60",
+      "phaseIndex": 2,
+      "phaseTitle": "Verify",
+      "agentId": "a896f45c4b327c2ed",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798513606320,
+      "queuedAt": 1798513547687,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Read work/translate/mahabharata-03-vana/brief.md. Another translator has drafted these parts:\n  part 3.58: Sanskrit work/translate/mahabharata-03-vana/verses/3.58.txt, commentary work/translate/mahabharata-03-vana/slices/3.58.txt → work/translate/mahabharata-03-vana/out/3.58.yaml\n  part 3.59: Sanskrit work/translate/mahabharata-03-vana/verses/3.59.txt, commentary work/translate/mahabharata-03-vana…",
+      "promptFramed": true,
+      "lastProgressAt": 1798513671192,
+      "tokens": 122305,
+      "toolCalls": 6,
+      "durationMs": 64871,
+      "resultPreview": "{\"faults\":[{\"id\":\"vana-3-58-6\",\"what\":\"\\\"of great fame\\\" was separated from Puṇyaśloka; put beside the name. The note's clause on N.'s missing stake was unclear and is reworded.\"},{\"id\":\"vana-3-58-10\",\"what\":\"The note gave N. a gloss, \\\"the one who is hated\\\", which is not in the slice. He says only that tasya is Nala.\"},{\"id\":\"vana-3-58-24\",\"what\":\"ayam (\\\"this country\\\") was left out and \\\"[call…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 16,
+      "label": "verify 3.50 3.51 3.52 3.53",
+      "phaseIndex": 2,
+      "phaseTitle": "Verify",
+      "agentId": "af41438b47e4c9ec5",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798513622896,
+      "queuedAt": 1798513555963,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Read work/translate/mahabharata-03-vana/brief.md. Another translator has drafted these parts:\n  part 3.50: Sanskrit work/translate/mahabharata-03-vana/verses/3.50.txt, commentary work/translate/mahabharata-03-vana/slices/3.50.txt → work/translate/mahabharata-03-vana/out/3.50.yaml\n  part 3.51: Sanskrit work/translate/mahabharata-03-vana/verses/3.51.txt, commentary work/translate/mahabharata-03-vana…",
+      "promptFramed": true,
+      "lastProgressAt": 1798513690286,
+      "tokens": 128365,
+      "toolCalls": 7,
+      "durationMs": 67390,
+      "resultPreview": "{\"faults\":[{\"id\":\"vana-3-50-8\",\"what\":\"The dative tasmai … sabhāryāya was taken with prasannaḥ, leaving [him] to be supplied; it is the receiver of the boon: 'gave him and his wife a boon'.\"},{\"id\":\"vana-3-50-14\",\"what\":\"N.'s reading citta-prasādanī was glossed 'who made minds clear'; now 'who gladdens the mind'.\"},{\"id\":\"vana-3-50-23\",\"what\":\"te 'those' and the contrast of tu were left out.\"},{\"i…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 17,
+      "label": "verify 3.61",
+      "phaseIndex": 2,
+      "phaseTitle": "Verify",
+      "agentId": "a42151ec4a39678c8",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798513631465,
+      "queuedAt": 1798513560139,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Read work/translate/mahabharata-03-vana/brief.md. Another translator has drafted these parts:\n  part 3.61: Sanskrit work/translate/mahabharata-03-vana/verses/3.61.txt, commentary work/translate/mahabharata-03-vana/slices/3.61.txt → work/translate/mahabharata-03-vana/out/3.61.yaml\nCheck every entry against the Sanskrit and the commentary slice, verse by verse:\n- the sense: is it what the Sanskrit s…",
+      "promptFramed": true,
+      "lastProgressAt": 1798513736839,
+      "tokens": 133993,
+      "toolCalls": 12,
+      "durationMs": 105374,
+      "resultPreview": "{\"faults\":[{\"id\":\"vana-3-61-132\",\"what\":\"manujātmaje was given as \\\"daughter of a king\\\"; it is \\\"daughter of a man\\\". Corrected, with a note.\"},{\"id\":\"vana-3-61-115\",\"what\":\"N.'s gloss was misreported as two senses of dhvasta. He takes pāṃsu and dhvasta apart: hair dusty, and loose from its tie. Note rewritten.\"},{\"id\":\"vana-3-61-59\",\"what\":\"The text had \\\"speaks to me\\\" for ātmābhidhāyinīm while…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 18,
+      "label": "verify 3.45 3.46 3.47",
+      "phaseIndex": 2,
+      "phaseTitle": "Verify",
+      "agentId": "a96124d6db078ab09",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798513671197,
+      "queuedAt": 1798513569646,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Read work/translate/mahabharata-03-vana/brief.md. Another translator has drafted these parts:\n  part 3.45: Sanskrit work/translate/mahabharata-03-vana/verses/3.45.txt, commentary work/translate/mahabharata-03-vana/slices/3.45.txt → work/translate/mahabharata-03-vana/out/3.45.yaml\n  part 3.46: Sanskrit work/translate/mahabharata-03-vana/verses/3.46.txt, commentary work/translate/mahabharata-03-vana…",
+      "promptFramed": true,
+      "lastProgressAt": 1798513756992,
+      "tokens": 138175,
+      "toolCalls": 11,
+      "durationMs": 85793,
+      "resultPreview": "{\"faults\":[{\"id\":\"vana-3-45-30\",\"what\":\"The note added \\\"that is, asked\\\" to N.'s vijñāpyaḥ as if it were his; removed.\"},{\"id\":\"vana-3-45-31\",\"what\":\"śūraḥ belongs to the second half (\\\"the hero will go back to men\\\") but was put in the first; moved. N.'s saṃkṣepaṇa was given as \\\"cutting down\\\"; now \\\"reducing\\\", and kept apart from our own sense \\\"withstand\\\".\"},{\"id\":\"vana-3-46-18\",\"what\":\"The…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 19,
+      "label": "verify 3.54 3.55 3.56 3.57",
+      "phaseIndex": 2,
+      "phaseTitle": "Verify",
+      "agentId": "ada6651ffdbead903",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798513690295,
+      "queuedAt": 1798513573917,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Read work/translate/mahabharata-03-vana/brief.md. Another translator has drafted these parts:\n  part 3.54: Sanskrit work/translate/mahabharata-03-vana/verses/3.54.txt, commentary work/translate/mahabharata-03-vana/slices/3.54.txt → work/translate/mahabharata-03-vana/out/3.54.yaml\n  part 3.55: Sanskrit work/translate/mahabharata-03-vana/verses/3.55.txt, commentary work/translate/mahabharata-03-vana…",
+      "promptFramed": true,
+      "lastProgressAt": 1798513766721,
+      "tokens": 130184,
+      "toolCalls": 9,
+      "durationMs": 76426,
+      "resultPreview": "{\"faults\":[{\"id\":\"vana-3-54-23\",\"what\":\"sāmarthyam was hung on a supplied [showing]; it is the object of cakrire. Now \\\"used their power to bear their marks\\\".\"},{\"id\":\"vana-3-57-20\",\"what\":\"yātum arhasi was turned into bare imperatives, and mithunam \\\"the pair\\\" was given as \\\"the two children\\\". Now \\\"You should yoke ... put the pair [of children] ... and go\\\".\"},{\"id\":\"vana-3-57-7\",\"what\":\"\\\"to…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 20,
+      "label": "verify 3.40 3.41 3.42",
+      "phaseIndex": 2,
+      "phaseTitle": "Verify",
+      "agentId": "a5570b10dede59e97",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798513709609,
+      "queuedAt": 1798513593847,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Read work/translate/mahabharata-03-vana/brief.md. Another translator has drafted these parts:\n  part 3.40: Sanskrit work/translate/mahabharata-03-vana/verses/3.40.txt, commentary work/translate/mahabharata-03-vana/slices/3.40.txt → work/translate/mahabharata-03-vana/out/3.40.yaml\n  part 3.41: Sanskrit work/translate/mahabharata-03-vana/verses/3.41.txt, commentary work/translate/mahabharata-03-vana…",
+      "promptFramed": true,
+      "lastProgressAt": 1798513832941,
+      "tokens": 143117,
+      "toolCalls": 10,
+      "durationMs": 123332,
+      "resultPreview": "{\"faults\":[{\"id\":\"vana-3-42 (throughout)\",\"what\":\"The file was not valid UTF-8: every em-dash and ellipsis in the notes was a damaged byte sequence (N. ''?). All were restored.\"},{\"id\":\"vana-3-42-12\",\"what\":\"The inner speech stood in triple quotation marks; now single ones.\"},{\"id\":\"vana-3-42-7\",\"what\":\"hari horses were given as \\\"bay\\\". The verse N. quotes is legible (skin, mane, tail and hair go…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 21,
+      "label": "verify 3.48 3.49",
+      "phaseIndex": 2,
+      "phaseTitle": "Verify",
+      "agentId": "a09ff9e12e6162f9a",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798513725483,
+      "queuedAt": 1798513606385,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Read work/translate/mahabharata-03-vana/brief.md. Another translator has drafted these parts:\n  part 3.48: Sanskrit work/translate/mahabharata-03-vana/verses/3.48.txt, commentary work/translate/mahabharata-03-vana/slices/3.48.txt → work/translate/mahabharata-03-vana/out/3.48.yaml\n  part 3.49: Sanskrit work/translate/mahabharata-03-vana/verses/3.49.txt, commentary work/translate/mahabharata-03-vana…",
+      "promptFramed": true,
+      "lastProgressAt": 1798513860446,
+      "tokens": 136709,
+      "toolCalls": 11,
+      "durationMs": 134963,
+      "resultPreview": "{\"faults\":[{\"id\":\"vana-3-49-16\",\"what\":\"dharmyān pathaḥ was read as an ablative with an invented object, \\\"do not ruin [us, turning] from the path\\\". It is accusative plural, the object of the verb: \\\"do not destroy the paths that accord with dharma\\\". Text and note corrected.\"},{\"id\":\"vana-3-49-40\",\"what\":\"dharma-cāriṇam (accusative, of Bṛhadaśva) had been given to Yudhiṣṭhira. Now goes with the …"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 22,
+      "label": "verify 3.43 3.44",
+      "phaseIndex": 2,
+      "phaseTitle": "Verify",
+      "agentId": "aea57e4ccd1d694a2",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798513729572,
+      "queuedAt": 1798513622935,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Read work/translate/mahabharata-03-vana/brief.md. Another translator has drafted these parts:\n  part 3.43: Sanskrit work/translate/mahabharata-03-vana/verses/3.43.txt, commentary work/translate/mahabharata-03-vana/slices/3.43.txt → work/translate/mahabharata-03-vana/out/3.43.yaml\n  part 3.44: Sanskrit work/translate/mahabharata-03-vana/verses/3.44.txt, commentary work/translate/mahabharata-03-vana…",
+      "promptFramed": true,
+      "lastProgressAt": 1798513834206,
+      "tokens": 143542,
+      "toolCalls": 11,
+      "durationMs": 104634,
+      "resultPreview": "{\"faults\":[{\"id\":\"vana-3-43-42\",\"what\":\"vadhāmarṣī was given as \\\"unforgiving, [set on] the killing\\\"; now \\\"impatient for the killing\\\", with amarṣin explained in the note.\"},{\"id\":\"vana-3-43-22\",\"what\":\"\\\"the thousand-eyed one that Pārtha\\\" read as a relative clause; reordered.\"},{\"id\":\"vana-3-43-5\",\"what\":\"veda-śruti-varjitaiḥ was split into \\\"the Veda and sacred learning\\\"; now \\\"without the h…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 23,
+      "label": "verify 3.79",
+      "phaseIndex": 2,
+      "phaseTitle": "Verify",
+      "agentId": "a6b1164ee1a849ca2",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798513736315,
+      "queuedAt": 1798513631515,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Read work/translate/mahabharata-03-vana/brief.md. Another translator has drafted these parts:\n  part 3.79: Sanskrit work/translate/mahabharata-03-vana/verses/3.79.txt, commentary work/translate/mahabharata-03-vana/slices/3.79.txt → work/translate/mahabharata-03-vana/out/3.79.yaml\nCheck every entry against the Sanskrit and the commentary slice, verse by verse:\n- the sense: is it what the Sanskrit s…",
+      "promptFramed": true,
+      "lastProgressAt": 1798513776347,
+      "tokens": 97378,
+      "toolCalls": 4,
+      "durationMs": 40032,
+      "resultPreview": "{\"faults\":[{\"id\":\"vana-3-79-12\",\"what\":\"sarvalokābhipūjite was rendered so that it read as a vocative; it is locative with tvayi tuṣṭe. Corrected and noted. The supplied \\\"all\\\" is now bracketed, and the unwarranted \\\"already\\\" is removed.\"},{\"id\":\"vana-3-79-11\",\"what\":\"The note said devasaṃmita can mean \\\"honoured by the gods\\\"; that belongs to saṃmata, not saṃmita. The slice has no such gloss. N…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 24,
+      "label": "verify 3.65 3.66 3.67 3.68",
+      "phaseIndex": 2,
+      "phaseTitle": "Verify",
+      "agentId": "aa20ba56dcc934348",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798513736844,
+      "queuedAt": 1798513709653,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Read work/translate/mahabharata-03-vana/brief.md. Another translator has drafted these parts:\n  part 3.65: Sanskrit work/translate/mahabharata-03-vana/verses/3.65.txt, commentary work/translate/mahabharata-03-vana/slices/3.65.txt → work/translate/mahabharata-03-vana/out/3.65.yaml\n  part 3.66: Sanskrit work/translate/mahabharata-03-vana/verses/3.66.txt, commentary work/translate/mahabharata-03-vana…",
+      "promptFramed": true,
+      "lastProgressAt": 1798513838210,
+      "tokens": 139822,
+      "toolCalls": 12,
+      "durationMs": 101366,
+      "resultPreview": "{\"faults\":[{\"id\":\"vana-3-65-3\",\"what\":\"The plural śatasahasrāṇi was given as \\\"a hundred thousand\\\"; now \\\"hundreds of thousands\\\". The dropped ca of agrahāraṃ ca is restored as \\\"and\\\".\"},{\"id\":\"vana-3-65-1\",\"what\":\"N.'s gloss was misquoted: he glosses preṣyatām, not preṣyatva.\"},{\"id\":\"vana-3-65-13\",\"what\":\"mandaṃ prakhyāyamānena belongs to rūpeṇa: it is her beauty that shows dimly, not she who …"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 25,
+      "label": "verify 3.62 3.63 3.64",
+      "phaseIndex": 2,
+      "phaseTitle": "Verify",
+      "agentId": "a976a700d5dd3ee24",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798513758182,
+      "queuedAt": 1798513725525,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Read work/translate/mahabharata-03-vana/brief.md. Another translator has drafted these parts:\n  part 3.62: Sanskrit work/translate/mahabharata-03-vana/verses/3.62.txt, commentary work/translate/mahabharata-03-vana/slices/3.62.txt → work/translate/mahabharata-03-vana/out/3.62.yaml\n  part 3.63: Sanskrit work/translate/mahabharata-03-vana/verses/3.63.txt, commentary work/translate/mahabharata-03-vana…",
+      "promptFramed": true,
+      "lastProgressAt": 1798513868759,
+      "tokens": 144548,
+      "toolCalls": 12,
+      "durationMs": 110577,
+      "resultPreview": "{\"faults\":[{\"id\":\"vana-3-62-10\",\"what\":\"पद्मिन्याः was read as 'asleep beside the lotus pool'. It goes with मार्गम्: the caravan was 'blocking the path to the lotus pool'. Text and note corrected.\"},{\"id\":\"vana-3-62-41\",\"what\":\"मन्ये was rendered 'I think of the guardians', which it does not mean. 41 and 42 now read 'I think: the guardians … assembled …, and there I refused the deities'.\"},{\"id\":\"…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 26,
+      "label": "verify 3.69 3.70 3.71",
+      "phaseIndex": 2,
+      "phaseTitle": "Verify",
+      "agentId": "aac6ab4252ce080e0",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798513758271,
+      "queuedAt": 1798513729615,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Read work/translate/mahabharata-03-vana/brief.md. Another translator has drafted these parts:\n  part 3.69: Sanskrit work/translate/mahabharata-03-vana/verses/3.69.txt, commentary work/translate/mahabharata-03-vana/slices/3.69.txt → work/translate/mahabharata-03-vana/out/3.69.yaml\n  part 3.70: Sanskrit work/translate/mahabharata-03-vana/verses/3.70.txt, commentary work/translate/mahabharata-03-vana…",
+      "promptFramed": true,
+      "lastProgressAt": 1798513854915,
+      "tokens": 139159,
+      "toolCalls": 9,
+      "durationMs": 96644,
+      "resultPreview": "{\"faults\":[{\"id\":\"vana-3-69-2\",\"what\":\"The note glossed Bāhuka as \\\"short-armed\\\", which the name by itself does not say; the gloss is removed.\"},{\"id\":\"vana-3-69-8\",\"what\":\"karomi was \\\"I do\\\", with an unneeded bracket; now \\\"I shall do what Ṛtuparṇa desires, and for my own sake too\\\".\"},{\"id\":\"vana-3-69-18\",\"what\":\"katham … gantavyaḥ was split into a statement and a bracketed question; made one …"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 27,
+      "label": "verify 3.72 3.73 3.74",
+      "phaseIndex": 2,
+      "phaseTitle": "Verify",
+      "agentId": "a7e92b4d5e5133d56",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798513766726,
+      "queuedAt": 1798513736365,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Read work/translate/mahabharata-03-vana/brief.md. Another translator has drafted these parts:\n  part 3.72: Sanskrit work/translate/mahabharata-03-vana/verses/3.72.txt, commentary work/translate/mahabharata-03-vana/slices/3.72.txt → work/translate/mahabharata-03-vana/out/3.72.yaml\n  part 3.73: Sanskrit work/translate/mahabharata-03-vana/verses/3.73.txt, commentary work/translate/mahabharata-03-vana…",
+      "promptFramed": true,
+      "lastProgressAt": 1798513898481,
+      "tokens": 138501,
+      "toolCalls": 10,
+      "durationMs": 131755,
+      "resultPreview": "{\"faults\":[{\"id\":\"vana-3-74-5\",\"what\":\"The first half-line was run into the second, so that the queen told Bhīma the intention. The accusative tam abhiprāyam belongs with anvajānāt, 'the king consented to that intention'. Text corrected; the false note on two objects removed.\"},{\"id\":\"vana-3-73-22\",\"what\":\"The note gave N. a gloss, that the genitive stands for the accusative, which the garbled sli…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 28,
+      "label": "verify 3.75 3.76 3.77 3.78",
+      "phaseIndex": 2,
+      "phaseTitle": "Verify",
+      "agentId": "a427321dc98636b1f",
+      "model": "claude-opus-5-6",
+      "state": "done",
+      "startedAt": 1798513776352,
+      "queuedAt": 1798513758327,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Read work/translate/mahabharata-03-vana/brief.md. Another translator has drafted these parts:\n  part 3.75: Sanskrit work/translate/mahabharata-03-vana/verses/3.75.txt, commentary work/translate/mahabharata-03-vana/slices/3.75.txt → work/translate/mahabharata-03-vana/out/3.75.yaml\n  part 3.76: Sanskrit work/translate/mahabharata-03-vana/verses/3.76.txt, commentary work/translate/mahabharata-03-vana…",
+      "promptFramed": true,
+      "lastProgressAt": 1798513902636,
+      "tokens": 157905,
+      "toolCalls": 16,
+      "durationMs": 126284,
+      "resultPreview": "{\"faults\":[{\"id\":\"vana-3-75-7\",\"what\":\"sumṛṣṭapuṣpāḍhyāḥ was \\\"rich in clean flowers\\\"; the roads are \\\"well swept and rich in flowers\\\".\"},{\"id\":\"vana-3-76-13\",\"what\":\"The note called dhriyase the passive of dhṛ \\\"hold\\\"; it is from dhṛ of the sixth class, \\\"remain, be alive\\\", passive only in look. Corrected.\"},{\"id\":\"vana-3-76-15\",\"what\":\"gaṇaiḥ was left out of the text: now \\\"with crowds of th…"
+    }
+  ],
+  "totalTokens": 3977378,
+  "totalToolCalls": 316
+}
