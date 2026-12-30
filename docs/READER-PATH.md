@@ -494,6 +494,11 @@ for it. These things are particular to the path:
   After them one or two, three at most, on what a reader could not work out alone:
   a construction, a form easily misread, who speaks and what has just happened, why
   a word was chosen or stands where it does.
+- What a reader brought up with these stories would know is worth a sentence, and it
+  comes last: that a line is famous, and what people quote it for; what a custom
+  means; how the poem has it; what became of the man afterwards. "रामः speaks of
+  himself by name in the last sentence, and that sentence is famous." It must be
+  true and certain, and it is not owed to every reading.
 - It is no word list. A new word has its meaning under it, and its pane has how it is
   formed; "X is 'y', from Z" is left to them. A word earns a sentence when its gloss
   would mislead, or when it opens a family (दुस् "hard to": दुर्दर्शः, दुर्लभः).
