@@ -347,7 +347,7 @@ What each reading is for is said once, in `content/path.yaml`.
 | 21 | Sītā is carried off | Rāmāyaṇa | 18 | Rāma is away, and a stranger comes to the hermitage. | Rāmāyaṇa, condensed, 3.48.25 to 3.52.11 |
 | 22 | The king of the monkeys | Rāmāyaṇa | 15 | Rāma finds a friend who has lost what he has lost. | the whole Rāmāyaṇa, 4.12.19 to 4.12.30 |
 | 23 | The leap | Rāmāyaṇa | 14 | A month to search, and the sea in the way. | the whole Rāmāyaṇa, 4.56.9 to 4.56.19 |
-| 24 | The aśoka grove | Rāmāyaṇa | 11 | Hanūmat looks for Sītā in Laṅkā, and thinks how to speak to her. | the whole Rāmāyaṇa, 5.24.40 to 5.24.49 |
+| 24 | The aśoka grove | Rāmāyaṇa | 11 | Hanūmat looks for Sītā in Laṅkā, and thinks how to speak to her. | the whole Rāmāyaṇa, 5.24.42 to 5.24.49 |
 | 25 | Hanūmat finds Sītā | Rāmāyaṇa | 11 | The messenger from Rāma, and her answer. | Rāmāyaṇa, condensed, 5.31.1 to 5.32.6 |
 | 26 | What Rāma is like | Rāmāyaṇa | 18 | Hanūmat describes him, and says how he was sent. | Rāmāyaṇa, condensed, 5.33.2 to 5.33.75+1 |
 | 27 | The ring | Rāmāyaṇa | 13 | Hanūmat gives it to her, and she asks after Rāma. | Rāmāyaṇa, condensed, 5.34.2 to 5.34.42 |
@@ -357,9 +357,9 @@ What each reading is for is said once, in `content/path.yaml`.
 | 31 | One who asks for refuge | Rāmāyaṇa | 13 | Vibhīṣaṇa comes to Rāma, and Rāma receives him. | Rāmāyaṇa, condensed, 6.11.1 to 6.13.9 |
 | 32 | The bridge | Rāmāyaṇa | 8 | The Ocean will not answer until Rāma takes up his bow. | the whole Rāmāyaṇa, 6.15.4 to 6.15.13 |
 | 33 | Kumbhakarṇa | Rāmāyaṇa | 6 | Rāvaṇa's brother is woken. He says who is in the wrong, and goes out to fight. | the whole Rāmāyaṇa, 6.56.9 to 6.56.18 |
-| 34 | The death of Rāvaṇa | Rāmāyaṇa | 7 | A hundred heads fall, and then one arrow is enough. | the whole Rāmāyaṇa, 6.99.33 to 6.99.43 |
+| 34 | The death of Rāvaṇa | Rāmāyaṇa | 7 | A hundred heads fall, and then one arrow is enough. | the whole Rāmāyaṇa, 6.99.30 to 6.99.43 |
 | 35 | From the poem itself | Rāmāyaṇa | 10 | Verses of the Rāmāyaṇa word for word, from Sītā's wish to go to the forest to Rāma's rule in Ayodhyā. | the whole Rāmāyaṇa, 6.115.33 to 6.115.47 |
-| 36 | Two families | Mahābhārata | 7 | A blind king has a hundred sons, and his brother five. | the whole Mahābhārata, 1.139.9 to 1.139.17 |
+| 36 | Two families | Mahābhārata | 7 | A blind king has a hundred sons, and his brother five. | the whole Mahābhārata, 1.139.9 to 1.139.18 |
 | 37 | Śantanu and the river | Mahābhārata | 8 | A king marries on one condition, and his son gives up a kingdom. | the whole Mahābhārata, 1.105.4 to 1.105.13 |
 | 38 | Droṇa's pupils | Mahābhārata | 13 | Droṇa teaches the princes, and a stranger comes who is Arjuna's equal. | the whole Mahābhārata, 1.142.56x to 1.142.69 |
 | 39 | The house of lac | Mahābhārata | 9 | Duryodhana tries to burn his cousins, and they live hidden in the forest. | the whole Mahābhārata, 1.166.4 to 1.166.15 |
@@ -409,9 +409,9 @@ What each reading is for is said once, in `content/path.yaml`.
 | 83 | The Man-Lion | Bhāgavata | 9 | Every word of the boon is kept. | Bhāgavata, condensed, 7.8.23 to 7.8.35 |
 | 84 | What he feared | Bhāgavata | 14 | Not the Man-Lion, but the wheel of births. | Bhāgavata, condensed, 7.9.5 to 7.9.50 |
 | 85 | The boons | Bhāgavata | 7 | He asks one thing for himself, and one for his father. | Bhāgavata, condensed, 7.9.52 to 7.10.33 |
-| 86 | The night at Mathurā | Bhāgavata | 8 | A voice says that the eighth child will kill the king, and the eighth child is born. | the whole Bhāgavata, 10.1.54.0 to 10.1.65 |
-| 87 | Yaśodā and the rope | Bhāgavata | 4 | The child eats butter and earth, and is bound to a mortar. | the whole Bhāgavata, 10.9.12 to 10.9.21 |
-| 88 | Kāliya and the hill | Bhāgavata | 6 | Kṛṣṇa dances on the serpent, and holds up a mountain for seven days. | the whole Bhāgavata, 10.16.58 to 10.16.65 |
+| 86 | The night at Mathurā | Bhāgavata | 8 | A voice says that the eighth child will kill the king, and the eighth child is born. | the whole Bhāgavata, 10.1.54.0 to 10.1.66 |
+| 87 | Yaśodā and the rope | Bhāgavata | 4 | The child eats curds and earth, and is bound to a mortar. | the whole Bhāgavata, 10.9.12 to 10.9.21 |
+| 88 | Kāliya and the hill | Bhāgavata | 6 | Kṛṣṇa dances on the serpent, and holds up a mountain for seven days. | the whole Bhāgavata, 10.16.56.0 to 10.16.63 |
 
 ## Rules for the path
 
@@ -562,25 +562,26 @@ second grammar to learn, and one that no book uses.
 
 `bun scripts/audit-path.ts` counts the words and endings of every text we hold
 that the path has shown (with a text's name, by book, and its commonest unseen
-words). At 78 stages, 2,693 words:
+words). At 88 stages, 2,882 words:
 
 | text | running words seen | seen in 4 readings or more | endings seen | verses with every word seen |
 |---|--:|--:|--:|--:|
-| Rāmāyaṇa, condensed | 84% | 70% | 99% | 14% |
-| Mahābhārata, condensed | 86% | 70% | 99% | 16% |
-| Bhāgavata, condensed | 76% | 56% | 98% | 8% |
-| Rāmāyaṇa, whole | 80% | 65% | 99% | 7% |
-| Bhāgavata, whole | 72% | 54% | 97% | 6% |
+| Rāmāyaṇa, condensed | 86% | 71% | 99% | 16% |
+| Mahābhārata, condensed | 87% | 71% | 99% | 26% |
+| Bhāgavata, condensed | 78% | 58% | 98% | 9% |
+| Rāmāyaṇa, whole | 82% | 65% | 99% | 9% |
+| Mahābhārata, whole | 80% | 64% | 99% | 13% |
+| Bhāgavata, whole | 74% | 56% | 97% | 7% |
 
 So the grammar is nearly all there. What is left is words: a verse of the whole
 Rāmāyaṇa has some thirteen, and a few of them are new. A passage a stage opens
 stands at 80 in a hundred or more.
 
 The three works follow one another, so a reader comes to the Rāmāyaṇa with the
-fewest words. At the end of stage 35, where its story ends, the path has shown 73 or
-74 in a hundred of the running words of books 3 to 6 of the condensed Rāmāyaṇa, and
-64 to 67 of books 4 to 6 of the whole. The chapters the stages have told stand higher: 2.18 at 80, 2.24 at
-79, 5.32 at 79, 6.100 at 79. So a reader who has finished the
+fewest words. At the end of stage 35, where its story ends, the path has shown 76 or
+77 in a hundred of the running words of books 3 to 6 of the condensed Rāmāyaṇa, and
+68 to 70 of books 4 to 6 of the whole. The chapters the stages have told stand higher: 2.18, 2.24,
+5.32 and 6.100 at about 80 or more. So a reader who has finished the
 Rāmāyaṇa's stages can go on in the poem at those chapters, with the glosses for one
 word in five (`--to "From the poem itself"` measures this).
 
