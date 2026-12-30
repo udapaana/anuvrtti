@@ -159,7 +159,7 @@ if (cmd === 'owed') {
 // ── slips ────────────────────────────────────────────────────────────────────
 /** What a search finds and a reader may pass over, for the author to look at: a gloss that
  *  its own lemma never has elsewhere and a neighbour's has (śayanāt "Viṣṇu"; viṣṇuḥ "with
- *  Brahmā"); a noun with saha glossed "by"; te or tava beside "I tell" glossed "your"; mā
+ *  Brahmā"); a noun with saha or vinā glossed "by"; te or tava beside "I tell" glossed "your"; mā
  *  twice over; a gender the lemma hardly ever has; every speaker's line, since the readers are not shown them. Most of the first kind are right: about one in a hundred is a slip. */
 if (cmd === 'slips') {
   // the parvans read teach what a lemma's glosses usually are
@@ -170,7 +170,7 @@ if (cmd === 'slips') {
   const verses = (id: string) => resolveText(id).sections.map((s) => s.words.flatMap((w, i) => w.padas.map((p, k): P => ({ at: `${s.id} ${i + 1}.${k + 1}`, form: p.form, lemma: p.lemma, a: p.member ? '-' : p.a, gloss: p.gloss }))));
   const mine = verses(batchArg), seen = new Map<string, Map<string, number>>();
   for (const v of [mine, ...all.filter((x) => x !== batchArg).map(verses)]) for (const ps of v) for (const p of ps) { const m = seen.get(p.lemma) ?? new Map(); seen.set(p.lemma, m); for (const w of ws(p.gloss)) m.set(w, (m.get(w) ?? 0) + 1); }
-  const n = (l: string, w: string) => seen.get(l)?.get(w) ?? 0, out: Record<string, string[]> = { 'a gloss that may be a neighbour’s': [], 'saha, and “by”': [], 'telling, and “your”': [], 'mā mā': [], 'gender against the lemma’s rule': [], 'speakers, whom the readers are not shown': [] };
+  const n = (l: string, w: string) => seen.get(l)?.get(w) ?? 0, out: Record<string, string[]> = { 'a gloss that may be a neighbour’s': [], 'saha or vinā, and “by”': [], 'telling, and “your”': [], 'mā mā': [], 'gender against the lemma’s rule': [], 'speakers, whom the readers are not shown': [] };
   const say = (p: P) => `${p.at} ${p.form} “${p.gloss}”`;
   const [slip, by, your, ma, gen, spk] = Object.values(out);
   for (const ps of mine) ps.forEach((p, i) => {
@@ -179,7 +179,7 @@ if (cmd === 'slips') {
       const own = new Set(ws(q.gloss)), hit = w.filter((x) => n(q.lemma, x) - (own.has(x) ? 1 : 0) >= 1);
       if (hit.length && hit.length >= Math.max(1, Math.floor(w.length / 2)) && !(own.has(hit[0]) && hit.length === 1 && w.length > 1)) { slip.push(`${say(p)} | beside ${q.form} “${q.gloss}”`); break; }
     }
-    if (['सह', 'सार्धम्', 'साकम्'].includes(p.lemma)) for (const q of ps.slice(Math.max(0, i - 4), i + 5)) if (/तृतीया/.test(q.a) && /^by /.test(q.gloss)) by.push(say(q));
+    if (['सह', 'सार्धम्', 'साकम्', 'विना'].includes(p.lemma)) for (const q of ps.slice(Math.max(0, i - 4), i + 5)) if (/तृतीया/.test(q.a) && /^by /.test(q.gloss)) by.push(say(q));
     if (['ते', 'तव', 'वः'].includes(p.form) && /^your\b/.test(p.gloss)) for (const q of ps.slice(Math.max(0, i - 4), i + 5)) if (/^(वच्|ब्रू|कथ्|कथय्|शंस्|कीर्त्|आख्या|आचक्ष्|प्रवच्|अभिधा)$/.test(q.lemma) && /उत्तम/.test(q.a)) your.push(`${say(p)} | ${q.form}`);
     if (p.form === 'मा' && ps[i + 1]?.form === 'मा' && p.gloss === ps[i + 1].gloss) ma.push(say(p));
   });

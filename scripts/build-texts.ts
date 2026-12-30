@@ -18,6 +18,7 @@
  *
  *   bun scripts/build-texts.ts            build, and report the author's fixes by kind
  *   bun scripts/build-texts.ts --report   the report only, written nowhere
+ *   bun scripts/build-texts.ts --text <id>   that text alone, held back or not; the shelf's index stays as it was
  */
 import { mendSubantas } from './lib/mend-subantas';
 import { readStories, resolveStories } from './lib/stories';
@@ -466,13 +467,15 @@ export function report(r: Resolved): string {
 
 if (import.meta.main) {
   const only = process.argv.includes('--report');
+  const at = process.argv.indexOf('--text'), one = at < 0 ? undefined : process.argv[at + 1];
+  if (at >= 0 && !textIds().includes(one!)) { console.error(`no such text: ${one}`); process.exit(1); }
   const v = only ? null : await loadVidyut();
   const index: any[] = [];
   let bad = 0;
   if (!only) fs.mkdirSync(OUT, { recursive: true });
-  for (const id of textIds()) {
+  for (const id of one ? [one] : textIds()) {
     const held = heldBack(id);
-    if (held !== null && !only && !process.env.HELD) {
+    if (held !== null && !only && !one && !process.env.HELD) {
       fs.rmSync(path.join(OUT, id), { recursive: true, force: true });
       console.log(`${id}: held back — ${held}`);
       continue;
@@ -584,7 +587,7 @@ if (import.meta.main) {
     const books = byBook.size > 1 && byBook.size < parts.length ? [...byBook.values()] : undefined;
     index.push({ id, title: t.title, title_en: t.title_en, work: t.work, place: t.place, sections: r.sections.length, words: r.words, parts: parts.length, ...(told ? { stories: told.length } : {}), ...(books ? { books } : {}) });
   }
-  if (!only) {
+  if (!only && !one) {
     fs.writeFileSync(path.join(OUT, 'index.json'), JSON.stringify(index));
     console.log(`Wrote ${index.length} text(s) → static/data/texts/`);
   }

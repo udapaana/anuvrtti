@@ -58,7 +58,7 @@ blind reader (`bun scripts/read-round.ts sample $W <text>`; `docs/AUDITING.md`),
 `bun scripts/read-round.ts slips $W <text>`, which lists the faults that recur, such as a gloss on
 the wrong pada; most of the list is sound, and the few faults in it are corrected too.
 
-Then compare each printed word with its analysis: `HELD=1 bun scripts/build-texts.ts`, and
+Then compare each printed word with its analysis: `bun scripts/build-texts.ts --text <text>`, and
 `bun scripts/check-cut.ts <text>`. It lists the misprints a reader read past to the right word,
 and the words given a pada too many or too few (a च that belongs to the next word). Look at the
 verse before correcting. A corrected word goes into `corrections.yaml`; remake the snapshot,
