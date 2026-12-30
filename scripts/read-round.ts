@@ -12,6 +12,9 @@
  *   bun scripts/read-round.ts sample <dir> <id> [n]       draws n verses (45) of a finished text at random, for a blind reader
  *   bun scripts/read-round.ts slips <dir> <id>            the glosses that may stand on the wrong pada, and other faults that recur
  *
+ * `--text vetala` with status or next: that text and not the parvans. Its readers have the edition's
+ * own cutting of the compounds beside the draft, where the parvans' have Nīlakaṇṭha.
+ *
  * The parvans go in order and their parts in order. A batch is read twice: `next`
  * gives the first reading, and once that is taken in the second. content/texts/<id>/rounds.tsv
  * keeps the count, read.yaml the parts read. `--no-push` commits only.
@@ -28,11 +31,22 @@ import { notes } from './nilakantha';
 const PARVANS: [string, string][] = [['adi', 'Ādi'], ['sabha', 'Sabhā'], ['vana', 'Vana'], ['virata', 'Virāṭa'], ['udyoga', 'Udyoga'], ['bhisma', 'Bhīṣma'], ['drona', 'Droṇa'], ['karna', 'Karṇa'], ['shalya', 'Śalya'], ['sauptika', 'Sauptika'], ['stri', 'Strī'], ['shanti', 'Śānti'], ['anushasana', 'Anuśāsana'], ['ashvamedhika', 'Āśvamedhika'], ['ashramavasika', 'Āśramavāsika'], ['mausala', 'Mausala'], ['mahaprasthanika', 'Mahāprasthānika'], ['svargarohana', 'Svargārohaṇa']];
 const argv = process.argv.slice(2);
 const opt = (k: string) => { const i = argv.indexOf(k); return i < 0 ? undefined : argv.splice(i, 2)[1]; };
+const TEXT = opt('--text');
 const LIMIT = Number(opt('--words') ?? 4000), BATCHES = Number(opt('--batches') ?? 2), push = !argv.includes('--no-push'), more = argv.includes('--more');
 const [cmd, dirArg, batchArg, countArg] = argv.filter((a) => !a.startsWith('--'));
 const usage = () => { console.error('usage: bun scripts/read-round.ts status | next <dir> [--batches n] [--words n] | owed <dir> [--batches n] | sample <dir> <id> [n] | slips <dir> <id> | take <dir> <batch> [--no-push]'); process.exit(1); };
 if (!['status', 'next', 'owed', 'sample', 'slips', 'take'].includes(cmd) || (cmd !== 'status' && !dirArg) || (['take', 'sample', 'slips'].includes(cmd) && !batchArg)) usage();
-const idOf = (i: number) => `mahabharata-${String(i + 1).padStart(2, '0')}-${PARVANS[i][0]}`;
+const idOf = (i: number) => (TEXT ? TEXT : `mahabharata-${String(i + 1).padStart(2, '0')}-${PARVANS[i][0]}`);
+if (TEXT) PARVANS.splice(0, PARVANS.length, [TEXT, TEXT]);
+/** what the readers of a text that is not a parvan are told of it */
+const OTHER: Record<string, { what: string; cuts: (part: string) => string }> = {
+  vetala: {
+    what: 'the Vetāla’s tales in Somadeva’s Kathāsaritsāgara (the text input by Elena Artesani)',
+    cuts: (part) => { const p = partsOf(readText('vetala')).find((x) => x.id === part)!; const ids = new Set(p.sections.map((s) => s.id)); return run('bun', 'scripts/vetala-text.ts', '--cuts', p.sections[0].id.split('.')[0]).split('\n').filter((l) => ids.has(l.split('\t')[0])).join('\n'); }
+  }
+};
+const what = (s: State) => (OTHER[s.id] ? OTHER[s.id].what : `the ${s.name}parvan of the Mahābhārata (Kumbhakonam edition)`);
+const CUTS = (s: State) => `The edition's own cutting of each verse, its compounds parted by hyphens, is in ${s.draft.replace('.draft.', '.notes.')}. Read it beside the draft. It is a scholar's work and nearly always right, so a draft that cuts a compound elsewhere is most likely wrong; but it leaves sandhi between words as printed, cuts names and set words further than a reader needs (nṛ-pa is one word, nṛpa), and says nothing of case or sense.`;
 const run = (...a: string[]) => execFileSync(a[0], a.slice(1), { cwd: ROOT, encoding: 'utf-8', maxBuffer: 1 << 28 });
 
 if (cmd === 'status') {
@@ -57,7 +71,9 @@ type State = { id: string; name: string; batch: string; parts: string[]; words: 
 const COMMON = (s: State) => `Work alone; do not start agents. Work only from your own knowledge of Sanskrit: open no files but those named here, no translations, no web, and edit nothing in the repository.
 
 Read ${ROOT}/docs/READING-A-TEXT.md, then lines 1 to 50 of ${ROOT}/scripts/read-text.ts (the notation). Then read every verse of ${s.draft}, in as few and as large pieces as you can.`;
-const BRIEF1 = (s: State) => `You are reading chapters of the ${s.name}parvan of the Mahābhārata (Kumbhakonam edition), correcting a word-by-word analysis drafted by program. ${COMMON(s)}
+const BRIEF1 = (s: State) => `You are reading ${OTHER[s.id] ? 'tales' : 'chapters'} of ${what(s)}, correcting a word-by-word analysis drafted by program. ${COMMON(s)}${OTHER[s.id] ? `
+
+${CUTS(s)}` : ''}
 
 Word numbers that are left out are words the program is sure of; a second reader checks them. Write a line for every wrong cut, case, number, gender, tense, lemma or gloss, and nothing for a word that is right. Go on to the last verse of the file: a batch with a long run of verses untouched is refused. Easily missed:
 - a pada dropped from a word: together they must make up the whole;
@@ -70,9 +86,9 @@ Word numbers that are left out are words the program is sure of; a second reader
 Write the shortest line that says it: \`a\` for an analysis, \`g\` for a gloss, one pada (4.2) rather than the word; and in a new cut give a pada by its form alone (ca, api, śrānta-) or as form|gloss where its usual reading is meant. Write the file ${s.out} in one or two goes, without deliberating at length over any word, then run
   cd ${ROOT} && bun scripts/read-text.ts check ${s.id} ${s.out}
 and mend only the lines it names. A doubt is a line \`# doubt 1-5-4 3 …\`. Do not run apply. Reply with the one word "done".`;
-const BRIEF2 = (s: State) => `You are the ${s.pass === 4 ? 'last' : s.pass === 3 ? 'third' : 'second'} reader of a word-by-word analysis of chapters of the ${s.name}parvan of the Mahābhārata (Kumbhakonam edition). ${s.pass === 4 ? 'Two readers have corrected it, without a commentary; you are the first to have Nīlakaṇṭha beside you, and what he settles is your chief work.' : s.pass === 3 ? 'Two readers have corrected it, but the first was careless, so more may remain than usual.' : 'A first reader has corrected it.'} What you find is counted: find everything that is wrong and nothing that is right. ${COMMON(s)}
+const BRIEF2 = (s: State) => `You are the ${s.pass === 4 ? 'last' : s.pass === 3 ? 'third' : 'second'} reader of a word-by-word analysis of ${OTHER[s.id] ? 'tales' : 'chapters'} of ${what(s)}. ${s.pass === 4 ? 'Two readers have corrected it, without a commentary; you are the first to have Nīlakaṇṭha beside you, and what he settles is your chief work.' : s.pass === 3 ? 'Two readers have corrected it, but the first was careless, so more may remain than usual.' : 'A first reader has corrected it.'} What you find is counted: find everything that is wrong and nothing that is right. ${COMMON(s)}
 
-Settle the last reader's doubts where you can: \`grep doubt ${s.out.replace(/-\d\.txt$/, `-${s.pass - 1}.txt`)}\`. Nīlakaṇṭha's notes on these chapters are in ${s.draft.replace('.draft.', '.notes.')}; read them too, chapter by chapter. They are the machine reading of a 1929 print of the northern text: much is garbled, a chapter may be missing, some of the verses stand among the notes, and his reading may not be ours. Where he plainly explains a word of our text (how a compound is cut, what a rare word means, whom an epithet names), correct the word by him; where his reading shows ours to be a misprint, mend it. Never take anything from a garbled word you had to guess. Where he settles a sense that the words alone leave open, add a note, \`1-3-58 7 n Nīlakaṇṭha: “…”\`, one short plain English sentence; a few in a chapter at most.
+Settle the last reader's doubts where you can: \`grep doubt ${s.out.replace(/-\d\.txt$/, `-${s.pass - 1}.txt`)}\`. ${OTHER[s.id] ? CUTS(s) : `Nīlakaṇṭha's notes on these chapters are in ${s.draft.replace('.draft.', '.notes.')}; read them too, chapter by chapter. They are the machine reading of a 1929 print of the northern text: much is garbled, a chapter may be missing, some of the verses stand among the notes, and his reading may not be ours. Where he plainly explains a word of our text (how a compound is cut, what a rare word means, whom an epithet names), correct the word by him; where his reading shows ours to be a misprint, mend it. Never take anything from a garbled word you had to guess. Where he settles a sense that the words alone leave open, add a note, \`1-3-58 7 n Nīlakaṇṭha: “…”\`, one short plain English sentence; a few in a chapter at most.`}
 
 Check that a word's padas make up the whole printed word, that cases, genders and verbs fit the sentence, and that each gloss is the sense here and agrees with its analysis. Differences of style are not faults.
 
@@ -96,7 +112,8 @@ function lay(id: string, name: string, parts: string[], words: number, pass: 1 |
   }
   fs.writeFileSync(s.draft, run('bun', 'scripts/read-text.ts', 'show', id, ...parts, pass === 1 ? '--first' : '--short'));
   fs.writeFileSync(s.brief, (pass === 1 ? BRIEF1 : BRIEF2)(s) + '\n');
-  if (pass > 1) { nk ??= notes(id); fs.writeFileSync(s.draft.replace('.draft.', '.notes.'), parts.map((p) => `\n# ${p}\n${(nk!.of(p) ?? ['(not found in the scan)']).join('\n')}`).join('\n')); }
+  if (OTHER[id]) fs.writeFileSync(s.draft.replace('.draft.', '.notes.'), parts.map((p) => `\n# ${p}\n${OTHER[id].cuts(p)}`).join('\n') + '\n');
+  else if (pass > 1) { nk ??= notes(id); fs.writeFileSync(s.draft.replace('.draft.', '.notes.'), parts.map((p) => `\n# ${p}\n${(nk!.of(p) ?? ['(not found in the scan)']).join('\n')}`).join('\n')); }
   // the first reader's doubts, for a container that has lost that reader's lines
   if (pass > 1) { const o = s.out.replace(/-\d\.txt$/, `-${pass - 1}.txt`), d = path.join(TEXTS_DIR, id, 'doubts.txt'); if (!fs.existsSync(o)) fs.writeFileSync(o, fs.existsSync(d) ? fs.readFileSync(d, 'utf-8') : ''); }
   fs.writeFileSync(stateFile(batch), JSON.stringify(s));
@@ -252,7 +269,7 @@ else {
   }
 }
 const pc = (n: number) => `${((100 * n) / s.words).toFixed(1)}%`;
-const line = `${s.name}parvan ${s.parts[0]} to ${s.parts.at(-1)}, reading ${s.pass}: ${cut} words corrected in cut or analysis (${pc(cut)}), ${gloss} in the gloss alone (${pc(gloss)})`;
+const line = `${OTHER[s.id] ? s.name : s.name + "parvan"} ${s.parts[0]} to ${s.parts.at(-1)}, reading ${s.pass}: ${cut} words corrected in cut or analysis (${pc(cut)}), ${gloss} in the gloss alone (${pc(gloss)})`;
 console.log(line);
 if (mends.length) console.log(`misprints mended (${mends.length}): ${mends.join('; ')}`);
 if (s.pass > 1 && missing.length) console.log(`a pada may be missing still:\n${missing.join('\n')}`);
