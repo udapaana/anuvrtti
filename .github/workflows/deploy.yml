@@ -75,6 +75,17 @@ jobs:
           sed -i 's|from "./wasm/vidyut_prakriya.js"|from "./vidyut_prakriya.js"|' $GITHUB_WORKSPACE/static/wasm/vidyut-prakriya/vidyut-prakriya.js
           echo "✅ WASM build complete"
 
+      # What vidyut answered in earlier builds (scripts/lib/remember-texts.ts).
+      # The file is named by the hash of the engine, so another engine's answers
+      # are never read; without it the build is right, and ten minutes longer.
+      # It must come after `npm ci`, which empties node_modules.
+      - name: Vidyut's remembered answers
+        uses: actions/cache@v4
+        with:
+          path: node_modules/.cache/vidyut-texts
+          key: vidyut-texts-${{ env.VIDYUT_REV }}-${{ github.sha }}
+          restore-keys: vidyut-texts-${{ env.VIDYUT_REV }}-
+
       - name: Build
         run: npm run build
         env:
