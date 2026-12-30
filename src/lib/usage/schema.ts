@@ -277,7 +277,8 @@ export const TADDHITA_SUFFIX = [
   // अपत्य patronymic
   'अण्', 'इञ्', 'ढक्', 'यञ्',
   // तस्येदम् / तत्र भवः belonging & origin
-  'छ', 'यत्', 'ठक्',
+  'छ', 'यत्', 'ठक्', 'त्यक्', // 4.2.98 दाक्षिणात्य
+  'अञ्',                      // 5.1.41 पार्थिव
   /*
     मतुप् possession.
 
@@ -322,6 +323,8 @@ export const TADDHITA_ARTHA = [
   'भाव',          // abstract — the state/quality of being
   'स्वार्थ',       // self-sense — the derivative means what the base does (कन्, इमनिच्)
   'अतिशायन',      // comparison — more / most
+  'तस्येश्वरः',     // lordship — पार्थिव, the lord of the earth (5.1.42)
+  'रक्त',          // dyed with — काषाय (4.2.1 तेन रक्तं रागात्)
   'तत्र-भवः',      // origin — situated in / born in
   'समूह',         // collective — a group of
   'चातुरर्थिक',    // "the four senses" — निवास / अदूरभव / etc. (4.2.67–70)
