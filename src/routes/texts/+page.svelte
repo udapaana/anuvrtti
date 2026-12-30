@@ -22,7 +22,7 @@
     own, a parvan each. The edition, and what it lacks, is said on the text's page.
   */
   type Book = { n: string; title: string; part: string; parts: number };
-  type T = { id: string; title: string; title_en: string; work?: string; place?: string; sections: number; words: number; parts: number; stories?: number; books?: Book[] };
+  type T = { id: string; title: string; title_en: string; work?: string; place?: string; sections: number; verses: number; words: number; parts: number; stories?: number; books?: Book[] };
   type Story = { title: string; title_en?: string; first: string; part: string; stories?: Story[] };
   let texts = $state<T[]>([]);
   let failed = $state(false);
@@ -118,7 +118,7 @@
   const own = (t: T) => t.title.split(' · ').at(-1) ?? t.title;
 </script>
 
-<Head title="Sanskrit texts, explained word by word | anuvrtti" description="Sanskrit works to read in order, among them the Rāmāyaṇa, the Bhāgavata Purāṇa and parvans of the Mahābhārata, with the analysis and meaning of every word." />
+<Head title="Sanskrit texts, explained word by word | anuvrtti" description="Sanskrit works to read in order, among them the Rāmāyaṇa, the Mahābhārata and the Bhāgavata Purāṇa, with the analysis and meaning of every word." />
 
 {#snippet read(t: T)}
   {#if readOf[t.id]}<span class="read">{n(Math.min(readOf[t.id], t.sections))} of {n(t.sections)} read</span>{/if}
@@ -205,7 +205,7 @@
       <p class="line">{w.line}</p>
 
       {#if w.condensed}
-        {@render way(w.condensed, 'Condensed', `${n(w.condensed.sections)} verses`)}
+        {@render way(w.condensed, 'Condensed', `${n(w.condensed.verses)} verses`)}
         {@render tales(w.condensed)}
       {/if}
       {#if w.whole}
@@ -220,7 +220,7 @@
         {/if}
       {/if}
       {#if w.parvans.length}
-        <p class="way still"><span class="which">Whole</span><span class="size">{w.parvans.length} of its 18 books so far</span></p>
+        <p class="way still"><span class="which">Whole</span><span class="size">{n(w.parvans.reduce((k, t) => k + chapters(t), 0))} {w.unit}, {n(w.parvans.reduce((k, t) => k + t.words, 0))} words</span></p>
         <ol class="books">
           {#each w.parvans as t (t.id)}
             {@render cell(`/reader/text/${t.id}`, String(Number(t.id.split('-')[1])), own(t), `${chapters(t)} ${w.unit}`, t)}

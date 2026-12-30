@@ -122,7 +122,10 @@ function termsOf(a: Analysis): string[] {
 */
 function verbalSenses(m: NonNullable<MwEntry>, verbal: boolean): { lex: string; senses: string[] } {
   const v = verbal ? m.senses.filter((x) => /^to /.test(x)) : [];
-  return v.length ? { lex: '', senses: v } : { lex: m.lex, senses: m.senses };
+  if (v.length) return { lex: '', senses: v };
+  // भगवत् merges two entries, and the first is a scholiast's indeclinable, never the word in a text
+  if (m.key === 'Bagavat') return { lex: 'mfn.', senses: m.senses.filter((x) => !/^like a vulva/.test(x)) };
+  return { lex: m.lex, senses: m.senses };
 }
 
 function mwFor(lex: Snapshot['lexicon'], a: Analysis): MwEntry {
@@ -586,7 +589,7 @@ if (import.meta.main) {
       else byBook.set(n, { n, title: String(p.title ?? '').split(' · ')[0], part: String(p.id), parts: 1 });
     }
     const books = byBook.size > 1 && byBook.size < parts.length ? [...byBook.values()] : undefined;
-    index.push({ id, title: t.title, title_en: t.title_en, work: t.work, place: t.place, sections: r.sections.length, words: r.words, parts: parts.length, ...(told ? { stories: told.length } : {}), ...(books ? { books } : {}) });
+    index.push({ id, title: t.title, title_en: t.title_en, work: t.work, place: t.place, sections: r.sections.length, verses: r.sections.filter((s) => !/x(#\d+)?$/.test(s.id)).length, words: r.words, parts: parts.length, ...(told ? { stories: told.length } : {}), ...(books ? { books } : {}) });
   }
   if (!only && !one) {
     fs.writeFileSync(path.join(OUT, 'index.json'), JSON.stringify(index));
