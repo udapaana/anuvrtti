@@ -1141,3 +1141,54 @@ with the wrong noun (11.27.21). Both are corrected, and so are the blemishes, ex
 reader asked for a note on महाराज in 11.1.1, a misprint for महाराजः, which is put right in the text
 instead. 49 misprints of the edition that the translators reported are put right, and the analysis of
 each corrected word was looked at.
+
+## 2026-12-30 · mahabharata-12-shanti, the words
+
+The whole parvan: 144,901 words in 375 parts. Both readers had Nīlakaṇṭha's notes where we found them.
+
+**First reading.** It corrected 16.7% of the draft's words in cut or analysis, and 11.0% in the gloss alone.
+
+**Second reading.** It corrected 1.1% of the words in cut or analysis and 2.3% in the gloss alone.
+
+**Blind sample.** 45 verses at random, 414 words. The reader found no fault in cut or analysis, and doubted
+two glosses. Both are corrected.
+
+**What a search showed.** Of 1,224 places where a recurring fault might stand, 117 words had one: a wrong gender, a
+gloss that belonged to the next word, or "by" where the sense is "with". All are corrected.
+
+**Doubts.** 193 lines, in `content/texts/mahabharata-12-shanti/doubts.txt`.
+
+## 2026-12-30 · mahabharata-12-shanti, the translation
+
+375 chapters, 16,553 sections, NOTES notes, read with Nīlakaṇṭha where he has the chapter. Every chapter was
+drafted, then checked in place by a second reader. Two others, who saw neither pass, read 60 random
+verses each. They wrote out the sense of every Sanskrit word, though both had already seen the English.
+
+| sample | verses | with a fault | with a blemish |
+|---|---|---|---|
+| first | 60 | 0 | 4 |
+| second | 60 | 1 | 2 |
+
+The fault was in a note, which miscounted the syllables lost from a verse (12.304.11). The blemishes were
+awkward phrases, a small word left out and a stray quotation mark. All are corrected.
+
+The translators reported some 1,480 misprints of the edition. The readers of the words had already put
+right 589 of them, and the others are now put right too. Two readers went over the analysis of every word so
+corrected, and mended 430 that still had the analysis of the misprint. The notes that spoke of those
+misprints were then rewritten or dropped.
+
+## 2026-12-30 · mahabharata-13-anushasana, the translation
+
+274 chapters, 12,457 sections, 5,249 notes, read with Nīlakaṇṭha where he has the chapter. Every chapter was
+drafted, then checked in place by a second reader. Two others, who saw neither pass, wrote out the sense of
+every Sanskrit word of 60 random verses each before they opened the English.
+
+| sample | verses | with a fault | with a blemish |
+|---|---|---|---|
+| first | 60 | 0 | 2 |
+| second | 60 | 0 | 4 |
+
+The blemishes were an awkward "too", a question the Sanskrit does not ask, a lost ca, a "they" that pointed
+at the wrong noun, "of many kinds" beside the wrong noun, a note that could be read two ways, and a misprint
+translated silently as what was meant. All are corrected. The translators reported 2,326 misprints of the
+edition with a correction, and they are put right.
