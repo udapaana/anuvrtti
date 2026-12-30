@@ -25,6 +25,8 @@ import { meets, spell } from './lib/path-words';
 
 // `--to "The sandals"`: as the reader stands at the end of that stage
 const at = process.argv.indexOf('--to'), to = at > 0 ? process.argv.splice(at, 2)[1] : null;
+// `--words 300`: the commonest unseen words, with their counts in the Rāmāyaṇa, the Mahābhārata and the Bhāgavata
+const wa = process.argv.indexOf('--words'), words = wa > 0 ? Number(process.argv.splice(wa, 2)[1]) : 0;
 const only = process.argv[2];
 const json = (p: string) => JSON.parse(fs.readFileSync(p, 'utf-8'));
 const corpus = new Map((json('static/data/readings.json').sequence as any[]).map((r) => [r.id, r]));
@@ -98,7 +100,7 @@ const seenTimes = (lemma: string, form: string) => {
   }
   return Math.max(n, forms.get(spell(form))?.size ?? 0);
 };
-const guessed = new Map<string, boolean>();
+const guessed = new Map<string, boolean>(), gloss = new Map<string, string>();
 const measure = (sections: any[], t: T) => {
   for (const s of sections) {
     t.v++;
@@ -110,6 +112,7 @@ const measure = (sections: any[], t: T) => {
       if (k) t.seen++; else {
         miss++;
         t.miss.set(p.lemma, (t.miss.get(p.lemma) ?? 0) + 1);
+        if (!gloss.has(p.lemma) && p.gloss) gloss.set(p.lemma, p.gloss);
         if (!guessed.has(p.lemma)) guessed.set(p.lemma, guessable(p.lemma));
         if (guessed.get(p.lemma)) t.guess++;
         else if ((p.mw?.senses ?? []).slice(0, 2).some((x: string) => /^\s*(N\. of|Name of)/i.test(x))) t.name++;
@@ -157,15 +160,22 @@ for (const text of fs.readdirSync('static/data/texts').sort()) {
 if (!only) {
   // the commonest unseen words, the three great works weighed alike
   const weight = new Map<string, number>();
-  for (const text of ['ramayana', 'mahabharata-condensed', 'bhagavata']) {
-    const t = totals.get(text)!;
-    for (const [l, c] of t.miss) weight.set(l, (weight.get(l) ?? 0) + c / t.n);
-  }
+  const works = [['ramayana'], [...totals.keys()].filter((x) => /^mahabharata-\d/.test(x)), ['bhagavata']];
+  const counts = new Map<string, number[]>();
+  works.forEach((texts, i) => {
+    const size = texts.reduce((a, x) => a + (totals.get(x)?.n ?? 0), 0);
+    for (const x of texts) for (const [l, c] of totals.get(x)?.miss ?? []) {
+      weight.set(l, (weight.get(l) ?? 0) + c / size);
+      if (!counts.has(l)) counts.set(l, [0, 0, 0]);
+      counts.get(l)![i] += c;
+    }
+  });
   const top = [...weight].sort((a, b) => b[1] - a[1]).map(([l]) => l);
   console.log('\nseen, if the commonest unseen words of the three great works were added:');
   for (const k of [100, 500, 1000, 2000]) {
     const add = top.slice(0, k);
     console.log(`  +${String(k).padEnd(6)}${[...totals].filter(([n]) => !n.endsWith('condensed') || n.startsWith('maha')).map(([n, t]) => `${n} ${pc(t.seen + add.reduce((s, l) => s + (t.miss.get(l) ?? 0), 0), t.n).trim()}`).join('  ')}`);
   }
-  console.log(`\nthe first hundred: ${top.slice(0, 100).join(' ')}`);
+  if (words) for (const l of top.slice(0, words)) console.log([l, ...counts.get(l)!, guessed.get(l) ? 'guess' : '', gloss.get(l) ?? ''].join('\t'));
+  else console.log(`\nthe first hundred: ${top.slice(0, 100).join(' ')}`);
 }
