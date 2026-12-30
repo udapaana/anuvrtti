@@ -1,8 +1,8 @@
 - id: ex1455
   kind: graded
   segment: 300
-  sentence: "कंसः सद्यः आगच्छत्। रुदती देवकी अवदत् — इयम् मम अन्त्या सुता न हन्तव्या इति। सः ताम् पादयोः गृहीत्वा शिलायाम् अक्षिपत्। सा तु तस्य हस्तात् उत्पत्य आकाशे देवी अभवत् — किम् मया हतया मन्द। तव शत्रुः जातः एव इति।"
-  translation: "Kaṃsa came at once. Devakī, weeping, said, \"This is my last daughter. She is not to be killed.\" He took her by the feet and dashed her on a rock. But she flew up out of his hand and became a goddess in the sky: \"What use is it to kill me, fool? Your enemy has been born.\""
+  sentence: "कंसः सद्यः आगच्छत्। रुदती देवकी अवदत् — इयम् मम अन्त्या सुता न हन्तव्या इति। सः ताम् पादयोः गृहीत्वा शिलायाम् अक्षिपत्। सा तु तस्य हस्तात् उत्पत्य आकाशे देवी अभवत्, अवदत् च — किम् मया हतया मन्द। तव शत्रुः जातः एव इति।"
+  translation: "Kaṃsa came at once. Devakī, weeping, said, \"This last daughter of mine is not to be killed.\" He took her by the feet and dashed her on a rock. But she flew up out of his hand, became a goddess in the sky, and said, \"What use is it to kill me, fool? Your enemy has already been born.\""
   teaches: "what use is it to kill me, fool?: किम् मया हतया मन्द"
   words:
   - form: कंसः
@@ -165,7 +165,27 @@
       en: "singular"
     - term: स्त्रीलिङ्ग
       en: "feminine"
-  - form: इति सः ताम्
+  - form: इति
+    lemma: इति
+    gloss: "thus"
+    notes:
+    - term: अव्यय
+      en: "it closes what is said"
+  - form: सः
+    lemma: तद्
+    gloss: "he"
+    notes:
+    - term: सर्वनाम
+      en: "pronoun"
+    - term: कर्तृ
+      en: "the doer"
+    - term: प्रथमा
+      en: "nominative"
+    - term: एकवचन
+      en: "singular"
+    - term: पुंलिङ्ग
+      en: "masculine"
+  - form: ताम्
     lemma: तद्
     gloss: "her"
     notes:
@@ -323,6 +343,26 @@
       en: "active endings"
     - term: भ्वादि
       en: "the class of भू"
+  - form: अवदत्
+    lemma: वद्
+    gloss: "said"
+    notes:
+    - term: लङ्
+      en: "past"
+    - term: प्रथमपुरुष
+      en: "third person"
+    - term: एकवचन
+      en: "singular"
+    - term: परस्मैपद
+      en: "active endings"
+    - term: भ्वादि
+      en: "the class of भू"
+  - form: च
+    lemma: च
+    gloss: "and"
+    notes:
+    - term: अव्यय
+      en: "\"and\""
   - form: किम्
     lemma: किम्
     gloss: "what"
@@ -339,12 +379,12 @@
       en: "neuter"
   - form: मया
     lemma: अस्मद्
-    gloss: "by me"
+    gloss: "with me"
     notes:
     - term: सर्वनाम
       en: "pronoun"
-    - term: कर्तृ
-      en: "the doer, in the तृतीया"
+    - term: करण
+      en: "with किम्: \"of what use is it?\""
     - term: तृतीया
       en: "instrumental"
     - term: एकवचन
@@ -369,7 +409,7 @@
       en: "feminine"
     rel:
     - kind: विशेषण
-      to: 26
+      to: 30
   - form: मन्द
     lemma: मन्द
     gloss: "fool"

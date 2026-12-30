@@ -63,14 +63,17 @@
       en: "past"
     - term: कर्तरि
       en: "it describes the doer"
-    - term: कर्मन्
-      en: "it says what the object is"
+    - term: विशेषण
+      en: "it describes a noun"
     - term: द्वितीया
       en: "accusative"
     - term: बहुवचन
       en: "plural"
     - term: पुंलिङ्ग
       en: "masculine"
+    rel:
+    - kind: विशेषण
+      to: 5
   - form: गोपान्
     lemma: गोप
     gloss: "the cowherds"
@@ -85,7 +88,35 @@
       en: "plural"
     - term: पुंलिङ्ग
       en: "masculine"
-  - form: अपश्यत् सः सुतम्
+  - form: अपश्यत्
+    lemma: दृश्
+    gloss: "saw"
+    notes:
+    - term: लङ्
+      en: "past"
+    - term: प्रथमपुरुष
+      en: "third person"
+    - term: एकवचन
+      en: "singular"
+    - term: परस्मैपद
+      en: "active endings"
+    - term: भ्वादि
+      en: "the class of भू"
+  - form: सः
+    lemma: तद्
+    gloss: "he"
+    notes:
+    - term: सर्वनाम
+      en: "pronoun"
+    - term: कर्तृ
+      en: "the doer"
+    - term: प्रथमा
+      en: "nominative"
+    - term: एकवचन
+      en: "singular"
+    - term: पुंलिङ्ग
+      en: "masculine"
+  - form: सुतम्
     lemma: सुत
     gloss: "his son"
     notes:
@@ -189,7 +220,21 @@
       en: "singular"
     - term: नपुंसकलिङ्ग
       en: "neuter"
-  - form: अगच्छत् नन्दस्य
+  - form: अगच्छत्
+    lemma: गम्
+    gloss: "went"
+    notes:
+    - term: लङ्
+      en: "past"
+    - term: प्रथमपुरुष
+      en: "third person"
+    - term: एकवचन
+      en: "singular"
+    - term: परस्मैपद
+      en: "active endings"
+    - term: भ्वादि
+      en: "the class of भू"
+  - form: नन्दस्य
     lemma: नन्द
     gloss: "of Nanda"
     notes:
@@ -335,4 +380,4 @@
     notes:
     - term: अव्यय
       en: "it closes what is said"
-  vyakhya_en: "व्रजः is a camp of cowherds, and गोपः is \"one who guards cows\". पत्नी is \"a wife\", from पति. अपत्यम् is \"a child\", son or daughter, and so it is the word for what यशोदा knows."
+  vyakhya_en: "अपत्यम् is \"a child\", whether son or daughter, and यशोदा knows no more than that."

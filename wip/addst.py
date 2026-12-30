@@ -9,7 +9,7 @@ def stage(work,title,note,f,text,part,a,b,tt,tn):
 def sync():
     """the path's 'for' lines follow the readings' headers"""
     p=S+'so/content/path.yaml';t=open(p).read()
-    for f in 'M N O P Q R Sx T'.split():
+    for f in 'M N O P Q R Sx T V W X'.split():
         for i,w in ids(f): t=re.sub(r"\{ id: "+i+r", for: '(?:[^']|'')*' \}",lambda m:f"{{ id: {i}, for: {q(w)} }}",t)
     open(p,'w').write(t)
 def put(new,after=None):

@@ -1,9 +1,9 @@
 - id: ex1451
   kind: graded
   segment: 300
-  sentence: "प्रथमे पुत्रे जाते वसुदेवः सत्यवान् तम् कंसाय अयच्छत्। कंसः अवदत् — अयम् गृहम् गच्छतु। अष्टमात् मम मृत्युः इति। ततः नारदः तम् अवदत् — यदुषु देवाः जायन्ते इति। भीतः कंसः तौ निगडैः अबध्नात्, पुत्रम् च जातम् जातम् अहन्।"
-  translation: "When the first son had been born, Vasudeva, true to his word, gave him to Kaṃsa. Kaṃsa said, \"Let this one go home. My death is from the eighth.\" Then Nārada said to him, \"The gods are being born among the Yadus.\" Kaṃsa, afraid, bound those two with chains, and killed each son as he was born."
-  teaches: "he bound them both with chains: तौ निगडैः अबध्नात्"
+  sentence: "प्रथमे पुत्रे जाते वसुदेवः सत्यवान् तम् कंसाय अयच्छत्। कंसः अवदत् — अयम् गृहम् गच्छतु। अष्टमात् मम मृत्युः इति। ततः नारदः तम् अवदत् — यदुषु देवाः जायन्ते इति। भीतः कंसः देवकीम् वसुदेवम् च निगडैः अबध्नात्, पुत्रम् च जातम् जातम् अहन्।"
+  translation: "When the first son had been born, Vasudeva, true to his word, gave him to Kaṃsa. Kaṃsa said, \"Let this one go home. My death is from the eighth.\" Then Nārada said to him, \"The gods are being born among the Yadus.\" Kaṃsa, afraid, bound Devakī and Vasudeva with chains, and killed each son as he was born."
+  teaches: "he bound Devakī and Vasudeva with chains: देवकीम् वसुदेवम् च निगडैः अबध्नात्"
   words:
   - form: प्रथमे
     lemma: प्रथम
@@ -190,7 +190,19 @@
       en: "singular"
     - term: पुंलिङ्ग
       en: "masculine"
-  - form: मम मृत्युः
+  - form: मम
+    lemma: अस्मद्
+    gloss: "my"
+    notes:
+    - term: सर्वनाम
+      en: "pronoun"
+    - term: सम्बन्ध
+      en: "belongs to the noun after it"
+    - term: षष्ठी
+      en: "genitive"
+    - term: एकवचन
+      en: "singular"
+  - form: मृत्युः
     lemma: मृत्यु
     gloss: "death"
     notes:
@@ -318,7 +330,7 @@
       en: "masculine"
     rel:
     - kind: विशेषण
-      to: 25
+      to: 26
   - form: कंसः
     lemma: कंस
     gloss: "Kaṃsa"
@@ -331,20 +343,36 @@
       en: "singular"
     - term: पुंलिङ्ग
       en: "masculine"
-  - form: तौ
-    lemma: तद्
-    gloss: "those two"
+  - form: देवकीम्
+    lemma: देवकी
+    gloss: "Devakī"
     notes:
-    - term: सर्वनाम
-      en: "pronoun"
     - term: कर्मन्
       en: "the object"
     - term: द्वितीया
       en: "accusative"
-    - term: द्विवचन
-      en: "dual"
+    - term: एकवचन
+      en: "singular"
+    - term: स्त्रीलिङ्ग
+      en: "feminine"
+  - form: वसुदेवम्
+    lemma: वसुदेव
+    gloss: "Vasudeva"
+    notes:
+    - term: कर्मन्
+      en: "the object"
+    - term: द्वितीया
+      en: "accusative"
+    - term: एकवचन
+      en: "singular"
     - term: पुंलिङ्ग
       en: "masculine"
+  - form: च
+    lemma: च
+    gloss: "and"
+    notes:
+    - term: अव्यय
+      en: "\"and\""
   - form: निगडैः
     lemma: निगड
     gloss: "with chains"
@@ -399,14 +427,17 @@
       en: "past"
     - term: कर्तरि
       en: "it describes the doer"
-    - term: कर्मन्
-      en: "it says what the object is"
+    - term: विशेषण
+      en: "it describes a noun"
     - term: द्वितीया
       en: "accusative"
     - term: एकवचन
       en: "singular"
     - term: पुंलिङ्ग
       en: "masculine"
+    rel:
+    - kind: विशेषण
+      to: 32
   - form: जातम्
     lemma: जन्
     gloss: "born"
@@ -417,17 +448,20 @@
       en: "past"
     - term: कर्तरि
       en: "it describes the doer"
-    - term: कर्मन्
-      en: "it says what the object is"
+    - term: विशेषण
+      en: "it describes a noun"
     - term: द्वितीया
       en: "accusative"
     - term: एकवचन
       en: "singular"
     - term: पुंलिङ्ग
       en: "masculine"
+    rel:
+    - kind: विशेषण
+      to: 32
   - form: अहन्
     lemma: हन्
-    gloss: "struck"
+    gloss: "killed"
     notes:
     - term: लङ्
       en: "past"
@@ -439,4 +473,4 @@
       en: "active endings"
     - term: अदादि
       en: "the class of अद्"
-  vyakhya_en: "सत्यवान् is \"one who keeps his word\". A thing said twice, जातम् जातम्, means \"each one as he was born\". निगडः is a chain for the feet."
+  vyakhya_en: "As in शन्तनुः's story, जातम् जातम् is \"each one as he was born\"."
