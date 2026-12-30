@@ -572,7 +572,17 @@ if (import.meta.main) {
     if (told) (meta as any).stories = resolveStories(id, told, meta.parts);
     fs.writeFileSync(path.join(dir, 'index.json'), JSON.stringify(meta));
     fs.rmSync(path.join(OUT, `${id}.json`), { force: true }); // the single file of before
-    index.push({ id, title: t.title, title_en: t.title_en, work: t.work, place: t.place, sections: r.sections.length, words: r.words, parts: parts.length, ...(told ? { stories: told.length } : {}) });
+    // the books of a long text (its kāṇḍas, skandhas, tantras), for the shelf: the
+    // parts share a number before the dot, and the first is named for its book
+    const byBook = new Map<string, { n: string; title: string; part: string; parts: number }>();
+    for (const p of parts) {
+      const n = String(p.id).split('.')[0];
+      const b = byBook.get(n);
+      if (b) b.parts++;
+      else byBook.set(n, { n, title: String(p.title ?? '').split(' · ')[0], part: String(p.id), parts: 1 });
+    }
+    const books = byBook.size > 1 && byBook.size < parts.length ? [...byBook.values()] : undefined;
+    index.push({ id, title: t.title, title_en: t.title_en, work: t.work, place: t.place, sections: r.sections.length, words: r.words, parts: parts.length, ...(told ? { stories: told.length } : {}), ...(books ? { books } : {}) });
   }
   if (!only) {
     fs.writeFileSync(path.join(OUT, 'index.json'), JSON.stringify(index));
