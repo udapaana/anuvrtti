@@ -58,6 +58,23 @@ function glossKind(p: Pada): string {
   return `${p.lemma}|${verb.join(' ')}`;
 }
 
+const KIND: Record<string, string> = {};
+for (const l of ['kKgGN', 'cCjJY', 'wWqQRz', 'tTdDnlLsSr', 'pPbBmv', 'y', 'h']) for (const c of l) KIND[c] = l[0];
+const kinds = (s: string) => [...s.replace(/[|HM]/g, '')].map((c) => KIND[c]).filter(Boolean);
+/**
+ * May a seam so lose what it loses? Sandhi drops a final त्, न्, म् or स्, or one
+ * of two like consonants; never a क् or a च्, nor a consonant with its vowel. A
+ * line whose words an author mended by the sense (पूरकुम्भक, read as पूरक and
+ * कुम्भक) shows such a seam, and it is no rule.
+ */
+export function lawfulJoin(mid: string, l: string, r: string): boolean {
+  const kept = kinds(mid), lost = kinds(l + '|' + r).filter((k) => { const i = kept.indexOf(k); if (i < 0) return true; kept.splice(i, 1); return false; });
+  // as many consonants as before: one has become another (तत् and शरीरम्, तच्छरीरम्)
+  if (!lost.length || kinds(mid).length >= kinds(l + r).length) return true;
+  if (lost.length > 1 || lost[0] === 'k' || lost[0] === 'c') return false;
+  return kinds(l).length ? /^[aAiIuU]?[tdnmsSzrH]+$/.test(l) || /^tv/.test(l) : r.length === 1;
+}
+
 export class ReadingModel {
   private seen = new Map<string, Map<string, Entry>>();        // 'M' or 'F' + slp form → its analyses
   private lemmas = new Map<string, { n: number; p: Pada; lg: string }>(); // nominal lemma|gender, for its other forms
@@ -192,7 +209,7 @@ export class ReadingModel {
     this.rules = new Map();
     const leftN = new Map<string, number>();
     for (const m of this.joins.values()) for (const [lr, n] of m) leftN.set(lr, (leftN.get(lr) ?? 0) + n);
-    for (const [mid, m] of this.joins) this.rules.set(mid, [...m].filter(([, n]) => n >= 3).map(([lr, n]) => { const [l, r] = lr.split('|'); return { l, r, lp: Math.log(n / leftN.get(lr)!) }; }));
+    for (const [mid, m] of this.joins) this.rules.set(mid, [...m].filter(([lr, n]) => n >= 3 && lawfulJoin(mid, ...(lr.split('|') as [string, string]))).map(([lr, n]) => { const [l, r] = lr.split('|'); return { l, r, lp: Math.log(n / leftN.get(lr)!) }; }));
     this.fin = [];
     const endN = new Map<string, number>();
     for (const m of this.ends.values()) for (const [b, n] of m) endN.set(b, (endN.get(b) ?? 0) + n);
