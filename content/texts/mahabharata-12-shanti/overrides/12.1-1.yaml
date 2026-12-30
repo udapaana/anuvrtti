@@ -533,6 +533,12 @@ shanti-12-1-25:
         lemma: विद्
         gloss: knows
         a: लट् प्रथमपुरुष एकवचन परस्मैपद
+  तत्त्वतः:
+    split:
+      - form: तत्त्वतः
+        lemma: तत्त्वतस्
+        a: अव्यय
+        gloss: truly
 shanti-12-1-26:
   नः:
     split:
@@ -831,7 +837,7 @@ shanti-12-1-38:
         a: प्रथमा एकवचन
         gloss: I
 shanti-12-1-40:
-  श्रृणोमि:
+  शृणोमि:
     split:
       - form: शृणोमि
         lemma: श्रु
@@ -2053,12 +2059,20 @@ shanti-12-3-21:
         lemma: पितामह
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: grandfather
-  मूत्र:
+  मूत्रश्लेष्माशनः:
     split:
-      - form: मूत्रम्
+      - form: मूत्र
         lemma: मूत्र
-        a: द्वितीया एकवचन नपुंसकलिङ्ग
+        member: true
         gloss: urine
+      - form: श्लेष्म
+        lemma: श्लेष्मन्
+        member: true
+        gloss: phlegm
+      - form: अशनः
+        lemma: अशन
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: eating
   पाप:
     split:
       - form: पाप
@@ -4131,7 +4145,13 @@ shanti-12-7-39:
         lemma: उत्सृज्
         a: अव्यय ल्यप्
         gloss: having abandoned
-  प्रशासध्वमिमामुर्वी:
+  क्वचित्:
+    split:
+      - form: क्वचित्
+        lemma: क्वचित्
+        a: अव्यय
+        gloss: somewhere
+  प्रशासध्वमिमामुर्वीं:
     split:
       - form: प्रशासध्वम्
         lemma: प्रशास्
@@ -4151,12 +4171,6 @@ shanti-12-7-39:
         lemma: क्षेम
         a: द्वितीया एकवचन स्त्रीलिङ्ग
         gloss: secure
-  क्वचित्:
-    split:
-      - form: क्वचित्
-        lemma: क्वचित्
-        a: अव्यय
-        gloss: somewhere
 shanti-12-7-40:
   वचनं:
     split:
@@ -4262,12 +4276,16 @@ shanti-12-8-6:
         lemma: भैक्ष
         a: द्वितीया एकवचन नपुंसकलिङ्ग
         gloss: alms
-  कस्य:
+  कस्यचित्:
     split:
       - form: कस्य
         lemma: किम्
         a: षष्ठी एकवचन पुंलिङ्ग
         gloss: of any
+      - form: चित्
+        lemma: चित्
+        a: अव्यय
+        gloss: (indefinite particle)
   समारम्भान्बुभूषेत:
     split:
       - form: समारम्भान्
@@ -5069,12 +5087,12 @@ shanti-12-8-30:
         a: प्रथमा बहुवचन
         gloss: we
 shanti-12-8-31:
-  पितृधनम्:
+  पितुर्धनम्:
     split:
-      - form: पितृ
+      - form: पितुः
         lemma: पितृ
-        member: true
-        gloss: father
+        a: षष्ठी एकवचन पुंलिङ्ग
+        gloss: of the father
       - form: धनम्
         lemma: धन
         a: द्वितीया एकवचन नपुंसकलिङ्ग
@@ -5253,8 +5271,12 @@ shanti-12-9-1:
         lemma: एकाग्र
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: single-minded
-  श्रोत्रेऽन्तरात्मनि:
+  मनःश्रोत्रेऽन्तरात्मनि:
     split:
+      - form: मनः
+        lemma: मनस्
+        member: true
+        gloss: mind
       - form: श्रोत्रे
         lemma: श्रोत्र
         a: द्वितीया द्विवचन नपुंसकलिङ्ग
@@ -5331,7 +5353,19 @@ shanti-12-9-3:
         lemma: एकाकिन्
         a: तृतीया एकवचन पुंलिङ्ग
         gloss: by one alone
-  कोस्तीति:
+  गम्यः:
+    split:
+      - form: गम्यः
+        lemma: गम्य
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: to be travelled
+  पन्थाः:
+    split:
+      - form: पन्थाः
+        lemma: पथिन्
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: path
+  कोऽस्तीति:
     split:
       - form: कः
         lemma: किम्
@@ -5365,12 +5399,6 @@ shanti-12-9-3:
         lemma: अस्मद्
         a: षष्ठी एकवचन
         gloss: from me
-  गम्यः:
-    split:
-      - form: गम्यः
-        lemma: गम्य
-        a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: to be travelled
 shanti-12-9-4:
   मृगैः:
     split:
@@ -6360,11 +6388,11 @@ shanti-12-10-9:
         lemma: पुरुष
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: a man
-  निवर्तेत्:
+  निवर्तेत:
     split:
-      - form: निवर्तेत्
+      - form: निवर्तेत
         lemma: निवृत्
-        a: विधिलिङ् प्रथमपुरुष एकवचन परस्मैपद
+        a: विधिलिङ् प्रथमपुरुष एकवचन आत्मनेपद
         gloss: would turn back
   नस्तथोपमम्:
     split:
@@ -9023,24 +9051,32 @@ shanti-12-12-37:
         lemma: प्रधान
         gloss: the primal matter (prakṛti)
         a: प्रथमा एकवचन नपुंसकलिङ्ग
-  पुरुषः:
+  पुरुषश्चैव:
     split:
       - form: पुरुषः
         lemma: पुरुष
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: the Spirit
-  सुखदुःखेन:
-    split:
-      - form: सुखदुःखेन
-        lemma: सुखदुःख
-        a: तृतीया एकवचन नपुंसकलिङ्ग
-        gloss: to pleasure and pain
+      - form: च
+        lemma: च
+        a: अव्यय
+        gloss: and
+      - form: एव
+        lemma: एव
+        a: अव्यय
+        gloss: just, only, indeed
   चेतनेन:
     split:
       - form: चेतनेन
         lemma: चेतन
         a: तृतीया एकवचन पुंलिङ्ग
         gloss: by the conscious one
+  सुखदुःखेन:
+    split:
+      - form: सुखदुःखेन
+        lemma: सुखदुःख
+        a: तृतीया एकवचन नपुंसकलिङ्ग
+        gloss: to pleasure and pain
 shanti-12-12-38:
   वर्णाश्रमविभागाश्च:
     split:

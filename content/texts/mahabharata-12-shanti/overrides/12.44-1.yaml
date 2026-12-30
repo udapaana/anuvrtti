@@ -467,9 +467,9 @@ shanti-12-45-3:
         a: षष्ठी एकवचन
         gloss: your
 shanti-12-45-4:
-  सत्वं:
+  सत्त्वं:
     split:
-      - form: सत्वम्
+      - form: सत्त्वम्
         lemma: सत्त्व
         a: प्रथमा एकवचन नपुंसकलिङ्ग
         gloss: sattva
@@ -491,6 +491,12 @@ shanti-12-45-4:
         lemma: युष्मद्
         a: षष्ठी एकवचन
         gloss: your
+  गुणा:
+    split:
+      - form: गुणाः
+        lemma: गुण
+        a: प्रथमा बहुवचन पुंलिङ्ग
+        gloss: qualities
   ते#2:
     split:
       - form: ते
@@ -503,14 +509,6 @@ shanti-12-45-4:
         lemma: निवेशि
         a: प्रथमा बहुवचन पुंलिङ्ग क्त णिच्
         gloss: made to enter
-  गुणा:
-    split:
-      - form: गुणाः
-        lemma: गुण
-        a: प्रथमा बहुवचन पुंलिङ्ग
-        gloss: qualities
-  देवाः:
-    note: "Nīlakaṇṭha: the gods here are the senses, hearing and the rest."
 shanti-12-45-5:
   नेङ्गन्ति:
     split:
@@ -1048,7 +1046,7 @@ shanti-12-45-33:
         lemma: अङ्ग
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: parts
-  मसारगल्वर्कमयैर्विभङ्गै:
+  मसारगल्वर्कमयैर्विभङ्गैर्विभूषितं:
     split:
       - form: मसार
         lemma: मसार
@@ -1070,8 +1068,6 @@ shanti-12-45-33:
         lemma: विभङ्ग
         a: तृतीया बहुवचन पुंलिङ्ग
         gloss: with sections
-  र्विभूषितं:
-    split:
       - form: विभूषितम्
         lemma: विभूष्
         a: द्वितीया एकवचन पुंलिङ्ग क्त
@@ -1136,7 +1132,7 @@ shanti-12-45-34:
         gloss: interior
         a: द्वितीया एकवचन पुंलिङ्ग
 shanti-12-45-35:
-  सुग्रीवशैब्यप्रमुखैर्वराश्वै:
+  सुग्रीवशैब्यप्रमुखैर्वराश्वैर्मनोजवैः:
     split:
       - form: सुग्रीव
         lemma: सुग्रीव
@@ -1158,8 +1154,6 @@ shanti-12-45-35:
         lemma: अश्व
         a: तृतीया बहुवचन पुंलिङ्ग
         gloss: horses
-  र्मनोजवैः:
-    split:
       - form: मनोजवैः
         lemma: मनोजव
         a: तृतीया बहुवचन पुंलिङ्ग
@@ -2352,16 +2346,18 @@ shanti-12-46-34:
         lemma: प्रवच्
         gloss: declared
         a: द्वितीया एकवचन पुंलिङ्ग क्त
-  ब्रह्मप्रोक्तं:
+  ब्रह्म:
     split:
       - form: ब्रह्म
         lemma: ब्रह्मन्
-        member: true
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
         gloss: Brahman
+  प्रोक्तं#2:
+    split:
       - form: प्रोक्तम्
         lemma: प्रवच्
-        gloss: declared
         a: द्वितीया एकवचन पुंलिङ्ग क्त
+        gloss: declared
   तमुपास्यमुपास्महे:
     split:
       - form: तम्
@@ -2376,6 +2372,12 @@ shanti-12-46-34:
         lemma: उपास्
         a: लट् उत्तमपुरुष बहुवचन आत्मनेपद
         gloss: we wait on
+  प्रोक्तं#3:
+    split:
+      - form: प्रोक्तम्
+        lemma: प्रवच्
+        gloss: declared
+        a: द्वितीया एकवचन पुंलिङ्ग क्त
 shanti-12-46-35:
   यमेकं:
     split:
@@ -4288,7 +4290,7 @@ shanti-12-46-79:
         lemma: लिङ्ग
         a: चतुर्थी एकवचन पुंलिङ्ग
         gloss: whose phallus
-  तस्मा:
+  तस्मै:
     split:
       - form: तस्मै
         lemma: तद्
@@ -5857,14 +5859,12 @@ shanti-12-46-124:
         lemma: कृष्णदेह
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: having bodies like Kṛṣṇa's
-  कृष्ण:
+  कृष्णमाज्यं:
     split:
       - form: कृष्णम्
         lemma: कृष्ण
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: Kṛṣṇa
-  माज्यं:
-    split:
       - form: आज्यम्
         lemma: आज्य
         a: प्रथमा एकवचन नपुंसकलिङ्ग
@@ -6122,7 +6122,7 @@ shanti-12-46-133:
         lemma: वचन
         a: द्वितीया एकवचन नपुंसकलिङ्ग
         gloss: words
-  भीष्मस्तद्रतमानसः:
+  भीष्मस्तद्गतमानसः:
     split:
       - form: भीष्मः
         lemma: भीष्म
@@ -6132,10 +6132,10 @@ shanti-12-46-133:
         lemma: तद्
         member: true
         gloss: him
-      - form: रत
-        lemma: रत
+      - form: गत
+        lemma: गत
         member: true
-        gloss: devoted
+        gloss: gone to
       - form: मानसः
         lemma: मानस
         a: प्रथमा एकवचन पुंलिङ्ग
@@ -6184,12 +6184,14 @@ shanti-12-46-134:
         gloss: having ceased
         a: सप्तमी एकवचन नपुंसकलिङ्ग क्त
 shanti-12-46-135:
-  तेऽस्तुवन्तश्च:
+  ते:
     split:
       - form: ते
         lemma: तद्
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: they
+  स्तुवन्तश्च:
+    split:
       - form: स्तुवन्तः
         lemma: स्तु
         a: प्रथमा बहुवचन पुंलिङ्ग शतृ
@@ -6232,12 +6234,12 @@ shanti-12-46-137:
         lemma: तद्
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: that
-  तं#2:
+  संहृष्टो:
     split:
-      - form: तम्
-        lemma: तद्
-        a: द्वितीया एकवचन पुंलिङ्ग
-        gloss: to him
+      - form: संहृष्टः
+        lemma: संहृष्
+        a: प्रथमा एकवचन पुंलिङ्ग क्त
+        gloss: delighted
   यानमेवान्वपद्यत:
     split:
       - form: यानम्
@@ -6407,7 +6409,7 @@ shanti-12-46-142:
         lemma: स्तव
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: hymn
-  चक्रभृत्प्रतिहतसर्वाकिल्विषो:
+  चक्रभृत्प्रतिहतसर्वकिल्बिषो:
     split:
       - form: चक्रभृत्
         lemma: चक्रभृत्
@@ -6421,7 +6423,7 @@ shanti-12-46-142:
         lemma: सर्व
         member: true
         gloss: all
-      - form: किल्विषः
+      - form: किल्बिषः
         lemma: किल्बिष
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: whose sin
@@ -6518,14 +6520,12 @@ shanti-12-46-145:
         lemma: अती
         a: अव्यय ल्यप्
         gloss: having passed beyond
-  समागता:
+  समागतान्पदं:
     split:
       - form: समागतान्
         lemma: समागम्
         a: द्वितीया बहुवचन पुंलिङ्ग क्त
         gloss: reached
-  न्पदं:
-    split:
       - form: पदम्
         lemma: पद
         a: द्वितीया एकवचन नपुंसकलिङ्ग
@@ -7683,9 +7683,9 @@ shanti-12-48-38:
         a: चतुर्थी एकवचन पुंलिङ्ग
         gloss: to Agni
 shanti-12-48-39:
-  वाणेद्धचित्रभानुर्दिधक्षया:
+  बाणेद्धचित्रभानुर्दिधक्षया:
     split:
-      - form: वाण
+      - form: बाण
         lemma: बाण
         member: true
         gloss: arrow
@@ -7960,17 +7960,7 @@ shanti-12-48-48:
         lemma: प्रत्यानी
         a: लङ् प्रथमपुरुष एकवचन आत्मनेपद
         gloss: brought back
-  पुरात्प्रभुः:
-    split:
-      - form: पुरात्
-        lemma: पुर
-        a: पञ्चमी एकवचन नपुंसकलिङ्ग
-        gloss: from the apartments
-      - form: प्रभुः
-        lemma: प्रभु
-        a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: the lord
-  तेषामन्तः:
+  तेषामन्तःपुरात्प्रभुः:
     split:
       - form: तेषाम्
         lemma: तद्
@@ -7980,6 +7970,14 @@ shanti-12-48-48:
         lemma: अन्तर्
         member: true
         gloss: inner
+      - form: पुरात्
+        lemma: पुर
+        a: पञ्चमी एकवचन नपुंसकलिङ्ग
+        gloss: from the apartments
+      - form: प्रभुः
+        lemma: प्रभु
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: the lord
 shanti-12-48-49:
   सुतास्ते:
     split:
@@ -9287,7 +9285,7 @@ shanti-12-49-10:
         lemma: तद्
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: those
-  व्यासादीस्तानृषीन्पश्चाद्गाङ्गेयमुपतस्थिरे:
+  व्यासादींस्तानृषीन्पश्चाद्गाङ्गेयमुपतस्थिरे:
     split:
       - form: व्यास
         lemma: व्यास
@@ -9546,6 +9544,20 @@ shanti-12-49-20:
         a: सप्तमी एकवचन नपुंसकलिङ्ग
         gloss: in kingship
 shanti-12-49-21:
+  शान्तनवाद्भीष्मात्त्रिषु:
+    split:
+      - form: शान्तनवात्
+        lemma: शांतनव
+        a: पञ्चमी एकवचन पुंलिङ्ग
+        gloss: Śaṃtanu's son (Bhīṣma)
+      - form: भीष्मात्
+        lemma: भीष्म
+        a: पञ्चमी एकवचन पुंलिङ्ग
+        gloss: from Bhīṣma
+      - form: त्रिषु
+        lemma: त्रि
+        a: सप्तमी बहुवचन पुंलिङ्ग
+        gloss: three
   सत्यधर्मान्महावीर्याच्छूराद्धर्मैकतत्परात्:
     split:
       - form: सत्य
@@ -10391,14 +10403,12 @@ shanti-12-50-14:
   षट्:
     note: "Nīlakaṇṭha: this is to be counted as thirty days, since Bhīṣma will say at the end that he has lain there fifty-eight nights."
 shanti-12-50-15:
-  विमाना:
+  विमानान्यास्थाय:
     split:
       - form: विमानानि
         lemma: विमान
         a: द्वितीया बहुवचन नपुंसकलिङ्ग
         gloss: celestial cars
-  न्यास्थाय:
-    split:
       - form: आस्थाय
         lemma: आस्था
         a: अव्यय ल्यप्
@@ -10409,7 +10419,7 @@ shanti-12-50-15:
         lemma: काष्ठा
         a: द्वितीया एकवचन स्त्रीलिङ्ग
         gloss: the quarter
-  प्रपद्यन्तमुदक्पतङ्गं:
+  प्रपद्यन्तमुदक्पतङ्गम्:
     split:
       - form: प्रपद्यन्तम्
         lemma: प्रपद्
@@ -10659,7 +10669,7 @@ shanti-12-51-4:
         lemma: लोक
         a: सप्तमी एकवचन पुंलिङ्ग
         gloss: in the world
-  त्वत्तस्तन्निः:
+  त्वत्तस्तन्निःसृतं:
     split:
       - form: त्वत्तः
         lemma: त्वत्तस्
@@ -10667,12 +10677,12 @@ shanti-12-51-4:
         gloss: from you
       - form: तत्
         lemma: तद्
-        gloss: that
         a: प्रथमा एकवचन नपुंसकलिङ्ग
-      - form: निः
-        lemma: निस्
-        a: अव्यय
-        gloss: out
+        gloss: that
+      - form: निःसृतम्
+        lemma: निःसृ
+        a: प्रथमा एकवचन नपुंसकलिङ्ग क्त
+        gloss: has flowed out
   लोके#2:
     split:
       - form: लोके
@@ -11082,28 +11092,6 @@ shanti-12-51-22:
         a: तृतीया बहुवचन नपुंसकलिङ्ग
         gloss: with words
 shanti-12-51-23:
-  न:
-    split:
-      - form: नभः
-        lemma: नभस्
-        a: प्रथमा एकवचन नपुंसकलिङ्ग
-        gloss: sky
-  भस्तलात्:
-    split:
-      - form: तलात्
-        lemma: तल
-        a: पञ्चमी एकवचन नपुंसकलिङ्ग
-        gloss: from the surface
-  सपाण्डवः:
-    split:
-      - form: स
-        lemma: स
-        member: true
-        gloss: with
-      - form: पाण्डवः
-        lemma: पाण्डव
-        a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: the Pāṇḍavas
   सर्वार्तवं:
     split:
       - form: सर्व
@@ -11126,6 +11114,26 @@ shanti-12-51-23:
         lemma: पुष्पवर्ष
         gloss: a shower of flowers
         a: प्रथमा एकवचन नपुंसकलिङ्ग
+  नभस्तलात्:
+    split:
+      - form: नभः
+        lemma: नभस्
+        member: true
+        gloss: sky
+      - form: तलात्
+        lemma: तल
+        a: पञ्चमी एकवचन नपुंसकलिङ्ग
+        gloss: from the surface
+  सपाण्डवः:
+    split:
+      - form: स
+        lemma: स
+        member: true
+        gloss: with
+      - form: पाण्डवः
+        lemma: पाण्डव
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: the Pāṇḍavas
 shanti-12-51-24:
   सर्वाणि:
     split:
@@ -11134,12 +11142,20 @@ shanti-12-51-24:
         gloss: all
         a: प्रथमा बहुवचन नपुंसकलिङ्ग
 shanti-12-51-25:
-  दिशिशान्ताश्च:
+  शिवः:
+    split:
+      - form: शिवः
+        lemma: शिव
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: auspicious
+  दिशि:
     split:
       - form: दिशि
         lemma: दिश्
         a: सप्तमी एकवचन स्त्रीलिङ्ग
         gloss: the quarter
+  शान्ताश्च:
+    split:
       - form: शान्ताः
         lemma: शान्त
         a: प्रथमा बहुवचन पुंलिङ्ग
@@ -11148,12 +11164,6 @@ shanti-12-51-25:
         lemma: च
         a: अव्यय
         gloss: and
-  शिवः:
-    split:
-      - form: शिवः
-        lemma: शिव
-        a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: auspicious
 shanti-12-51-26:
   दहन्वनमिवैकान्ते:
     split:
@@ -11213,7 +11223,7 @@ shanti-12-51-29:
         a: अव्यय
         gloss: as they wished
 shanti-12-51-31:
-  काञ्चनचित्रकूबरै:
+  काञ्चनचित्रकूबरैर्महीधराभैः:
     split:
       - form: काञ्चन
         lemma: काञ्चन
@@ -11227,8 +11237,6 @@ shanti-12-51-31:
         lemma: कूबर
         a: तृतीया बहुवचन पुंलिङ्ग
         gloss: poles
-  र्महीधराभैः:
-    split:
       - form: महीधर
         lemma: महीधर
         member: true
@@ -11276,8 +11284,12 @@ shanti-12-51-31:
         a: तृतीया बहुवचन पुंलिङ्ग
         gloss: and the rest
 shanti-12-51-32:
-  स्तथैव:
+  चमूस्तथैव:
     split:
+      - form: चमूः
+        lemma: चमू
+        a: प्रथमा एकवचन स्त्रीलिङ्ग
+        gloss: army
       - form: तथा
         lemma: तथा
         a: अव्यय

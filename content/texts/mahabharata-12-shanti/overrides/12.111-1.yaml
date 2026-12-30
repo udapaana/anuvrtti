@@ -50,6 +50,12 @@ shanti-12-111-3:
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: intent on
 shanti-12-111-5:
+  भक्षयति:
+    split:
+      - form: भक्षयति
+        lemma: भक्ष्
+        a: लट् प्रथमपुरुष एकवचन परस्मैपद
+        gloss: he eats
   परैरुपहृतान्यपि:
     split:
       - form: परैः
@@ -88,8 +94,12 @@ shanti-12-111-7:
         lemma: आहार
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: food
-  चिदुदकेनापि:
+  कदाचिदुदकेनापि:
     split:
+      - form: कदा
+        lemma: कदा
+        a: अव्यय
+        gloss: at some time
       - form: चित्
         lemma: चित्
         a: अव्यय
@@ -102,12 +112,6 @@ shanti-12-111-7:
         lemma: अपि
         a: अव्यय
         gloss: even, also
-  कदा:
-    split:
-      - form: कदा
-        lemma: कदा
-        a: अव्यय
-        gloss: at some time
 shanti-12-111-9:
   सहजातयः:
     split:
@@ -837,12 +841,6 @@ shanti-12-111-33:
         lemma: उत्तर
         a: द्वितीया एकवचन नपुंसकलिङ्ग
         gloss: excelling in
-  निर्वृत्तिः:
-    split:
-      - form: निर्वृत्तिः
-        lemma: निर्वृत्ति
-        a: प्रथमा एकवचन स्त्रीलिङ्ग
-        gloss: contentment
   तत्सुखं:
     split:
       - form: तत्
@@ -853,6 +851,12 @@ shanti-12-111-33:
         lemma: सुख
         gloss: happiness
         a: द्वितीया एकवचन नपुंसकलिङ्ग
+  निर्वृतिः:
+    split:
+      - form: निर्वृतिः
+        lemma: निर्वृति
+        a: प्रथमा एकवचन स्त्रीलिङ्ग
+        gloss: contentment
 shanti-12-111-34:
   अपराधैर्न:
     split:
@@ -880,7 +884,7 @@ shanti-12-111-34:
         lemma: यथा
         a: अव्यय
         gloss: as, just as
-  दूषिताः:
+  दूषिता:
     split:
       - form: दूषिताः
         lemma: दूषित
@@ -1354,6 +1358,16 @@ shanti-12-111-51:
         a: लङ् प्रथमपुरुष एकवचन परस्मैपद णिच्
         gloss: decided on
 shanti-12-111-52:
+  तद्दृष्ट्वा:
+    split:
+      - form: तत्
+        lemma: तद्
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
+        gloss: that
+      - form: दृष्ट्वा
+        lemma: दृश्
+        a: अव्यय क्त्वा
+        gloss: having seen
   तत्कर्मण्यवर्तयन्:
     split:
       - form: तत्
@@ -2863,6 +2877,12 @@ shanti-12-112-12:
         a: षष्ठी एकवचन पुंलिङ्ग
         gloss: of the camel
 shanti-12-112-13:
+  पशुः:
+    split:
+      - form: पशुः
+        lemma: पशु
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: animal, beast; cattle
   संकोचने:
     split:
       - form: संकोचने
@@ -3083,14 +3103,12 @@ shanti-12-113-4:
         a: अव्यय
         gloss: even, also
 shanti-12-113-5:
-  अल्प:
+  अल्पकायश्चाल्पसारो:
     split:
-      - form: अल्पः
+      - form: अल्प
         lemma: अल्प
-        a: प्रथमा एकवचन पुंलिङ्ग
+        member: true
         gloss: small
-  कायश्चाल्पसारो:
-    split:
       - form: कायः
         lemma: काय
         a: प्रथमा एकवचन पुंलिङ्ग
@@ -4033,10 +4051,6 @@ shanti-12-114-20:
         lemma: अपि
         a: अव्यय
         gloss: even, also
-      - form: च
-        lemma: च
-        a: अव्यय
-        gloss: and
   ताडयेद्वा:
     split:
       - form: ताडयेत्
@@ -4446,6 +4460,20 @@ shanti-12-115-11:
         lemma: कीदृश
         a: तृतीया बहुवचन पुंलिङ्ग
         gloss: with what kind of men?
+  किंकुलीनैर्वा:
+    split:
+      - form: किम्
+        lemma: किम्
+        member: true
+        gloss: what
+      - form: कुलीनैः
+        lemma: कुलीन
+        a: तृतीया बहुवचन पुंलिङ्ग
+        gloss: of (what) family
+      - form: वा
+        lemma: वा
+        a: अव्यय
+        gloss: or
   यात्रा:
     split:
       - form: यात्रा
@@ -4668,12 +4696,12 @@ shanti-12-115-21:
         lemma: पाल्
         gloss: being protected
         a: प्रथमा एकवचन नपुंसकलिङ्ग शानच् कर्मणि
-  गुणी:
+  गुणीभवेत्:
     split:
-      - form: गुणी
-        lemma: गुणिन्
-        a: अव्यय
-        gloss: rich in merit
+      - form: गुणीभवेत्
+        lemma: गुणीभू
+        a: विधिलिङ् प्रथमपुरुष एकवचन परस्मैपद
+        gloss: would become excellent
 shanti-12-115-22:
   व्यवहारश्च:
     split:
@@ -5190,6 +5218,20 @@ shanti-12-116-18:
         lemma: नी
         a: प्रथमा एकवचन पुंलिङ्ग क्त
         gloss: brought to
+  जाम्बूनदनिभाकृतिः:
+    split:
+      - form: जाम्बूनद
+        lemma: जाम्बूनद
+        member: true
+        gloss: gold
+      - form: निभ
+        lemma: निभ
+        member: true
+        gloss: like
+      - form: आकृतिः
+        lemma: आकृति
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: form, appearance
   चित्राङ्गो:
     split:
       - form: चित्राङ्गः
@@ -5442,6 +5484,16 @@ shanti-12-117-1:
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: place
 shanti-12-117-2:
+  प्रभिन्नकरटः:
+    split:
+      - form: प्रभिन्न
+        lemma: प्रभिन्न
+        member: true
+        gloss: flowing with rut
+      - form: करटः
+        lemma: करट
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: whose temples
   पद्मी:
     split:
       - form: पद्मी
@@ -5458,7 +5510,17 @@ shanti-12-117-2:
         lemma: कुम्भक
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: frontal globe
-  मेघगम्भीरनिः:
+  सुविषाणो:
+    split:
+      - form: सु
+        lemma: सु
+        member: true
+        gloss: fine
+      - form: विषाणः
+        lemma: विषाण
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: having tusks
+  मेघगम्भीरनिःस्वनः:
     split:
       - form: मेघ
         lemma: मेघ
@@ -5468,10 +5530,10 @@ shanti-12-117-2:
         lemma: गम्भीर
         member: true
         gloss: deep
-      - form: निः
-        lemma: निस्
-        a: अव्यय
-        gloss: (with the next word) out
+      - form: निःस्वनः
+        lemma: निःस्वन
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: sound
 shanti-12-117-3:
   मत्तमायान्तं:
     split:
@@ -5489,6 +5551,28 @@ shanti-12-117-3:
         lemma: व्याघ्र
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: tiger
+  हस्तिभयात्त्रस्तस्तमृषिं:
+    split:
+      - form: हस्ति
+        lemma: हस्तिन्
+        member: true
+        gloss: elephant
+      - form: भयात्
+        lemma: भय
+        a: पञ्चमी एकवचन नपुंसकलिङ्ग
+        gloss: from fear
+      - form: त्रस्तः
+        lemma: त्रस्
+        a: प्रथमा एकवचन पुंलिङ्ग क्त
+        gloss: frightened
+      - form: तम्
+        lemma: तद्
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: he, that
+      - form: ऋषिम्
+        lemma: ऋषि
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: sage, seer
 shanti-12-117-4:
   ततोऽनयत्कुञ्जरत्वं:
     split:
@@ -5504,6 +5588,20 @@ shanti-12-117-4:
         lemma: कुञ्जरत्व
         a: द्वितीया एकवचन नपुंसकलिङ्ग
         gloss: the state of an elephant
+  महामेघोपमं:
+    split:
+      - form: महा
+        lemma: महत्
+        member: true
+        gloss: great
+      - form: मेघ
+        lemma: मेघ
+        member: true
+        gloss: cloud
+      - form: उपमम्
+        lemma: उपम
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: like
 shanti-12-117-5:
   कमलषण्डानि:
     split:
@@ -5525,18 +5623,12 @@ shanti-12-117-5:
         lemma: गहन
         a: द्वितीया बहुवचन नपुंसकलिङ्ग
         gloss: thickets
-  व्य:
+  व्यचरत्स:
     split:
-      - form: वि
-        lemma: वि
-        a: अव्यय
-        gloss: about
-  अचरत्स:
-    split:
-      - form: अचरत्
-        lemma: चर्
+      - form: व्यचरत्
+        lemma: विचर्
         a: लङ् प्रथमपुरुष एकवचन परस्मैपद
-        gloss: roamed
+        gloss: roamed about
       - form: सः
         lemma: तद्
         a: प्रथमा एकवचन पुंलिङ्ग
@@ -5681,12 +5773,6 @@ shanti-12-117-9:
         lemma: ततस्
         a: अव्यय
         gloss: then
-  ः:
-    split:
-      - form: ः
-        lemma: ः
-        a: अव्यय
-        gloss: (the visarga of tataḥ)
   सिंहतां:
     split:
       - form: सिंहताम्
@@ -6554,16 +6640,20 @@ shanti-12-118-3:
         lemma: प्रशम
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: calm
-  भृत्यायेमन्त्रिणो:
+  भृत्या:
     split:
       - form: भृत्याः
         lemma: भृत्य
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: servants
+  ये:
+    split:
       - form: ये
         lemma: यद्
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: who, which
+  मन्त्रिणो:
+    split:
       - form: मन्त्रिणः
         lemma: मन्त्रिन्
         a: प्रथमा बहुवचन पुंलिङ्ग
@@ -7630,14 +7720,12 @@ shanti-12-119-12:
         a: प्रथमा एकवचन पुंलिङ्ग क्त
         gloss: attended
 shanti-12-119-13:
-  एवम्:
+  एवमेतैर्मनुष्येन्द्र:
     split:
       - form: एवम्
         lemma: एवम्
         a: अव्यय
         gloss: thus, so, in this way
-  एतैर्मनुष्येन्द्र:
-    split:
       - form: एतैः
         lemma: एतद्
         a: तृतीया बहुवचन पुंलिङ्ग
@@ -7646,15 +7734,19 @@ shanti-12-119-13:
         lemma: मनुष्येन्द्र
         a: सम्बोधन एकवचन पुंलिङ्ग
         gloss: O lord of men
+  कुलीनैः:
+    split:
+      - form: कुलीनैः
+        lemma: कुलीन
+        a: तृतीया बहुवचन पुंलिङ्ग
+        gloss: with the wise
 shanti-12-119-14:
-  ना:
+  नामहायशाः:
     split:
       - form: न
         lemma: न
         a: अव्यय
         gloss: not
-  अमहायशाः:
-    split:
       - form: अमहायशाः
         lemma: अमहायशस्
         a: प्रथमा एकवचन पुंलिङ्ग
@@ -7847,12 +7939,14 @@ shanti-12-119-20:
         lemma: अस्मद्
         a: तृतीया एकवचन
         gloss: by me
-  श्वाते:
+  श्वा:
     split:
       - form: श्वा
         lemma: श्वन्
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: a dog
+  ते#2:
+    split:
       - form: ते
         lemma: युष्मद्
         a: चतुर्थी एकवचन
@@ -8101,7 +8195,13 @@ shanti-12-120-8:
         lemma: व्यय
         a: सप्तमी बहुवचन पुंलिङ्ग
         gloss: expenditure
-  स्याज्जलस्रवणेष्विव:
+  युक्तः:
+    split:
+      - form: युक्तः
+        lemma: युक्त
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: attentive
+  स्याज्जलप्रस्रवणेष्विव:
     split:
       - form: स्यात्
         lemma: अस्
@@ -8111,10 +8211,10 @@ shanti-12-120-8:
         lemma: जल
         member: true
         gloss: water
-      - form: स्रवणेषु
-        lemma: स्रवण
+      - form: प्रस्रवणेषु
+        lemma: प्रस्रवण
         a: सप्तमी बहुवचन नपुंसकलिङ्ग
-        gloss: flowing
+        gloss: at the springs
       - form: इव
         lemma: इव
         a: अव्यय
@@ -8155,12 +8255,6 @@ shanti-12-120-8:
         lemma: उत्तम
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: best
-  युक्तः:
-    split:
-      - form: युक्तः
-        lemma: युक्त
-        a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: attentive
 shanti-12-120-9:
   चाप्रमादवान्:
     split:
@@ -8291,15 +8385,9 @@ shanti-12-120-11:
         lemma: सूद्
         a: विधिलिङ् प्रथमपुरुष एकवचन परस्मैपद णिच्
         gloss: should destroy
-  का:
+  काननेष्विव:
     split:
-      - form: का
-        lemma: का
-        a: अव्यय
-        gloss: (first syllable of kānaneṣu)
-  ननेष्विव:
-    split:
-      - form: ननेषु
+      - form: काननेषु
         lemma: कानन
         a: सप्तमी बहुवचन नपुंसकलिङ्ग
         gloss: in the forests
@@ -8686,20 +8774,6 @@ shanti-12-120-19:
         a: विधिलिङ् प्रथमपुरुष एकवचन परस्मैपद णिच्
         gloss: should ponder
 shanti-12-120-20:
-  कार्याकार्यप्रयोजनकः:
-    split:
-      - form: कार्य
-        lemma: कार्य
-        member: true
-        gloss: task
-      - form: अकार्य
-        lemma: अकार्य
-        member: true
-        gloss: what is not to be done
-      - form: प्रयोजनकः
-        lemma: प्रयोजनक
-        a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: concerned with
   सान्त्वयोगमतिः:
     split:
       - form: सान्त्व
@@ -8714,6 +8788,20 @@ shanti-12-120-20:
         lemma: मति
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: mind
+  कार्याकार्यप्रयोजकः:
+    split:
+      - form: कार्य
+        lemma: कार्य
+        member: true
+        gloss: task
+      - form: अकार्य
+        lemma: अकार्य
+        member: true
+        gloss: what is not to be done
+      - form: प्रयोजकः
+        lemma: प्रयोजक
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: directing
   निगूढबुद्धेर्धीरस्य:
     split:
       - form: निगूढ
@@ -8735,6 +8823,18 @@ shanti-12-120-20:
         a: सप्तमी एकवचन नपुंसकलिङ्ग
         gloss: when a thing is to be said
 shanti-12-120-21:
+  स:
+    split:
+      - form: सः
+        lemma: तद्
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: he
+  निकृष्टां:
+    split:
+      - form: निकृष्टाम्
+        lemma: निकृष्
+        a: द्वितीया एकवचन स्त्रीलिङ्ग क्त
+        gloss: low
   बुद्ध्या:
     split:
       - form: बुद्ध्या
@@ -8757,16 +8857,6 @@ shanti-12-120-21:
         lemma: तप्
         a: प्रथमा एकवचन नपुंसकलिङ्ग क्त
         gloss: heated
-  सनिकृष्टां:
-    split:
-      - form: स
-        lemma: तद्
-        a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: he
-      - form: निकृष्टाम्
-        lemma: निकृष्
-        a: द्वितीया एकवचन स्त्रीलिङ्ग क्त
-        gloss: low
 shanti-12-120-22:
   अनुयुञ्जीत:
     split:
@@ -8869,12 +8959,14 @@ shanti-12-120-25:
         lemma: सर्व
         a: षष्ठी बहुवचन पुंलिङ्ग
         gloss: to all
-  सपर्वत:
+  स:
     split:
       - form: सः
         lemma: तद्
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: he
+  पर्वत:
+    split:
       - form: पर्वतः
         lemma: पर्वत
         a: प्रथमा एकवचन पुंलिङ्ग
@@ -9063,6 +9155,20 @@ shanti-12-120-31:
         lemma: अपि
         a: अव्यय
         gloss: even, also
+  गुप्तराष्ट्रश्च:
+    split:
+      - form: गुप्त
+        lemma: गुप्त
+        member: true
+        gloss: guarded
+      - form: राष्ट्रः
+        lemma: राष्ट्र
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: whose kingdom
+      - form: च
+        lemma: च
+        a: अव्यय
+        gloss: and
   राजधर्मवित्:
     split:
       - form: राजधर्मवित्
@@ -9200,16 +9306,16 @@ shanti-12-120-36:
         lemma: अवमन्
         a: विधिलिङ् प्रथमपुरुष एकवचन आत्मनेपद
         gloss: should despise
-  बुद्ध्याऽनुबुद्ध्या:
+  बुद्ध्याऽनुबुध्य:
     split:
       - form: बुद्ध्या
         lemma: बुद्धि
         a: तृतीया एकवचन स्त्रीलिङ्ग
         gloss: with the intellect
-      - form: अनुबुद्ध्या
-        lemma: अनुबुद्धि
-        a: तृतीया एकवचन स्त्रीलिङ्ग
-        gloss: with understanding
+      - form: अनुबुध्य
+        lemma: अनुबुध्
+        a: अव्यय ल्यप्
+        gloss: having come to know
   चाबुद्धेषु:
     split:
       - form: च
@@ -9339,6 +9445,12 @@ shanti-12-120-39:
         lemma: तद्
         a: षष्ठी एकवचन पुंलिङ्ग
         gloss: his, of that
+  हरेत:
+    split:
+      - form: हरेत
+        lemma: हृ
+        a: विधिलिङ् प्रथमपुरुष एकवचन आत्मनेपद
+        gloss: would seize
   कालज्ञानं:
     split:
       - form: काल
@@ -9372,7 +9484,7 @@ shanti-12-120-40:
         lemma: कीर्ति
         a: द्वितीया एकवचन स्त्रीलिङ्ग
         gloss: fame
-  धर्ममस्योपरुन्ध्या:
+  धर्ममस्योपरुन्ध्यादर्थे:
     split:
       - form: धर्मम्
         lemma: धर्म
@@ -9386,8 +9498,6 @@ shanti-12-120-40:
         lemma: उपरुध्
         a: विधिलिङ् प्रथमपुरुष एकवचन परस्मैपद
         gloss: might obstruct
-  दर्थे:
-    split:
       - form: अर्थे
         lemma: अर्थ
         a: सप्तमी एकवचन पुंलिङ्ग
@@ -9725,7 +9835,7 @@ shanti-12-120-50:
         a: अव्यय
         gloss: and
 shanti-12-120-51:
-  विधिप्रयुक्तान्नरदेवधर्मा:
+  विधिप्रयुक्तान्नरदेवधर्मानुक्तान्समासेन:
     split:
       - form: विधि
         lemma: विधि
@@ -9743,8 +9853,6 @@ shanti-12-120-51:
         lemma: धर्म
         a: द्वितीया बहुवचन पुंलिङ्ग
         gloss: duties
-  नुक्तान्समासेन:
-    split:
       - form: उक्तान्
         lemma: वच्
         a: द्वितीया बहुवचन पुंलिङ्ग क्त
@@ -9821,7 +9929,7 @@ shanti-12-120-52:
         a: लट् प्रथमपुरुष एकवचन परस्मैपद
         gloss: succeeds
 shanti-12-120-53:
-  धनैर्विशिष्टान्मतिशीलपूजिता:
+  धनैर्विशिष्टान्मतिशीलपूजितान्गुणोपपन्नान्युधि:
     split:
       - form: धनैः
         lemma: धन
@@ -9843,8 +9951,6 @@ shanti-12-120-53:
         lemma: पूज्
         a: द्वितीया बहुवचन पुंलिङ्ग क्त
         gloss: honoured
-  न्गुणोपपन्नान्युधि:
-    split:
       - form: गुण
         lemma: गुण
         member: true
@@ -9857,7 +9963,13 @@ shanti-12-120-53:
         lemma: युध्
         a: सप्तमी एकवचन स्त्रीलिङ्ग
         gloss: in battle
-  युक्तानचिरादिवात्मवां:
+  गुणेषु:
+    split:
+      - form: गुणेषु
+        lemma: गुण
+        a: सप्तमी बहुवचन पुंलिङ्ग
+        gloss: in the measures of policy
+  युक्तानचिरादिवात्मवांस्ततोऽभिसंधाय:
     split:
       - form: युक्तान्
         lemma: युक्त
@@ -9875,8 +9987,6 @@ shanti-12-120-53:
         lemma: आत्मवत्
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: self-possessed
-  स्ततोऽभिसंधाय:
-    split:
       - form: ततः
         lemma: ततस्
         a: अव्यय
@@ -9885,12 +9995,6 @@ shanti-12-120-53:
         lemma: अभिसंधा
         a: अव्यय ल्यप्
         gloss: having taken aim at
-  गुणेषु:
-    split:
-      - form: गुणेषु
-        lemma: गुण
-        a: सप्तमी बहुवचन पुंलिङ्ग
-        gloss: in the measures of policy
 shanti-12-120-55:
   प्रीतिप्रवृत्तिं:
     split:
@@ -9914,7 +10018,7 @@ shanti-12-120-55:
         lemma: सुहृद्
         a: सप्तमी बहुवचन पुंलिङ्ग
         gloss: among friends
-  गुरुभारमावहे:
+  गुरुभारमावहेत्तदेव:
     split:
       - form: गुरु
         lemma: गुरु
@@ -9928,6 +10032,14 @@ shanti-12-120-55:
         lemma: आवह्
         a: विधिलिङ् प्रथमपुरुष एकवचन परस्मैपद
         gloss: would bear
+      - form: तत्
+        lemma: तद्
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
+        gloss: that
+      - form: एव
+        lemma: एव
+        a: अव्यय
+        gloss: only
 shanti-12-120-56:
   एतान्मयोक्तांश्चर:
     split:
@@ -9947,18 +10059,22 @@ shanti-12-120-56:
         lemma: चर्
         a: लोट् मध्यमपुरुष एकवचन परस्मैपद
         gloss: practise
-  राजधर्मा:
+  राजधर्मान्नृणां:
     split:
       - form: राजधर्मान्
         lemma: राजधर्म
         a: द्वितीया बहुवचन पुंलिङ्ग
         gloss: royal duties
-  न्नृणां:
-    split:
       - form: नृणाम्
         lemma: नृ
         a: षष्ठी बहुवचन पुंलिङ्ग
         gloss: of men
+  गुप्तौ:
+    split:
+      - form: गुप्तौ
+        lemma: गुप्ति
+        a: सप्तमी एकवचन स्त्रीलिङ्ग
+        gloss: in protecting
   मतिमादधत्स्व:
     split:
       - form: मतिम्
@@ -9987,12 +10103,6 @@ shanti-12-120-56:
         lemma: सुख
         a: तृतीया एकवचन नपुंसकलिङ्ग
         gloss: happily
-  गुप्तौ:
-    split:
-      - form: गुप्तौ
-        lemma: गुप्ति
-        a: सप्तमी एकवचन स्त्रीलिङ्ग
-        gloss: in protecting
 shanti-12-121-1:
   पितामहेनोक्तो:
     split:
@@ -10005,7 +10115,7 @@ shanti-12-121-1:
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: told
 shanti-12-121-2:
-  यक्षरक्षः:
+  यक्षरक्षःपिशाचानां:
     split:
       - form: यक्ष
         lemma: यक्ष
@@ -10015,8 +10125,6 @@ shanti-12-121-2:
         lemma: रक्षस्
         member: true
         gloss: rākṣasa, demon
-  पिशाचानां:
-    split:
       - form: पिशाचानाम्
         lemma: पिशाच
         a: षष्ठी बहुवचन पुंलिङ्ग
@@ -11413,6 +11521,22 @@ shanti-12-121-50:
         lemma: तथाविध
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: of the same sort
+  तस्माद्यः:
+    split:
+      - form: तस्मात्
+        lemma: तस्मात्
+        a: अव्यय
+        gloss: therefore
+      - form: यः
+        lemma: यद्
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: which
+  सहितो:
+    split:
+      - form: सहितः
+        lemma: सहित
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: joined with good
   भर्तृप्रत्ययलक्षणः:
     split:
       - form: भर्तृ
@@ -11427,12 +11551,6 @@ shanti-12-121-50:
         lemma: लक्षण
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: marked by
-  सहितो:
-    split:
-      - form: सहितः
-        lemma: सहित
-        a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: joined with good
 shanti-12-121-51:
   व्यवहारस्तु:
     split:
@@ -11588,6 +11706,24 @@ shanti-12-121-56:
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: the Veda
 shanti-12-121-58:
+  समनुष्योरगवतां:
+    split:
+      - form: स
+        lemma: स
+        member: true
+        gloss: with
+      - form: मनुष्य
+        lemma: मनुष्य
+        member: true
+        gloss: human
+      - form: उरग
+        lemma: उरग
+        member: true
+        gloss: serpent
+      - form: वताम्
+        lemma: वत्
+        a: षष्ठी बहुवचन पुंलिङ्ग
+        gloss: possessing
   कर्ता:
     split:
       - form: कर्ता
