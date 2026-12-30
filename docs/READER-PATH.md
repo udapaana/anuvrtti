@@ -487,11 +487,21 @@ names when a text needs them.
 The voice is in **`docs/VOICE.md`**, and `bun run check` reads the explanations
 for it. These things are particular to the path:
 
-- Three to five sentences: what is new, and where to see it.
+- An explanation teaches what the reader can carry to the next verse. The reader
+  has tried the verse already; the explanation stands after it, and says why the
+  sentence means what it does.
+- In the first ten stages, three to five sentences: what is new, and where to see it.
+  After them one or two, three at most, on what a reader could not work out alone:
+  a construction, a form easily misread, who speaks and what has just happened, why
+  a word was chosen or stands where it does.
+- It is no word list. A new word has its meaning under it, and its pane has how it is
+  formed; "X is 'y', from Z" is left to them. A word earns a sentence when its gloss
+  would mislead, or when it opens a family (दुस् "hard to": दुर्दर्शः, दुर्लभः).
+- A reading with nothing of the kind to say has no explanation.
 - Only terms already taught. Each is defined once, where the reader first needs
   it; the case names are defined in stage 1.
 - No sūtra numbers. They stay in the side pane, under "how it is formed".
-- They stand open under every reading of the path.
+- They stand open under the reading.
 
 A sample, from stage 3:
 

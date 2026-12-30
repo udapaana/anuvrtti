@@ -41,7 +41,8 @@ for (const [i, s] of stages.entries()) {
     if (!r) { bad.push(`${e.id}: not in readings.json — run bun run build:readings`); continue; }
     if (!e.for) bad.push(`${e.id}: no "for" line`);
     const en = String(r.vyakhya_en ?? '').trim();
-    if (!en) bad.push(`${e.id}: no English explanation`);
+    // the first ten stages teach the grammar; after them a reading may need no explanation (docs/READER-PATH.md)
+    if (!en && i < 10) bad.push(`${e.id}: no English explanation`);
     if (/\d\.\d+\.\d+/.test(en)) bad.push(`${e.id}: a sūtra number in the explanation`);
     if (/[āīūṛṝḷṃṁḥṅñṭḍṇśṣ]/i.test(en)) bad.push(`${e.id}: romanized Sanskrit in the explanation; write it in Devanagari`);
     const words = r.words ?? [];
