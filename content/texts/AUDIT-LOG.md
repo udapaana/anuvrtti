@@ -1270,3 +1270,11 @@ looked beside सह, सार्धम्, साकम् and विना, a
 Mahābhārata, the Rāmāyaṇa and the Bhāgavata where an instrumental glossed "by" stands near सहित was read: about 140
 were wrong and are corrected, in `overrides/sahita.fix.yaml` of each text. Those where "by" is right, with a
 passive verb, are left.
+
+## 2026-12-30 · mahabharata-condensed, a selection from the whole
+
+The condensed Mahābhārata had its own reading of its words, made before the parvans were read, and Ganguli's
+translation. Both are replaced by the parvans': 2,475 sections, 21,410 words, each with the reading and the
+translation it has in its parvan. Every chosen verse was matched to its parvan by its letters, and none failed to
+match. Speakers' lines that stood inside a verse are sections of their own, as in the parvans. Ganguli's four
+volumes are no longer kept.

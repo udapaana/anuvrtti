@@ -438,6 +438,9 @@ if (/not padas/.test(sdh)) {
 // 9f. whole texts — HARD. The `text` profile of "born complete": every word
 // of a text segmented, analysed and glossed (vidyut or an override), and the
 // committed vidyut snapshot fresh against the text, the pin and the generator.
+const sel = await run(['bun', 'scripts/condense-mahabharata.ts', '--check']);
+if (lastExit !== 0) { problems.push('condensed Mahābhārata:\n    ' + sel.trim()); console.log('  ✗ condensed Mahābhārata: not what the parvans give'); }
+else console.log('  ✓ ' + sel.trim().split('\n').at(-1));
 const txt = await run(['bun', 'scripts/check-texts.ts']);
 if (lastExit !== 0) {
   problems.push('texts:\n' + txt.split('\n').filter((l) => /^\s{4}\S/.test(l)).join('\n'));

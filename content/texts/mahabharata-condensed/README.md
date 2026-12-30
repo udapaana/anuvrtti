@@ -38,6 +38,12 @@ the verse — the book often quotes half a śloka), `ocr_line`, and the OCR text
 Bands: **high** ≥ .75; **medium** ≥ .55; **low** = placed by context only;
 **unmatched** = OCR verse text with no place found, kept in sequence for a human.
 
+## What is copied from the parvans
+
+The text, its corrections and the reading of every word are the parvans' own,
+copied by `bun scripts/condense-mahabharata.ts`; the translation is theirs too,
+by section id. Only the choice of verses is this text's.
+
 ## Known gaps
 
 - Unmatched entries are mostly heavily damaged OCR, the book's own

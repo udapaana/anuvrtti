@@ -105,7 +105,10 @@ which read the built text. Delete the file to publish the text.
 
 **A text too long to begin by hand: the Mahābhārata.** `scripts/mahabharata-text.ts`
 makes each parvan of the Kumbhakonam edition a text of its own, with the section
-ids `mahabharata-condensed` uses, so that the condensed text is a filter on it.
+ids `mahabharata-condensed` uses, so that the condensed text is a filter on it:
+`scripts/condense-mahabharata.ts` copies its text, corrections and words from the
+parvans, `translation.ours.yaml` names them, and `bun run check` fails if a copy is
+behind. After mending a parvan, run it, and remake the condensed snapshot.
 Three things differ from a short text:
 
 - *Its snapshot is pooled* (`snapshot: pooled` in `text.yaml`): `pool.json` holds

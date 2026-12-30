@@ -513,11 +513,12 @@ if (import.meta.main) {
       return fs.existsSync(f) ? parseYaml(fs.readFileSync(f, 'utf-8')) ?? {} : {};
     };
     // a selection from a whole text (the condensed books) reads the whole text's
-    // translation by section id: its file says `from: <text id>`, and gives only the
-    // verses the whole text does not have
+    // translation by section id: its file says `from: <text id>` (or a list of them, for the
+    // Mahābhārata's parvans), and gives only the verses the whole text does not have. A verse
+    // quoted twice ("#2") has the one translation
     const oursHere = oursIn(id);
-    const ours: any = oursHere.from ? { ...oursIn(String(oursHere.from)), ...oursHere } : oursHere;
-    const oursOf = (sid: string): any => (tr[sid] === undefined && sid !== 'source' ? ours[sid] : undefined);
+    const ours: any = oursHere.from ? Object.assign({}, ...[oursHere.from].flat().map((x: any) => oursIn(String(x))), oursHere) : oursHere;
+    const oursOf = (sid: string): any => (tr[sid] === undefined && sid !== 'source' ? ours[sid] ?? (oursHere.from ? ours[sid.replace(/#\d+$/, '')] : undefined) : undefined);
     // Hume prints who speaks a verse in brackets before it ("[Death:]"), and
     // so does the page: the Kaṭha is a dialogue, and its Sanskrit names no
     // speaker

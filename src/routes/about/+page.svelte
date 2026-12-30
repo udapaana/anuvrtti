@@ -225,13 +225,12 @@
 
       <dt>Nīlakaṇṭha's Mahābhārata</dt>
       <dd>
-        the translation under the verses of the Ādi, Sabhā, Vana, Virāṭa, Udyoga, Bhīṣma, Droṇa, Karṇa, Śalya, Sauptika and Strī parvans is the site's own: made from the Sanskrit,
+        the translation under the verses, in all eighteen parvans and in the condensed text, is the site's own: made from the Sanskrit,
         kept close to it, with words it supplies in brackets. It was read with Nīlakaṇṭha's commentary,
         the <i>Bhāratabhāvadīpa</i>, edited by Ramchandrashastri Kinjawadekar (Chitrashala Press, Poona,
         1929), from <a href="https://archive.org/details/wg482" target="_blank" rel="noopener noreferrer"
           >its scan on archive.org</a
-        >; a note marked N. under a verse gives his reading. The words of the other parvans were read
-        with it too.
+        >; a note marked N. under a verse gives his reading. The words were read with it too.
       </dd>
 
       <dt>Ryder's Pañcatantra</dt>
@@ -244,16 +243,6 @@
         ours has his English only where he tells the same thing, and a verse only where his stanza
         is the same verse. Elsewhere there is none. Six pages the scan lacks are read from
         a second copy of the same edition.
-      </dd>
-
-      <dt>Ganguli's Mahābhārata</dt>
-      <dd>
-        the translation under the condensed Mahābhārata's verses is adapted from Kisari Mohan Ganguli,
-        <i>The Mahabharata of Krishna-Dwaipayana Vyasa</i> (Calcutta, 1883–96), from the proofread
-        <a href="https://www.gutenberg.org/ebooks/15474" target="_blank" rel="noopener noreferrer"
-          >Project Gutenberg text</a
-        >; public domain. Ganguli translated the Calcutta edition, and our text is the Southern;
-        the few verses he has no sentence for are left without one.
       </dd>
 
       <dt>GRETIL, through Ambuda</dt>
