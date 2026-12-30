@@ -1240,3 +1240,33 @@ Sanskrit word of 60 random verses before opening the English.
 The fault, of which its finder was not sure, was a verse (84.3) given to Arjuna whose subject is the horse he
 follows. The blemishes were a "but" lost, a wish given as a fact, and four awkward phrases. All are corrected. The
 translators reported 1,277 misprints of the edition with a correction, and they are put right.
+
+## 2026-12-30 · mahabharata-14 to 18, the words
+
+The last five parvans: 60,417 words in 177 chapters. Both readers had Nīlakaṇṭha's notes where we found them.
+With these every word of the eighteen parvans has been read twice.
+
+| parvan | words | first reading, cut or analysis | gloss alone | second reading, cut or analysis | gloss alone |
+|---|---|---|---|---|---|
+| Āśvamedhika | 43,221 | 12.2% | 9.2% | 0.8% | 2.8% |
+| Āśramavāsika | 10,289 | 10.4% | 8.1% | 0.7% | 1.9% |
+| Mausala | 2,750 | 10.3% | 8.4% | 1.2% | 1.6% |
+| Mahāprasthānika | 1,138 | 7.0% | 4.7% | 0.5% | 1.6% |
+| Svargārohaṇa | 3,019 | 11.0% | 8.8% | 0.6% | 2.6% |
+
+**Blind samples.** 45 verses at random from each parvan, 1,889 words in all. The readers were sure of six faults
+and doubted nine words more. All fifteen are corrected.
+
+**What a search showed.** The usual searches found some fifty words at fault in the Āśvamedhika and three in the
+other four. A comparison of every printed word with its analysis found eight misprints still standing and
+analyses that did not fit the print. All are corrected.
+
+**Doubts.** 55 lines, in each parvan's `doubts.txt`.
+
+## 2026-12-30 · "by" for "with" beside सहित
+
+A sample of the Svargārohaṇa showed "by the gods" where सहित makes it "with the gods". The search for this fault had
+looked beside सह, सार्धम्, साकम् and विना, and not beside सहित. It does now. Every place in the whole
+Mahābhārata, the Rāmāyaṇa and the Bhāgavata where an instrumental glossed "by" stands near सहित was read: about 140
+were wrong and are corrected, in `overrides/sahita.fix.yaml` of each text. Those where "by" is right, with a
+passive verb, are left.
