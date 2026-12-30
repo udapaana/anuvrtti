@@ -25,7 +25,8 @@ type Verse = { id: string; tale: string; lines: string[]; cut: string[] };
 const verses: Verse[] = [];
 for (const m of xml.matchAll(/<lg xml:id="SoKs_12\.([\d.]+)" corresp="Vet_(\w+)">([\s\S]*?)<\/lg>\s*(?:<note type="analysis" corresp="#SoKs_12\.([\d.]+)">([\s\S]*?)<\/note>)?/g)) {
   if (m[4] && m[4] !== m[1]) throw new Error(`the cutting of ${m[4]} stands under ${m[1]}`);
-  verses.push({ id: m[1], tale: m[2], lines: linesOf(m[3]), cut: linesOf(m[5] ?? '') });
+  verses.push({ id: m[1] === '1.24' ? '11.24' : m[1], // so numbered in the TEI, between 11.23 and 11.25
+    tale: m[2], lines: linesOf(m[3]), cut: linesOf(m[5] ?? '') });
 }
 const given = [...xml.matchAll(/xml:id="SoKs_12\./g)].length;
 if (given !== verses.length || new Set(verses.map((v) => v.id)).size !== given) throw new Error(`${given} verses in the TEI, ${verses.length} read`);
