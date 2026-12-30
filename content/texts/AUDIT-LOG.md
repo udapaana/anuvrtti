@@ -1192,3 +1192,17 @@ The blemishes were an awkward "too", a question the Sanskrit does not ask, a los
 at the wrong noun, "of many kinds" beside the wrong noun, a note that could be read two ways, and a misprint
 translated silently as what was meant. All are corrected. The translators reported 2,326 misprints of the
 edition with a correction, and they are put right.
+
+## 2026-12-30 · mahabharata-15 to 18, the translation
+
+The Āśramavāsika (41 chapters, 1,185 sections, 436 notes), the Mausala (9 chapters, 318, 157), the
+Mahāprasthānika (3 chapters, 133, 63) and the Svargārohaṇa (6 chapters, 351, 150), read with Nīlakaṇṭha.
+Every chapter was drafted, then checked in place by a second reader. A third, who saw neither pass, wrote
+out the sense of every Sanskrit word of 60 random verses of the four before opening the English.
+
+| sample | verses | with a fault | with a blemish |
+|---|---|---|---|
+| the four together | 60 | 0 | 3 |
+
+The blemishes were an "even" set beside the wrong word, "great" for "great-souled", and "prince" said to a
+king. All are corrected. 486 misprints of the edition are put right.
