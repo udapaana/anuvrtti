@@ -31,7 +31,7 @@ Two more follow it, each longer, and each already retold in the reader:
 
 ## The path
 
-973 readings, in 78 stages: 89 that we had, and the rest written for it. A stage ends when its
+1,047 readings, in 88 stages: 89 that we had, and the rest written for it. A stage ends when its
 passages can be read, not when a date comes.
 
 By stage 10 a reader has seen 109 of the 111 words of the crab's tale. The
@@ -321,7 +321,7 @@ One person has many names, and the words of a verse stand in any order. A story 
 | 168 | rd114 (new) | a thought in a verse |
 | 169 | rd115 (new) | you are our father, you are our mother |
 
-### 16 to 78. The three works
+### 16 to 88. The three works
 
 From here on the path tells three works, one after another, each in the order of its
 own story: the Rāmāyaṇa, the Mahābhārata, the Bhāgavata. The readings of a stage retell
@@ -330,9 +330,10 @@ is from the condensed text, or from the whole one where the condensed text has n
 episode, and the path must have taught at least 80 in a hundred of its running words.
 The Rāmāyaṇa ends with ten readings that are the poem's own verses, word for word.
 
-Stages 20 to 24 and 32 to 35 are there because the condensed texts leave out what a
-reader must know: how Sītā was carried off, who Sugrīva is, whose sons the
-Pāṇḍavas are, and how they won Draupadī.
+Stages 20 to 24, 32 to 34, 36 to 40, 45, 46 and 86 to 88 are there because the condensed texts leave out what a
+reader must know: how Sītā was carried off, who Sugrīva is, how the sea was
+crossed and Rāvaṇa killed, whose sons the Pāṇḍavas are, how they won Draupadī,
+the stories of Sāvitrī and of the lake, and Kṛṣṇa's birth and childhood.
 
 What each reading is for is said once, in `content/path.yaml`.
 
@@ -345,62 +346,72 @@ What each reading is for is said once, in `content/path.yaml`.
 | 20 | The golden deer | Rāmāyaṇa | 15 | Rāvaṇa sends a Rākṣasa in the shape of a deer. | Rāmāyaṇa, condensed, 3.41.3 to 3.41.23 |
 | 21 | Sītā is carried off | Rāmāyaṇa | 18 | Rāma is away, and a stranger comes to the hermitage. | Rāmāyaṇa, condensed, 3.48.25 to 3.52.11 |
 | 22 | The king of the monkeys | Rāmāyaṇa | 15 | Rāma finds a friend who has lost what he has lost. | the whole Rāmāyaṇa, 4.12.19 to 4.12.30 |
-| 23 | The leap | Rāmāyaṇa | 13 | A month to search, and the sea in the way. | — |
-| 24 | The aśoka grove | Rāmāyaṇa | 10 | Hanūmat looks for Sītā in Laṅkā, and thinks how to speak to her. | — |
+| 23 | The leap | Rāmāyaṇa | 14 | A month to search, and the sea in the way. | the whole Rāmāyaṇa, 4.56.9 to 4.56.19 |
+| 24 | The aśoka grove | Rāmāyaṇa | 11 | Hanūmat looks for Sītā in Laṅkā, and thinks how to speak to her. | the whole Rāmāyaṇa, 5.24.40 to 5.24.49 |
 | 25 | Hanūmat finds Sītā | Rāmāyaṇa | 11 | The messenger from Rāma, and her answer. | Rāmāyaṇa, condensed, 5.31.1 to 5.32.6 |
 | 26 | What Rāma is like | Rāmāyaṇa | 18 | Hanūmat describes him, and says how he was sent. | Rāmāyaṇa, condensed, 5.33.2 to 5.33.75+1 |
 | 27 | The ring | Rāmāyaṇa | 13 | Hanūmat gives it to her, and she asks after Rāma. | Rāmāyaṇa, condensed, 5.34.2 to 5.34.42 |
 | 28 | The jewel | Rāmāyaṇa | 12 | Sītā gives Hanūmat a jewel, and a message for Rāma. | Rāmāyaṇa, condensed, 5.36.10 to 5.36.55 |
-| 29 | Vibhīṣaṇa speaks | Rāmāyaṇa | 10 | Rāvaṇa's brother gives him good advice, and is cursed for it. | Rāmāyaṇa, condensed, 6.9.7 to 6.10.13+1 |
-| 30 | One who asks for refuge | Rāmāyaṇa | 13 | Vibhīṣaṇa comes to Rāma, and Rāma receives him. | Rāmāyaṇa, condensed, 6.11.1 to 6.13.9 |
-| 31 | From the poem itself | Rāmāyaṇa | 10 | Verses of the Rāmāyaṇa word for word, from Sītā's wish to go to the forest to Rāma's rule in Ayodhyā. | the whole Rāmāyaṇa, 6.115.33 to 6.115.47 |
-| 32 | Two families | Mahābhārata | 7 | A blind king has a hundred sons, and his brother five. | — |
-| 33 | Droṇa's pupils | Mahābhārata | 13 | Droṇa teaches the princes, and a stranger comes who is Arjuna's equal. | the whole Mahābhārata, 1.142.56x to 1.142.69 |
-| 34 | The house of lac | Mahābhārata | 9 | Duryodhana tries to burn his cousins, and they live hidden in the forest. | the whole Mahābhārata, 1.166.4 to 1.166.15 |
-| 35 | Draupadī | Mahābhārata | 12 | A bow is bent, a bride is won, and the Pāṇḍavas build a city. | the whole Mahābhārata, 1.210.13x to 1.210.25 |
-| 36 | The challenge | Mahābhārata | 14 | Duryodhana cannot bear his cousin's wealth, and Śakuni knows a way. | Mahābhārata, condensed, Sabha 2.76.59 to 2.83.63 |
-| 37 | The stakes | Mahābhārata | 19 | Yudhiṣṭhira stakes his wealth, his brothers, himself, and Draupadī. | Mahābhārata, condensed, Sabha 2.84.3 to 2.88.46 |
-| 38 | Draupadī's question | Mahābhārata | 15 | Did he lose himself first, or her? No one in the hall can answer. | Mahābhārata, condensed, Sabha 2.89.13 to 2.90.25 |
-| 39 | The cloth and the boons | Mahābhārata | 18 | Draupadī is saved, and frees her husbands. | Mahābhārata, condensed, Sabha 2.90.38 to 2.95.17 |
-| 40 | Arjuna chooses | Mahābhārata | 17 | An army, or Kṛṣṇa without weapons. | Mahābhārata, condensed, Udyoga 5.7.4 to 5.7.41 |
-| 41 | Kṛṣṇa asks for peace | Mahābhārata | 14 | Kṛṣṇa speaks in the hall of the Kurus, and the elders speak with him. | Mahābhārata, condensed, Udyoga 5.94.1 to 5.125.21 |
-| 42 | Not a needle's point | Mahābhārata | 15 | Duryodhana will give nothing, and Kṛṣṇa goes back to Yudhiṣṭhira. | Mahābhārata, condensed, Udyoga 5.127.1 to 5.132.34 |
-| 43 | The eve of the war | Mahābhārata | 14 | Kṛṣṇa has failed, and both sides choose a commander. | Mahābhārata, condensed, Udyoga 5.147.1 to 5.196.1 |
-| 44 | The two armies | Mahābhārata | 15 | The laws of the war, a king's grief, and the answer to it. | Mahābhārata, condensed, Bhisma 6.1.26 to 6.22.10 |
-| 45 | Arjuna's despair | Mahābhārata | 16 | He sees his own people in both armies, and will not fight. | Mahābhārata, condensed, Bhisma 6.25.26 to 6.26.47 |
-| 46 | Kṛṣṇa's answer | Mahābhārata | 15 | Work, its fruit, and the one to go to for refuge. | Mahābhārata, condensed, Bhisma 6.27.5 to 6.42.73 |
-| 47 | Yudhiṣṭhira asks leave | Mahābhārata | 17 | Leave asked of the elders, and an offer to Karṇa. | Mahābhārata, condensed, Bhisma 6.43.6 to 6.43.102 |
-| 48 | Kṛṣṇa takes up the wheel | Mahābhārata | 14 | Bhīṣma in battle, and the promise Kṛṣṇa nearly broke. | Mahābhārata, condensed, Bhisma 6.45.8 to 6.59.103 |
-| 49 | The fall of Bhīṣma | Mahābhārata | 16 | How the old man told them the way to slay him, and lay on a bed of arrows. | Mahābhārata, condensed, Bhisma 6.109.34 to 6.120.52 |
-| 50 | Water for Bhīṣma | Mahābhārata | 16 | How Arjuna gave the old man water, and Karṇa came to him alone. | Mahābhārata, condensed, Bhisma 6.121.18 to 6.122.39 |
-| 51 | Abhimanyu | Mahābhārata | 16 | How a boy broke the wheel of an army, and could not come out. | Mahābhārata, condensed, Drona 7.33.18 to 7.49.22 |
-| 52 | Arjuna's vow | Mahābhārata | 14 | How Arjuna came home to a silent camp, and what he swore for the next day. | Mahābhārata, condensed, Drona 7.72.8 to 7.74.35 |
-| 53 | The death of Jayadratha | Mahābhārata | 16 | How Arjuna kept his oath before the sun had set. | Mahābhārata, condensed, Drona 7.87.1 to 7.147.73 |
-| 54 | Karṇa's dart | Mahābhārata | 10 | How the weapon kept for Arjuna was spent on Bhīma's son. | Mahābhārata, condensed, Drona 7.180.33 to 7.180.60 |
-| 55 | The death of Droṇa | Mahābhārata | 16 | How a half-truth made the teacher lay down his weapons. | Mahābhārata, condensed, Drona 7.191.5 to 7.193.54 |
-| 56 | The death of Karṇa | Mahābhārata | 17 | How the wheel sank, and Kṛṣṇa asked where dharma had been. | Mahābhārata, condensed, Karna 8.97.20 to 8.98.50 |
-| 57 | The fall of Duryodhana | Mahābhārata | 18 | How the last king of the Kurus fought alone, and how he fell. | Mahābhārata, condensed, Shalya 9.31.16 to 9.59.47 |
-| 58 | The night raid | Mahābhārata | 17 | What Droṇa's son learned from an owl, and what he did while the camp slept. | Mahābhārata, condensed, Sauptika 10.1.24 to 10.9.58 |
-| 59 | The two weapons | Mahābhārata | 17 | Draupadī asks for a gem, and two weapons that could burn the world are let go. | Mahābhārata, condensed, Sauptika 10.10.1 to 10.16.32 |
-| 60 | The women after the war | Mahābhārata | 19 | The old king crushes a man of iron, Gāndhārī curses Kṛṣṇa, and Kuntī says whose son Karṇa was. | Mahābhārata, condensed, Stri 11.9.8 to 11.27.14 |
-| 61 | Yudhiṣṭhira and Bhīṣma | Mahābhārata | 20 | Yudhiṣṭhira, who has won the war, does not want the kingdom. He is made king, and goes to Bhīṣma on his bed of arrows to learn how a king should rule. | Mahābhārata, condensed, Shanti 12.36.27 to 12.56.33 |
-| 62 | The sons of Pāṇḍu | Mahābhārata | 7 | The Mahābhārata: who they are, and how the story ends. | Mahābhārata, condensed, Mahaprasthanika 17.2.1 to 17.2.26 |
-| 63 | The dog | Mahābhārata | 5 | Whom may one leave, and whom not? | Mahābhārata, condensed, Mahaprasthanika 17.3.1 to 17.3.25 |
-| 64 | Heaven | Mahābhārata | 5 | A man reaches heaven, and asks where his brothers are. | Mahābhārata, condensed, Svargarohana 18.1.4 to 18.2.52 |
-| 65 | Dhruva leaves home | Bhāgavata | 8 | A boy is turned away from his father's lap. | Bhāgavata, condensed, 4.8.8 to 4.8.24 |
-| 66 | Nārada | Bhāgavata | 10 | A seer tells the boy to go home, and the boy will not. | Bhāgavata, condensed, 4.8.25 to 4.8.42 |
-| 67 | The vision | Bhāgavata | 9 | The boy stands on one foot, and Hari comes. | Bhāgavata, condensed, 4.8.51 to 4.9.4 |
-| 68 | The boon | Bhāgavata | 10 | The boy speaks, and Hari gives him his place. | Bhāgavata, condensed, 4.9.5 to 4.9.27 |
-| 69 | The return | Bhāgavata | 12 | The boy goes home, is king, and gives up the seat he wanted. | Bhāgavata, condensed, 4.9.34 to 4.12.38 |
-| 70 | The father's boons | Bhāgavata | 11 | Prahlāda's father asks that nothing may kill him. | Bhāgavata, condensed, 7.1.39 to 7.3.38 |
-| 71 | The conqueror | Bhāgavata | 8 | He takes the three worlds, and the gods hear a voice. | Bhāgavata, condensed, 7.4.1 to 7.4.29 |
-| 72 | The boy at school | Bhāgavata | 14 | His father asks what he has learned. | Bhāgavata, condensed, 7.4.30 to 7.5.24 |
-| 73 | The attempts to kill him | Bhāgavata | 10 | Spears, fire and poison do him no harm. | Bhāgavata, condensed, 7.5.25 to 7.5.55 |
-| 74 | What he taught the boys | Bhāgavata | 15 | Begin now, and love every being. | Bhāgavata, condensed, 7.6.1 to 7.7.55 |
-| 75 | The pillar | Bhāgavata | 11 | The lord of all is in a pillar too. | Bhāgavata, condensed, 7.8.1 to 7.8.19 |
-| 76 | The Man-Lion | Bhāgavata | 9 | Every word of the boon is kept. | Bhāgavata, condensed, 7.8.23 to 7.8.35 |
-| 77 | What he feared | Bhāgavata | 14 | Not the Man-Lion, but the wheel of births. | Bhāgavata, condensed, 7.9.5 to 7.9.50 |
-| 78 | The boons | Bhāgavata | 7 | He asks one thing for himself, and one for his father. | Bhāgavata, condensed, 7.9.52 to 7.10.33 |
+| 29 | Laṅkā burns | Rāmāyaṇa | 9 | Hanūmat lets himself be caught, and the Rākṣasas set fire to his tail. | the whole Rāmāyaṇa, 5.51.1 to 5.51.13 |
+| 30 | Vibhīṣaṇa speaks | Rāmāyaṇa | 10 | Rāvaṇa's brother gives him good advice, and is cursed for it. | Rāmāyaṇa, condensed, 6.9.7 to 6.10.13+1 |
+| 31 | One who asks for refuge | Rāmāyaṇa | 13 | Vibhīṣaṇa comes to Rāma, and Rāma receives him. | Rāmāyaṇa, condensed, 6.11.1 to 6.13.9 |
+| 32 | The bridge | Rāmāyaṇa | 8 | The Ocean will not answer until Rāma takes up his bow. | the whole Rāmāyaṇa, 6.15.4 to 6.15.13 |
+| 33 | Kumbhakarṇa | Rāmāyaṇa | 6 | Rāvaṇa's brother is woken. He says who is in the wrong, and goes out to fight. | the whole Rāmāyaṇa, 6.56.9 to 6.56.18 |
+| 34 | The death of Rāvaṇa | Rāmāyaṇa | 7 | A hundred heads fall, and then one arrow is enough. | the whole Rāmāyaṇa, 6.99.33 to 6.99.43 |
+| 35 | From the poem itself | Rāmāyaṇa | 10 | Verses of the Rāmāyaṇa word for word, from Sītā's wish to go to the forest to Rāma's rule in Ayodhyā. | the whole Rāmāyaṇa, 6.115.33 to 6.115.47 |
+| 36 | Two families | Mahābhārata | 7 | A blind king has a hundred sons, and his brother five. | the whole Mahābhārata, 1.139.9 to 1.139.17 |
+| 37 | Śantanu and the river | Mahābhārata | 8 | A king marries on one condition, and his son gives up a kingdom. | the whole Mahābhārata, 1.105.4 to 1.105.13 |
+| 38 | Droṇa's pupils | Mahābhārata | 13 | Droṇa teaches the princes, and a stranger comes who is Arjuna's equal. | the whole Mahābhārata, 1.142.56x to 1.142.69 |
+| 39 | The house of lac | Mahābhārata | 9 | Duryodhana tries to burn his cousins, and they live hidden in the forest. | the whole Mahābhārata, 1.166.4 to 1.166.15 |
+| 40 | Draupadī | Mahābhārata | 12 | A bow is bent, a bride is won, and the Pāṇḍavas build a city. | the whole Mahābhārata, 1.210.13x to 1.210.25 |
+| 41 | The challenge | Mahābhārata | 14 | Duryodhana cannot bear his cousin's wealth, and Śakuni knows a way. | Mahābhārata, condensed, Sabha 2.76.59 to 2.83.63 |
+| 42 | The stakes | Mahābhārata | 19 | Yudhiṣṭhira stakes his wealth, his brothers, himself, and Draupadī. | Mahābhārata, condensed, Sabha 2.84.3 to 2.88.46 |
+| 43 | Draupadī's question | Mahābhārata | 15 | Did he lose himself first, or her? No one in the hall can answer. | Mahābhārata, condensed, Sabha 2.89.13 to 2.90.25 |
+| 44 | The cloth and the boons | Mahābhārata | 18 | Draupadī is saved, and frees her husbands. | Mahābhārata, condensed, Sabha 2.90.38 to 2.95.17 |
+| 45 | Sāvitrī | Mahābhārata | 8 | She chooses a man who has a year to live, and follows him when Yama takes him. | the whole Mahābhārata, 3.298.45x to 3.298.57 |
+| 46 | The questions at the lake | Mahābhārata | 8 | Four brothers drink without answering. The fifth answers. | the whole Mahābhārata, 3.314.125x to 3.314.136 |
+| 47 | Arjuna chooses | Mahābhārata | 17 | An army, or Kṛṣṇa without weapons. | Mahābhārata, condensed, Udyoga 5.7.4 to 5.7.41 |
+| 48 | Kṛṣṇa asks for peace | Mahābhārata | 14 | Kṛṣṇa speaks in the hall of the Kurus, and the elders speak with him. | Mahābhārata, condensed, Udyoga 5.94.1 to 5.125.21 |
+| 49 | Not a needle's point | Mahābhārata | 15 | Duryodhana will give nothing, and Kṛṣṇa goes back to Yudhiṣṭhira. | Mahābhārata, condensed, Udyoga 5.127.1 to 5.132.34 |
+| 50 | The eve of the war | Mahābhārata | 14 | Kṛṣṇa has failed, and both sides choose a commander. | Mahābhārata, condensed, Udyoga 5.147.1 to 5.196.1 |
+| 51 | The two armies | Mahābhārata | 15 | The laws of the war, a king's grief, and the answer to it. | Mahābhārata, condensed, Bhisma 6.1.26 to 6.22.10 |
+| 52 | Arjuna's despair | Mahābhārata | 16 | He sees his own people in both armies, and will not fight. | Mahābhārata, condensed, Bhisma 6.25.26 to 6.26.47 |
+| 53 | Kṛṣṇa's answer | Mahābhārata | 15 | Work, its fruit, and the one to go to for refuge. | Mahābhārata, condensed, Bhisma 6.27.5 to 6.42.73 |
+| 54 | Yudhiṣṭhira asks leave | Mahābhārata | 17 | Leave asked of the elders, and an offer to Karṇa. | Mahābhārata, condensed, Bhisma 6.43.6 to 6.43.102 |
+| 55 | Kṛṣṇa takes up the wheel | Mahābhārata | 14 | Bhīṣma in battle, and the promise Kṛṣṇa nearly broke. | Mahābhārata, condensed, Bhisma 6.45.8 to 6.59.103 |
+| 56 | The fall of Bhīṣma | Mahābhārata | 16 | How the old man told them the way to slay him, and lay on a bed of arrows. | Mahābhārata, condensed, Bhisma 6.109.34 to 6.120.52 |
+| 57 | Water for Bhīṣma | Mahābhārata | 16 | How Arjuna gave the old man water, and Karṇa came to him alone. | Mahābhārata, condensed, Bhisma 6.121.18 to 6.122.39 |
+| 58 | Abhimanyu | Mahābhārata | 16 | How a boy broke the wheel of an army, and could not come out. | Mahābhārata, condensed, Drona 7.33.18 to 7.49.22 |
+| 59 | Arjuna's vow | Mahābhārata | 14 | How Arjuna came home to a silent camp, and what he swore for the next day. | Mahābhārata, condensed, Drona 7.72.8 to 7.74.35 |
+| 60 | The death of Jayadratha | Mahābhārata | 16 | How Arjuna kept his oath before the sun had set. | Mahābhārata, condensed, Drona 7.87.1 to 7.147.73 |
+| 61 | Karṇa's dart | Mahābhārata | 10 | How the weapon kept for Arjuna was spent on Bhīma's son. | Mahābhārata, condensed, Drona 7.180.33 to 7.180.60 |
+| 62 | The death of Droṇa | Mahābhārata | 16 | How a half-truth made the teacher lay down his weapons. | Mahābhārata, condensed, Drona 7.191.5 to 7.193.54 |
+| 63 | The death of Karṇa | Mahābhārata | 17 | How the wheel sank, and Kṛṣṇa asked where dharma had been. | Mahābhārata, condensed, Karna 8.97.20 to 8.98.50 |
+| 64 | The fall of Duryodhana | Mahābhārata | 18 | How the last king of the Kurus fought alone, and how he fell. | Mahābhārata, condensed, Shalya 9.31.16 to 9.59.47 |
+| 65 | The night raid | Mahābhārata | 17 | What Droṇa's son learned from an owl, and what he did while the camp slept. | Mahābhārata, condensed, Sauptika 10.1.24 to 10.9.58 |
+| 66 | The two weapons | Mahābhārata | 17 | Draupadī asks for a gem, and two weapons that could burn the world are let go. | Mahābhārata, condensed, Sauptika 10.10.1 to 10.16.32 |
+| 67 | The women after the war | Mahābhārata | 19 | The old king crushes a man of iron, Gāndhārī curses Kṛṣṇa, and Kuntī says whose son Karṇa was. | Mahābhārata, condensed, Stri 11.9.8 to 11.27.14 |
+| 68 | Yudhiṣṭhira and Bhīṣma | Mahābhārata | 20 | Yudhiṣṭhira, who has won the war, does not want the kingdom. He is made king, and goes to Bhīṣma on his bed of arrows to learn how a king should rule. | Mahābhārata, condensed, Shanti 12.36.27 to 12.56.33 |
+| 69 | The sons of Pāṇḍu | Mahābhārata | 7 | The Mahābhārata: who they are, and how the story ends. | Mahābhārata, condensed, Mahaprasthanika 17.2.1 to 17.2.26 |
+| 70 | The dog | Mahābhārata | 5 | Whom may one leave, and whom not? | Mahābhārata, condensed, Mahaprasthanika 17.3.1 to 17.3.25 |
+| 71 | Heaven | Mahābhārata | 5 | A man reaches heaven, and asks where his brothers are. | Mahābhārata, condensed, Svargarohana 18.1.4 to 18.2.52 |
+| 72 | Dhruva leaves home | Bhāgavata | 8 | A boy is turned away from his father's lap. | Bhāgavata, condensed, 4.8.8 to 4.8.24 |
+| 73 | Nārada | Bhāgavata | 10 | A seer tells the boy to go home, and the boy will not. | Bhāgavata, condensed, 4.8.25 to 4.8.42 |
+| 74 | The vision | Bhāgavata | 9 | The boy stands on one foot, and Hari comes. | Bhāgavata, condensed, 4.8.51 to 4.9.4 |
+| 75 | The boon | Bhāgavata | 10 | The boy speaks, and Hari gives him his place. | Bhāgavata, condensed, 4.9.5 to 4.9.27 |
+| 76 | The return | Bhāgavata | 12 | The boy goes home, is king, and gives up the seat he wanted. | Bhāgavata, condensed, 4.9.34 to 4.12.38 |
+| 77 | The father's boons | Bhāgavata | 11 | Prahlāda's father asks that nothing may kill him. | Bhāgavata, condensed, 7.1.39 to 7.3.38 |
+| 78 | The conqueror | Bhāgavata | 8 | He takes the three worlds, and the gods hear a voice. | Bhāgavata, condensed, 7.4.1 to 7.4.29 |
+| 79 | The boy at school | Bhāgavata | 14 | His father asks what he has learned. | Bhāgavata, condensed, 7.4.30 to 7.5.24 |
+| 80 | The attempts to kill him | Bhāgavata | 10 | Spears, fire and poison do him no harm. | Bhāgavata, condensed, 7.5.25 to 7.5.55 |
+| 81 | What he taught the boys | Bhāgavata | 15 | Begin now, and love every being. | Bhāgavata, condensed, 7.6.1 to 7.7.55 |
+| 82 | The pillar | Bhāgavata | 11 | The lord of all is in a pillar too. | Bhāgavata, condensed, 7.8.1 to 7.8.19 |
+| 83 | The Man-Lion | Bhāgavata | 9 | Every word of the boon is kept. | Bhāgavata, condensed, 7.8.23 to 7.8.35 |
+| 84 | What he feared | Bhāgavata | 14 | Not the Man-Lion, but the wheel of births. | Bhāgavata, condensed, 7.9.5 to 7.9.50 |
+| 85 | The boons | Bhāgavata | 7 | He asks one thing for himself, and one for his father. | Bhāgavata, condensed, 7.9.52 to 7.10.33 |
+| 86 | The night at Mathurā | Bhāgavata | 8 | A voice says that the eighth child will kill the king, and the eighth child is born. | the whole Bhāgavata, 10.1.54.0 to 10.1.65 |
+| 87 | Yaśodā and the rope | Bhāgavata | 4 | The child eats butter and earth, and is bound to a mortar. | the whole Bhāgavata, 10.9.12 to 10.9.21 |
+| 88 | Kāliya and the hill | Bhāgavata | 6 | Kṛṣṇa dances on the serpent, and holds up a mountain for seven days. | the whole Bhāgavata, 10.16.58 to 10.16.65 |
 
 ## Rules for the path
 
@@ -566,7 +577,7 @@ Rāmāyaṇa has some thirteen, and a few of them are new. A passage a stage ope
 stands at 80 in a hundred or more.
 
 The three works follow one another, so a reader comes to the Rāmāyaṇa with the
-fewest words. At the end of stage 31, where its story ends, the path has shown 73 or
+fewest words. At the end of stage 35, where its story ends, the path has shown 73 or
 74 in a hundred of the running words of books 3 to 6 of the condensed Rāmāyaṇa, and
 64 to 67 of books 4 to 6 of the whole. The chapters the stages have told stand higher: 2.18 at 80, 2.24 at
 79, 5.32 at 79, 6.100 at 79. So a reader who has finished the
