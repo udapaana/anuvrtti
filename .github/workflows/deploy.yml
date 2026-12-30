@@ -98,4 +98,6 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy .svelte-kit/cloudflare --project-name=anuvrtti --commit-dirty=true
+          # --branch: left to guess, wrangler once filed a build of main as the
+          # preview of another branch, and the site stayed as it was.
+          command: pages deploy .svelte-kit/cloudflare --project-name=anuvrtti --commit-dirty=true --branch=main
