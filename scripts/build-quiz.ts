@@ -1785,7 +1785,9 @@ async function main() {
   const krtSpec = new Map<string, { aup: string; gana: string; pre: string; krt: string }>();
   const krtGroups = new Map<string, {
     root: string; affix: string; stemSlp: string;
-    occs: Array<{ form: string; cell: string | null }>;
+    occs: Array<{ form: string; cell: string | null; reading: string }>;
+    /** each dhātupāṭha entry that made one of its forms → how often */
+    from: Map<string, { aup: string; gana: string; krt: string; n: number }>;
   }>();
   let krtResolved = 0, krtAvyaya = 0, krtUnderivable = 0, krtNoSlp = 0, krtNoRoot = 0, krtPlacedNoAgree = 0;
   let krtNamed = 0, krtNameAmbiguous = 0, krtContradicts = 0;
@@ -1915,11 +1917,16 @@ async function main() {
         }
 
         /** File this occurrence under its (root, कृत्) for the प्रयोग section. */
-        function record(affix: string, stemSlp: string, cell: string | null): void {
+        function record(affix: string, stemSlp: string, cell: string | null, spec?: { aup: string; gana: string; krt: string }): void {
           const k = root + '|' + affix;
-          const g = krtGroups.get(k) ?? { root, affix, stemSlp, occs: [] };
+          const g = krtGroups.get(k) ?? { root, affix, stemSlp, occs: [], from: new Map() };
+          if (spec) {
+            const f = g.from.get(spec.aup + '|' + spec.gana) ?? { ...spec, n: 0 };
+            f.n++;
+            g.from.set(spec.aup + '|' + spec.gana, f);
+          }
           if (!g.stemSlp && stemSlp) g.stemSlp = stemSlp;
-          g.occs.push({ form, cell });
+          g.occs.push({ form, cell, reading: r.id });
           krtGroups.set(k, g);
         }
 
@@ -1955,7 +1962,7 @@ async function main() {
                   break outer;
                 }
                 krtSpec.set(root + '|' + krtName(krt, pre) + '|' + pre, { aup, gana, pre, krt });
-                record(krtName(krt, pre), stem, place(stem));
+                record(krtName(krt, pre), stem, place(stem), { aup, gana, krt });
                 /*
                   निष्ठा names a PAIR (1.1.26 क्तक्तवतू निष्ठा) and कृत्य a class of
                   five; the derivation has just said which member this is. Record
@@ -1983,7 +1990,7 @@ async function main() {
             const [[name, stem]] = [...fits];
             krtIndex[key] = name;
             krtNamed++;
-            if (stem) { krtSpec.set(root + '|' + name + '|' + fitSpec.get(name)!.pre, fitSpec.get(name)!); record(name, stem, place(stem)); }
+            if (stem) { krtSpec.set(root + '|' + name + '|' + fitSpec.get(name)!.pre, fitSpec.get(name)!); record(name, stem, place(stem), fitSpec.get(name)!); }
             else { krtAvyaya++; record(name, '', null); }
           } else if (fits.size > 1) krtNameAmbiguous++;
           continue;
@@ -2307,10 +2314,30 @@ async function main() {
       kridantaSparse.push({ subject, linga: null, forms: distinct.size, filled: 0 });
       continue;
     }
+    /*
+      Declined as a kṛdanta, from the root and the affix, and without a
+      preverb: the entry is भू + क्त, so its table is भूतः and not the अभिभूतः
+      its first reading happened to have. The bare stem will not do. Given
+      'गच्छत्' vidyut cannot know the शतृ that brings नुम् (गच्छन्), nor given
+      'दातृ' the तृच् that lengthens (दातारः). Where the readings use two entries
+      of one root, both sets of forms stand (पूर्णः, पूरितः), the commoner first.
+    */
+    const tables: Record<string, Record<string, string[]>> = {};
+    for (const [lgEn, lgDev] of Object.entries(LINGA_DEV)) {
+      const out: Record<string, string[]> = (tables[lgDev] = {});
+      for (const f of [...g.from.values()].sort((a, b) => b.n - a.n))
+        for (const vb of VIBHAKTIS) for (const vc of VACANAS) {
+          try {
+            const got = v.deriveSubantas({ pratipadika: { krdanta: { dhatu: dhatu(f.aup, f.gana), krt: f.krt } }, linga: lgEn, vibhakti: vb, vacana: vc });
+            const cell = (out[VIB_DEV[vb] + '|' + VAC_DEV[vc]] ??= []);
+            for (const p of got) if (!cell.includes(toDeva(p.text))) cell.push(toDeva(p.text));
+          } catch { /* cell not derivable */ }
+        }
+    }
     const grid: Record<string, any[]> = {};
     for (const o of g.occs) {
       if (!o.cell) continue;
-      for (const a of (occByStem.get(g.root) ?? []).filter((x) => x.form === o.form)) {
+      for (const a of (occByStem.get(g.root) ?? []).filter((x) => x.form === o.form && x.reading === o.reading)) {
         (grid[o.cell] ??= []).push({ ...a, ambiguous: false, attested: true });
       }
     }
@@ -2340,12 +2367,8 @@ async function main() {
       grid,
       // Agreement means all three genders are real; show them all, the way a
       // pronoun does.
-      paradigm: paradigmOf(g.stemSlp, 'Pum'),
-      paradigmByLinga: {
-        'पुंलिङ्ग': paradigmOf(g.stemSlp, 'Pum'),
-        'स्त्रीलिङ्ग': paradigmOf(g.stemSlp, 'Stri'),
-        'नपुंसकलिङ्ग': paradigmOf(g.stemSlp, 'Napumsaka')
-      },
+      paradigm: tables['पुंलिङ्ग'],
+      paradigmByLinga: tables,
       unplaced: []
     });
   }
