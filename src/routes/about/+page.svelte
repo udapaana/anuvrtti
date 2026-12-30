@@ -189,14 +189,14 @@
         few verses; our 39 has no counterpart in his book.
       </dd>
 
-      <dt>Tawney's Kathāsaritsāgara</dt>
+      <dt>The Vetāla's tales</dt>
       <dd>
-        the translation under each śloka of the Vetāla tales is adapted from C. H. Tawney,
+        the translation under the verses is the site's own: made from the Sanskrit, kept close to it, with
+        words it supplies in brackets. It was checked against C. H. Tawney's,
         <i>The Kathá Sarit Ságara</i>, vol. 2 (Calcutta, 1884), chapter LXXV, read from the
         <a href="https://archive.org/details/kathsaritsga02somauoft" target="_blank" rel="noopener noreferrer"
           >scan on archive.org</a
-        >; public domain. Tawney writes prose without verse numbers; his sentences are set under the
-        ślokas they translate.
+        >; public domain. Where his English shows that his edition read otherwise, a note says so.
       </dd>
 
       <dt>Śrīdhara's Bhāgavata</dt>
