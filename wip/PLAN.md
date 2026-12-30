@@ -15,3 +15,6 @@ Stage M (ex1417-1424) "Laṅkā burns" WRITTEN in path2/M.txt.
 M: tale 5.51.1-13; order 1417-1422,1425,1423,1424
 Stage N (ex1426-1433, order 1426 1427 1428 1433 1429 1430 1431 1432) "The bridge" WRITTEN; tale 6.15.4-13 or 8-14 (>=80%). Checked with: cd $S; bash voc/mk.sh N; bun voc/pass.ts "<stage before>" ramayana '<chapter regex>' M.src N.src ; SHOW="6.15 from to" shows words lacking.
 Next O Kumbhakarṇa (6.48-55), P Indrajit & Rāvaṇa's death (6.59-99); then Bhāgavata Kṛṣṇa's childhood; Mbh. Then second reader, path.yaml, docs, patterns, check-path.
+WRITTEN & linted: M (after 28 "The jewel"; tale ramayana 5.51.1-13), N (after 30; tale 6.15.4-14), O Kumbhakarṇa ex1434-1439 (tale 6.56.9-18), P ex1440-1446 Rāvaṇa's death (tale 6.99.33-43). Next free id ex1447.
+STILL: path.yaml entries for M N O P; tales for 23 (4.56.9-18), 24, 32; Kṛṣṇa's childhood stages (Bhāg 10); Mbh stage(s); second reader for all (check facts vs the poem, Sanskrit, voice); READER-PATH.md; patterns.yaml; check-path; merge to dev; deploy.
+mk.sh: keep C: before |target ; a verb's ātmanepada is Ā not A; निर् = pre:निस्.

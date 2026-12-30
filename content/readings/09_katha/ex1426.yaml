@@ -1,8 +1,8 @@
 - id: ex1426
   kind: graded
   segment: 300
-  sentence: "रामः सागरस्य तीरे कुशेषु शयानः सागरम् अपूजयत्। तिस्रः रात्रयः गताः। सागरः तु आत्मानम् न अदर्शयत्। ततः रक्तनेत्रः रामः अवदत् — लक्ष्मण, पूजितः अपि सागरः न आगच्छति। क्षमाम् अशक्तिम् मन्यते। धनुः आनय इति।"
-  translation: "Rāma lay on kuśa grass on the shore of the sea and honoured the Ocean. Three nights went by, and the Ocean did not show himself. Then Rāma's eyes turned red. \"I have honoured him, Lakṣmaṇa, and still he does not come. He takes patience for weakness. Bring my bow.\""
+  sentence: "रामः सागरस्य तीरे कुशेषु शयानः सागरम् अपूजयत्। तिस्रः रात्रयः त्रयः दिवसाः च गताः। सागरः तु आत्मानम् न अदर्शयत्। ततः रक्तनेत्रः रामः अवदत् — लक्ष्मण, पूजितः अपि सागरः न आगच्छति। क्षमाम् अशक्तिम् मन्यते। धनुः आनय इति।"
+  translation: "Rāma lay on kuśa grass on the shore of the sea and honoured the Ocean. Three nights and three days went by, and the Ocean did not show himself. Then Rāma's eyes turned red. \"I have honoured him, Lakṣmaṇa, and still he does not come. He takes patience for weakness. Bring my bow.\""
   teaches: "he takes patience for weakness: क्षमाम् अशक्तिम् मन्यते"
   words:
   - form: रामः
@@ -127,6 +127,39 @@
       en: "plural"
     - term: स्त्रीलिङ्ग
       en: "feminine"
+  - form: त्रयः
+    lemma: त्रि
+    gloss: "three"
+    notes:
+    - term: विशेषण
+      en: "it describes a noun"
+    - term: प्रथमा
+      en: "nominative"
+    - term: बहुवचन
+      en: "plural"
+    - term: पुंलिङ्ग
+      en: "masculine"
+    rel:
+    - kind: विशेषण
+      to: 10
+  - form: दिवसाः
+    lemma: दिवस
+    gloss: "days"
+    notes:
+    - term: कर्तृ
+      en: "the doer"
+    - term: प्रथमा
+      en: "nominative"
+    - term: बहुवचन
+      en: "plural"
+    - term: पुंलिङ्ग
+      en: "masculine"
+  - form: च
+    lemma: च
+    gloss: "and"
+    notes:
+    - term: अव्यय
+      en: "\"and\""
   - form: गताः
     lemma: गम्
     gloss: "gone"
@@ -143,8 +176,8 @@
       en: "nominative"
     - term: बहुवचन
       en: "plural"
-    - term: स्त्रीलिङ्ग
-      en: "feminine"
+    - term: पुंलिङ्ग
+      en: "masculine"
   - form: सागरः
     lemma: सागर
     gloss: "the Ocean"
@@ -219,7 +252,7 @@
       en: "masculine"
     rel:
     - kind: विशेषण
-      to: 17
+      to: 20
   - form: रामः
     lemma: राम
     gloss: "Rāma"
@@ -276,7 +309,7 @@
       en: "masculine"
     rel:
     - kind: विशेषण
-      to: 22
+      to: 25
   - form: अपि
     lemma: अपि
     gloss: "also"
