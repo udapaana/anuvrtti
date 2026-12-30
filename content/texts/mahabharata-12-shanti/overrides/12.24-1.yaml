@@ -930,12 +930,12 @@ shanti-12-24-35:
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: born of
     note: "Nīlakaṇṭha: “The fire born of desire is anger, the root of the battle.”"
-  युद्धमग्नि:
+  युद्धमग्निः:
     split:
       - form: युद्धम्
         lemma: युद्ध
-        gloss: battle
         a: प्रथमा एकवचन नपुंसकलिङ्ग
+        gloss: battle
       - form: अग्निः
         lemma: अग्नि
         a: प्रथमा एकवचन पुंलिङ्ग
@@ -1035,7 +1035,7 @@ shanti-12-24-38:
         a: द्वितीया एकवचन स्त्रीलिङ्ग
         gloss: success
 shanti-12-24-39:
-  कृतज्ञ:
+  कृतज्ञः:
     split:
       - form: कृतज्ञः
         lemma: कृतज्ञ
@@ -1047,6 +1047,12 @@ shanti-12-24-39:
         lemma: त्यज्
         a: अव्यय क्त्वा
         gloss: having left
+  कृत्वा:
+    split:
+      - form: कृत्वा
+        lemma: कृ
+        a: अव्यय क्त्वा
+        gloss: having done
   संमतानां:
     split:
       - form: संमतानाम्
@@ -1063,12 +1069,6 @@ shanti-12-24-39:
         lemma: आक्रम्
         a: अव्यय ल्यप्
         gloss: having attained
-  कृत्वा:
-    split:
-      - form: कृत्वा
-        lemma: कृ
-        a: अव्यय क्त्वा
-        gloss: having done
 shanti-12-24-40:
   पालयित्वा:
     split:
@@ -2142,7 +2142,7 @@ shanti-12-25-31:
         gloss: life
         a: द्वितीया एकवचन नपुंसकलिङ्ग
 shanti-12-25-32:
-  धर्ममाहु:
+  धर्ममाहुर्:
     split:
       - form: धर्मम्
         lemma: धर्म
@@ -2177,7 +2177,7 @@ shanti-12-25-33:
         lemma: नय
         a: तृतीया एकवचन पुंलिङ्ग
         gloss: with policy
-  सर्वाल्लोकान्धर्मदृष्ट्यावलोकन्:
+  सर्वाँल्लोकान्धर्मदृष्ट्यावलोकन्:
     split:
       - form: सर्वान्
         lemma: सर्व
@@ -3587,7 +3587,7 @@ shanti-12-26-19:
         a: अव्यय
         gloss: than I
 shanti-12-26-20:
-  यद्वालं:
+  यद्बालं:
     split:
       - form: यत्
         lemma: यद्
@@ -3608,18 +3608,24 @@ shanti-12-26-20:
         a: प्रथमा एकवचन
         gloss: I
 shanti-12-26-21:
-  किल्विषी:
+  बीभत्सुं:
     split:
-      - form: किल्विषी
-        lemma: किल्विषिन्
-        a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: guilty
+      - form: बीभत्सुम्
+        lemma: बीभत्सु
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: Bībhatsu (Arjuna)
   पुण्डरीकाक्षं:
     split:
       - form: पुण्डरीकाक्षम्
         lemma: पुण्डरीकाक्ष
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: the lotus-eyed (Kṛṣṇa)
+  किल्बिषी:
+    split:
+      - form: किल्बिषी
+        lemma: किल्बिषिन्
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: guilty
 shanti-12-26-23:
   सोऽहमागस्करः:
     split:
@@ -4690,12 +4696,12 @@ shanti-12-27-25:
         lemma: आपद्
         a: प्रथमा बहुवचन स्त्रीलिङ्ग
         gloss: calamities
-  विषमाः:
+  विषम्:
     split:
-      - form: विषमाः
-        lemma: विषम
-        a: प्रथमा बहुवचन स्त्रीलिङ्ग
-        gloss: dire
+      - form: विषम्
+        lemma: विष
+        a: प्रथमा एकवचन नपुंसकलिङ्ग
+        gloss: poison
   जन्तोरुच्चाच्च:
     split:
       - form: जन्तोः
@@ -4850,7 +4856,7 @@ shanti-12-27-32:
         a: तृतीया एकवचन पुंलिङ्ग
         gloss: by time
 shanti-12-27-33:
-  चन्द्रादित्यावहः:
+  चन्द्रादित्यावहःक्षपे:
     split:
       - form: चन्द्र
         lemma: चन्द्र
@@ -4862,10 +4868,8 @@ shanti-12-27-33:
         gloss: and sun
       - form: अहः
         lemma: अहन्
-        a: द्वितीया एकवचन नपुंसकलिङ्ग
+        member: true
         gloss: day
-  क्षपे:
-    split:
       - form: क्षपे
         lemma: क्षपा
         a: द्वितीया द्विवचन स्त्रीलिङ्ग
@@ -5156,7 +5160,7 @@ shanti-12-27-43:
         lemma: पितृदैवत्य
         gloss: sacred to the Fathers
         a: द्वितीया एकवचन नपुंसकलिङ्ग
-  विद्वान्विधिवत्रिवर्गं:
+  विद्वान्विधिवत्त्रिवर्गं:
     split:
       - form: विद्वान्
         lemma: विद्वस्
@@ -5623,7 +5627,7 @@ shanti-12-27-58:
         lemma: आमन्त्र्
         a: अव्यय ल्यप्
         gloss: having taken leave of
-  विशुद्धबुद्धि:
+  विशुद्धबुद्धिर्:
     split:
       - form: विशुद्ध
         lemma: विशुद्ध
@@ -5631,8 +5635,8 @@ shanti-12-27-58:
         gloss: pure
       - form: बुद्धिः
         lemma: बुद्धि
-        gloss: mind
         a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: mind
   ययौ:
     split:
       - form: ययौ
@@ -5714,6 +5718,20 @@ shanti-12-28-5:
         lemma: गोविन्द
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: Govinda (Kṛṣṇa)
+  चाभ्यधिकोऽर्जुनात्:
+    split:
+      - form: च
+        lemma: च
+        a: अव्यय
+        gloss: and
+      - form: अभ्यधिकः
+        lemma: अभ्यधिक
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: superior
+      - form: अर्जुनात्
+        lemma: अर्जुन
+        a: पञ्चमी एकवचन पुंलिङ्ग
+        gloss: from Arjuna
 shanti-12-28-6:
   संप्रगृह्य:
     split:
@@ -6684,7 +6702,7 @@ shanti-12-28-63:
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: Soma
 shanti-12-28-64:
-  अजयद्वाहुवीर्येण:
+  अजयद्बाहुवीर्येण:
     split:
       - form: अजयत्
         lemma: जि
@@ -7371,6 +7389,12 @@ shanti-12-28-98:
         lemma: पुरोगम
         a: द्वितीया बहुवचन पुंलिङ्ग
         gloss: led by
+  पूरुं:
+    split:
+      - form: पूरुम्
+        lemma: पूरु
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: Pūru (a son's name)
   राज्येऽभिषिच्याथ:
     split:
       - form: राज्ये
@@ -7807,16 +7831,16 @@ shanti-12-28-124:
         a: सप्तमी एकवचन नपुंसकलिङ्ग
         gloss: in the assembly
 shanti-12-28-125:
-  ब्राह्मणान्संप्रपद्य:
+  ब्राह्मणान्संप्रपद्यते:
     split:
       - form: ब्राह्मणान्
         lemma: ब्राह्मण
         a: द्वितीया बहुवचन पुंलिङ्ग
         gloss: brahmins
-      - form: संप्रपद्य
+      - form: संप्रपद्यते
         lemma: संप्रपद्
-        a: अव्यय ल्यप्
-        gloss: having approached
+        a: लट् प्रथमपुरुष एकवचन आत्मनेपद
+        gloss: he approaches
     note: Nīlakaṇṭha reads the end as one verb, saṃprapadyate, “he approaches the brahmins”.
 shanti-12-28-126:
   अन्वाहार्योपकरणं:
@@ -8113,6 +8137,16 @@ shanti-12-28-143:
         lemma: ब्राह्मण
         a: चतुर्थी बहुवचन पुंलिङ्ग
         gloss: to brahmins
+  योऽश्वमेधे:
+    split:
+      - form: यः
+        lemma: यद्
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: who, which
+      - form: अश्वमेधे
+        lemma: अश्वमेध
+        a: सप्तमी एकवचन पुंलिङ्ग
+        gloss: at the horse-sacrifice
 shanti-12-28-145:
   ध्यायसे:
     split:
@@ -8286,6 +8320,16 @@ shanti-12-28-148:
         a: विधिलिङ् उत्तमपुरुष एकवचन परस्मैपद
         gloss: I would obtain
 shanti-12-28-149:
+  शयितोऽयं:
+    split:
+      - form: शयितः
+        lemma: शयित
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: lying (dead)
+      - form: अयम्
+        lemma: इदम्
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: this one, he
   विजातः:
     split:
       - form: विजातः
@@ -8334,16 +8378,6 @@ shanti-12-28-149:
         lemma: वर्षसहस्रिन्
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: living a thousand years
-  शयितोयं:
-    split:
-      - form: शयितः
-        lemma: शयित
-        a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: lying (dead)
-      - form: अयम्
-        lemma: इदम्
-        a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: this one, he
 shanti-12-29-1:
   काञ्चनष्ठीवी:
     split:
