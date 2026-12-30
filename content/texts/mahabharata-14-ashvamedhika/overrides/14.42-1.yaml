@@ -36,7 +36,7 @@ Azvamedhika-14-42-2:
       - form: गन्ध
         lemma: गन्ध
         member: true
-        gloss: perfume
+        gloss: smell
       - form: क्रियासु
         lemma: क्रिया
         a: सप्तमी बहुवचन स्त्रीलिङ्ग
@@ -173,6 +173,12 @@ Azvamedhika-14-42-6:
         lemma: संज्ञित
         gloss: named
         a: प्रथमा बहुवचन स्त्रीलिङ्ग
+  रसो:
+    split:
+      - form: रसः
+        lemma: रस
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: taste
 Azvamedhika-14-42-7:
   ह्यकिञ्चनाः:
     split:
@@ -638,7 +644,8 @@ Azvamedhika-14-42-24:
       - form: ब्रह्मयोनिः
         lemma: ब्रह्मयोनि
         a: प्रथमा एकवचन स्त्रीलिङ्ग
-        gloss: having its source in Brahman
+        gloss: the source of Brahman
+    note: "Nīlakaṇṭha: “birth as a brahmin, the place where Brahman is found.”"
   यत्पुण्यमित्येष:
     split:
       - form: यत्
@@ -1116,11 +1123,11 @@ Azvamedhika-14-42-43:
       - form: इन्द्रियाणि
         lemma: इन्द्रिय
         gloss: senses
-        a: द्वितीया बहुवचन नपुंसकलिङ्ग
+        a: प्रथमा बहुवचन नपुंसकलिङ्ग
       - form: इन्द्रियार्थाः
         lemma: इन्द्रियार्थ
         gloss: objects of the senses
-        a: द्वितीया बहुवचन पुंलिङ्ग
+        a: प्रथमा बहुवचन पुंलिङ्ग
       - form: च
         lemma: च
         a: अव्यय
@@ -1130,19 +1137,25 @@ Azvamedhika-14-42-43:
       - form: महाभूतानि
         lemma: महाभूत
         gloss: the great elements
-        a: द्वितीया बहुवचन नपुंसकलिङ्ग
+        a: प्रथमा बहुवचन नपुंसकलिङ्ग
   पञ्च:
     split:
       - form: पञ्च
         lemma: पञ्चन्
         gloss: five
-        a: द्वितीया बहुवचन नपुंसकलिङ्ग
+        a: प्रथमा बहुवचन नपुंसकलिङ्ग
   सम्प्रधारयेत्:
     split:
       - form: सम्प्रधारयेत्
         lemma: संप्रधृ
         a: विधिलिङ् प्रथमपुरुष एकवचन परस्मैपद णिच्
         gloss: should determine
+  संधाय:
+    split:
+      - form: संधाय
+        lemma: संधा
+        a: अव्यय ल्यप्
+        gloss: having considered
 Azvamedhika-14-42-44:
   सर्वस्मिन्न:
     split:
@@ -1201,11 +1214,11 @@ Azvamedhika-14-42-46:
       - form: गुण
         lemma: गुण
         member: true
-        gloss: quality
+        gloss: virtue
       - form: अगुणम्
         lemma: अगुण
         a: द्वितीया एकवचन नपुंसकलिङ्ग
-        gloss: absence of quality
+        gloss: no virtue
       - form: अनासङ्गम्
         lemma: अनासङ्ग
         a: द्वितीया एकवचन नपुंसकलिङ्ग
@@ -1218,6 +1231,7 @@ Azvamedhika-14-42-46:
         lemma: अनन्तर
         a: द्वितीया एकवचन नपुंसकलिङ्ग
         gloss: without interval
+    note: "Nīlakaṇṭha: “conduct in which virtues such as learning count as no virtues, because they lead to pride.”"
   एतद्ब्राह्मणजं:
     split:
       - form: एतत्
@@ -1334,7 +1348,7 @@ Azvamedhika-14-42-52:
       - form: गन्ध
         lemma: गन्ध
         member: true
-        gloss: perfume
+        gloss: smell
       - form: धरा
         lemma: धर
         a: प्रथमा एकवचन स्त्रीलिङ्ग
@@ -1398,6 +1412,8 @@ Azvamedhika-14-42-53:
         lemma: नवद्वार
         gloss: having nine doors
         a: प्रथमा एकवचन नपुंसकलिङ्ग
+  द्विदैवतम्:
+    note: "Nīlakaṇṭha: “the two deities are the individual self and the supreme Lord.”"
 Azvamedhika-14-42-54:
   रजस्वलमथादृश्यं:
     split:
@@ -1460,8 +1476,9 @@ Azvamedhika-14-42-55:
         gloss: this
       - form: सत्त्वम्
         lemma: सत्त्व
-        a: प्रथमा एकवचन नपुंसकलिङ्ग
-        gloss: existence
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
+        gloss: the intellect
+    note: "Nīlakaṇṭha: “sattva here is the intellect.”"
   लोकेऽस्मिन्कालचक्रं:
     split:
       - form: लोके
@@ -1655,6 +1672,12 @@ Azvamedhika-14-42-60:
         lemma: आत्मन्
         a: सप्तमी एकवचन पुंलिङ्ग
         gloss: in the self
+  मनो:
+    split:
+      - form: मनः
+        lemma: मनस्
+        gloss: mind
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
 Azvamedhika-14-42-61:
   द्रक्ष्यत्यात्मानमात्मनि:
     split:
@@ -1691,6 +1714,12 @@ Azvamedhika-14-42-62:
         lemma: रूप
         a: द्वितीया बहुवचन नपुंसकलिङ्ग
         gloss: forms
+  प्रजापतिः:
+    split:
+      - form: प्रजापतिः
+        lemma: प्रजापति
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: Prajāpati, lord of creatures
 Azvamedhika-14-43-1:
   वाहनानां:
     split:
@@ -1698,6 +1727,18 @@ Azvamedhika-14-43-1:
         lemma: वाहन
         a: षष्ठी बहुवचन नपुंसकलिङ्ग
         gloss: of mounts
+  मध्यमो:
+    split:
+      - form: मध्यमः
+        lemma: मध्यम
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: middle
+  गुणः:
+    split:
+      - form: गुणः
+        lemma: गुण
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: guṇa (rajas)
 Azvamedhika-14-43-2:
   पशूनां:
     split:
@@ -1717,6 +1758,12 @@ Azvamedhika-14-43-2:
         lemma: पुरुष
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: the male
+  गवां:
+    split:
+      - form: गवाम्
+        lemma: गो
+        gloss: of cows
+        a: षष्ठी बहुवचन स्त्रीलिङ्ग
 Azvamedhika-14-43-3:
   शिंशपा:
     split:
@@ -1813,6 +1860,12 @@ Azvamedhika-14-43-7:
         lemma: अम्भस्
         a: षष्ठी बहुवचन नपुंसकलिङ्ग
         gloss: of the waters
+  यमः:
+    split:
+      - form: यमः
+        lemma: यम
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: Yama (god of death)
 Azvamedhika-14-43-8:
   अर्कोऽधिपतिरुष्णानां:
     split:
@@ -1828,6 +1881,12 @@ Azvamedhika-14-43-8:
         lemma: उष्ण
         a: षष्ठी बहुवचन नपुंसकलिङ्ग
         gloss: of hot things
+  ब्राह्मणानां:
+    split:
+      - form: ब्राह्मणानाम्
+        lemma: ब्राह्मण
+        a: षष्ठी बहुवचन पुंलिङ्ग
+        gloss: of brahmins
 Azvamedhika-14-43-9:
   त्वष्टाऽधिनां:
     split:
@@ -1839,6 +1898,18 @@ Azvamedhika-14-43-9:
         lemma: अधि
         a: षष्ठी बहुवचन पुंलिङ्ग
         gloss: of the overlords
+  पतिः:
+    split:
+      - form: पतिः
+        lemma: पति
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: lord
+  पतिः#2:
+    split:
+      - form: पतिः
+        lemma: पति
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: lord
 Azvamedhika-14-43-10:
   वेदानामृच:
     split:
@@ -1850,6 +1921,16 @@ Azvamedhika-14-43-10:
         lemma: ऋच्
         a: प्रथमा बहुवचन स्त्रीलिङ्ग
         gloss: the verses of the Ṛgveda
+  दिशामुदीची:
+    split:
+      - form: दिशाम्
+        lemma: दिश्
+        a: षष्ठी बहुवचन स्त्रीलिङ्ग
+        gloss: of the quarters
+      - form: उदीची
+        lemma: उदीची
+        a: प्रथमा एकवचन स्त्रीलिङ्ग
+        gloss: the north
 Azvamedhika-14-43-11:
   सर्वरत्नानां:
     split:
@@ -1907,7 +1988,7 @@ Azvamedhika-14-43-15:
       - form: भग
         lemma: भग
         member: true
-        gloss: Bhaga
+        gloss: sexual love
       - form: देव
         lemma: देव
         member: true
@@ -1915,7 +1996,8 @@ Azvamedhika-14-43-15:
       - form: अनुयातानाम्
         lemma: अनुयात
         a: षष्ठी बहुवचन स्त्रीलिङ्ग
-        gloss: of those attended by
+        gloss: of those followed
+    note: "Nīlakaṇṭha: “the bhagadevas are men of desire, and the women are those they follow.”"
 Azvamedhika-14-43-16:
   देवीं:
     split:
@@ -1954,6 +2036,12 @@ Azvamedhika-14-43-19:
         lemma: लोक
         a: सप्तमी एकवचन पुंलिङ्ग
         gloss: in the world
+  साधवः:
+    split:
+      - form: साधवः
+        lemma: साधु
+        a: प्रथमा बहुवचन पुंलिङ्ग
+        gloss: good men
 Azvamedhika-14-43-20:
   द्विजर्षभाः:
     split:
@@ -1982,6 +2070,12 @@ Azvamedhika-14-43-21:
         lemma: लक्षण
         a: प्रथमा एकवचन स्त्रीलिङ्ग
         gloss: marked by
+  धर्मो:
+    split:
+      - form: धर्मः
+        lemma: धर्म
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: dharma
 Azvamedhika-14-43-22:
   शब्दलक्षणमाकाशं:
     split:
@@ -2003,13 +2097,19 @@ Azvamedhika-14-43-22:
         lemma: लक्षण
         gloss: marked by
         a: प्रथमा बहुवचन स्त्रीलिङ्ग
+  ज्योतिषां:
+    split:
+      - form: ज्योतिषाम्
+        lemma: ज्योतिस्
+        a: षष्ठी बहुवचन नपुंसकलिङ्ग
+        gloss: of light
 Azvamedhika-14-43-23:
   गन्धलक्षणा:
     split:
       - form: गन्ध
         lemma: गन्ध
         member: true
-        gloss: perfume
+        gloss: smell
       - form: लक्षणा
         lemma: लक्षण
         a: प्रथमा एकवचन स्त्रीलिङ्ग
@@ -2075,6 +2175,12 @@ Azvamedhika-14-43-24:
         lemma: व्यवसो
         a: लट् प्रथमपुरुष एकवचन परस्मैपद
         gloss: determines
+  चिन्ता:
+    split:
+      - form: चिन्ता
+        lemma: चिन्ता
+        a: प्रथमा एकवचन स्त्रीलिङ्ग
+        gloss: thought
 Azvamedhika-14-43-25:
   बुद्धिर्हि:
     split:
@@ -2092,6 +2198,17 @@ Azvamedhika-14-43-25:
         lemma: व्यवसाय
         a: तृतीया एकवचन पुंलिङ्ग
         gloss: by determination
+  साधुलक्षणम्:
+    split:
+      - form: साधु
+        lemma: साधु
+        member: true
+        gloss: the good one (the Person)
+      - form: लक्षणम्
+        lemma: लक्षण
+        a: प्रथमा एकवचन नपुंसकलिङ्ग
+        gloss: mark
+    note: "Nīlakaṇṭha: “the good one is the Person, whose mark is that nothing else makes him manifest.”"
 Azvamedhika-14-43-26:
   ज्ञानं:
     split:
@@ -2119,6 +2236,16 @@ Azvamedhika-14-43-26:
         lemma: इह
         a: अव्यय
         gloss: here, in this world
+  संन्यासलक्षणम्:
+    split:
+      - form: संन्यास
+        lemma: संन्यास
+        member: true
+        gloss: renunciation
+      - form: लक्षणम्
+        lemma: लक्षण
+        a: प्रथमा एकवचन नपुंसकलिङ्ग
+        gloss: marked by
 Azvamedhika-14-43-27:
   गतिम्:
     split:
@@ -2167,6 +2294,12 @@ Azvamedhika-14-43-28:
         lemma: अतस्
         a: अव्यय
         gloss: from this
+  गुणानां:
+    split:
+      - form: गुणानाम्
+        lemma: गुण
+        a: षष्ठी बहुवचन पुंलिङ्ग
+        gloss: of the qualities
 Azvamedhika-14-43-29:
   घ्राणेन:
     split:
@@ -2188,6 +2321,26 @@ Azvamedhika-14-43-29:
         lemma: च
         a: अव्यय
         gloss: and
+  पार्थिवो:
+    split:
+      - form: पार्थिवः
+        lemma: पार्थिव
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: of earth
+  वायुर्गन्धज्ञाने:
+    split:
+      - form: वायुः
+        lemma: वायु
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: wind
+      - form: गन्ध
+        lemma: गन्ध
+        member: true
+        gloss: smell
+      - form: ज्ञाने
+        lemma: ज्ञान
+        a: सप्तमी एकवचन नपुंसकलिङ्ग
+        gloss: in knowledge
 Azvamedhika-14-43-30:
   धातू:
     split:
@@ -2209,6 +2362,12 @@ Azvamedhika-14-43-30:
         lemma: च
         a: अव्यय
         gloss: and
+  रसो:
+    split:
+      - form: रसः
+        lemma: रस
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: taste
 Azvamedhika-14-43-31:
   तेजसस्तु:
     split:
@@ -2420,6 +2579,12 @@ Azvamedhika-14-43-37:
         lemma: लीन
         gloss: hidden
         a: द्वितीया एकवचन नपुंसकलिङ्ग
+  गुणानां:
+    split:
+      - form: गुणानाम्
+        lemma: गुण
+        a: षष्ठी बहुवचन पुंलिङ्ग
+        gloss: of the guṇas
 Azvamedhika-14-43-38:
   पुरुषस्तद्विजानीते:
     split:
@@ -2484,6 +2649,12 @@ Azvamedhika-14-43-39:
         lemma: आत्मन्
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: the self
+  गुणा:
+    split:
+      - form: गुणाः
+        lemma: गुण
+        a: प्रथमा बहुवचन पुंलिङ्ग
+        gloss: the guṇas
 Azvamedhika-14-43-40:
   सत्यं:
     split:
@@ -2507,6 +2678,12 @@ Azvamedhika-14-43-40:
         lemma: महत्
         gloss: great
         a: प्रथमा एकवचन नपुंसकलिङ्ग
+  गुणानां:
+    split:
+      - form: गुणानाम्
+        lemma: गुण
+        a: षष्ठी बहुवचन पुंलिङ्ग
+        gloss: of the guṇas
 Azvamedhika-14-43-41:
   क्षेत्रज्ञं:
     split:
@@ -2683,6 +2860,12 @@ Azvamedhika-14-44-4:
         lemma: परम्
         a: अव्यय
         gloss: after
+  गुणः:
+    split:
+      - form: गुणः
+        lemma: गुण
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: quality
 Azvamedhika-14-44-6:
   प्राण:
     split:
@@ -2704,6 +2887,12 @@ Azvamedhika-14-44-6:
         lemma: नियत
         a: प्रथमा एकवचन नपुंसकलिङ्ग
         gloss: fixed
+  वचसां:
+    split:
+      - form: वचसाम्
+        lemma: वचस्
+        a: षष्ठी बहुवचन नपुंसकलिङ्ग
+        gloss: of words
 Azvamedhika-14-44-7:
   च्छन्दसामादिः:
     split:
@@ -2757,7 +2946,7 @@ Azvamedhika-14-44-8:
       - form: उत्तमम्
         lemma: उत्तम
         a: प्रथमा एकवचन नपुंसकलिङ्ग
-        gloss: excellent
+        gloss: best
   प्रसर्पिणां:
     split:
       - form: प्रसर्पिणाम्
@@ -2785,6 +2974,12 @@ Azvamedhika-14-44-9:
         lemma: युग
         a: षष्ठी बहुवचन नपुंसकलिङ्ग
         gloss: of the ages
+  सर्वेषां:
+    split:
+      - form: सर्वेषाम्
+        lemma: सर्व
+        gloss: of all
+        a: षष्ठी बहुवचन नपुंसकलिङ्ग
 Azvamedhika-14-44-10:
   सर्वेषां:
     split:
@@ -2796,8 +2991,8 @@ Azvamedhika-14-44-10:
     split:
       - form: द्रवाणाम्
         lemma: द्रव
-        a: षष्ठी बहुवचन पुंलिङ्ग
         gloss: of liquids
+        a: षष्ठी बहुवचन नपुंसकलिङ्ग
   पेयानामाप:
     split:
       - form: पेयानाम्
@@ -2808,6 +3003,12 @@ Azvamedhika-14-44-10:
         lemma: अप्
         a: प्रथमा बहुवचन स्त्रीलिङ्ग
         gloss: waters
+  सर्वेषां#2:
+    split:
+      - form: सर्वेषाम्
+        lemma: सर्व
+        gloss: of all
+        a: षष्ठी बहुवचन नपुंसकलिङ्ग
 Azvamedhika-14-44-11:
   स्थावराणां:
     split:
@@ -2869,7 +3070,7 @@ Azvamedhika-14-44-12:
       - form: आत्मा
         lemma: आत्मन्
         a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: the self
+        gloss: whose self
   संस्मृतः:
     split:
       - form: संस्मृतः
@@ -2945,6 +3146,7 @@ Azvamedhika-14-44-15:
         lemma: ईश्वर
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: lord
+    note: "Nīlakaṇṭha: “the Lord here is Rudra.”"
 Azvamedhika-14-44-16:
   यस्मात्त्रैलोक्ये:
     split:
@@ -3035,11 +3237,11 @@ Azvamedhika-14-44-18:
       - form: दुःखस्य
         lemma: दुःख
         a: षष्ठी एकवचन नपुंसकलिङ्ग
-        gloss: pain, sorrow, suffering
+        gloss: of sorrow
       - form: अन्तम्
         lemma: अन्त
-        gloss: end
         a: प्रथमा एकवचन नपुंसकलिङ्ग
+        gloss: end
   सुखम्:
     split:
       - form: सुखम्
@@ -3711,6 +3913,12 @@ Azvamedhika-14-45-13:
         lemma: आश्रम
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: stages of life
+  ब्रह्मचारी:
+    split:
+      - form: ब्रह्मचारी
+        lemma: ब्रह्मचारिन्
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: the student
 Azvamedhika-14-45-14:
   लोकेऽस्मिन्नाश्रमः:
     split:
@@ -3746,6 +3954,16 @@ Azvamedhika-14-45-14:
         lemma: श्रेयस्
         a: प्रथमा एकवचन नपुंसकलिङ्ग
         gloss: the good
+  कश्चिदिह:
+    split:
+      - form: कश्चित्
+        lemma: कश्चित्
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: any
+      - form: इह
+        lemma: इह
+        a: अव्यय
+        gloss: here, in this world
 Azvamedhika-14-45-15:
   पूर्वं:
     split:
@@ -3820,6 +4038,12 @@ Azvamedhika-14-45-18:
         lemma: पाणिपादचपल
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: restless with hands and feet
+  गोचरः:
+    split:
+      - form: गोचरः
+        lemma: गोचर
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: proper domain
 Azvamedhika-14-45-19:
   यमदानाभ्यां:
     split:
@@ -3916,6 +4140,12 @@ Azvamedhika-14-45-23:
         lemma: अपि
         a: अव्यय
         gloss: even, also
+  ब्राह्मणानां:
+    split:
+      - form: ब्राह्मणानाम्
+        lemma: ब्राह्मण
+        a: षष्ठी बहुवचन पुंलिङ्ग
+        gloss: of brahmins
 Azvamedhika-14-45-24:
   शेषाणि:
     split:
@@ -4025,6 +4255,12 @@ Azvamedhika-14-45-26:
         lemma: स्वर्ग
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: heaven
+  युक्तो:
+    split:
+      - form: युक्तः
+        lemma: युक्त
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: disciplined
 Azvamedhika-14-46-1:
   एवमेतेन:
     split:
@@ -4077,6 +4313,12 @@ Azvamedhika-14-46-2:
         lemma: युक्त
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: engaged in
+  गुरोः:
+    split:
+      - form: गुरोः
+        lemma: गुरु
+        a: षष्ठी एकवचन पुंलिङ्ग
+        gloss: of the teacher
 Azvamedhika-14-46-3:
   हविष्यभैक्ष्यभुक्:
     split:
@@ -4098,6 +4340,12 @@ Azvamedhika-14-46-3:
         lemma: स्थानासनविहारवत्
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: who stands, sits and moves about (as prescribed)
+  गुरुणा:
+    split:
+      - form: गुरुणा
+        lemma: गुरु
+        a: तृतीया एकवचन पुंलिङ्ग
+        gloss: by the teacher
 Azvamedhika-14-46-4:
   पालाशमेव:
     split:
@@ -4109,6 +4357,12 @@ Azvamedhika-14-46-4:
         lemma: एव
         a: अव्यय
         gloss: just, only, indeed
+  दण्डं:
+    split:
+      - form: दण्डम्
+        lemma: दण्ड
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: staff
 Azvamedhika-14-46-5:
   क्षौमं:
     split:
@@ -4196,6 +4450,12 @@ Azvamedhika-14-46-8:
         lemma: जाति
         a: सप्तमी बहुवचन स्त्रीलिङ्ग
         gloss: in births
+  युक्तो:
+    split:
+      - form: युक्तः
+        lemma: युक्त
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: disciplined
 Azvamedhika-14-46-9:
   प्रव्रजितो:
     split:
@@ -4274,6 +4534,16 @@ Azvamedhika-14-46-12:
         lemma: वायु
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: air
+  यथादीक्षमतन्द्रितः:
+    split:
+      - form: यथादीक्षम्
+        lemma: यथादीक्षम्
+        a: अव्यय
+        gloss: according to his consecration
+      - form: अतन्द्रितः
+        lemma: अतन्द्रित
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: unwearied, alert
 Azvamedhika-14-46-13:
   यद्भक्षः:
     split:
@@ -4295,6 +4565,36 @@ Azvamedhika-14-46-13:
         lemma: ततस्
         a: अव्यय
         gloss: from that
+  समूलफलशाकाद्यैरर्चेदतिथिमागतम्:
+    split:
+      - form: स
+        lemma: स
+        member: true
+        gloss: with
+      - form: मूलफल
+        lemma: मूलफल
+        member: true
+        gloss: roots and fruits
+      - form: शाक
+        lemma: शाक
+        member: true
+        gloss: vegetable
+      - form: आद्यैः
+        lemma: आद्य
+        a: तृतीया बहुवचन पुंलिङ्ग
+        gloss: and others
+      - form: अर्चेत्
+        lemma: अर्च्
+        a: विधिलिङ् प्रथमपुरुष एकवचन परस्मैपद
+        gloss: should honour
+      - form: अतिथिम्
+        lemma: अतिथि
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: guest
+      - form: आगतम्
+        lemma: आगम्
+        a: द्वितीया एकवचन पुंलिङ्ग क्त
+        gloss: come
 Azvamedhika-14-46-14:
   देवतातिथिपूर्वं:
     split:
@@ -4354,6 +4654,18 @@ Azvamedhika-14-46-16:
         lemma: स्वर्ग
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: heaven
+  दक्षो:
+    split:
+      - form: दक्षः
+        lemma: दक्ष
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: skilled
+  युक्तो:
+    split:
+      - form: युक्तः
+        lemma: युक्त
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: disciplined
 Azvamedhika-14-46-17:
   वृत्तिमाश्रयेत्:
     split:
@@ -4365,6 +4677,12 @@ Azvamedhika-14-46-17:
         lemma: आश्रि
         a: विधिलिङ् प्रथमपुरुष एकवचन परस्मैपद
         gloss: should take refuge in
+  ब्रह्मचारी:
+    split:
+      - form: ब्रह्मचारी
+        lemma: ब्रह्मचारिन्
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: the student
 Azvamedhika-14-46-18:
   सर्वभूतेभ्यो:
     split:
@@ -4508,7 +4826,7 @@ Azvamedhika-14-46-21:
       - form: चरेत्
         lemma: चर्
         a: विधिलिङ् प्रथमपुरुष एकवचन परस्मैपद
-        gloss: should practise
+        gloss: should go for
       - form: भैक्ष्यम्
         lemma: भैक्ष्य
         a: द्वितीया एकवचन नपुंसकलिङ्ग
@@ -4576,6 +4894,12 @@ Azvamedhika-14-46-24:
         lemma: अन्न
         a: द्वितीया एकवचन नपुंसकलिङ्ग
         gloss: food
+  वृत्तिं:
+    split:
+      - form: वृत्तिम्
+        lemma: वृत्ति
+        a: द्वितीया एकवचन स्त्रीलिङ्ग
+        gloss: livelihood
 Azvamedhika-14-46-25:
   सन्निकाशयेद्धर्मं:
     split:
@@ -4629,6 +4953,22 @@ Azvamedhika-14-46-27:
         lemma: मही
         a: द्वितीया एकवचन स्त्रीलिङ्ग
         gloss: the earth
+  कीटवच्च:
+    split:
+      - form: कीटवत्
+        lemma: कीटवत्
+        a: अव्यय
+        gloss: like a worm
+      - form: च
+        lemma: च
+        a: अव्यय
+        gloss: and
+  चरेत्:
+    split:
+      - form: चरेत्
+        lemma: चर्
+        a: विधिलिङ् प्रथमपुरुष एकवचन परस्मैपद
+        gloss: should walk
 Azvamedhika-14-46-28:
   सञ्चयांश्च:
     split:
@@ -4661,6 +5001,12 @@ Azvamedhika-14-46-29:
         lemma: एव
         a: अव्यय
         gloss: just, only, indeed
+  पुरुषः:
+    split:
+      - form: पुरुषः
+        lemma: पुरुष
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: a man
 Azvamedhika-14-46-30:
   अष्टस्वेतेषु:
     split:
@@ -4678,6 +5024,16 @@ Azvamedhika-14-46-30:
         lemma: युक्त
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: devoted
+  नित्यमपैशुनम्:
+    split:
+      - form: नित्यम्
+        lemma: नित्यम्
+        a: अव्यय
+        gloss: always
+      - form: अपैशुनम्
+        lemma: अपैशुन
+        a: प्रथमा एकवचन नपुंसकलिङ्ग
+        gloss: absence of slander
 Azvamedhika-14-46-31:
   अपापमशठं:
     split:
@@ -4818,6 +5174,12 @@ Azvamedhika-14-46-35:
         lemma: तद्
         a: षष्ठी एकवचन पुंलिङ्ग
         gloss: for that
+  भुक्त्वा:
+    split:
+      - form: भुक्त्वा
+        lemma: भुज्
+        a: अव्यय क्त्वा
+        gloss: having enjoyed
 Azvamedhika-14-46-36:
   मृदमापस्तथाऽन्नानि:
     split:
@@ -5188,6 +5550,12 @@ Azvamedhika-14-46-52:
         lemma: अदूषयत्
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: not defiling
+  चरेत्:
+    split:
+      - form: चरेत्
+        lemma: चर्
+        a: विधिलिङ् प्रथमपुरुष एकवचन परस्मैपद
+        gloss: should practise
 Azvamedhika-14-46-53:
   यथैनमवमन्येरन्परे:
     split:
@@ -5259,6 +5627,26 @@ Azvamedhika-14-46-55:
         lemma: निश्चय
         a: पञ्चमी एकवचन पुंलिङ्ग
         gloss: by certainty
+  बुद्धिरहङ्कारमव्यक्तं:
+    split:
+      - form: बुद्धिः
+        lemma: बुद्धि
+        a: प्रथमा एकवचन स्त्रीलिङ्ग
+        gloss: intellect, understanding
+      - form: अहङ्कारम्
+        lemma: अहंकार
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: egotism
+      - form: अव्यक्तम्
+        lemma: अव्यक्त
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
+        gloss: the unmanifest
+  पुरुषं:
+    split:
+      - form: पुरुषम्
+        lemma: पुरुष
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: the Person
 Azvamedhika-14-46-56:
   एतावदन्तवेलायां:
     split:
@@ -5339,6 +5727,12 @@ Azvamedhika-14-47-1:
         lemma: पर
         a: द्वितीया एकवचन नपुंसकलिङ्ग
         gloss: supreme
+  ब्राह्मणा:
+    split:
+      - form: ब्राह्मणाः
+        lemma: ब्राह्मण
+        a: प्रथमा बहुवचन पुंलिङ्ग
+        gloss: brahmins
 Azvamedhika-14-47-2:
   वेदविद्याव्यपाश्रयम्:
     split:
@@ -5389,6 +5783,12 @@ Azvamedhika-14-47-3:
         lemma: अमल
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: spotless
+  तपसा:
+    split:
+      - form: तपसा
+        lemma: तपस्
+        a: तृतीया एकवचन नपुंसकलिङ्ग
+        gloss: by austerity
 Azvamedhika-14-47-4:
   संन्यासनिरता:
     split:
@@ -5400,6 +5800,12 @@ Azvamedhika-14-47-4:
         lemma: निरत
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: devoted to
+  तपसा:
+    split:
+      - form: तपसा
+        lemma: तपस्
+        a: तृतीया एकवचन नपुंसकलिङ्ग
+        gloss: by austerity
 Azvamedhika-14-47-5:
   तपः:
     split:
@@ -5555,6 +5961,12 @@ Azvamedhika-14-47-12:
         lemma: कोटर
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: hollow
+  महान्:
+    split:
+      - form: महान्
+        lemma: महत्
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: great
 Azvamedhika-14-47-13:
   महाभूतविशाखश्च:
     split:
@@ -5575,7 +5987,7 @@ Azvamedhika-14-47-13:
       - form: विशेष
         lemma: विशेष
         member: true
-        gloss: distinction
+        gloss: the gross elements
       - form: प्रतिशाखवान्
         lemma: प्रतिशाखवत्
         a: प्रथमा एकवचन पुंलिङ्ग
@@ -5617,6 +6029,12 @@ Azvamedhika-14-47-14:
         lemma: ब्रह्मवृक्ष
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: the tree of Brahman
+  एनं:
+    split:
+      - form: एनम्
+        lemma: एनद्
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: it
 Azvamedhika-14-47-15:
   सङ्गमयान्पाशान्मृत्युजन्मजरोदयान्:
     split:
@@ -5667,6 +6085,13 @@ Azvamedhika-14-47-16:
         lemma: एतद्
         gloss: than these two
         a: पञ्चमी द्विवचन पुंलिङ्ग
+  संक्षेपौ:
+    split:
+      - form: संक्षेपौ
+        lemma: संक्षेप
+        a: प्रथमा द्विवचन पुंलिङ्ग
+        gloss: contracted
+    note: "Nīlakaṇṭha: “the two birds are the individual self and the Lord, contracted within their limits, the intellect and māyā.”"
 Azvamedhika-14-47-17:
   सत्वसङ्ख्याविमुक्तः:
     split:
@@ -5682,12 +6107,13 @@ Azvamedhika-14-47-17:
         lemma: विमुच्
         a: प्रथमा एकवचन पुंलिङ्ग क्त
         gloss: freed
+    note: "Nīlakaṇṭha: “free from the body and the other limits by which living beings are told apart.”"
   सत्त्वात्परं:
     split:
       - form: सत्त्वात्
         lemma: सत्त्व
         a: पञ्चमी एकवचन नपुंसकलिङ्ग
-        gloss: than sattva
+        gloss: than the intellect
       - form: परम्
         lemma: पर
         a: द्वितीया एकवचन नपुंसकलिङ्ग
@@ -5719,7 +6145,7 @@ Azvamedhika-14-47-17:
       - form: बुद्धिः
         lemma: बुद्धि
         a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: minded
+        gloss: intellect
       - form: गुण
         lemma: गुण
         member: true
@@ -5728,6 +6154,7 @@ Azvamedhika-14-47-17:
         lemma: अतिग
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: overstepping
+    note: "Nīlakaṇṭha: “he by whom, as their witness, all intellects are counted.”"
 Azvamedhika-14-48-1:
   केचित्परमनामयम्:
     split:
@@ -5780,6 +6207,12 @@ Azvamedhika-14-48-2:
         lemma: उपसंगम्
         a: अव्यय ल्यप्
         gloss: having approached
+  समो:
+    split:
+      - form: समः
+        lemma: सम
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: even-minded
 Azvamedhika-14-48-3:
   चेत्संयम्यात्मानमात्मनि:
     split:
@@ -5842,6 +6275,8 @@ Azvamedhika-14-48-4:
         lemma: अपि
         a: अव्यय
         gloss: even, also
+  चतुर्विंशात्समन्ततः:
+    note: "Nīlakaṇṭha: “the twenty-fourth is the unmanifest; beyond it is the Person, the twenty-fifth.”"
 Azvamedhika-14-48-5:
   पूर्वं:
     split:
@@ -5912,6 +6347,18 @@ Azvamedhika-14-48-6:
         lemma: द्विजसत्तम
         gloss: O best of brahmins
         a: सम्बोधन बहुवचन पुंलिङ्ग
+  पुरुषं:
+    split:
+      - form: पुरुषम्
+        lemma: पुरुष
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: the Person
+  पुरुषं#2:
+    split:
+      - form: पुरुषम्
+        lemma: पुरुष
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: the Person
 Azvamedhika-14-48-7:
   सात्विकं:
     split:
@@ -5928,8 +6375,8 @@ Azvamedhika-14-48-9:
         gloss: soul
       - form: सत्वयोः
         lemma: सत्व
-        gloss: and sattva
         a: षष्ठी द्विवचन नपुंसकलिङ्ग
+        gloss: and sattva
       - form: ऐक्यम्
         lemma: ऐक्य
         a: प्रथमा एकवचन नपुंसकलिङ्ग
@@ -5949,7 +6396,7 @@ Azvamedhika-14-48-9:
       - form: उपपद्यते
         lemma: उपपद्
         a: लट् प्रथमपुरुष एकवचन आत्मनेपद
-        gloss: comes about
+        gloss: is tenable
 Azvamedhika-14-48-10:
   नित्यमित्येतदविचारितम्:
     split:
@@ -6014,6 +6461,12 @@ Azvamedhika-14-48-11:
         lemma: ऐक्य
         a: प्रथमा एकवचन नपुंसकलिङ्ग
         gloss: oneness
+  नयः:
+    split:
+      - form: नयः
+        lemma: नय
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: doctrine
 Azvamedhika-14-48-12:
   यथाऽन्यः:
     split:
@@ -6064,6 +6517,12 @@ Azvamedhika-14-49-1:
         lemma: गति
         a: द्वितीया एकवचन स्त्रीलिङ्ग
         gloss: course
+  धर्मस्य:
+    split:
+      - form: धर्मस्य
+        lemma: धर्म
+        a: षष्ठी एकवचन पुंलिङ्ग
+        gloss: of dharma
 Azvamedhika-14-49-2:
   ऊर्द्ध्वं:
     split:
@@ -6157,6 +6616,12 @@ Azvamedhika-14-49-4:
         lemma: एक
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: some
+  ब्राह्मणा:
+    split:
+      - form: ब्राह्मणाः
+        lemma: ब्राह्मण
+        a: प्रथमा बहुवचन पुंलिङ्ग
+        gloss: brahmins
 Azvamedhika-14-49-5:
   केचिदसंवृताः:
     split:
@@ -6189,6 +6654,12 @@ Azvamedhika-14-49-6:
         lemma: तत्त्वदर्शिन्
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: seers of the truth
+  ब्राह्मणा:
+    split:
+      - form: ब्राह्मणाः
+        lemma: ब्राह्मण
+        a: प्रथमा बहुवचन पुंलिङ्ग
+        gloss: brahmins
 Azvamedhika-14-49-7:
   कर्म:
     split:
@@ -6196,9 +6667,9 @@ Azvamedhika-14-49-7:
         lemma: कर्मन्
         a: द्वितीया एकवचन नपुंसकलिङ्ग
         gloss: action
-  प्रशान्ति:
+  प्रशान्तिं:
     split:
-      - form: प्रशान्ति
+      - form: प्रशान्तिम्
         lemma: प्रशान्ति
         a: द्वितीया एकवचन स्त्रीलिङ्ग
         gloss: peace
@@ -6268,6 +6739,16 @@ Azvamedhika-14-49-11:
         lemma: अन्य
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: others
+  प्रदानमिति:
+    split:
+      - form: प्रदानम्
+        lemma: प्रदान
+        gloss: giving
+        a: प्रथमा एकवचन नपुंसकलिङ्ग
+      - form: इति
+        lemma: इति
+        a: अव्यय
+        gloss: thus (closing a quotation or thought)
 Azvamedhika-14-49-13:
   व्युत्थापिते:
     split:
@@ -6297,6 +6778,18 @@ Azvamedhika-14-49-13:
         lemma: इति
         a: अव्यय
         gloss: thus (closing a quotation or thought)
+  धर्मे:
+    split:
+      - form: धर्मे
+        lemma: धर्म
+        a: सप्तमी एकवचन पुंलिङ्ग
+        gloss: dharma
+  निश्चयं:
+    split:
+      - form: निश्चयम्
+        lemma: निश्चय
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: certainty
 Azvamedhika-14-49-14:
   श्रेय:
     split:
@@ -6328,6 +6821,12 @@ Azvamedhika-14-49-14:
         lemma: पूज्
         a: लट् प्रथमपुरुष एकवचन आत्मनेपद णिच्
         gloss: honours
+  तं:
+    split:
+      - form: तम्
+        lemma: तद्
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: it
 Azvamedhika-14-49-15:
   तेन:
     split:
@@ -6344,7 +6843,7 @@ Azvamedhika-14-49-15:
       - form: अविहिता
         lemma: अविहित
         a: प्रथमा एकवचन स्त्रीलिङ्ग
-        gloss: unsettled
+        gloss: untaught
   बहुलीकृतम्:
     split:
       - form: बहुलीकृतम्
@@ -6436,6 +6935,12 @@ Azvamedhika-14-50-1:
         lemma: सत्तम
         gloss: O best of men
         a: सम्बोधन बहुवचन पुंलिङ्ग
+  गुरुणा:
+    split:
+      - form: गुरुणा
+        lemma: गुरु
+        a: तृतीया एकवचन पुंलिङ्ग
+        gloss: by a teacher
 Azvamedhika-14-50-2:
   समस्तमिह:
     split:
@@ -6549,6 +7054,12 @@ Azvamedhika-14-50-8:
         lemma: विषय
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: the object
+  पुरुषो:
+    split:
+      - form: पुरुषः
+        lemma: पुरुष
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: the Person
 Azvamedhika-14-50-9:
   पूर्वकल्पेन:
     split:
@@ -6580,6 +7091,12 @@ Azvamedhika-14-50-9:
         lemma: अचेतन
         a: प्रथमा एकवचन नपुंसकलिङ्ग
         gloss: senseless
+  तं:
+    split:
+      - form: तम्
+        lemma: तद्
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: him
 Azvamedhika-14-50-10:
   अनित्यं:
     split:
@@ -6688,6 +7205,12 @@ Azvamedhika-14-50-13:
         lemma: इति
         a: अव्यय
         gloss: thus (closing a quotation or thought)
+  पुरुषः:
+    split:
+      - form: पुरुषः
+        lemma: पुरुष
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: the Person
 Azvamedhika-14-50-14:
   कश्चित्तमसि:
     split:
@@ -6709,13 +7232,13 @@ Azvamedhika-14-50-15:
       - form: द्रव्यम्
         lemma: द्रव्य
         a: प्रथमा एकवचन नपुंसकलिङ्ग
-        gloss: substance
+        gloss: the substance (oil)
   गुणस्तावत्प्रदीपः:
     split:
       - form: गुणः
         lemma: गुण
         a: प्रथमा एकवचन पुंलिङ्ग
-        gloss: quality
+        gloss: the wick
       - form: तावत्
         lemma: तावत्
         a: अव्यय
@@ -6724,6 +7247,7 @@ Azvamedhika-14-50-15:
         lemma: प्रदीप
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: lamp
+    note: "Nīlakaṇṭha: “the substance is the oil, and the guṇa is the wick.”"
   सम्प्रकाशते:
     split:
       - form: सम्प्रकाशते
@@ -6735,13 +7259,13 @@ Azvamedhika-14-50-15:
       - form: द्रव्ये
         lemma: द्रव्य
         a: सप्तमी एकवचन नपुंसकलिङ्ग
-        gloss: the substance
+        gloss: the substance (oil)
   गुणे:
     split:
       - form: गुणे
         lemma: गुण
         a: सप्तमी एकवचन पुंलिङ्ग
-        gloss: the quality
+        gloss: the wick
   ज्योतिरन्तर्धानाय:
     split:
       - form: ज्योतिः
@@ -6769,6 +7293,12 @@ Azvamedhika-14-50-16:
         lemma: युष्मद्
         gloss: to you
         a: चतुर्थी बहुवचन
+  पुरुषो:
+    split:
+      - form: पुरुषः
+        lemma: पुरुष
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: the Person
 Azvamedhika-14-50-18:
   संसाधनमुपायतः:
     split:
@@ -6780,6 +7310,22 @@ Azvamedhika-14-50-18:
         lemma: उपायतः
         a: अव्यय
         gloss: by the right means
+  धर्मस्य:
+    split:
+      - form: धर्मस्य
+        lemma: धर्म
+        a: षष्ठी एकवचन पुंलिङ्ग
+        gloss: of dharma
+  उपायज्ञो:
+    split:
+      - form: उपाय
+        lemma: उपाय
+        member: true
+        gloss: means
+      - form: ज्ञः
+        lemma: ज्ञ
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: knowing
 Azvamedhika-14-50-19:
   यथाऽध्वानमपाथेयः:
     split:
@@ -6867,6 +7413,22 @@ Azvamedhika-14-50-22:
         lemma: प्रयुज्
         a: तृतीया एकवचन पुंलिङ्ग क्त
         gloss: yoked
+  तमेव:
+    split:
+      - form: तम्
+        lemma: तद्
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: that
+      - form: एव
+        lemma: एव
+        a: अव्यय
+        gloss: alone
+  गतिः:
+    split:
+      - form: गतिः
+        lemma: गति
+        a: प्रथमा एकवचन स्त्रीलिङ्ग
+        gloss: course
 Azvamedhika-14-50-23:
   नान्ववेक्षेत:
     split:
@@ -6892,6 +7454,18 @@ Azvamedhika-14-50-23:
         lemma: अचेतन
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: senseless
+  ऊर्ध्वं:
+    split:
+      - form: ऊर्ध्वम्
+        lemma: ऊर्ध्वम्
+        a: अव्यय
+        gloss: up
+  रथिनं:
+    split:
+      - form: रथिनम्
+        lemma: रथिन्
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: the rider in the chariot
 Azvamedhika-14-50-24:
   यावद्रथपथस्तावद्रथेन:
     split:
@@ -7029,6 +7603,16 @@ Azvamedhika-14-50-28:
         lemma: कल्प
         a: तृतीया एकवचन पुंलिङ्ग
         gloss: manner
+  गच्छेत्परं:
+    split:
+      - form: गच्छेत्
+        lemma: गम्
+        a: विधिलिङ् प्रथमपुरुष एकवचन परस्मैपद
+        gloss: should go
+      - form: परम्
+        lemma: पर
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
+        gloss: farther
 Azvamedhika-14-50-30:
   विपरिवर्तितुम्:
     split:
@@ -7048,11 +7632,24 @@ Azvamedhika-14-50-31:
       - form: विषय
         lemma: विषय
         member: true
-        gloss: sense-object
+        gloss: stage of life
       - form: स्थम्
         lemma: स्थ
         gloss: standing
-        a: प्रथमा एकवचन नपुंसकलिङ्ग
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
+    note: "Nīlakaṇṭha: “the same act is a duty for a householder and a fall for a renouncer; viṣaya here is the stage of life.”"
+  कर्म:
+    split:
+      - form: कर्म
+        lemma: कर्मन्
+        gloss: deed
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
+  कृतं:
+    split:
+      - form: कृतम्
+        lemma: कृ
+        gloss: done
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
 Azvamedhika-14-50-32:
   रस्यं:
     split:
@@ -7090,6 +7687,12 @@ Azvamedhika-14-50-32:
         lemma: प्रधान
         gloss: the primal matter (prakṛti)
         a: द्वितीया एकवचन नपुंसकलिङ्ग
+  बुद्ध्या:
+    split:
+      - form: बुद्ध्या
+        lemma: बुद्धि
+        a: तृतीया एकवचन स्त्रीलिङ्ग
+        gloss: by the intellect
 Azvamedhika-14-50-33:
   प्रधानमव्यक्तमव्यक्तस्य:
     split:
@@ -7117,8 +7720,16 @@ Azvamedhika-14-50-33:
         gloss: primal matter
       - form: भूतस्य
         lemma: भूत
-        a: षष्ठी एकवचन पुंलिङ्ग
         gloss: become
+        a: षष्ठी एकवचन नपुंसकलिङ्ग
+  गुणो:
+    note: "Nīlakaṇṭha: “guṇa here means a product.”"
+  महान्:
+    split:
+      - form: महान्
+        lemma: महत्
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: the great principle
 Azvamedhika-14-50-35:
   बीजधर्मं:
     split:
@@ -7320,6 +7931,12 @@ Azvamedhika-14-50-40:
         lemma: द्विजसत्तम
         gloss: O best of brahmins
         a: सम्बोधन बहुवचन पुंलिङ्ग
+  रसो:
+    split:
+      - form: रसः
+        lemma: रस
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: taste
 Azvamedhika-14-50-41:
   पार्थिवश्च:
     split:
@@ -7355,6 +7972,18 @@ Azvamedhika-14-50-43:
         lemma: रूप
         gloss: form
         a: प्रथमा एकवचन नपुंसकलिङ्ग
+  पार्थिवो:
+    split:
+      - form: पार्थिवः
+        lemma: पार्थिव
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: of earth
+  गुणाः:
+    split:
+      - form: गुणाः
+        lemma: गुण
+        a: प्रथमा बहुवचन पुंलिङ्ग
+        gloss: qualities
 Azvamedhika-14-50-44:
   कषायो:
     split:
@@ -7379,6 +8008,12 @@ Azvamedhika-14-50-45:
         lemma: रूप
         a: प्रथमा एकवचन नपुंसकलिङ्ग
         gloss: form
+  रसो:
+    split:
+      - form: रसः
+        lemma: रस
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: taste
 Azvamedhika-14-50-46:
   ज्योतिषश्च:
     split:
@@ -7492,6 +8127,12 @@ Azvamedhika-14-50-49:
         lemma: स्निग्ध
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: oily
+  गुणः:
+    split:
+      - form: गुणः
+        lemma: गुण
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: quality
 Azvamedhika-14-50-50:
   श्लक्ष्णः:
     split:
@@ -7532,6 +8173,16 @@ Azvamedhika-14-50-51:
         lemma: तत्त्वदर्शिन्
         a: तृतीया बहुवचन पुंलिङ्ग
         gloss: who see the truth
+  विधिवद्ब्राह्मणैः:
+    split:
+      - form: विधिवत्
+        lemma: विधिवत्
+        a: अव्यय
+        gloss: according to rule
+      - form: ब्राह्मणैः
+        lemma: ब्राह्मण
+        a: तृतीया बहुवचन पुंलिङ्ग
+        gloss: by brahmins
 Azvamedhika-14-50-53:
   षड्जर्षभः:
     split:
@@ -7624,6 +8275,12 @@ Azvamedhika-14-50-54:
         lemma: ततस्
         a: अव्यय
         gloss: than that
+  परः:
+    split:
+      - form: परः
+        lemma: पर
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: higher
 Azvamedhika-14-50-55:
   अहङ्कारात्परा:
     split:
@@ -7677,6 +8334,18 @@ Azvamedhika-14-50-55:
         lemma: पुरुष
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: the Person
+  परः:
+    split:
+      - form: परः
+        lemma: पर
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: higher
+  परः#2:
+    split:
+      - form: परः
+        lemma: पर
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: higher
 Azvamedhika-14-51-1:
   पञ्चानामथेषामीश्वरं:
     split:
@@ -7707,7 +8376,29 @@ Azvamedhika-14-51-1:
       - form: नियमे
         lemma: नियम
         a: सप्तमी एकवचन पुंलिङ्ग
-        gloss: in restraint
+        gloss: in dissolution
+  भूतानामथ:
+    split:
+      - form: भूतानाम्
+        lemma: भूत
+        a: षष्ठी बहुवचन नपुंसकलिङ्ग
+        gloss: of the elements
+      - form: अथ
+        lemma: अथ
+        a: अव्यय
+        gloss: then, now
+  विसर्गे:
+    split:
+      - form: विसर्गे
+        lemma: विसर्ग
+        a: सप्तमी एकवचन पुंलिङ्ग
+        gloss: in origination
+  भूतानां:
+    split:
+      - form: भूतानाम्
+        lemma: भूत
+        a: षष्ठी बहुवचन नपुंसकलिङ्ग
+        gloss: of the elements
 Azvamedhika-14-51-2:
   अधिष्ठातृमनो:
     split:
@@ -7739,13 +8430,31 @@ Azvamedhika-14-51-2:
         lemma: आचक्ष्
         a: लट् प्रथमपुरुष एकवचन आत्मनेपद
         gloss: reports, tells
+  भूतानां:
+    split:
+      - form: भूतानाम्
+        lemma: भूत
+        a: षष्ठी बहुवचन नपुंसकलिङ्ग
+        gloss: of the elements
 Azvamedhika-14-51-3:
   इन्द्रियाणि:
     split:
       - form: इन्द्रियाणि
         lemma: इन्द्रिय
-        gloss: sense, sense organ
         a: द्वितीया बहुवचन नपुंसकलिङ्ग
+        gloss: the senses
+  इन्द्रियाणि#2:
+    split:
+      - form: इन्द्रियाणि
+        lemma: इन्द्रिय
+        a: प्रथमा बहुवचन नपुंसकलिङ्ग
+        gloss: the senses
+  युज्यते:
+    split:
+      - form: युज्यते
+        lemma: युज्
+        a: लट् प्रथमपुरुष एकवचन आत्मनेपद
+        gloss: is yoked
 Azvamedhika-14-51-5:
   इन्द्रियग्रामसंयुक्तो:
     split:
@@ -7836,6 +8545,24 @@ Azvamedhika-14-51-8:
         lemma: परिभूष्
         a: प्रथमा एकवचन नपुंसकलिङ्ग क्त
         gloss: adorned
+  नदीपर्वतजालैश्च:
+    split:
+      - form: नदी
+        lemma: नदी
+        member: true
+        gloss: river
+      - form: पर्वत
+        lemma: पर्वत
+        member: true
+        gloss: mountain
+      - form: जालैः
+        lemma: जाल
+        a: तृतीया बहुवचन नपुंसकलिङ्ग
+        gloss: clusters
+      - form: च
+        lemma: च
+        a: अव्यय
+        gloss: and
 Azvamedhika-14-51-9:
   अजितं:
     split:
@@ -7867,6 +8594,12 @@ Azvamedhika-14-51-9:
         lemma: चर्
         a: लट् प्रथमपुरुष एकवचन परस्मैपद
         gloss: moves
+  गतिः:
+    split:
+      - form: गतिः
+        lemma: गति
+        a: प्रथमा एकवचन स्त्रीलिङ्ग
+        gloss: refuge
 Azvamedhika-14-51-10:
   लोकेऽस्मिन्यानि:
     split:
@@ -7933,11 +8666,17 @@ Azvamedhika-14-51-10:
       - form: भूत
         lemma: भूत
         member: true
-        gloss: beings
+        gloss: element
       - form: समुच्छ्रयः
         lemma: समुच्छ्रय
         a: प्रथमा एकवचन पुंलिङ्ग
         gloss: aggregate
+  गुणाः:
+    split:
+      - form: गुणाः
+        lemma: गुण
+        a: प्रथमा बहुवचन पुंलिङ्ग
+        gloss: qualities
 Azvamedhika-14-51-11:
   पिशाचासुरराक्षसाः:
     split:
@@ -7985,8 +8724,8 @@ Azvamedhika-14-51-13:
     split:
       - form: विश्वसृग्भ्यः
         lemma: विश्वसृज्
-        gloss: from the creators of the universe
         a: पञ्चमी बहुवचन पुंलिङ्ग
+        gloss: than the makers of the universe
       - form: तु
         lemma: तु
         a: अव्यय
@@ -7996,7 +8735,7 @@ Azvamedhika-14-51-13:
       - form: भूतेभ्यः
         lemma: भूत
         a: पञ्चमी बहुवचन नपुंसकलिङ्ग
-        gloss: from the beings
+        gloss: than the gross elements
   भूतेभ्यश्चापि:
     split:
       - form: भूतेभ्यः
@@ -8017,6 +8756,17 @@ Azvamedhika-14-51-13:
         lemma: गति
         a: द्वितीया एकवचन स्त्रीलिङ्ग
         gloss: goal
+  महाभूतास्तु:
+    split:
+      - form: महाभूताः
+        lemma: महाभूत
+        a: प्रथमा बहुवचन पुंलिङ्ग
+        gloss: the subtle elements
+      - form: तु
+        lemma: तु
+        a: अव्यय
+        gloss: but
+    note: "Nīlakaṇṭha: “the great elements are the subtle ones, which are beyond the gross elements that make up the universe.”"
 Azvamedhika-14-51-14:
   प्रजापतिरिदं:
     split:
@@ -8055,7 +8805,7 @@ Azvamedhika-14-51-14:
       - form: ऋषयः
         lemma: ऋषि
         a: प्रथमा बहुवचन पुंलिङ्ग
-        gloss: sage, seer
+        gloss: the seers
       - form: तपसा
         lemma: तपस्
         a: तृतीया एकवचन नपुंसकलिङ्ग
@@ -8067,6 +8817,12 @@ Azvamedhika-14-51-15:
         lemma: त्रैलोक्य
         gloss: the three worlds
         a: द्वितीया एकवचन नपुंसकलिङ्ग
+  तपसा:
+    split:
+      - form: तपसा
+        lemma: तपस्
+        a: तृतीया एकवचन नपुंसकलिङ्ग
+        gloss: by austerity
 Azvamedhika-14-51-16:
   नानाविद्याश्च:
     split:
@@ -8127,6 +8883,12 @@ Azvamedhika-14-51-17:
         lemma: सर्व
         gloss: all
         a: प्रथमा एकवचन नपुंसकलिङ्ग
+  तपसा:
+    split:
+      - form: तपसा
+        lemma: तपस्
+        a: तृतीया एकवचन नपुंसकलिङ्ग
+        gloss: by austerity
 Azvamedhika-14-51-18:
   तपसैव:
     split:
@@ -8149,6 +8911,18 @@ Azvamedhika-14-51-20:
         lemma: परायण
         a: प्रथमा बहुवचन पुंलिङ्ग
         gloss: devoted to
+  तपसा:
+    split:
+      - form: तपसा
+        lemma: तपस्
+        a: तृतीया एकवचन नपुंसकलिङ्ग
+        gloss: by austerity
+  तपसा#2:
+    split:
+      - form: तपसा
+        lemma: तपस्
+        a: तृतीया एकवचन नपुंसकलिङ्ग
+        gloss: by austerity
 Azvamedhika-14-51-21:
   त्वतन्द्रिताः:
     split:
@@ -8214,13 +8988,20 @@ Azvamedhika-14-51-26:
         lemma: तद्
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: him
+  तं:
+    split:
+      - form: तम्
+        lemma: तद्
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: him
 Azvamedhika-14-51-27:
   चित्तं:
     split:
       - form: चित्तम्
         lemma: चित्त
-        gloss: mind, heart, thought
         a: द्वितीया एकवचन नपुंसकलिङ्ग
+        gloss: right knowledge
+    note: "Nīlakaṇṭha: “the first citta is right knowledge, and the second is the mind through which it is gained.”"
   चित्तादुपागम्य:
     split:
       - form: चित्ताद्
@@ -8353,6 +9134,12 @@ Azvamedhika-14-51-31:
         lemma: आशिन्
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: eating
+  पुरुषं:
+    split:
+      - form: पुरुषम्
+        lemma: पुरुष
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: the Person
 Azvamedhika-14-51-32:
   तस्मात्कर्मसु:
     split:
@@ -8364,6 +9151,12 @@ Azvamedhika-14-51-32:
         lemma: कर्मन्
         a: सप्तमी बहुवचन नपुंसकलिङ्ग
         gloss: in deeds
+  पुरुषो:
+    split:
+      - form: पुरुषः
+        lemma: पुरुष
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: the Person
 Azvamedhika-14-51-33:
   एवममृतं:
     split:
@@ -8454,6 +9247,12 @@ Azvamedhika-14-51-34:
         lemma: अमृताशन
         a: द्वितीया एकवचन पुंलिङ्ग
         gloss: feeding on nectar
+  एभिः:
+    split:
+      - form: एभिः
+        lemma: इदम्
+        gloss: these
+        a: तृतीया बहुवचन नपुंसकलिङ्ग
 Azvamedhika-14-51-35:
   आयोज्य:
     split:
@@ -8470,7 +9269,7 @@ Azvamedhika-14-51-35:
       - form: संस्कारान्
         lemma: संस्कार
         a: द्वितीया बहुवचन पुंलिङ्ग
-        gloss: sacraments, rites of passage
+        gloss: dispositions of the mind
       - form: संयम्य
         lemma: संयम्
         a: अव्यय ल्यप्
@@ -8483,6 +9282,7 @@ Azvamedhika-14-51-35:
         lemma: आत्मन्
         a: सप्तमी एकवचन पुंलिङ्ग
         gloss: in the self
+    note: "Nīlakaṇṭha: “the saṃskāras are dispositions of the mind such as friendliness.”"
   यस्माद्भूयो:
     split:
       - form: यस्मात्
@@ -8509,6 +9309,12 @@ Azvamedhika-14-51-36:
       - form: स्वप्नदर्शनम्
         lemma: स्वप्नदर्शन
         a: प्रथमा एकवचन नपुंसकलिङ्ग
+  प्रसादं:
+    split:
+      - form: प्रसादम्
+        lemma: प्रसाद
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: serenity
 Azvamedhika-14-51-37:
   गतिरेषा:
     split:
@@ -8563,6 +9369,12 @@ Azvamedhika-14-51-38:
         lemma: अनिन्दित
         gloss: blameless
         a: प्रथमा एकवचन नपुंसकलिङ्ग
+  धर्मः:
+    split:
+      - form: धर्मः
+        lemma: धर्म
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: dharma
 Azvamedhika-14-51-39:
   गतिरियं:
     split:
@@ -8574,6 +9386,12 @@ Azvamedhika-14-51-39:
         lemma: इदम्
         a: प्रथमा एकवचन स्त्रीलिङ्ग
         gloss: this
+  समेन:
+    split:
+      - form: समेन
+        lemma: सम
+        a: तृतीया एकवचन पुंलिङ्ग
+        gloss: equal
 Azvamedhika-14-51-40:
   एतद्वः:
     split:
@@ -8616,6 +9434,24 @@ Azvamedhika-14-51-41:
         lemma: ततस्
         a: अव्यय
         gloss: then
+  मुनयो:
+    split:
+      - form: मुनयः
+        lemma: मुनि
+        a: प्रथमा बहुवचन पुंलिङ्ग
+        gloss: the sages
+  गुरुणा:
+    split:
+      - form: गुरुणा
+        lemma: गुरु
+        a: तृतीया एकवचन पुंलिङ्ग
+        gloss: by the teacher
+  कृतवन्तो:
+    split:
+      - form: कृतवन्तः
+        lemma: कृ
+        a: प्रथमा बहुवचन पुंलिङ्ग क्तवतु
+        gloss: did so
 Azvamedhika-14-51-42:
   वचः:
     split:
@@ -8697,6 +9533,12 @@ Azvamedhika-14-51-48:
         lemma: कर्शन
         a: सम्बोधन एकवचन पुंलिङ्ग
         gloss: O tormentor
+  केवलम्:
+    split:
+      - form: केवलम्
+        lemma: केवल
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: absolute
 Azvamedhika-14-51-49:
   तस्मादत्र:
     split:
@@ -8708,6 +9550,12 @@ Azvamedhika-14-51-49:
         lemma: अत्र
         a: अव्यय
         gloss: here
+  तव:
+    split:
+      - form: तव
+        lemma: युष्मद्
+        a: षष्ठी एकवचन
+        gloss: to you
 Azvamedhika-14-51-51:
   यदिष्टं:
     split:
@@ -8761,9 +9609,9 @@ Azvamedhika-14-51-52:
   नाम:
     split:
       - form: नाम
-        lemma: नाम
-        a: अव्यय
-        gloss: indeed
+        lemma: नामन्
+        a: द्वितीया एकवचन नपुंसकलिङ्ग
+        gloss: the name
   तस्मात्कलौ:
     split:
       - form: तस्मात्
@@ -8774,6 +9622,24 @@ Azvamedhika-14-51-52:
         lemma: कलि
         a: सप्तमी एकवचन पुंलिङ्ग
         gloss: in the Kali age
+  मनोमलात्तपोशक्यं:
+    split:
+      - form: मनः
+        lemma: मनस्
+        member: true
+        gloss: mind
+      - form: मलात्
+        lemma: मल
+        a: पञ्चमी एकवचन पुंलिङ्ग
+        gloss: through filth (of sin)
+      - form: तपः
+        lemma: तपस्
+        a: प्रथमा एकवचन नपुंसकलिङ्ग
+        gloss: austerity
+      - form: अशक्यम्
+        lemma: अशक्य
+        a: प्रथमा एकवचन नपुंसकलिङ्ग
+        gloss: impossible
 Azvamedhika-14-51-53:
   ते:
     split:
@@ -8902,6 +9768,12 @@ Azvamedhika-14-52-7:
         lemma: अमुत्र
         a: अव्यय
         gloss: in the next world
+  भवता:
+    split:
+      - form: भवता
+        lemma: भवत्
+        a: तृतीया एकवचन पुंलिङ्ग
+        gloss: by you
 Azvamedhika-14-52-9:
   रोदसी:
     split:
@@ -8999,6 +9871,18 @@ Azvamedhika-14-52-14:
         lemma: ईक्षण
         a: सम्बोधन एकवचन पुंलिङ्ग
         gloss: O (lotus-)eyed one
+  कालेन:
+    split:
+      - form: कालेन
+        lemma: काल
+        a: तृतीया एकवचन पुंलिङ्ग
+        gloss: time
+  आत्मा:
+    split:
+      - form: आत्मा
+        lemma: आत्मन्
+        a: प्रथमा एकवचन पुंलिङ्ग
+        gloss: self
 Azvamedhika-14-52-15:
   मे:
     split:
@@ -9081,6 +9965,12 @@ Azvamedhika-14-52-19:
         lemma: अवाप्
         a: प्रथमा एकवचन पुंलिङ्ग क्त
         gloss: obtained
+  भवता:
+    split:
+      - form: भवता
+        lemma: भवत्
+        a: तृतीया एकवचन पुंलिङ्ग
+        gloss: by you
 Azvamedhika-14-52-20:
   यथावत्सम्प्रदर्शितः:
     split:
@@ -9111,6 +10001,12 @@ Azvamedhika-14-52-21:
         lemma: कृ
         a: लृट् उत्तमपुरुष एकवचन परस्मैपद
         gloss: I shall do
+  प्रीयमाणेन:
+    split:
+      - form: प्रीयमाणेन
+        lemma: प्री
+        a: तृतीया एकवचन पुंलिङ्ग शानच्
+        gloss: pleased
 Azvamedhika-14-52-22:
   चोदयिष्यामि:
     split:
@@ -9147,6 +10043,18 @@ Azvamedhika-14-52-23:
         lemma: पुंगव
         a: द्वितीया बहुवचन पुंलिङ्ग
         gloss: bulls (best)
+  प्रभो:
+    split:
+      - form: प्रभो
+        lemma: प्रभु
+        a: सम्बोधन एकवचन पुंलिङ्ग
+        gloss: O lord
+  मातुलं:
+    split:
+      - form: मातुलम्
+        lemma: मातुल
+        a: द्वितीया एकवचन पुंलिङ्ग
+        gloss: maternal uncle
 Azvamedhika-14-52-24:
   सम्प्रहृष्टनराकुलम्:
     split:
@@ -9238,6 +10146,12 @@ Azvamedhika-14-52-28:
         lemma: परिचारिका
         gloss: female attendants
         a: द्वितीया बहुवचन स्त्रीलिङ्ग
+  ददृशाते:
+    split:
+      - form: ददृशाते
+        lemma: दृश्
+        a: लिट् प्रथमपुरुष द्विवचन आत्मनेपद
+        gloss: the two saw
 Azvamedhika-14-52-29:
   नामधेये:
     split:
@@ -9285,6 +10199,12 @@ Azvamedhika-14-52-31:
         lemma: पर्युपास्
         a: लङ् प्रथमपुरुष द्विवचन आत्मनेपद
         gloss: the two waited upon
+  तैः:
+    split:
+      - form: तैः
+        lemma: तद्
+        a: तृतीया बहुवचन पुंलिङ्ग
+        gloss: with them
 Azvamedhika-14-52-32:
   व्यसर्जयत:
     split:
@@ -9292,6 +10212,12 @@ Azvamedhika-14-52-32:
         lemma: विसृज्
         a: लङ् प्रथमपुरुष एकवचन आत्मनेपद णिच्
         gloss: dismissed
+  गृहान्:
+    split:
+      - form: गृहान्
+        lemma: गृह
+        a: द्वितीया बहुवचन पुंलिङ्ग
+        gloss: to their houses
 Azvamedhika-14-52-34:
   सर्वकामैरुपस्थितः:
     split:
@@ -9321,6 +10247,12 @@ Azvamedhika-14-52-37:
         lemma: कुरुपुंगव
         a: प्रथमा द्विवचन पुंलिङ्ग
         gloss: and the bull of the Kurus (Arjuna)
+  तेन:
+    split:
+      - form: तेन
+        lemma: तद्
+        a: तृतीया एकवचन पुंलिङ्ग
+        gloss: by him
 Azvamedhika-14-52-38:
   विवक्षू:
     split:
@@ -9413,6 +10345,12 @@ Azvamedhika-14-52-43:
         lemma: युष्मद्
         gloss: to you
         a: चतुर्थी एकवचन
+  प्रभो:
+    split:
+      - form: प्रभो
+        lemma: प्रभु
+        a: सम्बोधन एकवचन पुंलिङ्ग
+        gloss: O lord
 Azvamedhika-14-52-44:
   मे:
     split:
@@ -9540,8 +10478,8 @@ Azvamedhika-14-52-52:
     split:
       - form: गृहे
         lemma: गृह
-        a: सप्तमी एकवचन पुंलिङ्ग
         gloss: in the house
+        a: सप्तमी एकवचन नपुंसकलिङ्ग
 Azvamedhika-14-52-53:
   धर्मसुतेन:
     split:
@@ -9582,6 +10520,12 @@ Azvamedhika-14-52-54:
         lemma: एव
         a: अव्यय
         gloss: just, only, indeed
+  तया:
+    split:
+      - form: तया
+        lemma: तद्
+        a: तृतीया एकवचन स्त्रीलिङ्ग
+        gloss: by her
 Azvamedhika-14-52-57:
   कुरुराष्ट्रवर्धनांस्ततः:
     split:
