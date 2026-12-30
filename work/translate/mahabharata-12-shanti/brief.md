@@ -1,7 +1,7 @@
 # Translating the Mahābhārata with Nīlakaṇṭha: the Śāntiparvan
 
 This parvan is Bhīṣma's teaching on his bed of arrows, with the grief of Yudhiṣṭhira before it: the duties of
-kings (chapters 1 to 130), conduct in distress (131 to 173), and release (174 to the end). Most of it is argument,
+kings (to chapter 129), conduct in distress (130 to 172), and release (173 to the end). Most of it is argument,
 not story. An argument is followed by its small words and by the same term standing for the same thing, so keep both.
 
 You are translating the whole Mahābhārata into English, a parvan at a time, for a Sanskrit reader. The reader
