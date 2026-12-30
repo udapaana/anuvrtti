@@ -13,7 +13,7 @@ Write one or two sentences, three at most, on what a reader could not work out a
 
 Do not write "X is 'y', from Z with W" for its own sake. Do not repeat what the explanation just before has taught: vary what you teach, and let a stage's explanations build on one another. If a reading has nothing of the kind to say, leave its text empty: better nothing than filler. Expect that to be one in ten or fewer.
 
-Be right. Check each statement against the sentence itself, word by word; say nothing of the story, the grammar or a custom that you are not sure of. No sūtra numbers. Every Sanskrit word in Devanagari, never romanized, names included (भीष्मः), untagged. Case and tense names as OLD uses them (तृतीया, लोट्, विधिलिङ्). No "met" for words, no word that "wants" or "tells", no figures of speech, no praise.
+Be right. The commonest fault so far has been a rule stated too widely ("always", "a poet seldom", "such roots have"): say what is so in this verse, or a rule you are sure has no exception. Quote only forms that stand in this reading. Check each statement against the sentence itself, word by word; say nothing of the story, the grammar or a custom that you are not sure of. No sūtra numbers. Every Sanskrit word in Devanagari, never romanized, names included (भीष्मः), untagged. Case and tense names as OLD uses them (तृतीया, लोट्, विधिलिङ्). No "met" for words, no word that "wants" or "tells", no figures of speech, no praise.
 
 ## Models (stage 51)
 
