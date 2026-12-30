@@ -88,6 +88,12 @@ let nk: ReturnType<typeof notes> | null = null;
 function lay(id: string, name: string, parts: string[], words: number, pass: 1 | 2 | 3 | 4, batch = parts[0]) {
   const lf = path.join(TEXTS_DIR, id, 'laid.txt'), laid = fs.existsSync(lf) ? fs.readFileSync(lf, 'utf-8').trim().split(' ') : [];
   const s: State = { id, name, batch, parts, words, pass, draft: path.join(W, `${batch}-${pass}.draft.txt`), out: path.join(W, `${batch}-${pass}.txt`), brief: path.join(W, `${batch}-${pass}.brief.txt`) };
+  // a batch already in a reader's hands keeps its files: laying it out again only takes time
+  const had: State | null = fs.existsSync(stateFile(batch)) ? JSON.parse(fs.readFileSync(stateFile(batch), 'utf-8')) : null;
+  if (had?.id === id && had.pass === pass && had.parts.join() === parts.join() && fs.existsSync(s.draft) && fs.existsSync(s.brief) && (pass === 1 || fs.existsSync(s.draft.replace('.draft.', '.notes.')))) {
+    console.log(`batch ${batch}: ${id}, parts ${parts[0]} to ${parts.at(-1)}, ${words} words, reading ${pass} (laid out before)`);
+    return;
+  }
   fs.writeFileSync(s.draft, run('bun', 'scripts/read-text.ts', 'show', id, ...parts, pass === 1 ? '--first' : '--short'));
   fs.writeFileSync(s.brief, (pass === 1 ? BRIEF1 : BRIEF2)(s) + '\n');
   if (pass > 1) { nk ??= notes(id); fs.writeFileSync(s.draft.replace('.draft.', '.notes.'), parts.map((p) => `\n# ${p}\n${(nk!.of(p) ?? ['(not found in the scan)']).join('\n')}`).join('\n')); }
