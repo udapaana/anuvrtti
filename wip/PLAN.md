@@ -18,3 +18,5 @@ Next O Kumbhakarṇa (6.48-55), P Indrajit & Rāvaṇa's death (6.59-99); then B
 WRITTEN & linted: M (after 28 "The jewel"; tale ramayana 5.51.1-13), N (after 30; tale 6.15.4-14), O Kumbhakarṇa ex1434-1439 (tale 6.56.9-18), P ex1440-1446 Rāvaṇa's death (tale 6.99.33-43). Next free id ex1447.
 STILL: path.yaml entries for M N O P; tales for 23 (4.56.9-18), 24, 32; Kṛṣṇa's childhood stages (Bhāg 10); Mbh stage(s); second reader for all (check facts vs the poem, Sanskrit, voice); READER-PATH.md; patterns.yaml; check-path; merge to dev; deploy.
 mk.sh: keep C: before |target ; a verb's ātmanepada is Ā not A; निर् = pre:निस्.
+15:10 stages M-P + Q readings on path.yaml in so; second reader agent running over ex1417-1448. mk.sh slow (completeness per id); build error shows in build-readings output "^error".
+NEXT: Kṛṣṇa's childhood after stage "The boons" (story order): stages R birth (10.1-10.4), S cattle-camp (10.8-10.9), T Kāliya & the hill (10.16, 10.24-25), U flute? ; ids from ex1449. Work: Bhāgavata, tales from text `bhagavata`.
