@@ -1278,3 +1278,21 @@ translation. Both are replaced by the parvans': 2,475 sections, 21,410 words, ea
 translation it has in its parvan. Every chosen verse was matched to its parvan by its letters, and none failed to
 match. Speakers' lines that stood inside a verse are sections of their own, as in the parvans. Ganguli's four
 volumes are no longer kept.
+
+## 2026-12-30 · vetala, the whole of the Vetāla's tales
+
+Kathāsaritsāgara 12.8.21 to 12.32.41: 2,175 verses, 19,346 words. The first tale and the frame had been read before;
+the rest was read twice, each time by a reader who had not seen the other. The first reader corrected the cut or
+analysis of 19% to 23% of the words of a batch, the second 0.4% to 1.2%.
+
+Sample: 45 verses drawn at random, 364 words, read blind. Four words wrong (1.1%): one gender, and three glosses in the
+frame, two of them "O king" for a nominative. A search for that gloss on a word not in the vocative found 17 in
+this text and three in the older ones. All are corrected.
+
+The source leaves many joins undone and has misprints. 356 are put right in `corrections.yaml`: most are sandhi, and
+the rest are words, where the sense or Tawney's English shows what is meant. A reading that only might be better is
+left as printed, with a note.
+
+Translation: ours, from the Sanskrit, with Tawney's (1884) as a check; drafted, then checked by a second reader.
+Two blind samples of 45 verses found no error that the reader was sure of, and three doubtful points, all mended.
+This text takes the place of `vetala-1`, the frame and the first tale with Tawney's translation adapted.
