@@ -1206,3 +1206,19 @@ out the sense of every Sanskrit word of 60 random verses of the four before open
 
 The blemishes were an "even" set beside the wrong word, "great" for "great-souled", and "prince" said to a
 king. All are corrected. 486 misprints of the edition are put right.
+
+## 2026-12-30 · mahabharata-14-ashvamedhika, the translation
+
+The Āśvamedhikaparvan (118 chapters, 4,951 sections, 2,023 notes), read with Nīlakaṇṭha up to chapter 95; the
+chapters after it are not in his text, and are translated from the Sanskrit alone. Every chapter was drafted, then
+checked in place by a second reader. Two more readers, who saw neither pass, each wrote out the sense of every
+Sanskrit word of 60 random verses before opening the English.
+
+| reader | verses | with a fault | with a blemish |
+|---|---|---|---|
+| first | 60 | 0 | 3 |
+| second | 60 | 1 | 3 |
+
+The fault, of which its finder was not sure, was a verse (84.3) given to Arjuna whose subject is the horse he
+follows. The blemishes were a "but" lost, a wish given as a fact, and four awkward phrases. All are corrected. The
+translators reported 1,277 misprints of the edition with a correction, and they are put right.
