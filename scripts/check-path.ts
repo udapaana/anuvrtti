@@ -61,9 +61,28 @@ for (const [i, s] of stages.entries()) {
 // a long passage in verse gives `met` instead, the least share of its running
 // words, in percent, that the path must have taught.
 const lines: string[] = [];
-const on: any[] = [];
+// Where each word stands on the path: words of one lemma, with one set of
+// notes, are asked once for the whole path and not once a reading for each tale.
+const order = stages.flatMap((s) => s.readings.map((e: any) => byId.get(e.id))).filter(Boolean);
+const kinds = new Map<string, { word: any; at: Set<number> }>();
+const formAt = new Map<string, Set<number>>();
+order.forEach((r, i) => {
+  for (const w of r.words ?? []) {
+    const kind = [w.lemma, w.lemma === 'किम्' ? w.form : '', ...(w.notes ?? []).map((n: any) => n.term ?? n.cite)].join('|');
+    if (!kinds.has(kind)) kinds.set(kind, { word: w, at: new Set() });
+    kinds.get(kind)!.at.add(i);
+    if (!formAt.has(w.form)) formAt.set(w.form, new Set());
+    formAt.get(w.form)!.add(i);
+  }
+});
+const lemmaAt = new Map<string, Set<number>>();
+const placesOf = (l: string) => {
+  if (!lemmaAt.has(l)) lemmaAt.set(l, new Set([...kinds.values()].filter((k) => meets(k.word, l)).flatMap((k) => [...k.at])));
+  return lemmaAt.get(l)!;
+};
+let on = 0;
 for (const st of stages) {
-  on.push(...st.readings.map((e: any) => byId.get(e.id)).filter(Boolean));
+  on += st.readings.filter((e: any) => byId.has(e.id)).length;
   if (!st.tale) continue;
   const { text, part, from, to, title } = st.tale;
   const sections = JSON.parse(fs.readFileSync(path.join(ROOT, `static/data/texts/${text}/${part}.json`), 'utf-8')).sections as any[];
@@ -73,7 +92,7 @@ for (const st of stages) {
   // or the reading has the very form, however the text files it (आरोप्य under आरोपि)
   const forms = new Map<string, Set<string>>();
   for (const s of sections.slice(a, b + 1)) for (const w of s.words) for (const p of w.padas) if (p.lemma) forms.set(p.lemma, (forms.get(p.lemma) ?? new Set()).add(p.form));
-  const times = new Map([...new Set(running)].map((l) => [l, on.filter((r) => (r.words ?? []).some((w: any) => meets(w, l) || forms.get(l)!.has(w.form))).length]));
+  const times = new Map([...new Set(running)].map((l) => [l, [...new Set([...placesOf(l), ...[...forms.get(l)!].flatMap((f) => [...(formAt.get(f) ?? [])])])].filter((i) => i < on).length]));
   const share = Math.floor((running.filter((l) => times.get(l)).length / running.length) * 100);
   if (st.tale.met !== undefined) {
     if (share < st.tale.met) bad.push(`${title}: the path has taught ${share}% of its words; content/path.yaml asks ${st.tale.met}%`);

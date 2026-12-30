@@ -1,8 +1,8 @@
 - id: ex1434
   kind: graded
   segment: 300
-  sentence: "रावणस्य भ्राता कुम्भकर्णः पर्वतनिभः महाबलः च आसीत्। जातः एव सः बहून् जन्तून् अखादत्। ततः ब्रह्मा तम् अशपत्। एषः षट् मासान् स्वप्स्यति, एकम् दिवसम् जागरिष्यति इति।"
-  translation: "Rāvaṇa had a brother, Kumbhakarṇa, who was like a mountain and very strong. As soon as he was born he ate many living beings. So Brahmā cursed him: \"He shall sleep like one dead.\" Rāvaṇa begged for a limit to it. Then Brahmā said, \"He shall sleep for six months, and for one day he shall be awake.\""
+  sentence: "रावणस्य भ्राता कुम्भकर्णः पर्वतनिभः महाबलः च आसीत्। जातः एव सः बहून् जन्तून् अखादत्। ततः ब्रह्मा तम् अशपत् — एषः स्वप्स्यति इति। रावणः तस्य कालम् अयाचत। ततः ब्रह्मा अवदत् — एषः षट् मासान् स्वप्स्यति, एकम् दिवसम् जागरिष्यति इति।"
+  translation: "Rāvaṇa had a brother, Kumbhakarṇa, who was like a mountain and very strong. As soon as he was born he ate many living beings. So Brahmā cursed him: \"He shall sleep.\" Rāvaṇa begged for a limit to it. Then Brahmā said, \"He shall sleep for six months, and for one day he shall be awake.\""
   teaches: "he shall sleep for six months, and for one day he shall be awake: एषः षट् मासान् स्वप्स्यति, एकम् दिवसम् जागरिष्यति"
   words:
   - form: रावणस्य
@@ -205,9 +205,121 @@
       en: "singular"
     - term: पुंलिङ्ग
       en: "masculine"
-  - form: अशपत्
+  - form: अशपत् —
     lemma: शप्
     gloss: "cursed"
+    notes:
+    - term: लङ्
+      en: "past"
+    - term: प्रथमपुरुष
+      en: "third person"
+    - term: एकवचन
+      en: "singular"
+    - term: परस्मैपद
+      en: "active endings"
+    - term: भ्वादि
+      en: "the class of भू"
+  - form: एषः
+    lemma: एतद्
+    gloss: "he"
+    notes:
+    - term: सर्वनाम
+      en: "pronoun"
+    - term: कर्तृ
+      en: "the doer"
+    - term: प्रथमा
+      en: "nominative"
+    - term: एकवचन
+      en: "singular"
+    - term: पुंलिङ्ग
+      en: "masculine"
+  - form: स्वप्स्यति
+    lemma: स्वप्
+    gloss: "shall sleep"
+    notes:
+    - term: लृट्
+      en: "future"
+    - term: प्रथमपुरुष
+      en: "third person"
+    - term: एकवचन
+      en: "singular"
+    - term: परस्मैपद
+      en: "active endings"
+    - term: अदादि
+      en: "the class of अद्"
+  - form: इति
+    lemma: इति
+    gloss: "thus"
+    notes:
+    - term: अव्यय
+      en: "it closes what is said"
+  - form: रावणः
+    lemma: रावण
+    gloss: "Rāvaṇa"
+    notes:
+    - term: कर्तृ
+      en: "the doer"
+    - term: प्रथमा
+      en: "nominative"
+    - term: एकवचन
+      en: "singular"
+    - term: पुंलिङ्ग
+      en: "masculine"
+  - form: तस्य
+    lemma: तद्
+    gloss: "his"
+    notes:
+    - term: सर्वनाम
+      en: "pronoun"
+    - term: सम्बन्ध
+      en: "belongs to the noun after it"
+    - term: षष्ठी
+      en: "genitive"
+    - term: एकवचन
+      en: "singular"
+    - term: पुंलिङ्ग
+      en: "masculine"
+  - form: कालम्
+    lemma: काल
+    gloss: "a time"
+    notes:
+    - term: कर्मन्
+      en: "the object"
+    - term: द्वितीया
+      en: "accusative"
+    - term: एकवचन
+      en: "singular"
+    - term: पुंलिङ्ग
+      en: "masculine"
+  - form: अयाचत
+    lemma: याच्
+    gloss: "begged"
+    notes:
+    - term: लङ्
+      en: "past"
+    - term: प्रथमपुरुष
+      en: "third person"
+    - term: एकवचन
+      en: "singular"
+    - term: आत्मनेपद
+      en: "middle endings"
+    - term: भ्वादि
+      en: "the class of भू"
+  - form: ततः ब्रह्मा
+    lemma: ब्रह्मन्
+    gloss: "Brahmā"
+    notes:
+    - term: कर्तृ
+      en: "the doer"
+    - term: प्रथमा
+      en: "nominative"
+    - term: एकवचन
+      en: "singular"
+    - term: पुंलिङ्ग
+      en: "masculine"
+  - form: अवदत्
+    lemma: वद्
+    gloss: "said"
     notes:
     - term: लङ्
       en: "past"
@@ -247,7 +359,7 @@
       en: "masculine"
     rel:
     - kind: विशेषण
-      to: 19
+      to: 28
   - form: मासान्
     lemma: मास
     gloss: "months"
@@ -288,7 +400,7 @@
       en: "masculine"
     rel:
     - kind: विशेषण
-      to: 22
+      to: 31
   - form: दिवसम्
     lemma: दिवस
     gloss: "day"
@@ -321,4 +433,4 @@
     notes:
     - term: अव्यय
       en: "it closes what is said"
-  vyakhya_en: "कुम्भकर्णः is \"he whose ears are like jars\". निभः, like संनिभः, closes a compound: पर्वतनिभः is \"like a mountain\". The curse and its limit are in the sixth book, in the chapter where विभीषणः explains to रामः who this giant is."
+  vyakhya_en: "कुम्भकर्णः is \"he whose ears are like jars\". निभः, like संनिभः, closes a compound: पर्वतनिभः is \"like a mountain\". अयाचत कालम्, \"begged for a time\", is to ask that the curse should have an end. The curse and its limit are in the sixth book, in the chapter where विभीषणः explains to रामः who this giant is."

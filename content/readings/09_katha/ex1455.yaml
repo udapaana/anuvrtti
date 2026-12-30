@@ -1,9 +1,9 @@
 - id: ex1455
   kind: graded
   segment: 300
-  sentence: "कंसः सद्यः आगच्छत्। रुदती देवकी अवदत् — इयम् अन्त्या सुता न हन्तव्या इति। सः ताम् पादयोः गृहीत्वा शिलायाम् अक्षिपत्। सा तु तस्य हस्तात् उत्पत्य आकाशे देवी अभवत् — किम् मया हतया मूढ। तव शत्रुः जातः एव इति।"
-  translation: "The guards heard a child's cry and ran to Kaṃsa. He came at once. Devakī wept, \"She is only a girl. Leave me this last one.\" He took the child by the feet and dashed her against a rock. But she flew up out of his hand and stood in the sky, a goddess with eight arms. \"What use is it to kill me, fool?\" she said. \"Your enemy has been born somewhere already.\""
-  teaches: "what use is it to kill me, fool?: किम् मया हतया मूढ"
+  sentence: "कंसः सद्यः आगच्छत्। रुदती देवकी अवदत् — इयम् मम अन्त्या सुता न हन्तव्या इति। सः ताम् पादयोः गृहीत्वा शिलायाम् अक्षिपत्। सा तु तस्य हस्तात् उत्पत्य आकाशे देवी अभवत् — किम् मया हतया मन्द। तव शत्रुः जातः एव इति।"
+  translation: "Kaṃsa came at once. Devakī, weeping, said, \"This is my last daughter. She is not to be killed.\" He took her by the feet and dashed her on a rock. But she flew up out of his hand and became a goddess in the sky: \"What use is it to kill me, fool? Your enemy has been born.\""
+  teaches: "what use is it to kill me, fool?: किम् मया हतया मन्द"
   words:
   - form: कंसः
     lemma: कंस
@@ -94,14 +94,26 @@
     notes:
     - term: सर्वनाम
       en: "pronoun"
-    - term: कर्तृ
-      en: "the doer"
+    - term: कर्मन्
+      en: "the object"
     - term: प्रथमा
       en: "nominative"
     - term: एकवचन
       en: "singular"
     - term: स्त्रीलिङ्ग
       en: "feminine"
+  - form: मम
+    lemma: अस्मद्
+    gloss: "my"
+    notes:
+    - term: सर्वनाम
+      en: "pronoun"
+    - term: सम्बन्ध
+      en: "belongs to the noun after it"
+    - term: षष्ठी
+      en: "genitive"
+    - term: एकवचन
+      en: "singular"
   - form: अन्त्या
     lemma: अन्त्य
     gloss: "last"
@@ -116,13 +128,13 @@
       en: "feminine"
     rel:
     - kind: विशेषण
-      to: 8
+      to: 9
   - form: सुता
     lemma: सुता
     gloss: "daughter"
     notes:
-    - term: कर्तृ
-      en: "the doer"
+    - term: कर्मन्
+      en: "who is not to be killed"
     - term: प्रथमा
       en: "nominative"
     - term: एकवचन
@@ -357,17 +369,11 @@
       en: "feminine"
     rel:
     - kind: विशेषण
-      to: 25
-  - form: मूढ
-    lemma: मुह्
+      to: 26
+  - form: मन्द
+    lemma: मन्द
     gloss: "fool"
     notes:
-    - term: कृदन्त
-      en: "made from a root"
-    - term: क्त
-      en: "past"
-    - term: कर्तरि
-      en: "it describes the doer"
     - term: सम्बोधन
       en: "the one addressed"
     - term: एकवचन
