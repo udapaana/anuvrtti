@@ -1160,7 +1160,7 @@ gloss that belonged to the next word, or "by" where the sense is "with". All are
 
 ## 2026-12-30 · mahabharata-12-shanti, the translation
 
-375 chapters, 16,553 sections, NOTES notes, read with Nīlakaṇṭha where he has the chapter. Every chapter was
+375 chapters, 16,553 sections, 8,451 notes, read with Nīlakaṇṭha where he has the chapter. Every chapter was
 drafted, then checked in place by a second reader. Two others, who saw neither pass, read 60 random
 verses each. They wrote out the sense of every Sanskrit word, though both had already seen the English.
 
@@ -1176,6 +1176,24 @@ The translators reported some 1,480 misprints of the edition. The readers of the
 right 589 of them, and the others are now put right too. Two readers went over the analysis of every word so
 corrected, and mended 430 that still had the analysis of the misprint. The notes that spoke of those
 misprints were then rewritten or dropped.
+
+## 2026-12-30 · mahabharata-13-anushasana, the words
+
+The whole parvan: 107,115 words in 275 parts. Both readers had Nīlakaṇṭha's notes where we found them.
+
+**First reading.** It corrected 13.8% of the draft's words in cut or analysis, and 10.9% in the gloss alone.
+
+**Second reading.** It corrected 0.9% of the words in cut or analysis and 2.5% in the gloss alone.
+
+**Blind sample.** 45 verses at random, 392 words. The reader found no fault in cut or analysis, and two in
+the gloss. Both are corrected.
+
+**What a search showed.** Of some 870 places where a recurring fault might stand, 111 words had one: a wrong
+gender, a gloss that belonged to the next word, "by" where the sense is "with", or a speaker's name glossed as a
+common noun. A comparison of every printed word with its analysis found 30 analysed as some other word than the
+one printed. All are corrected.
+
+**Doubts.** 113 lines, in `content/texts/mahabharata-13-anushasana/doubts.txt`.
 
 ## 2026-12-30 · mahabharata-13-anushasana, the translation
 
