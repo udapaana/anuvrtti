@@ -86,7 +86,12 @@ export async function transliterate(
   if (from === to) return text;
   // Tamil, Gurmukhi and Sinhala have no avagraha, and shlesha writes its name
   // in brackets there; Sanskrit printed in those scripts keeps the sign ऽ.
-  return shleshaTransliterate(text, from, to).replaceAll("[MarkAvagraha]", "ऽ");
+  // Where two sounds share a letter it adds ² ³ ⁴ or ʼ, and puts the sign before
+  // an anusvāra or visarga: বি²ং. A mark cut off from its letter is drawn on a
+  // dotted circle, so the sign goes after the marks: বিং².
+  return shleshaTransliterate(text, from, to)
+    .replaceAll("[MarkAvagraha]", "ऽ")
+    .replace(/([²³⁴ʼ])(\p{M}+)/gu, "$2$1");
 }
 
 /** Get list of supported scripts */
