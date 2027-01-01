@@ -17,19 +17,9 @@
 
   let { text, source = 'devanagari', class: className = '', fallback = undefined }: Props = $props();
 
-  // IAST characters that are NOT in shlesha's token set and will be silently
-  // passed through (rather than wrapped in [...]) when encountered.
-  // ḻ (U+1E3B) is not a shlesha IAST token — the retroflex lateral is ḷ (ConsonantLl).
-  const UNRECOGNIZED_IAST = /[\u1E3B]/;
-
-  /** Returns true if shlesha signalled a rendering failure — either via [token]
-   *  markers or by silently passing through IAST diacritics into Indic output. */
-  function hasRenderingFailure(result: string, src: Script, tgt: Script): boolean {
-    if (/\[.+?\]/.test(result)) return true;
-    // shlesha silently passes through unrecognized IAST chars (no brackets)
-    if (src === 'iast' && UNRECOGNIZED_IAST.test(result)) return true;
-    return false;
-  }
+  /** Whether shlesha came on a sound the target script has no letter for: it then
+   *  writes the sound's name in brackets, "[ConsonantRrha]". */
+  const hasRenderingFailure = (result: string): boolean => /\[[A-Z]\w+\]/.test(result);
 
   let displayText = $state<string | null>(null);
   let usingFallback = $state(false);
@@ -94,7 +84,7 @@
     } else {
       transliterate(input, src, target)
         .then(result => {
-          if (hasRenderingFailure(result, src, target)) {
+          if (hasRenderingFailure(result)) {
             // shlesha couldn't render this sound in target script
             const fb = fallback !== undefined ? (fallback ?? '') : input;
             displayText = fb;
