@@ -26,7 +26,8 @@ import * as path from 'path';
 import { ROOT, readText, readSnapshot, wordsOf, wordKeys, linesOf, partsOf, draftParts, TEXTS_DIR, decodeA, fmtA, carriedPath, type CarriedFile, type CarriedPada } from './lib/texts';
 import { ReadingModel, type Pada } from './lib/reading-model';
 import { loadVidyut, resolveText, pausal, VIB, VIB_D, VAC, VAC_D, LING } from './build-texts';
-import { slp, deva } from './analyze-text';
+import { deva } from './analyze-text';
+import { slp } from './lib/slp';
 
 const evalMode = process.argv.includes('--eval');
 const args = process.argv.slice(2).filter((a) => !a.startsWith('--'));

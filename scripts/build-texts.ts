@@ -24,7 +24,8 @@ import { mendSubantas } from './lib/mend-subantas';
 import { readStories, resolveStories } from './lib/stories';
 import * as fs from 'fs';
 import * as path from 'path';
-import { slp, deva, mwUrl } from './analyze-text';
+import { deva, mwUrl } from './analyze-text';
+import { slp } from './lib/slp';
 import { parse as parseYaml } from 'yaml';
 import {
   ROOT, textIds, heldBack, readText, readOverrides, draftParts, correctionProblems, readSnapshot, wordsOf, wordKeys, linesOf, partsOf, partFile,

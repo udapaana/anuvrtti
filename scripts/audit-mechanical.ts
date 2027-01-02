@@ -21,7 +21,8 @@
 import * as fs from 'fs';
 import { resolveText, loadVidyut, VIB, VIB_D, VAC, VAC_D, PUR, PUR_D, LING, LAK, GANA, bare } from './build-texts';
 import { readText, type Analysis } from './lib/texts';
-import { slp, deva } from './analyze-text';
+import { deva } from './analyze-text';
+import { slp } from './lib/slp';
 
 const args = process.argv.slice(2);
 const opt = (k: string) => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : undefined; };

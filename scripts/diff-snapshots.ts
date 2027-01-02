@@ -35,7 +35,7 @@ import * as path from 'path';
 import { createHash } from 'crypto';
 import { spawnSync } from 'child_process';
 import { parse, stringify } from 'yaml';
-import { slp } from './analyze-text';
+import { slp } from './lib/slp';
 import {
   ROOT, textIds, readText, readOverrides, wordKeys, wordsOf, snapDir, vidyutRev, encodeA, type Analysis
 } from './lib/texts';

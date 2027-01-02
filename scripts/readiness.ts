@@ -40,7 +40,8 @@ import { finalSound } from '../src/lib/usage/taxonomy';
 import { deaccent } from '../src/lib/usage/normalize';
 import { plainOf, sourceFile } from './lib/tei';
 import { pancKilotpatin, vetala1 } from './lib/samples';
-import { Engine, analyzeSentence, iastToDeva, slp, type Analysis, type Token } from './analyze-text';
+import { Engine, analyzeSentence, iastToDeva, type Analysis, type Token } from './analyze-text';
+import { slp } from './lib/slp';
 
 const ROOT = process.cwd();
 const args = process.argv.slice(2);

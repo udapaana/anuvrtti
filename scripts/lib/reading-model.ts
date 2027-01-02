@@ -14,7 +14,7 @@
  * A line is then read by the best path: for each word the likeliest cuts, and
  * among all the cuts and analyses of the line's words the likeliest run.
  */
-import { slp } from '../analyze-text';
+import { slp } from './slp';
 
 export type Pada = { form: string; lemma: string; a: string; member?: boolean; gloss?: string | null; glossBy?: string | null; source: string };
 type Entry = { n: number; p: Pada; gloss: Map<string, number> };

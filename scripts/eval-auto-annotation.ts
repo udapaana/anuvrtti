@@ -23,7 +23,8 @@
  */
 import * as fs from 'fs';
 import * as path from 'path';
-import { Engine, analyzeSentence, slp, lcsMap, type Token, type Analysis } from './analyze-text';
+import { Engine, analyzeSentence, lcsMap, type Token, type Analysis } from './analyze-text';
+import { slp } from './lib/slp';
 
 const ROOT = process.cwd();
 const R = JSON.parse(fs.readFileSync(path.join(ROOT, 'static/data/readings.json'), 'utf-8'));

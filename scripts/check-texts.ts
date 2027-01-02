@@ -18,7 +18,7 @@
  * Deep check, where the engine exists: `bun scripts/snapshot-text.ts --check`
  * regenerates and diffs. Not run here — CI has no engine to run it with.
  */
-import { slp } from './analyze-text';
+import { slp } from './lib/slp';
 import { textIds, readSnapshot, readOverrides, inputsOf } from './lib/texts';
 import { resolveText, report, draftSections } from './build-texts';
 

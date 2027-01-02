@@ -27,7 +27,8 @@
  */
 import * as fs from 'fs';
 import * as path from 'path';
-import { Engine, analyzeSentence, analyzeWord, gloss, slp, type Token } from './analyze-text';
+import { Engine, analyzeSentence, analyzeWord, gloss, type Token } from './analyze-text';
+import { slp } from './lib/slp';
 import {
   SNAP_DIR, textIds, readText, readOverrides, linesOf, wordsOf, inputsOf, snapPath, snapDir, partsOf,
   encodeA, parseA, agrees, readPool, poolPath, poolPart, serializePool, type Pool, type Snapshot, type SnapWord, type Analysis
