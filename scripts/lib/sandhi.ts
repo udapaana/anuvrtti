@@ -23,6 +23,9 @@ const require = createRequire(import.meta.url);
 const { initSync, transliterate } = require('shlesha');
 initSync({ module: fs.readFileSync(require.resolve('shlesha/shlesha_bg.wasm')) });
 const tr = (s: string, a: string, b: string) => transliterate(s, a, b) as string;
+// shlesha writes : between letters that would read as another (गम्ऌ is gam:x).
+// vidyut's SLP1 has no such sign.
+const slpOf = (s: string) => tr(s, 'devanagari', 'slp1').replace(/:/g, '');
 
 const DIR = path.join(process.cwd(), 'static/wasm/vidyut-sandhi');
 const mod = await import(path.join(DIR, 'vidyut_sandhi.js'));
@@ -45,7 +48,7 @@ const VOWEL = /^[aAiIuUfFxXeEoO]/;
 function underlying(slp: string, info: PadaInfo): string {
   if (slp.endsWith('M')) return slp.slice(0, -1) + 'm';
   if (!slp.endsWith('H')) return slp;
-  const lem = info?.lemma ? tr(info.lemma, 'devanagari', 'slp1') : '';
+  const lem = info?.lemma ? slpOf(info.lemma) : '';
   /*
     …and only where the word stands at that stem: पुनः is पुनर्, गीः is गिर्
     with its vowel long. A र्-stem's plural is not — चतस्रः (lemma चतुर्) ends
@@ -100,7 +103,7 @@ export function samhitaOf(sentence: string, padaAt: (clean: string, ti: number) 
     // a token written with display syntax (→, +) is not Sanskrit to join
     if (/[→+=]/.test(clean)) { out.push({ slp: '', trail: '', from: [ti], punct: tx }); open = false; return; }
     const info = padaAt(clean, ti);
-    const cur = underlying(tr(clean, 'devanagari', 'slp1'), info);
+    const cur = underlying(slpOf(clean), info);
     const last = out[out.length - 1];
     /*
       6.1.132 एतत्तदोः सुलोपोऽकोरनञ्समासे हलि: सः and एषः lose their ending

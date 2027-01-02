@@ -59,7 +59,7 @@ for (const t of manifest.texts) {
 
 // ── a form, in the shapes sandhi gives its last sound ──────────────────────
 function shapes(dev: string): string[] {
-  const iast = tr(dev, 'devanagari', 'iast').replace(/ṁ/g, 'ṃ');
+  const iast = tr(dev, 'devanagari', 'iast').replace(/ṁ/g, 'ṃ').replace(/:/g, '');   // shlesha's pra:uga
   const out = new Set([iast]);
   if (iast.endsWith('ḥ')) {
     const b = iast.slice(0, -1);
@@ -129,7 +129,7 @@ function formsFor(cell: string): string[] {
   const [, cls, lg, vib, vac] = m;
   const out = new Set<string>();
   for (const lem of stems.get(`${cls}·${lg}`) ?? []) {
-    const slp = tr(lem, 'devanagari', 'slp1');
+    const slp = tr(lem, 'devanagari', 'slp1').replace(/:/g, '');
     for (const pratipadika of lg === 'स्त्रीलिङ्ग' ? [{ basic: slp }, { nyap: slp }] : [{ basic: slp }]) {
       try {
         for (const p of V.deriveSubantas({ pratipadika, linga: LIN_EN[lg], vibhakti: VIB_EN[vib], vacana: VAC_EN[vac] }))

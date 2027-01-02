@@ -46,7 +46,9 @@ const require = createRequire(import.meta.url);
 const { initSync, transliterate } = require('shlesha');
 initSync({ module: fs.readFileSync(require.resolve('shlesha/shlesha_bg.wasm')) });
 export const tr = (s: string, a: string, b: string) => transliterate(s, a, b) as string;
-export const slp = (deva: string) => tr(deva, 'devanagari', 'slp1');
+// shlesha writes : between letters that would read as another (गम्ऌ is gam:x).
+// vidyut's SLP1 has no such sign.
+export const slp = (deva: string) => tr(deva, 'devanagari', 'slp1').replace(/:/g, '');
 export const deva = (s: string) => tr(s.replace(/[~\\^\/]/g, ''), 'slp1', 'devanagari');
 
 // ── vidyut's vocabulary → the reader's ─────────────────────────────────────

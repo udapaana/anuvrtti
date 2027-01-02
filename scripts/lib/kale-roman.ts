@@ -32,7 +32,7 @@ function letters(s: string): string {
     .toLowerCase()
     .normalize('NFD')
     .replace(/[̀-ͯ]/g, '')
-    .replace(/[-\s'’.,*@[\]()]/g, '')
+    .replace(/[-\s'’.,:*@[\]()]/g, '')
     .replace(/ri/g, 'r')
     .replace(/sh/g, 's')
     .replace(/ch/g, 'c')

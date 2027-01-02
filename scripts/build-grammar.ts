@@ -78,7 +78,9 @@ const require = createRequire(import.meta.url);
 const { initSync, transliterate } = require('shlesha');
 initSync({ module: fs.readFileSync(require.resolve('shlesha/shlesha_bg.wasm')) });
 const deva = (s: string) => transliterate(s, 'slp1', 'devanagari') as string;
-const slp = (s: string) => transliterate(s, 'devanagari', 'slp1') as string;
+// shlesha writes : between letters that would read as another (गम्ऌ is gam:x).
+// vidyut's SLP1 has no such sign.
+const slp = (s: string) => (transliterate(s, 'devanagari', 'slp1') as string).replace(/:/g, '');
 
 // ── vidyut ─────────────────────────────────────────────────────────────────
 console.error = () => {}; // vidyut logs a panic for every spelling it rejects

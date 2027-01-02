@@ -104,7 +104,7 @@ const stem = src.sections[0].id.match(/^[A-Za-z]+-/)?.[0] ?? '';
 const short = (sid: string) => (sid.startsWith(stem) ? sid.slice(stem.length) : sid);
 
 /** a word's consonants, by their class: what sandhi mostly leaves alone */
-const bone = (s: string) => iast(s).toLowerCase().replace(/[kgṅ]h?/g, 'k').replace(/[cj]h?/g, 'c').replace(/[ṭḍtd]h?/g, 't').replace(/[pb]h?/g, 'p').replace(/[aāiīuūṛeouyvrlḥsśṣmṃnñṇ'\u0310\u0901]/g, '').replace(/(.)\1+/g, '$1');
+const bone = (s: string) => iast(s).toLowerCase().replace(/[kgṅ]h?/g, 'k').replace(/[cj]h?/g, 'c').replace(/[ṭḍtd]h?/g, 't').replace(/[pb]h?/g, 'p').replace(/[aāiīuūṛeouyvrlḥsśṣmṃnñṇ':\u0310\u0901]/g, '').replace(/(.)\1+/g, '$1');
 /** a consonant of the printed word that none of its padas brings: api lost from cāpyarthaḥ */
 function lost(surface: string, forms: string[]): boolean {
   if (surface.includes('ॐ')) return false;
